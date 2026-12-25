@@ -1,0 +1,8 @@
+FUORI ROTTA - fonti e licenze
+Confini: Natural Earth, versione con il punto di vista italiano (pubblico dominio), semplificati.
+Dati dei paesi (area, confini, lingue): mledoze/countries, licenza ODbL 1.0, con correzioni.
+Popolazione: Banca Mondiale, licenza CC BY 4.0.
+Notorietà dei paesi: visite alle voci di Wikipedia in italiano, unite a una valutazione nostra.
+Bandiere: flag-icons, licenza MIT. Copyright (c) 2013 Panayiotis Lipiridis.
+Triangolazione della mappa: earcut, licenza ISC. Copyright (c) 2016 Mapbox.
+Caratteri: Unbounded e Figtree, SIL Open Font License 1.1.
