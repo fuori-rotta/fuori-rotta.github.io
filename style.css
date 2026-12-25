@@ -187,7 +187,11 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 .strada{display:flex;align-items:center;flex-wrap:wrap;gap:.3rem .9rem;background:var(--carta2);border-radius:1rem;padding:.5rem .9rem .55rem}
 .strada b{font:400 2rem/1 var(--titolo);color:var(--forte)}
 .strada small{font-size:1rem;color:var(--china)}
-.strada span{font-weight:800}
+.strada span{font-weight:800;line-height:1.2}
+.strada span small{display:block;font-size:.86rem;font-weight:600;color:var(--tenue)}
+.insieme{display:flex;align-items:center;gap:.8rem;margin:.7rem 0;padding:.5rem .9rem .5rem .6rem;border-radius:1rem;background:#173a66;color:#fff;line-height:1.25}
+.insieme svg{width:3rem;flex:none}
+.insieme b{display:block;font:400 1.1rem/1.15 var(--titolo);color:var(--sole)}
 #finale strong{font-weight:800;color:#b8420f}
 #finale h4{margin:.8rem 0 .4rem}
 .imprese{list-style:none;padding:0;display:grid;gap:.4rem}
@@ -203,7 +207,8 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 #viaggio .scheda{width:min(44rem,100%);max-height:100%;overflow-y:auto;overscroll-behavior:contain;animation:entra2 .3s}
 #viaggio h2{margin-bottom:.3rem}
 #viaggio h2{min-height:2.75rem;padding:.35rem 3.6rem 0 0}
-#viaggio ul{list-style:none;padding:0;margin-top:1rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(7.6rem,1fr));gap:1rem .6rem}
+#viaggio .nota+.nota{margin-top:.4rem}
+#viaggio ul{list-style:none;padding:0;margin-top:.5rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(7.6rem,1fr));gap:1rem .6rem}
 #viaggio li{text-align:center;display:flex;flex-direction:column;align-items:center}
 #viaggio li svg{width:4.8rem;height:4.8rem;padding:.55rem;border-radius:50%;background:#173a66;box-shadow:0 0 0 .22rem var(--sole),0 0 0 .4rem var(--china);margin:.4rem 0 .7rem}
 #viaggio li.manca svg{filter:grayscale(1) brightness(.75);opacity:.4;box-shadow:0 0 0 .22rem #9fabbb,0 0 0 .4rem var(--china)}
@@ -219,8 +224,8 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 .percorso i{position:relative;flex:1;height:.22rem;margin-bottom:1.1rem;background:repeating-linear-gradient(90deg,#fff 0 .5rem,transparent .5rem 1rem);opacity:.95}
 .percorso u{position:absolute;top:50%;width:2.7rem;translate:-50% -50%;rotate:90deg}
 .percorso u svg{width:100%}
-#viaggio ol{list-style:none;padding:0;display:flex;justify-content:center;gap:.35rem}
-#viaggio ol li{width:.6rem;height:.6rem;border-radius:50%;background:#ffffff38}
+#viaggio ol{list-style:none;padding:0;display:flex;justify-content:center;gap:.22rem}
+#viaggio ol li{width:.48rem;height:.48rem;border-radius:50%;background:#ffffff38}
 #viaggio ol li.presa{background:var(--sole)}
 .fogli{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:.9rem 0 .2rem}
 .fogli button,.ancora{min-height:2.8rem;padding:.3rem .5rem;border:var(--tratto) solid var(--china);border-radius:1rem;background:#fff;font:400 1.05rem/1.1 var(--titolo)}
