@@ -1,5 +1,5 @@
 FUORI ROTTA - fonti e licenze
-Confini: Natural Earth, versione con il punto di vista italiano (pubblico dominio), semplificati.
+Confini (punto di vista italiano), fiumi, laghi, rilievo e capitali: Natural Earth, pubblico dominio.
 Dati dei paesi (area, confini, lingue): mledoze/countries, licenza ODbL 1.0, con correzioni.
 Popolazione: Banca Mondiale, licenza CC BY 4.0.
 Notorietà dei paesi: visite alle voci di Wikipedia in italiano, unite a una valutazione nostra.

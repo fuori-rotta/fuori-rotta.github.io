@@ -55,11 +55,30 @@ h2{font-weight:600;font-size:1.3rem;line-height:1.25;letter-spacing:-.015em;text
 #scelto.vuota{color:var(--tenue);font-weight:500;font-size:1rem}
 .esito{display:none;overflow-y:auto;overscroll-behavior:contain;min-height:0}
 [data-fase=esito] .esito{display:block}
-[data-fase=esito] .barra,[data-fase=esito] .tempo{display:none}
+[data-fase=esito] .barra,[data-fase=giro] .barra,[data-fase=esito] .tempo,[data-fase=giro] .tempo,[data-fase=giro] .zoom{display:none!important}
+.salta{animation:salta .35s}
+@keyframes salta{0%{transform:translateY(.5rem);opacity:0}60%{transform:translateY(-.15rem)}100%{opacity:1}}
+/* roulette */
+.giro{display:none;position:fixed;pointer-events:auto;cursor:pointer;--ora:var(--testo)}
+[data-fase=giro] .giro{display:block;animation:entra .3s}
+@keyframes entra{from{transform:translate(var(--sx,0),2rem);opacity:0}}
+.finestra{position:relative;overflow:hidden;background:var(--scheda);border-radius:1.4rem;height:7.4rem;box-shadow:inset 0 0 0 .2rem var(--ora)}
+.finestra::before,.finestra::after{content:"";position:absolute;left:50%;z-index:2;border:.75rem solid transparent;transform:translateX(-50%)}
+.finestra::before{top:0;border-top-color:var(--testo);border-bottom:0}
+.finestra::after{bottom:0;border-bottom-color:var(--testo);border-top:0}
+.nastro{position:absolute;left:50%;top:.95rem;display:flex;gap:.6rem;will-change:transform}
+.tessera{width:8.6rem;height:5.5rem;flex:none;border-radius:.9rem;background:var(--c);color:#0a1533;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.15rem}
+.tessera b{font-weight:800;font-size:1.02rem}
+.tessera span{font:800 1.7rem/1 var(--titolo)}
+.fermo .tessera{opacity:.22;transition:opacity .25s}
+.fermo .tessera.vinta{opacity:1;animation:vinta .6s}
+@keyframes vinta{35%{transform:scale(1.16)}60%{transform:scale(.97)}}
+[data-fase=esito] .esito{animation:sali .4s}
+@keyframes sali{from{transform:translateY(2.5rem);opacity:0}}
 .chi{display:flex;align-items:center;gap:.9rem}
 .chi img{width:3.6rem;aspect-ratio:4/3;object-fit:cover;border-radius:.4rem;flex:none}
 .chi h3{font:700 1.2rem/1.2 var(--titolo);letter-spacing:-.015em;overflow-wrap:anywhere}
-.chi .piu{margin-left:auto;font:800 1.7rem/1 var(--titolo);color:var(--c)}
+.chi .piu{margin-left:auto;min-width:4.9rem;flex:none;text-align:right;font:800 1.7rem/1 var(--titolo);color:var(--c)}
 .rarita{color:var(--c);font-weight:700}
 .curio{margin:.8rem 0;user-select:text}
 .dati{color:var(--tenue);font-size:.95rem}
@@ -96,6 +115,7 @@ body[data-vista=gioco] #gioco{display:flex}
 #gioco .scheda{flex:none}
 #gioco .esito{flex:0 1 auto}
 .barra{position:fixed;bottom:1.5rem;left:calc(50% + 13.25rem);transform:translateX(-50%);width:min(30rem,calc(100vw - 32rem))}
+.giro{bottom:1.5rem;left:calc(50% + 13.25rem);transform:translateX(-50%);--sx:-50%;width:min(46rem,calc(100vw - 30rem))}
 .zoom{right:1.5rem;bottom:1.5rem}
 #fine{position:absolute;left:4vw;top:1.5rem;bottom:1.5rem;width:30rem}
 body[data-vista=fine] #fine{display:flex;align-items:center}
@@ -105,6 +125,7 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
 @media (max-width:1049.98px) and (orientation:landscape){
   #gioco{left:1rem;top:1rem;bottom:1rem;width:20rem}
   .barra{bottom:1rem;left:calc(50% + 10.5rem);width:min(24rem,calc(100vw - 27rem))}
+  .giro{bottom:1rem;left:calc(50% + 10.5rem);width:calc(100vw - 24rem)}
   .zoom{right:1rem;top:1rem;bottom:auto}
   #fine{width:24rem;top:1rem;bottom:1rem}
 }
@@ -113,6 +134,7 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   #gioco{left:1.25rem;right:1.25rem;top:calc(1.25rem + var(--sicuro-su));bottom:calc(1.25rem + var(--sicuro-giu));width:auto;justify-content:space-between}
   #gioco .esito{max-height:52%}
   .barra{position:static;transform:none;width:100%}
+  .giro{position:static;transform:none;--sx:0;width:100%}
   .zoom{right:1.25rem;bottom:calc(6.5rem + var(--sicuro-giu))}
   [data-fase=esito] .zoom{display:none!important}
   #fine{left:1.25rem;right:1.25rem;width:auto;top:32%;bottom:calc(1.25rem + var(--sicuro-giu))}
@@ -125,9 +147,17 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   #home .nota{margin-top:.7rem;font-size:.9rem}
   .scheda{padding:.7rem .9rem}
   h2{font-size:1.05rem}
+  .chi{gap:.6rem}
+  .chi img{width:2.6rem}
+  .chi h3{font-size:.86rem}
+  .chi .piu{font-size:1.25rem;min-width:3.6rem}
   .riga{margin-bottom:.4rem}
   #gioco{left:max(.6rem,env(safe-area-inset-left));top:.6rem;bottom:.6rem;width:18rem;gap:.5rem}
   .barra{bottom:.6rem;left:calc(50% + 9.3rem)}
+  .giro{bottom:.6rem;left:calc(50% + 9.3rem);width:calc(100vw - 21rem)}
+  .finestra{height:6.2rem}
+  .nastro{top:.7rem}
+  .tessera{height:4.8rem}
   [data-fase=esito] #nota,[data-fase=esito] .intro{display:none}
 }
 
@@ -140,6 +170,8 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   #home .nota{margin-top:1rem}
   .scheda{padding:.8rem 1rem 1rem}
   h2{font-size:1.12rem}
+  .chi h3{font-size:.95rem}
+  .chi .piu{font-size:1.45rem;min-width:4.1rem}
   .tempo{margin-top:.6rem}
   #gioco{left:.75rem;right:.75rem;top:calc(.75rem + var(--sicuro-su));bottom:calc(.75rem + var(--sicuro-giu))}
   #gioco .esito{max-height:56%}

@@ -3,89 +3,161 @@
 const fs=require('fs'),path=require('path');const D=path.resolve(process.argv[2]);const R=path.join(__dirname,'..');
 const J=f=>JSON.parse(fs.readFileSync(path.join(D,f),'utf8'));
 const C=Object.fromEntries(J('countries.json').map(c=>[c.cca3,c])),pop=J('pop.json'),fama=J('fama.json');
+// Kosovo, Taiwan e Vaticano: dati che le fonti non hanno
+C.KOS=C.UNK;pop.KOS=pop.XKX;pop.TWN=23300000;pop.VAT=880;Object.assign(fama,{VAT:14000,KOS:8000,TWN:9000});
+const B=J('bandiere.json'),GEO=J('geo.json'),CAP=J('capitali.json');B.np={rosso:60,blu:25,bianco:12};delete B.kz.verde;B.am={rosso:33,blu:33,arancione:33};
 const P={};
 fs.readFileSync(path.join(__dirname,'paesi.txt'),'utf8').trim().split(/\r?\n/).forEach(l=>{const[id,art,nome,cap,,cur]=l.split('|');const c=C[id];
- P[id]={id,art,nome,cap:cap.split('/'),cur,iso:c.cca2.toLowerCase(),area:c.area,pop:pop[id],fama:fama[id],mare:!c.landlocked,reg:c.region,sub:c.subregion,lingue:Object.keys(c.languages),conf:c.borders.filter(b=>b)}});
+ P[id]={id,art,nome,cap:cap.split('/'),cur,iso:c.cca2.toLowerCase(),area:c.area,pop:pop[id],fama:fama[id],mare:!c.landlocked,reg:c.region,sub:c.subregion,lingue:Object.keys(c.languages),conf:c.borders.map(b=>b=='UNK'?'KOS':b),val:Object.values(c.currencies).map(x=>x.name.toLowerCase()).join(),col:B[c.cca2.toLowerCase()],geo:GEO[id],xy:CAP[id]}});
 const ids=Object.keys(P);for(const p of Object.values(P)){if(p.id=='LCA')p.fama=3000;p.conf=p.conf.filter(b=>P[b]);if(!(p.pop>0)||!(p.fama>=0)||!(p.area>0))throw Error('dati mancanti '+p.id)}
 // confini veri che la fonte non conta (territori d'oltremare)
 for(const[a,b]of[['FRA','BRA'],['FRA','SUR'],['FRA','NLD'],['DNK','CAN']])for(const[x,y]of[[a,b],[b,a]])if(!P[x].conf.includes(y))P[x].conf.push(y);
 // notorietà: metà visite a Wikipedia in italiano, metà quanto un paese viene in mente a chi gioca in Italia (5 = subito)
-const NOTI={5:'ITA FRA DEU ESP GBR USA CHN JPN BRA CHE AUT GRC RUS IND EGY ARG AUS CAN MEX PRT',4:'NLD BEL SWE NOR DNK FIN IRL ISL POL HRV SVN CZE HUN ROU ALB TUR TUN MAR UKR LBY CUB THA MLT SMR MCO ISR IRN ZAF COL CHL PER KEN KOR PRK SAU ARE LUX NZL MDV DZA ETH SRB BGR VEN IDN',
-3:'SVK BIH MNE CYP AND LIE EST LVA LTU BLR MKD MDA GEO ARM IRQ SYR LBN JOR QAT AFG PAK BGD NPL LKA VNM PHL MYS SGP MNG KAZ NGA SEN GHA CMR SOM TZA MDG CIV COD URY PRY BOL ECU PAN CRI DOM JAM HTI KWT YEM SDN AGO MUS SYC CPV BHS ERI',
+const NOTI={5:'ITA FRA DEU ESP GBR USA CHN JPN BRA CHE AUT GRC RUS IND EGY ARG AUS CAN MEX PRT',4:'NLD BEL SWE NOR DNK FIN IRL ISL POL HRV SVN CZE HUN ROU ALB TUR TUN MAR UKR LBY CUB THA MLT SMR MCO ISR IRN ZAF COL CHL PER KEN KOR VAT TWN PRK SAU ARE LUX NZL MDV DZA ETH SRB BGR VEN IDN',
+3:'KOS SVK BIH MNE CYP AND LIE EST LVA LTU BLR MKD MDA GEO ARM IRQ SYR LBN JOR QAT AFG PAK BGD NPL LKA VNM PHL MYS SGP MNG KAZ NGA SEN GHA CMR SOM TZA MDG CIV COD URY PRY BOL ECU PAN CRI DOM JAM HTI KWT YEM SDN AGO MUS SYC CPV BHS ERI',
 2:'AZE UZB TKM KGZ TJK MMR KHM LAO OMN BHR BTN UGA MOZ ZMB ZWE NAM BWA MLI NER TCD BFA MRT RWA GAB COG GIN LBR SLE SSD GTM HND NIC SLV GUY SUR TTO BRB FJI PNG TGO BEN GMB MWI BRN'};
 {const voto={};for(const k in NOTI)for(const i of NOTI[k].split(' ')){if(!P[i]||voto[i])throw Error('noti '+i);voto[i]=+k}
- const ord=[...ids].sort((a,b)=>P[a].fama-P[b].fama);ord.forEach((i,k)=>P[i].f2=k/192+((voto[i]||1)-1)/4);for(const i of ids)P[i].fama=P[i].f2}
+ const ord=[...ids].sort((a,b)=>P[a].fama-P[b].fama);ord.forEach((i,k)=>P[i].f2=k/195+((voto[i]||1)-1)/4);for(const i of ids)P[i].fama=P[i].f2}
 // lingue: correzioni alla fonte
 const lingua=(i,k,si)=>{P[i].lingue=P[i].lingue.filter(x=>x!=k);if(si)P[i].lingue.push(k)};
-for(const i of['AUT','CHE'])lingua(i,'deu',1);lingua('NAM','deu');lingua('BLZ','spa');lingua('LBN','fra');lingua('ISR','ara');lingua('BDI','eng',1);
+for(const i of['AUT','CHE'])lingua(i,'deu',1);lingua('NAM','deu');lingua('BLZ','spa');lingua('LBN','fra');lingua('ISR','ara');lingua('BDI','eng',1);lingua('VAT','ita',1);lingua('RWA','swa',1);for(const i of['AZE','UZB','TKM'])lingua(i,'rus');
 // continenti: i paesi a cavallo valgono in entrambi
 const cont={Europe:'Europa',Asia:'Asia',Africa:'Africa',Americas:'America',Oceania:'Oceania'};
 for(const p of Object.values(P))p.cont=[cont[p.reg]];
 for(const i of['RUS','TUR','CYP','GEO','ARM','AZE','KAZ'])P[i].cont=['Europa','Asia'];P.EGY.cont=['Africa','Asia'];
 const L=s=>s.split(' ');
-const isole=L('ATG BHS BHR BRB BRN CPV COM CUB CYP DMA DOM FJI GRD HTI ISL IDN IRL JAM JPN KIR MDG MDV MLT MHL MUS FSM NRU NZL PLW PNG PHL KNA LCA VCT WSM STP SYC SGP SLB LKA TLS TON TTO TUV GBR VUT');
+const isole=L('ATG BHS BHR BRB BRN CPV COM CUB CYP DMA DOM FJI GRD HTI ISL IDN IRL JAM JPN KIR MDG MDV MLT MHL MUS FSM NRU NZL PLW PNG PHL KNA LCA VCT WSM STP SYC SGP SLB LKA TLS TON TTO TUV GBR VUT TWN');
 const LISTE={
  med:L('ESP FRA MCO ITA SVN HRV BIH MNE ALB GRC TUR CYP SYR LBN ISR EGY LBY TUN DZA MAR MLT'),
  nero:L('BGR ROU UKR RUS GEO TUR'),baltico:L('DEU POL LTU LVA EST RUS FIN SWE DNK'),
  danubio:L('DEU AUT SVK HUN HRV SRB ROU BGR MDA UKR'),
  equatore:L('ECU COL BRA STP GAB COG COD UGA KEN SOM IDN MDV KIR'),
  ue:L('AUT BEL BGR CYP HRV DNK EST FIN FRA DEU GRC IRL ITA LVA LTU LUX MLT NLD POL PRT CZE ROU SVK SVN ESP SWE HUN'),
- euro:L('AUT BEL BGR CYP HRV EST FIN FRA DEU GRC IRL ITA LVA LTU LUX MLT NLD PRT SVK SVN ESP AND MCO SMR MNE'),
- re:L('AND ATG ARE AUS BHS BHR BEL BLZ BTN BRN KHM CAN DNK SWZ JPN JOR GRD JAM KWT LSO LIE LUX MYS MAR MCO NLD NZL NOR OMN PNG QAT GBR KNA LCA VCT SLB ESP SWE SAU THA TON TUV'),
+ euro:L('AUT BEL BGR CYP HRV EST FIN FRA DEU GRC IRL ITA LVA LTU LUX MLT NLD PRT SVK SVN ESP AND MCO SMR MNE VAT KOS'),
+ re:L('AND ATG ARE AUS BHS BHR BEL BLZ BTN BRN KHM CAN DNK SWZ JPN JOR GRD JAM KWT LSO LIE LUX MYS MAR MCO NLD NZL NOR OMN PNG QAT GBR KNA LCA VCT SLB ESP SWE SAU THA TON TUV VAT'),
  rosso:L('EGY SDN ERI DJI YEM SAU JOR ISR'),caraibi:L('ATG BHS BRB CUB DMA GRD HTI JAM DOM KNA LCA VCT TTO'),
  himalaya:L('IND NPL BTN CHN PAK MMR'),alpi:L('ITA FRA CHE AUT SVN DEU LIE MCO'),ande:L('VEN COL ECU PER BOL CHL ARG'),
  amazzonia:L('BRA PER COL VEN ECU BOL GUY SUR FRA'),nilo:L('EGY SDN SSD UGA ETH TZA RWA BDI KEN COD ERI'),
  mondiali:L('URY ITA FRA BRA CHE SWE CHL GBR MEX DEU ARG ESP USA JPN KOR ZAF RUS QAT CAN')};
-const Q=[];const v=f=>ids.filter(i=>f(P[i]));
-const add=(slot,id,t,ok,nota='')=>{ok=[...new Set(ok)];for(const o of ok)if(!P[o])throw Error(id+o);if(ok.length<4||ok.length>75){console.log('  scartata',id,ok.length);return}
- // rarità: dal più noto al meno noto, in cinque fasce
- ok.sort((a,b)=>P[b].fama-P[a].fama);const n=ok.length;const liv=ok.map((_,k)=>n<5?Math.round(k*4/(n-1)):Math.floor(k*5/n));Q.push({id,s:slot,t,n:nota,ok,liv})};
+Object.assign(LISTE,{
+ golfo:L('IRN IRQ KWT SAU BHR QAT ARE OMN'),caspio:L('RUS KAZ TKM IRN AZE'),adriatico:L('ITA SVN HRV BIH MNE ALB'),nordmare:L('GBR NOR DNK DEU NLD BEL FRA'),
+ guinea:L('CIV GHA TGO BEN NGA CMR GNQ GAB STP LBR'),cinese:L('CHN TWN PHL VNM MYS BRN IDN SGP KHM THA'),marcaraibi:L('MEX BLZ GTM HND NIC CRI PAN COL VEN CUB HTI DOM JAM ATG DMA GRD KNA LCA VCT TTO BRB FRA NLD USA GBR'),
+ pacam:L('CAN USA MEX GTM SLV HND NIC CRI PAN COL ECU PER CHL'),atlaf:L('MAR MRT SEN GMB GNB GIN SLE LBR CIV GHA TGO BEN NGA CMR GNQ GAB COG COD AGO NAM ZAF STP CPV'),indaf:L('ZAF MOZ TZA KEN SOM MDG COM SYC MUS DJI'),
+ reno:L('CHE LIE AUT DEU FRA NLD'),mekong:L('CHN MMR LAO THA KHM VNM'),niger:L('GIN MLI NER BEN NGA'),zambesi:L('ZMB AGO NAM BWA ZWE MOZ'),eufrate:L('TUR SYR IRQ'),indo:L('CHN IND PAK'),senegal:L('SEN MRT MLI GIN'),parana:L('BRA PRY ARG'),
+ vittoria:L('UGA KEN TZA'),tanganica:L('BDI COD TZA ZMB'),lagociad:L('TCD CMR NER NGA'),
+ sahara:L('MAR DZA TUN LBY EGY MRT MLI NER TCD SDN'),kalahari:L('BWA NAM ZAF'),carpazi:L('ROU UKR SVK POL HUN CZE SRB AUT'),pirenei:L('ESP FRA AND'),caucaso:L('RUS GEO ARM AZE'),borneo:L('IDN MYS BRN'),ottomila:L('NPL CHN PAK IND'),
+ balcani:L('ALB BIH BGR HRV GRC KOS MNE MKD ROU SRB SVN TUR'),nordici:L('DNK FIN ISL NOR SWE'),centroam:L('BLZ CRI SLV GTM HND NIC PAN'),indocina:L('VNM LAO KHM THA MMR MYS'),corno:L('ERI ETH DJI SOM'),maghreb:L('MAR DZA TUN LBY MRT'),arabica:L('SAU YEM OMN ARE QAT BHR KWT'),
+ g7:L('USA CAN GBR FRA DEU ITA JPN'),g20:L('ARG AUS BRA CAN CHN FRA DEU IND IDN ITA JPN KOR MEX RUS SAU ZAF TUR GBR USA'),nato:L('ALB BEL BGR CAN HRV CZE DNK EST FIN FRA DEU GRC HUN ISL ITA LVA LTU LUX MNE NLD MKD NOR POL PRT ROU SVK SVN ESP SWE TUR GBR USA'),
+ asean:L('BRN KHM IDN LAO MYS MMR PHL SGP THA VNM TLS'),urss:L('RUS UKR BLR MDA EST LVA LTU GEO ARM AZE KAZ UZB TKM KGZ TJK'),jugo:L('SVN HRV BIH SRB MNE MKD KOS'),atomica:L('USA RUS GBR FRA CHN IND PAK PRK ISR'),
+ commonwealth:L('ATG AUS BHS BGD BRB BLZ BWA BRN CMR CAN CYP DMA SWZ FJI GAB GMB GHA GRD GUY IND JAM KEN KIR LSO MWI MYS MDV MLT MUS MOZ NAM NRU NZL NGA PAK PNG RWA KNA LCA VCT WSM SYC SLE SGP SLB ZAF LKA TZA TGO TON TTO TUV UGA GBR VUT ZMB'),
+ estate:L('GRC FRA USA GBR SWE BEL NLD DEU FIN AUS ITA JPN MEX CAN KOR RUS ESP CHN BRA'),inverno:L('FRA CHE USA DEU ITA NOR AUT JPN BIH CAN RUS KOR CHN'),campioni:L('URY ITA DEU BRA GBR ARG FRA ESP'),
+ exspagna:L('MEX GTM SLV HND NIC CRI PAN COL VEN ECU PER BOL CHL ARG URY PRY CUB DOM PHL GNQ'),exporto:L('BRA AGO MOZ GNB CPV STP TLS'),
+ sinistra:L('GBR IRL CYP MLT AUS NZL JPN IND PAK BGD LKA NPL BTN THA MYS SGP BRN IDN TLS PNG FJI SLB KIR NRU TUV TON WSM KEN UGA TZA ZMB ZWE MWI MOZ ZAF NAM BWA LSO SWZ MUS SYC JAM BHS BRB ATG DMA GRD KNA LCA VCT TTO GUY SUR MDV'),
+ mezzaluna:L('TUR TUN DZA MRT LBY PAK MYS MDV COM SGP AZE TKM UZB BRN NPL HRV MNG'),croce:L('CHE DNK NOR SWE FIN ISL GBR GEO TON DMA DOM GRC BDI JAM'),jack:L('GBR AUS NZL FJI TUV'),
+ sole:L('ARG URY JPN MKD KGZ KAZ PHL NAM RWA MWI ATG NPL TWN KIR NER BGD ECU BOL SLV MNG CRI'),animale:L('ALB EGY MEX MDA MNE SRB ZMB KAZ KIR PNG UGA DMA ZWE ECU BOL GTM LKA BTN AND ESP HRV FJI PRY VEN PER'),
+ arancio:L('IND CIV IRL NER ARM CYP ZMB BTN LKA MHL')});
+const CAT=['confini','continenti','nomi','capitali','numeri','natura','bandiere','mondo'];
+const Q=[],visti=new Map(),v=f=>ids.filter(i=>f(P[i])),scarti=[];
+const add=(slot,id,t,ok,nota='',max=75)=>{ok=[...new Set(ok)];for(const o of ok)if(!P[o])throw Error(id+o);
+ // dal più noto al meno noto, in cinque fasce
+ ok.sort((a,b)=>P[b].fama-P[a].fama);const n=ok.length,k=ok.join();if(n<3||n>max||visti.has(k)){scarti.push(id);return}visti.set(k,id);
+ const liv=ok.map((_,k)=>n<5?Math.round(k*4/(n-1)):Math.floor(k*5/n));Q.push({id,s:slot,t,n:nota.trim(),ok,liv})};
 const con=p=>p.art?(p.art.endsWith("'")?p.art+p.nome:p.art+' '+p.nome):p.nome;
-const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase();
-const tutte=[...'ABCEFGILMNPRSTU'];
-// 0: confini (esclusi i paesi con confini contesi o basi militari all'estero)
-const no=L('ISR SRB ALB MAR GBR CYP');for(const i of ids)if(!no.includes(i))if(P[i].conf.length>=5)add(0,'conf-'+i,`confina con ${con(P[i])}`,P[i].conf,'Valgono solo i confini via terra.'+(i=='ITA'?' Il Vaticano non è in gioco: non è membro dell\'ONU.':''));
-// 1: continenti
-const DOVE={Europa:'in Europa',Asia:'in Asia',Africa:'in Africa',America:'nelle Americhe',Oceania:'in Oceania'},cav='I paesi a cavallo tra due continenti valgono in entrambi.';
-for(const[c,d]of Object.entries(DOVE)){const in_=p=>p.cont.includes(c);
- add(1,'nomare-'+c,`si trova ${d} e non ha il mare`,v(p=>in_(p)&&!p.mare),'Il mar Caspio conta come lago. '+cav);
- add(1,'isola-'+c,`si trova ${d} ed è fatto solo di isole`,isole.filter(i=>in_(P[i])),'Vale anche chi divide un\'isola con altri. L\'Australia non conta.');
- add(1,'mare-'+c,`si trova ${d} e ha il mare`,v(p=>in_(p)&&p.mare),cav);
- add(1,'piccolo-'+c,`si trova ${d} ed è più piccolo della Sicilia`,v(p=>in_(p)&&p.area<25800),'La Sicilia misura circa 25.700 km².');
- add(1,'grande-'+c,`si trova ${d} ed è più grande dell'Italia`,v(p=>in_(p)&&p.area>302000&&p.id!='ITA'),'L\'Italia misura circa 302.000 km². '+cav);
- add(1,'pochi-'+c,`si trova ${d} e ha meno di 5 milioni di abitanti`,v(p=>in_(p)&&p.pop<5e6),cav);
- add(1,'tanti-'+c,`si trova ${d} e ha più di 40 milioni di abitanti`,v(p=>in_(p)&&p.pop>40e6),cav)}
-// 2: parole
-const nn='Vale il nome in italiano, senza articolo.';
-for(const l of[...'ABCEGILMNPRSTU'])add(2,'ini-'+l,`ha un nome che inizia per ${l}`,v(p=>norm(p.nome)[0]==l),nn);
-for(const l of tutte)add(2,'cap-'+l,`ha la capitale che inizia per ${l}`,v(p=>p.cap.some(c=>norm(c.replace(/^(L'|La |Il )(?=Avana|Valletta|Cairo)/,''))[0]==l)),'Vale il nome in italiano, senza articolo.');
-for(const k of[4,5,6,7])add(2,'lett-'+k,`ha un nome di ${k} lettere`,v(p=>/^\p{L}+$/u.test(p.nome)&&p.nome.length==k),nn);
+const di=p=>({'':'di ',"l'":"dell'",la:'della ',il:'del ',lo:'dello ',i:'dei ',gli:'degli ',le:'delle '})[p.art]+p.nome;
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase(),mm=n=>n.toLocaleString('it-IT',{useGrouping:'always'});
+const capN=c=>norm(c.replace(/^(L'|La |Il )(?=Avana|Valletta|Cairo)/,''));
+const DOVE={Europa:'in Europa',Asia:'in Asia',Africa:'in Africa',America:'nelle Americhe',Oceania:'in Oceania'},cav='I paesi a cavallo tra due continenti valgono in entrambi.',nn='Vale il nome in italiano, senza articolo.';
+const S=(c,k,t,n)=>add(c,k,t,LISTE[k],n);
+
+// --- 0 confini (esclusi i paesi con confini contesi o basi militari all'estero) ---
+const no=L('ISR SRB ALB MAR GBR CYP KOS'),nc='Valgono solo i confini via terra.',buoni=ids.filter(i=>!no.includes(i));
+for(const i of buoni)if(P[i].conf.length>=3){const x=P[i];add(0,'conf-'+i,`confina con ${con(x)}`,x.conf,nc);}
+for(const i of buoni)if(P[i].conf.length>=6){const x=P[i];add(0,'confm-'+i,`confina con ${con(x)} e non ha il mare`,x.conf.filter(b=>!P[b].mare),nc+' Il mar Caspio conta come lago.');add(0,'confs-'+i,`confina con ${con(x)} e ha il mare`,x.conf.filter(b=>P[b].mare),nc)}
+for(const a of buoni)for(const b of buoni)if(a<b){const k=P[a].conf.filter(i=>P[b].conf.includes(i));if(k.length>=3)add(0,`due-${a}-${b}`,`confina sia con ${con(P[a])} sia con ${con(P[b])}`,k,nc)}
+for(const[c,d]of Object.entries(DOVE)){add(0,'c1-'+c,`si trova ${d} e confina con un solo paese`,v(p=>p.cont.includes(c)&&(p.conf.length==1||['DNK','CAN'].includes(p.id))),nc+' Non contano isolotti e territori lontani.');add(0,'c5-'+c,`si trova ${d} e confina con almeno 5 paesi`,v(p=>p.cont.includes(c)&&p.conf.length>=5),nc+' '+cav)}
+add(0,'c7','confina con almeno 7 paesi',v(p=>p.conf.length>=7),nc);add(0,'c0','non confina via terra con nessuno',v(p=>!p.conf.length&&!['GBR','CYP'].includes(p.id)),'Isole e arcipelaghi, in pratica.');
+
+// --- 1 continenti ---
+for(const[c,d]of Object.entries(DOVE)){const e=(k,t,f,n='',s=1)=>add(s,k+'-'+c,`si trova ${d} e ${t}`,v(p=>p.cont.includes(c)&&f(p)),n+' '+cav,40);
+ e('nomare','non ha il mare',p=>!p.mare,'Il mar Caspio conta come lago.');e('isola','è fatto solo di isole',p=>isole.includes(p.id),'Vale anche chi divide un\'isola con altri. L\'Australia non conta.');e('mare','ha il mare',p=>p.mare);
+ e('piccolo','è più piccolo della Sicilia',p=>p.area<25800,'La Sicilia misura circa 25.700 km².');e('grande','è più grande dell\'Italia',p=>p.area>302000&&p.id!='ITA','L\'Italia misura circa 302.000 km².');e('medio','è più grande della Sicilia ma più piccolo dell\'Italia',p=>p.area>25600&&p.area<301000,'Tra 25.700 e 302.000 km².');
+ e('p1','ha meno di un milione di abitanti',p=>p.pop<1e6);e('p5','ha meno di 5 milioni di abitanti',p=>p.pop<5e6);e('p510','ha tra 5 e 15 milioni di abitanti',p=>p.pop>=5e6&&p.pop<=15e6);e('p20','ha più di 20 milioni di abitanti',p=>p.pop>2e7);e('p40','ha più di 40 milioni di abitanti',p=>p.pop>4e7);
+ e('vuoto','ha meno di 30 abitanti per km²',p=>p.pop/p.area<30,'L\'Italia ne ha circa 195.');e('pieno','ha più abitanti per km² dell\'Italia',p=>p.pop/p.area>196&&p.id!='ITA','L\'Italia ne ha circa 195.');
+ e('re','ha un re, un principe o un sultano',p=>LISTE.re.includes(p.id),'Valgono anche regine, emiri, l\'imperatore, il papa e i paesi che hanno come re Carlo III.');e('sin','guida a sinistra',p=>LISTE.sinistra.includes(p.id));
+ for(const l of'ABCEGILMNPRSTU')e('ini'+l,`ha un nome che inizia per ${l}`,p=>norm(p.nome)[0]==l,nn);for(const l of'ABCLMNPRST')e('cap'+l,`ha la capitale che inizia per ${l}`,p=>p.cap.some(x=>capN(x)[0]==l),nn,3);
+ for(const x of['verde','giallo','nero','blu'])e('col'+x,`ha il ${x} nella bandiera`,p=>(p.col[x]||0)>=1,'Non contano i dettagli minuscoli degli stemmi.',6);
+ e('sud','ha la capitale a sud dell\'equatore',p=>p.xy[0]<0,'',3);e('nord','ha la capitale a nord dell\'equatore',p=>p.xy[0]>0,'',3);
+ for(const[k,n]of[['spa','lo spagnolo'],['fra','il francese'],['por','il portoghese'],['ara','l\'arabo'],['eng','l\'inglese']])e('lin'+k,`ha ${n} tra le lingue ufficiali o di lavoro`,p=>p.lingue.includes(k),'',7)}
+
+// --- 2 nomi ---
+for(const l of'ABCEFGHIKLMNOPQRSTUVYZ')add(2,'ini-'+l,`ha un nome che inizia per ${l}`,v(p=>norm(p.nome)[0]==l),nn);
+for(const l of'BDFGHKPQUVWXYZ')add(2,'con-'+l,`ha la lettera ${l} nel nome`,v(p=>norm(p.nome).includes(l)),nn);
+for(const k of[4,5,6,7,8,9,10,11])add(2,'lett-'+k,`ha un nome di ${k} lettere`,v(p=>/^\p{L}+$/u.test(p.nome)&&p.nome.length==k),nn);
+for(const f of['IA','NA','DA','RA','AN','ND','O','E','I','U','S','N','L'])add(2,'fine-'+f,`ha un nome che finisce per ${f}`,v(p=>norm(p.nome).endsWith(f)),nn,60);
 add(2,'consonante','ha un nome che finisce per consonante',v(p=>/[^AEIOUY]$/.test(norm(p.nome))),nn+' La Y qui conta come vocale.');
-add(2,'doppi','ha un nome con dentro la parola "Guinea", "Congo", "Corea" o "Sudan"',v(p=>/Guinea|Congo|Corea|Sudan/.test(p.nome)));
-add(2,'stan','ha un nome che finisce in "-stan"',v(p=>/stan$/.test(p.nome)));
+add(2,'doppi','ha nel nome la parola "Guinea", "Congo", "Corea" o "Sudan"',v(p=>/Guinea|Congo|Corea|Sudan/.test(p.nome)));add(2,'stan','ha un nome che finisce in "-stan"',v(p=>/stan$/.test(p.nome)));add(2,'land','ha un nome che finisce in "-landa" o "-landia"',v(p=>/landi?a$/.test(p.nome)));
 add(2,'santo','ha un santo o una santa nel nome, suo o della capitale',v(p=>/^(San|Santa|Santo|Saint|São) /.test(p.nome)||p.cap.some(c=>/^(San|Santa|Santo|Saint|São) /.test(c))),'Valgono i nomi che iniziano per San, Santa, Santo, Saint o São.');
-// 3: numeri
-const M=n=>v(p=>n(p));
-add(3,'p100','ha più di 100 milioni di abitanti',M(p=>p.pop>1e8));add(3,'p50100','ha tra 50 e 100 milioni di abitanti',M(p=>p.pop>5e7&&p.pop<1e8));
-add(3,'p1','ha meno di un milione di abitanti',M(p=>p.pop<1e6));add(3,'p02','ha meno di 200.000 abitanti',M(p=>p.pop<2e5));
-add(3,'pita','ha più abitanti dell\'Italia',M(p=>p.pop>P.ITA.pop&&p.id!='ITA'),'L\'Italia ne ha circa 59 milioni.');
-add(3,'a1m','è grande più di un milione di km²',M(p=>p.area>1e6),'Più di tre volte l\'Italia.');add(3,'a1k','è più piccolo di mille km²',M(p=>p.area<1000),'Meno della città di Roma, che ne misura circa 1.285.');
-add(3,'aita','è grande tra una e due volte l\'Italia',M(p=>p.area>302500&&p.area<604000&&p.id!='ITA'),'Tra 302.000 e 604.000 km².');
-add(3,'vuoto','ha meno di 10 abitanti per km²',M(p=>p.pop/p.area<10),'L\'Italia ne ha circa 195.');add(3,'pieno','ha più di 400 abitanti per km²',M(p=>p.pop/p.area>400),'L\'Italia ne ha circa 195.');
-add(3,'c7','confina con almeno 7 paesi',M(p=>p.conf.length>=7),'Contano solo i confini via terra con stati membri dell\'ONU.');
-add(3,'nomaregr','non ha il mare ed è più grande dell\'Italia',M(p=>!p.mare&&p.area>302500),'Il mar Caspio conta come lago.');
-add(3,'nomarepic','non ha il mare ed è più piccolo della Svizzera',M(p=>!p.mare&&p.area<41000),'La Svizzera misura circa 41.300 km².');
-add(3,'afr30','si trova in Africa e ha più di 30 milioni di abitanti',M(p=>p.cont.includes('Africa')&&p.pop>3e7));
-// 4: speciali
-const S=(k,t,n)=>add(4,k,t,LISTE[k],n);
-S('med','si affaccia sul Mediterraneo','Adriatico, Ionio ed Egeo compresi.');S('nero','si affaccia sul Mar Nero');S('baltico','si affaccia sul Mar Baltico');S('danubio','è bagnato dal Danubio','Anche solo per un breve tratto.');
-S('equatore','è attraversato dall\'equatore','Vale anche se l\'equatore passa solo nel suo mare.');S('ue','fa parte dell\'Unione europea');S('euro','usa l\'euro come moneta','Anche fuori dall\'Unione europea.');
-S('re','ha un re, una regina, un principe o un sultano','Valgono anche emiri, il Giappone e i paesi che hanno come re Carlo III.');S('rosso','si affaccia sul Mar Rosso','Golfo di Aqaba compreso.');S('caraibi','è un\'isola o un arcipelago dei Caraibi','Bahamas comprese.');
-S('himalaya','ha un pezzo di Himalaya');S('alpi','ha un pezzo di Alpi');S('ande','è attraversato dalle Ande');S('amazzonia','ha un pezzo di Amazzonia','Contano anche i territori d\'oltremare.');S('nilo','fa parte del bacino del Nilo');
-S('mondiali','ha ospitato i mondiali di calcio maschili','Dal 1930 al 2026. L\'Inghilterra vale come Regno Unito.');
-for(const[k,n]of[['spa','lo spagnolo'],['fra','il francese'],['por','il portoghese'],['ara','l\'arabo'],['eng','l\'inglese'],['deu','il tedesco']])add(4,'lin-'+k,`ha ${n} tra le lingue ufficiali o di lavoro`,v(p=>p.lingue.includes(k)),'Contano solo le lingue valide in tutto lo Stato.');
+add(2,'stessa','ha un nome che inizia e finisce con la stessa lettera',v(p=>{const n=norm(p.nome);return n[0]==n.at(-1)}),nn);add(2,'univoc','ha nel nome una sola vocale, ripetuta almeno due volte',v(p=>{const w=norm(p.nome).replace(/[^AEIOU]/g,'');return w.length>1&&new Set(w).size==1}),nn+' Come Canada.');
+add(2,'doppia','ha una lettera doppia nel nome',v(p=>/([A-Z])\1/.test(norm(p.nome))),nn+' Due lettere uguali attaccate.');add(2,'punti','ha un punto cardinale nel nome',v(p=>/\b(Nord|Sud|Est|Ovest)\b|Sudafrica/.test(p.nome)));
+add(2,'e','ha un nome del tipo "questo e quello"',v(p=>/ (e|ed) /.test(p.nome)),'Due nomi uniti da "e".');add(2,'isole','ha un nome italiano al plurale',v(p=>['i','gli','le'].includes(p.art)&&!['KIR','FJI'].includes(p.id)));
+add(2,'due','ha un nome di due parole',v(p=>p.nome.split(/[ -]/).length==2&&!/'/.test(p.nome)),nn);add(2,'tre','ha un nome di almeno tre parole',v(p=>p.nome.split(/[ -]/).length>=3),nn+' Contano anche le parole piccole.');
+
+// --- 3 capitali ---
+for(const l of'ABCDGHKLMNOPQRSTVWY')add(3,'cap-'+l,`ha la capitale che inizia per ${l}`,v(p=>p.cap.some(c=>capN(c)[0]==l)),nn);
+for(const k of[4,5,6,7,8,9])add(3,'clett-'+k,`ha la capitale con un nome di ${k} lettere`,v(p=>p.cap.some(c=>/^\p{L}+$/u.test(c)&&c.length==k)),'Vale il nome in italiano.');
+add(3,'cugual','ha nome e capitale che iniziano con la stessa lettera',v(p=>p.cap.some(c=>capN(c)[0]==norm(p.nome)[0])),nn);add(3,'cduep','ha la capitale con un nome di più parole',v(p=>p.cap.some(c=>/[ -]/.test(c.replace(/^(La|Il) /,'')))),nn);
+const km=(a,b)=>{const r=Math.PI/180,h=Math.sin((b[0]-a[0])*r/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin((b[1]-a[1])*r/2)**2;return 12742*Math.asin(Math.sqrt(h))};
+const aria='In linea d\'aria, da capitale a capitale.';
+// nei casi al limite (2%) la risposta è accettata
+for(const[i,...d]of[['ITA',800,1200,2000,3000],['FRA',800,1500],['ESP',1500,2500],['GRC',1000,1500],['RUS',1500,2500],['EGY',1000,2000],['JPN',2500,4000],['ARG',2000,3000],['BRA',2500,3500],['KEN',1000,2000],['IND',1500,3000],['CUB',1500,2500],['AUS',4000,5000],['THA',1500,2500],['SWE',800,1200],['TUR',1000,1500],['ZAF',1000,2000],['SEN',1500,2500],['USA',2500,3500],['CHN',2000,3500],['AUT',500,900],['MEX',2000,3000]])for(const k of d)
+ add(3,`vic-${i}-${k}`,`ha la capitale a meno di ${mm(k)} km da ${P[i].cap[0]=='Il Cairo'?'Il Cairo':P[i].cap[0]}`,v(p=>p.id!=i&&km(P[i].xy,p.xy)<k*1.02),aria,60);
+for(const k of[9000,12000,15000])add(3,'lon-'+k,`ha la capitale a più di ${mm(k)} km da Roma`,v(p=>km(P.ITA.xy,p.xy)>k*.98),aria);
+for(const[i,t]of[['ITA','Roma'],['FRA','Parigi'],['DEU','Berlino'],['DNK','Copenaghen'],['GRC','Atene']])add(3,'nord-'+i,`ha la capitale più a nord di ${t}`,v(p=>p.id!=i&&p.xy[0]>P[i].xy[0]-.15));
+for(const[i,t]of[['ARG','Buenos Aires'],['ZAF','Pretoria'],['PER','Lima']])add(3,'sud-'+i,`ha la capitale più a sud di ${t}`,v(p=>p.id!=i&&p.xy[0]<P[i].xy[0]+.15));
+add(3,'eq5','ha la capitale a meno di 600 km dall\'equatore',v(p=>Math.abs(p.xy[0])<5.5));add(3,'lat41','ha la capitale circa alla latitudine di Roma',v(p=>p.id!='ITA'&&Math.abs(p.xy[0]-41.9)<2.55),'Al massimo 280 km più a nord o più a sud.');add(3,'lat40e','ha la capitale tra i due tropici e nelle Americhe',v(p=>p.cont.includes('America')&&Math.abs(p.xy[0])<23.5));
+
+// --- 4 numeri ---
+const M=(k,t,f,n)=>add(4,k,t,v(f),n);
+M('p100','ha più di 100 milioni di abitanti',p=>p.pop>1e8);M('p50100','ha tra 50 e 100 milioni di abitanti',p=>p.pop>5e7&&p.pop<1e8);M('p1','ha meno di un milione di abitanti',p=>p.pop<1e6);M('p02','ha meno di 200.000 abitanti',p=>p.pop<2e5);M('p005','ha meno di 50.000 abitanti',p=>p.pop<5e4,'Meno di una piccola città italiana.');
+M('a1m','è grande più di un milione di km²',p=>p.area>1e6,'Più di tre volte l\'Italia.');M('a2m','è grande più di 2 milioni di km²',p=>p.area>2e6,'Quasi sette volte l\'Italia.');M('a1k','è più piccolo di mille km²',p=>p.area<1000,'Meno del comune di Roma, che ne misura circa 1.285.');
+M('vuoto','ha meno di 10 abitanti per km²',p=>p.pop/p.area<10,'L\'Italia ne ha circa 195.');M('pieno','ha più di 400 abitanti per km²',p=>p.pop/p.area>400,'L\'Italia ne ha circa 195.');
+M('nomaregr','non ha il mare ed è più grande dell\'Italia',p=>!p.mare&&p.area>302000,'Il mar Caspio conta come lago.');M('nomarepic','non ha il mare ed è più piccolo della Svizzera',p=>!p.mare&&p.area<41200,'La Svizzera misura circa 41.300 km².');
+M('grpochi','è più grande dell\'Italia ma ha meno di 10 milioni di abitanti',p=>p.area>302000&&p.pop<1e7);M('pictanti','è più piccolo dell\'Italia ma ha più di 20 milioni di abitanti',p=>p.area<301000&&p.pop>2e7);M('isgr','è fatto di isole e ha più di 10 milioni di abitanti',p=>isole.includes(p.id)&&p.pop>1e7);M('isvuote','è fatto di isole e ha meno di 150.000 abitanti',p=>isole.includes(p.id)&&p.pop<1.5e5);
+for(const i of L('ITA FRA ESP DEU GBR PRT CHE AUT GRC POL NOR JPN CUB EGY AUS ARG IRL BEL HRV ISL TUR UKR SWE HUN KEN MAR PER THA IRN NZL ROU BGR TUN ALB')){const x=P[i];
+ M('come-'+i,`è grande più o meno come ${con(x)}`,p=>p.id!=i&&p.area>x.area*.795&&p.area<x.area*1.255,`Circa ${mm(+x.area.toPrecision(3))} km². Va bene fino a un quarto in più o un quinto in meno.`);
+ M('popo-'+i,`ha più o meno gli abitanti ${di(x)}`,p=>p.id!=i&&p.pop>x.pop*.795&&p.pop<x.pop*1.255,`Circa ${mm(+x.pop.toPrecision(2))}. Va bene fino a un quarto in più o un quinto in meno.`)}
+for(const i of L('ITA DEU ESP GBR JPN POL'))M('piup-'+i,`ha più abitanti ${di(P[i])}`,p=>p.id!=i&&p.pop>P[i].pop*.99,`Più di circa ${mm(+P[i].pop.toPrecision(2))}.`);
+for(const i of L('FRA ESP EGY LBY'))M('piua-'+i,`è più grande ${di(P[i])}`,p=>p.id!=i&&p.area>P[i].area,`Più di circa ${mm(+P[i].area.toPrecision(3))} km².`);
+for(const i of L('BEL SVN CYP LUX'))M('mena-'+i,`è più piccolo ${di(P[i])}`,p=>p.id!=i&&p.area<P[i].area,`Meno di circa ${mm(+P[i].area.toPrecision(2))} km².`);
+
+// --- 5 natura: mari, fiumi, monti, linee del globo ---
+S(5,'med','si affaccia sul Mediterraneo','Adriatico, Ionio ed Egeo compresi.');S(5,'nero','si affaccia sul Mar Nero');S(5,'baltico','si affaccia sul Mar Baltico');S(5,'rosso','si affaccia sul Mar Rosso','Golfo di Aqaba compreso.');S(5,'golfo','si affaccia sul Golfo Persico');S(5,'caspio','si affaccia sul Mar Caspio');S(5,'adriatico','si affaccia sull\'Adriatico');S(5,'nordmare','si affaccia sul Mare del Nord');
+S(5,'guinea','si affaccia sul Golfo di Guinea');S(5,'cinese','si affaccia sul Mar Cinese Meridionale','Golfo di Thailandia compreso.');S(5,'marcaraibi','si affaccia sul Mar dei Caraibi','Contano anche i territori d\'oltremare.');S(5,'pacam','si trova nelle Americhe e si affaccia sul Pacifico');S(5,'atlaf','si trova in Africa e si affaccia sull\'Atlantico');S(5,'indaf','si trova in Africa e si affaccia sull\'Oceano Indiano');
+S(5,'danubio','è bagnato dal Danubio','Anche solo per un breve tratto.');S(5,'reno','è bagnato dal Reno');S(5,'mekong','è attraversato o bagnato dal Mekong');S(5,'niger','è attraversato o bagnato dal fiume Niger');S(5,'zambesi','è attraversato o bagnato dallo Zambesi');S(5,'eufrate','è attraversato dall\'Eufrate');S(5,'indo','è attraversato dal fiume Indo');S(5,'senegal','fa parte del bacino del fiume Senegal');S(5,'parana','è attraversato o bagnato dal Paraná');S(5,'nilo','fa parte del bacino del Nilo');S(5,'amazzonia','ha un pezzo di Amazzonia','Contano anche i territori d\'oltremare.');
+S(5,'vittoria','si affaccia sul lago Vittoria');S(5,'tanganica','si affaccia sul lago Tanganica');S(5,'lagociad','si affaccia sul bacino storico del lago Ciad','Oggi il lago è molto più piccolo.');
+S(5,'sahara','ha un pezzo di Sahara');S(5,'kalahari','ha un pezzo di Kalahari');S(5,'alpi','ha un pezzo di Alpi');S(5,'carpazi','ha un pezzo di Carpazi');S(5,'pirenei','ha un pezzo di Pirenei');S(5,'caucaso','ha un pezzo di Caucaso');S(5,'himalaya','ha un pezzo di Himalaya');S(5,'ande','è attraversato dalle Ande');S(5,'ottomila','ha una montagna di oltre 8.000 metri','Anche sul confine.');S(5,'borneo','ha un pezzo dell\'isola del Borneo');
+S(5,'balcani','si trova nei Balcani, almeno in parte');S(5,'nordici','è un paese nordico');S(5,'centroam','si trova in America centrale','Sulla terraferma: i Caraibi non contano.');S(5,'indocina','si trova in Indocina, almeno in parte');S(5,'corno','si trova nel Corno d\'Africa');S(5,'maghreb','si trova nel Maghreb');S(5,'arabica','si trova nella penisola arabica','Bahrein compreso.');S(5,'caraibi','è un\'isola o un arcipelago dei Caraibi','Bahamas comprese.');
+S(5,'equatore','è attraversato dall\'equatore','Vale anche se l\'equatore passa solo nel suo mare.');
+const G=(k,t,n)=>add(5,'geo-'+k,t,v(p=>p.geo[k]),n);G('cancro','è attraversato dal Tropico del Cancro');G('capri','è attraversato dal Tropico del Capricorno');G('polare','è attraversato dal Circolo polare artico');G('green','è attraversato dal meridiano di Greenwich');
+G('sud','sta tutto nell\'emisfero sud');
+
+// --- 6 bandiere ---
+const nb='Non contano i dettagli minuscoli degli stemmi.',F=(k,t,f,n=nb)=>add(6,'b-'+k,t,v(p=>f(p.col,Object.keys(p.col).filter(x=>p.col[x]>=.8&&x!='grigio').sort().join())),n);
+F('nero','ha il nero nella bandiera',c=>c.nero>=2);F('noro','non ha il rosso nella bandiera',c=>!(c.rosso>=.4));F('nobi','ha una bandiera senza bianco e senza blu',c=>!(c.bianco>=.4)&&!(c.blu>=.4));
+F('rb','ha una bandiera solo rossa e bianca',(c,k)=>k=='bianco,rosso');F('bb','ha una bandiera solo blu e bianca',(c,k)=>k=='bianco,blu','Contano tutte le tonalità di blu e azzurro.');F('rbb','ha una bandiera solo rossa, bianca e blu',(c,k)=>k=='bianco,blu,rosso');F('vgr','ha una bandiera solo verde, gialla e rossa',(c,k)=>k=='giallo,rosso,verde');F('due','ha una bandiera di due soli colori',(c,k)=>k.split(',').length==2);
+F('vb','ha verde e blu nella stessa bandiera',c=>c.verde>=1&&c.blu>=1);F('ng','ha nero e giallo nella stessa bandiera',c=>c.nero>=1&&c.giallo>=1);F('nv','ha nero e verde nella stessa bandiera',c=>c.nero>=1&&c.verde>=1);F('gb','ha giallo e blu nella stessa bandiera',c=>c.giallo>=1&&c.blu>=1);F('vbr','ha una bandiera solo verde, bianca e rossa',(c,k)=>k=='bianco,rosso,verde','Come il tricolore italiano, in qualsiasi forma.');F('cinque','ha almeno cinque colori nella bandiera',(c,k)=>k.split(',').length>=5);
+F('rosso','ha una bandiera quasi tutta rossa',c=>c.rosso>=66,'Almeno due terzi.');F('blu','ha una bandiera quasi tutta blu o azzurra',c=>c.blu>=66,'Almeno due terzi.');F('verde','ha una bandiera a metà o più verde',c=>c.verde>=48);
+S(6,'mezzaluna','ha una luna nella bandiera','Anche piccola, anche dentro uno stemma.');S(6,'croce','ha una grande croce nella bandiera','Valgono anche le croci diagonali.');S(6,'jack','ha la bandiera britannica nella propria');S(6,'sole','ha un sole nella bandiera','Anche dentro uno stemma.');S(6,'animale','ha un animale nella bandiera','Anche nello stemma della versione di Stato. Vale pure il drago.');S(6,'arancio','ha l\'arancione nella bandiera');
+
+// --- 7 mondo: organizzazioni, monete, lingue, sport, storia ---
+S(7,'ue','fa parte dell\'Unione europea');S(7,'euro','usa l\'euro come moneta','Anche fuori dall\'Unione europea.');S(7,'re','ha un re, una regina, un principe o un sultano','Valgono anche emiri, l\'imperatore del Giappone, il papa e i paesi che hanno come re Carlo III.');S(7,'g7','fa parte del G7');S(7,'g20','fa parte del G20','Contano i singoli paesi, non le unioni.');S(7,'nato','fa parte della NATO');S(7,'asean','fa parte dell\'ASEAN','L\'associazione del Sud-est asiatico.');S(7,'commonwealth','fa parte del Commonwealth','L\'associazione nata dall\'ex impero britannico.');
+add(7,'noue','si trova in Europa ma non nell\'Unione europea',v(p=>p.cont.includes('Europa')&&!LISTE.ue.includes(p.id)),cav);add(7,'uenoe','è nell\'Unione europea ma non usa l\'euro',LISTE.ue.filter(i=>!LISTE.euro.includes(i)));add(7,'natonoue','è nella NATO ma non nell\'Unione europea',LISTE.nato.filter(i=>!LISTE.ue.includes(i)));add(7,'uere','è nell\'Unione europea e ha un re o un granduca',LISTE.ue.filter(i=>LISTE.re.includes(i)));
+S(7,'urss','faceva parte dell\'Unione Sovietica');S(7,'jugo','faceva parte della Jugoslavia');S(7,'atomica','ha la bomba atomica','Israele non lo ha mai ammesso, ma vale.');S(7,'exspagna','è stato una colonia spagnola');S(7,'exporto','è stato una colonia portoghese');S(7,'sinistra','guida a sinistra');
+S(7,'mondiali','ha ospitato i mondiali di calcio maschili','Dal 1930 al 2026. L\'Inghilterra vale come Regno Unito.');S(7,'campioni','ha vinto i mondiali di calcio maschili','Dal 1930 al 2026. L\'Inghilterra vale come Regno Unito.');S(7,'estate','ha ospitato le Olimpiadi estive','Fino a Parigi 2024.');S(7,'inverno','ha ospitato le Olimpiadi invernali','Fino al 2026. Vale il paese in cui si trova oggi la città.');
+for(const[k,n,x]of[['peso','il peso',/peso/],['dollar','un dollaro',/dollar/],['franc','un franco',/franc/],['dinar','un dinaro',/dinar/],['rupee','una rupia',/rupee|rupiah|rufiyaa/],['pound','una sterlina o una lira',/pound|lira/],['krone','una corona',/kron|koruna|króna/],['shill','lo scellino',/shilling/],['rial','un rial',/riyal|rial/]])add(7,'val-'+k,`usa come moneta ${n}`,v(p=>x.test(p.val)&&p.id!='ZWE'),k=='dollar'?'Anche se ha un nome proprio, come il dollaro canadese.':'');
+for(const[k,n]of[['spa','lo spagnolo'],['fra','il francese'],['por','il portoghese'],['ara','l\'arabo'],['eng','l\'inglese'],['deu','il tedesco'],['ita','l\'italiano'],['nld','l\'olandese'],['rus','il russo'],['swa','lo swahili']])add(7,'lin-'+k,`ha ${n} tra le lingue ufficiali o di lavoro`,v(p=>p.lingue.includes(k)),'Contano solo le lingue valide in tutto lo Stato.');
 const paesi=ids.map(i=>{const p=P[i];return{id:i,n:p.nome,a:p.art,c:p.cap[0],f:p.iso,k:p.cont[0],p:p.pop,m:p.area,u:p.cur}});
 fs.mkdirSync(path.join(R,'dati'),{recursive:true});
 fs.writeFileSync(path.join(R,'dati','paesi.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const PAESI='+JSON.stringify(paesi)+';\nexport const DOMANDE='+JSON.stringify(Q)+';\n');
-console.log('domande',Q.length,[0,1,2,3,4].map(s=>Q.filter(q=>q.s==s).length));
-if(process.argv[3])for(const q of Q)if(q.s>0)console.log(q.id,q.ok.length,q.ok.map((o,k)=>P[o].nome+q.liv[k]).join(', '));
+console.log('domande',Q.length,CAT.map((c,i)=>c+' '+Q.filter(q=>q.s==i).length).join(', '));
+if(process.argv[3])for(const q of Q)console.log(q.s,q.id,'|',q.t,'|',q.ok.length,q.ok.map((o,k)=>P[o].nome+q.liv[k]).join(', '));

@@ -191,3 +191,6 @@ YEM|lo|Yemen|Sana'a|Mokha|Dal suo porto di Mokha prende il nome la moka del caff
 ZAF|il|Sudafrica|Pretoria/Città del Capo/Bloemfontein|capitali|Ha tre capitali, una per ogni potere dello Stato.
 ZMB|lo|Zambia|Lusaka|Vittoria|Condivide con lo Zimbabwe le cascate Vittoria.
 ZWE|lo|Zimbabwe|Harare|100|Nel 2009 stampò una banconota da 100.000 miliardi di dollari.
+VAT|la|Città del Vaticano|Città del Vaticano|piccolo|È lo Stato più piccolo del mondo: circa mezzo chilometro quadrato.
+KOS|il|Kosovo|Pristina|2008|È uno dei paesi più giovani d'Europa: ha dichiarato l'indipendenza nel 2008.
+TWN||Taiwan|Taipei|Taipei 101|Il suo grattacielo Taipei 101 è stato il più alto del mondo fino al 2010.
