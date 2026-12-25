@@ -55,7 +55,8 @@ h4{font:400 1.15rem/1.2 var(--titolo);margin:1rem 0 .25rem}
 .livelli button[aria-pressed=true] span{color:var(--china)}
 .motto{font-weight:700;font-size:1.12rem;line-height:1.3;margin-bottom:.9rem}
 .tasti{display:flex;flex-wrap:wrap;gap:.7rem}
-#pannello .btn{flex:1 1 auto}
+#pannello .tasti{flex-wrap:nowrap}
+#pannello .btn{flex:1 1 auto;padding-inline:.7rem;white-space:nowrap}
 #pannello .nota{margin-top:.8rem}
 #dritta{display:none;position:absolute;background:var(--sole);border:var(--tratto) solid var(--china);border-radius:1.1rem;padding:.45rem .9rem;font:400 1.08rem/1.2 var(--titolo);pointer-events:none;rotate:2deg;animation:onda2 1.8s ease-in-out infinite}
 @keyframes onda2{50%{transform:translateY(-.35rem)}}
@@ -149,8 +150,10 @@ body[data-vista=gioco] .zoom,body[data-vista=home] .zoom{display:flex}
 .totale small{font-size:1.5rem;color:var(--china);-webkit-text-stroke:0}
 #finale{overflow-y:auto;overscroll-behavior:contain}
 #finale .giudizio{margin:.5rem 0 .9rem;font-weight:700;font-size:1.08rem;line-height:1.3}
-.riepilogo{list-style:none;padding:0;margin:0 0 .6rem;display:grid;gap:.45rem}
-.riepilogo li{display:grid;grid-template-columns:1fr auto;gap:0 .7rem;padding:.5rem .8rem .55rem;border-radius:.9rem;background:linear-gradient(90deg,var(--c) .7rem,var(--carta2) .7rem);padding-left:1.4rem;align-items:center}
+.riepilogo{list-style:none;padding:0;margin:.5rem 0 .6rem;display:grid;gap:.45rem}
+.riepilogo button{width:100%;text-align:left;display:grid;grid-template-columns:1fr auto;gap:0 .7rem;padding:.5rem .8rem .55rem;border-radius:.9rem;background:linear-gradient(90deg,var(--c) .7rem,var(--carta2) .7rem);padding-left:1.4rem;align-items:center}
+.riepilogo button:active{filter:brightness(.95)}
+.riepilogo small{grid-column:1/3;margin-top:.15rem;font-size:.9rem;font-weight:700;line-height:1.25}
 .riepilogo b{font:400 1.12rem/1.2 var(--titolo)}
 .riepilogo span{grid-column:1;color:var(--tenue);font-size:.9rem;line-height:1.25}
 .riepilogo em{grid-area:1/2/3;font:400 1.5rem/1 var(--titolo)}
@@ -202,20 +205,50 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 .imprese span{font-size:.92rem;color:var(--tenue);line-height:1.25}
 .imprese b{display:block;color:var(--china);font:400 1.1rem/1.15 var(--titolo)}
 .mio-viaggio{display:flex;align-items:center;gap:.8rem;width:100%;margin-top:.8rem;padding:.4rem .9rem .5rem;border:var(--tratto) solid var(--china);border-radius:1.1rem;background:#173a66;color:#fff;text-align:left;box-shadow:inset 0 -.3rem 0 #0f2747;transition:transform .08s}
+/* calendario e viaggio affiancati */
+.coppia{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:.8rem}
+.coppia .mio-viaggio{margin:0;gap:.6rem;padding-inline:.7rem .5rem}
+.coppia .mio-viaggio svg{width:2rem}
+.coppia .mio-viaggio svg.dritto{rotate:none}
+.coppia .mio-viaggio b,.coppia .mio-viaggio span{white-space:nowrap}
+.coppia .mio-viaggio span{font-size:.88rem}
+.coppia .mio-viaggio b{font-size:1.12rem}
+#calendario .livelli{margin:.6rem 0 .8rem}
+#calendario .livelli button{padding:.4rem .2rem .45rem}
+.mese{display:flex;align-items:center;justify-content:space-between;margin-bottom:.6rem}
+.mese h3{font:400 1.35rem/1.1 var(--titolo)}
+.tondo:disabled{opacity:.28;cursor:default}
+.griglia{display:grid;grid-template-columns:repeat(7,1fr);gap:.35rem;text-align:center;margin-bottom:.8rem}
+.griglia i{font-style:normal;font-size:.85rem;font-weight:800;color:var(--tenue)}
+.griglia button,.griglia span{min-width:0;height:3.5rem;padding:0;border-radius:.8rem;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
+.griglia .fuori{color:#a8a08c;font-weight:700;background:#efe7d3}
+.griglia button{border:.16rem solid var(--china);background:#fff}
+.griglia button:active{transform:translateY(.12rem)}
+.griglia b{font:400 1.2rem/1.1 var(--titolo)}
+.griglia small{font-size:.76rem;font-weight:800;color:var(--forte2)}
+.griglia .fatta{background:#173a66;color:#fff}
+.griglia .fatta small{color:var(--sole);font-size:.95rem}
+.griglia .aperta{background:var(--sole)}
+.griglia .ora{background:var(--forte);color:#fff}
+.griglia .aperta small{color:var(--china)}
+.griglia .ora small{color:#fff}
+.griglia .oggi{box-shadow:0 0 0 .2rem var(--carta),0 0 0 .38rem var(--forte)}
 .mio-viaggio:active{transform:translateY(.15rem)}
 .mio-viaggio svg{width:2.5rem;flex:none;rotate:38deg}
 .mio-viaggio span{font-size:.95rem;line-height:1.25}
 .mio-viaggio b{display:block;font:400 1.2rem/1.15 var(--titolo);color:var(--sole)}
-#viaggio{position:absolute;inset:0;z-index:4;display:grid;place-items:center;padding:1rem;background:#0c1428a6}
-#viaggio .scheda{width:min(44rem,100%);max-height:100%;overflow-y:auto;overscroll-behavior:contain;animation:entra2 .3s}
-#viaggio h2{margin-bottom:.3rem}
-#viaggio h2{min-height:2.75rem;padding:.35rem 3.6rem 0 0}
+#viaggio,#calendario{position:absolute;inset:0;z-index:4;display:grid;place-items:center;padding:1rem;background:#0c1428a6}
+#calendario .scheda{width:min(33rem,100%)}
+#viaggio .scheda{width:min(44rem,100%)}
+#viaggio .scheda,#calendario .scheda{max-height:100%;overflow-y:auto;overscroll-behavior:contain;animation:entra2 .3s}
+#viaggio h2,#calendario h2{margin-bottom:.3rem}
+#viaggio h2,#calendario h2{min-height:2.75rem;padding:.35rem 3.6rem 0 0}
 #viaggio .nota+.nota{margin-top:.4rem}
 #viaggio ul{list-style:none;padding:0;margin-top:.5rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(7.6rem,1fr));gap:1rem .6rem}
 #viaggio li{text-align:center;display:flex;flex-direction:column;align-items:center}
 #viaggio li svg{width:4.8rem;height:4.8rem;padding:.55rem;border-radius:50%;background:#173a66;box-shadow:0 0 0 .22rem var(--sole),0 0 0 .4rem var(--china);margin:.4rem 0 .7rem}
 #viaggio li.manca svg{filter:grayscale(1) brightness(.75);opacity:.4;box-shadow:0 0 0 .22rem #9fabbb,0 0 0 .4rem var(--china)}
-#viaggio .chiudi{z-index:3}
+#viaggio .chiudi,#calendario .chiudi{z-index:3}
 .tratta{margin:.7rem 0 .7rem;padding:.8rem .8rem .7rem;border-radius:1.2rem;border:var(--tratto) solid var(--china);background:radial-gradient(circle at 12% 30%,#fff 0 .09rem,transparent .11rem),radial-gradient(circle at 46% 18%,#fff 0 .07rem,transparent .09rem),radial-gradient(circle at 71% 74%,#fff 0 .08rem,transparent .1rem),radial-gradient(circle at 90% 22%,var(--sole) 0 .1rem,transparent .12rem),radial-gradient(circle at 33% 84%,#fff 0 .07rem,transparent .09rem),#0b1e3a;color:#fff;text-align:center;clear:both}
 .tratta p{font-weight:700;line-height:1.25}
 .tratta p b{display:block;font:400 1.9rem/1.1 var(--titolo);color:var(--sole)}
@@ -234,7 +267,7 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 .fogli button,.ancora{min-height:2.8rem;padding:.3rem .5rem;border:var(--tratto) solid var(--china);border-radius:1rem;background:#fff;font:400 1.05rem/1.1 var(--titolo)}
 .fogli button[aria-pressed=true]{background:var(--sole)}
 .ancora{width:100%;margin-top:.6rem}
-.giorno{display:grid;grid-template-columns:2.6rem 2.9rem 1fr auto;align-items:center;gap:.7rem;padding:.4rem .9rem .4rem .7rem;margin-top:.4rem;border-radius:1rem;background:var(--carta2)}
+.giorno{width:100%;text-align:left;display:grid;grid-template-columns:2.6rem 2.9rem 1fr auto;align-items:center;gap:.7rem;padding:.4rem .9rem .4rem .7rem;margin-top:.4rem;border-radius:1rem;background:var(--carta2)}
 .giorno time{text-align:center;font-size:.82rem;line-height:1.1;color:var(--tenue)}
 .giorno time b{display:block;font:400 1.35rem/1.05 var(--titolo);color:var(--china)}
 .giorno svg{width:2.9rem;height:2.9rem;padding:.35rem;border-radius:50%;background:#173a66}
@@ -319,6 +352,8 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   #home{left:max(.8rem,env(safe-area-inset-left));top:.6rem;bottom:.6rem;width:21rem}
   body[data-vista=home] #home{gap:.9rem}
   .motto{display:none}
+  .coppia{margin-top:.4rem}
+  .coppia .mio-viaggio svg{display:none}
   .mio-viaggio{margin-top:.4rem;padding:.15rem .7rem .3rem}
   .mio-viaggio svg{width:1.9rem}
   .mio-viaggio b{font-size:1.05rem}
@@ -328,7 +363,7 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   .medaglia{width:4rem;height:4rem;padding:.45rem}
   .traguardo h3{font-size:1.25rem}
   #home-nota{font-size:.85rem}
-  #pannello .btn{padding-inline:.8rem;font-size:1.1rem;min-height:2.9rem}
+  #pannello .btn{padding-inline:.4rem;font-size:1.05rem;min-height:2.9rem}
   #dritta{top:.7rem;right:4.4rem;font-size:.95rem}
   .famiglia{font-size:.9rem;margin-bottom:.3rem}
   #intro{display:none}
@@ -367,7 +402,9 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   h1{font-size:clamp(3.6rem,18.5vw,5rem)}
   .motto{font-size:1rem;margin-bottom:.7rem}
   .livelli{margin-bottom:.7rem;gap:.4rem}
-  #pannello .btn{padding-inline:.7rem;font-size:1.12rem}
+  #pannello .btn{padding-inline:.5rem;font-size:1.08rem}
+  .coppia .mio-viaggio svg{display:none}
+  .coppia .mio-viaggio{padding-inline:.8rem .4rem}
   #pannello .nota{margin-top:.6rem;font-size:.88rem}
   .scheda{padding:.8rem 1rem 1rem}
   h2{font-size:1.4rem}
@@ -395,6 +432,6 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   .bandierine,.forme{gap:.45rem}
   #finale .tasti{flex-wrap:nowrap}
   #finale .tasti .btn{flex:1 1 auto;padding-inline:.8rem}
-  .riepilogo li{padding-block:.35rem .4rem}
+  .riepilogo button{padding-block:.35rem .4rem}
   [data-fase=esito] #famiglia{display:none}
 }

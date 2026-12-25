@@ -1,6 +1,8 @@
 // Genera dati/paesi.js (paesi + domande) partendo da paesi.txt e dalle fonti scaricate.
 // Uso: node strumenti/genera.cjs <cartella con countries.json, pop.json, fama.json>
 const fs=require('fs'),path=require('path');const D=path.resolve(process.argv[2]);const R=path.join(__dirname,'..');
+// prima di cambiare le domande si fissano le spedizioni gia' uscite: il calendario resta uguale per tutti
+if(fs.existsSync(path.join(R,'dati/paesi.js')))require('child_process').execFileSync(process.execPath,[path.join(__dirname,'congela.cjs')],{stdio:'inherit'});
 const J=f=>JSON.parse(fs.readFileSync(path.join(D,f),'utf8'));
 const C=Object.fromEntries(J('countries.json').map(c=>[c.cca3,c])),pop=J('pop.json'),fama=J('fama.json');
 // Kosovo, Taiwan e Vaticano: dati che le fonti non hanno
