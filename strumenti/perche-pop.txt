@@ -1,0 +1,398 @@
+# codice|inizio dell'indizio|voce di Wikipedia in italiano per il controllo|perché è giusto
+ITA|dove è nata la pizza|Pizza|La pizza moderna nasce a Napoli. La Margherita, si racconta, fu dedicata nel 1889 alla regina Margherita di Savoia. Dal 2017 l'arte del pizzaiuolo napoletano è patrimonio UNESCO.
+JPN|del sushi|Sushi|All'inizio il riso serviva solo a conservare il pesce, e si buttava via. Il sushi da mangiare in un boccone si diffuse a Edo, l'antica Tokyo, nell'Ottocento: era cibo di strada.
+MEX|dei tacos|Guacamole|La tortilla di mais si mangiava già molto prima dell'arrivo degli spagnoli. "Guacamole" viene dal nahuatl, la lingua degli Aztechi: significa salsa di avocado.
+ESP|della paella|Paella|La paella nasce nelle campagne attorno a Valencia. Il nome indica la padella larga e bassa in cui si cuoce, e viene dal latino "patella". La ricetta antica ha pollo e coniglio, non pesce.
+FRA|della baguette|Baguette|"Baguette" vuol dire bacchetta. È il pane simbolo di Parigi, e per legge quella "di tradizione" può contenere solo farina, acqua, sale e lievito. Dal 2022 è patrimonio UNESCO.
+GBR|del fish and chips|Fish and chips|Il pesce fritto arrivò in Inghilterra con gli ebrei di Spagna e Portogallo. Insieme alle patatine divenne nell'Ottocento il pasto economico degli operai.
+CAN|dello sciroppo d'acero|Sciroppo d'acero|Il Canada produce gran parte dello sciroppo d'acero del mondo, quasi tutto in Québec. Lo raccoglievano già i popoli indigeni. Per un litro servono circa 40 litri di linfa.
+CHN|degli involtini primavera|Involtini primavera|Si chiamano così perché si preparavano per la Festa di primavera, il Capodanno cinese, con le prime verdure della stagione.
+DEU|dei bretzel|Bretzel|Il bretzel è il pane tipico della Germania del sud. Il nome viene dal latino "bracchium", braccio: la forma ricorda due braccia incrociate. È da secoli l'insegna dei fornai.
+CHE|della fonduta|Fonduta svizzera|È nata tra i pastori delle Alpi, che scioglievano il formaggio per ammorbidire il pane vecchio. Negli anni Trenta i produttori svizzeri la lanciarono come piatto nazionale.
+BEL|che dice di aver inventato|Patatine fritte|Secondo i belgi si friggevano patate lungo la Mosa quando il fiume gelava e non si poteva pescare. I francesi non sono d'accordo, ma in Belgio le friggerie sono quasi un monumento.
+TUR|del döner kebab|Döner kebab|"Döner" significa "che gira", "kebab" carne arrostita. Lo spiedo verticale nacque nell'Impero ottomano nell'Ottocento. Il panino, invece, lo resero famoso gli immigrati turchi a Berlino.
+GRC|della moussaka|Tzatziki|Yogurt, cetriolo e aglio per lo tzatziki; melanzane, carne e besciamella per la moussaka. La besciamella la aggiunse negli anni Venti il cuoco greco Nikolaos Tselementes.
+KOR|del kimchi|Kimchi|Cavolo fermentato con peperoncino e aglio: serviva ad avere verdure anche nel lungo inverno coreano. La preparazione di gruppo, il kimjang, è patrimonio UNESCO.
+VNM|del pho|Phở|Il pho nasce nel nord del Vietnam all'inizio del Novecento. Molti pensano che il brodo di manzo risenta della cucina francese: il paese era allora una colonia.
+THA|del pad thai|Pad thai|È un piatto nazionale "creato dal governo": negli anni Trenta e Quaranta il primo ministro Phibun lo promosse per rafforzare l'identità del paese.
+IND|del pollo tandoori|Pollo tandoori|Prende il nome dal tandoor, il forno d'argilla a forma di cilindro. Il colore rosso arriva dalle spezie e dal peperoncino messi nella marinatura di yogurt.
+PER|del ceviche|Ceviche|Il pesce crudo "cuoce" senza fuoco, grazie all'acido del lime. In Perù è patrimonio nazionale e ha perfino la sua festa, il 28 giugno.
+ARG|dell'asado|Asado|L'asado viene dai gauchos, i mandriani delle pampas, che arrostivano la carne accanto al fuoco. In Argentina è un rito della domenica più che una ricetta.
+HUN|del goulash|Gulasch|"Gulyás" era il mandriano: lo stufato si cuoceva all'aperto nel paiolo. In Ungheria è una zuppa, e la paprica arrivò solo dopo la scoperta dell'America.
+AUT|della Sachertorte|Sachertorte|La creò nel 1832 Franz Sacher, un apprendista di 16 anni, per il principe di Metternich. L'Hotel Sacher e la pasticceria Demel si sono poi fatti causa per anni sull'"originale".
+PRT|dei pastéis de nata|Pastel de nata|Li inventarono i monaci del monastero dei Jerónimos, a Lisbona: gli albumi servivano a inamidare gli abiti, con i tuorli avanzati si facevano dolci.
+NLD|del formaggio Gouda|Gouda (formaggio)|Gouda è una città olandese, ma il formaggio non si faceva lì: ci si vendeva. Il suo mercato aveva dal Medioevo il diritto di commerciarlo.
+BRA|della feijoada|Feijoada|Stufato di fagioli neri e maiale. Si racconta che la inventarono gli schiavi, ma gli storici pensano piuttosto agli stufati portati dai portoghesi. Si mangia di solito mercoledì e sabato.
+IDN|del nasi goreng|Nasi goreng|Significa semplicemente "riso fritto". È il modo indonesiano di non sprecare il riso del giorno prima, con salsa di soia dolce e spesso un uovo sopra.
+TWN|dove è nato il bubble tea|Tè alle perle|È nato a Taiwan negli anni Ottanta, aggiungendo al tè freddo palline di tapioca. Due locali, uno di Taichung e uno di Tainan, si contendono ancora l'invenzione.
+CUB|del mojito|Mojito|Rum, lime, zucchero e menta: tutte cose che a Cuba abbondano. La Bodeguita del Medio, all'Avana, lo ha reso famoso nel mondo.
+MAR|del tajine|Tajine|Tajine è prima di tutto la pentola di terracotta. Il coperchio a cono fa ricadere il vapore sul cibo, così si cuoce con pochissima acqua: utile in un paese arido.
+IRL|della birra Guinness|Guinness|Nel 1759 Arthur Guinness affittò la sua fabbrica di Dublino per 9.000 anni, a 45 sterline l'anno. L'arpa del marchio è anche il simbolo dell'Irlanda, ma girata dall'altra parte.
+CZE|dove è nata la birra Pilsner|Pilsner|Prende il nome dalla città di Plzeň. Nel 1842 il birraio bavarese Josef Groll vi produsse la prima birra chiara e dorata: oggi quasi tutte le bionde del mondo le somigliano.
+MDG|che coltiva la maggior parte|Vaniglia|La vaniglia viene dal Messico, dove la impollinano insetti locali. Fuori da lì si fa fiore per fiore, a mano, con il metodo trovato nel 1841 da Edmond Albius, uno schiavo di 12 anni.
+SWE|delle polpettine|Köttbullar|In Svezia si chiamano köttbullar e si servono con marmellata di mirtilli rossi. Si racconta che re Carlo XII ne portò la ricetta dall'Impero ottomano, nel Settecento.
+POL|dei pierogi|Pierogi|Ravioli ripieni di patate, formaggio o carne. In Polonia sono legati a san Giacinto, che secondo la leggenda ne sfamò la gente durante una carestia.
+UKR|del borsch|Boršč|È la zuppa di barbabietola. Nel 2022, con la guerra in corso, l'UNESCO ha iscritto la tradizione ucraina del borsch tra i patrimoni da salvaguardare con urgenza.
+GEO|del khachapuri|Khachapuri|Ogni regione ha il suo. Quello a forma di barca, con l'uovo al centro, viene dall'Agiaria, sul Mar Nero. In Georgia il suo prezzo è usato perfino per misurare l'inflazione.
+ETH|dell'injera|Injera|Si fa con il teff, un cereale dai semi minuscoli coltivato sull'altopiano etiope da migliaia di anni. Si mangia con le mani: un pezzo di injera fa da posata.
+TUN|dell'harissa|Harissa|Peperoncini essiccati, aglio e spezie pestati insieme. Il peperoncino arrivò dalle Americhe nel Cinquecento, con gli spagnoli. Dal 2022 l'harissa tunisina è patrimonio UNESCO.
+LBN|del tabbouleh|Tabbouleh|In Libano è soprattutto un'insalata di prezzemolo, con poco grano spezzato: il contrario di come si fa spesso da noi. È parte dei mezze, gli antipasti da dividere.
+CAN|della poutine|Poutine|È nata nelle campagne del Québec negli anni Cinquanta. Dentro ci va il formaggio in grani freschissimo, che sotto i denti fa rumore.
+AUS|della Vegemite|Vegemite|È una crema salata di lievito di birra, inventata a Melbourne negli anni Venti riutilizzando gli scarti dei birrifici. Quasi solo gli australiani la amano.
+JAM|del jerk chicken|Jerk|Carne marinata con pepe della Giamaica e peperoncino, poi affumicata. È una tradizione dei maroons, gli schiavi fuggiti sulle montagne, che dovevano cucinare senza farsi vedere.
+DNK|dello smørrebrød|Smørrebrød|Vuol dire "pane e burro". È una fetta di pane nero carica di pesce, carne o uova: era il pranzo dei contadini e degli operai.
+NOR|del brunost|Brunost|Si fa bollendo a lungo il siero del latte, finché gli zuccheri diventano caramello: da lì il colore marrone e il gusto dolce. Tecnicamente non è nemmeno un formaggio.
+ISL|dello squalo fermentato|Hákarl|La carne fresca dello squalo della Groenlandia è tossica. Per renderla commestibile la si lascia fermentare e poi appesa ad asciugare per mesi. L'odore ricorda l'ammoniaca.
+SGP|del chili crab|Chilli crab|Lo creò negli anni Cinquanta Cher Yam Tian, che lo vendeva da un carretto insieme al marito. Granchio in salsa di pomodoro e peperoncino, da mangiare con le mani.
+MYS|del nasi lemak|Nasi lemak|È riso cotto nel latte di cocco, servito con acciughe, arachidi, uovo e salsa piccante. Avvolto in una foglia di banano, è la colazione dei malesi.
+PHL|dell'adobo|Adobo filippino|Il nome è spagnolo, il piatto no: i filippini cuocevano già la carne nell'aceto per conservarla al caldo. Il lechon è il maialino intero allo spiedo delle grandi feste.
+SLV|delle pupusas|Pupusa|Sono focaccine di mais ripiene di formaggio, fagioli o carne. Le mangiavano già i popoli indigeni. A novembre El Salvador festeggia la giornata nazionale della pupusa.
+EGY|del koshari|Koshari|È un incrocio di culture: riso e lenticchie dall'India, pasta dall'Italia, tutto condito con pomodoro e aceto. Nato nell'Ottocento, oggi è il piatto di strada del Cairo.
+KOR|del bibimbap|Bibimbap|Significa "riso mescolato": verdure, uovo e carne sono disposti per colori e si girano solo all'ultimo. La versione più celebre viene dalla città di Jeonju.
+BGR|che dà il nome al batterio|Lactobacillus delbrueckii subsp. bulgaricus|Nel 1905 il medico bulgaro Stamen Grigorov scoprì il batterio che trasforma il latte in yogurt. In suo onore si chiama Lactobacillus bulgaricus.
+SYR|del sapone di Aleppo|Sapone di Aleppo|Si fa con olio d'oliva e olio di alloro, e si lascia stagionare per mesi. È tra i saponi più antichi del mondo: si pensa abbia ispirato quello di Marsiglia.
+ECU|da cui viene davvero|Panama (cappello)|È intrecciato a mano in Ecuador, con le foglie di una palma. Si chiama Panama perché passava di lì per essere venduto, e lo portavano gli operai del canale.
+ETH|dove, secondo la leggenda|Caffè|Il pastore Kaldi vide le sue capre saltare dopo aver mangiato certe bacche rosse. È una leggenda, ma la pianta dell'arabica cresce davvero spontanea sugli altopiani dell'Etiopia.
+KOR|del K-pop|BTS|I BTS hanno debuttato nel 2013 e nel 2020 sono stati il primo gruppo sudcoreano al primo posto della classifica americana, con "Dynamite". Lo Stato sostiene il K-pop come un'industria.
+ITA|dei Måneskin|Måneskin|Quattro ragazzi di Roma che suonavano per strada in via del Corso. "Måneskin" è danese, la lingua della bassista: significa chiaro di luna. Nel 2021 hanno vinto l'Eurovision.
+BRA|del samba|Samba|Nasce tra gli afrobrasiliani di Bahia e cresce nei quartieri poveri di Rio de Janeiro. "Pelo telefone", del 1916, è considerato il primo samba registrato.
+ARG|del tango|Tango|Nacque alla fine dell'Ottocento nei quartieri del porto di Buenos Aires, tra immigrati italiani, spagnoli e discendenti di schiavi. All'inizio era ritenuto un ballo scandaloso.
+ESP|del flamenco|Flamenco|Viene dall'Andalusia, dove si sono mescolati gitani, arabi, ebrei e contadini spagnoli. Voce, chitarra, battito di mani e ballo: dal 2010 è patrimonio UNESCO.
+COL|di Shakira|Shakira|È nata nel 1977 a Barranquilla, sulla costa caraibica. Il padre è di origine libanese: da lì il nome arabo, che significa "riconoscente", e la danza del ventre.
+USA|di Taylor Swift|Taylor Swift|È nata in Pennsylvania nel 1989 e ha cominciato con la musica country a Nashville. Il suo Eras Tour è stato il primo della storia a superare il miliardo di dollari d'incassi.
+CAN|di Justin Bieber|Justin Bieber|È nato in Ontario nel 1994. Lo scoprirono a 13 anni per caso, grazie ai video che la madre metteva su YouTube per i parenti.
+JAM|di Bob Marley|Bob Marley|Nato nel 1945 nel villaggio di Nine Mile, ha portato il reggae e la fede rastafariana in tutto il mondo. È morto a 36 anni.
+GBR|dei Beatles|The Beatles|Quattro ragazzi di Liverpool che si fecero le ossa nei locali di Amburgo e al Cavern Club. In meno di dieci anni di dischi hanno cambiato la musica pop.
+SWE|degli ABBA|ABBA|Il nome è fatto con le iniziali dei quattro: Agnetha, Björn, Benny e Anni-Frid. Diventarono famosi vincendo l'Eurovision del 1974 con "Waterloo".
+AUT|di Mozart|Wolfgang Amadeus Mozart|Nacque a Salisburgo nel 1756, componeva a 5 anni e girò l'Europa come bambino prodigio. Morì a Vienna a soli 35 anni, dopo aver scritto oltre 600 opere.
+DEU|di Beethoven|Ludwig van Beethoven|Nacque a Bonn nel 1770. Quando fu eseguita la Nona sinfonia, nel 1824, era ormai sordo: dovettero girarlo verso il pubblico perché vedesse gli applausi.
+BRB|di Rihanna|Rihanna|È nata a Barbados nel 1988 e fu notata a 15 anni da un produttore in vacanza. Quando l'isola è diventata repubblica, nel 2021, l'ha nominata eroina nazionale.
+AUS|degli AC/DC|AC/DC|Li fondarono a Sydney nel 1973 i fratelli Malcolm e Angus Young, nati in Scozia. Il nome lo videro su un elettrodomestico: è la sigla di corrente alternata e continua.
+IRL|degli U2|U2|Si sono formati a Dublino nel 1976, quando il batterista Larry Mullen mise un annuncio nella bacheca della scuola. Sono ancora gli stessi quattro.
+FRA|dei Daft Punk|Daft Punk|Thomas Bangalter e Guy-Manuel de Homem-Christo, parigini. Il nome viene da una recensione che definiva la loro musica "daft punky thrash", robaccia sciocca. Si sono sciolti nel 2021.
+POL|di Chopin|Fryderyk Chopin|Nacque nel 1810 vicino a Varsavia e lasciò la Polonia a 20 anni, senza più tornare. È sepolto a Parigi, ma il suo cuore è in una chiesa di Varsavia.
+DOM|della bachata|Bachata|Nata nelle campagne e nei quartieri poveri dominicani negli anni Sessanta, era chiamata "musica dell'amarezza". Per anni le radio la snobbarono; dal 2019 è patrimonio UNESCO.
+CUB|del Buena Vista Social Club|Buena Vista Social Club|Era un locale dell'Avana degli anni Quaranta. Nel 1996 Ry Cooder riunì vecchi musicisti cubani quasi dimenticati: il disco divenne un successo mondiale.
+ZAF|dove Shakira cantò|Waka Waka (This Time for Africa)|Il Sudafrica ospitò nel 2010 i primi mondiali di calcio in terra africana. "Waka Waka" riprende "Zangalewa", una canzone del Camerun.
+ESP|di Rosalía|Rosalía (cantante)|È catalana, nata nel 1992, e ha studiato per anni canto flamenco. Con "El mal querer" lo ha mescolato al pop e all'elettronica.
+TTO|dove i tamburi|Steelpan|I colonizzatori avevano vietato i tamburi. Negli anni Trenta e Quaranta la gente si arrangiò con i bidoni, martellati fino a farne uscire le note. È lo strumento nazionale.
+ISL|di Björk|Björk|È nata a Reykjavík nel 1965 e incise il primo disco a 11 anni. In Islanda si usa il nome proprio: Guðmundsdóttir significa solo "figlia di Guðmundur".
+NOR|degli a-ha|Take On Me|Il gruppo si formò a Oslo. "Take On Me" ebbe successo solo al secondo tentativo, nel 1985, grazie al video in cui i disegni a matita prendono vita.
+PRT|del fado|Fado|Nasce a Lisbona nell'Ottocento, nei quartieri popolari vicino al porto. Canta la "saudade", la nostalgia. La sua regina è stata Amália Rodrigues.
+DNK|degli Aqua|Barbie Girl|"Barbie Girl" uscì nel 1997. La Mattel, che produce la bambola, fece causa al gruppo danese e perse: il giudice consigliò alle parti di calmarsi.
+NZL|di Lorde|Lorde (cantante)|Ella Yelich-O'Connor, cresciuta ad Auckland, arrivò prima negli Stati Uniti a 16 anni con "Royals", nel 2013. Il nome d'arte viene dalla sua passione per i nobili.
+KOS|da cui viene la famiglia|Dua Lipa|È nata a Londra nel 1995 da genitori di Pristina. "Dua" in albanese significa "amo". Da ragazza ha vissuto per qualche anno in Kosovo.
+MDA|degli O-Zone|O-Zone|Erano un trio moldavo che cantava in rumeno, la lingua del paese. "Dragostea din tei", del 2003, vuol dire più o meno "l'amore sotto i tigli".
+NGA|di Burna Boy|Burna Boy|È nato a Port Harcourt nel 1991. Il nonno era il manager di Fela Kuti, l'inventore dell'afrobeat, da cui discende l'afrobeats di oggi. Nel 2021 ha vinto un Grammy.
+CPV|di Cesária Évora|Cesária Évora|La "diva a piedi nudi" cantava scalza. Ha fatto conoscere la morna, la musica malinconica di un arcipelago da cui sono partiti moltissimi emigranti.
+MLI|di Ali Farka Touré|Ali Farka Touré|Veniva dalle rive del Niger, vicino a Timbuctù. Chi lo ascolta pensa al blues americano: molti ritengono che le sue radici siano proprio qui.
+SEN|di Youssou N'Dour|Youssou N'Dour|È nato a Dakar nel 1959 in una famiglia di griot, i cantastorie dell'Africa occidentale. "7 Seconds", con Neneh Cherry, uscì nel 1994. È stato anche ministro.
+BEL|di Stromae|Stromae|È nato a Bruxelles nel 1985, da madre belga e padre ruandese. "Stromae" è "maestro" con le sillabe invertite, come usa il gergo giovanile francese.
+GRC|di Vangelis|Vangelis|Evángelos Papathanassíou nacque in Grecia nel 1943. Per "Momenti di gloria" vinse l'Oscar nel 1982; sue sono anche le musiche di "Blade Runner".
+JPN|di Totoro|Il mio vicino Totoro|Lo disegnò Hayao Miyazaki per il film del 1988. È uno spirito della foresta, come i kami della religione giapponese, che abitano alberi, fiumi e montagne.
+USA|di Hollywood|Hollywood|I produttori arrivarono a Los Angeles attorno al 1910, per il sole tutto l'anno e per stare lontani dai brevetti di Edison. La scritta nacque nel 1923 come pubblicità di case: "Hollywoodland".
+GBR|di Harry Potter|Harry Potter|J.K. Rowling ebbe l'idea nel 1990 su un treno in ritardo tra Manchester e Londra. Scrisse gran parte del primo libro nei caffè di Edimburgo.
+GBR|di Peppa Pig|Peppa Pig|È nata nel 2004 dalle matite degli inglesi Neville Astley e Mark Baker, ed è trasmessa in quasi tutto il mondo. Per questo saltare nelle pozzanghere di fango, qui, è una cosa seria.
+ITA|di Pinocchio|Le avventure di Pinocchio|Lo scrisse Carlo Collodi, fiorentino, a puntate su un giornale per bambini dal 1881. All'inizio la storia finiva male, con il burattino impiccato: i lettori chiesero di continuarla.
+FRA|di Ratatouille|Ratatouille (film)|Il film del 2007 è ambientato in un ristorante di Parigi. La ratatouille è un vero piatto di verdure di Nizza, umile come il topo Rémy.
+MEX|del cartone "Coco"|Coco (film 2017)|Racconta il Día de Muertos, quando le famiglie preparano altari con foto e fiori arancioni per far tornare i defunti. Quando uscì, in Messico diventò il film con più incassi di sempre.
+COL|del cartone "Encanto"|Encanto (film)|La casa della famiglia Madrigal si trova tra le montagne della Valle de Cocora. Le farfalle gialle sono un omaggio a Gabriel García Márquez.
+BRA|del cartone "Rio"|Rio (film 2011)|Il protagonista Blu è un'ara di Spix, un pappagallo che viveva solo in Brasile ed era sparito in natura. Il regista, Carlos Saldanha, è nato a Rio de Janeiro.
+AUS|dove nuota Nemo|Alla ricerca di Nemo|Nemo vive nella Grande barriera corallina e finisce in un acquario di Sydney. La barriera è lunga oltre 2.000 km: è la più grande struttura costruita da esseri viventi.
+MDG|dove naufragano|Madagascar (film 2005)|Sull'isola incontrano i lemuri guidati da Re Julien. Nella realtà leoni e giraffe in Madagascar non ci sono: si è separata dall'Africa oltre 150 milioni di anni fa.
+CHN|di Mulan|Hua Mulan|È l'eroina di una ballata di circa 1.500 anni fa: si veste da uomo e va in guerra al posto del padre. Non si sa se sia esistita davvero.
+CHN|di Kung Fu Panda|Kung Fu Panda|Panda, kung fu e spaghetti in brodo: il film americano è un omaggio alla Cina. Gli stili dei Cinque Cicloni (tigre, gru, mantide, serpente, scimmia) esistono davvero.
+GRC|di Hercules|Eracle|Hercules è il nome romano: in Grecia si chiamava Eracle, figlio di Zeus. Dovette superare dodici fatiche, dal leone di Nemea al cane Cerbero.
+CHE|di Heidi|Heidi (romanzo)|Il libro lo scrisse la svizzera Johanna Spyri nel 1880. È ambientato sopra Maienfeld, nei Grigioni. Il cartone animato, invece, è giapponese, del 1974.
+SWE|di Pippi|Pippi Calzelunghe|Astrid Lindgren la inventò per la figlia malata: fu lei a sceglierne il nome. Il libro uscì nel 1945, dopo che un primo editore lo aveva rifiutato.
+NOR|che ha ispirato|Frozen - Il regno di ghiaccio|Per il regno di Arendelle i disegnatori studiarono i fiordi, le chiese di legno e la fortezza di Akershus, a Oslo. Kristoff ha tratti dei Sami, i pastori di renne del nord.
+DNK|della favola della Sirenetta|La sirenetta|La scrisse Hans Christian Andersen nel 1837. Nella fiaba originale non c'è il lieto fine: il principe sposa un'altra e lei diventa schiuma del mare.
+PER|da cui arriva l'orso|Orso Paddington|Michael Bond voleva farlo arrivare dall'Africa, ma lì non ci sono orsi. Scelse il Perù, dove vive l'orso dagli occhiali, l'unico del Sud America.
+BEL|dei Puffi|I Puffi|Li creò nel 1958 il belga Peyo. La parola nacque a tavola: non gli veniva in mente "saliera" e chiese a un amico di passargli lo "schtroumpf".
+FRA|di Asterix|Asterix|Goscinny e Uderzo lo crearono nel 1959. Il villaggio che resiste ai Romani è in Bretagna, la terra dei menhir. Il primo satellite francese, del 1965, si chiamava Asterix.
+ROU|del conte Dracula|Dracula|Bram Stoker prese il nome da Vlad III di Valacchia, detto Dracul-a, "figlio del Drago", che impalava i nemici. In Transilvania, però, lo scrittore irlandese non andò mai.
+EGY|del faraone|Il principe d'Egitto|Il film del 1998 racconta l'Esodo: Mosè che libera gli ebrei dalla schiavitù in Egitto. Il faraone qui è Ramses II, ma la Bibbia non ne dice il nome.
+JPN|di Dragon Ball|Dragon Ball|Akira Toriyama lo iniziò nel 1984, ispirandosi a un romanzo cinese, "Il viaggio in Occidente". "One Piece" di Eiichirō Oda è il manga più venduto della storia.
+NZL|dove è stato girato|Il Signore degli Anelli (trilogia)|Il regista Peter Jackson è neozelandese e usò montagne, vulcani e prati del suo paese per la Terra di Mezzo. Il villaggio degli Hobbit, a Matamata, si visita ancora.
+IND|di Bollywood|Bollywood|Il nome unisce Bombay e Hollywood. L'India produce più film di ogni altro paese, ma Bollywood è solo il cinema in lingua hindi: ce ne sono molti altri.
+KOR|di Squid Game|Squid Game|"Il gioco del calamaro" si faceva davvero nei cortili coreani, su un disegno tracciato per terra. Il regista Hwang Dong-hyuk aspettò più di dieci anni prima di poterla girare.
+ESP|della Casa di carta|La casa di carta|I rapinatori assaltano la Fábrica Nacional de Moneda y Timbre, la zecca spagnola. I nomi sono città, e la maschera è quella del pittore catalano Salvador Dalí.
+BEL|di Tintin|Le avventure di Tintin|Il giornalista dal ciuffo nacque nel 1929 a Bruxelles, dalla penna di Hergé: è la pronuncia francese delle iniziali rovesciate di Georges Remi.
+ARG|di Mafalda|Mafalda|La disegnò Quino dal 1964 al 1973. Era nata per la pubblicità di elettrodomestici mai uscita. Odia la minestra e fa domande sul mondo: una sua statua è a Buenos Aires.
+TUN|dove si gira il pianeta|Tatooine|Il pianeta Tatooine prende il nome da Tataouine, città del sud tunisino. La casa di Luke è un vero hotel sotterraneo berbero, a Matmata.
+HRV|della vera Approdo|Ragusa (Croazia)|È Dubrovnik, l'antica Ragusa, repubblica marinara rivale di Venezia. Le mura sono lunghe quasi 2 km. Fu tra i primi Stati ad abolire la tratta degli schiavi, nel 1416.
+JOR ARE|del deserto|Dune (film 2021)|Il pianeta Arrakis è fatto con due deserti veri: le rocce del Wadi Rum, in Giordania, e le dune vicino ad Abu Dhabi, negli Emirati.
+GRC|dell'isola di "Mamma Mia!"|Mamma Mia! (film)|L'isola di Kalokairi non esiste: il nome vuol dire "estate" in greco. Il film del 2008 è girato soprattutto a Skopelos, dove la chiesetta sulla roccia è diventata una meta.
+JAM|della squadra di bob|Cool Runnings - Quattro sottozero|È una storia vera: alle Olimpiadi di Calgary del 1988 la Giamaica, dove non nevica mai, partecipò al bob. La squadra si ribaltò, ma divenne la più amata dei Giochi.
+POL|dello scrittore|Andrzej Sapkowski|È Andrzej Sapkowski, nato a Łódź nel 1948. Nei suoi racconti di Geralt di Rivia ci sono i mostri del folclore slavo, come la strige e il leshy.
+KAZ|da cui dice di venire|Borat - Studio culturale sull'America a beneficio della gloriosa nazione del Kazakistan|Il personaggio è inventato dal comico inglese Sacha Baron Cohen. Il villaggio del film è in Romania. All'inizio il governo kazako protestò, poi usò lo slogan "Very nice!" per i turisti.
+DEU|dei fratelli Grimm|Fratelli Grimm|Jacob e Wilhelm Grimm raccolsero fiabe popolari tedesche e le pubblicarono dal 1812: Biancaneve, Cenerentola, Hänsel e Gretel. Erano studiosi della lingua e iniziarono un enorme dizionario.
+KOR|di "Parasite"|Parasite (film 2019)|Il film di Bong Joon-ho, ambientato a Seul, è stato il primo in una lingua diversa dall'inglese a vincere l'Oscar come miglior film, nel 2020.
+MLT|del villaggio di Popeye|Popeye Village|Lo costruirono per il film del 1980 con Robin Williams. A Malta il legno scarseggia: i tronchi arrivarono dai Paesi Bassi e le assi dal Canada.
+THA|della spiaggia|The Beach (film)|È Maya Bay, sull'isola di Ko Phi Phi Leh. Dopo il film del 2000 con Leonardo DiCaprio arrivarono così tanti turisti che dal 2018 fu chiusa per anni, per far rinascere i coralli.
+AUT|di "Tutti insieme|Tutti insieme appassionatamente|La famiglia von Trapp è esistita davvero e viveva a Salisburgo. Lasciò l'Austria nel 1938, dopo l'annessione alla Germania nazista. Il film è del 1965.
+RWA|di "Hotel Rwanda"|Hotel Rwanda|Racconta il genocidio del 1994, quando in circa cento giorni furono uccise centinaia di migliaia di persone, soprattutto tutsi. L'albergo è l'Hôtel des Mille Collines di Kigali.
+DZA|della battaglia|La battaglia di Algeri|Il film del 1966, Leone d'oro a Venezia, racconta la lotta contro i francesi nella Casbah. Fu girato nei luoghi veri, con quasi tutti attori presi dalla strada.
+IRL|dell'isola|Skellig Michael|È Skellig Michael, uno scoglio dell'Atlantico dove dal Medioevo vissero dei monaci, in celle di pietra a forma di alveare. È patrimonio UNESCO.
+ISL|del pianeta ghiacciato|Interstellar|Le scene sono girate sullo Svínafellsjökull, una lingua del Vatnajökull, il ghiacciaio più grande d'Islanda. Christopher Nolan ci era già stato per "Batman Begins".
+ARG|di Evita|Evita Perón|Eva Duarte, attrice di origini povere, sposò il presidente Juan Perón e si batté per il voto alle donne, arrivato nel 1947. Morì nel 1952, a 33 anni.
+SWE|del regista Ingmar|Ingmar Bergman|Nacque a Uppsala nel 1918, figlio di un pastore luterano. Nel "Settimo sigillo" un cavaliere gioca a scacchi con la Morte. Vinse tre volte l'Oscar per il film straniero.
+DNK|di Lars von Trier|Lars von Trier|È nato a Copenaghen nel 1956. Nel 1995 fondò con altri registi il Dogma 95: niente luci finte, niente musica aggiunta, macchina da presa a mano. Il "von" se lo è dato da solo.
+IRN|del film "Persepolis"|Persepolis (film)|È la storia vera di Marjane Satrapi, bambina a Teheran durante la rivoluzione del 1979. Nacque come fumetto; il titolo è il nome dell'antica capitale persiana.
+KHM|del tempio|Ta Prohm|È Ta Prohm, vicino ad Angkor, costruito alla fine del XII secolo. Le radici degli alberi avvolgono le pietre: gli archeologi scelsero di lasciarlo quasi come lo trovarono.
+JPN|di Super Mario|Super Mario|Lo disegnò Shigeru Miyamoto per Nintendo, a Kyoto: nel 1981 era ancora "Jumpman". Baffi, cappello e salopette servivano a renderlo riconoscibile con pochissimi pixel.
+JPN|dei Pokémon|Pokémon|Il nome accorcia "Pocket Monsters". Satoshi Tajiri li immaginò ripensando a quando, da bambino, collezionava insetti nei prati vicino a Tokyo. I primi giochi uscirono nel 1996.
+SWE|dove è nato Minecraft|Minecraft|Lo creò nel 2009 il programmatore svedese Markus Persson, "Notch". È il videogioco più venduto della storia. Nel 2014 Microsoft comprò la sua società, la Mojang di Stoccolma.
+DNK|dei LEGO|LEGO|Il falegname Ole Kirk Christiansen fondò l'azienda a Billund nel 1932. Il nome viene dal danese "leg godt", gioca bene. Un mattoncino del 1958 si incastra ancora con quelli di oggi.
+FIN|degli Angry Birds|Angry Birds|Lo pubblicò nel 2009 la Rovio di Espoo, che era vicina al fallimento dopo decine di giochi senza successo. I maiali sono verdi perché in quei mesi si parlava di influenza suina.
+FIN|dove hanno creato Brawl Stars|Supercell|È della Supercell di Helsinki, la stessa di Clash of Clans e Clash Royale. La Finlandia ha una grande scuola di giochi per telefono, cresciuta negli anni di Nokia.
+USA|di Fortnite e Roblox|Fortnite|Fortnite è della Epic Games, in Carolina del Nord; Roblox di una società californiana. La battaglia da 100 giocatori, uscita nel 2017, era nata come aggiunta al gioco principale.
+JPN|della PlayStation|PlayStation|Doveva essere un lettore CD per la console Nintendo. L'accordo saltò, e l'ingegnere Ken Kutaragi convinse Sony a farla da sola: uscì in Giappone nel dicembre 1994.
+RUS|dove è nato Tetris|Tetris|Lo scrisse Aleksej Pažitnov a Mosca nel 1984, in un istituto di ricerca sovietico. Il nome unisce "tetra", quattro in greco, e "tennis". Per anni i guadagni andarono allo Stato.
+HUN|del cubo di Rubik|Cubo di Rubik|Ernő Rubik, professore di architettura a Budapest, lo costruì nel 1974 per spiegare lo spazio agli studenti. Lui stesso impiegò circa un mese a risolverlo.
+CHN|dove è nato TikTok|TikTok|È della ByteDance di Pechino. In Cina uscì nel 2016 con il nome Douyin, e lì è ancora un'app separata. TikTok è la versione per il resto del mondo.
+SWE|dove è nato Spotify|Spotify|Lo fondarono a Stoccolma nel 2006 Daniel Ek e Martin Lorentzon. L'idea era offrire una scelta legale più comoda della pirateria, che in Svezia era diffusissima.
+FRA|di Assassin's Creed|Ubisoft|È della Ubisoft, fondata nel 1986 in Bretagna da cinque fratelli, i Guillemot. Il primo Assassin's Creed, del 2007, fu realizzato dal loro studio di Montréal.
+GBR|di Lara Croft|Tomb Raider|L'archeologa nacque nel 1996 in uno studio di Derby, in Inghilterra. In città una strada porta il suo nome: Lara Croft Way.
+VNM|dell'inventore di Flappy Bird|Flappy Bird|Nguyễn Hà Đông lo scrisse in pochi giorni ad Hanoi. Nel 2014, al massimo del successo, lo tolse dai negozi: era preoccupato che creasse dipendenza.
+POL|di "Cyberpunk 2077"|CD Projekt|È della CD Projekt di Varsavia, che ha cominciato vendendo giochi tradotti in polacco. È diventata famosa con la saga di The Witcher, tratta dai libri di uno scrittore polacco.
+KOR|di Samsung|Samsung|Nacque nel 1938 come commercio di pesce secco e tagliatelle. Il nome significa "tre stelle". Oggi è il gruppo più grande della Corea del Sud.
+SWE|di Candy Crush|King (azienda)|Lo pubblicò nel 2012 la King, fondata a Stoccolma nel 2003. È partito come gioco per Facebook ed è diventato uno dei più scaricati sui telefoni.
+CHN|di Genshin Impact|Genshin Impact|È della miHoYo di Shanghai, fondata da tre studenti appassionati di cartoni giapponesi. Uscì nel 2020. Una delle sue regioni, Liyue, si ispira ai paesaggi cinesi.
+EST|dove hanno sviluppato Skype|Skype|L'idea fu di uno svedese e un danese, ma il programma lo scrissero nel 2003 degli sviluppatori di Tallinn. Oggi l'Estonia è uno dei paesi più digitali: si vota anche online.
+BLR|dove è nato "World of Tanks"|World of Tanks|Lo sviluppò a Minsk la Wargaming, fondata nel 1998. In Bielorussia la guerra dei carri armati è un ricordo forte: il paese perse circa un quarto degli abitanti nella Seconda guerra mondiale.
+CZE|di "Kingdom Come: Deliverance"|Kingdom Come: Deliverance|È della Warhorse di Praga. Si svolge nella Boemia del 1403, con castelli e villaggi veri ricostruiti insieme agli storici. Non ci sono draghi né magie.
+UKR|di "S.T.A.L.K.E.R."|S.T.A.L.K.E.R.: Shadow of Chernobyl|Lo studio GSC di Kiev lo ambientò nella zona di Černobyl', dove nel 1986 esplose il reattore. Il titolo viene da un film di Tarkovskij.
+TWN|di ASUS e Acer|ASUS|Il nome viene da Pegasus, il cavallo alato: tolsero le prime tre lettere per comparire più in alto negli elenchi. A Taiwan si fanno anche i chip più avanzati del mondo.
+GBR|dove hanno creato "Grand Theft Auto"|Rockstar North|Nacque nel 1997 a Dundee, in Scozia, dalla DMA Design, la stessa di Lemmings. Lo studio oggi si chiama Rockstar North e sta a Edimburgo.
+FIN|dei telefoni Nokia|Nokia|Prende il nome dalla cittadina di Nokia. Cominciò nel 1865 come cartiera, poi fece stivali di gomma e cavi. Il 3310, del 2000, era famoso perché non si rompeva mai.
+IND|dove sono nati gli scacchi|Chaturanga|Il gioco si chiamava chaturanga, "quattro parti" dell'esercito: fanti, cavalli, elefanti e carri. Dall'India passò in Persia: "scacco matto" viene dal persiano, "il re è morto" o "sconfitto".
+ARG|di Messi e Maradona|Lionel Messi|Messi è di Rosario, Maradona crebbe a Villa Fiorito, alla periferia di Buenos Aires. Hanno portato all'Argentina i mondiali del 1986 e del 2022, tutti e due con il numero 10.
+PRT|di Cristiano Ronaldo|Cristiano Ronaldo|È nato nel 1985 a Funchal, sull'isola di Madera, che ora gli ha dedicato un museo e l'aeroporto. Nel 2016 ha vinto gli Europei con il Portogallo.
+FRA|di Mbappé|Kylian Mbappé|È nato a Parigi nel 1998, da padre camerunese e madre di origine algerina, ed è cresciuto a Bondy. A 19 anni segnò nella finale dei mondiali: prima di lui, così giovane, solo Pelé.
+NOR|di Haaland|Erling Haaland|È nato nel 2000 a Leeds, in Inghilterra, dove giocava il padre Alfie. A tre anni tornò in Norvegia, a Bryne. Da ragazzo segnò 9 gol in una sola partita ai mondiali Under 20.
+BRA|di Pelé e Neymar|Pelé|Edson Arantes do Nascimento, Pelé, è l'unico calciatore ad aver vinto tre mondiali: 1958, 1962 e 1970. Lui e Neymar sono cresciuti nella stessa squadra, il Santos.
+ITA|di Jannik Sinner|Jannik Sinner|È nato nel 2001 a San Candido, in Alto Adige, e da bambino era campione di sci. A 13 anni scelse il tennis. Nel 2024 è stato il primo italiano numero uno del mondo.
+JAM|di Usain Bolt|Usain Bolt|Nel 2009, a Berlino, corse i 100 metri in 9 secondi e 58. Alle Olimpiadi ha vinto otto ori. In Giamaica le gare di corsa tra scuole riempiono lo stadio.
+SRB|di Novak Djokovic|Novak Đoković|È nato a Belgrado nel 1987. Durante i bombardamenti del 1999 si allenava dove le bombe erano già cadute, contando che non tornassero. Ha vinto 24 tornei del Grande Slam.
+ESP|di Nadal e Alcaraz|Rafael Nadal|Nadal, di Maiorca, ha vinto 14 volte il Roland Garros. Alcaraz, di Murcia, è diventato numero uno a 19 anni. In Spagna si cresce sui campi di terra rossa.
+GRC|dove sono nate le Olimpiadi|Giochi olimpici antichi|Si tenevano a Olimpia in onore di Zeus, secondo la tradizione dal 776 a.C. Al vincitore andava una corona d'ulivo. Quelle moderne ripartirono da Atene nel 1896.
+USA|dell'NBA|Pallacanestro|Il basket fu inventato nel 1891 in Massachusetts da James Naismith, un insegnante che cercava un gioco per l'inverno. I primi canestri erano ceste per le pesche.
+NZL|della haka degli All Blacks|Haka|È una danza dei Māori, usata per accogliere, celebrare o sfidare. Quella più famosa, "Ka Mate", fu composta verso il 1820 dal capo Te Rauparaha, scampato ai nemici.
+JPN|del sumo|Sumo|È legato alla religione shintoista: i lottatori gettano sale sul ring per purificarlo. Vince chi fa uscire l'altro dal cerchio o gli fa toccare terra.
+FRA|del Tour e della maglia gialla|Tour de France|Nacque nel 1903 per far vendere il giornale sportivo L'Auto. La maglia del primo in classifica è gialla perché erano gialle le sue pagine.
+MEX|dei lottatori mascherati|Lucha libre|La maschera è sacra: chi perde certi incontri deve toglierla per sempre. El Santo, il più famoso, la portò anche nei film e fu sepolto con lei.
+CHE|di Roger Federer|Roger Federer|È nato a Basilea nel 1981 e da ragazzo faceva il raccattapalle nel torneo della sua città. Ha vinto Wimbledon 8 volte, più di ogni altro uomo.
+HRV|di Luka Modrić|Luka Modrić|È nato a Zara nel 1985. Durante la guerra visse da profugo e si allenava nel parcheggio dell'albergo. Nel 2018 ha portato la Croazia in finale ai mondiali e vinto il Pallone d'oro.
+EGY|di Mohamed Salah|Mohamed Salah|Viene da Nagrig, un villaggio sul delta del Nilo. Da ragazzo cambiava più autobus, per ore, pur di allenarsi al Cairo. Ha giocato in Italia con Fiorentina e Roma.
+POL|di Robert Lewandowski|Robert Lewandowski|È nato a Varsavia nel 1988, figlio di due insegnanti sportivi. Nel 2015, con il Bayern, segnò 5 gol in 9 minuti entrando dalla panchina.
+BEL|di De Bruyne e Lukaku|Nazionale di calcio del Belgio|Sono la "generazione d'oro" che ha portato il Belgio al terzo posto nel 2018. De Bruyne parla fiammingo; Lukaku è di famiglia congolese, l'ex colonia belga.
+NLD|di Max Verstappen|Max Verstappen|È nato in Belgio nel 1997 ma corre per i Paesi Bassi, la patria del padre Jos, anche lui pilota. Debuttò in Formula 1 a 17 anni, il più giovane di sempre.
+GBR|di Lewis Hamilton|Lewis Hamilton|È nato a Stevenage nel 1985. Ha vinto sette mondiali, come Schumacher. A 10 anni disse al capo della McLaren che un giorno avrebbe corso per lui.
+GEO|di Kvaratskhelia|Khvicha Kvaratskhelia|È nato a Tbilisi nel 2001. A Napoli lo chiamavano "Kvaradona" per lo scudetto del 2023. Il suo cognome viene dalla Mingrelia, nella Georgia occidentale.
+NGA|di Victor Osimhen|Victor Osimhen|È cresciuto a Olusosun, un quartiere di Lagos vicino a un'enorme discarica, vendendo acqua per strada. Nel 2023 è stato il Calciatore africano dell'anno.
+SVN|di Pogačar e Dončić|Tadej Pogačar|La Slovenia ha poco più di 2 milioni di abitanti, ma sforna campioni. Pogačar vinse il primo Tour nel 2020, a 21 anni; Dončić giocava già a 16 nel Real Madrid.
+SWE|di Ibrahimović|Zlatan Ibrahimović|È nato a Malmö nel 1981, da padre bosniaco e madre croata, ed è cresciuto nel quartiere di Rosengård. È il miglior marcatore della nazionale svedese.
+KOR|del taekwondo|Taekwondo|Il nome significa "la via dei calci e dei pugni". Prese forma dopo il 1945 unendo le arti marziali coreane e il karate. È sport olimpico dal 2000.
+THA|della muay thai|Muay thai|È "l'arte delle otto armi": pugni, gomiti, ginocchia e calci. I combattenti si allenavano per la guerra; prima dell'incontro eseguono ancora una danza per ringraziare il maestro.
+SEN|di Sadio Mané|Sadio Mané|Viene da Bambali, un villaggio del sud, dove ha fatto costruire una scuola e un ospedale. Nel 2022 segnò il rigore della prima Coppa d'Africa del Senegal.
+DZA|di Riyad Mahrez|Riyad Mahrez|È nato in un sobborgo di Parigi, ma ha scelto la nazionale algerina, quella del padre. Nel 2016 vinse il campionato inglese con il Leicester, dato 5.000 a 1.
+MAR|prima squadra africana|Campionato mondiale di calcio 2022|In Qatar, nel 2022, il Marocco eliminò Spagna e Portogallo e arrivò quarto. Molti dei suoi giocatori erano nati in Europa, figli di emigrati.
+KEN|di Eliud Kipchoge|Eliud Kipchoge|Nel 2019, a Vienna, fu il primo a correre i 42 km in meno di 2 ore, in una prova non ufficiale. In Kenya molti campioni si allenano oltre i 2.000 metri, dove l'aria è più povera.
+MCO|del Gran Premio tra gli yacht|Gran Premio di Monaco|Si corre dal 1929 sulle strade della città. È il circuito più corto e lento della Formula 1: Nelson Piquet disse che è come andare in bici in salotto.
+BIH|di Edin Džeko|Edin Džeko|È nato a Sarajevo nel 1986 e da bambino visse l'assedio della città. Lo chiamano "il Diamante". Portò la Bosnia ai suoi primi mondiali, nel 2014.
+SVK|di Marek Hamšík|Marek Hamšík|È nato a Banská Bystrica nel 1987. Ha giocato 12 stagioni a Napoli, dove la sua cresta è diventata famosa, ed è il primatista di presenze della Slovacchia.
+UKR|di Andriy Shevchenko|Andrij Ševčenko|È nato nel 1976 in un villaggio non lontano da Černobyl', e dopo l'incidente la famiglia dovette allontanarsi. Con il Milan vinse la Champions del 2003 e il Pallone d'oro 2004.
+CZE|di Pavel Nedvěd|Pavel Nedvěd|È nato a Cheb nel 1972. Vinse il Pallone d'oro nel 2003, con la Juventus: era il secondo ceco, dopo Josef Masopust nel 1962.
+GRC|di Giannis Antetokounmpo|Giannis Antetokounmpo|È nato ad Atene nel 1994 da genitori nigeriani, e da ragazzo vendeva occhiali e orologi per strada. È diventato cittadino greco solo a 18 anni. Ha vinto l'NBA nel 2021.
+URY|che ospitò il primo mondiale|Campionato mondiale di calcio 1930|Nel 1930 l'Uruguay festeggiava i cento anni della Costituzione e aveva vinto le ultime due Olimpiadi. Molte squadre europee rinunciarono: il viaggio in nave durava due settimane. Vinse in casa.
+COL|di James Rodríguez|James Rodríguez|È nato a Cúcuta nel 1991. Ai mondiali del 2014 fu il capocannoniere con 6 gol, compreso il tiro al volo contro l'Uruguay premiato come il più bello dell'anno.
+CMR|di Samuel Eto'o|Samuel Eto'o|È stato eletto quattro volte Calciatore africano dell'anno. Ha vinto due triplette di fila, con il Barcellona nel 2009 e con l'Inter nel 2010.
+CIV|di Didier Drogba|Didier Drogba|Nel 2005, dopo la qualificazione ai mondiali, si inginocchiò in TV con i compagni e chiese di fermare la guerra civile. L'appello aiutò il dialogo di pace.
+LBR|di George Weah|George Weah|Crebbe in un quartiere povero di Monrovia. Nel 1995, al Milan, fu il primo e finora unico africano a vincere il Pallone d'oro. È stato presidente dal 2018 al 2024.
+ETH|di Abebe Bikila|Abebe Bikila|Alla maratona di Roma 1960 le scarpe gli facevano male e corse scalzo. Fu il primo oro olimpico dell'Africa nera. Quattro anni dopo vinse ancora, con le scarpe.
+TGO|di Emmanuel Adebayor|Emmanuel Adebayor|È nato a Lomé nel 1984 e ha portato il Togo ai suoi unici mondiali, nel 2006. È stato Calciatore africano dell'anno nel 2008.
+GAB|di Aubameyang|Pierre-Emerick Aubameyang|È nato in Francia nel 1989, ma ha scelto il Gabon, di cui il padre era stato capitano. Festeggiava i gol con le maschere dei supereroi.
+ARM|di Henrikh Mkhitaryan|Henrikh Mkhitaryan|È nato a Erevan nel 1989. Nel 2019 rinunciò alla finale di Europa League perché si giocava a Baku, in Azerbaigian, paese in conflitto con l'Armenia.
+HUN|di Ferenc Puskás|Ferenc Puskás|Guidò la "Squadra d'oro" che nel 1953 vinse 6-3 a Wembley. Fuggito dopo la rivolta del 1956, fece grande il Real Madrid. Il premio per il gol più bello porta il suo nome.
+BGR|di Hristo Stoichkov|Hristo Stoičkov|È nato a Plovdiv nel 1966. Nel 1994 portò la Bulgaria al quarto posto ai mondiali, fu capocannoniere e vinse il Pallone d'oro.
+ROU|di Nadia Comăneci|Nadia Comăneci|A Montréal, nel 1976, aveva 14 anni. Il tabellone mostrò 1.00 perché non era fatto per scrivere 10: nessuno pensava che la perfezione fosse possibile.
+MKD|di Goran Pandev|Goran Pandev|È nato a Strumica nel 1983. Ha vinto la Champions con l'Inter nel 2010, e nel 2020 ha segnato il gol che portò la sua nazionale ai primi Europei.
+PHL|del pugile Manny Pacquiao|Manny Pacquiao|Da ragazzo dormiva per strada a Manila. È l'unico pugile ad aver vinto il titolo mondiale in otto categorie di peso. È stato anche senatore.
+LVA|di Kristaps Porziņģis|Kristaps Porziņģis|È nato a Liepāja nel 1995 ed è alto 2 metri e 18. Ha vinto l'NBA con Boston nel 2024. In Lettonia il basket è una passione antica: vinse i primi Europei, nel 1935.
+FIN|di Kimi Räikkönen|Kimi Räikkönen|È nato a Espoo nel 1979 ed è "Iceman" per la freddezza. Nel 2007 vinse il mondiale con la Ferrari, l'ultimo pilota a riuscirci finora.
+COD|dove Ali sconfisse Foreman|The Rumble in the Jungle|Si combatté a Kinshasa il 30 ottobre 1974, quando il paese si chiamava Zaire. Il dittatore Mobutu pagò i pugili per farsi pubblicità. La folla gridava "Ali, boma ye".
+GHA|di Michael Essien|Michael Essien|È nato ad Accra nel 1982. Con il Chelsea vinse la Champions del 2012, e giocò i primi mondiali del Ghana, nel 2006.
+TTO|di Dwight Yorke|Dwight Yorke|È nato a Tobago nel 1971. Fu tra i protagonisti della tripletta del Manchester United nel 1999, e capitano ai mondiali del 2006, gli unici del suo paese.
+CHL|di Alexis Sánchez|Alexis Sánchez|Sánchez viene da Tocopilla, cittadina mineraria nel deserto; Vidal da San Joaquín, a Santiago. Insieme vinsero la Copa América del 2015, la prima nella storia del Cile.
+CRI|di Keylor Navas|Keylor Navas|Nel 2014 portò la Costa Rica ai quarti di finale dei mondiali, eliminata solo ai rigori. Poi vinse tre Champions di fila con il Real Madrid.
+AUS|dei canguri e dei koala|Marsupiali|L'Australia si è staccata dagli altri continenti decine di milioni di anni fa. Isolati, i marsupiali, che crescono i piccoli nel marsupio, hanno occupato tutti gli ambienti.
+CHN|dei panda giganti|Ailuropoda melanoleuca|Vive solo nelle foreste di bambù di tre province cinesi. Appartiene alla famiglia degli orsi, ma mangia quasi solo bambù, per oltre dieci ore al giorno.
+MDG|dei lemuri|Lemuriformes|Gli antenati arrivarono forse dall'Africa su zattere di piante, decine di milioni di anni fa. Senza scimmie a far concorrenza, si sono divisi in circa cento specie, solo qui.
+NZL|dell'uccello kiwi|Apteryx|Nell'isola non c'erano mammiferi da cui fuggire, e il kiwi ha perso le ali. Fa un uovo enorme, fino a un quinto del suo peso. Il frutto prese il nome da lui, non il contrario.
+IDN|del drago di Komodo|Varanus komodoensis|È la lucertola più grande del mondo: arriva a 3 metri. Vive libera solo su poche isole indonesiane, dove è il predatore più forte.
+ECU|delle tartarughe giganti|Chelonoidis niger|Le Galápagos appartengono all'Ecuador. Ogni isola aveva tartarughe diverse: anche questo aiutò Darwin, che ci arrivò nel 1835, a pensare all'evoluzione.
+MUS|dove viveva il dodo|Raphus cucullatus|Era un grande piccione che non volava. I marinai olandesi sbarcarono nel 1598: in meno di un secolo caccia, topi e maiali lo fecero sparire.
+CRI|dei bradipi e della|Costa Rica|Il paese occupa appena lo 0,03% delle terre emerse ma ospita circa il 5% delle specie, perché unisce due continenti. "Pura vida" vuol dire ciao, grazie e va tutto bene.
+BWA|con più elefanti al mondo|Loxodonta africana|Ne ospita circa 130.000. Molti vivono lungo il fiume Chobe e nel delta dell'Okavango, che porta acqua in mezzo al deserto. Gran parte del paese è area protetta.
+BTN|del takin|Budorcas taxicolor|La leggenda dice che lo creò il santo Drukpa Kunley, attaccando la testa di una capra al corpo di una mucca. In realtà è parente delle pecore.
+JPN|delle scimmie che fanno il bagno|Macaca fuscata|Sono i macachi giapponesi, i primati che vivono più a nord dopo l'uomo. A Jigokudani impararono negli anni Sessanta a scaldarsi nelle sorgenti calde, in mezzo alla neve.
+AUS|dell'ornitorinco|Ornithorhynchus anatinus|Ha il becco d'anatra, depone uova e allatta. Quando il primo esemplare arrivò in Inghilterra gli scienziati pensarono a uno scherzo cucito insieme. Il maschio ha anche uno sperone velenoso.
+FRA|della Torre Eiffel|Torre Eiffel|Fu costruita per l'Esposizione del 1889, cento anni dopo la Rivoluzione. Doveva essere smontata dopo vent'anni: la salvò l'antenna radio. D'estate il ferro si dilata e cresce di qualche centimetro.
+ITA|del Colosseo|Colosseo|Lo volle Vespasiano, e Tito lo inaugurò nell'80 d.C. Teneva almeno 50.000 spettatori. Il nome viene da una statua colossale di Nerone che stava lì accanto.
+EGY|delle piramidi e della Sfinge|Piramide di Cheope|La piramide di Cheope ha circa 4.500 anni ed è l'unica delle sette meraviglie antiche rimasta in piedi. Per quasi 4.000 anni fu l'edificio più alto del mondo.
+CHN|della Grande muraglia|Grande muraglia cinese|Non è un muro solo ma tanti, costruiti in circa duemila anni contro i popoli delle steppe. I tratti più famosi sono dei Ming. Dalla Luna, però, non si vede.
+USA|della Statua della Libertà|Statua della Libertà|Fu un regalo della Francia, inaugurato nel 1886. Lo scheletro è di Gustave Eiffel. È di rame: era color bronzo ed è diventata verde con gli anni.
+GBR|del Big Ben|Big Ben|Big Ben è la campana, non la torre: pesa oltre 13 tonnellate e suona dal 1859. La torre del Parlamento si chiama Elizabeth Tower, dalla regina Elisabetta II.
+IND|del Taj Mahal|Taj Mahal|Non è un palazzo ma una tomba. L'imperatore Shah Jahan la fece costruire dal 1632 per la moglie Mumtaz Mahal, morta di parto. Ci lavorarono circa 20.000 persone.
+GRC|del Partenone|Partenone|È il tempio di Atena sull'Acropoli, finito nel 432 a.C. Resistette duemila anni, poi i turchi ci misero la polvere da sparo e nel 1687 lo colpì un cannone veneziano.
+NLD|dei mulini a vento e dei tulipani|Mulino a vento|I mulini pompavano via l'acqua: circa un quarto del paese è sotto il livello del mare. I tulipani arrivarono dalla Turchia, e nel 1637 un bulbo costava quanto una casa.
+BRA|del Cristo con le braccia aperte|Cristo Redentore|È alto 30 metri, più 8 di piedistallo, e guarda Rio dal monte Corcovado dal 1931. È coperto di migliaia di tessere di pietra. I fulmini lo colpiscono più volte l'anno.
+RUS|della cattedrale con le cupole|Cattedrale di San Basilio|La fece costruire Ivan il Terribile dopo la conquista di Kazan', nel 1552. In realtà sono nove chiese in una. I colori vivaci furono aggiunti più tardi.
+JPN|del monte Fuji|Monte Fuji|È alto 3.776 metri ed è un vulcano ancora attivo: l'ultima eruzione fu nel 1707. È sacro per i giapponesi, che lo salgono di notte per vedere l'alba.
+PER|di Machu Picchu|Machu Picchu|Fu costruita verso il 1450 dagli Inca, a 2.430 metri, forse come residenza dell'imperatore Pachacútec. Gli spagnoli non la trovarono mai.
+CHL|delle grandi teste di pietra|Moai|I moai sono quasi 900 e hanno anche il corpo, spesso sepolto. L'Isola di Pasqua è a circa 3.500 km dalla costa, ma appartiene al Cile dal 1888.
+ARE|del grattacielo più alto|Burj Khalifa|È il Burj Khalifa di Dubai: 828 metri, aperto nel 2010. È così alto che dalla cima si può vedere due volte il tramonto nello stesso giorno.
+TZA|del Kilimangiaro|Kilimangiaro|Con 5.895 metri è il monte più alto dell'Africa, ed è un vulcano spento da tempo. In cima c'è neve quasi sull'equatore, ma i ghiacciai si stanno sciogliendo.
+AUS|del teatro a forma di vele|Teatro dell'opera di Sydney|È l'Opera di Sydney. Il danese Jørn Utzon vinse il concorso nel 1957, ma se ne andò per le liti sui costi e non vide mai l'edificio finito. Fu aperto nel 1973.
+ESP|della Sagrada Família|Sagrada Família|È a Barcellona e si costruisce dal 1882. Antoni Gaudí ci lavorò fino alla morte, nel 1926, investito da un tram. "Il mio cliente non ha fretta", diceva di Dio.
+VAT|della Cappella Sistina|Cappella Sistina|Prende il nome da papa Sisto IV. Michelangelo dipinse la volta tra il 1508 e il 1512, in piedi su un ponteggio. Qui i cardinali eleggono il papa.
+USA|del Grand Canyon|Grand Canyon|Lo ha scavato il fiume Colorado in milioni di anni. È lungo 446 km e profondo oltre 1.600 metri: le rocce sul fondo hanno quasi due miliardi di anni.
+JOR|di Petra|Petra|Era la capitale dei Nabatei, ricchi grazie alle carovane di incenso e spezie. Il mondo occidentale la riscoprì nel 1812, con lo svizzero Burckhardt travestito da arabo.
+KHM|di Angkor Wat|Angkor Wat|È il più grande monumento religioso del mondo. Lo costruì nel XII secolo il re khmer Suryavarman II per il dio Vishnu; poi divenne buddhista. È sulla bandiera nazionale.
+DEU|della Porta di Brandeburgo|Porta di Brandeburgo|È a Berlino, finita nel 1791. Dal 1961 al 1989 restò chiusa nella terra di nessuno, accanto al Muro. Napoleone si portò a Parigi la quadriga che sta in cima.
+TUR|di Santa Sofia|Santa Sofia (Istanbul)|Fu costruita in soli cinque anni e finita nel 537. È stata chiesa, moschea, museo e di nuovo moschea dal 2020. I camini della Cappadocia sono di cenere vulcanica.
+GBR|di Stonehenge|Stonehenge|Fu alzato tra il 3000 e il 2000 a.C. circa. Alcune pietre arrivano dal Galles, a oltre 200 km. È allineato con l'alba del solstizio d'estate.
+MEX|di Chichén Itzá|Chichén Itzá|È una città maya dello Yucatán. La piramide ha 365 gradini, uno per giorno dell'anno. Agli equinozi l'ombra disegna un serpente che scende la scala.
+CZE|del Ponte Carlo|Ponte Carlo|Lo fece costruire a Praga l'imperatore Carlo IV dal 1357. Ha trenta statue. Si racconta che nella malta misero uova per renderla più forte.
+MYS|delle torri Petronas|Petronas Towers|Sono a Kuala Lumpur e misurano 452 metri. Furono le più alte del mondo dal 1998 al 2004. La pianta ricorda una stella a otto punte dell'arte islamica.
+SGP|dell'hotel con la nave|Marina Bay Sands|È il Marina Bay Sands, aperto nel 2010: tre torri unite da una terrazza a forma di nave, con una piscina di circa 150 metri sospesa a 200 metri.
+BEL|dell'Atomium|Atomium|L'Atomium, fatto per l'Expo di Bruxelles del 1958, è un cristallo di ferro ingrandito 165 miliardi di volte. Il Manneken Pis è un bambino di bronzo di circa 60 cm, con centinaia di vestiti.
+BOL|del deserto di sale|Salar de Uyuni|Il Salar de Uyuni è la distesa di sale più grande del mondo: oltre 10.000 km², a 3.650 metri. È ciò che resta di laghi preistorici. Sotto c'è molto litio.
+VNM|della baia di Ha Long|Baia di Ha Long|Significa "dove il drago scende in mare": secondo la leggenda le quasi duemila isole sono le perle sputate da un drago per fermare gli invasori.
+IRL|delle scogliere di Moher|Scogliere di Moher|Cadono a picco nell'Atlantico per oltre 200 metri. Le rocce si formarono circa 300 milioni di anni fa alla foce di un antico fiume. Si sono viste anche in Harry Potter.
+IDN|di Bali|Bali|È un'isola quasi tutta induista nel paese con più musulmani al mondo. Ci sono migliaia di templi, e per il capodanno, Nyepi, si ferma tutto: anche l'aeroporto.
+VEN|della cascata più alta|Salto Angel|Il Salto Angel cade per 979 metri da una montagna piatta. Prende il nome da Jimmie Angel, l'aviatore americano che la fece conoscere volandoci sopra negli anni Trenta.
+PAN|del canale che unisce|Canale di Panama|È lungo circa 80 km e fu aperto nel 1914. Le chiuse sollevano le navi di 26 metri. Evita il giro del Sud America: oltre 10.000 km di viaggio.
+ISL|della Laguna Blu|Laguna Blu (Islanda)|Non è naturale: è l'acqua calda di scarto di una centrale geotermica, piena di silice che la rende azzurra. L'Islanda sta su un punto caldo tra due placche.
+SAU|della Mecca|La Mecca|Qui nacque Maometto, verso il 570. Ogni musulmano che può deve andarci una volta nella vita, e girare sette volte attorno alla Kaaba. Chi non è musulmano non può entrare.
+ETH|delle chiese scavate|Lalibela|Sono undici, tagliate nella roccia dall'alto verso il basso. Il re Lalibela voleva una "nuova Gerusalemme" attorno al 1200. L'Etiopia è cristiana dal IV secolo.
+DNK|della statua della Sirenetta|Sirenetta (statua)|È a Copenaghen dal 1913, pagata da un birraio, il figlio del fondatore della Carlsberg. È alta appena 1 metro e 25, e le hanno staccato la testa più volte.
+MAR|della città blu|Chefchaouen|Fu fondata nel 1471 e accolse musulmani ed ebrei cacciati dalla Spagna. Perché sia azzurra non si sa: c'è chi parla del cielo, chi delle zanzare.
+MMR|dei duemila templi|Bagan|Tra l'XI e il XIII secolo i re di Bagan ne costruirono oltre diecimila. Donare un tempio portava meriti per la vita successiva. Ne restano più di duemila.
+LKA|della rocca di Sigiriya|Sigiriya|È un masso alto quasi 200 metri. Nel V secolo re Kashyapa, che aveva ucciso il padre, ci costruì in cima il palazzo. L'ingresso passava tra le zampe di un leone.
+MLI|della moschea di fango|Grande moschea di Djenné|È il più grande edificio di fango del mondo, rifatto nel 1907. Ogni anno tutta la città la intonaca di nuovo, in una festa, prima delle piogge.
+IRN|di Persepoli|Persepoli|La fondò Dario I verso il 518 a.C. come capitale delle grandi cerimonie persiane. Alessandro Magno la incendiò nel 330 a.C.
+UZB|di Samarcanda|Samarcanda|Era una tappa della Via della seta. Alla fine del Trecento Tamerlano ne fece la sua capitale, portandoci artigiani dai paesi conquistati. Il Registan ha tre scuole coraniche.
+GTM|di Tikal|Tikal|Fu una delle città maya più potenti, con templi fino a 70 metri che escono dalla giungla. Fu abbandonata verso il X secolo. Si vede anche in "Guerre stellari".
+SDN|delle piramidi di Meroe|Meroe|Le costruirono i re di Kush, i "faraoni neri" della Nubia. Sono più piccole e ripide di quelle egizie, ma il Sudan ne ha più dell'Egitto: circa duecento.
+TUN|dell'anfiteatro di El Jem|Anfiteatro di El Jem|Fu costruito attorno al 238 e teneva circa 35.000 persone. La città, Thysdrus, era ricca grazie all'olio d'oliva venduto a Roma.
+LBY|di Leptis Magna|Leptis Magna|Qui nacque l'imperatore Settimio Severo, che la riempì di marmi. Poi la sabbia la coprì per secoli e la protesse: è una delle città romane meglio conservate.
+LBN|dei templi di Baalbek|Baalbek|I Romani la chiamavano Heliopolis, città del Sole. Le colonne del tempio di Giove sono alte quasi 20 metri, e alcuni blocchi della base pesano circa 800 tonnellate.
+SVN|del lago di Bled|Lago di Bled|Lo scavò un ghiacciaio. Alla chiesa si arriva con le pletne, barche di legno, e poi per 99 gradini. Chi suona la campana, si dice, vede esaudito un desiderio.
+MNE|delle Bocche di Cattaro|Bocche di Cattaro|Sembrano un fiordo, ma sono la valle di un fiume invasa dal mare. Cattaro appartenne a Venezia dal 1420 al 1797: il leone di San Marco è ancora sulle mura.
+POL|della miniera di sale|Miniera di sale di Wieliczka|Si è scavato qui per circa 700 anni. A circa 100 metri sotto terra i minatori hanno scolpito una chiesa intera nel sale, lampadari compresi.
+BGR|del monastero di Rila|Monastero di Rila|Lo fondarono nel X secolo i discepoli dell'eremita san Giovanni di Rila. Nei secoli del dominio ottomano conservò lingua e cultura bulgare.
+NAM|della Skeleton Coast|Skeleton Coast|Il nome viene dalle ossa di balena e dai relitti. Una corrente fredda crea nebbie fittissime contro il deserto del Namib: chi naufragava trovava solo sabbia.
+PHL|delle Colline di cioccolato|Chocolate Hills|Sono più di 1.200 coni di calcare sull'isola di Bohol, nati da antichi coralli. Nella stagione secca l'erba diventa marrone: da lì il nome.
+SYR|di Palmira|Palmira|Era un'oasi ricchissima sulla via delle carovane. Nel III secolo la regina Zenobia sfidò Roma e perse. Nel 2015 l'ISIS ne distrusse una parte.
+LAO|della piana delle Giare|Piana delle Giare|Sono migliaia di vasi di pietra di oltre duemila anni fa, alti fino a 3 metri: forse servivano per i funerali. La leggenda dice che i giganti ci facevano il liquore di riso.
+ITA|di Leonardo da Vinci|Leonardo da Vinci|Nacque nel 1452 ad Anchiano, vicino a Vinci, in Toscana. Pittore, ingegnere e anatomista, scriveva da destra a sinistra. Morì in Francia, portando con sé la Gioconda.
+FRA|di Napoleone|Napoleone Bonaparte|Nacque ad Ajaccio nel 1769, un anno dopo che Genova aveva ceduto la Corsica alla Francia. Non era basso: circa 1 metro e 68, nella media di allora.
+NLD|di Van Gogh|Vincent van Gogh|Nacque nel 1853 a Zundert. Dipinse per soli dieci anni circa, ma fece circa 860 quadri a olio. In vita ne vendette pochissimi.
+DEU|di Albert Einstein|Albert Einstein|Nacque a Ulma nel 1879. Pubblicò la relatività ristretta nel 1905, mentre lavorava all'ufficio brevetti di Berna. Ebreo, lasciò la Germania nel 1933, con Hitler al potere.
+EGY|di Cleopatra e Tutankhamon|Tutankhamon|Tutankhamon morì a circa 18 anni; la tomba fu trovata quasi intatta nel 1922. Cleopatra, l'ultima regina, era di famiglia greca e visse più vicina a noi che alle piramidi.
+CHN|dove hanno inventato la carta|Invenzioni cinesi|La carta è attribuita a Cai Lun, nel 105. La polvere da sparo la trovarono nel IX secolo gli alchimisti che cercavano l'elisir di lunga vita. Anche bussola e stampa nacquero qui.
+ITA|della Ferrari|Ferrari|Enzo Ferrari fondò la fabbrica a Maranello, vicino a Modena. Il cavallino era il simbolo di Francesco Baracca, asso dell'aviazione nella Prima guerra mondiale.
+ITA|della Nutella|Nutella|Ad Alba, dopo la guerra, il cacao costava troppo: Pietro Ferrero lo allungò con le nocciole delle Langhe. Il figlio Michele ne fece la Nutella nel 1964.
+DEU|delle caramelle Haribo|Haribo|È la sigla di HAns RIegel BOnn, il pasticciere che fondò l'azienda a Bonn nel 1920. Gli orsetti gommosi, del 1922, si ispiravano agli orsi ballerini delle fiere.
+DEU|dove è nata l'automobile|Benz Patent-Motorwagen|Carl Benz brevettò la sua nel 1886, a Mannheim: tre ruote. Due anni dopo la moglie Bertha la usò di nascosto per oltre 100 km, facendo benzina in farmacia.
+SWE|dell'IKEA|IKEA|È la sigla di Ingvar Kamprad, che la fondò nel 1943 a 17 anni, e di Elmtaryd e Agunnaryd, la sua fattoria e il suo paese. Il fondatore, dislessico, preferiva i nomi ai codici.
+DNK|di Andersen|Hans Christian Andersen|Nacque a Odense nel 1805, figlio di un calzolaio. Il brutto anatroccolo è un po' la sua storia: era povero, alto e goffo, e da ragazzo veniva deriso.
+RUS|delle matrioske|Matrioska|La prima è della fine dell'Ottocento, e forse fu ispirata da una bambola giapponese. Il nome viene da Matrëna, che richiama la parola "madre".
+SWE|di Greta Thunberg|Greta Thunberg|È nata a Stoccolma nel 2003. Nell'agosto 2018, a 15 anni, si sedette da sola davanti al Parlamento con un cartello: un anno dopo milioni di ragazzi scioperavano per il clima.
+ARG|di papa Francesco|Papa Francesco|Jorge Mario Bergoglio nacque a Buenos Aires nel 1936 da una famiglia piemontese. Eletto nel 2013, è stato il primo papa delle Americhe. È morto nel 2025.
+FIN|della sauna|Sauna|È una delle poche parole finlandesi usate in tutto il mondo. Ce ne sono circa 3 milioni per 5,6 milioni di abitanti. Un tempo ci si nasceva anche: era il posto più pulito.
+FRA|dove è nato il cinema|Auguste e Louis Lumière|I fratelli Lumière fecero la prima proiezione a pagamento a Parigi il 28 dicembre 1895. Secondo la leggenda il pubblico scappò vedendo arrivare un treno.
+JPN|dove hanno inventato il karaoke|Karaoke|Vuol dire "orchestra vuota". Nel 1971 il musicista Daisuke Inoue costruì a Kobe la macchina con le basi registrate. Non la brevettò, e perse una fortuna.
+JPN|dove sono nate le emoji|Emoji|"E" significa immagine e "moji" carattere: non c'entra con "emozione". Le 176 più famose le disegnò nel 1999 Shigetaka Kurita per i telefoni della NTT DoCoMo.
+DEU|della stampa di Gutenberg|Johannes Gutenberg|A Magonza, verso il 1455, stampò la Bibbia con caratteri di metallo che si potevano riusare. I libri diventarono molto più economici, e le idee iniziarono a correre.
+GBR|di Shakespeare|William Shakespeare|Nacque a Stratford-upon-Avon nel 1564. Scrisse circa 37 opere teatrali, e molte parole inglesi compaiono per la prima volta nei suoi testi.
+ESP|di Picasso e Dalí|Pablo Picasso|Picasso nacque a Malaga nel 1881 e inventò il cubismo insieme a Braque. Dalí, surrealista, era di Figueres: disse di aver visto gli orologi molli guardando un camembert sciogliersi.
+ZAF|di Nelson Mandela|Nelson Mandela|Passò 27 anni in prigione per la lotta all'apartheid, che separava bianchi e neri per legge. Nel 1994 fu eletto primo presidente nero del Sudafrica.
+IND|di Gandhi|Mahatma Gandhi|Nacque a Porbandar nel 1869. Guidò la lotta contro gli inglesi senza violenza: nel 1930 camminò per quasi 400 km fino al mare per raccogliere sale, sfidando la tassa.
+MEX|di Frida Kahlo|Frida Kahlo|Nacque a Coyoacán nel 1907. A 18 anni un incidente d'autobus le spezzò la schiena: cominciò a dipingere a letto, guardandosi in uno specchio.
+POL|di Copernico e Marie Curie|Niccolò Copernico|Copernico, di Toruń, disse nel 1543 che è la Terra a girare attorno al Sole. Marie Curie, di Varsavia, vinse due Nobel e chiamò "polonio" un elemento.
+NOR|del pittore dell'"Urlo"|L'urlo|È Edvard Munch. Raccontò che al tramonto, sopra Oslo, sentì "un grande urlo attraversare la natura". Ne fece più versioni dal 1893; due sono state rubate e ritrovate.
+SWE|dell'inventore della dinamite|Alfred Nobel|È Alfred Nobel, che la brevettò nel 1867. Un giornale lo credette morto e scrisse "è morto il mercante di morte": forse per questo lasciò i suoi soldi ai premi Nobel.
+PAK|di Malala|Malala Yousafzai|È nata nel 1997 nella valle dello Swat, dove i talebani vietavano la scuola alle bambine. Nel 2012 le spararono. A 17 anni ha avuto il Nobel per la pace, la più giovane di sempre.
+MKD|dove è nata Madre Teresa|Madre Teresa di Calcutta|Nacque nel 1910 a Skopje, allora ottomana, da una famiglia albanese. A 18 anni partì per diventare suora, e passò la vita tra i poveri di Calcutta.
+IRQ|dell'antica Babilonia|Babilonia|Le sue rovine sono a sud di Baghdad, vicino all'Eufrate. Qui il re Hammurabi fece incidere uno dei primi codici di leggi. La Porta di Ishtar è oggi a Berlino.
+RUS|di Gagarin|Jurij Gagarin|Il 12 aprile 1961 fece un giro della Terra in 108 minuti sulla Vostok 1. Era alto circa 1 metro e 57: comodo, in una capsula così piccola.
+ESP|di Zara|Zara (azienda)|Amancio Ortega aprì il primo negozio nel 1975 ad A Coruña, in Galizia. Voleva chiamarlo Zorba, come il film, ma c'era già un bar con quel nome.
+AUT|della Red Bull in lattina|Red Bull|L'austriaco Dietrich Mateschitz scoprì in Thailandia una bevanda per camionisti, la Krating Daeng, "toro rosso". Si accordò con l'inventore e nel 1987 la lanciò in Austria.
+CHE|del Toblerone e dei Rolex|Toblerone|Theodor Tobler lo creò a Berna nel 1908: il nome unisce il suo e "torrone". Nel logo, a lungo, si nascondeva un orso, simbolo della città.
+CZE|delle auto Škoda|Škoda Auto|Nacque nel 1895 a Mladá Boleslav come fabbrica di biciclette di Laurin e Klement: uno dei costruttori più antichi. In ceco "škoda" vuol dire "peccato" o "danno".
+ROU|delle auto Dacia|Dacia (azienda)|Porta il nome che i Romani davano a questa terra, conquistata da Traiano. Fondata nel 1966, costruiva Renault su licenza. Oggi è proprio di Renault.
+BRA|delle infradito Havaianas|Havaianas|Nacquero nel 1962 ispirandosi ai sandali giapponesi: la suola ha il disegno dei chicchi di riso. Il nome significa "hawaiane".
+TUR|dove è nato san Nicola|San Nicola di Bari|Nacque a Patara e fu vescovo di Myra, sulla costa turca, nel IV secolo. Nel 1087 dei marinai ne portarono le ossa a Bari. In America il suo nome olandese, Sinterklaas, diventò Santa Claus.
+MNG|di Gengis Khan|Gengis Khan|Si chiamava Temüjin. Nel 1206 unì le tribù mongole e creò quello che diventò il più grande impero di terre unite della storia. La sua tomba non è mai stata trovata.
+HRV|dove si trova oggi il villaggio|Nikola Tesla|È Smiljan, dove Tesla nacque nel 1856, da famiglia serba, quando c'era l'impero austriaco. Alla corrente alternata che lui rese pratica dobbiamo le prese di casa.
+COL|di García Márquez|Gabriel García Márquez|Nacque ad Aracataca nel 1927: il villaggio è diventato la Macondo di "Cent'anni di solitudine". Vinse il Nobel nel 1982.
+CZE|di Kafka|Franz Kafka|Nacque a Praga nel 1883, ebreo di lingua tedesca. Di giorno lavorava per un'assicurazione. Chiese a un amico di bruciare i suoi scritti: per fortuna non fu ascoltato.
+AUT|di Freud|Sigmund Freud|Visse a Vienna quasi tutta la vita, in Berggasse 19, dove c'è ancora il suo museo. Nacque a Příbor, oggi in Repubblica Ceca. Nel 1938 fuggì dai nazisti a Londra.
+HUN|dell'inventore della penna biro|László Bíró|László Bíró era un giornalista stanco delle macchie. Notò che l'inchiostro dei giornali asciugava subito, e per usarlo serviva una sfera. Emigrò in Argentina, dove la brevettò.
+NLD JPN|dove è nato il CD|Compact disc|Lo svilupparono insieme la Philips olandese e la Sony giapponese, e uscì nel 1982. Dura circa 74 minuti: si racconta, per farci stare la Nona di Beethoven.
+CHE|dell'inventore del velcro|Velcro|Nel 1941 l'ingegnere George de Mestral guardò al microscopio i semi attaccati al pelo del cane: avevano piccoli uncini. Velcro viene da "velours" e "crochet", velluto e uncino.
+SWE|della cintura di sicurezza|Nils Bohlin|La inventò Nils Bohlin per la Volvo nel 1959. L'azienda lasciò che tutti la usassero gratis, e da allora ha salvato moltissime vite.
+AUS|dell'inventore della scatola nera|Scatola nera|David Warren aveva perso il padre in un incidente aereo. Negli anni Cinquanta, a Melbourne, costruì il primo registratore di volo. Le scatole nere in realtà sono arancioni.
+CAN|dove fu scoperta l'insulina|Insulina|La isolarono a Toronto nel 1921 Frederick Banting e Charles Best. Nel 1922 salvò un ragazzo di 14 anni. Il brevetto fu ceduto all'università per un dollaro.
+CZE|dove è nata la parola|R.U.R.|Compare nel 1920 nel dramma "R.U.R." di Karel Čapek. Gliela suggerì il fratello Josef: "robota" in ceco è il lavoro forzato.
+NPL|dove è nato Buddha|Gautama Buddha|Siddharta Gautama nacque a Lumbini, nel sud del Nepal, attorno al V-VI secolo a.C. Lo indica una colonna fatta alzare dall'imperatore Ashoka.
+ISL|che elesse la prima presidente donna|Vigdís Finnbogadóttir|È Vigdís Finnbogadóttir, la prima donna al mondo eletta capo dello Stato dal popolo. Restò in carica 16 anni. Nel 1975 quasi tutte le islandesi avevano scioperato per i loro diritti.
+VEN|di Simón Bolívar|Simón Bolívar|Nacque a Caracas nel 1783. Guidò alla libertà dalla Spagna gli attuali Venezuela, Colombia, Ecuador, Perù e Bolivia, che porta il suo nome.
+CHL|di Pablo Neruda|Pablo Neruda|Neruda vinse il Nobel nel 1971. Il vero nome era Neftalí Reyes: lo cambiò per non farsi scoprire dal padre. Isabel Allende è parente del presidente rovesciato nel 1973.
+NGA|di Chinua Achebe|Wole Soyinka|"Il crollo" di Achebe, del 1958, raccontò l'arrivo degli europei visto dagli africani. Soyinka, nel 1986, fu il primo scrittore dell'Africa nera a vincere il Nobel.
+PRT|di José Saramago|José Saramago|Nacque ad Azinhaga nel 1922 e fece il meccanico prima di scrivere. Nel 1998 vinse il Nobel, il primo in lingua portoghese. Usava pochissimi punti.
+MEX|del Giorno dei morti|Giorno dei morti|Unisce le feste dei morti degli Aztechi e quelle cattoliche del 1° e 2 novembre. Non è triste: si crede che i defunti tornino a trovare la famiglia.
+CHN|del Capodanno con i draghi|Capodanno cinese|Cade tra gennaio e febbraio, seguendo la Luna. Rosso e botti servono a spaventare il mostro Nian. È il periodo in cui si spostano più persone al mondo.
+IND|della festa in cui ci si lancia|Holi|È Holi, la festa di primavera. Ricorda il dio Krishna, che colorò il viso dell'amata Radha. Per un giorno cadono le differenze di casta e di età.
+BRA|del carnevale più famoso|Carnevale di Rio de Janeiro|Lo portarono i portoghesi, gli afrobrasiliani ci misero il samba. A Rio le scuole sfilano in gara dal 1932, nel Sambodromo costruito da Oscar Niemeyer.
+FIN|dove abita Babbo Natale|Rovaniemi|Rovaniemi è sul Circolo polare. Rasa al suolo nel 1944, fu ricostruita da Alvar Aalto con le strade a forma di testa di renna. L'ufficio di Babbo Natale aprì nel 1985.
+IRL|della festa di san Patrizio|San Patrizio|Il 17 marzo ricorda il santo che portò il cristianesimo nell'isola nel V secolo. Usò il trifoglio, si dice, per spiegare la Trinità. Era nato in Britannia.
+USA|del Giorno del ringraziamento|Giorno del ringraziamento|Ricorda il pasto del 1621 tra i coloni inglesi di Plymouth e i Wampanoag, che li avevano aiutati a coltivare. È il quarto giovedì di novembre.
+JPN|della festa dei ciliegi|Hanami|Si chiama hanami, "guardare i fiori". I petali durano pochi giorni: ricordano che le cose belle passano. Il meteo dà le previsioni della fioritura.
+DEU|dell'Oktoberfest|Oktoberfest|Cominciò a Monaco nel 1810, per le nozze del principe Ludwig di Baviera. Nonostante il nome inizia a settembre, quando fa meno freddo.
+ESP|della battaglia dei pomodori|Tomatina|È la Tomatina di Buñol, vicino a Valencia, l'ultimo mercoledì di agosto. Nacque nel 1945 da una lite tra ragazzi accanto a un banco di verdura.
+IRL|da cui viene Halloween|Halloween|Viene da Samhain, il capodanno dei Celti, quando i morti tornavano tra i vivi. Le lanterne si facevano con le rape: in America gli emigrati trovarono le zucche.
+THA|del capodanno con le pistole|Songkran|È Songkran, dal 13 al 15 aprile. All'inizio si versava un po' d'acqua sulle mani degli anziani per benedirli. Aprile è il mese più caldo: è diventata una battaglia.
+SWE|dove si balla attorno a un palo|Festa di mezza estate|È la festa del giorno più lungo, a fine giugno, quando nel nord il sole non tramonta. Si balla imitando le rane e si mangiano aringhe e fragole.
+VUT|dove ci si tuffa|Bungee jumping|È il naghol dell'isola di Pentecoste: gli uomini si buttano da torri di 20-30 metri per avere un buon raccolto di igname. Ha ispirato il bungee jumping.
+PNG|del grande raduno|Goroka|È nato nel 1957. Vi si riuniscono circa cento tribù con piume, conchiglie e corpi dipinti. Le montagne le hanno tenute separate per secoli, ognuna con la sua lingua.
+NLD|con più biciclette|Ciclismo nei Paesi Bassi|Circa 23 milioni di bici per 18 milioni di persone. Il paese è piatto, e negli anni Settanta le proteste per i bambini investiti portarono a costruire migliaia di km di piste.
+AUS|con più pecore|Australia|Le pecore merino arrivarono alla fine del Settecento e fecero la ricchezza del paese. Oggi sono circa 70 milioni. Il deserto è rosso perché la roccia, piena di ferro, arrugginisce.
+VAT|più piccolo|Città del Vaticano|Misura 0,44 km²: circa 60 campi da calcio. È uno Stato dal 1929, quando i Patti Lateranensi chiusero la lite tra il papa e l'Italia nata nel 1870.
+RUS|più grande|Russia|Misura circa 17 milioni di km² e ha 11 fusi orari. Diventò così grande tra il Cinquecento e il Settecento, quando i cosacchi conquistarono la Siberia cercando pellicce.
+IND|con più abitanti|India|Nel 2023 ha superato la Cina, secondo l'ONU: oltre 1,4 miliardi di persone. Le pianure del Gange, fertilissime, nutrono da millenni moltissima gente.
+ITA|a forma di stivale|Italia|La penisola si è formata per lo scontro tra Africa ed Europa, che ha alzato anche Alpi e Appennini. Il tacco è il Salento, la punta la Calabria.
+NPL|con l'unica bandiera|Bandiera del Nepal|Unisce due stendardi triangolari, usati dai due rami della famiglia reale. Ricordano anche le cime dell'Himalaya. La Costituzione spiega passo per passo come disegnarla.
+SGP|dove è vietato vendere gomme|Singapore|Il divieto è del 1992: le gomme bloccavano le porte della nuova metropolitana. Dal 2004 si vendono quelle curative, in farmacia.
+CHE|dove è vietato tenere|Cavia porcellus|È un animale sociale, che da solo soffre. Una legge svizzera del 2008 vieta di tenerne uno solo. Esiste perfino chi affitta un compagno.
+AUS|che nel 1932 fece|Guerra degli emù|Circa 20.000 emù devastavano i campi. L'esercito andò con le mitragliatrici, ma gli uccelli si dividevano in gruppi e correvano troppo. Dopo poche settimane i soldati si ritirarono.
+FIN|in testa da anni|World Happiness Report|È prima dal 2018 nel Rapporto mondiale sulla felicità. Contano fiducia negli altri, servizi pubblici e natura vicina, più che l'allegria.
+ISL|dove in tanti credono|Huldufólk|Si chiama huldufólk, "popolo nascosto", e vive nelle rocce. In qualche caso le strade sono state deviate per non disturbarlo. Pochi ci credono davvero, ma in tanti non lo escludono.
+CHL|più lungo e stretto|Cile|È lungo circa 4.300 km e largo in media 180: è stretto tra le Ande e il Pacifico. Va dal deserto più arido del mondo ai ghiacciai.
+CAN|con più laghi|Canada|Ne ha centinaia di migliaia. Li hanno scavati i ghiacciai che fino a circa 10.000 anni fa coprivano quasi tutto il paese, lasciando buche che si sono riempite d'acqua.
+JPN|con un'isola piena di gatti|Tashirojima|Le più note sono Tashirojima e Aoshima. I pescatori li tenevano contro i topi e pensavano portassero fortuna. I giovani se ne sono andati, i gatti sono rimasti.
+BTN|la cui capitale non ha semafori|Thimphu|A Thimphu ne misero uno, ma la gente lo trovava freddo e fu tolto. Il traffico lo dirige un vigile con guanti bianchi, da una piccola torretta dipinta.
+TKM|della "Porta dell'inferno"|Porta dell'Inferno|È il cratere di Darvaza, nel deserto del Karakum. Secondo la versione più nota si aprì nel 1971 durante uno scavo sovietico, e il gas fu acceso per bruciarlo in pochi giorni.
+NPL|dove una bambina|Kumari|È la Kumari di Kathmandu. Viene scelta da piccola tra le famiglie newar e vive in un palazzo; i piedi non devono toccare terra. Alla prima mestruazione torna una ragazza normale.
+ETH|dove l'anno ha 13 mesi|Calendario etiopico|Dodici mesi da 30 giorni e un tredicesimo di 5 o 6. Il calendario è anche indietro di 7-8 anni sul nostro, e il capodanno è l'11 settembre.
+PRY|con la bandiera diversa|Bandiera del Paraguay|Davanti c'è lo stemma con la stella di maggio, quella dell'indipendenza del 1811. Dietro c'è il sigillo del Tesoro, con un leone.
+TUV|che guadagna con i siti|.tv|Il suffisso .tv spetta a Tuvalu come .it all'Italia, ma piace a chi fa televisione. Affittarlo porta milioni di dollari l'anno a circa 10.000 abitanti.
+PNG|dove si parlano più di 800|Papua Nuova Guinea|Montagne altissime e giungla hanno isolato le valli per migliaia di anni, e ognuna ha sviluppato la sua lingua. Per capirsi si usa il tok pisin, nato dall'inglese.
+NRU|senza una capitale ufficiale|Yaren|È un'isola di 21 km², e si gira in auto in mezz'ora. Il governo sta nel distretto di Yaren, che di solito viene indicato come capitale.
+MNG|con meno abitanti|Mongolia|Circa 3,5 milioni di persone in un paese grande cinque volte l'Italia: due per km². Steppa e deserto si adattano ai pastori nomadi più che ai campi.
+KIR|sparso su tutti|Kiribati|Le sue 33 isole stanno a cavallo dell'equatore e del 180° meridiano. Nel 1995 spostò la linea del cambio di data per avere ovunque lo stesso giorno.
+ISL|senza un esercito|Islanda|Non ha forze armate, anche se è nella NATO dal 1949. La polizia ha ucciso una persona per la prima volta solo nel 2013.
+LSO|tutto sopra i 1.000|Lesotho|Il suo punto più basso è a circa 1.400 metri: nessun paese ne ha uno così alto. Le montagne protessero i Basotho di re Moshoeshoe da zulu e boeri.

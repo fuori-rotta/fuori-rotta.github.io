@@ -1,0 +1,374 @@
+# codice della domanda (o inizio del testo)|paesi (* = tutti gli altri)|perché
+med|*|Il nome significa "in mezzo alle terre". Comunica con l'oceano solo dallo stretto di Gibilterra, largo circa 14 km: circa sei milioni di anni fa si chiuse e il mare quasi si prosciugò.
+med|MCO|Tutta la sua costa, circa 4 km, è sul Mediterraneo: qui le Alpi arrivano fino all'acqua.
+med|BIH|Ci arriva con appena una ventina di km, a Neum: un corridoio nato perché Ragusa voleva tenere lontana Venezia.
+med|SVN|Ci arriva con meno di 50 km di costa, sul golfo di Trieste. Pirano, con le sue saline, fu veneziana per secoli.
+med|MAR|Ha una costa sul Mediterraneo e una, molto più lunga, sull'Atlantico: si incontrano a Tangeri, davanti alla Spagna.
+nero|*|Sotto i 150-200 metri il Mar Nero non ha ossigeno: per questo sul fondo si conservano navi antiche quasi intatte. Riceve il Danubio e comunica col Mediterraneo dal Bosforo.
+baltico|*|Il Baltico è poco salato, perché riceve tanti fiumi e scambia poca acqua con l'oceano: a nord d'inverno ghiaccia. Sulle sue spiagge si raccoglie l'ambra.
+rosso|*|Il Mar Rosso è una spaccatura tra Africa e Arabia che si allarga ancora oggi. È tra i mari più caldi e salati. Il nome, forse, viene da alghe che lo tingono.
+rosso|ISR|Ci arriva con pochi km, a Eilat, in fondo al golfo di Aqaba: è la sua unica porta verso l'Asia e l'Africa.
+rosso|JOR|Ci arriva solo ad Aqaba, con 26 km di costa. Nel 1965 scambiò un pezzo di deserto con l'Arabia Saudita proprio per averne di più.
+rosso|DJI|Sta proprio sulla porta sud, lo stretto di Bab el-Mandeb: significa "porta delle lacrime", per i pericoli della navigazione.
+golfo|*|Il Golfo Persico è basso, in media circa 50 metri. Sotto c'è una parte enorme del petrolio e del gas del mondo, che esce dallo stretto di Hormuz. Prima si viveva di perle.
+golfo|OMN|Ci arriva con la penisola di Musandam, staccata dal resto del paese: controlla lo stretto di Hormuz, da cui passa una parte enorme del petrolio mondiale.
+caspio|*|È il più grande lago del mondo, ma salato: milioni di anni fa era unito all'oceano. Ci vivono gli storioni del caviale. Oggi si sta abbassando.
+adriatico|*|Prende il nome da Adria, una città veneta che oggi è lontana dal mare: i fiumi, con i loro detriti, hanno spostato la costa. Per secoli lo dominò Venezia.
+guinea|*|Qui la costa dell'Africa combacia con quella del Brasile: erano unite. Gli europei le davano il nome della merce che compravano: Costa d'Oro, d'Avorio, degli Schiavi.
+cinese|*|Da qui passa una parte enorme delle navi commerciali del mondo. La Cina lo vuole quasi tutto, e per questo litiga con i vicini su isolotti e barriere.
+marcaraibi|*|Prende il nome dai Caribi, un popolo indigeno. Era la rotta dei galeoni pieni d'argento, e quindi dei pirati.
+marcaraibi|FRA GBR NLD USA|Ci si affaccia con le sue isole lontane, ricordo dell'epoca in cui le potenze si contendevano i Caraibi per lo zucchero.
+pacam|*|Il nome "Pacifico" lo diede Magellano nel 1520, trovandolo calmo dopo le tempeste. Questa costa fa parte dell'Anello di fuoco: vulcani e terremoti.
+atlaf|*|"Atlantico" viene da Atlante, il gigante che reggeva il cielo. Da questa costa partirono per forza milioni di persone, schiave nelle Americhe.
+indaf|*|Da secoli i mercanti arabi e indiani arrivavano qui spinti dai monsoni, venti che cambiano direzione due volte l'anno. Lasciarono spezie, parole e città.
+danubio|*|Nasce nella Foresta Nera e tocca dieci paesi: nessun fiume al mondo ne attraversa di più. Per i Romani era il confine dell'impero.
+danubio|MDA|Ci arriva per meno di 500 metri, a Giurgiulești: abbastanza per avere un porto da cui raggiungere il mare.
+reno|*|Nasce nelle Alpi svizzere e arriva a Rotterdam, il porto più grande d'Europa. È una delle vie d'acqua più trafficate del mondo.
+mekong|*|Nasce in Tibet e scende per oltre 4.300 km fino al delta in Vietnam. Ci vive un pesce gatto che può pesare quasi 300 kg.
+niger|*|Ha un percorso strano: nasce vicino all'oceano ma gli gira le spalle, va verso il Sahara e poi torna al mare in Nigeria, con una grande curva.
+zambesi|*|È il fiume delle cascate Vittoria, "il fumo che tuona": un muro d'acqua largo 1,7 km e alto oltre 100 metri.
+nilo|*|È lungo oltre 6.600 km. Nasce da due rami: il Bianco, dai grandi laghi, e l'Azzurro, dall'Etiopia, che porta gran parte dell'acqua.
+nilo|COD ERI|Il Nilo non ci passa, ma vi scorrono fiumi che finiscono nelle sue acque: il bacino prende un decimo di tutta l'Africa.
+amazzonia|*|È la foresta tropicale più grande del mondo. Il nome viene dalle Amazzoni: l'esploratore Orellana, nel 1542, raccontò di essere stato attaccato da donne guerriere.
+amazzonia|FRA|Ce l'ha in Guyana, che è un pezzo di Francia in Sud America: per oltre il 90% è foresta. Da lì partono i razzi europei.
+sahara|*|"Sahara" in arabo vuol dire deserti. È grande quasi come gli Stati Uniti. Circa 6.000 anni fa era verde: nelle grotte sono dipinti ippopotami e nuotatori.
+alpi|*|Le Alpi si sono alzate per lo scontro tra Africa ed Europa, e crescono ancora. In cima si trovano conchiglie fossili: lì c'era il mare.
+alpi|MCO|È proprio dove le Alpi finiscono in mare: per questo il paese è tutto in salita, con ascensori pubblici tra una strada e l'altra.
+carpazi|*|È la catena che continua le Alpi verso est, un arco di circa 1.500 km. Ci vivono la maggior parte degli orsi, lupi e linci d'Europa, Russia a parte.
+himalaya|*|In sanscrito significa "dimora della neve". L'India, che era un'isola, si è scontrata con l'Asia circa 50 milioni di anni fa: le montagne crescono ancora.
+ande|*|Sono la catena montuosa più lunga del mondo fuori dal mare: circa 7.000 km. Nascono dalla placca del Pacifico che scivola sotto il continente.
+balcani|*|"Balcani" viene dal turco e indica monti boscosi. Qui passarono Romani, Bisanzio e ottomani: per questo lingue e religioni sono così mescolate.
+centroam|*|È un ponte di terra nato circa 3 milioni di anni fa: unì le due Americhe, fece passare gli animali e cambiò le correnti degli oceani.
+indocina|*|Il nome dice tutto: sta tra India e Cina, e ha preso dall'una le religioni e la scrittura, dall'altra commerci e tecniche.
+maghreb|*|In arabo è "il luogo dove tramonta il sole": era l'estremo occidente del mondo arabo. I primi abitanti sono i berberi.
+arabica|*|È la penisola più grande del mondo. Non ha fiumi permanenti, ma sotto la sabbia c'è un mare di petrolio. Qui nacque l'Islam.
+equatore|*|È il cerchio che divide in due la Terra, lungo circa 40.075 km. Giorno e notte durano sempre dodici ore, e non esistono estate e inverno.
+equatore|MDV|L'equatore passa nel mare tra i suoi atolli più a sud. Giorno e notte durano sempre dodici ore.
+equatore|KIR|Le sue isole stanno da una parte e dall'altra dell'equatore, che passa in mezzo al mare.
+geo-cancro|*|È la linea più a nord dove il sole arriva esattamente sopra la testa: succede il 21 giugno. Molti dei deserti più grandi stanno lungo questa fascia.
+geo-capri|*|È la linea più a sud dove il sole arriva esattamente sopra la testa: succede verso il 21 dicembre. Tocca pochissimi paesi, perché laggiù c'è soprattutto oceano.
+geo-polare|*|Oltre questa linea almeno un giorno l'anno il sole non tramonta mai, e almeno uno non sorge. Più si va a nord, più questi giorni aumentano.
+geo-polare|ISL|Il circolo polare tocca solo l'isoletta di Grímsey. E si sposta un po' ogni anno, perché l'asse terrestre oscilla: presto la lascerà.
+geo-green|*|È la linea zero delle longitudini, scelta nel 1884 perché quasi tutte le navi usavano già le carte inglesi. Passa dall'osservatorio di Greenwich, a Londra.
+geo-sud|*|Nell'emisfero sud vive appena un decimo circa dell'umanità: laggiù c'è molta meno terra. Le stagioni sono al contrario delle nostre.
+nordmare|*|È poco profondo: 10.000 anni fa era terra asciutta, e si andava a piedi in Inghilterra. I pescatori ci trovano ancora ossa di mammut. Sotto ci sono petrolio e gas, sopra ora le pale eoliche.
+nordici|*|I paesi nordici hanno in comune la storia vichinga, la croce sulla bandiera e, dal 1952, un Consiglio per decidere insieme. Quattro lingue su cinque si somigliano: il finlandese no.
+g7|*|Il gruppo nacque nel 1975, dopo la crisi del petrolio, per far parlare tra loro le grandi economie. Non ha sede né uffici: ogni anno ospita un paese diverso.
+g20|*|Nacque nel 1999, dopo la crisi delle economie asiatiche. Mette insieme circa l'85% della ricchezza prodotta nel mondo e due terzi degli abitanti.
+ue|ITA FRA DEU BEL NLD LUX|È tra i sei fondatori: nel 1957 firmarono a Roma i trattati da cui è nata l'Unione. L'idea era rendere impossibile un'altra guerra.
+ue|DNK IRL|Entrò nel 1973, insieme al Regno Unito: fu il primo allargamento.
+ue|GRC|Entrò nel 1981, pochi anni dopo la fine della dittatura dei colonnelli.
+ue|ESP PRT|Entrò nel 1986, dopo la fine di una lunga dittatura: l'Europa era anche una garanzia di democrazia.
+ue|AUT FIN SWE|Entrò nel 1995. Era neutrale, e aspettò la fine della guerra fredda.
+ue|POL CZE HUN SVK SVN EST LVA LTU MLT CYP|Entrò nel 2004, nel più grande allargamento: dieci paesi in un giorno, il 1° maggio.
+ue|ROU BGR|Entrò nel 2007, insieme al vicino oltre il Danubio.
+ue|HRV|Entrò nel 2013: finora è stata l'ultima ad arrivare.
+euro|ITA FRA DEU BEL NLD LUX ESP PRT AUT FIN IRL GRC|È tra i primi dodici paesi che misero in tasca le monete da un euro il 1° gennaio 2002.
+euro|SVN|È passata all'euro nel 2007, prima tra i paesi ex comunisti.
+euro|MLT CYP|È passata all'euro nel 2008.
+euro|SVK|È passata all'euro nel 2009: la prima dell'ex blocco sovietico in Europa centrale.
+euro|EST|È passata all'euro nel 2011, prima delle tre repubbliche baltiche.
+euro|LVA|È passata all'euro nel 2014.
+euro|LTU|È passata all'euro nel 2015, ultima delle tre repubbliche baltiche.
+euro|HRV|È passata all'euro nel 2023: prima usava la kuna, che vuol dire martora.
+euro|BGR|È passata all'euro il 1° gennaio 2026: prima usava il lev, cioè il leone.
+euro|SMR VAT MCO AND|Non è nell'Unione europea, ma ha un accordo per usare l'euro e può coniare qualche moneta sua: i collezionisti le cercano.
+euro|MNE KOS|Non è nell'Unione europea e usa l'euro senza un accordo: prima usava il marco tedesco, più sicuro della moneta jugoslava.
+nato|USA GBR FRA ITA CAN BEL NLD LUX NOR DNK ISL PRT|È tra i dodici fondatori: firmarono a Washington il 4 aprile 1949. La regola è che un attacco a uno vale come un attacco a tutti.
+nato|GRC TUR|Entrò nel 1952, quando si temeva l'Unione Sovietica a due passi.
+nato|DEU|La Germania Ovest entrò nel 1955. Pochi giorni dopo l'Unione Sovietica rispose creando il Patto di Varsavia.
+nato|ESP|Entrò nel 1982, e quattro anni dopo gli spagnoli confermarono la scelta con un referendum.
+nato|POL CZE HUN|Entrò nel 1999: con altri due paesi fu il primo ex membro del Patto di Varsavia a passare dall'altra parte.
+nato|BGR ROU SVK SVN EST LVA LTU|Entrò nel 2004, insieme ad altri sei paesi dell'Europa dell'est.
+nato|ALB HRV|Entrò nel 2009.
+nato|MNE|Entrò nel 2017.
+nato|MKD|Entrò nel 2020, dopo aver aggiunto "del Nord" al nome: prima la Grecia lo bloccava.
+nato|FIN|Entrò nel 2023, dopo l'invasione russa dell'Ucraina. Ha oltre 1.300 km di confine con la Russia.
+nato|SWE|Entrò nel 2024: non faceva alleanze militari da circa duecento anni.
+asean|IDN MYS PHL SGP THA|È tra i cinque fondatori del 1967, a Bangkok. L'associazione cercava pace e commerci nel Sud-est asiatico.
+asean|BRN|Entrò nel 1984, una settimana dopo l'indipendenza.
+asean|VNM|Entrò nel 1995, vent'anni dopo la fine della guerra.
+asean|LAO MMR|Entrò nel 1997, a trent'anni dalla fondazione.
+asean|KHM|Entrò nel 1999: due anni prima un colpo di stato aveva fermato tutto.
+asean|TLS|Entrò nell'ottobre 2025: è l'ultimo arrivato.
+commonwealth|CMR|Una parte del paese fu britannica fino al 1961, il resto francese. Entrò nel Commonwealth nel 1995.
+commonwealth|VUT|Fino al 1980 le isole erano governate insieme da Regno Unito e Francia: all'indipendenza entrò subito nel Commonwealth.
+commonwealth|MOZ|Non fu mai colonia britannica, ma portoghese. Entrò nel 1995 perché tutti i suoi vicini ne facevano parte.
+commonwealth|RWA|Non fu mai colonia britannica. Entrò nel 2009, mentre passava dal francese all'inglese a scuola.
+commonwealth|GAB TGO|Era una colonia francese. Entrò nel 2022, per allargare amicizie e commerci.
+commonwealth|GBR|Il Commonwealth nacque dal suo impero: riunisce 56 paesi, quasi tutti ex colonie. Il re ne è il simbolo.
+noue|NOR|Ha detto no due volte con un referendum, nel 1972 e nel 1994: voleva tenersi pesca e petrolio.
+noue|CHE|È neutrale e gelosa della sua autonomia: nel 1992 i cittadini bocciarono anche lo Spazio economico europeo. Vive di accordi con l'Unione.
+noue|GBR|È uscito nel 2020, dopo il referendum del 2016: la Brexit. È il solo Stato ad averlo fatto.
+noue|ISL|Chiese di entrare nel 2009, dopo il crollo delle banche, poi si fermò: non voleva dividere il suo mare pieno di pesce.
+noue|TUR|È candidata dal 1999, ma i negoziati sono fermi da anni.
+noue|SRB ALB MKD BIH|È candidata a entrare: per ora sta ancora cambiando le leggi richieste.
+noue|MNE|È candidato dal 2010 ed è il più avanti nei negoziati: usa già l'euro.
+noue|UKR MDA|È candidata dal giugno 2022, pochi mesi dopo l'invasione russa dell'Ucraina.
+noue|GEO|È candidata dal dicembre 2023, ma il percorso si è bloccato poco dopo.
+noue|KOS|Ha chiesto di entrare nel 2022. Alcuni paesi dell'Unione però non lo riconoscono come Stato.
+noue|SMR VAT MCO AND LIE|È uno Stato minuscolo: si affida ad accordi con l'Unione e con i vicini.
+noue|RUS BLR|Dopo la fine dell'Unione Sovietica ha preso un'altra strada, con una propria unione economica.
+noue|KAZ ARM AZE|Sta tra due continenti: sulla carta tocca l'Europa, ma la sua storia guarda anche all'Asia.
+uenoe|SWE|Nel 2003 gli svedesi votarono no all'euro. La corona resta, anche se quasi nessuno usa più i contanti.
+uenoe|DNK|Ha un permesso speciale per non adottarlo, ottenuto dopo aver bocciato il trattato di Maastricht nel 1992. La corona è però legata all'euro.
+uenoe|POL CZE HUN ROU|Entrando nell'Unione ha promesso di adottarlo, ma senza una data. Intanto preferisce controllare da sé la propria moneta.
+natonoue|USA CAN|È dall'altra parte dell'Atlantico. La "A" di NATO sta proprio per Atlantico: l'alleanza unisce le due sponde.
+natonoue|NOR ISL|È tra i fondatori della NATO nel 1949, per la posizione sull'Atlantico del nord. Dall'Unione è rimasta fuori soprattutto per difendere la pesca.
+natonoue|GBR|Fondò la NATO nel 1949, ed è uscito dall'Unione nel 2020 con la Brexit.
+natonoue|TUR|È nella NATO dal 1952 e controlla l'accesso al Mar Nero. All'Unione è candidata dal 1999.
+natonoue|ALB|È nella NATO dal 2009. All'Unione è candidata dal 2014.
+natonoue|MNE|È nella NATO dal 2017. All'Unione è candidato dal 2010.
+natonoue|MKD|È nella NATO dal 2020, dopo l'accordo sul nome con la Grecia. All'Unione è candidata dal 2005.
+re|CAN AUS NZL BHS JAM BLZ KNA GRD ATG VCT LCA PNG SLB TUV|Il suo re è Carlo III, lo stesso del Regno Unito: era una colonia britannica. Sul posto lo rappresenta un governatore generale.
+re|GBR|La monarchia inglese ha più di mille anni. Fu interrotta solo dal 1649 al 1660, dopo che tagliarono la testa a Carlo I.
+re|ESP|La monarchia tornò nel 1975, alla morte del dittatore Franco. Il re è Felipe VI.
+re|JPN|Ha l'unico imperatore rimasto al mondo, e la dinastia più antica: secondo la tradizione regna dal 660 a.C.
+re|NLD|Nacque come repubblica: divenne regno solo dopo Napoleone. I re qui abdicano spesso, e non vengono incoronati.
+re|MAR|La famiglia alawita regna dal Seicento e dice di discendere da Maometto.
+re|BEL|Nel 1831, appena nato il paese, cercarono un re tra i principi tedeschi: Leopoldo I. È "re dei belgi", non "del Belgio".
+re|NOR|Diventata indipendente nel 1905, si scelse un re con un referendum: era un principe danese.
+re|MCO|I Grimaldi, di origine genovese, ci regnano da oltre 700 anni. Il principe è Alberto II, figlio dell'attrice Grace Kelly.
+re|SWE|La famiglia reale discende da Jean Bernadotte, un generale di Napoleone, adottato nel 1810 perché mancava un erede.
+re|DNK|È tra le monarchie più antiche del mondo: risale al X secolo. Nel 2024 la regina Margrethe ha lasciato il trono al figlio Frederik.
+re|LUX|È l'unico granducato al mondo. Nel 2025 il granduca Henri ha lasciato il trono al figlio Guillaume.
+re|VAT|È una monarchia, ma non ereditaria: il papa viene eletto dai cardinali, e ha tutti i poteri.
+re|LIE|Il principe ha poteri veri: può bloccare le leggi. Nel 2003 i cittadini votarono per dargliene ancora di più.
+re|AND|Dal 1278 ha due principi insieme: il vescovo di Urgell e il conte di Foix. Il secondo titolo è passato ai re e poi ai presidenti di Francia.
+re|THA|La dinastia Chakri regna dal 1782. Offendere il re è un reato punito con anni di carcere.
+re|SAU|È una monarchia assoluta. I re finora sono stati tutti figli di Ibn Saud, che ne ebbe decine.
+re|ARE|Sono sette emirati, ognuno con il suo emiro. Il presidente è per tradizione quello di Abu Dhabi.
+re|JOR|La famiglia hashemita dice di discendere da Maometto. Il re Abdullah II è apparso anche in Star Trek.
+re|QAT|La famiglia Al Thani governa dall'Ottocento. Il capo è un emiro, cioè "comandante".
+re|KWT|La famiglia Al Sabah governa dal Settecento. C'è anche un Parlamento, ma l'emiro può scioglierlo.
+re|BTN|Nel 2008 fu il re stesso a volere le elezioni, rinunciando a gran parte dei suoi poteri. I sudditi non erano convinti.
+re|KHM|Il re non è ereditario in modo automatico: lo sceglie un consiglio tra i discendenti reali. Norodom Sihamoni era ballerino e insegnante di danza.
+re|OMN|Il sultano è della famiglia Al Said, al potere dal 1744 circa.
+re|BRN|Il sultano Hassanal Bolkiah regna dal 1967. Ha un palazzo con oltre 1.700 stanze.
+re|MYS|Nove sultani si danno il turno: ogni cinque anni uno diventa re di tutto il paese.
+re|BHR|La famiglia Al Khalifa governa dal 1783. Il capo era un emiro: dal 2002 si chiama re.
+re|LSO|Il re discende da Moshoeshoe I, che fondò la nazione nell'Ottocento. Oggi non ha poteri politici.
+re|SWZ|È l'ultima monarchia assoluta dell'Africa. Re Mswati III regna dal 1986.
+re|TON|È l'unico regno della Polinesia rimasto, e non fu mai una vera colonia. La Costituzione è del 1875.
+uere|ESP|È regno di nuovo dal 1975, dopo la dittatura di Franco, ed è nell'Unione dal 1986.
+uere|NLD BEL|È tra i fondatori dell'Unione, nel 1957. Il re ha soprattutto un ruolo di rappresentanza.
+uere|SWE|La dinastia Bernadotte, di origine francese, regna dal 1818. Il paese è nell'Unione dal 1995.
+uere|DNK|È tra le monarchie più antiche del mondo. Il paese è nell'Unione dal 1973.
+uere|LUX|È l'unico granducato rimasto, e uno dei sei fondatori dell'Unione.
+urss|RUS|Era il cuore dell'Unione, nata nel 1922 dopo la rivoluzione di Lenin. Si sciolse il 26 dicembre 1991.
+urss|EST LVA LTU|Fu annessa con la forza nel 1940. Nel 1989 due milioni di baltici fecero una catena umana di oltre 600 km per chiedere la libertà, arrivata nel 1991.
+urss|UKR|Era la seconda repubblica per importanza. Nel dicembre 1991 oltre il 90% votò per l'indipendenza: fu il colpo finale all'Unione.
+urss|BLR|In una sua foresta, nel dicembre 1991, tre presidenti firmarono l'accordo che sciolse l'Unione Sovietica.
+urss|GEO|Era la terra natale di Stalin, nato a Gori. Fu tra le prime repubbliche a dichiararsi indipendente, nell'aprile 1991.
+urss|KAZ|Da qui partivano i razzi e qui si provavano le bombe atomiche. Fu l'ultima a lasciare l'Unione, il 16 dicembre 1991.
+urss|*|L'Unione Sovietica era fatta di quindici repubbliche. Si sciolse nel dicembre 1991, e ognuna divenne uno Stato.
+jugo|SVN|Fu la prima ad andarsene, nel giugno 1991, dopo una guerra di dieci giorni.
+jugo|HRV|Si dichiarò indipendente nel giugno 1991. Seguì una guerra durata fino al 1995. Tito, il capo della Jugoslavia, era nato qui.
+jugo|BIH|Si dichiarò indipendente nel 1992. La guerra durò oltre tre anni e fece circa 100.000 morti.
+jugo|MKD|Si staccò nel settembre 1991 con un referendum, senza guerra.
+jugo|MNE|Restò con la Serbia fino al 2006, quando un referendum passò con il 55,5%: ne serviva il 55.
+jugo|SRB|Belgrado era la capitale. "Jugoslavia" vuol dire "terra degli slavi del sud".
+jugo|KOS|Era una provincia della Serbia. Dopo la guerra del 1999 fu amministrato dall'ONU, e nel 2008 si dichiarò indipendente.
+atomica|USA|La fece per primo, nel 1945, ed è l'unico paese ad averla usata in guerra: Hiroshima e Nagasaki.
+atomica|RUS|L'Unione Sovietica la provò nel 1949. Nel 1961 fece esplodere la più potente di sempre, la bomba Zar.
+atomica|GBR|La provò nel 1952, al largo dell'Australia. Oggi le sue armi stanno su sottomarini.
+atomica|FRA|La provò nel 1960 nel Sahara algerino. De Gaulle non voleva dipendere dagli americani.
+atomica|CHN|La provò nel 1964, nel deserto dello Xinjiang.
+atomica|IND|La provò nel 1974: il nome in codice era "Buddha sorridente".
+atomica|PAK|La provò nel 1998, pochi giorni dopo gli esperimenti dell'India.
+atomica|PRK|La provò nel 2006. È uscita dal trattato che vieta di averla.
+atomica|ISR|Non lo ha mai ammesso né negato, ma quasi tutti gli esperti ne sono sicuri.
+sinistra|GBR|È un'abitudine antica: a cavallo si teneva la destra libera per la spada. Divenne legge nell'Ottocento.
+sinistra|JPN|Anche i samurai passavano a sinistra, con la spada al fianco. Poi i primi treni li costruirono gli inglesi.
+sinistra|THA|Non fu mai una colonia: la scelta venne dai vicini, tutti britannici, e da un'auto regalata al re.
+sinistra|IDN|L'abitudine la portarono gli olandesi, che poi a casa loro passarono a destra con Napoleone.
+sinistra|SUR|Era una colonia olandese: gli olandesi in patria cambiarono con Napoleone, qui no.
+sinistra|MOZ|Era portoghese, ma tutti i vicini erano colonie britanniche. Il Portogallo passò a destra nel 1928, qui restarono a sinistra.
+sinistra|TLS|Cambiò più volte: ora segue l'Indonesia, con cui divide l'isola.
+sinistra|NPL BTN|Non fu mai una colonia, ma le strade portano in India, dove si guida a sinistra come facevano gli inglesi.
+sinistra|WSM|È passata a sinistra nel 2009: così si potevano comprare auto usate da Australia e Nuova Zelanda.
+sinistra|NAM|La occupò il Sudafrica nel 1915, e i tedeschi che guidavano a destra dovettero cambiare.
+mondiali|URY|Ospitò i primi, nel 1930, con tredici squadre. E li vinse.
+mondiali|ITA|Li ha ospitati nel 1934, vincendo, e nel 1990, l'edizione delle "notti magiche".
+mondiali|FRA|Li ha ospitati nel 1938 e nel 1998, quando li vinse con Zidane.
+mondiali|BRA|Li ha ospitati nel 1950, quando perse in casa con l'Uruguay davanti a quasi 200.000 persone, e nel 2014.
+mondiali|CHE|Li ha ospitati nel 1954: furono i primi visti in televisione.
+mondiali|SWE|Li ha ospitati nel 1958, dove si scoprì un ragazzo di 17 anni: Pelé.
+mondiali|CHL|Li ha ospitati nel 1962, due anni dopo un terremoto terribile.
+mondiali|GBR|L'Inghilterra li ha ospitati e vinti nel 1966. La coppa fu rubata prima del torneo: la ritrovò un cane, Pickles.
+mondiali|MEX|È il primo paese ad averli ospitati tre volte: 1970, 1986 e 2026.
+mondiali|DEU|Li ha ospitati nel 1974, vincendo, e nel 2006, quando a Berlino vinse l'Italia.
+mondiali|ARG|Li ha ospitati e vinti nel 1978, durante la dittatura militare.
+mondiali|ESP|Li ha ospitati nel 1982: li vinse l'Italia di Paolo Rossi.
+mondiali|USA|Li ha ospitati nel 1994 e nel 2026, insieme a Canada e Messico.
+mondiali|CAN|Li ha ospitati per la prima volta nel 2026, con Stati Uniti e Messico.
+mondiali|JPN KOR|Li ha ospitati nel 2002: i primi in Asia, e i primi divisi tra due paesi.
+mondiali|ZAF|Li ha ospitati nel 2010: i primi in Africa, al suono delle vuvuzela.
+mondiali|RUS|Li ha ospitati nel 2018, in undici città.
+mondiali|QAT|Li ha ospitati nel 2022, spostati a novembre e dicembre perché d'estate fa troppo caldo.
+campioni|BRA|È quello che ne ha vinti di più: cinque, nel 1958, 1962, 1970, 1994 e 2002. È anche l'unico ad averli giocati tutti.
+campioni|ITA|Ne ha vinti quattro: 1934, 1938, 1982 e 2006.
+campioni|DEU|Ne ha vinti quattro: 1954, 1974, 1990 e 2014, con il famoso 7-1 al Brasile.
+campioni|ARG|Ne ha vinti tre: 1978, 1986 con Maradona e 2022 con Messi.
+campioni|FRA|Ne ha vinti due: 1998 e 2018. Deschamps c'era in tutti e due, prima da capitano e poi da allenatore.
+campioni|ESP|Ne ha vinti due: 2010, con il gol di Iniesta ai supplementari, e 2026.
+campioni|URY|Ne ha vinti due: 1930 e 1950. È il più piccolo tra i vincitori.
+campioni|GBR|L'Inghilterra ha vinto nel 1966, in casa, con un gol che forse non era entrato.
+estate|GRC|Le prime moderne si tennero ad Atene nel 1896. Tornarono nel 2004.
+estate|FRA|Parigi le ha ospitate tre volte: 1900, 1924 e 2024. Il barone de Coubertin, che le fece rinascere, era francese.
+estate|USA|Le ha ospitate quattro volte, più di tutti: St. Louis 1904, Los Angeles 1932 e 1984, Atlanta 1996. Los Angeles le avrà ancora nel 2028.
+estate|GBR|Londra le ha ospitate tre volte: 1908, 1948 e 2012. Nel 1908 le tolse a Roma, dopo l'eruzione del Vesuvio.
+estate|SWE|Stoccolma le ospitò nel 1912. Nel 1956 ospitò anche le gare a cavallo di Melbourne, per la quarantena australiana sugli animali.
+estate|BEL|Anversa le ospitò nel 1920: per la prima volta sventolò la bandiera con i cinque cerchi.
+estate|NLD|Amsterdam le ospitò nel 1928: per la prima volta fu accesa la fiamma.
+estate|DEU|Le ospitò a Berlino nel 1936, sotto Hitler, dove Jesse Owens vinse quattro ori, e a Monaco nel 1972.
+estate|FIN|Helsinki le ospitò nel 1952. Zátopek vinse 5.000, 10.000 e maratona.
+estate|AUS|Melbourne le ospitò nel 1956, Sydney nel 2000. Brisbane le avrà nel 2032.
+estate|ITA|Roma le ospitò nel 1960: Bikila vinse la maratona scalzo, e Cassius Clay l'oro nel pugilato.
+estate|JPN|Tokyo le ospitò nel 1964 e nel 2021, senza pubblico per la pandemia.
+estate|MEX|Città del Messico le ospitò nel 1968: a 2.240 metri, l'aria sottile aiutò i salti. Beamon saltò 8,90 metri.
+estate|CAN|Montréal le ospitò nel 1976. Finì di pagarle trent'anni dopo.
+estate|RUS|Mosca le ospitò nel 1980. Gli Stati Uniti e decine di paesi non andarono, per l'invasione dell'Afghanistan.
+estate|KOR|Seul le ospitò nel 1988. Ben Johnson vinse i 100 metri e fu squalificato per doping.
+estate|ESP|Barcellona le ospitò nel 1992, e la città cambiò volto: prima non aveva quasi spiagge.
+estate|CHN|Pechino le ospitò nel 2008. È l'unica città ad aver avuto sia le estive sia le invernali.
+estate|BRA|Rio le ospitò nel 2016: le prime in Sud America.
+inverno|FRA|Le prime si tennero a Chamonix nel 1924. Poi Grenoble 1968 e Albertville 1992.
+inverno|CHE|Le ha ospitate a St. Moritz, nel 1928 e nel 1948.
+inverno|USA|Le ha ospitate quattro volte: Lake Placid 1932 e 1980, Squaw Valley 1960, Salt Lake City 2002.
+inverno|DEU|Le ospitò a Garmisch-Partenkirchen nel 1936, lo stesso anno di quelle estive a Berlino.
+inverno|NOR|Le ospitò a Oslo nel 1952 e a Lillehammer nel 1994. È il paese con più medaglie invernali.
+inverno|ITA|Le ha ospitate a Cortina nel 1956, a Torino nel 2006 e a Milano e Cortina nel 2026.
+inverno|AUT|Le ha ospitate a Innsbruck, nel 1964 e nel 1976. Nel 1964 mancava la neve: la portarono i soldati.
+inverno|JPN|Le ospitò a Sapporo nel 1972, le prime in Asia, e a Nagano nel 1998.
+inverno|BIH|Sarajevo le ospitò nel 1984. Pochi anni dopo, durante la guerra, la pista di bob divenne una postazione militare.
+inverno|CAN|Le ospitò a Calgary nel 1988 e a Vancouver nel 2010.
+inverno|RUS|Le ospitò a Soči nel 2014, in una città di mare con le palme.
+inverno|KOR|Le ospitò a Pyeongchang nel 2018: le due Coree sfilarono insieme.
+inverno|CHN|Pechino le ospitò nel 2022, quasi tutte su neve artificiale.
+val-peso|*|"Peso" in spagnolo significa proprio peso: era una moneta d'argento pesata con cura, il "pezzo da otto" dei pirati. Da lei nacque anche il dollaro.
+val-peso|PHL|Lo portarono gli spagnoli: i galeoni arrivavano a Manila dal Messico carichi di monete d'argento.
+val-dollar|*|La parola viene da Joachimsthal, una valle boema con miniere d'argento: le sue monete erano i "talleri". Diventarono "daler" e poi dollari.
+val-dollar|SLV ECU PAN KHM TLS MHL FSM PLW ZWE|Usa il dollaro americano: una moneta altrui, ma stabile. La parola viene da "tallero", moneta di una valle boema ricca d'argento.
+val-franc|*|Il primo franco fu coniato nel 1360 per pagare il riscatto di re Giovanni II di Francia, prigioniero degli inglesi: "franc" voleva dire libero.
+val-franc|CHE LIE|Il franco svizzero è del 1850. È considerato tra le monete più sicure del mondo, e il vicino Liechtenstein lo usa dal 1924.
+val-franc|SEN BFA CIV MLI NER TGO BEN GNB CMR TCD CAF COG GAB GNQ|È il franco CFA, nato nel 1945 nelle colonie francesi. Oggi è legato all'euro con un cambio fisso.
+val-dinar|*|Viene dal "denarius" dei Romani, la stessa parola da cui viene "denaro". Gli arabi la ripresero coniando monete d'oro nel VII secolo.
+val-rupee|*|Viene dal sanscrito "rupya", argento lavorato. La diffuse nel Cinquecento il sovrano indiano Sher Shah Suri.
+val-pound|*|Lira e sterlina vengono dalla libbra romana: valevano, in origine, una libbra d'argento. Per questo il simbolo £ è una L.
+val-krone|*|Significa proprio "corona": sulle monete c'era quella del re. Nel 1873 Svezia e Danimarca ebbero una moneta comune, e presto anche la Norvegia.
+val-krone|CZE|È erede della corona dell'Impero austro-ungarico, nata nel 1892: sulle monete c'era quella dell'imperatore.
+val-rial|*|Viene dallo spagnolo "real", moneta del re: con i commerci arrivò fino al Golfo.
+lin-spa|ESP|Lo spagnolo è il castigliano, nato dal latino nel nord della Castiglia. Oggi lo parlano come prima lingua quasi 500 milioni di persone.
+lin-fra|FRA|Nasce dal latino parlato dai Galli. Nel 1539 re Francesco I lo impose nei documenti al posto del latino.
+lin-fra|CHE|Lo parla circa un quinto degli svizzeri, a ovest, tra Ginevra e Losanna. Il confine con il tedesco lo chiamano "fossato dei rösti".
+lin-fra|BEL|Si parla in Vallonia, a sud, e a Bruxelles. Al nord si parla olandese: il confine risale a quello tra Romani e Franchi.
+lin-fra|LUX|Le leggi si scrivono in francese, i giornali spesso in tedesco, e in casa si parla lussemburghese.
+lin-fra|MCO|È circondato dalla Francia. A scuola però si studia anche il monegasco, un dialetto ligure.
+lin-fra|CAN|Il Québec fu francese fino al 1763. Oggi circa un canadese su cinque è di lingua francese.
+lin-fra|VUT|Fino al 1980 le isole erano governate insieme da Francia e Regno Unito: c'erano scuole francesi e scuole inglesi.
+lin-fra|MUS SYC|Fu francese prima di diventare britannica, all'inizio dell'Ottocento: la lingua è rimasta, insieme al creolo.
+lin-por|PRT|Nasce dal latino, insieme al galiziano, nel nord-ovest della penisola. I navigatori lo portarono in quattro continenti.
+lin-por|GNQ|Era una colonia spagnola: il portoghese l'ha aggiunto nel 2010, per entrare nella comunità dei paesi di lingua portoghese.
+lin-ara|ARE SAU YEM QAT OMN BHR KWT|L'arabo è nato proprio in questa penisola. È la lingua del Corano, e con l'Islam si è diffuso dall'Atlantico al Golfo.
+lin-ara|*|L'arabo arrivò nel VII secolo e dopo con le conquiste e i mercanti musulmani, dalla penisola arabica. Si impara anche per leggere il Corano.
+lin-eng|GBR|L'inglese nasce dalle lingue di Angli e Sassoni, arrivati nel V secolo. I Normanni, nel 1066, ci aggiunsero migliaia di parole francesi.
+lin-eng|USA|Lo portarono i coloni inglesi nel Seicento. A livello federale è diventato lingua ufficiale solo nel 2025, con un ordine del presidente.
+lin-eng|PHL|Lo portarono gli americani, che governarono qui dal 1898 al 1946, con migliaia di maestri.
+lin-eng|RWA|Fu colonia belga e parlava francese. Dal 2008 a scuola si insegna in inglese.
+lin-eng|BDI|Fu colonia belga. L'inglese è stato aggiunto nel 2014, per commerciare con i vicini dell'Africa orientale.
+lin-eng|LBR|Lo portarono gli ex schiavi americani che fondarono il paese nell'Ottocento.
+lin-eng|NAM|Lo scelse all'indipendenza, nel 1990, benché pochi lo parlassero: tedesco e afrikaans ricordavano gli occupanti.
+lin-eng|ERI|Lo portò l'amministrazione britannica, dal 1941 al 1952. Oggi è la lingua delle scuole superiori.
+lin-eng|CMR|Una parte dell'ex colonia tedesca passò ai britannici. Per questo il paese ha due lingue, e l'inglese si parla a ovest.
+lin-eng|MHL FSM PLW|Lo portarono gli americani, che amministrarono le isole dopo la Seconda guerra mondiale.
+lin-eng|WSM|La governò la Nuova Zelanda fino al 1962.
+lin-eng|NRU|La governò l'Australia fino al 1968.
+lin-eng|PNG|La governò l'Australia fino al 1975. Con oltre 800 lingue ne serviva una comune.
+lin-eng|VUT|Fino al 1980 le isole erano governate insieme da Regno Unito e Francia. Tutti però si capiscono in bislama, nato dall'inglese.
+lin-eng|SSD|Quando divenne indipendente, nel 2011, scelse l'inglese per distinguersi dal Sudan, che parla arabo.
+lin-deu|DEU|La lingua comune deve molto a Lutero: per tradurre la Bibbia, nel Cinquecento, scelse parole che tutti capissero.
+lin-deu|AUT|Ha le sue parole: le patate qui sono "Erdäpfel", mele di terra, e gennaio è "Jänner".
+lin-deu|CHE|Lo scrive circa il 60% degli svizzeri, ma in casa si parlano dialetti che i tedeschi faticano a capire.
+lin-deu|BEL|Lo parlano meno di 80.000 persone, a est: un territorio tedesco passato al Belgio dopo la Prima guerra mondiale.
+lin-deu|LUX|È una delle tre lingue del paese: i bambini imparano a leggere in tedesco.
+lin-deu|LIE|È l'unico paese in cui il tedesco è la sola lingua ufficiale, oltre alla Germania e, in pratica, all'Austria.
+lin-rus|RUS|È la lingua slava più parlata. L'alfabeto cirillico prende il nome da san Cirillo, che evangelizzò gli slavi.
+lin-rus|*|Rimase dai tempi dell'impero russo e dell'Unione Sovietica: serviva a capirsi tra popoli diversi, e si usa ancora.
+lin-swa|*|Lo swahili nacque sulla costa, dall'incontro tra lingue bantu e mercanti arabi: il nome viene dall'arabo "sahil", costa. "Hakuna matata" è swahili.
+dove vivono leoni|IND|È l'unico posto fuori dall'Africa: gli ultimi leoni asiatici vivono nella foresta di Gir, nel Gujarat. Un tempo arrivavano fino alla Grecia.
+dove vivono leoni|*|Un tempo i leoni vivevano in quasi tutta l'Africa, in Medio Oriente e perfino in Grecia. Oggi ne restano poco più di 20.000. A cacciare sono soprattutto le femmine.
+dove vivono giraffe|*|È l'animale più alto del mondo, oltre 5 metri, ma nel collo ha sette vertebre come noi. Vive solo in Africa, a sud del Sahara.
+dove vivono gli orsi polari|*|Vivono attorno al Mar Glaciale Artico: "Artico" viene dal greco "arktos", orso. La loro pelle è nera, e i peli sono trasparenti.
+dove vivono pinguini|ECU|Quello delle Galápagos è l'unico pinguino che vive all'equatore: lo aiutano le correnti fredde.
+dove vivono pinguini|ZAF NAM|È il pinguino africano: raglia come un asino. Vive qui grazie alla corrente fredda del Benguela.
+dove vivono pinguini|AUS|Ci vive il più piccolo di tutti, il pinguino minore blu, alto circa 30 cm. A Phillip Island ogni sera tornano a riva in fila.
+dove vivono pinguini|NZL|È il paese con più specie di pinguini, isole comprese: ce n'è anche uno con gli occhi gialli.
+dove vivono pinguini|CHL ARG PER|I pinguini di Humboldt e di Magellano prendono il nome dagli esploratori. Vivono qui grazie alle acque fredde e ricche di pesce.
+dove vivono tigri|*|In natura ne restano circa 5.000 o poco più: un secolo fa erano forse 100.000. Le strisce sono diverse per ognuna, come le nostre impronte.
+dove vivono tigri|RUS|È la tigre siberiana, che vive nella neve dell'Estremo Oriente. Negli anni Quaranta ne restavano poche decine: ora sono centinaia.
+dove vivono elefanti asiatici|*|Ha le orecchie più piccole di quello africano, e di solito solo i maschi hanno le zanne. Da migliaia di anni aiuta l'uomo nelle foreste e nelle feste.
+dove vivono renne|*|Renna e caribù sono lo stesso animale. È l'unico cervo in cui anche le femmine hanno le corna: quelle di Babbo Natale, d'inverno, dovrebbero essere femmine.
+dove vivono renne|GBR|Erano scomparse da secoli: nel 1952 un allevatore lappone le riportò in Scozia, sui monti Cairngorm.
+dove vivono renne|ISL|Le portarono dalla Norvegia nel Settecento, per sfamare la gente. Nessuno le allevò, e tornarono selvatiche.
+con tanti lama|*|Furono gli abitanti delle Ande ad addomesticarlo, migliaia di anni fa: porta pesi e dà lana. È un cugino del cammello, e se si arrabbia sputa.
+con un grattacielo|ARE|È il Burj Khalifa di Dubai, 828 metri: il più alto del mondo dal 2010.
+con un grattacielo|CHN|È il paese che ne ha di più. Il primo è la Shanghai Tower: 632 metri, ruotata su sé stessa per resistere al vento.
+con un grattacielo|SAU|È la torre dell'orologio della Mecca, 601 metri: il suo orologio è il più grande del mondo.
+con un grattacielo|MYS|È il Merdeka 118 di Kuala Lumpur, quasi 679 metri. "Merdeka" significa indipendenza.
+con un grattacielo|USA|È il One World Trade Center di New York: 1.776 piedi, come l'anno dell'indipendenza.
+con un grattacielo|KOR|È la Lotte World Tower di Seul, 555 metri, aperta nel 2017.
+con un grattacielo|TWN|È il Taipei 101, 508 metri. Una sfera da 660 tonnellate lo tiene fermo durante tifoni e terremoti.
+dove si può vedere l'aurora|*|Le particelle del Sole, guidate dal campo magnetico verso i poli, fanno brillare l'aria a oltre 100 km di altezza. Il verde è ossigeno.
+dove arrivava l'impero inca|*|L'impero, il più grande dell'America antica, univa le Ande con circa 40.000 km di strade. Non aveva la scrittura: teneva i conti con cordicelle annodate.
+dove vivevano i Maya|*|Costruirono piramidi, usarono lo zero e calcolarono con precisione il moto di Venere. Non sono scomparsi: oggi ci sono milioni di Maya.
+dove arrivò l'impero romano|*|Nel 117, con Traiano, l'impero arrivò alla massima estensione, dalla Scozia alla Mesopotamia. Le strade romane erano lunghe più di 80.000 km.
+che ha fatto atterrare|RUS|Ci riuscì per prima l'Unione Sovietica, con Luna 9, nel febbraio 1966.
+che ha fatto atterrare|USA|Ci riuscirono con Surveyor 1 nel giugno 1966. Tre anni dopo, con Apollo 11, ci portarono gli uomini.
+che ha fatto atterrare|CHN|Ci riuscì nel 2013. Nel 2019 fu la prima a posarsi sulla faccia nascosta.
+che ha fatto atterrare|IND|Ci riuscì nell'agosto 2023 con Chandrayaan-3, vicino al polo sud: nessuno era arrivato così in basso.
+che ha fatto atterrare|JPN|Ci riuscì nel gennaio 2024 con la sonda SLIM, che si posò a testa in giù ma funzionò lo stesso.
+dove si mangia con le bacchette|CHN|Le hanno inventate i cinesi oltre 3.000 anni fa, forse all'inizio per cucinare. Il cibo già tagliato a pezzetti cuoceva prima e risparmiava legna.
+dove si mangia con le bacchette|KOR PRK|Qui sono spesso di metallo, e il riso si mangia con il cucchiaio. L'uso arrivò dalla Cina.
+dove si mangia con le bacchette|JPN|Qui sono più corte e a punta, comode per il pesce. Non si piantano mai nel riso: si fa solo ai funerali.
+dove si mangia con le bacchette|*|L'uso arrivò dalla Cina, insieme a molta della cultura e della popolazione.
+dove si usa l'alfabeto cirillico|BGR|È nato qui, alla fine del IX secolo, tra gli allievi dei santi Cirillo e Metodio. Con la Bulgaria è diventato il terzo alfabeto dell'Unione europea.
+dove si usa l'alfabeto cirillico|KAZ KGZ TJK UZB MNG|Lo introdussero attorno al 1940, per influenza sovietica, al posto dell'alfabeto usato prima.
+dove si usa l'alfabeto cirillico|*|Prende il nome da san Cirillo, che nel IX secolo portò il cristianesimo agli slavi. Molte lettere vengono dal greco.
+dove si beve il mate|SYR LBN|Lo portarono a casa gli emigrati tornati dall'Argentina. Oggi la Siria è tra i paesi che ne comprano di più.
+dove si beve il mate|*|È un infuso di foglie che bevevano già i Guaraní. Si passa tutti la stessa tazza, con una cannuccia di metallo: rifiutare è quasi un'offesa.
+che ha vinto l'Eurovision|ITA|Ha vinto tre volte: Gigliola Cinquetti nel 1964, Toto Cutugno nel 1990 e i Måneskin nel 2021.
+che ha vinto l'Eurovision|CHE|Vinse la prima edizione, nel 1956, a Lugano. Nel 1988 vinse con una cantante canadese allora poco nota: Céline Dion.
+che ha vinto l'Eurovision|SWE|Ha vinto sette volte, record insieme all'Irlanda. La prima fu nel 1974 con gli ABBA.
+che ha vinto l'Eurovision|IRL|Ha vinto sette volte, e tre di fila: 1992, 1993 e 1994.
+che ha vinto l'Eurovision|UKR|Ha vinto tre volte. Nel 2022, durante la guerra, vinse la Kalush Orchestra con un mare di voti da casa.
+che ha vinto l'Eurovision|AUT|Vinse nel 1966, nel 2014 con Conchita Wurst e nel 2025 con JJ.
+che ha vinto l'Eurovision|PRT|Vinse nel 2017 con Salvador Sobral, dopo più di cinquant'anni di tentativi.
+che ha vinto l'Eurovision|FIN|Vinse nel 2006 con i Lordi, un gruppo rock vestito da mostri.
+che ha vinto l'Eurovision|ISR|Ha vinto quattro volte: è membro dell'unione delle TV europee, per questo gareggia.
+che ha vinto l'Eurovision|AZE|Vinse nel 2011. Per ospitare la gara costruì un palazzo nuovo sul Caspio.
+che ha vinto l'Eurovision|SRB|Vinse nel 2007, alla prima partecipazione da sola, con "Molitva", preghiera.
+che ha vinto l'Eurovision|*|La gara nacque nel 1956 per unire l'Europa del dopoguerra con la TV. Non si può votare per il proprio paese.
+che ha vinto gli Europei|ITA|Li ha vinti nel 1968, dopo una semifinale decisa con la monetina, e nel 2021 a Wembley, ai rigori.
+che ha vinto gli Europei|ESP|Li ha vinti quattro volte, più di tutti: 1964, 2008, 2012 e 2024.
+che ha vinto gli Europei|DEU|Li ha vinti tre volte: 1972, 1980 e 1996.
+che ha vinto gli Europei|FRA|Li ha vinti nel 1984, con nove gol di Platini, e nel 2000 contro l'Italia.
+che ha vinto gli Europei|RUS|L'Unione Sovietica vinse la prima edizione, nel 1960, con il portiere Jašin, "il ragno nero".
+che ha vinto gli Europei|CZE SVK|La Cecoslovacchia li vinse nel 1976 ai rigori: l'ultimo lo tirò Panenka, con un tocco morbido che ora porta il suo nome.
+che ha vinto gli Europei|NLD|Li ha vinti nel 1988, con un gol al volo di Van Basten.
+che ha vinto gli Europei|DNK|Li ha vinti nel 1992. Non si era qualificata: la chiamarono all'ultimo al posto della Jugoslavia, in guerra.
+che ha vinto gli Europei|GRC|Li ha vinti nel 2004, a sorpresa: nelle fasi finali non aveva mai vinto una partita.
+che ha vinto gli Europei|PRT|Li ha vinti nel 2016, con Ronaldo infortunato in finale e un gol di Éder ai supplementari.
+che ha vinto i mondiali|BRA|È quello che ne ha vinti di più: cinque, nel 1958, 1962, 1970, 1994 e 2002. È anche l'unico ad averli giocati tutti.
+che ha vinto i mondiali|ITA|Ne ha vinti quattro: 1934, 1938, 1982 e 2006.
+che ha vinto i mondiali|DEU|Ne ha vinti quattro: 1954, 1974, 1990 e 2014, con il famoso 7-1 al Brasile.
+che ha vinto i mondiali|ARG|Ne ha vinti tre: 1978, 1986 con Maradona e 2022 con Messi.
+che ha vinto i mondiali|FRA|Ne ha vinti due: 1998 e 2018. Deschamps c'era in tutti e due, prima da capitano e poi da allenatore.
+che ha vinto i mondiali|ESP|Ne ha vinti due: 2010, con il gol di Iniesta ai supplementari, e 2026.
+che ha vinto i mondiali|URY|Ne ha vinti due: 1930 e 1950. È il più piccolo tra i vincitori.
+che ha vinto i mondiali|GBR|L'Inghilterra ha vinto nel 1966, in casa, con un gol che forse non era entrato.
+dove si incontrano cammelli|AUS|Li portarono nell'Ottocento per esplorare il deserto. Poi arrivarono i camion e furono lasciati liberi: oggi è la più grande mandria selvatica del mondo.
+dove si incontrano cammelli|CHN MNG KAZ|È il cammello vero, con due gobbe, che resiste da meno 30 a più 40 gradi. Nel Gobi ne restano anche di selvatici, rarissimi.
+dove si incontrano cammelli|*|Quello con una gobba è il dromedario. Nella gobba non c'è acqua ma grasso: una riserva di energia. Può bere più di 100 litri in pochi minuti.
+dove a Natale è estate|*|La Terra è inclinata: a dicembre è l'emisfero sud a ricevere più sole. Più ci si allontana dall'equatore, più la differenza si sente.
+dove a Natale è estate|AUS NZL|La Terra è inclinata: a dicembre il sole batte di più sull'emisfero sud. Qui il pranzo di Natale si fa spesso in spiaggia o alla griglia.

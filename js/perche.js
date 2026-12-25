@@ -1,7 +1,7 @@
 // Il perché di ogni risposta: prende i dati veri del paese scelto e li mette a confronto con la domanda.
 // Ogni pezzo della domanda diventa una "prova" {ok, f}: f comincia con un verbo (il soggetto si aggiunge) oppure con la maiuscola.
-import{PAESI}from'../dati/paesi.js?v=9';
-import{FATTI,LINGUE}from'../dati/fatti.js?v=9';
+import{PAESI}from'../dati/paesi.js?v=10';
+import{FATTI,LINGUE}from'../dati/fatti.js?v=10';
 const P=Object.fromEntries(PAESI.map(p=>[p.id,{...p,...FATTI[p.id],nk:p.k,id:p.id,cap:FATTI[p.id].c}]));
 const num=n=>n.toLocaleString('it-IT',{useGrouping:'always'}),maiu=s=>s[0].toUpperCase()+s.slice(1);
 const con=p=>p.a?p.a+(p.a.endsWith("'")?'':' ')+p.n:p.n,di=p=>({il:'del ',lo:'dello ',la:'della ',"l'":"dell'",i:'dei ',gli:'degli ',le:'delle '}[p.a]||'di ')+p.n;
@@ -101,20 +101,44 @@ function prove(p,q){const i=q.id,m=i.split('-'),x=P[m[1]];
  return null}
 for(const p of Object.values(P)){p.v2=FATTI[p.id].v;p.v=PAESI.find(x=>x.id==p.id).v}
 
-const NOMI={18:'La sua bandiera',19:'La sua forma'};
+// --- il testo enciclopedico per le risposte giuste: si carica in sottofondo, senza bloccare il gioco ---
+let S=null;export const pronto=import('../dati/sapere.js?v=10').then(m=>{S=m.SAPERE},()=>{});
+const NOME=0,BAND=1,CAP=2,TERRA=3,CHI={GBR:['i britannici','britannica'],FRA:['i francesi','francese'],ESP:['gli spagnoli','spagnola'],PRT:['i portoghesi','portoghese'],BEL:['i belgi','belga'],NLD:['gli olandesi','olandese'],AUS:['gli australiani','australiana'],NZL:['i neozelandesi','neozelandese'],ZAF:['i sudafricani','sudafricana']};
+// l'origine del nome va annunciata: "Viene dal fiume Indo" da solo non si capisce
+const origine=t=>'Origine del nome: '+(/^(Viene|Forse|Dal?|Dalla|Dall'|Dai|Dagli|Significa|Il|La|Lo|Un|Una|È|È|Come|Prende|Porta|Era|Unisce|I|Per|Sta|Secondo|Compare|Inventato|Si|Incerta:?|Incerta,|Nella|Sette|Fu)(?= )|^(Dall'|L'orig)/.test(t)?t[0].toLowerCase()+t.slice(1):t);
+const governo=(p,come)=>{const c=S.c[p.id];if(!c)return'';const[chi,agg]=CHI[c[0]],[,a]=c;return['CAN','AUS','NZL','ZAF'].includes(p.id)?`Era una colonia ${agg}, autonoma dal ${a}${come?', e '+come:''}.`:['TON','BRN','MDV'].includes(p.id)?`Fu un protettorato britannico fino al ${a}${come?', e '+come:''}.`:`${maiu(chi)} governarono qui fino al ${a}${come?', e '+come:''}.`};
+// restituisce [testo, vero se il testo basta da solo senza ripetere la domanda]
+export function sapere(q,p){if(!S)return['',false];const t=[...S.p[p.id]],i=q.id,m=i.split('-');t[NOME]=origine(t[NOME]);
+ if(q.r){const v=q.r.find(x=>x[0].split(' ').includes(p.id))?.[1];return[q.s==18?t[BAND]:q.s==19?t[TERRA]:q.s==20?t[CAP]:q.s==21||q.s==22?t[NOME]:S.i[v]||'',true]}
+ const dk=S.d[i]?i:Object.keys(S.d).find(k=>k.includes(' ')&&q.t.startsWith(k)),d=k=>S.d[k]?.[p.id]?[S.d[k][p.id],true]:S.d[k]?.['*']?[S.d[k]['*'],false]:null;
+ if(m[0]=='lin'||/^lin...$/.test(m[0])){const k=m[0]=='lin'?m[1]:m[0].slice(3);return d('lin-'+k)||[governo(p,`con loro arrivò ${LN[k]}`),false]}
+ if(i=='sinistra'||m[0]=='sin')return d('sinistra')||[governo(p,'con loro arrivò la guida a sinistra'),false];
+ if(i=='commonwealth')return d(i)||[governo(p)+' Il Commonwealth riunisce 56 paesi, quasi tutti ex colonie, che hanno scelto di restare in contatto.',false];
+ if(i=='exspagna'||i=='exporto')return[governo(p)+' '+t[NOME],true];
+ if(m[0]=='re')return d('re')||['',false];
+ if(dk){const x=d(dk)||['',false];if(['atomica','nato','asean','ue','euro','urss','jugo'].includes(dk))x[1]=false;return x}
+ if(m[0]=='b'||/^col/.test(m[0])||['mezzaluna','croce','jack','sole','animale','arancio'].includes(i))return[t[BAND],false];
+ if(/^ini/.test(m[0])||['lett','con','fine'].includes(m[0])||['consonante','doppi','stan','land','santo','stessa','univoc','doppia','punti','e','isole','due','tre'].includes(i))return[t[NOME],false];
+ if(/^cap/.test(m[0])||['clett','cugual','cduep','vic','lon','nord','sud','lat41','lat40e','eq5'].includes(m[0]))return[t[CAP],false];
+ return[t[TERRA],false]}
+// vero se la curiosità ripete quello che la spiegazione ha già detto
+const parole=s=>new Set(norma(s).match(/[A-Z]{5,}|\d{2,}/g)||[]);
+export const ripete=(curio,t)=>{const a=[...parole(curio)],b=parole(t),n=a.filter(w=>b.has(w)||[...b].some(x=>x.slice(0,5)==w.slice(0,5))).length;return n>=2&&n/a.length>=.4};
+
 // q domanda, id paese scelto. Restituisce {ok, t}: t è la spiegazione
-export function perche(q,id){const p=P[id],si=q.ok.includes(id),Con=maiu(con(p));
+export function perche(q,id){const p=P[id],si=q.ok.includes(id),Con=maiu(con(p)),[sa,solo]=si?sapere(q,p):['',false],poi=sa&&' '+sa;
  if(q.r){const v=q.r.find(x=>x[0].split(' ').includes(id))?.[1];
-  if(q.s==18)return{ok:si,t:si?'Era una delle cinque bandiere.':`La bandiera ${di(p)} è quella qui sopra: non era tra le cinque.`};
-  if(q.s==19)return{ok:si,t:si?'La sua forma era una delle cinque.':`La forma ${di(p)} non era tra le cinque.`};
-  if(q.s==20)return{ok:si,t:si?`${v} è la sua capitale.`:`La capitale è ${p.cap[0]}, che non era tra le cinque.`};
-  if(q.s==21)return{ok:si,t:si?'Era uno dei cinque paesi da trovare.':`Bisognava trovare ${elenco(q.r.map(x=>x[1])).replace(/ e (?=[^ ].*$)/,' o ')}.`};
-  if(q.s==22)return{ok:si,t:si?`L'indizio era: ${v}`:`Nessuno dei cinque indizi parlava ${di(p)}.`};
-  return{ok:si,t:si?`${Con} ${tanti(p)?'sono':'è'} il paese ${v}.`:`Nessuno dei cinque indizi portava ${di(p).replace(/^d(i |el|ei|egli)/,(_,x)=>({'i ':'a ',el:'al',ei:'ai',egli:'agli'}[x]))}.`}}
+  if(q.s==18)return{ok:si,t:si?sa||'Era una delle cinque bandiere.':`La bandiera ${di(p)} è quella qui sopra: non era tra le cinque.`};
+  if(q.s==19)return{ok:si,t:si?sa||'La sua forma era una delle cinque.':`La forma ${di(p)} non era tra le cinque.`};
+  if(q.s==20)return{ok:si,t:si?`${v} è la sua capitale.${poi}`:`La capitale è ${p.cap[0]}, che non era tra le cinque.`};
+  if(q.s==21)return{ok:si,t:si?sa||'Era uno dei cinque paesi da trovare.':`Bisognava trovare ${elenco(q.r.map(x=>x[1])).replace(/ e (?=[^ ].*$)/,' o ')}.`};
+  if(q.s==22)return{ok:si,t:si?v+poi:`Nessuno dei cinque indizi parlava ${di(p)}.`};
+  return{ok:si,t:si?sa||`${Con} ${tanti(p)?'sono':'è'} il paese ${v}.`:`Nessuno dei cinque indizi portava ${di(p).replace(/^d(i |el|ei|egli)/,(_,x)=>({'i ':'a ',el:'al',ei:'ai',egli:'agli'}[x]))}.`}}
  const rif=q.id.match(/^(?:conf|confm|confs|due|come|popo|piup|piua|mena|vic|nord|sud)-([A-Z]{3})(?:-([A-Z]{3}))?/);
  if(!si&&(rif&&(rif[1]==id||rif[2]==id)||(q.id=='lat41'||/^(grande|pieno)-/.test(q.id))&&id=='ITA'))return{ok:false,t:`${Con} ${tanti(p)?'erano':'era'} già nella domanda: ne serviva un altro.`};
  let v=prove(p,q);
- if(v){const ok=v.every(x=>x.ok);if(!ok)v=v.filter(x=>!x.ok);let sogg=true;return{ok,t:v.map(x=>{if(/^\p{Lu}/u.test(x.f))return x.f+'.';const f=accorda(p,x.f.replace(/^non /,''));const s=(x.f.startsWith('non ')?'non ':'')+f;const r=sogg?`${Con} ${s}.`:maiu(s)+'.';sogg=false;return r}).join(' ')}}
+ if(v){const ok=v.every(x=>x.ok);if(!ok)v=v.filter(x=>!x.ok);else if(v.length>1&&sa&&/^si trova /.test(v[0].f))v=v.slice(1);let sogg=true;return{ok,t:v.map(x=>{if(/^\p{Lu}/u.test(x.f))return x.f+'.';const f=accorda(p,x.f.replace(/^non /,''));const s=(x.f.startsWith('non ')?'non ':'')+f;const r=sogg?`${Con} ${s}.`:maiu(s)+'.';sogg=false;return r}).join(' ')+poi}}
  // elenchi: mari, monti, organizzazioni, sport... si ripete la domanda in positivo o in negativo
+ if(sa&&solo)return{ok:si,t:sa};
  const nota=q.n&&!si?' '+q.n.replace(/ ?(I paesi a cavallo tra due continenti valgono in entrambi|Vale il nome in italiano, senza articolo)\./g,'').trim():'';
- const t=q.t.replace(/^che /,'').replace(si?/$^/:/, almeno in parte$/,'');return{ok:si,t:(q.t.startsWith('che ')?`${Con} ${si?'':'non '}${accorda(p,t)}.`:`${Con} ${si?'':'non '}${tanti(p)?'sono':'è'} tra i paesi ${q.t}.`)+(nota.trim()?` (${nota.trim().replace(/\.$/,'')}.)`:'')}}
+ const t=q.t.replace(/^che /,'').replace(si?/$^/:/, almeno in parte$/,'');return{ok:si,t:(q.t.startsWith('che ')?`${Con} ${si?'':'non '}${accorda(p,t)}.`:`${Con} ${si?'':'non '}${tanti(p)?'sono':'è'} tra i paesi ${q.t}.`)+(nota.trim()?` (${nota.trim().replace(/\.$/,'')}.)`:'')+poi}}

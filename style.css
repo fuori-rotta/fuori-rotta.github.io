@@ -131,7 +131,7 @@ dd{margin:0;font-weight:800;line-height:1.2}
 .rarita{display:inline-block;background:var(--c,var(--sole));border-radius:.6rem;padding:.05rem .55rem;margin-top:.25rem;font-weight:800;font-size:.95rem}
 .perche{margin:.8rem 0 0;padding:.5rem .85rem .6rem;border-radius:1rem;background:linear-gradient(90deg,var(--c) .5rem,var(--carta2) .5rem);padding-left:1.25rem;line-height:1.35}
 .perche b{font:400 1.1rem/1.2 var(--titolo)}
-.perche p{user-select:text;font-weight:700}
+.perche p{user-select:text;font-weight:500}
 .curio{margin:.8rem 0 .5rem;user-select:text}
 .dati{color:var(--tenue);font-size:.95rem}
 .altre{margin:.9rem 0 .5rem;font:400 1.15rem/1.2 var(--titolo)}

@@ -203,6 +203,13 @@ fs.mkdirSync(path.join(R,'dati'),{recursive:true});
  for(const i of ids){const p=P[i];for(const l of p.lingue)LN[l]??=MANO[l]||it('language',l);
   fatti[i]={k:p.cont,s:+!!p.mare,i:+isole.includes(i),c:p.cap,x:p.xy.map(n=>+n.toFixed(2)),b:p.col,l:p.lingue,v:p.mon.filter(m=>!['KID','TVD'].includes(m)).map(m=>it('currency',m)),e:['ue','euro','nato','re','sinistra'].filter(k=>LISTE[k].includes(i))}}
  fs.writeFileSync(path.join(R,'dati','fatti.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const LINGUE='+JSON.stringify(LN)+';\nexport const FATTI='+JSON.stringify(fatti)+';\n')}
+// testi enciclopedici per le risposte giuste (js/perche.js li sceglie con "sapere")
+{const L=(f,n)=>fs.readFileSync(path.join(__dirname,f),'utf8').trim().split(/\r?\n/).filter(l=>l[0]!='#').map(l=>{const r=l.split('|');if(r.length!=n||r.some(x=>!x))throw Error(f+': '+l);return r}),SA={i:{},p:{},d:{},c:{}};
+ const pop=L('perche-pop.txt',4);for(const q of U)if(q.id.startsWith('pop-')){const r=pop.filter(r=>r[0].split(' ').sort().join()==[...q.ok].sort().join()&&q.t.startsWith(r[1]));if(r.length!=1||SA.i[q.t])throw Error('spiegazione indizio: '+q.t);SA.i[q.t]=r[0][3]}
+ for(const[c,...t]of L('perche-paesi.txt',5))SA.p[c]=t;for(const i of ids)if(!SA.p[i])throw Error('spiegazione paese '+i);
+ for(const[k,c,t]of L('perche-domande.txt',3)){if(!Q.some(q=>q.id==k||q.t.startsWith(k))&&!/^lin-/.test(k))throw Error('spiegazione senza domanda: '+k);for(const x of c.split(' ')){if(x!='*'&&!P[x])throw Error(k+' '+x);(SA.d[k]??={})[x]=t}}
+ for(const[c,g,a]of L('colonie.txt',3)){if(!P[c])throw Error(c);SA.c[c]=[g,+a]}
+ fs.writeFileSync(path.join(R,'dati','sapere.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const SAPERE='+JSON.stringify(SA)+';\n')}
 fs.writeFileSync(path.join(R,'dati','paesi.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const PAESI='+JSON.stringify(paesi)+';\nexport const DOMANDE='+JSON.stringify(Q)+';\n');
 console.log('domande',Q.length,'| bambini',Q.filter(q=>q.l.includes('b')).length,'ragazzi',Q.filter(q=>q.l.includes('r')).length,'adulti',Q.filter(q=>q.l.includes('a')).length);
 if(process.argv[3])for(const q of Q)console.log(q.s,q.l,q.id,'|',q.t,'|',q.ok.length,q.ok.map((o,k)=>P[o].nome+q.liv[k]).join(', '));
