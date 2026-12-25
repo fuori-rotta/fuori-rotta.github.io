@@ -1,0 +1,427 @@
+# famiglia|livello (b bambini+ragazzi, t tutti, r ragazzi+adulti, a adulti)|difficoltà 0-4|paesi|testo|nota
+cibo|b|0|ITA|dove è nata la pizza
+cibo|b|0|JPN|del sushi
+cibo|b|0|MEX|dei tacos e del guacamole
+cibo|b|0|ESP|della paella
+cibo|b|0|FRA|della baguette
+cibo|b|1|GBR|del fish and chips
+cibo|b|1|CAN|dello sciroppo d'acero
+cibo|b|0|CHN|degli involtini primavera
+cibo|b|1|DEU|dei bretzel
+cibo|t|1|CHE|della fonduta di formaggio
+cibo|t|1|BEL|che dice di aver inventato le patatine fritte
+cibo|t|1|TUR|del döner kebab
+cibo|t|1|GRC|della moussaka e dello tzatziki
+cibo|r|1|KOR|del kimchi
+cibo|r|2|VNM|del pho, la zuppa di spaghetti di riso
+cibo|r|1|THA|del pad thai
+cibo|r|1|IND|del pollo tandoori
+cibo|r|2|PER|del ceviche, il pesce marinato nel lime
+cibo|r|1|ARG|dell'asado e delle empanadas
+cibo|r|1|HUN|del goulash
+cibo|t|1|AUT|della Sachertorte
+cibo|r|2|PRT|dei pastéis de nata
+cibo|r|1|NLD|del formaggio Gouda
+cibo|r|2|BRA|della feijoada
+cibo|r|2|IDN|del nasi goreng
+cibo|r|2|TWN|dove è nato il bubble tea
+cibo|r|2|CUB|del mojito
+cibo|r|2|MAR|del tajine
+cibo|r|2|IRL|della birra Guinness
+cibo|r|2|CZE|dove è nata la birra Pilsner
+cibo|r|3|MDG|che coltiva la maggior parte della vaniglia del mondo
+cibo|b|1|SWE|delle polpettine dell'IKEA
+cibo|a|3|POL|dei pierogi
+cibo|a|3|UKR|del borsch, riconosciuto dall'UNESCO
+cibo|a|3|GEO|del khachapuri, il pane con formaggio e uovo
+cibo|a|3|ETH|dell'injera, la focaccia spugnosa che fa da piatto
+cibo|a|3|TUN|dell'harissa
+cibo|a|3|LBN|del tabbouleh
+cibo|a|2|CAN|della poutine, patatine con formaggio e salsa
+cibo|a|2|AUS|della Vegemite
+cibo|a|3|JAM|del jerk chicken
+cibo|a|3|DNK|dello smørrebrød
+cibo|a|3|NOR|del brunost, il formaggio marrone
+cibo|a|3|ISL|dello squalo fermentato
+cibo|a|3|SGP|del chili crab
+cibo|a|4|MYS|del nasi lemak
+cibo|a|4|PHL|dell'adobo di pollo e del lechon
+cibo|a|4|SLV|delle pupusas
+cibo|a|4|EGY|del koshari, pasta con riso e lenticchie
+cibo|a|3|KOR|del bibimbap
+cibo|a|4|BGR|che dà il nome al batterio dello yogurt
+cibo|a|4|SYR|del sapone di Aleppo
+cibo|r|3|ECU|da cui viene davvero il cappello Panama
+cibo|r|3|ETH|dove, secondo la leggenda, una capra scoprì il caffè
+musica|b|0|KOR|del K-pop e dei BTS
+musica|b|0|ITA|dei Måneskin
+musica|b|1|BRA|del samba
+musica|b|1|ARG|del tango
+musica|b|1|ESP|del flamenco
+musica|b|1|COL|di Shakira
+musica|b|0|USA|di Taylor Swift
+musica|t|1|CAN|di Justin Bieber
+musica|r|1|JAM|di Bob Marley
+musica|r|0|GBR|dei Beatles
+musica|r|1|SWE|degli ABBA
+musica|r|1|AUT|di Mozart
+musica|r|1|DEU|di Beethoven
+musica|r|2|BRB|di Rihanna
+musica|r|2|AUS|degli AC/DC
+musica|r|2|IRL|degli U2
+musica|r|2|FRA|dei Daft Punk
+musica|r|2|POL|di Chopin
+musica|r|2|DOM|della bachata
+musica|r|2|CUB|del Buena Vista Social Club
+musica|r|1|ZAF|dove Shakira cantò "Waka Waka" ai mondiali
+musica|r|1|ESP|di Rosalía
+musica|r|3|TTO|dove i tamburi si fanno con i bidoni di petrolio
+musica|a|2|ISL|di Björk
+musica|a|2|NOR|degli a-ha di "Take On Me"
+musica|a|2|PRT|del fado
+musica|a|3|DNK|degli Aqua di "Barbie Girl"
+musica|a|3|NZL|di Lorde
+musica|a|3|KOS|da cui viene la famiglia di Dua Lipa
+musica|a|3|MDA|degli O-Zone di "Dragostea din tei"
+musica|a|3|NGA|di Burna Boy e dell'afrobeats
+musica|a|3|CPV|di Cesária Évora
+musica|a|4|MLI|di Ali Farka Touré, il blues del deserto
+musica|a|4|SEN|di Youssou N'Dour, quello di "7 Seconds"
+musica|a|2|BEL|di Stromae
+musica|a|3|GRC|di Vangelis, che scrisse "Momenti di gloria"
+schermo|b|0|JPN|di Totoro
+schermo|b|0|USA|di Hollywood
+schermo|b|0|GBR|di Harry Potter
+schermo|b|0|GBR|di Peppa Pig
+schermo|b|0|ITA|di Pinocchio
+schermo|b|1|FRA|di Ratatouille
+schermo|b|1|MEX|del cartone "Coco"
+schermo|b|1|COL|del cartone "Encanto"
+schermo|b|1|BRA|del cartone "Rio"
+schermo|b|1|AUS|dove nuota Nemo
+schermo|b|1|MDG|dove naufragano Alex il leone e i suoi amici
+schermo|b|1|CHN|di Mulan
+schermo|b|1|CHN|di Kung Fu Panda
+schermo|b|1|GRC|di Hercules
+schermo|b|1|CHE|di Heidi
+schermo|b|1|SWE|di Pippi Calzelunghe
+schermo|b|1|NOR|che ha ispirato il regno di "Frozen"
+schermo|b|1|DNK|della favola della Sirenetta
+schermo|b|2|PER|da cui arriva l'orso Paddington
+schermo|b|1|BEL|dei Puffi
+schermo|b|1|FRA|di Asterix
+schermo|b|1|ROU|del conte Dracula
+schermo|b|1|EGY|del faraone nel cartone "Il principe d'Egitto"
+schermo|b|0|JPN|di Dragon Ball e One Piece
+schermo|t|1|NZL|dove è stato girato "Il Signore degli Anelli"
+schermo|r|1|IND|di Bollywood
+schermo|r|1|KOR|di Squid Game
+schermo|r|1|ESP|della Casa di carta
+schermo|r|2|BEL|di Tintin
+schermo|r|2|ARG|di Mafalda
+schermo|r|2|TUN|dove si gira il pianeta di Luke in "Star Wars"
+schermo|r|2|HRV|della vera Approdo del Re del "Trono di Spade"
+schermo|r|2|JOR ARE|del deserto di "Dune"
+schermo|r|2|GRC|dell'isola di "Mamma Mia!"
+schermo|r|2|JAM|della squadra di bob di "Cool Runnings"
+schermo|r|2|POL|dello scrittore di "The Witcher"
+schermo|r|2|KAZ|da cui dice di venire Borat
+schermo|r|2|DEU|dei fratelli Grimm
+schermo|a|2|KOR|di "Parasite", primo film non in inglese a vincere l'Oscar principale
+schermo|a|3|MLT|del villaggio di Popeye, ancora in piedi
+schermo|a|3|THA|della spiaggia di "The Beach"
+schermo|a|2|AUT|di "Tutti insieme appassionatamente"
+schermo|a|3|RWA|di "Hotel Rwanda"
+schermo|a|3|DZA|della battaglia raccontata da Gillo Pontecorvo
+schermo|a|3|IRL|dell'isola dove si nasconde il vecchio Luke Skywalker
+schermo|a|3|ISL|del pianeta ghiacciato di "Interstellar"
+schermo|a|2|ARG|di Evita
+schermo|a|2|SWE|del regista Ingmar Bergman
+schermo|a|3|DNK|di Lars von Trier
+schermo|a|3|IRN|del film "Persepolis"
+schermo|a|3|KHM|del tempio di "Tomb Raider"
+giochi|b|0|JPN|di Super Mario
+giochi|b|0|JPN|dei Pokémon
+giochi|b|1|SWE|dove è nato Minecraft
+giochi|b|1|DNK|dei LEGO
+giochi|b|1|FIN|degli Angry Birds
+giochi|b|1|FIN|dove hanno creato Brawl Stars
+giochi|b|0|USA|di Fortnite e Roblox
+giochi|t|1|JPN|della PlayStation
+giochi|r|1|RUS|dove è nato Tetris
+giochi|r|1|HUN|del cubo di Rubik
+giochi|r|1|CHN|dove è nato TikTok
+giochi|r|1|SWE|dove è nato Spotify
+giochi|r|2|FRA|di Assassin's Creed
+giochi|r|2|GBR|di Lara Croft
+giochi|r|2|VNM|dell'inventore di Flappy Bird
+giochi|r|2|POL|di "Cyberpunk 2077"
+giochi|r|1|KOR|di Samsung
+giochi|r|1|SWE|di Candy Crush
+giochi|r|2|CHN|di Genshin Impact
+giochi|a|3|EST|dove hanno sviluppato Skype
+giochi|a|3|BLR|dove è nato "World of Tanks"
+giochi|a|3|CZE|di "Kingdom Come: Deliverance"
+giochi|a|3|UKR|di "S.T.A.L.K.E.R."
+giochi|a|3|TWN|di ASUS e Acer
+giochi|a|2|GBR|dove hanno creato "Grand Theft Auto"
+giochi|a|2|FIN|dei telefoni Nokia
+giochi|a|2|IND|dove sono nati gli scacchi, secondo quasi tutti gli storici
+sport|b|0|ARG|di Messi e Maradona
+sport|b|0|PRT|di Cristiano Ronaldo
+sport|b|0|FRA|di Mbappé
+sport|b|1|NOR|di Haaland
+sport|b|0|BRA|di Pelé e Neymar
+sport|b|0|ITA|di Jannik Sinner
+sport|b|1|JAM|di Usain Bolt
+sport|b|1|SRB|di Novak Djokovic
+sport|b|0|ESP|di Nadal e Alcaraz
+sport|b|1|GRC|dove sono nate le Olimpiadi
+sport|b|0|USA|dell'NBA
+sport|b|1|NZL|della haka degli All Blacks
+sport|b|0|JPN|del sumo
+sport|b|0|FRA|del Tour e della maglia gialla
+sport|b|1|MEX|dei lottatori mascherati
+sport|t|1|CHE|di Roger Federer
+sport|r|1|HRV|di Luka Modrić
+sport|r|1|EGY|di Mohamed Salah
+sport|r|1|POL|di Robert Lewandowski
+sport|r|1|BEL|di De Bruyne e Lukaku
+sport|r|1|NLD|di Max Verstappen
+sport|r|1|GBR|di Lewis Hamilton
+sport|r|2|GEO|di Kvaratskhelia
+sport|r|2|NGA|di Victor Osimhen
+sport|r|2|SVN|di Pogačar e Dončić
+sport|r|1|SWE|di Ibrahimović
+sport|r|1|KOR|del taekwondo
+sport|r|1|THA|della muay thai
+sport|r|2|SEN|di Sadio Mané
+sport|r|2|DZA|di Riyad Mahrez
+sport|r|2|MAR|prima squadra africana in semifinale ai mondiali
+sport|r|2|KEN|di Eliud Kipchoge, re della maratona
+sport|r|1|MCO|del Gran Premio tra gli yacht
+sport|r|2|BIH|di Edin Džeko
+sport|r|2|SVK|di Marek Hamšík
+sport|r|2|UKR|di Andriy Shevchenko
+sport|r|2|CZE|di Pavel Nedvěd
+sport|r|2|GRC|di Giannis Antetokounmpo
+sport|r|1|URY|che ospitò il primo mondiale di calcio
+sport|r|2|COL|di James Rodríguez
+sport|a|2|CMR|di Samuel Eto'o
+sport|a|2|CIV|di Didier Drogba
+sport|a|3|LBR|di George Weah, Pallone d'oro e poi presidente
+sport|a|2|ETH|di Abebe Bikila, che vinse scalzo a Roma
+sport|a|3|TGO|di Emmanuel Adebayor
+sport|a|3|GAB|di Aubameyang
+sport|a|3|ARM|di Henrikh Mkhitaryan
+sport|a|2|HUN|di Ferenc Puskás
+sport|a|3|BGR|di Hristo Stoichkov
+sport|a|2|ROU|di Nadia Comăneci, la prima ginnasta da 10
+sport|a|3|MKD|di Goran Pandev
+sport|a|3|PHL|del pugile Manny Pacquiao
+sport|a|3|LVA|di Kristaps Porziņģis
+sport|a|2|FIN|di Kimi Räikkönen
+sport|a|3|COD|dove Ali sconfisse Foreman nel 1974
+sport|a|3|GHA|di Michael Essien
+sport|a|3|TTO|di Dwight Yorke
+sport|a|2|CHL|di Alexis Sánchez e Vidal
+sport|a|3|CRI|di Keylor Navas
+animali|b|0|AUS|dei canguri e dei koala
+animali|b|0|CHN|dei panda giganti
+animali|b|1|MDG|dei lemuri
+animali|b|1|NZL|dell'uccello kiwi
+animali|b|2|IDN|del drago di Komodo
+animali|r|2|ECU|delle tartarughe giganti delle Galápagos
+animali|r|2|MUS|dove viveva il dodo
+animali|r|2|CRI|dei bradipi e della "pura vida"
+animali|r|3|BWA|con più elefanti al mondo
+animali|a|4|BTN|del takin, animale nazionale mezzo capra e mezzo mucca
+animali|a|3|JPN|delle scimmie che fanno il bagno nelle terme
+animali|a|3|AUS|dell'ornitorinco
+luoghi|b|0|FRA|della Torre Eiffel
+luoghi|b|0|ITA|del Colosseo
+luoghi|b|0|EGY|delle piramidi e della Sfinge
+luoghi|b|0|CHN|della Grande muraglia
+luoghi|b|0|USA|della Statua della Libertà
+luoghi|b|0|GBR|del Big Ben
+luoghi|b|1|IND|del Taj Mahal
+luoghi|b|1|GRC|del Partenone
+luoghi|b|0|NLD|dei mulini a vento e dei tulipani
+luoghi|b|1|BRA|del Cristo con le braccia aperte
+luoghi|b|1|RUS|della cattedrale con le cupole a cipolla colorate
+luoghi|b|1|JPN|del monte Fuji
+luoghi|b|1|PER|di Machu Picchu
+luoghi|b|2|CHL|delle grandi teste di pietra dell'Isola di Pasqua
+luoghi|b|1|ARE|del grattacielo più alto del mondo
+luoghi|b|2|TZA|del Kilimangiaro
+luoghi|b|1|AUS|del teatro a forma di vele
+luoghi|t|1|ESP|della Sagrada Família
+luoghi|t|1|VAT|della Cappella Sistina
+luoghi|t|1|USA|del Grand Canyon
+luoghi|r|1|JOR|di Petra, la città scavata nella roccia
+luoghi|r|1|KHM|di Angkor Wat
+luoghi|r|1|DEU|della Porta di Brandeburgo
+luoghi|r|1|TUR|di Santa Sofia e delle mongolfiere in Cappadocia
+luoghi|r|1|GBR|di Stonehenge
+luoghi|r|1|MEX|di Chichén Itzá
+luoghi|r|1|CZE|del Ponte Carlo
+luoghi|r|2|MYS|delle torri Petronas
+luoghi|r|2|SGP|dell'hotel con la nave sul tetto
+luoghi|r|2|BEL|dell'Atomium e del Manneken Pis
+luoghi|r|2|BOL|del deserto di sale che diventa uno specchio
+luoghi|r|2|VNM|della baia di Ha Long
+luoghi|r|2|IRL|delle scogliere di Moher
+luoghi|r|1|IDN|di Bali
+luoghi|r|2|VEN|della cascata più alta del mondo
+luoghi|r|1|PAN|del canale che unisce due oceani
+luoghi|r|2|ISL|della Laguna Blu
+luoghi|r|2|SAU|della Mecca
+luoghi|r|2|ETH|delle chiese scavate nella roccia a Lalibela
+luoghi|r|1|DNK|della statua della Sirenetta
+luoghi|r|2|MAR|della città blu, Chefchaouen
+luoghi|a|3|MMR|dei duemila templi di Bagan
+luoghi|a|3|LKA|della rocca di Sigiriya
+luoghi|a|3|MLI|della moschea di fango di Djenné
+luoghi|a|3|IRN|di Persepoli
+luoghi|a|3|UZB|di Samarcanda e del Registan
+luoghi|a|3|GTM|di Tikal
+luoghi|a|3|SDN|delle piramidi di Meroe
+luoghi|a|3|TUN|dell'anfiteatro di El Jem
+luoghi|a|3|LBY|di Leptis Magna
+luoghi|a|3|LBN|dei templi di Baalbek
+luoghi|a|2|SVN|del lago di Bled, con la chiesa sull'isola
+luoghi|a|3|MNE|delle Bocche di Cattaro
+luoghi|a|3|POL|della miniera di sale di Wieliczka
+luoghi|a|3|BGR|del monastero di Rila
+luoghi|a|3|NAM|della Skeleton Coast
+luoghi|a|4|PHL|delle Colline di cioccolato
+luoghi|a|4|SYR|di Palmira
+luoghi|a|4|LAO|della piana delle Giare
+genio|b|0|ITA|di Leonardo da Vinci
+genio|b|0|FRA|di Napoleone
+genio|b|1|NLD|di Van Gogh
+genio|b|1|DEU|di Albert Einstein
+genio|b|1|EGY|di Cleopatra e Tutankhamon
+genio|b|1|CHN|dove hanno inventato la carta e i fuochi d'artificio
+genio|b|1|ITA|della Ferrari
+genio|b|0|ITA|della Nutella
+genio|b|1|DEU|delle caramelle Haribo
+genio|b|1|DEU|dove è nata l'automobile
+genio|b|1|SWE|dell'IKEA
+genio|b|1|DNK|di Andersen, quello del "Brutto anatroccolo"
+genio|b|1|RUS|delle matrioske
+genio|b|1|SWE|di Greta Thunberg
+genio|t|1|ARG|di papa Francesco
+genio|t|1|FIN|della sauna
+genio|r|1|FRA|dove è nato il cinema
+genio|r|1|JPN|dove hanno inventato il karaoke
+genio|r|1|JPN|dove sono nate le emoji
+genio|r|1|DEU|della stampa di Gutenberg
+genio|r|1|GBR|di Shakespeare
+genio|r|1|ESP|di Picasso e Dalí
+genio|r|1|ZAF|di Nelson Mandela
+genio|r|1|IND|di Gandhi
+genio|r|1|MEX|di Frida Kahlo
+genio|r|1|POL|di Copernico e Marie Curie
+genio|r|1|NOR|del pittore dell'"Urlo"
+genio|r|1|SWE|dell'inventore della dinamite
+genio|r|2|PAK|di Malala
+genio|r|2|MKD|dove è nata Madre Teresa
+genio|r|2|IRQ|dell'antica Babilonia
+genio|r|1|RUS|di Gagarin, il primo uomo nello spazio
+genio|r|1|ESP|di Zara
+genio|r|2|AUT|della Red Bull in lattina
+genio|r|1|CHE|del Toblerone e dei Rolex
+genio|r|2|CZE|delle auto Škoda
+genio|r|2|ROU|delle auto Dacia
+genio|r|2|BRA|delle infradito Havaianas
+genio|r|2|TUR|dove è nato san Nicola, cioè Babbo Natale
+genio|r|2|MNG|di Gengis Khan
+genio|a|3|HRV|dove si trova oggi il villaggio natale di Nikola Tesla
+genio|a|2|COL|di García Márquez
+genio|a|2|CZE|di Kafka
+genio|a|2|AUT|di Freud
+genio|a|3|HUN|dell'inventore della penna biro
+genio|a|2|NLD JPN|dove è nato il CD
+genio|a|3|CHE|dell'inventore del velcro
+genio|a|3|SWE|della cintura di sicurezza a tre punti
+genio|a|3|AUS|dell'inventore della scatola nera degli aerei
+genio|a|3|CAN|dove fu scoperta l'insulina
+genio|a|3|CZE|dove è nata la parola "robot"
+genio|a|3|NPL|dove è nato Buddha
+genio|a|3|ISL|che elesse la prima presidente donna, nel 1980
+genio|a|3|VEN|di Simón Bolívar
+genio|a|2|CHL|di Pablo Neruda e Isabel Allende
+genio|a|3|NGA|di Chinua Achebe e Wole Soyinka
+genio|a|3|PRT|di José Saramago
+feste|b|1|MEX|del Giorno dei morti con i teschi colorati
+feste|b|0|CHN|del Capodanno con i draghi
+feste|b|1|IND|della festa in cui ci si lancia polvere colorata
+feste|b|1|BRA|del carnevale più famoso del mondo
+feste|b|1|FIN|dove abita Babbo Natale, a Rovaniemi
+feste|b|1|IRL|della festa di san Patrizio, tutta verde
+feste|b|0|USA|del Giorno del ringraziamento
+feste|b|1|JPN|della festa dei ciliegi in fiore
+feste|r|1|DEU|dell'Oktoberfest
+feste|r|1|ESP|della battaglia dei pomodori
+feste|r|2|IRL|da cui viene Halloween
+feste|r|2|THA|del capodanno con le pistole ad acqua
+feste|a|2|SWE|dove si balla attorno a un palo per il Midsommar
+feste|a|4|VUT|dove ci si tuffa da torri di legno legati alle liane
+feste|a|4|PNG|del grande raduno di tribù di Goroka
+strano|b|1|NLD|con più biciclette che persone
+strano|b|1|AUS|con più pecore che persone e il deserto rosso
+strano|t|0|VAT|più piccolo del mondo
+strano|t|0|RUS|più grande del mondo
+strano|t|1|IND|con più abitanti al mondo
+strano|t|1|ITA|a forma di stivale
+strano|t|2|NPL|con l'unica bandiera che non è un rettangolo
+strano|r|2|SGP|dove è vietato vendere gomme da masticare
+strano|r|2|CHE|dove è vietato tenere un porcellino d'India da solo
+strano|r|2|AUS|che nel 1932 fece "guerra" agli emù e perse
+strano|r|1|FIN|in testa da anni alla classifica dei più felici
+strano|r|2|ISL|dove in tanti credono agli elfi
+strano|r|2|CHL|più lungo e stretto del mondo
+strano|r|2|CAN|con più laghi al mondo
+strano|r|2|JPN|con un'isola piena di gatti
+strano|r|3|BTN|la cui capitale non ha semafori
+strano|a|3|TKM|della "Porta dell'inferno", un cratere in fiamme
+strano|a|4|NPL|dove una bambina viene venerata come dea vivente
+strano|a|3|ETH|dove l'anno ha 13 mesi
+strano|a|4|PRY|con la bandiera diversa sui due lati
+strano|a|4|TUV|che guadagna con i siti in ".tv"
+strano|a|3|PNG|dove si parlano più di 800 lingue
+strano|a|4|NRU|senza una capitale ufficiale
+strano|a|3|MNG|con meno abitanti per km² al mondo
+strano|a|4|KIR|sparso su tutti e quattro gli emisferi
+strano|a|3|ISL|senza un esercito e con la polizia quasi sempre disarmata
+strano|a|3|LSO|tutto sopra i 1.000 metri di quota
+# risposte multiple
+animali|t|0|KEN TZA ZAF BWA NAM ZMB ZWE MOZ UGA ETH SSD CAF CMR TCD SDN BEN BFA NER NGA SEN COD AGO SOM MWI RWA SWZ IND|dove vivono leoni in libertà
+animali|t|0|KEN TZA UGA ZAF NAM BWA ZWE ZMB ETH SOM SSD NER TCD CMR CAF COD MOZ AGO SWZ RWA MWI|dove vivono giraffe in libertà
+animali|t|0|CAN NOR RUS USA DNK|dove vivono gli orsi polari|La Groenlandia vale come Danimarca.
+animali|t|0|ZAF NAM ARG CHL PER ECU AUS NZL|dove vivono pinguini in libertà
+animali|t|0|IND BGD NPL BTN RUS CHN THA MYS IDN MMR|dove vivono tigri in libertà
+animali|t|0|IND LKA THA MMR LAO KHM VNM MYS IDN BGD NPL BTN CHN|dove vivono elefanti asiatici
+animali|t|0|NOR SWE FIN RUS CAN USA ISL MNG DNK GBR CHN|dove vivono renne o caribù
+animali|r|0|RWA UGA COD|dove vivono i gorilla di montagna
+animali|b|0|PER BOL CHL ARG ECU|con tanti lama
+luoghi|t|0|USA FRA JPN CHN|con un parco Disney
+luoghi|r|0|USA JPN SGP CHN|con un parco Universal Studios
+luoghi|r|0|ARE CHN SAU MYS USA KOR TWN|con un grattacielo di oltre 500 metri
+luoghi|t|0|NOR SWE FIN ISL CAN USA RUS DNK GBR EST IRL|dove si può vedere l'aurora boreale|Anche solo nell'estremo nord del paese.
+strano|t|0|DNK NOR SWE|da cui partivano i vichinghi
+strano|r|0|PER BOL ECU CHL ARG COL|dove arrivava l'impero inca
+strano|r|0|MEX GTM BLZ HND SLV|dove vivevano i Maya
+strano|r|0|ITA FRA ESP PRT GBR BEL NLD LUX DEU AUT CHE LIE SVN HRV BIH SRB KOS MNE ALB MKD GRC BGR ROU HUN TUR CYP MLT SMR VAT MCO AND SYR LBN ISR JOR EGY LBY TUN DZA MAR ARM IRQ SVK MDA UKR GEO SAU CZE|dove arrivò l'impero romano|Anche solo per un pezzo o per poco tempo.
+strano|r|0|RUS USA CHN|che ha mandato persone nello spazio con i propri razzi
+strano|r|0|RUS USA CHN IND JPN|che ha fatto atterrare dolcemente una sonda sulla Luna
+strano|t|0|CHN JPN KOR PRK VNM TWN SGP|dove si mangia con le bacchette
+strano|r|0|RUS BLR UKR BGR SRB MKD KAZ KGZ TJK MNG BIH MNE UZB|dove si usa l'alfabeto cirillico|Anche insieme a quello latino.
+cibo|r|0|ARG URY PRY BRA CHL SYR LBN|dove si beve il mate
+musica|r|0|CHE NLD FRA DNK ITA LUX AUT GBR ESP MCO IRL BEL SWE NOR ISR DEU GRC EST LVA TUR UKR FIN SRB RUS AZE PRT HRV BGR|che ha vinto l'Eurovision|Fino al 2026. La vittoria della Jugoslavia vale per la Croazia.
+sport|r|0|ITA ESP FRA DEU GRC DNK NLD PRT CZE SVK RUS|che ha vinto gli Europei di calcio|Cecoslovacchia e Unione Sovietica valgono per Repubblica Ceca, Slovacchia e Russia.
+sport|r|0|ZAF NZL AUS GBR|che ha vinto la coppa del mondo di rugby|L'Inghilterra vale come Regno Unito.
+sport|r|0|URY ITA DEU BRA GBR ARG FRA ESP|che ha vinto i mondiali di calcio|Dal 1930 al 2026. L'Inghilterra vale come Regno Unito.
+animali|b|0|IND EGY MAR TUN SAU ARE JOR OMN DZA LBY SDN SOM ETH NER MRT MLI TCD KEN PAK QAT KWT YEM ERI DJI IRN IRQ SYR ISR AUS MNG CHN KAZ BHR UZB TKM AFG TUR NGA SEN|dove si incontrano cammelli o dromedari
+feste|b|0|AUS NZL ZAF ARG CHL URY PRY BRA NAM BWA ZWE MOZ MDG LSO SWZ MUS BOL PER ZMB MWI AGO TZA|dove a Natale è estate|Cioè nell'emisfero sud.

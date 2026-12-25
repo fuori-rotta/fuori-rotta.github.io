@@ -156,8 +156,31 @@ S(7,'urss','faceva parte dell\'Unione Sovietica');S(7,'jugo','faceva parte della
 S(7,'mondiali','ha ospitato i mondiali di calcio maschili','Dal 1930 al 2026. L\'Inghilterra vale come Regno Unito.');S(7,'campioni','ha vinto i mondiali di calcio maschili','Dal 1930 al 2026. L\'Inghilterra vale come Regno Unito.');S(7,'estate','ha ospitato le Olimpiadi estive','Fino a Parigi 2024.');S(7,'inverno','ha ospitato le Olimpiadi invernali','Fino al 2026. Vale il paese in cui si trova oggi la città.');
 for(const[k,n,x]of[['peso','il peso',/peso/],['dollar','un dollaro',/dollar/],['franc','un franco',/franc/],['dinar','un dinaro',/dinar/],['rupee','una rupia',/rupee|rupiah|rufiyaa/],['pound','una sterlina o una lira',/pound|lira/],['krone','una corona',/kron|koruna|króna/],['shill','lo scellino',/shilling/],['rial','un rial',/riyal|rial/]])add(7,'val-'+k,`usa come moneta ${n}`,v(p=>x.test(p.val)&&p.id!='ZWE'),k=='dollar'?'Anche se ha un nome proprio, come il dollaro canadese.':'');
 for(const[k,n]of[['spa','lo spagnolo'],['fra','il francese'],['por','il portoghese'],['ara','l\'arabo'],['eng','l\'inglese'],['deu','il tedesco'],['ita','l\'italiano'],['nld','l\'olandese'],['rus','il russo'],['swa','lo swahili']])add(7,'lin-'+k,`ha ${n} tra le lingue ufficiali o di lavoro`,v(p=>p.lingue.includes(k)),'Contano solo le lingue valide in tutto lo Stato.');
-const paesi=ids.map(i=>{const p=P[i];return{id:i,n:p.nome,a:p.art,c:p.cap[0],f:p.iso,k:p.cont[0],p:p.pop,m:p.area,u:p.cur}});
+
+// --- livelli delle domande classiche: b bambini, r ragazzi, a adulti ---
+const noti=[...ids].sort((a,b)=>P[b].fama-P[a].fama),posto=Object.fromEntries(noti.map((i,k)=>[i,k]));
+for(const q of Q){const i=q.id,x=i.match(/^conf-(\w+)/);let l='';
+ if(/^(isola|mare|grande|nomare|colverde|colgiallo|colnero)-|^ini-[A-Z]$|^lett-[45]$|^b-(nero|rb|bb|rbb|vgr|vbr|due|rosso|blu)$|^(p100|a2m|stan|land|punti|nordici|caraibi|sahara|alpi|mezzaluna|sole|animale|croce|jack|euro|ue|equatore|med|g7|re|doppia|cugual)$/.test(i)||(x&&posto[x[1]]<22))l+='b';
+ if(!/^(due|come|popo|confm|confs|vic-(?!ITA|FRA|ESP)|val-|mena|piua|clett|fine|sud-|nord-)|^(zambesi|senegal|parana|kalahari|carpazi|lagociad|tanganica|guinea|geo-capri|exporto|borneo|eq5|grpochi|natonoue|uere)$/.test(i)&&!(x&&posto[x[1]]>85))l+='r';
+ if(!/^mare-|^ini-|^lett-|^isola-|^col|^p5-|^nord-Eur/.test(i))l+='a';
+ q.l=l||'a';q.t='che '+q.t.replace(/ e è /g,' ed è ').replace(/^è un paese nordico$/,'fa parte dei paesi nordici')}
+// --- domande pop ---
+const FAM=['cibo','musica','schermo','giochi','sport','animali','luoghi','genio','feste','strano'],LV={b:'br',t:'bra',r:'ra',a:'a'};let np=0;
+fs.readFileSync(path.join(__dirname,'pop.txt'),'utf8').trim().split(/\r?\n/).forEach(R=>{if(R[0]=='#')return;let[f,l,d,ok,t,n='']=R.split('|');ok=ok.split(' ');const s=8+FAM.indexOf(f);if(s<8||!LV[l]||ok.some(o=>!P[o]))throw Error(R);
+ if(/Natale è estate/.test(t))ok=[...new Set([...ok,...ids.filter(i=>P[i].geo.sud)])];
+ ok.sort((a,b)=>P[b].fama-P[a].fama);const m=ok.length;Q.push({id:'pop-'+f+'-'+norm(t).replace(/[^A-Z0-9]/g,'').slice(-22)+ok[0],s,t,n,ok,liv:m<3?ok.map(()=>+d):ok.map((_,k)=>m<5?Math.round(k*4/(m-1)):Math.floor(k*5/m)),l:LV[l],i:m<3?1:0});np++});
+// --- domande da guardare e da indovinare, una per paese ---
+const forme=J('forme.json');
+for(const i of ids){const p=P[i],k=posto[i],d=Math.min(4,Math.floor(k/36)),lv=(b,r,a0=0)=>(k<b?'b':'')+(k<r?'r':'')+(k>=a0?'a':''),uno=(s,id,t,l,x={})=>l&&Q.push({id:id+i,s,t,n:'',ok:[i],liv:[d],l,i:1,...x});
+ uno(18,'ban-','di questa bandiera',lv(60,130,35),{v:p.iso});if(forme.includes(i))uno(19,'for-','con questa forma',lv(34,95,12),{v:i,n:'Il nord è in alto.'});
+ if(norm(p.cap[0])!=norm(p.nome))uno(20,'capi-','la cui capitale è '+p.cap[0],lv(38,115,45));
+ uno(21,'dove-',con(p)+'?',(k<60?'b':'')+(k>=30&&k<165?'r':'')+(k>=100?'a':''),{i:2});
+ const u=norm(p.cur),st=norm(p.nome).split(/[ -]/).filter(w=>w.length>3).map(w=>w.slice(0,Math.max(4,w.length-3)));if(![...st,...p.cap.map(c=>norm(c).slice(0,5))].some(w=>u.includes(w))&&!/^(Uno|La capitale|Sono due)/.test(p.cur))uno(22,'ind-',p.cur,(k<40?'b':'')+(k<120?'r':'')+'a',{i:3})}
+const dop=new Set;for(const q of Q){if(dop.has(q.id))throw Error('id doppio '+q.id);dop.add(q.id)}
+const storie=Object.fromEntries(fs.readFileSync(path.join(__dirname,'storie.txt'),'utf8').trim().split(/\r?\n/).map(l=>l.split('|')));for(const i of ids)if(!storie[i])throw Error('storia '+i);
+fs.writeFileSync(path.join(R,'dati','storie.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const STORIE='+JSON.stringify(storie)+';\n');
+const paesi=ids.map(i=>{const p=P[i];return{id:i,n:p.nome,a:p.art,c:p.cap[0],f:p.iso,k:p.cont[0],p:p.pop,m:p.area,u:p.cur,v:p.conf}});
 fs.mkdirSync(path.join(R,'dati'),{recursive:true});
 fs.writeFileSync(path.join(R,'dati','paesi.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const PAESI='+JSON.stringify(paesi)+';\nexport const DOMANDE='+JSON.stringify(Q)+';\n');
-console.log('domande',Q.length,CAT.map((c,i)=>c+' '+Q.filter(q=>q.s==i).length).join(', '));
-if(process.argv[3])for(const q of Q)console.log(q.s,q.id,'|',q.t,'|',q.ok.length,q.ok.map((o,k)=>P[o].nome+q.liv[k]).join(', '));
+console.log('domande',Q.length,'| bambini',Q.filter(q=>q.l.includes('b')).length,'ragazzi',Q.filter(q=>q.l.includes('r')).length,'adulti',Q.filter(q=>q.l.includes('a')).length);
+if(process.argv[3])for(const q of Q)console.log(q.s,q.l,q.id,'|',q.t,'|',q.ok.length,q.ok.map((o,k)=>P[o].nome+q.liv[k]).join(', '));

@@ -5,24 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Fuori Rotta: il gioco dei paesi più insoliti</title>
 <meta name="description" content="Cinque domande di geografia al giorno. Trova il paese giusto sul mappamondo: più è insolito, più punti fai.">
-<meta name="theme-color" content="#050b1f">
+<meta name="theme-color" content="#2a1478">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23123a7a'/%3E%3Ccircle cx='20' cy='12' r='6' fill='%23c98bff'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="preload" href="fonts/lilita.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body data-vista="carico">
 <canvas id="globo" aria-label="Mappamondo da girare"></canvas>
 <canvas id="segni" aria-hidden="true"></canvas>
 
 <main id="home" class="vista">
-  <h1>Fuori<br>Rotta</h1>
-  <p class="motto">Trova il paese giusto. Meglio ancora, quello a cui non pensa nessuno.</p>
-  <div class="tasti">
-    <button class="btn pieno" id="b-oggi">Sfida di oggi</button>
-    <button class="btn vuoto" id="b-allena">Allenamento</button>
+  <h1 id="logo" aria-label="Fuori Rotta"><span aria-hidden="true"><i>F</i><i>u</i><i>o</i><i>r</i><i>i</i></span> <span aria-hidden="true"><i>R</i><i>o</i><i>t</i><i>t</i><i>a</i></span></h1>
+  <div class="scheda" id="pannello">
+    <p class="motto">Trova il paese giusto. Meglio ancora, quello a cui non pensa nessuno.</p>
+    <div class="livelli" id="livelli" role="group" aria-label="Chi gioca?"></div>
+    <div class="tasti">
+      <button class="btn pieno" id="b-oggi">Sfida di oggi</button>
+      <button class="btn vuoto" id="b-allena">Allenamento</button>
+    </div>
+    <p class="nota" id="home-nota"></p>
   </div>
-  <p class="nota" id="home-nota"></p>
+  <div class="scheda" id="paese" aria-live="polite"></div>
 </main>
+<p id="dritta" hidden>Tocca un paese: ti racconta la sua storia</p>
 
 <section id="gioco" class="vista">
   <div class="scheda" id="scheda">
@@ -32,8 +37,10 @@
       <ol class="tappe" id="tappe" aria-label="Domande"></ol>
       <span class="punti"><b id="punti">0</b> punti</span>
     </div>
-    <p class="intro">Trova un paese che</p>
+    <span class="famiglia" id="famiglia"></span>
+    <p class="intro" id="intro"></p>
     <h2 id="domanda"></h2>
+    <div class="figura" id="figura" hidden></div>
     <p class="nota" id="nota"></p>
     <div class="tempo" id="tempo"><i></i><span></span></div>
   </div>
@@ -52,6 +59,6 @@
   <button class="tondo" id="z-meno" aria-label="Rimpicciolisci"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
 </div>
 <div id="avviso" role="status"></div>
-<script type="module" src="js/gioco.js?v=2"></script>
+<script type="module" src="js/gioco.js?v=3"></script>
 </body>
 </html>
