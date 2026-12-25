@@ -127,7 +127,7 @@ schermo|r|2|JAM|della squadra di bob di "Cool Runnings"
 schermo|r|2|POL|dello scrittore di "The Witcher"
 schermo|r|2|KAZ|da cui dice di venire Borat
 schermo|r|2|DEU|dei fratelli Grimm
-schermo|a|2|KOR|di "Parasite", primo film non in inglese a vincere l'Oscar principale
+schermo|a|2|KOR|di "Parasite", il film da Oscar
 schermo|a|3|MLT|del villaggio di Popeye, ancora in piedi
 schermo|a|3|THA|della spiaggia di "The Beach"
 schermo|a|2|AUT|di "Tutti insieme appassionatamente"
