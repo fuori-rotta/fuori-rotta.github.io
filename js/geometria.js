@@ -1,6 +1,8 @@
 // Da confini compressi (topojson) a triangoli e linee per la scheda grafica. Usato dalla pagina e dal lavoratore in sottofondo.
-import earcut from'./earcut.js?v=10';
+import earcut from'./earcut.js?v=11';
 const RAD=Math.PI/180;
+// in quante parti dividere un tratto lungo: come i triangoli (sempre a meta'), cosi' linee e colori combaciano anche da vicino
+export const pezzi=(x,y,u,v)=>{let k=1,l=Math.hypot(u-x,v-y);while(l>=4){l/=2;k*=2}return k};
 export function costruisci(topo,ordine){
  const{scale:[kx,ky],translate:[tx,ty]}=topo.transform,acqua=!ordine;
  const archi=topo.arcs.map(a=>{let x=0,y=0;return a.map(p=>[(x+=p[0])*kx+tx,(y+=p[1])*ky+ty])}),uso=new Uint8Array(archi.length),rango=new Float32Array(archi.length);
@@ -24,7 +26,7 @@ export function costruisci(topo,ordine){
  if(acqua)for(const g of topo.objects.fiumi.geometries)if(g.arcs)for(const l of g.type=='LineString'?[g.arcs]:g.arcs)for(const i of l){const k=i<0?~i:i;uso[k]=1;rango[k]=2+g.properties.r}
  // linee raggruppate a riquadri di 20 gradi: da vicino si disegnano solo quelli visibili
  const celle=new Map();archi.forEach((a,i)=>{if(!uso[i])return;const t=acqua?rango[i]:uso[i]>1?0:1;for(let j=1;j<a.length;j++){const[x,y]=a[j-1],[u,v]=a[j];if((Math.abs(x)>179.98&&Math.abs(u)>179.98)||(y<-89.5&&v<-89.5))continue;
-  const k=Math.ceil(Math.hypot(u-x,v-y)/4);for(let q=0;q<k;q++){const p=[x+(u-x)*q/k,y+(v-y)*q/k,x+(u-x)*(q+1)/k,y+(v-y)*(q+1)/k],c=Math.floor((p[0]+180)/20)*100+Math.floor((p[1]+90)/20);let e=celle.get(c);if(!e)celle.set(c,e={s:[],t:[],b:[999,99,-999,-99]});e.s.push(p[0]*RAD,p[1]*RAD,p[2]*RAD,p[3]*RAD);e.t.push(t);
+  const k=pezzi(x,y,u,v);for(let q=0;q<k;q++){const p=[x+(u-x)*q/k,y+(v-y)*q/k,x+(u-x)*(q+1)/k,y+(v-y)*(q+1)/k],c=Math.floor((p[0]+180)/20)*100+Math.floor((p[1]+90)/20);let e=celle.get(c);if(!e)celle.set(c,e={s:[],t:[],b:[999,99,-999,-99]});e.s.push(p[0]*RAD,p[1]*RAD,p[2]*RAD,p[3]*RAD);e.t.push(t);
    e.b[0]=Math.min(e.b[0],p[0],p[2]);e.b[1]=Math.min(e.b[1],p[1],p[3]);e.b[2]=Math.max(e.b[2],p[0],p[2]);e.b[3]=Math.max(e.b[3],p[1],p[3])}}});
  let n=0;for(const e of celle.values())n+=e.t.length;const seg=new Float32Array(n*4),tipo=new Float32Array(n),lista=[];n=0;for(const e of celle.values()){seg.set(e.s,n*4);tipo.set(e.t,n);lista.push({box:e.b,start:n,count:e.t.length});n+=e.t.length}
  return{acqua,pos:Float32Array.from(pos,v=>v*RAD),num:new Float32Array(num),idx:new Uint32Array(idx),pts:new Float32Array(pts),inizi:new Uint32Array(inizi),gruppi,seg,tipo,celle:lista}}

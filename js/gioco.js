@@ -1,12 +1,12 @@
 // Fuori Rotta: regole, schermate e salvataggi.
-import{PAESI,DOMANDE}from'../dati/paesi.js?v=10';
-import{TERRITORI}from'../dati/territori.js?v=10';
-import{perche,ripete}from'./perche.js?v=10';
-import*as V from'./spazio.js?v=10';
-import*as G from'./globo.js?v=10';
+import{PAESI,DOMANDE}from'../dati/paesi.js?v=11';
+import{TERRITORI}from'../dati/territori.js?v=11';
+import{perche,ripete}from'./perche.js?v=11';
+import*as V from'./spazio.js?v=11';
+import*as G from'./globo.js?v=11';
 const $=i=>document.getElementById(i),B=document.body;
 const LIV=[['Comune',40,'#4db4ff','🔵'],['Insolito',55,'#3ddc84','🟢'],['Raro',70,'#ffd23f','🟡'],['Rarissimo',85,'#ff8a3d','🟠'],['Introvabile',100,'#a58bff','🟣']];
-const NO='#74808f',SCELTA='#fff3d6',INIZIO=Date.UTC(2026,11,25),LARGO=matchMedia('(orientation:landscape),(min-width:1050px)');
+const NO='#74808f',SCELTA='#ff7a29',INIZIO=Date.UTC(2026,11,25),LARGO=matchMedia('(orientation:landscape),(min-width:1050px)');
 // livelli: nome, età, secondi per domanda
 const LV={b:['Bambini','6-10 anni',120],r:['Ragazzi','11-15 anni',75],a:['Adulti','dai 16 anni',60]};
 const FAM=[['Vicini di casa','#ffa94d'],['In giro per il mondo','#3ddc97'],['Gioco di parole','#8fd0c0'],['Capitali','#6cc3ff'],['Numeri','#ffd23f'],['Natura','#8ee05a'],['Bandiere','#ff8659'],['Club esclusivi','#9db4ff'],['A tavola','#ffb02e'],['Musica','#f2b84b'],['Film e serie','#86a8ff'],['Giochi','#46dccb'],['Sport','#6bdc62'],['Animali','#ffcf4f'],['Posti da foto','#5ccaff'],['Lampi di genio','#ffe14d'],['Feste e tradizioni','#ff9a5c'],['Cose strane','#7fd6c8'],['Bandiera misteriosa','#ff8659'],['Forma misteriosa','#46dccb'],['Capitali','#6cc3ff'],['Trovalo','#8ee05a'],['Indovina chi','#ffcf4f'],['Un po\' di tutto','#ffa94d']];
@@ -42,7 +42,7 @@ const totale=r=>r.reduce((a,x)=>a+(x.l==null?0:LIV[x.l][1]),0);
 const MASSIMO=500;
 const salva=()=>{if(g.giorno)scrivi('oggi-'+g.lv,g)};
 const punto=t=>/[.?!]$/.test(t)?t:t+'.';
-function vista(v){B.dataset.vista=v;G.ruotaDaSolo(v=='home'&&!B.dataset.scopri);G.cielo(v=='home');requestAnimationFrame(centra)}
+function vista(v){B.dataset.vista=v;G.ruotaDaSolo(v=='home'&&!B.dataset.scopri);requestAnimationFrame(centra)}
 // sul telefono dritto il mondo si sistema subito come se la domanda fosse gia' ridotta: cosi' non si sposta sotto il dito
 function misuraScheda(){const s=$('scheda');if(LARGO.matches||B.dataset.fase!='domanda')return s.getBoundingClientRect();const c=s.classList.contains('corta');s.classList.add('corta');const r={bottom:$('gioco').getBoundingClientRect().top+s.offsetHeight};s.classList.toggle('corta',c);return r}
 function riduci(si){if(B.dataset.fase!='domanda')return;$('scheda').classList.toggle('corta',si);$('b-piega').setAttribute('aria-label',si?'Rileggi la domanda':'Riduci la domanda')}
@@ -57,7 +57,8 @@ function centra(){const v=B.dataset.vista,w=innerWidth,h=innerHeight;let r;
  G.zona(r)}
 addEventListener('globo-misura',centra);
 
-function home(){turno++;fermo();V.ferma();g=null;esito=false;B.dataset.fase='';chiudiPaese();G.spegni(false);G.pulisci();G.segna(null);G.verso(12,28,1,900);pannello();vista('home')}
+let mia_vista=false; // chi ha ingrandito da solo, chiudendo la scheda resta dov'era
+function home(resta=false){turno++;fermo();V.ferma();g=null;esito=false;B.dataset.fase='';chiudiPaese();G.spegni(false);G.pulisci();G.segna(null);if(!resta)G.verso(12,28,1,900);pannello();vista('home')}
 function pannello(){const s=leggi('oggi-'+livello),n=oggi(),mia=s&&s.giorno==n,st=leggi('storia-'+livello)||{};
  for(const b of $('livelli').children)b.setAttribute('aria-pressed',b.dataset.l==livello);
  $('b-oggi').textContent=!mia?'Sfida di oggi':s.fatta?'Rivedi il risultato':'Continua la sfida';
@@ -69,16 +70,16 @@ $('livelli').onclick=e=>{const b=e.target.closest('button');if(!b)return;livello
 
 // --- il mappamondo da esplorare: si tocca un paese e lui si racconta ---
 let storie=null;
-async function apriPaese(id){const t=T[id],p=t||P[id],mio=++turno;B.dataset.scopri=id;scrivi('dritta',1);$('dritta').hidden=true;G.ruotaDaSolo(false);G.pulisci();G.alza(id,'#fff3d6');G.segna(null);G.lancia(id,FAM[p.n.length%23][1]);G.bandiera(`bandiere/${p.f}.svg`);navigator.vibrate?.(12);
+async function apriPaese(id){const t=T[id],p=t||P[id],mio=++turno;if(!B.dataset.scopri)mia_vista=G.vista.zoom>1.5;B.dataset.scopri=id;scrivi('dritta',1);$('dritta').hidden=true;G.ruotaDaSolo(false);G.pulisci();G.alza(id,'#fff3d6');G.segna(null);G.lancia(id,FAM[p.n.length%23][1]);G.bandiera(`bandiere/${p.f}.svg`);navigator.vibrate?.(12);
  const e=$('paese');e.innerHTML=`<button class="tondo chiudi" aria-label="Chiudi"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="chi"><img src="bandiere/${p.f}.svg" alt="Bandiera"><div><h3>${p.n}</h3><span class="rarita">${t?'Territorio '+di(P[t.s]):zonaDi(p)}</span></div></div>
  <dl>${p.c?`<div><dt>${t?'Capoluogo':'Capitale'}</dt><dd>${p.c}</dd></div>`:''}${p.p?`<div><dt>Abitanti</dt><dd>${num(tondo(p.p))}</dd></div>`:''}<div><dt>Superficie</dt><dd>${superficie(p)}</dd></div></dl>${t?`<h4>Che posto è</h4><p>${t.u}</p><p class="dati">Non è uno Stato: nel gioco vale come ${con(P[t.s])}.</p>`:`<h4>La sua storia</h4><p class="storia"></p><h4>Lo sapevi?</h4><p>${p.u}</p>`}`;
- e.scrollTop=0;e.classList.remove('entra');void e.offsetWidth;e.classList.add('entra');centra();G.vola(id,900);
+ e.scrollTop=0;e.classList.remove('entra');void e.offsetWidth;e.classList.add('entra');centra();G.vola(id,900,{vicino:2500,quieto:true});
  if(t)return;
- try{storie??=(await import('../dati/storie.js?v=10')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
+ try{storie??=(await import('../dati/storie.js?v=11')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
  if(mio==turno)centra()}
 function chiudiPaese(){delete B.dataset.scopri;$('paese').innerHTML=''}
-$('paese').addEventListener('click',e=>{if(e.target.closest('.chiudi'))home()});
-addEventListener('keydown',e=>{if(e.key=='Escape'&&B.dataset.scopri)home()});
+$('paese').addEventListener('click',e=>{if(e.target.closest('.chiudi'))home(mia_vista)});
+addEventListener('keydown',e=>{if(e.key=='Escape'&&B.dataset.scopri)home(mia_vista)});
 
 function inizia(giorno,lv=livello){chiudiPaese();if(giorno){const s=leggi('oggi-'+lv);if(s&&s.giorno==giorno&&s.q.every(i=>DQ[i])){g=s;if(g.fatta)return fine();return domanda()}}
  g={giorno,lv,q:giorno?delGiorno(giorno,lv):aCaso(lv),r:[],t0:null};domanda()}
@@ -184,9 +185,9 @@ addEventListener('keydown',e=>{if(e.key=='Escape')$('viaggio').hidden=true});$('
 $('finale').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;if(b.id=='b-home')return home();if(b.id=='b-ancora')return inizia(0,g.lv);
  const t=testo();if(navigator.share&&matchMedia('(pointer:coarse)').matches){try{await navigator.share({text:t})}catch{}return}
  try{await navigator.clipboard.writeText(t);avviso('Risultato copiato: incollalo su WhatsApp')}catch{avviso('Copia non riuscita su questo browser')}});
-$('b-oggi').onclick=()=>inizia(oggi());$('b-allena').onclick=()=>inizia(0);$('b-esci').onclick=home;$('b-conferma').onclick=()=>conferma();addEventListener('keydown',e=>{if(e.key=='Enter'&&B.dataset.fase=='domanda'&&e.target==B)conferma()});
-$('z-piu').onclick=()=>{riduci(true);G.ingrandisci(1.7)};$('z-meno').onclick=()=>{riduci(true);G.ingrandisci(1/1.7)};
+$('b-oggi').onclick=()=>inizia(oggi());$('b-allena').onclick=()=>inizia(0);$('b-esci').onclick=()=>home();$('b-conferma').onclick=()=>conferma();addEventListener('keydown',e=>{if(e.key=='Enter'&&B.dataset.fase=='domanda'&&e.target==B)conferma()});
+$('z-piu').onclick=()=>{riduci(true);G.ingrandisci(2)};$('z-meno').onclick=()=>{riduci(true);G.ingrandisci(.5)};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&B.dataset.vista=='home'&&!B.dataset.scopri)pannello()});
 
-try{const m=await(await fetch('dati/mondo.json?v=10')).json();G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id),i=>T[i]?{f:T[i].z,t:1}:{f:zonaDi(P[i]),v:P[i].v});$('dritta').hidden=!!leggi('dritta');home()}
+try{const m=await(await fetch('dati/mondo.json?v=11')).json();G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id));$('dritta').hidden=!!leggi('dritta');home()}
 catch(e){console.error(e);B.dataset.vista='home';$('home-nota').textContent=e.message=='webgl'?'Questo browser non riesce a disegnare il mappamondo. Prova con Chrome o Safari aggiornati.':'Il mappamondo non si è caricato. Controlla la connessione e ricarica la pagina.';$('b-oggi').disabled=$('b-allena').disabled=true}
