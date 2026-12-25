@@ -27,10 +27,14 @@ export const tappa=p=>TAPPE.findLastIndex(t=>p>=t.p);
 // posizione sul percorso: 5,5 = a metà strada tra la quinta e la sesta tappa
 const posto=p=>{const i=tappa(p),n=TAPPE[i+1];return n?i+(p-TAPPE[i].p)/(n.p-TAPPE[i].p):i};
 const km=x=>{const i=Math.floor(x),a=TAPPE[i].d,b=TAPPE[i+1]?.d,f=x-i;return!b?a:!a?b*f:a*(b/a)**f};
-const cifre=v=>{const k=10**Math.max(0,Math.floor(Math.log10(v||1))-1);return(v<10?Math.round(v*10)/10:Math.round(v/k)*k).toLocaleString('it-IT',{useGrouping:'always'})};
-const scala=(v,u)=>v>=1e9?cifre(v/1e9)+(cifre(v/1e9)=='1'?' miliardo di ':' miliardi di ')+u:v>=1e6?cifre(v/1e6)+(cifre(v/1e6)=='1'?' milione di ':' milioni di ')+u:cifre(v)+' '+u;
-const misura=v=>v>=.1*AL?scala(v/AL,'anni luce'):scala(v,'km');
+const cifre=(v,s)=>Number(v.toPrecision(s)).toLocaleString('it-IT',{useGrouping:'always',maximumFractionDigits:s-1});
+const scala=(v,u,s)=>{const[k,uno,tanti]=v>=1e9?[1e9,' miliardo di ',' miliardi di ']:v>=1e6?[1e6,' milione di ',' milioni di ']:[1,' ',' '],c=cifre(v/k,s);return c+(c=='1'?uno:tanti)+u};
+const misura=(v,s=2)=>v>=.1*AL?scala(v/AL,'anni luce',s):scala(v,'km',s);
 export const distanza=p=>misura(TAPPE[tappa(p)].d);
+
+// il viaggio lungo: i punti di tutti i giorni sommati. Stesse tappe, ma ci vuole circa un anno per arrivare in fondo
+export const LUNGO=[0,100,300,1000,2500,4500,7500,11000,16000,24000,34000,48000,70000,110000];
+export const viaggio=p=>{const i=LUNGO.findLastIndex(x=>p>=x),n=LUNGO[i+1],f=n?(p-LUNGO[i])/(n-LUNGO[i]):0;return{i,f,manca:n?n-p:0,distanza:misura(km(i+f),3)}};
 
 // --- disegni, tutti in china e tinte piatte come il mappamondo ---
 const C='#0c1428',st=(x,y,r,f,n=4,k=.4)=>{let d='';for(let i=0;i<n*2;i++){const q=i%2?r*k:r,a=i*Math.PI/n-Math.PI/2;d+=(i?'L':'M')+(x+Math.cos(a)*q).toFixed(1)+' '+(y+Math.sin(a)*q).toFixed(1)}return`<path d="${d}Z" fill="${f}"/>`};
@@ -51,7 +55,7 @@ st(30,34,20,'#fff')+st(66,24,14,'#a9dcf5')+st(60,54,22,'#a9dcf5')+st(28,70,13,'#
 `<circle cx="50" cy="50" r="42" fill="#173a66"/><g fill="none" stroke-linecap="round"><path d="M50 50C66 40 84 52 74 70S36 88 22 68M50 50C34 60 16 48 26 30S64 12 78 32" stroke="#9fd3f0" stroke-width="8"/></g><circle cx="50" cy="50" r="14" fill="#ffc83d"/><circle cx="50" cy="50" r="6" fill="${C}"/>`,
 `<g transform="rotate(-28 50 50)"><ellipse cx="50" cy="50" rx="46" ry="19" fill="#5b8fd0"/><ellipse cx="50" cy="50" rx="31" ry="11" fill="#b9dcf5" stroke="none"/><ellipse cx="50" cy="50" rx="13" ry="8" fill="#ffc83d"/></g>`+st(22,22,9,'#fff')+st(82,82,8,'#fff'),
 `<circle cx="50" cy="50" r="43" fill="#ffc83d"/><circle cx="50" cy="50" r="33" fill="#ee6123"/><circle cx="50" cy="50" r="23" fill="#173a66"/>`+st(50,50,17,'#fff')+st(50,12,6,'#fff')+st(50,88,6,'#fff')+st(12,50,6,'#fff')+st(88,50,6,'#fff')];
-const DISI={pieno:`<path d="M50 6L88 20V48C88 72 70 88 50 95C30 88 12 72 12 48V20Z" fill="#46b96a"/><path d="M30 50L45 65L72 34" fill="none" stroke="${C}" stroke-width="16"/><path d="M30 50L45 65L72 34" fill="none" stroke="#fff" stroke-width="8"/>`,raro:`<path d="M26 16H74L94 42L50 92L6 42Z" fill="#a58bff"/><path d="M6 42H94M34 42L50 92L66 42L50 16Z" fill="#d3c6ff"/>`,scala:[['#4db4ff',74],['#3ddc84',60],['#ffd23f',46],['#ff8a3d',32],['#a58bff',16]].map(([c,y],i)=>`<path d="M${8+i*17} ${y}H${25+i*17}V90H${8+i*17}Z" fill="${c}"/>`).join(''),giro:palla('#1d7fb0','<path d="M30 26C44 20 50 32 44 42S26 48 20 42ZM56 44C70 38 82 48 78 60S60 74 56 62Z" fill="#6fa84a"/>')+`<path d="M4 64C24 90 88 66 94 26" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="7 6"/>`};
+const DISI={razzo:RAZZO,terra:palla('#1d86bd','<path d="M24 30C36 18 48 24 46 36S34 52 28 62C20 54 16 42 24 30ZM56 42C66 32 82 40 84 52S70 78 60 72S48 52 56 42Z" fill="#7cc05a"/>'),pieno:`<path d="M50 6L88 20V48C88 72 70 88 50 95C30 88 12 72 12 48V20Z" fill="#46b96a"/><path d="M30 50L45 65L72 34" fill="none" stroke="${C}" stroke-width="16"/><path d="M30 50L45 65L72 34" fill="none" stroke="#fff" stroke-width="8"/>`,raro:`<path d="M26 16H74L94 42L50 92L6 42Z" fill="#a58bff"/><path d="M6 42H94M34 42L50 92L66 42L50 16Z" fill="#d3c6ff"/>`,scala:[['#4db4ff',74],['#3ddc84',60],['#ffd23f',46],['#ff8a3d',32],['#a58bff',16]].map(([c,y],i)=>`<path d="M${8+i*17} ${y}H${25+i*17}V90H${8+i*17}Z" fill="${c}"/>`).join(''),giro:palla('#1d7fb0','<path d="M30 26C44 20 50 32 44 42S26 48 20 42ZM56 44C70 38 82 48 78 60S60 74 56 62Z" fill="#6fa84a"/>')+`<path d="M4 64C24 90 88 66 94 26" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="7 6"/>`};
 const disegno=d=>`<svg viewBox="-4 -4 108 108" fill="none" stroke="${C}" stroke-width="4" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 export const icona=id=>disegno(DISI[id]||DIS[+id.slice(1)]);
 

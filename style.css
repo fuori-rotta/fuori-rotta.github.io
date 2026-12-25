@@ -181,7 +181,7 @@ body[data-vista=gioco] .zoom,body[data-vista=home] .zoom{display:flex}
 body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 .traguardo{display:flex;align-items:center;gap:.9rem;margin:.3rem 0 .7rem}
 .medaglia{flex:none;width:5.6rem;height:5.6rem;border-radius:50%;background:#173a66;border:.3rem solid var(--sole);box-shadow:0 0 0 var(--tratto) var(--china),inset 0 0 0 .14rem var(--china);padding:.65rem;rotate:-5deg}
-.medaglia svg,.imprese svg,#trofei li svg{display:block;width:100%}
+.medaglia svg,.imprese svg,#viaggio li svg{display:block;width:100%}
 .traguardo p{font-weight:700;color:var(--tenue)}
 .traguardo h3{font:400 1.65rem/1.05 var(--titolo)}
 .strada{display:flex;align-items:center;flex-wrap:wrap;gap:.3rem .9rem;background:var(--carta2);border-radius:1rem;padding:.5rem .9rem .55rem}
@@ -194,18 +194,51 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 .imprese li{display:grid;grid-template-columns:2.6rem 1fr;gap:.7rem;align-items:center}
 .imprese span{font-size:.92rem;color:var(--tenue);line-height:1.25}
 .imprese b{display:block;color:var(--china);font:400 1.1rem/1.15 var(--titolo)}
-.lista-trofei{display:block;margin-top:.7rem;min-height:2.4rem;width:100%;border-radius:.9rem;background:var(--carta2);font-weight:800}
-.lista-trofei:hover{background:#ddd1b3}
-#trofei{position:absolute;inset:0;z-index:4;display:grid;place-items:center;padding:1rem;background:#0c1428a6}
-#trofei .scheda{width:min(44rem,100%);max-height:100%;overflow-y:auto;overscroll-behavior:contain;animation:entra2 .3s}
-#trofei h2{margin-bottom:.3rem}
-#trofei h2,#trofei .nota{padding-right:3.6rem}
-#trofei ul{list-style:none;padding:0;margin-top:1rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(7.6rem,1fr));gap:1rem .6rem}
-#trofei li{text-align:center;display:flex;flex-direction:column;align-items:center}
-#trofei li svg{width:4.8rem;height:4.8rem;padding:.55rem;border-radius:50%;background:#173a66;box-shadow:0 0 0 .22rem var(--sole),0 0 0 .4rem var(--china);margin:.4rem 0 .7rem}
-#trofei li.manca svg{filter:grayscale(1) brightness(.75);opacity:.4;box-shadow:0 0 0 .22rem #9fabbb,0 0 0 .4rem var(--china)}
-#trofei li b{font:400 1.05rem/1.1 var(--titolo)}
-#trofei li span{font-size:.84rem;color:var(--tenue);line-height:1.2;margin-top:.15rem}
+.mio-viaggio{display:flex;align-items:center;gap:.8rem;width:100%;margin-top:.8rem;padding:.4rem .9rem .5rem;border:var(--tratto) solid var(--china);border-radius:1.1rem;background:#173a66;color:#fff;text-align:left;box-shadow:inset 0 -.3rem 0 #0f2747;transition:transform .08s}
+.mio-viaggio:active{transform:translateY(.15rem)}
+.mio-viaggio svg{width:2.5rem;flex:none;rotate:38deg}
+.mio-viaggio span{font-size:.95rem;line-height:1.25}
+.mio-viaggio b{display:block;font:400 1.2rem/1.15 var(--titolo);color:var(--sole)}
+#viaggio{position:absolute;inset:0;z-index:4;display:grid;place-items:center;padding:1rem;background:#0c1428a6}
+#viaggio .scheda{width:min(44rem,100%);max-height:100%;overflow-y:auto;overscroll-behavior:contain;animation:entra2 .3s}
+#viaggio h2{margin-bottom:.3rem}
+#viaggio h2{min-height:2.75rem;padding:.35rem 3.6rem 0 0}
+#viaggio ul{list-style:none;padding:0;margin-top:1rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(7.6rem,1fr));gap:1rem .6rem}
+#viaggio li{text-align:center;display:flex;flex-direction:column;align-items:center}
+#viaggio li svg{width:4.8rem;height:4.8rem;padding:.55rem;border-radius:50%;background:#173a66;box-shadow:0 0 0 .22rem var(--sole),0 0 0 .4rem var(--china);margin:.4rem 0 .7rem}
+#viaggio li.manca svg{filter:grayscale(1) brightness(.75);opacity:.4;box-shadow:0 0 0 .22rem #9fabbb,0 0 0 .4rem var(--china)}
+#viaggio .chiudi{z-index:3}
+.tratta{margin:.7rem 0 .7rem;padding:.8rem .8rem .7rem;border-radius:1.2rem;border:var(--tratto) solid var(--china);background:radial-gradient(circle at 12% 30%,#fff 0 .09rem,transparent .11rem),radial-gradient(circle at 46% 18%,#fff 0 .07rem,transparent .09rem),radial-gradient(circle at 71% 74%,#fff 0 .08rem,transparent .1rem),radial-gradient(circle at 90% 22%,var(--sole) 0 .1rem,transparent .12rem),radial-gradient(circle at 33% 84%,#fff 0 .07rem,transparent .09rem),#0b1e3a;color:#fff;text-align:center;clear:both}
+.tratta p{font-weight:700;line-height:1.25}
+.tratta p b{display:block;font:400 1.9rem/1.1 var(--titolo);color:var(--sole)}
+.percorso{display:flex;align-items:center;justify-content:center;margin:.5rem 0 .6rem}
+.percorso span{width:5.4rem;flex:none}
+.percorso svg{display:block;width:3.9rem;margin:auto}
+.percorso small{display:block;font:400 .95rem/1.1 var(--titolo);margin-top:.2rem}
+.percorso .lontana{opacity:.75}
+.percorso i{position:relative;flex:1;height:.22rem;margin-bottom:1.1rem;background:repeating-linear-gradient(90deg,#fff 0 .5rem,transparent .5rem 1rem);opacity:.95}
+.percorso u{position:absolute;top:50%;width:2.7rem;translate:-50% -50%;rotate:90deg}
+.percorso u svg{width:100%}
+#viaggio ol{list-style:none;padding:0;display:flex;justify-content:center;gap:.35rem}
+#viaggio ol li{width:.6rem;height:.6rem;border-radius:50%;background:#ffffff38}
+#viaggio ol li.presa{background:var(--sole)}
+.fogli{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:.9rem 0 .2rem}
+.fogli button,.ancora{min-height:2.8rem;padding:.3rem .5rem;border:var(--tratto) solid var(--china);border-radius:1rem;background:#fff;font:400 1.05rem/1.1 var(--titolo)}
+.fogli button[aria-pressed=true]{background:var(--sole)}
+.ancora{width:100%;margin-top:.6rem}
+.giorno{display:grid;grid-template-columns:2.6rem 2.9rem 1fr auto;align-items:center;gap:.7rem;padding:.4rem .9rem .4rem .7rem;margin-top:.4rem;border-radius:1rem;background:var(--carta2)}
+.giorno time{text-align:center;font-size:.82rem;line-height:1.1;color:var(--tenue)}
+.giorno time b{display:block;font:400 1.35rem/1.05 var(--titolo);color:var(--china)}
+.giorno svg{width:2.9rem;height:2.9rem;padding:.35rem;border-radius:50%;background:#173a66}
+.giorno p{font-size:.88rem;line-height:1.25;color:var(--tenue);min-width:0}
+.giorno p b{display:block;font:400 1.1rem/1.15 var(--titolo);color:var(--china)}
+.giorno em{font:400 1.5rem/1 var(--titolo);color:var(--forte2)}
+.vuoto-viaggio{margin-top:1rem;font-weight:700;text-align:center}
+#viaggio li b{font:400 1.05rem/1.1 var(--titolo)}
+#viaggio li span{font-size:.84rem;color:var(--tenue);line-height:1.2;margin-top:.15rem}
+/* linguetta che riduce la domanda: serve solo sul telefono e sul tablet dritti */
+.piega{display:none;position:absolute;left:50%;bottom:-1.15rem;translate:-50% 0;z-index:1;width:4.2rem;height:1.9rem;border:var(--tratto) solid var(--china);border-radius:1rem;background:var(--sole);place-items:center}
+.piega svg{width:1.3rem;fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
 
 /* ===== 2. DESKTOP (stile predefinito) ===== */
 #home{position:absolute;left:4vw;top:1.5rem;bottom:1.5rem;width:27rem}
@@ -248,6 +281,22 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   #gioco{left:1.25rem;right:1.25rem;top:calc(1.25rem + var(--sicuro-su));bottom:calc(1.25rem + var(--sicuro-giu));width:auto;justify-content:space-between}
   #gioco .esito{max-height:52%}
   .barra{position:static;transform:none;width:100%}
+  /* domanda ridotta a una striscia mentre si gira il mondo */
+  [data-fase=domanda] .piega{display:grid}
+  .corta .piega svg{rotate:180deg}
+  .corta .riga,.corta .famiglia,.corta #intro,.corta #nota,.corta .righe.lunghe p{display:none}
+  .corta.classica h2::before{content:"Un paese "}
+  .corta .lunghe::after{content:"Tocca qui per rileggere gli indizi";font-size:.92rem;color:var(--tenue)}
+  #scheda.corta{padding:.5rem .9rem .85rem}
+  .corta h2{font-size:1.15rem;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;text-wrap:wrap}
+  .corta .figura{margin-top:.25rem}
+  .corta .righe:not(.lunghe){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:.92rem;line-height:1.25}
+  .corta .righe p{display:inline;padding:0;background:none;font-size:inherit;line-height:inherit}
+  .corta .righe p+p::before{content:" / ";color:var(--forte)}
+  .corta .bandierine,.corta .forme{flex-wrap:nowrap;gap:.5rem}
+  .corta .bandierine img,.corta .forme canvas{width:18%;max-width:4rem}
+  .corta .tempo{margin-top:.35rem;font-size:1.05rem}
+  .corta .tempo i{height:.7rem}
   .giro{position:static;transform:none;--sx:0;width:100%}
   .zoom{right:1.25rem;bottom:calc(6.5rem + var(--sicuro-giu))}
   [data-fase=esito] .zoom{display:none!important}
@@ -262,7 +311,10 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   #home{left:max(.8rem,env(safe-area-inset-left));top:.6rem;bottom:.6rem;width:21rem}
   body[data-vista=home] #home{gap:.9rem}
   .motto{display:none}
-  .lista-trofei{margin-top:.4rem;min-height:2rem}
+  .mio-viaggio{margin-top:.4rem;padding:.15rem .7rem .3rem}
+  .mio-viaggio svg{width:1.9rem}
+  .mio-viaggio b{font-size:1.05rem}
+  .mio-viaggio span{font-size:.82rem}
   .sosta svg{width:4.6rem}
   .contakm{font-size:1.6rem}
   .medaglia{width:4rem;height:4rem;padding:.45rem}
@@ -326,6 +378,7 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   .traguardo h3{font-size:1.4rem}
   .contakm{font-size:1.7rem}
   .sosta svg{width:5.6rem}
+  #scelto{font-size:1.15rem;line-height:1.05}
   .righe{gap:.22rem}
   .righe p{padding:.2rem .65rem;font-size:.98rem;line-height:1.2}
   .bandierine img,.forme canvas{width:calc((100% - 1.2rem)/3);max-width:5.6rem}
