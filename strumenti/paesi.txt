@@ -43,7 +43,7 @@ CUB||Cuba|L'Avana|sigari|È l'isola più grande dei Caraibi, celebre per i suoi 
 CYP||Cipro|Nicosia|Afrodite|Secondo il mito, qui nacque Afrodite dalla schiuma del mare.
 CZE|la|Repubblica Ceca|Praga|birra|È il paese dove si beve più birra per abitante.
 DEU|la|Germania|Berlino|castell|Ha migliaia di castelli: Neuschwanstein ha ispirato quello delle fiabe Disney.
-DJI|il|Gibuti|Gibuti|Assal|Il lago Assal, a circa 155 metri sotto il livello del mare, è il punto più basso dell'Africa.
+DJI||Gibuti|Gibuti|Assal|Il lago Assal, a circa 155 metri sotto il livello del mare, è il punto più basso dell'Africa.
 DMA||Dominica|Roseau|pappagallo|Sulla sua bandiera c'è un pappagallo, il sisserou, che vive solo qui.
 DNK|la|Danimarca|Copenaghen|bandiera|La sua bandiera, il Dannebrog, è tra le più antiche ancora in uso.
 DOM|la|Repubblica Dominicana|Santo Domingo|merengue|È la patria del merengue e della bachata.
@@ -119,7 +119,7 @@ MNE|il|Montenegro|Podgorica|Cattaro|Le Bocche di Cattaro sembrano un fiordo affa
 MNG|la|Mongolia|Ulan Bator|densità|È lo Stato con la densità di popolazione più bassa del mondo.
 MOZ|il|Mozambico|Maputo|fucile|Sulla sua bandiera compare un fucile, un kalashnikov.
 MRT|la|Mauritania|Nouakchott|treno|I suoi treni del ferro, lunghi fino a oltre 2 km, sono tra i più lunghi del mondo.
-MUS|il|Mauritius|Port Louis|dodo|Era la casa del dodo, estinto nel Seicento.
+MUS||Mauritius|Port Louis|dodo|Era la casa del dodo, estinto nel Seicento.
 MWI|il|Malawi|Lilongwe|pesci|Il suo lago ha più specie di pesci di qualsiasi altro lago.
 MYS|la|Malesia|Kuala Lumpur|cinque anni|Il re cambia ogni cinque anni: i sultani si danno il turno.
 NAM|la|Namibia|Windhoek|Namib|Il Namib è considerato il deserto più antico del mondo.
@@ -152,7 +152,7 @@ SEN|il|Senegal|Dakar|occidentale|Vicino a Dakar c'è il punto più a ovest dell'
 SGP||Singapore|Singapore|città-stato|È una città-stato, espulsa dalla Malesia nel 1965.
 SLB|le|Isole Salomone|Honiara|Salomone|Il nome viene dal re biblico: gli spagnoli speravano di trovarvi le sue ricchezze.
 SLE|la|Sierra Leone|Freetown|leon|Il nome significa "montagna del leone".
-SLV|l'|El Salvador|San Salvador|piccolo|È il paese più piccolo dell'America continentale.
+SLV||El Salvador|San Salvador|piccolo|È il paese più piccolo dell'America continentale.
 SMR||San Marino|San Marino|Capitani reggenti|I suoi due capi di Stato, i Capitani reggenti, cambiano ogni sei mesi.
 SOM|la|Somalia|Mogadiscio|costa|Ha la costa più lunga dell'Africa continentale.
 SRB|la|Serbia|Belgrado|imperatori|Nel suo territorio nacquero molti imperatori romani, tra cui Costantino.

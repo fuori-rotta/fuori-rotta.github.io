@@ -8,7 +8,7 @@ C.KOS=C.UNK;pop.KOS=pop.XKX;pop.TWN=23300000;pop.VAT=880;Object.assign(fama,{VAT
 const B=J('bandiere.json'),GEO=J('geo.json'),CAP=J('capitali.json');B.np={rosso:60,blu:25,bianco:12};delete B.kz.verde;B.am={rosso:33,blu:33,arancione:33};
 const P={};
 fs.readFileSync(path.join(__dirname,'paesi.txt'),'utf8').trim().split(/\r?\n/).forEach(l=>{const[id,art,nome,cap,,cur]=l.split('|');const c=C[id];
- P[id]={id,art,nome,cap:cap.split('/'),cur,iso:c.cca2.toLowerCase(),area:c.area,pop:pop[id],fama:fama[id],mare:!c.landlocked,reg:c.region,sub:c.subregion,lingue:Object.keys(c.languages),conf:c.borders.map(b=>b=='UNK'?'KOS':b),val:Object.values(c.currencies).map(x=>x.name.toLowerCase()).join(),col:B[c.cca2.toLowerCase()],geo:GEO[id],xy:CAP[id]}});
+ P[id]={id,art,nome,cap:cap.split('/'),cur,iso:c.cca2.toLowerCase(),area:c.area,pop:pop[id],fama:fama[id],mare:!c.landlocked,reg:c.region,sub:c.subregion,lingue:Object.keys(c.languages),conf:c.borders.map(b=>b=='UNK'?'KOS':b),mon:Object.keys(c.currencies),val:Object.values(c.currencies).map(x=>x.name.toLowerCase()).join(),col:B[c.cca2.toLowerCase()],geo:GEO[id],xy:CAP[id]}});
 const ids=Object.keys(P);for(const p of Object.values(P)){if(p.id=='LCA')p.fama=3000;p.conf=p.conf.filter(b=>P[b]);if(!(p.pop>0)||!(p.fama>=0)||!(p.area>0))throw Error('dati mancanti '+p.id)}
 // confini veri che la fonte non conta (territori d'oltremare)
 for(const[a,b]of[['FRA','BRA'],['FRA','SUR'],['FRA','NLD'],['DNK','CAN']])for(const[x,y]of[[a,b],[b,a]])if(!P[x].conf.includes(y))P[x].conf.push(y);
@@ -197,6 +197,12 @@ fs.writeFileSync(path.join(R,'dati','territori.js'),'// File generato da strumen
 fs.writeFileSync(path.join(R,'dati','storie.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const STORIE='+JSON.stringify(storie)+';\n');
 const paesi=ids.map(i=>{const p=P[i];return{id:i,n:p.nome,a:p.art,c:p.cap[0],f:p.iso,k:p.cont[0],p:p.pop,m:p.area,u:p.cur,v:p.conf}});
 fs.mkdirSync(path.join(R,'dati'),{recursive:true});
+// dati che servono a spiegare le risposte (js/perche.js)
+{const it=(tipo,c)=>{const n=new Intl.DisplayNames('it',{type:tipo,fallback:'none'}).of(c);if(!n)console.log('nome italiano mancante:',tipo,c);return n};const LN={},fatti={};
+ const MANO={nzs:'lingua dei segni neozelandese',zib:'lingua dei segni dello Zimbabwe',hmo:'hiri motu',nrf:'normanno',bwg:'chibarwe',kck:'kalanga',khi:'khoisan',ndc:'ndau',nya:'chewa',toi:'tonga',cnr:'montenegrino',smi:'sami',pov:'creolo della Guinea-Bissau',prs:'dari',de:'tedesco',bar:'tedesco',gsw:'tedesco',mey:'hassaniyya',ber:'berbero',arc:'aramaico',ckb:'curdo',gil:'gilbertese',mfe:'creolo mauriziano',crs:'creolo delle Seychelles',tet:'tetum',cal:'caroliniano',nfr:'francese',bjz:'creolo del Belize',zdj:'comoriano',hgm:'khoekhoe',kwn:'kwangali'};
+ for(const i of ids){const p=P[i];for(const l of p.lingue)LN[l]??=MANO[l]||it('language',l);
+  fatti[i]={k:p.cont,s:+!!p.mare,i:+isole.includes(i),c:p.cap,x:p.xy.map(n=>+n.toFixed(2)),b:p.col,l:p.lingue,v:p.mon.filter(m=>!['KID','TVD'].includes(m)).map(m=>it('currency',m)),e:['ue','euro','nato','re','sinistra'].filter(k=>LISTE[k].includes(i))}}
+ fs.writeFileSync(path.join(R,'dati','fatti.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const LINGUE='+JSON.stringify(LN)+';\nexport const FATTI='+JSON.stringify(fatti)+';\n')}
 fs.writeFileSync(path.join(R,'dati','paesi.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const PAESI='+JSON.stringify(paesi)+';\nexport const DOMANDE='+JSON.stringify(Q)+';\n');
 console.log('domande',Q.length,'| bambini',Q.filter(q=>q.l.includes('b')).length,'ragazzi',Q.filter(q=>q.l.includes('r')).length,'adulti',Q.filter(q=>q.l.includes('a')).length);
 if(process.argv[3])for(const q of Q)console.log(q.s,q.l,q.id,'|',q.t,'|',q.ok.length,q.ok.map((o,k)=>P[o].nome+q.liv[k]).join(', '));
