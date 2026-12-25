@@ -1,5 +1,5 @@
 // Mappamondo in WebGL2, senza librerie esterne (solo earcut per riempire le forme).
-import{costruisci,pezzi}from'./geometria.js?v=11';
+import{costruisci,pezzi}from'./geometria.js?v=12';
 const RAD=Math.PI/180,TEX=256,RMAX=900000;// RMAX: raggio massimo del globo in punti (il Vaticano diventa largo circa 150 punti)
 const cv=document.getElementById('globo'),sg=document.getElementById('segni'),cx=sg.getContext('2d');
 const gl=cv.getContext('webgl2',{antialias:true,alpha:false,stencil:true});
@@ -99,8 +99,8 @@ export function prepara(topo,ids){
  pulisci();misuraSchermo();new ResizeObserver(misuraSchermo).observe(document.body);requestAnimationFrame(ciclo);
  // il dettaglio (coste fini, fiumi, laghi, montagne) arriva dopo, mentre si gioca già
  foto('terra',texT,gl.RGB8,gl.RGB);foto('mare',texS,gl.RGB8,gl.RGB);foto('rilievo',texR,gl.R8,gl.RED).then(l=>{if(l){larga=l;rilievo=1;sporco=true}});
- const w=new Worker(new URL('./dettaglio.js?v=11',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(ordine)}
-async function foto(nome,t,i,f){try{const r=await fetch(`dati/${nome}.webp?v=11`);if(!r.ok)throw Error(r.status);const im=await createImageBitmap(await r.blob());gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,i,f,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const l=im.width;im.close();sporco=true;return l}catch(e){console.warn(nome,e)}}
+ const w=new Worker(new URL('./dettaglio.js?v=12',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(ordine)}
+async function foto(nome,t,i,f){try{const r=await fetch(`dati/${nome}.webp?v=12`);if(!r.ok)throw Error(r.status);const im=await createImageBitmap(await r.blob());gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,i,f,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const l=im.width;im.close();sporco=true;return l}catch(e){console.warn(nome,e)}}
 // le montagne piu' fini (file grande) si scaricano solo quando si ingrandisce, e solo se il telefono le regge
 let fini=false;function montagne(){if(fini||!rilievo||R*dpr<1500)return;fini=true;if(gl.getParameter(gl.MAX_TEXTURE_SIZE)<8192||(navigator.deviceMemory||8)<4)return;foto('rilievo-fine',texR,gl.R8,gl.RED).then(l=>{if(l){larga=l;sporco=true}})}
 export const dettaglio=()=>!!(alta&&acque&&rilievo);
@@ -189,7 +189,7 @@ function disegna(t){R=base()*vista.zoom;gl.viewport(0,0,cv.width,cv.height);cons
  gl.enable(gl.STENCIL_TEST);u=usa('linea');gl.uniform4f(u.uL,0,0,0,0);gl.uniform1f(u.uY,0);if(acque){pulito();tratti(acque)}pulito();tratti(g);gl.disable(gl.STENCIL_TEST);
  if(su3){const s=su3;s.h+=(s.meta-s.h)*.16;s.f+=(s.fm-s.f)*.08;const b=s.p.box,k=Math.cos(s.p.lat*RAD),S=Math.max(b[3]-b[1],(b[2]-b[0])*k*.75)*RAD||1;
   u=usa('alto');gl.uniform4f(u.uB,(b[0]+b[2])/2*RAD,(b[1]+b[3])/2*RAD,k*.75/S,1/S);gl.uniform1i(u.uI,2);gl.uniform1f(u.uF,s.f);gl.uniform4f(u.uT4,...s.c.map(x=>x/255),Math.min(.95,.74*s.h));gl.bindVertexArray(s.vA);gl.drawElements(gl.TRIANGLES,s.gr.count,gl.UNSIGNED_INT,s.gr.start*4);
-  u=usa('linea');gl.uniform1f(u.uY,0);gl.bindVertexArray(s.vL);for(const[w,c]of[[6,[.035,.060,.105]],[3.4,[1,.98,.93]]]){gl.uniform4f(u.uL,...c,1);gl.uniform1f(u.uW1,w);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,s.nS)}}
+  u=usa('linea');gl.uniform1f(u.uY,0);gl.bindVertexArray(s.vL);for(const[w,c]of[[2.8,[.035,.060,.105]],[1.3,[1,.98,.93]]]){gl.uniform4f(u.uL,...c,1);gl.uniform1f(u.uW1,w);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,s.nS)}}
  usa('cornice');gl.bindVertexArray(vuoto);gl.drawArrays(gl.TRIANGLES,0,3);segni(t)}
 const CHINA='#0c1428';
 const stella=(x,y,r,n,a,k=.45)=>{cx.beginPath();for(let i=0;i<n*2;i++){const q=i%2?r*k:r,b=a+i*Math.PI/n;cx.lineTo(x+Math.cos(b)*q,y+Math.sin(b)*q)}cx.closePath()};
