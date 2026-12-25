@@ -152,6 +152,61 @@ body[data-vista=gioco] .zoom,body[data-vista=home] .zoom{display:flex}
 .riepilogo span{grid-column:1;color:var(--tenue);font-size:.9rem;line-height:1.25}
 .riepilogo em{grid-area:1/2/3;font:400 1.5rem/1 var(--titolo)}
 
+/* il volo nello spazio, alla fine della sfida del giorno */
+#volo{position:absolute;inset:0;overflow:hidden;background:#2e84be;cursor:pointer}
+#volo.arrivato{cursor:default}
+.stelle{position:absolute;left:0;right:0;top:-460px;bottom:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='460' height='460'%3E%3Cg fill='%23fff'%3E%3Cpath d='M70 60l3 9 9 3-9 3-3 9-3-9-9-3 9-3z'/%3E%3Ccircle cx='250' cy='130' r='2'/%3E%3Ccircle cx='390' cy='330' r='2.5'/%3E%3Ccircle cx='140' cy='300' r='1.8'/%3E%3C/g%3E%3Cpath fill='%23ffc83d' d='M345 205l3 9 9 3-9 3-3 9-3-9-9-3 9-3z'/%3E%3C/svg%3E");will-change:transform}
+.stelle.b{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='340'%3E%3Cg fill='%23fff' opacity='.8'%3E%3Ccircle cx='60' cy='80' r='1.6'/%3E%3Ccircle cx='210' cy='40' r='2'/%3E%3Ccircle cx='290' cy='190' r='1.5'/%3E%3Ccircle cx='120' cy='250' r='2.2'/%3E%3C/g%3E%3C/svg%3E")}
+.rotta{position:absolute;left:0;top:0;--passo:200px;--lato:min(28vw,11rem);will-change:transform}
+.rotta::before{content:"";position:absolute;left:-.15rem;bottom:0;width:.3rem;height:calc(var(--passo)*13);background:repeating-linear-gradient(#fff 0 .8rem,transparent .8rem 1.7rem);opacity:.45}
+.sosta{position:absolute;width:9rem;margin-left:-4.5rem;bottom:calc(var(--passo)*var(--i));transform:translateY(50%);text-align:center}
+.sosta.sx{left:calc(var(--lato)*-1)}.sosta.dx{left:var(--lato)}
+.sosta svg{display:block;width:8.4rem;margin:auto}
+.sosta:nth-child(1){left:0}
+.terra{display:block;width:26rem;height:26rem;margin:4rem 0 -26rem -8.5rem;border-radius:50%;border:.3rem solid var(--china);background:radial-gradient(circle at 30% 20%,#7cc05a 0 5rem,transparent 5.05rem),radial-gradient(circle at 75% 30%,#7cc05a 0 4rem,transparent 4.05rem),#1d86bd;box-shadow:0 0 0 .7rem #ffffff40}
+.sosta:nth-child(1) b{display:none}
+.sosta b{display:inline-block;margin-top:.2rem;color:#fff;font:400 1.3rem/1.1 var(--titolo);-webkit-text-stroke:.24em var(--china);paint-order:stroke fill}
+.sosta.fatta:not(:first-child) svg{animation:presa .5s}
+@keyframes presa{40%{transform:scale(1.28) rotate(-6deg)}70%{transform:scale(.95)}}
+.razzo{position:absolute;left:0;top:0;width:0;height:0;will-change:transform}
+.razzo svg{position:absolute;width:5.4rem;left:-2.7rem;top:-3.2rem;filter:none}
+.fiamma{position:absolute;left:-.75rem;top:.7rem;width:1.5rem;height:4.4rem;background:linear-gradient(#fff,#ffc83d 30%,#ee6123 75%);clip-path:polygon(0 0,100% 0,82% 45%,50% 100%,18% 45%);transform-origin:top;animation:brucia .14s infinite alternate}
+@keyframes brucia{to{transform:scale(.8,.72)}}
+.arrivato .fiamma{height:1.6rem}
+.contakm{position:absolute;left:0;right:0;top:calc(1.4rem + var(--sicuro-su));text-align:center;color:#fff;font:400 2.3rem/1 var(--titolo);-webkit-text-stroke:.2em var(--china);paint-order:stroke fill;font-variant-numeric:tabular-nums}
+.salta-volo{position:absolute;left:0;right:0;bottom:calc(1.4rem + var(--sicuro-giu));text-align:center;color:#fff;font-weight:700}
+.arrivato .contakm,.arrivato .salta-volo{display:none}
+#fine{z-index:2}
+[data-fase=volo] #finale{visibility:hidden}
+body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
+.traguardo{display:flex;align-items:center;gap:.9rem;margin:.3rem 0 .7rem}
+.medaglia{flex:none;width:5.6rem;height:5.6rem;border-radius:50%;background:#173a66;border:.3rem solid var(--sole);box-shadow:0 0 0 var(--tratto) var(--china),inset 0 0 0 .14rem var(--china);padding:.65rem;rotate:-5deg}
+.medaglia svg,.imprese svg,#trofei li svg{display:block;width:100%}
+.traguardo p{font-weight:700;color:var(--tenue)}
+.traguardo h3{font:400 1.65rem/1.05 var(--titolo)}
+.strada{display:flex;align-items:center;flex-wrap:wrap;gap:.3rem .9rem;background:var(--carta2);border-radius:1rem;padding:.5rem .9rem .55rem}
+.strada b{font:400 2rem/1 var(--titolo);color:var(--forte)}
+.strada small{font-size:1rem;color:var(--china)}
+.strada span{font-weight:800}
+#finale strong{font-weight:800;color:#b8420f}
+#finale h4{margin:.8rem 0 .4rem}
+.imprese{list-style:none;padding:0;display:grid;gap:.4rem}
+.imprese li{display:grid;grid-template-columns:2.6rem 1fr;gap:.7rem;align-items:center}
+.imprese span{font-size:.92rem;color:var(--tenue);line-height:1.25}
+.imprese b{display:block;color:var(--china);font:400 1.1rem/1.15 var(--titolo)}
+.lista-trofei{display:block;margin-top:.7rem;min-height:2.4rem;width:100%;border-radius:.9rem;background:var(--carta2);font-weight:800}
+.lista-trofei:hover{background:#ddd1b3}
+#trofei{position:absolute;inset:0;z-index:4;display:grid;place-items:center;padding:1rem;background:#0c1428a6}
+#trofei .scheda{width:min(44rem,100%);max-height:100%;overflow-y:auto;overscroll-behavior:contain;animation:entra2 .3s}
+#trofei h2{margin-bottom:.3rem}
+#trofei h2,#trofei .nota{padding-right:3.6rem}
+#trofei ul{list-style:none;padding:0;margin-top:1rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(7.6rem,1fr));gap:1rem .6rem}
+#trofei li{text-align:center;display:flex;flex-direction:column;align-items:center}
+#trofei li svg{width:4.8rem;height:4.8rem;padding:.55rem;border-radius:50%;background:#173a66;box-shadow:0 0 0 .22rem var(--sole),0 0 0 .4rem var(--china);margin:.4rem 0 .7rem}
+#trofei li.manca svg{filter:grayscale(1) brightness(.75);opacity:.4;box-shadow:0 0 0 .22rem #9fabbb,0 0 0 .4rem var(--china)}
+#trofei li b{font:400 1.05rem/1.1 var(--titolo)}
+#trofei li span{font-size:.84rem;color:var(--tenue);line-height:1.2;margin-top:.15rem}
+
 /* ===== 2. DESKTOP (stile predefinito) ===== */
 #home{position:absolute;left:4vw;top:1.5rem;bottom:1.5rem;width:27rem}
 body[data-vista=home] #home{display:flex;flex-direction:column;justify-content:center;gap:2.2rem}
@@ -171,6 +226,8 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
 
 /* ===== 3. TABLET (441 - 1049.98px) ===== */
 @media (max-width:1049.98px) and (orientation:landscape){
+  .sosta svg{width:6.4rem}
+  .sosta b{font-size:1.1rem}
   #home{left:2rem;top:1rem;bottom:1rem;width:23rem}
   #dritta{top:1.2rem;right:4.6rem}
   #gioco{left:1rem;top:1rem;bottom:1rem;width:21rem}
@@ -180,6 +237,8 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   #fine{width:24rem;top:1rem;bottom:1rem}
 }
 @media (max-width:1049.98px) and (orientation:portrait){
+  .sosta svg{width:6.4rem}
+  .sosta b{font-size:1.1rem}
   #home{left:2rem;right:2rem;width:auto;top:calc(1.6rem + var(--sicuro-su));bottom:calc(1.6rem + var(--sicuro-giu))}
   body[data-vista=home] #home{justify-content:space-between}
   h1{font-size:clamp(4rem,17vw,9rem);align-self:center}
@@ -203,6 +262,11 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   #home{left:max(.8rem,env(safe-area-inset-left));top:.6rem;bottom:.6rem;width:21rem}
   body[data-vista=home] #home{gap:.9rem}
   .motto{display:none}
+  .lista-trofei{margin-top:.4rem;min-height:2rem}
+  .sosta svg{width:4.6rem}
+  .contakm{font-size:1.6rem}
+  .medaglia{width:4rem;height:4rem;padding:.45rem}
+  .traguardo h3{font-size:1.25rem}
   #home-nota{font-size:.85rem}
   #pannello .btn{padding-inline:.8rem;font-size:1.1rem;min-height:2.9rem}
   #dritta{top:.7rem;right:4.4rem;font-size:.95rem}
@@ -258,6 +322,10 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   .zoom{right:.75rem;bottom:calc(5.6rem + var(--sicuro-giu))}
   #fine{left:.75rem;right:.75rem;top:24%;bottom:calc(.75rem + var(--sicuro-giu))}
   .totale{font-size:3.6rem}
+  .medaglia{width:4.6rem;height:4.6rem;padding:.5rem}
+  .traguardo h3{font-size:1.4rem}
+  .contakm{font-size:1.7rem}
+  .sosta svg{width:5.6rem}
   .righe{gap:.22rem}
   .righe p{padding:.2rem .65rem;font-size:.98rem;line-height:1.2}
   .bandierine img,.forme canvas{width:calc((100% - 1.2rem)/3);max-width:5.6rem}

@@ -1,5 +1,5 @@
 // Mappamondo in WebGL2, senza librerie esterne (solo earcut per riempire le forme).
-import{costruisci}from'./geometria.js?v=5';
+import{costruisci}from'./geometria.js?v=6';
 const RAD=Math.PI/180,TEX=256,ZMAX=90;
 const cv=document.getElementById('globo'),sg=document.getElementById('segni'),cx=sg.getContext('2d');
 const gl=cv.getContext('webgl2',{antialias:true,alpha:false});
@@ -108,8 +108,8 @@ export function prepara(topo,ids,tinte){
  texB=gl.createTexture();immagine(texB,gl.LINEAR);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array([255,255,255,255]));
  tavolozza(tinte);pulisci();misuraSchermo();new ResizeObserver(misuraSchermo).observe(document.body);requestAnimationFrame(ciclo);
  // il dettaglio (coste fini, fiumi, laghi, montagne) arriva dopo, mentre si gioca già
- const im=new Image;im.onload=()=>{gl.bindTexture(gl.TEXTURE_2D,texR);gl.texImage2D(gl.TEXTURE_2D,0,gl.R8,gl.RED,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);rilievo=1;sporco=true};im.src='dati/rilievo.webp?v=5';
- const w=new Worker(new URL('./dettaglio.js?v=5',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(ordine)}
+ const im=new Image;im.onload=()=>{gl.bindTexture(gl.TEXTURE_2D,texR);gl.texImage2D(gl.TEXTURE_2D,0,gl.R8,gl.RED,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);rilievo=1;sporco=true};im.src='dati/rilievo.webp?v=6';
+ const w=new Worker(new URL('./dettaglio.js?v=6',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(ordine)}
 export const dettaglio=()=>!!(alta&&acque&&rilievo);
 // se il centro cade fuori dal paese (forme strette o a mezzaluna) si cerca il punto più interno
 function interno(p){const[x0,y0,x1,y1]=p.box,k=Math.cos(p.lat*RAD),g=bassa.gruppi.find(g=>g.n==p.n),P=bassa.pts;let m=-1,s=[p.lon,p.lat];
