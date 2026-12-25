@@ -6,4 +6,4 @@ Popolazione: Banca Mondiale, licenza CC BY 4.0.
 Notorietà dei paesi: visite alle voci di Wikipedia in italiano, unite a una valutazione nostra.
 Bandiere: flag-icons, licenza MIT. Copyright (c) 2013 Panayiotis Lipiridis.
 Triangolazione della mappa: earcut, licenza ISC. Copyright (c) 2016 Mapbox.
-Caratteri: Lilita One e Figtree, SIL Open Font License 1.1.
+Caratteri: Figtree e, per il titolo, Unbounded, SIL Open Font License 1.1.
