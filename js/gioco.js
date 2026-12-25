@@ -1,6 +1,7 @@
 // Fuori Rotta: regole, schermate e salvataggi.
-import{PAESI,DOMANDE}from'../dati/paesi.js?v=3';
-import*as G from'./globo.js?v=3';
+import{PAESI,DOMANDE}from'../dati/paesi.js?v=4';
+import{TERRITORI}from'../dati/territori.js?v=4';
+import*as G from'./globo.js?v=4';
 const $=i=>document.getElementById(i),B=document.body;
 const LIV=[['Comune',40,'#4db4ff','🔵'],['Insolito',55,'#3ddc84','🟢'],['Raro',70,'#ffd23f','🟡'],['Rarissimo',85,'#ff8a3d','🟠'],['Introvabile',100,'#c583ff','🟣']];
 const NO='#7a7398',USATO='#8f88b5',SCELTA='#fff3d6',INIZIO=Date.UTC(2026,11,25),LARGO=matchMedia('(orientation:landscape),(min-width:1050px)');
@@ -11,8 +12,10 @@ const INTRO=['Trova un paese','Trova il paese','Sai trovare','Di quale paese par
 const SUD=new Set('ARG BOL BRA CHL COL ECU GUY PER PRY SUR URY VEN'.split(' ')),zonaDi=p=>p.k!='America'?p.k:SUD.has(p.id)?'America del Sud':'America del Nord';
 const dove=p=>p.k!='America'?p.k:SUD.has(p.id)?'Sud America':p.m<40000&&p.id!='SLV'&&p.id!='BLZ'?'mezzo ai Caraibi':'Nord o Centro America';
 const P=Object.fromEntries(PAESI.map(p=>[p.id,p])),DQ=Object.fromEntries(DOMANDE.map(q=>[q.id,q]));
+const T=Object.fromEntries(TERRITORI.map(t=>[t.id,t]));
 const num=n=>n.toLocaleString('it-IT',{useGrouping:'always'});
 const con=p=>p.a?p.a+(p.a.endsWith("'")?'':' ')+p.n:p.n;
+const di=p=>({il:'del ',lo:'dello ',la:'della ',"l'":"dell'",i:'dei ',gli:'degli ',le:'delle '}[p.a]||'di ')+p.n;
 const maiu=s=>s[0].toUpperCase()+s.slice(1);
 
 // --- memoria del telefono ---
@@ -34,7 +37,7 @@ const aCaso=lv=>compila(lv,g=>g[Math.floor(Math.random()*g.length)],Math.random)
 let livello=LV[leggi('livello')]?leggi('livello'):'r';
 
 // --- partita ---
-let g=null,scelto=null,esito=false,orologio=0,turno=0;
+let g=null,scelto=null,posto=null,esito=false,orologio=0,turno=0;
 const voto=(q,id)=>{const k=id?q.ok.indexOf(id):-1;return k<0?null:q.liv[k]};
 const totale=r=>r.reduce((a,x)=>a+(x.l==null?0:LIV[x.l][1]),0);
 const massimo=()=>g.q.reduce((a,i)=>a+LIV[Math.max(...DQ[i].liv)][1],0);
@@ -60,11 +63,12 @@ $('livelli').onclick=e=>{const b=e.target.closest('button');if(!b)return;livello
 
 // --- il mappamondo da esplorare: si tocca un paese e lui si racconta ---
 let storie=null;
-async function apriPaese(id){const p=P[id],mio=++turno;B.dataset.scopri=id;scrivi('dritta',1);$('dritta').hidden=true;G.ruotaDaSolo(false);G.pulisci();G.alza(id,'#fff3d6');G.segna(null);G.lancia(id,FAM[p.n.length%23][1]);G.bandiera(`bandiere/${p.f}.svg`);navigator.vibrate?.(12);
- const e=$('paese');e.innerHTML=`<button class="tondo chiudi" aria-label="Chiudi"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="chi"><img src="bandiere/${p.f}.svg" alt="Bandiera"><div><h3>${p.n}</h3><span class="rarita">${zonaDi(p)}</span></div></div>
- <dl><div><dt>Capitale</dt><dd>${p.c}</dd></div><div><dt>Abitanti</dt><dd>${num(tondo(p.p))}</dd></div><div><dt>Superficie</dt><dd>${superficie(p)}</dd></div></dl><h4>La sua storia</h4><p class="storia"></p><h4>Lo sapevi?</h4><p>${p.u}</p>`;
+async function apriPaese(id){const t=T[id],p=t||P[id],mio=++turno;B.dataset.scopri=id;scrivi('dritta',1);$('dritta').hidden=true;G.ruotaDaSolo(false);G.pulisci();G.alza(id,'#fff3d6');G.segna(null);G.lancia(id,FAM[p.n.length%23][1]);G.bandiera(`bandiere/${p.f}.svg`);navigator.vibrate?.(12);
+ const e=$('paese');e.innerHTML=`<button class="tondo chiudi" aria-label="Chiudi"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="chi"><img src="bandiere/${p.f}.svg" alt="Bandiera"><div><h3>${p.n}</h3><span class="rarita">${t?'Territorio '+di(P[t.s]):zonaDi(p)}</span></div></div>
+ <dl>${p.c?`<div><dt>${t?'Capoluogo':'Capitale'}</dt><dd>${p.c}</dd></div>`:''}${p.p?`<div><dt>Abitanti</dt><dd>${num(tondo(p.p))}</dd></div>`:''}<div><dt>Superficie</dt><dd>${superficie(p)}</dd></div></dl>${t?`<h4>Che posto è</h4><p>${t.u}</p><p class="dati">Non è uno Stato: nel gioco vale come ${con(P[t.s])}.</p>`:`<h4>La sua storia</h4><p class="storia"></p><h4>Lo sapevi?</h4><p>${p.u}</p>`}`;
  e.scrollTop=0;e.classList.remove('entra');void e.offsetWidth;e.classList.add('entra');centra();G.vola(id,900);
- try{storie??=(await import('../dati/storie.js?v=3')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
+ if(t)return;
+ try{storie??=(await import('../dati/storie.js?v=4')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
  if(mio==turno)centra()}
 function chiudiPaese(){delete B.dataset.scopri;$('paese').innerHTML=''}
 $('paese').addEventListener('click',e=>{if(e.target.closest('.chiudi'))home()});
@@ -74,7 +78,7 @@ function inizia(giorno,lv=livello){chiudiPaese();if(giorno){const s=leggi('oggi-
  g={giorno,lv,q:giorno?delGiorno(giorno,lv):aCaso(lv),r:[],t0:null};domanda()}
 function tappe(){$('tappe').innerHTML=g.q.map((_,i)=>{const x=g.r[i];return`<li class="${i==g.r.length-(esito?1:0)?'ora':''}" style="${x?`background:${x.l==null?NO:LIV[x.l][2]}`:''}"></li>`}).join('');$('punti').textContent=totale(g.r)}
 function dipingi(fine){G.pulisci();g.r.forEach(x=>{if(x.p)G.colora(x.p,!fine?USATO:x.l==null?NO:LIV[x.l][2],fine?.6:.05)})}
-function domanda(){turno++;const q=DQ[g.q[g.r.length]];esito=false;scelto=null;B.dataset.fase='domanda';G.spegni(false);const[fn,fc]=FAM[q.s],s=$('scheda');s.style.setProperty('--f',fc);$('famiglia').textContent=fn;$('intro').textContent=INTRO[q.i||0];$('domanda').textContent=punto(q.t);
+function domanda(){turno++;const q=DQ[g.q[g.r.length]];esito=false;scelto=posto=null;B.dataset.fase='domanda';G.spegni(false);const[fn,fc]=FAM[q.s],s=$('scheda');s.style.setProperty('--f',fc);$('famiglia').textContent=fn;$('intro').textContent=INTRO[q.i||0];$('domanda').textContent=punto(q.t);
  const aiuto=g.lv=='b'&&unico(q.id)?` Aiutino: cerca in ${dove(P[q.ok[0]])}.`:'';$('nota').textContent=(q.n+aiuto).trim();
  const fi=$('figura');fi.innerHTML='';fi.hidden=!q.v;if(q.s==18)fi.innerHTML=`<img src="bandiere/${q.v}.svg" alt="Bandiera da indovinare">`;if(q.s==19){const c=document.createElement('canvas');c.width=640;c.height=400;fi.append(c);G.sagoma(q.v,c,fc)}
  s.classList.remove('entra');void s.offsetWidth;s.classList.add('entra');
@@ -82,19 +86,20 @@ function domanda(){turno++;const q=DQ[g.q[g.r.length]];esito=false;scelto=null;B
  if(g.giorno){g.t0??=Date.now();salva();fermo();orologio=setInterval(batti,200);batti()}}
 const fermo=()=>{clearInterval(orologio);orologio=0};
 function batti(){const T=LV[g.lv][2],m=Math.max(0,T-(Date.now()-g.t0)/1000),t=$('tempo');t.style.setProperty('--q',m/T*100+'%');t.lastElementChild.textContent=Math.ceil(m);t.classList.toggle('poco',m<=10);if(m<=0)conferma(true)}
-function barra(){const e=$('scelto');e.textContent=scelto?P[scelto].n:'Tocca un paese';e.classList.toggle('vuota',!scelto);$('b-conferma').disabled=!scelto}
+function barra(){const e=$('scelto');e.textContent=scelto?(T[posto]?`${P[scelto].n} (${T[posto].n})`:P[scelto].n):'Tocca un paese';e.classList.toggle('vuota',!scelto);$('b-conferma').disabled=!scelto}
 G.alTocco(id=>{const v=B.dataset.vista;if(!id||esito||(v!='gioco'&&v!='home')||(v=='gioco'&&B.dataset.fase!='domanda'))return;
- if(id=='_')return avviso(v=='home'?'Questo territorio non è tra i paesi del gioco':'Questo territorio non è in gioco');
+ if(id=='_')return avviso('Qui non c\'è uno Stato da scegliere');
  if(v=='home')return id!=B.dataset.scopri&&apriPaese(id);
+ const t=T[id],forma=id;if(t)id=t.s; // un territorio vale come il suo paese
  if(!unico(g.q[g.r.length])&&g.r.some(x=>x.p==id))return avviso(`${maiu(con(P[id]))}: già usato in questa partita`);
- dipingi();scelto=id;G.alza(id,SCELTA);G.segna(id,SCELTA);G.lancia(id,'#ffd23f');navigator.vibrate?.(12);const e=$('scelto');barra();e.classList.remove('salta');void e.offsetWidth;e.classList.add('salta')});
+ dipingi();scelto=id;posto=forma;G.alza(forma,SCELTA);G.segna(forma,SCELTA);G.lancia(forma,'#ffd23f');if(t)avviso(`${t.n}: vale come ${con(P[id])}`);navigator.vibrate?.(12);const e=$('scelto');barra();e.classList.remove('salta');void e.offsetWidth;e.classList.add('salta')});
 let ta=0;function avviso(t){const a=$('avviso');a.textContent=t;a.classList.add('su');clearTimeout(ta);ta=setTimeout(()=>a.classList.remove('su'),2200)}
 
 function conferma(scaduto=false){if(esito||(!scelto&&!scaduto))return;fermo();const q=DQ[g.q[g.r.length]],l=voto(q,scelto),p=scelto&&P[scelto];
  g.r.push({p:scelto,l});g.t0=null;esito=true;if(g.r.length==g.q.length){g.fatta=true;if(g.giorno)serie()}salva();
  
  if(!p)return scopri(q,l,p);
- const mio=++turno;B.dataset.fase='giro';centra();G.vola(p.id,900);giro(l,mio,()=>scopri(q,l,p))}
+ const mio=++turno;B.dataset.fase='giro';centra();G.vola(posto,900);giro(l,mio,()=>scopri(q,l,p))}
 
 // --- la roulette della rarità ---
 const FUORI=['Fuori rotta',0,'#a79fc4'],TESSERE=[...LIV,FUORI];let salta=false;
@@ -146,5 +151,5 @@ $('b-oggi').onclick=()=>inizia(oggi());$('b-allena').onclick=()=>inizia(0);$('b-
 $('z-piu').onclick=()=>G.ingrandisci(1.7);$('z-meno').onclick=()=>G.ingrandisci(1/1.7);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&B.dataset.vista=='home'&&!B.dataset.scopri)pannello()});
 
-try{const m=await(await fetch('dati/mondo.json?v=3')).json();G.prepara(m,PAESI.map(p=>p.id),i=>({f:zonaDi(P[i]),v:P[i].v}));$('dritta').hidden=!!leggi('dritta');home()}
+try{const m=await(await fetch('dati/mondo.json?v=4')).json();G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id),i=>T[i]?{f:T[i].z,t:1}:{f:zonaDi(P[i]),v:P[i].v});$('dritta').hidden=!!leggi('dritta');home()}
 catch(e){console.error(e);B.dataset.vista='home';$('home-nota').textContent=e.message=='webgl'?'Questo browser non riesce a disegnare il mappamondo. Prova con Chrome o Safari aggiornati.':'Il mappamondo non si è caricato. Controlla la connessione e ricarica la pagina.';$('b-oggi').disabled=$('b-allena').disabled=true}

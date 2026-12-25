@@ -178,6 +178,9 @@ for(const i of ids){const p=P[i],k=posto[i],d=Math.min(4,Math.floor(k/36)),lv=(b
  const u=norm(p.cur),st=norm(p.nome).split(/[ -]/).filter(w=>w.length>3).map(w=>w.slice(0,Math.max(4,w.length-3)));if(![...st,...p.cap.map(c=>norm(c).slice(0,5))].some(w=>u.includes(w))&&!/^(Uno|La capitale|Sono due)/.test(p.cur))uno(22,'ind-',p.cur,(k<40?'b':'')+(k<120?'r':'')+'a',{i:3})}
 const dop=new Set;for(const q of Q){if(dop.has(q.id))throw Error('id doppio '+q.id);dop.add(q.id)}
 const storie=Object.fromEntries(fs.readFileSync(path.join(__dirname,'storie.txt'),'utf8').trim().split(/\r?\n/).map(l=>l.split('|')));for(const i of ids)if(!storie[i])throw Error('storia '+i);
+// --- territori: non sono Stati, in partita valgono come il paese a cui appartengono ---
+const terr=fs.readFileSync(path.join(__dirname,'territori.txt'),'utf8').trim().split(/\r?\n/).filter(l=>l[0]!='#').map(l=>{const[id,f,n,s,z,c,m,p,u]=l.split('|');if(!P[s]||P[id]||!u||!fs.existsSync(path.join(R,'bandiere',f+'.svg')))throw Error('territorio '+l);return{id,f,n,s,z,c,m:+m,p:+p||0,u}});
+fs.writeFileSync(path.join(R,'dati','territori.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const TERRITORI='+JSON.stringify(terr)+';\n');
 fs.writeFileSync(path.join(R,'dati','storie.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const STORIE='+JSON.stringify(storie)+';\n');
 const paesi=ids.map(i=>{const p=P[i];return{id:i,n:p.nome,a:p.art,c:p.cap[0],f:p.iso,k:p.cont[0],p:p.pop,m:p.area,u:p.cur,v:p.conf}});
 fs.mkdirSync(path.join(R,'dati'),{recursive:true});

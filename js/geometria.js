@@ -1,5 +1,5 @@
 // Da confini compressi (topojson) a triangoli e linee per la scheda grafica. Usato dalla pagina e dal lavoratore in sottofondo.
-import earcut from'./earcut.js?v=3';
+import earcut from'./earcut.js?v=4';
 const RAD=Math.PI/180;
 export function costruisci(topo,ordine){
  const{scale:[kx,ky],translate:[tx,ty]}=topo.transform,acqua=!ordine;

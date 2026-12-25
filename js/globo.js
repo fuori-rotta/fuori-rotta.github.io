@@ -1,5 +1,5 @@
 // Mappamondo in WebGL2, senza librerie esterne (solo earcut per riempire le forme).
-import{costruisci}from'./geometria.js?v=3';
+import{costruisci}from'./geometria.js?v=4';
 const RAD=Math.PI/180,TEX=256,ZMAX=90;
 const cv=document.getElementById('globo'),sg=document.getElementById('segni'),cx=sg.getContext('2d');
 const gl=cv.getContext('webgl2',{antialias:true,alpha:false});
@@ -9,7 +9,7 @@ const paesi=new Map(),colori=new Uint8Array(TEX*4);let ordine=[];
 let bassa=null,alta=null,acque=null,rilievo=0;
 let puntino=null,evidenze=[],suTocco=()=>{};
 // isole e stati minuscoli: hanno un pallino da toccare. Quelli attaccati ad altri paesi solo da vicino.
-const ATTACCATI=new Set(['SMR','MCO','LIE','AND','SGP','LUX','VAT']);
+const ATTACCATI=new Set(['SMR','MCO','LIE','AND','SGP','LUX','VAT','GIB','HKG','MAC','MAF','SXM','BLM','AIA','JEY','GGY','VGB','VIR','MSR']);
 const ARCIP=new Set(['KIR','FSM','MHL','TUV','NRU','PLW','MDV','SYC','TON','WSM','COM','MUS','STP','CPV','VUT','SLB','FJI','BHS','TTO','BRN','CYP']);
 
 const PROIEZ=`uniform vec2 uC;uniform float uR;uniform vec2 uS;uniform vec4 uV;// sinLon cosLon sinLat cosLat
@@ -108,8 +108,8 @@ export function prepara(topo,ids,tinte){
  texB=gl.createTexture();immagine(texB,gl.LINEAR);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array([255,255,255,255]));
  tavolozza(tinte);pulisci();misuraSchermo();new ResizeObserver(misuraSchermo).observe(document.body);requestAnimationFrame(ciclo);
  // il dettaglio (coste fini, fiumi, laghi, montagne) arriva dopo, mentre si gioca già
- const im=new Image;im.onload=()=>{gl.bindTexture(gl.TEXTURE_2D,texR);gl.texImage2D(gl.TEXTURE_2D,0,gl.R8,gl.RED,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);rilievo=1;sporco=true};im.src='dati/rilievo.webp?v=3';
- const w=new Worker(new URL('./dettaglio.js?v=3',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(ordine)}
+ const im=new Image;im.onload=()=>{gl.bindTexture(gl.TEXTURE_2D,texR);gl.texImage2D(gl.TEXTURE_2D,0,gl.R8,gl.RED,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);rilievo=1;sporco=true};im.src='dati/rilievo.webp?v=4';
+ const w=new Worker(new URL('./dettaglio.js?v=4',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(ordine)}
 export const dettaglio=()=>!!(alta&&acque&&rilievo);
 // se il centro cade fuori dal paese (forme strette o a mezzaluna) si cerca il punto più interno
 function interno(p){const[x0,y0,x1,y1]=p.box,k=Math.cos(p.lat*RAD),g=bassa.gruppi.find(g=>g.n==p.n),P=bassa.pts;let m=-1,s=[p.lon,p.lat];
@@ -138,7 +138,7 @@ const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
 // ogni continente ha la sua famiglia di colori; due vicini non hanno mai la stessa sfumatura
 const FAMIGLIE={Europa:['#9a74ff','#b795ff','#7f5cf5','#c9adff','#a765ef'],Africa:['#ffa630','#ffc145','#ff8c3a','#ffd766','#f9793a'],Asia:['#ff5f78','#ff8a8f','#ee4a72','#ffa596','#e9649a'],'America del Nord':['#86d94a','#a8e95f','#63c544','#c6f07a','#4fb95a'],'America del Sud':['#ff74c3','#ff9ad6','#ee57ae','#ffb6e2','#d94fb4'],Oceania:['#ffe14a','#fff07f','#f7cb36','#ffe98f','#f2d95c']};
 const fondo=new Map();
-function tavolozza(tinte){for(const id of ordine.slice(1)){const{f,v}=tinte(id),usati=new Set(v.map(x=>fondo.get(x)));let k=paesi.get(id).n*7%5,i=0;while(i++<5&&usati.has(FAMIGLIE[f][k]))k=(k+1)%5;fondo.set(id,FAMIGLIE[f][k])}}
+function tavolozza(tinte){for(const id of ordine.slice(1)){const{f,v,t}=tinte(id);if(t){fondo.set(id,'#'+hex(FAMIGLIE[f][1]).map(x=>Math.round(x*.5+122).toString(16).padStart(2,'0')).join(''));continue}const usati=new Set(v.map(x=>fondo.get(x)));let k=paesi.get(id).n*7%5,i=0;while(i++<5&&usati.has(FAMIGLIE[f][k]))k=(k+1)%5;fondo.set(id,FAMIGLIE[f][k])}}
 let grigio=0,grigioM=0;
 export function spegni(b){grigioM=b?1:0;sporco=true}
 export function pulisci(){abbassa();ordine.forEach((id,n)=>colori.set(n?[...hex(fondo.get(id)),0]:[232,226,246,0],n*4));evidenze=[];sporco=true}
@@ -160,7 +160,9 @@ const visibile=p=>p.punto&&(!ATTACCATI.has(p.id)||vista.zoom>3);
 export function trova(x,y){const g=inverti(x,y);if(!g)return null;let t=null;
  for(const p of paesi.values())if(dentro(g,alta||bassa,p.n)){t=p.id;if(p.punto)return t}
  let m=null,md=t&&t!='_'?11:26;for(const p of paesi.values())if(visibile(p)){const q=proietta(p.lon,p.lat);if(q.z<.02)continue;const d=Math.hypot(q.x-x,q.y-y);if(d<md){md=d;m=p.id}}
- return m||t}
+ return m||t||vicino(g,Math.min(16,R*.05))}
+// tocco finito in acqua: vale l'isola o la costa più vicina, se è a un dito di distanza
+function vicino([lo,la],px){const g=alta||bassa,P=g.pts,k=Math.cos(la*RAD),lim=px/R/RAD;let d=lim*lim,m=null;for(const x of g.gruppi){if(!x.n)continue;for(let a=g.inizi[x.r0],b=g.inizi[x.r1];a<b;a+=2){const v=P[a+1]-la;if(v>lim||v<-lim)continue;let u=Math.abs(P[a]-lo);if(u>180)u=360-u;u*=k;const q=u*u+v*v;if(q<d){d=q;m=ordine[x.n]}}}return m}
 export const centro=id=>paesi.get(id);
 export const posizione=id=>{const p=paesi.get(id);return p&&proietta(p.lon,p.lat)};
 
