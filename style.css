@@ -23,7 +23,7 @@ body:not([data-vista=carico]) #globo{opacity:1}
 .vista button,.vista .scheda{pointer-events:auto}
 body[data-vista=home] #home,body[data-vista=gioco] #gioco,body[data-vista=fine] #fine{display:block}
 #logo{pointer-events:none;line-height:0}
-#logo img{width:100%;height:auto;filter:drop-shadow(0 0 1.1rem #4aa8ff38)}
+#logo img{width:100%;height:auto;filter:drop-shadow(0 0 .6rem #020814d9)}
 h2{font:800 1.6rem/1.15 var(--titolo);letter-spacing:-.01em;text-wrap:balance}
 h4{font:800 1.15rem/1.2 var(--titolo);margin:1rem 0 .25rem}
 .nota{color:var(--tenue);font-size:.95rem;line-height:1.35}
@@ -337,7 +337,7 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
 }
 /* telefono ruotato */
 @media (max-width:980px) and (orientation:landscape){
-  #logo{width:19rem}
+  #logo{width:min(13.5rem,54vh)}
   #home{left:max(.8rem,env(safe-area-inset-left));top:.6rem;bottom:.6rem;width:21rem}
   body[data-vista=home] #home{gap:.9rem}
   .motto{display:none}
