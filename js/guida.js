@@ -16,7 +16,7 @@ const PASSI=[
  {t:'Allenamento',d:'b-allena',x:()=>'Giochi quanto vuoi e senza tempo. I punti però non contano.'},
  {t:'I giorni passati e il tuo viaggio',d:'coppia',x:()=>'Nel <b>Calendario</b> recuperi le spedizioni che hai saltato. In <b>Il mio viaggio</b> trovi la strada fatta, i trofei e i paesi che hai indovinato.'},
  {t:'Un mondo da esplorare',x:()=>'Anche da questa pagina puoi toccare un paese: ti racconta la sua storia e una curiosità.'},
- {t:'Tutto qui!',d:'b-guida',x:()=>'Se vuoi rivedere questo giro, premi il punto di domanda. Buon viaggio!',si:'Ho capito'}];
+ {t:'Tutto qui!',d:'b-viaggio',x:()=>'Se vuoi rivedere questo giro, apri <b>Il mio viaggio</b> e premi <b>Come si gioca</b>. Buon viaggio!',si:'Ho capito'}];
 export const attiva=()=>n>=0;
 export function avvia(comandi){C=comandi;if(!box){box=document.createElement('div');box.id='guida';box.innerHTML='<div class="luce"></div><div class="fumetto" role="dialog" aria-live="polite" aria-labelledby="guida-t"></div>';B.append(box);
   box.addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;b.dataset.g=='salta'?chiudi():vai(n+1)})}

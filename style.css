@@ -32,7 +32,7 @@ h4{font:800 1.15rem/1.2 var(--titolo);margin:1rem 0 .25rem}
 /* tasti della stessa materia del titolo: pieni, lisci, senza bordo; il principale (uno per schermata) e' chiaro come le lettere e ha il buco nero in fondo */
 .btn{position:relative;min-height:3.5rem;padding:.5rem 1.5rem;border-radius:1.3rem;font:700 1.24rem/1.02 var(--punte);letter-spacing:.055em;word-spacing:.08em;text-transform:uppercase;text-align:center;transition:transform .1s,filter .15s}
 .pieno{--buco:4.9rem;padding-right:4.1rem;color:#0b2146;background:radial-gradient(circle at calc(100% - 1.95rem) 50%,#ffb84d 1.2rem,#ffd793 2.1rem,#fff1d2b3 3.2rem,#fff1d200 5.4rem),linear-gradient(#fff 8%,#e3f2ff 48%,#8cc1f5);box-shadow:0 .3rem 1.4rem #02081899}
-.pieno::after{content:"";position:absolute;right:calc(1.95rem - var(--buco)/2);top:50%;width:var(--buco);height:var(--buco);translate:0 -50%;background:url(img/buco.webp?v=32) center/100% no-repeat;pointer-events:none}
+.pieno::after{content:"";position:absolute;right:calc(1.95rem - var(--buco)/2);top:50%;width:var(--buco);height:var(--buco);translate:0 -50%;background:url(img/buco.webp?v=33) center/100% no-repeat;pointer-events:none}
 .vuoto{color:#e9f5ff;background:linear-gradient(#3b6295e6,#203f6ce6);box-shadow:0 .3rem 1.2rem #02081880}
 .btn:hover{filter:brightness(1.06)}
 .btn:active{transform:scale(.97)}
@@ -204,7 +204,8 @@ body[data-vista=gioco] .zoom,body[data-vista=home] .zoom,body[data-vista=paesi] 
 .volta span,.volta small{grid-column:1/3}
 .volta small{color:var(--tenue);font-size:.86rem}
 .vai-paesi{width:100%;justify-content:flex-start;margin:.2rem 0 .7rem;padding:.5rem .8rem;border-radius:1rem;background:#1a305499}
-.mio-viaggio.vai-paesi{border:0}
+.mio-viaggio.vai-paesi,.mio-viaggio.vai-paesi+.vai-paesi{border:0;border-radius:1rem;padding-left:.8rem}
+.vai-paesi+.vai-paesi svg{color:#8fdcff}
 /* la roulette nello spazio: nome della rarita' in alto, serbatoio sotto il razzo */
 .volo3d .contakm{opacity:var(--mostra,1)}
 .premio{position:absolute;z-index:1;left:0;right:0;top:calc(1.2rem + var(--sicuro-su));display:flex;justify-content:center;align-items:baseline;gap:.7rem;color:var(--c);text-shadow:0 0 1rem #060d1c,0 1px 3px #060d1c;pointer-events:none}
@@ -221,8 +222,6 @@ body[data-vista=gioco] .zoom,body[data-vista=home] .zoom,body[data-vista=paesi] 
 #b-suono{position:absolute;z-index:3;right:1.5rem;top:1.5rem;display:none}
 body:is([data-vista=home],[data-vista=gioco],[data-vista=fine],[data-vista=paesi]) #b-suono{display:grid}
 #b-suono .onde,#b-suono .muto{fill:none}
-#b-guida{position:absolute;z-index:3;right:5rem;top:1.5rem;display:none}
-body[data-vista=home] #b-guida{display:grid}
 /* giro guidato */
 #guida{position:fixed;inset:0;z-index:20;pointer-events:none;overflow:hidden}
 #guida .luce{position:absolute;box-shadow:0 0 0 200vmax #040a18bf,0 0 0 .14rem var(--sole),0 0 1.6rem #ffc56580;transition:left .35s,top .35s,width .35s,height .35s}
@@ -244,9 +243,9 @@ body[data-vista=home] #b-guida{display:grid}
 [data-guida] #dritta{visibility:hidden}
 #b-suono[aria-pressed=true] .muto,#b-suono[aria-pressed=false] .onde{display:none}
 #b-suono[aria-pressed=false]{background:#1a2f52;color:#8ba3c4}
-@media (max-width:1049.98px) and (orientation:landscape){#b-suono{right:1rem;top:1rem}#b-guida{right:1rem;top:10.85rem}:is([data-vista=home],[data-vista=gioco],[data-vista=paesi]) #b-suono{top:7.5rem}}
-@media (max-width:1049.98px) and (orientation:portrait){#b-guida{right:auto;left:1.25rem;top:calc(1.25rem + var(--sicuro-su))}#b-suono{right:1.25rem;top:calc(1.25rem + var(--sicuro-su))}[data-vista=gioco] #b-suono{top:auto;bottom:calc(12.75rem + var(--sicuro-giu))}[data-fase=esito] #b-suono{display:none!important}}
-@media (max-width:440px) and (orientation:portrait){#b-guida{left:.75rem;top:calc(.75rem + var(--sicuro-su))}#b-suono{right:.75rem;top:calc(.75rem + var(--sicuro-su))}[data-vista=gioco] #b-suono{bottom:calc(11.85rem + var(--sicuro-giu))}}
+@media (max-width:1049.98px) and (orientation:landscape){#b-suono{right:1rem;top:1rem}:is([data-vista=home],[data-vista=gioco],[data-vista=paesi]) #b-suono{top:7.5rem}}
+@media (max-width:1049.98px) and (orientation:portrait){#b-suono{right:1.25rem;top:calc(1.25rem + var(--sicuro-su))}[data-vista=gioco] #b-suono{top:auto;bottom:calc(12.75rem + var(--sicuro-giu))}[data-fase=esito] #b-suono{display:none!important}}
+@media (max-width:440px) and (orientation:portrait){#b-suono{right:.75rem;top:calc(.75rem + var(--sicuro-su))}[data-vista=gioco] #b-suono{bottom:calc(11.85rem + var(--sicuro-giu))}}
 #fine{z-index:2}
 [data-fase=volo] #finale{visibility:hidden}
 body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
