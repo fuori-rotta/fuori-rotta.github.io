@@ -1,4 +1,5 @@
 // Il volo del giorno: i punti della sfida decidono fin dove arriva il razzo. Ogni giorno si riparte dalla Terra.
+import*as Volo from'./volo.js?v=24';
 const AL=9.461e12; // un anno luce in km
 // tutte le tappe: nome, "hai superato...", "sei arrivato...", distanza dalla Terra in km (per i pianeti: circa la più breve possibile), che posto è
 const POSTI={
@@ -90,24 +91,14 @@ const DISI={razzo:RAZZO,terra:palla('#1d86bd','<path d="M24 30C36 18 48 24 46 36
 const disegno=d=>`<svg viewBox="-4 -4 108 108" fill="none" stroke="${C}" stroke-width="4" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 export const icona=id=>disegno(DISI[id]||DIS[id]);
 
-// --- il volo ---
-let volo=0;
-export function ferma(){volo++;document.getElementById('volo').hidden=true}
-// area(): rettangolo libero dove il razzo deve fermarsi quando compare la scheda
-// il volo del giorno. da: punti che aveva gia' (il razzo riparte da li'). Riaprendo un risultato (subito) si ferma appena dopo la tappa
-export function parti(punti,subito,area,arrivato,da=0){const x=posto(punti),n=tappa(punti);vola({T:TAPPE,fine:subito?n+Math.min(.26,x-n):x,da:subito?0:posto(da),km,D:1400+Math.abs(x-posto(da))*(da?700:450),subito,area,arrivato})}
+// --- il volo: la scena e' in volo.js, qui si dice solo da dove a dove ---
+const cielo=()=>document.getElementById('volo'),scritta=km=>x=>misura(km(x),3);
+export const ferma=()=>Volo.ferma(cielo());
+// area(): rettangolo libero dove la scena si sistema quando compare la scheda
+// il volo del giorno. da: punti che aveva gia' (il razzo riparte da li'). Riaprendo un risultato (subito) il razzo e' gia' fermo alla tappa
+export function parti(punti,subito,area,arrivato,da=0){const x=posto(punti);return Volo.vola({V:cielo(),tappe:TAPPE,da:subito?x:posto(da),fine:x,testo:scritta(km),subito,area,arrivato})}
 // tutto il viaggio, dalla Terra fino a dove si e' arrivati sommando i giorni
-export function rivivi(punti,area,arrivato){const w=viaggio(punti);vola({T:LUNGO,fine:w.i+w.f,da:0,km:x=>{const i=Math.min(LUNGO.length-1,Math.floor(x)),A=LUNGO[i],Z=LUNGO[i+1],f=x-i;return!Z?A.d:i<CURVATURA?A.q+(Z.q-A.q)*f:A.d*(Z.d/A.d)**f},D:Math.min(17000,2000+(w.i+w.f)*750),area,arrivato})}
-function vola({T,fine,da,km,D,subito,area,arrivato}){const mio=++volo,V=document.getElementById('volo'),fermo=!subito&&fine==da;if(fermo)D=1500;V.hidden=false;
- V.innerHTML=`<div class="stelle a"></div><div class="stelle b"></div><div class="rotta" style="--n:${T.length+3}">${T.map((t,i)=>`<div class="sosta ${i%2?'dx':'sx'}" style="--i:${i}">${i?disegno(DIS[t.id]):'<i class="terra"></i>'}<b>${i?t.n:'Terra'}</b></div>`).join('')}</div><div class="razzo"><i class="fiamma"></i>${disegno(RAZZO)}</div><p class="contakm"></p><p class="salta-volo">Tocca per saltare</p>`;
- const[A,Bs]=V.querySelectorAll('.stelle'),R=V.querySelector('.rotta'),Z=V.querySelector('.razzo'),K=V.querySelector('.contakm'),S=[...V.querySelectorAll('.sosta')];let t0=performance.now(),fatte=Math.floor(da+.001),k=subito?1:0,chiuso=false,m=subito?1:0;V.classList.toggle('arrivato',!!subito);V.classList.toggle('guasto',fermo);
- V.onclick=()=>{t0=-1e9};
- const mischia=(a,b,f)=>a.map((v,i)=>Math.round(v+(b[i]-v)*f)),CIELI=[[46,132,190],[16,52,98],[11,30,58],[9,18,38],[7,12,28],[12,30,44]];
- const quadro=t=>{if(mio!=volo)return;k=Math.max(k,Math.min(1,(t-t0)/D));const e=k<.5?2*k*k:1-(-2*k+2)**2/2,x=da+(fine-da)*e,W=innerWidth,H=innerHeight,passo=S[1].offsetHeight*1.75;
-  if(k>=1&&!chiuso){chiuso=true;V.classList.add('arrivato');arrivato()}
-  if(chiuso)m=Math.min(1,m+.045);const q=m*m*(3-2*m),r=area(),fx=W/2+(r.x+r.w/2-W/2)*q,fy=H*.55+(r.y+r.h*.52-H*.55)*q;
-  R.style.transform=`translate(${fx}px,${fy+x*passo}px)`;R.style.setProperty('--passo',passo+'px');const rem=parseFloat(getComputedStyle(document.documentElement).fontSize),lato=Math.min(W*.28,(W<1050?11:14)*rem);R.style.setProperty('--lato',lato+(Math.min(lato,r.w/2-4.7*rem)-lato)*q+'px');Z.style.transform=`translate(${fx}px,${fy}px)`;
-  A.style.transform=`translateY(${x*60%460}px)`;Bs.style.transform=`translateY(${x*150%340}px)`;const c=Math.min(x,TAPPE.length)/(TAPPE.length-1)*(CIELI.length-1)*1.6,j=Math.min(CIELI.length-2,Math.floor(c));V.style.backgroundColor=`rgb(${mischia(CIELI[j],CIELI[j+1],Math.min(1,c-j))})`;A.style.opacity=Bs.style.opacity=Math.min(1,x*1.4);
-  K.textContent=misura(km(x),3);const f=Math.floor(x+.001);if(f>fatte){for(let i=Math.max(0,fatte+1);i<=f;i++)S[i].classList.add('fatta');fatte=f;if(f&&!subito&&k<1)navigator.vibrate?.(10)}
-  if(k>=1&&m>=1&&V.dataset.w==W+'x'+H)return setTimeout(()=>requestAnimationFrame(quadro),400);V.dataset.w=W+'x'+H;requestAnimationFrame(quadro)};
- requestAnimationFrame(quadro)}
+export function rivivi(punti,area,arrivato){const w=viaggio(punti),fine=w.i+w.f;return Volo.vola({V:cielo(),tappe:LUNGO,da:0,fine,testo:scritta(x=>{const i=Math.min(LUNGO.length-1,Math.floor(x)),A=LUNGO[i],Z=LUNGO[i+1],f=x-i;return!Z?A.d:i<CURVATURA?A.q+(Z.q-A.q)*f:A.d*(Z.d/A.d)**f}),durata:Math.max(3000,Math.min(20000,2200+fine*850)),area,arrivato})}
+// le immagini delle prossime tappe si scaricano mentre si pensa alla risposta
+export const prepara=punti=>Volo.prepara(TAPPE.slice(Math.max(1,tappa(punti)),tappa(punti)+4).map(t=>t.id));
+export const preparaTutto=()=>Volo.prepara(LUNGO.map(t=>t.id));

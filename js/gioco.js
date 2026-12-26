@@ -1,10 +1,11 @@
 // Fuori Rotta: regole, schermate e salvataggi.
-import{PAESI}from'../dati/paesi.js?v=23';
-import{TERRITORI}from'../dati/territori.js?v=23';
-import{perche,ripete}from'./perche.js?v=23';
-import{INIZIO,oggi,delGiorno,aCaso,chiavi,TUTTE}from'./giorni.js?v=23';
-import*as V from'./spazio.js?v=23';
-import*as G from'./globo.js?v=23';
+import{PAESI}from'../dati/paesi.js?v=24';
+import{TERRITORI}from'../dati/territori.js?v=24';
+import{perche,ripete}from'./perche.js?v=24';
+import{INIZIO,oggi,delGiorno,aCaso,chiavi,TUTTE}from'./giorni.js?v=24';
+import*as V from'./spazio.js?v=24';
+import*as S from'./suoni.js?v=24';
+import*as G from'./globo.js?v=24';
 const $=i=>document.getElementById(i),B=document.body;
 const LIV=[['Comune',40,'#4db4ff','🔵'],['Insolito',55,'#3ddc84','🟢'],['Raro',70,'#ffd23f','🟡'],['Rarissimo',85,'#ff8a3d','🟠'],['Introvabile',100,'#a58bff','🟣']];
 const NO='#74808f',SCELTA='#ff7a29',LARGO=matchMedia('(orientation:landscape),(min-width:1050px)');
@@ -71,7 +72,7 @@ async function apriPaese(id){const t=T[id],p=t||P[id],mio=++turno;if(!B.dataset.
  <dl>${p.c?`<div><dt>${t?'Capoluogo':'Capitale'}</dt><dd>${p.c}</dd></div>`:''}${p.p?`<div><dt>Abitanti</dt><dd>${num(tondo(p.p))}</dd></div>`:''}<div><dt>Superficie</dt><dd>${superficie(p)}</dd></div></dl>${t?`<h4>Che posto è</h4><p>${t.u}</p><p class="dati">Non è uno Stato: nel gioco vale come ${con(P[t.s])}.</p>`:`<h4>La sua storia</h4><p class="storia"></p><h4>Lo sapevi?</h4><p>${p.u}</p>`}`;
  e.scrollTop=0;e.classList.remove('entra');void e.offsetWidth;e.classList.add('entra');centra();G.vola(id,900,{vicino:2500,quieto:true});
  if(t)return;
- try{storie??=(await import('../dati/storie.js?v=23')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
+ try{storie??=(await import('../dati/storie.js?v=24')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
  if(mio==turno)centra()}
 function chiudiPaese(){delete B.dataset.scopri;$('paese').innerHTML=''}
 $('paese').addEventListener('click',e=>{if(e.target.closest('.chiudi'))home(mia_vista)});
@@ -87,7 +88,7 @@ function inizia(giorno,lv=livello,cal=false){chiudiPaese();daCal=cal;visto=null;
 function tappe(){$('tappe').innerHTML=g.q.map((_,i)=>{const x=g.r[i];return`<li class="${i==(visto??g.r.length-(esito?1:0))?'ora':''}" style="${x?`background:${x.l==null?NO:LIV[x.l][2]}`:''}"></li>`}).join('');$('punti').textContent=g.punti??totale(g.r)}
 function domanda(){turno++;V.ferma();const q=DQ[g.q[g.r.length]];esito=false;scelto=posto=null;B.dataset.fase='domanda';segnaVisti(q);G.spegni(false);const s=$('scheda');intesta(q);riduci(false);
  s.classList.remove('entra');void s.offsetWidth;s.classList.add('entra');
- G.pulisci();G.segna(null);barra();tappe();$('tempo').hidden=!g.giorno;vista('gioco');G.verso(G.vista.lon,Math.max(-30,Math.min(40,G.vista.lat)),1,700);
+ G.pulisci();G.segna(null);barra();tappe();$('tempo').hidden=!g.giorno;vista('gioco');V.prepara(totale(g.r));G.verso(G.vista.lon,Math.max(-30,Math.min(40,G.vista.lat)),1,700);
  if(g.giorno){g.t0??=Date.now();salva();fermo();orologio=setInterval(batti,200);batti()}}
 function intesta(q){const[fn,fc]=FAM[q.s],s=$('scheda');s.style.setProperty('--f',fc);$('famiglia').textContent=fn;$('intro').textContent=q.r?'Scegline una: più è difficile, più vale.':'Trova un paese';$('domanda').textContent=q.r?q.t:punto(q.t);
  $('nota').textContent=q.n;
@@ -95,24 +96,25 @@ function intesta(q){const[fn,fc]=FAM[q.s],s=$('scheda');s.style.setProperty('--f
  for(const[o,t]of q.r||[]){if(q.s==19){const c=document.createElement('canvas');c.width=360;c.height=240;fi.append(c);G.sagoma(o,c,fc)}else if(q.s==18){const i=new Image;i.src=`bandiere/${t}.svg`;i.alt='Bandiera da indovinare';fi.append(i)}else{const d=document.createElement('p');d.textContent=t;fi.append(d)}}
  s.classList.toggle('classica',!q.r);fi.classList.toggle('lunghe',(q.r||[]).reduce((a,x)=>a+x[1].length,0)>105)}
 const fermo=()=>{clearInterval(orologio);orologio=0};
-function batti(){const T=LV[g.lv][2],m=Math.max(0,T-(Date.now()-g.t0)/1000),t=$('tempo');t.style.setProperty('--q',m/T*100+'%');t.lastElementChild.textContent=Math.ceil(m);t.classList.toggle('poco',m<=10);if(m<=0)conferma(true)}
+function batti(){const T=LV[g.lv][2],m=Math.max(0,T-(Date.now()-g.t0)/1000),t=$('tempo');t.style.setProperty('--q',m/T*100+'%');t.lastElementChild.textContent=Math.ceil(m);t.classList.toggle('poco',m<=10);if(m<=10&&m>0&&Math.ceil(m)!=batti.u)S.secondo(batti.u=Math.ceil(m));if(m<=0)conferma(true)}
 function barra(){const e=$('scelto');e.textContent=scelto?(T[posto]?`${P[scelto].n} (${T[posto].n})`:P[scelto].n):'Tocca un paese';e.classList.toggle('vuota',!scelto);$('b-conferma').disabled=!scelto}
 G.alTocco(id=>{const v=B.dataset.vista;if(!id||esito||(v!='gioco'&&v!='home')||(v=='gioco'&&B.dataset.fase!='domanda'))return;
  if(id=='_')return avviso('Qui non c\'è uno Stato da scegliere');
- if(v=='home')return id!=B.dataset.scopri&&apriPaese(id);
+ if(v=='home'){if(id!=B.dataset.scopri){S.scegli();apriPaese(id)}return}
  const t=T[id],forma=id;if(t)id=t.s; // un territorio vale come il suo paese
- G.pulisci();scelto=id;posto=forma;G.alza(forma,SCELTA);G.segna(forma,SCELTA);G.lancia(forma,'#ffd23f');if(t)avviso(`${t.n}: vale come ${con(P[id])}`);navigator.vibrate?.(12);const e=$('scelto');barra();e.classList.remove('salta');void e.offsetWidth;e.classList.add('salta')});
+ S.scegli();G.pulisci();scelto=id;posto=forma;G.alza(forma,SCELTA);G.segna(forma,SCELTA);G.lancia(forma,'#ffd23f');if(t)avviso(`${t.n}: vale come ${con(P[id])}`);navigator.vibrate?.(12);const e=$('scelto');barra();e.classList.remove('salta');void e.offsetWidth;e.classList.add('salta')});
 let ta=0;function avviso(t){const a=$('avviso');a.textContent=t;a.classList.add('su');clearTimeout(ta);ta=setTimeout(()=>a.classList.remove('su'),2200)}
 
 function conferma(scaduto=false){if(esito||(!scelto&&!scaduto))return;fermo();const q=DQ[g.q[g.r.length]],l=voto(q,scelto),p=scelto&&P[scelto];
  g.r.push({p:scelto,l,...(T[posto]?{t:posto}:{})});g.t0=null;esito=true;if(g.r.length==g.q.length){g.fatta=true;if(g.giorno)serie()}salva();if(g.fatta&&g.giorno)registra(g);
  
  // prima il razzo, poi la spiegazione
- if(!p)return tragitto();
+ if(!p){S.rarita(null);return tragitto()}
+ S.conferma();
  const mio=++turno;B.dataset.fase='giro';centra();G.vola(posto,900);giro(l,mio,tragitto)}
 
 // --- la roulette della rarità ---
-const FUORI=['Fuori rotta',0,'#9fabbb'],TESSERE=[...LIV,FUORI];let salta=false;new Image().src='img/anello.webp?v=23';
+const FUORI=['Fuori rotta',0,'#9fabbb'],TESSERE=[...LIV,FUORI];let salta=false;new Image().src='img/anello.webp?v=24';
 $('giro').addEventListener('click',()=>salta=true);
 function giro(l,mio,finito){salta=false;let chiuso=false;const fatto=()=>{if(!chiuso&&mio==turno){chiuso=true;finito()}};
  setTimeout(fatto,6000); // sicurezza: se l'animazione si inceppa il risultato esce lo stesso
@@ -123,15 +125,15 @@ function giro(l,mio,finito){salta=false;let chiuso=false;const fatto=()=>{if(!ch
  const[r0,r1]=[0,1].map(i=>nastro.children[i].getBoundingClientRect()),passo=r1.left-r0.left,meta=r0.width/2,scarto=(Math.random()-.5)*passo*.62,arrivo=n*passo+scarto,parte=2*passo;let t0=performance.now(),prima=-1;
  const D=3600,quadro=t=>{if(mio!=turno)return;let k=Math.max(0,Math.min(1,(t-t0)/D));if(salta&&k<.86){t0=t-D*.86;k=.86;salta=false}
   const e=1-(1-k)**3.6,x=parte+(arrivo-parte)*e,i=Math.round(x/passo);nastro.style.transform=`translateX(${-x-meta}px)`;
-  if(i!=prima){prima=i;const c=TESSERE[v[i]][2];G.tinta(c,.16);G0.style.setProperty('--ora',c);if(k>.5)navigator.vibrate?.(8)}
+  if(i!=prima){prima=i;const c=TESSERE[v[i]][2];G.tinta(c,.16);if(k<1)S.scatto(k);G0.style.setProperty('--ora',c);if(k>.5)navigator.vibrate?.(8)}
   if(k<1)return requestAnimationFrame(quadro);
-  nastro.style.transition='transform .28s';nastro.style.transform=`translateX(${-n*passo-meta}px)`;nastro.children[n].classList.add('vinta');G0.classList.add('fermo');
+  nastro.style.transition='transform .28s';nastro.style.transform=`translateX(${-n*passo-meta}px)`;nastro.children[n].classList.add('vinta');G0.classList.add('fermo');S.rarita(l);
   setTimeout(()=>{nastro.style.transition='';fatto()},950)};
  requestAnimationFrame(quadro)}
 
 const ind=()=>visto??g.r.length-1;
 function rivedi(i){turno++;V.ferma();visto=i;esito=true;const q=DQ[g.q[i]],x=g.r[i];scelto=x.p;posto=x.t||x.p;intesta(q);$('tempo').hidden=true;vista('gioco');if(!x.p){const m=G.centro(q.ok[q.liv.indexOf(Math.max(...q.liv))]);G.verso(m.lon,m.lat*.8,1.5,700)}scopri(q,x.l,x.p&&P[x.p])}
-function scopri(q,l,p){const calma=visto!=null,x=g.r[ind()];$('scheda').classList.remove('corta');const mio=++turno,c=l==null?NO:LIV[l][2];$('domanda').textContent=q.r?(l==null?q.t:riga(q,x)):'Un paese '+q.t;
+function scopri(q,l,p){const calma=visto!=null,x=g.r[ind()];if(!calma)S.risposta(l!=null);$('scheda').classList.remove('corta');const mio=++turno,c=l==null?NO:LIV[l][2];$('domanda').textContent=q.r?(l==null?q.t:riga(q,x)):'Un paese '+q.t;
  // le altre risposte buone si accendono a cascata, dalle più note alle più rare
  G.pulisci();G.spegni(true);if(p){G.alza(p.id,l==null?'#9fabbb':c);G.segna(p.id,l==null?'#9fabbb':c);
   if(l==null){if(!calma)G.affonda()}else if(calma)G.bandiera(`bandiere/${p.f}.svg`);else{G.bandiera(`bandiere/${p.f}.svg`);G.lancia(p.id,c,1+l*.25);setTimeout(()=>{if(mio==turno)G.scoppia(p.id,[c,'#fff8e4',c],24+l*26)},80);if(l==4)setTimeout(()=>{if(mio==turno){G.lancia(p.id,'#ffd23f',1.6);G.scoppia(p.id,LIV.map(x=>x[2]),110)}},420);if(l>=3)navigator.vibrate?.([40,50,90])}}else G.segna(null);
@@ -168,7 +170,7 @@ function tragitto(){turno++;const mio=turno,t=totale(g.r),da=totale(g.r.slice(0,
  $('finale').innerHTML=`<p class="dati">${g.giorno?'Risposta':'Allenamento, risposta'} ${g.r.length} di ${g.q.length}</p><div class="traguardo"><span class="medaglia">${V.icona(T1.id)}</span><div><p>${su?['','Il razzo è arrivato','Il razzo ha superato'][es]:['Il razzo è ancora','Il razzo resta fermo','Il razzo resta fermo, poco oltre'][es]}</p><h3>${dove}</h3></div></div>
  <p class="strada"><b>${su?'+'+(t-da):0} <small>punti</small></b><span>${n?V.distanza(t):'0 km'}<small>${t} punti in tutto</small></span></p>${conquiste(da,t)}
  <p class="giudizio">${su||g.fatta?'':t?'Con la prossima risposta giusta riparte da qui. ':'Con la prossima risposta giusta si parte. '}${T2?`${g.fatta?'Mancavano':'Mancano'} <strong>${T2.p-t} punti</strong> per arrivare ${T2.a}.`:''}</p><div class="tasti piede"><button class="btn pieno" id="b-dopo">Vedi la risposta</button></div>`;
- G.pulisci();G.segna(null);$('finale').scrollTop=0;vista('fine');B.dataset.fase='volo';V.parti(t,false,libera,()=>{if(mio==turno){B.dataset.fase='';if(su)navigator.vibrate?.([20,30,40])}},da)}
+ G.pulisci();G.segna(null);$('finale').scrollTop=0;vista('fine');B.dataset.fase='volo';V.parti(t,false,libera,()=>{if(mio==turno){B.dataset.fase='';if(su)navigator.vibrate?.([20,30,40]);if($('finale').querySelector('.conquiste .nuovo'))S.trofeo()}},da)}
 // tutto il viaggio rivisto dalla Terra fino a oggi
 function rivivi(){const punti=tutti(registra()),w=V.viaggio(punti),giorni=punti.filter(p=>p).length;$('viaggio').hidden=true;turno++;const mio=turno;
  $('finale').innerHTML=`<div class="traguardo"><span class="medaglia">${V.icona(w.A.id)}</span><div><p>${w.f?'Il tuo razzo ha superato':'Il tuo razzo è arrivato'}</p><h3>${w.f?w.A.s||w.A.n:w.A.a}</h3></div></div>
@@ -200,7 +202,7 @@ for(const lv in LV)registra(leggi('oggi-'+lv));
 const tutti=v=>Object.values(v).flatMap(Object.values);
 const data=(n,o)=>new Intl.DateTimeFormat('it-IT',{timeZone:'UTC',...o}).format(INIZIO+(n-1)*864e5);
 let foglio='giorni',mostrati=30;
-function apriViaggio(){const v=registra(),t=leggi('trofei')||{},punti=tutti(v),w=V.viaggio(punti),giorni=Object.keys(v).map(Number).sort((a,b)=>b-a),{A,Z}=w,luce=w.i>=V.CURVATURA;
+function apriViaggio(){V.preparaTutto();const v=registra(),t=leggi('trofei')||{},punti=tutti(v),w=V.viaggio(punti),giorni=Object.keys(v).map(Number).sort((a,b)=>b-a),{A,Z}=w,luce=w.i>=V.CURVATURA;
  const volte=k=>punti.filter(p=>V.tappa(p)>=k).length,premio=(x,si,no)=>[x,si,no],GR=[['In un giorno',V.TAPPE.slice(1).map((x,i)=>premio(x,volte(i+1),`${x.p} punti in un giorno`))],['Nel viaggio totale',V.LUNGO.slice(V.TAPPE.length).map((x,i)=>premio(x,w.i>=i+V.TAPPE.length,'da raggiungere'))],['Imprese',V.IMPRESE.map(x=>premio(x,t[x.id]||0,x.t))]],P1=GR.flatMap(x=>x[1]);
  let mese='';const elenco=giorni.slice(0,mostrati).map(n=>{const m=data(n,{month:'long',year:'numeric'}),testa=m==mese?'':`<h4>${maiu(m)}</h4>`;mese=m;
   return testa+Object.keys(LV).filter(l=>v[n][l]!=null).map(l=>{const p=v[n][l],k=V.tappa(p);return`<button class="giorno" data-n="${n}" data-l="${l}"><time>${data(n,{weekday:'short'})}<b>${data(n,{day:'numeric'})}</b></time>${V.icona(V.TAPPE[k].id)}<p><b>${V.TAPPE[k].n}</b>${k?V.distanza(p)+', ':''}${LV[l][0]}</p><em>${p}</em></button>`}).join('')}).join('');
@@ -233,7 +235,11 @@ $('finale').addEventListener('click',async e=>{const b=e.target.closest('button'
  try{await navigator.clipboard.writeText(t);avviso('Risultato copiato: incollalo su WhatsApp')}catch{avviso('Copia non riuscita su questo browser')}});
 $('b-oggi').onclick=()=>inizia(oggi());$('b-allena').onclick=()=>inizia(0);$('b-esci').onclick=()=>visto!=null?fine():home();$('b-conferma').onclick=()=>conferma();addEventListener('keydown',e=>{if(e.key=='Enter'&&B.dataset.fase=='domanda'&&e.target==B)conferma()});
 $('z-piu').onclick=()=>{riduci(true);G.ingrandisci(2)};$('z-meno').onclick=()=>{riduci(true);G.ingrandisci(.5)};
+// --- i suoni: un pulsante solo, valido per tutto il gioco ---
+function altoparlante(){const s=S.attivo(),b=$('b-suono');b.setAttribute('aria-pressed',s);b.setAttribute('aria-label',s?'Spegni i suoni':'Accendi i suoni')}
+$('b-suono').onclick=()=>{const s=S.cambia();altoparlante();avviso(s?'Suoni accesi':'Suoni spenti')};altoparlante();
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!b.disabled&&b.id!='b-suono'&&b.id!='b-conferma')b.matches('.chiudi,#b-esci,#b-home')?S.chiudi():S.tasto()},true);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&B.dataset.vista=='home'&&!B.dataset.scopri)pannello()});
 
-try{const m=await(await fetch('dati/mondo.json?v=23')).json();G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id));$('dritta').hidden=!!leggi('dritta');home()}
+try{const m=await(await fetch('dati/mondo.json?v=24')).json();G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id));$('dritta').hidden=!!leggi('dritta');home()}
 catch(e){console.error(e);B.dataset.vista='home';$('home-nota').textContent=e.message=='webgl'?'Questo browser non riesce a disegnare il mappamondo. Prova con Chrome o Safari aggiornati.':'Il mappamondo non si è caricato. Controlla la connessione e ricarica la pagina.';$('b-oggi').disabled=$('b-allena').disabled=true}
