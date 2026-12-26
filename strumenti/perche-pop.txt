@@ -396,3 +396,748 @@ MNG|con meno abitanti|Mongolia|Circa 3,5 milioni di persone in un paese grande c
 KIR|sparso su tutti|Kiribati|Le sue 33 isole stanno a cavallo dell'equatore e del 180° meridiano. Nel 1995 spostò la linea del cambio di data per avere ovunque lo stesso giorno.
 ISL|senza un esercito|Islanda|Non ha forze armate, anche se è nella NATO dal 1949. La polizia ha ucciso una persona per la prima volta solo nel 2013.
 LSO|tutto sopra i 1.000|Lesotho|Il suo punto più basso è a circa 1.400 metri: nessun paese ne ha uno così alto. Le montagne protessero i Basotho di re Moshoeshoe da zulu e boeri.
+# --- aggiunti il 26/12/2026 ---
+ITA|del tiramisù|Tiramisù|Il nome è un invito: tirami su! Se ne contendono l'invenzione Veneto e Friuli. La versione più nota nasce a Treviso intorno al 1970, con savoiardi, caffè e mascarpone.
+FRA|dei croissant|Croissant|È il simbolo della colazione francese, ma discende dal kipferl di Vienna. In francese il nome vuol dire "crescente", come la luna.
+JPN|del ramen|Ramen|Sono spaghetti in brodo arrivati dalla Cina e diventati giapponesissimi. A Yokohama c'è un museo tutto dedicato al ramen, dove naturalmente si mangia.
+USA|dei pancake e del burro di arachidi|Burro di arachidi|Gli americani mangiano il burro di arachidi soprattutto nei panini, insieme alla marmellata d'uva. I pancake invece si impilano e si annegano nello sciroppo.
+BEL|delle praline di cioccolato|Pralina|La pralina ripiena la inventò nel 1912 Jean Neuhaus, a Bruxelles. Suo nonno era un farmacista che copriva di cioccolato le medicine per farle prendere più volentieri.
+AUT|dello strudel di mele|Strudel|La parola tedesca significa "vortice", per via della sfoglia arrotolata. Deve essere così sottile che, si dice, ci si legge attraverso una lettera d'amore.
+ESP|dei churros da inzuppare nella cioccolata|Churro|Sono bastoncini di pasta fritta a forma di stella. A Madrid si mangiano anche alle sei del mattino, dopo una notte di festa.
+MEX|da cui arriva il peperoncino|Capsicum annuum|In Messico lo si coltiva da migliaia di anni. Fu Cristoforo Colombo a far conoscere all'Europa le piante di peperoncino delle Americhe: prima, in Calabria, la 'nduja non poteva esistere!
+GBR|del tè delle cinque|Tè delle cinque|Si racconta che lo inventò la duchessa di Bedford, nell'Ottocento: a metà pomeriggio le veniva fame e la cena era ancora lontana.
+GRC|dell'insalata con la feta e le olive|Feta|La feta è un formaggio di pecora conservato in salamoia. Dal 2002 solo quella greca può chiamarsi così in Europa. Il nome vuol dire semplicemente "fetta".
+JPN|del bento, il pranzo in scatola decorato|Bentō|Quando riso e verdure diventano panda, gattini o personaggi dei cartoni il bento si chiama kyaraben. C'è chi si alza all'alba per prepararlo.
+CIV|che coltiva più cacao di tutti|Costa d'Avorio|Circa un terzo o più del cacao del mondo nasce qui. Molti dei contadini che lo coltivano, però, non hanno mai assaggiato una tavoletta di cioccolato.
+DEU|dei würstel con i crauti|Crauti|I crauti sono cavolo tagliato fine e lasciato fermentare. Durano mesi e sono ricchi di vitamina C: i marinai li portavano a bordo contro lo scorbuto.
+IND|del naan e di mille tipi di curry|Naan|Il naan è un pane morbido cotto sulla parete rovente del tandoor, un forno di terracotta. Si usa al posto della forchetta, per raccogliere il sugo.
+TUR|delle caramelle gommose al sapore di rosa|Lokum|Sono i lokum, cubetti morbidi coperti di zucchero a velo. Nel libro "Le cronache di Narnia" Edmund tradisce i fratelli per una scatola di questi dolci.
+CUB|dei sigari arrotolati a mano|Sigaro cubano|I sigari si arrotolano ancora a mano. Nelle fabbriche c'è un mestiere tutto speciale: il lettore, che legge ad alta voce giornali e romanzi a chi lavora.
+HND|per cui fu inventata l'espressione "repubblica delle banane"|Honduras|All'inizio del Novecento le compagnie americane della frutta comandavano quasi più del governo. Lo scrittore O. Henry, che visse qui, inventò l'espressione "repubblica delle banane".
+ECU|primo esportatore di banane al mondo|Banana|Più o meno una banana su quattro di quelle che viaggiano per il mondo parte da qui. Botanicamente la banana è una bacca, la fragola invece no.
+KEN|che vende tè e rose a mezza Europa|Kenya|Molte rose che compri a San Valentino sono cresciute vicino al lago Naivasha e sono arrivate in aereo. Il tè del Kenya finisce in tante bustine inglesi.
+NOR|del salmone che si mangia in tutto il mondo|Norvegia|È il più grande allevatore di salmone atlantico. Furono i norvegesi, negli anni Ottanta, a convincere i giapponesi a metterlo crudo sul sushi: prima non si usava.
+JPN|dove il KFC è la cena di Natale|KFC|Tutto nacque da una pubblicità del 1974: "Kentucky a Natale!". Oggi per il secchiello di pollo della vigilia si prenota settimane prima.
+CHN|delle uova dei cent'anni|Uovo centenario|Non hanno cent'anni, ma qualche settimana: riposano in argilla, cenere e calce finché l'albume diventa una gelatina scura e il tuorlo verde.
+SWE|dell'aringa che puzza fino a gonfiare la lattina|Surströmming|È il surströmming: l'aringa fermenta anche dentro la scatola, che si gonfia. Si apre all'aperto. Alcune compagnie aeree l'hanno vietato a bordo.
+NZL|che si contende la torta Pavlova con l'Australia|Pavlova (dolce)|È una meringa con panna e frutta, dedicata alla ballerina russa Anna Pavlova, in tournée negli anni Venti. I due vicini litigano da allora su chi l'abbia inventata.
+HUN|della paprika in polvere|Paprica|A Szeged e Kalocsa le collane di peperoni ad asciugare coprono le facciate delle case. Un ungherese, Albert Szent-Györgyi, isolò grandi quantità di vitamina C proprio dalla paprika.
+ITA|dove il cappuccino non si ordina dopo pranzo|Cappuccino (bevanda)|Il nome ricorda il colore del saio dei frati cappuccini. Per molti italiani berlo dopo le undici è quasi un reato, e i turisti ci cascano sempre.
+KOR|dove si guardano altri mangiare in diretta video|Mukbang|Si chiama mukbang e nasce intorno al 2010. Chi mangia davanti alla telecamera porta in tavola montagne di cibo e chiacchiera con gli spettatori.
+MEX|da cui vengono il cioccolato e la vaniglia|Vanilla planifolia|Gli Aztechi mescolavano cacao, vaniglia e peperoncino in una bevanda amara e schiumosa. Per secoli la vaniglia fuori dal Messico non fece frutti: mancava l'ape giusta.
+PER|con migliaia di varietà di patate|Solanum tuberosum|Le patate nascono sulle Ande: ce ne sono di viola, blu, rosse e a forma di pigna. Gli Inca le facevano gelare la notte per conservarle anni.
+POL|della vodka con il filo d'erba|Żubrówka|È la Żubrówka: nella bottiglia c'è un filo dell'erba di cui sono ghiotti i bisonti della foresta di Białowieża.
+SGP|dove una bancarella di pollo ebbe la stella Michelin|Hawker centre|Nel 2016 due bancarelle di Singapore ebbero la stella Michelin. Un piatto di pollo e riso costava meno di due euro. La cultura di questi mercati coperti è patrimonio UNESCO.
+CHE|del muesli|Müsli|Lo inventò intorno al 1900 il medico Maximilian Bircher-Benner per i pazienti della sua clinica di Zurigo. All'inizio era quasi tutto mela grattugiata.
+VNM|del panino bánh mì|Bánh mì|È una baguette, eredità dei francesi, riempita con maiale, coriandolo e verdure in agrodolce. Unisce due mondi in un solo morso.
+IND|dove McDonald's non vende hamburger di manzo|McDonald's|Qui la mucca è sacra per gli induisti. Al posto del Big Mac c'è il Maharaja Mac, e il panino più popolare ha una polpetta di patate.
+BRA|dell'açaí, la bacca viola dell'Amazzonia|Euterpe oleracea|Cresce in cima a una palma altissima, e chi la raccoglie si arrampica a mani nude. In Amazzonia si mangia salata, con il pesce; sulle spiagge di Rio diventa un gelato.
+CAN|della pizza hawaiana, con l'ananas|Pizza hawaiana|Le Hawaii non c'entrano: la inventò nel 1962 Sam Panopoulos, un greco emigrato in Ontario. Il nome era quello della marca dell'ananas in scatola.
+GBR|dove è nato il sandwich|Panino|Il nome viene da John Montagu, conte di Sandwich. Nel Settecento, si racconta, chiese carne in mezzo al pane per non doversi alzare dal tavolo da gioco.
+JAM|della salsa e della zuppa con l'ackee, frutto velenoso|Blighia sapida|È il frutto nazionale. Va colto solo quando si apre da solo: prima è velenoso. Cotto sembra uova strapazzate e si mangia con il merluzzo.
+FIN|della liquirizia salata|Liquirizia salata|Si chiama salmiakki: contiene cloruro di ammonio e punge la lingua. I finlandesi ne fanno anche gelato e liquore, e la spediscono agli amici all'estero.
+PRT|dove il baccalà ha più di 365 ricette|Baccalà|I portoghesi lo chiamano "fedele amico". Dicono di avere una ricetta per ogni giorno dell'anno, eppure il merluzzo arriva tutto dai mari del Nord.
+IRN|che raccoglie quasi tutto lo zafferano del mondo|Zafferano|Per un chilo di zafferano servono circa 150.000 fiori, raccolti a mano all'alba. In Persia si usava già nell'antichità anche per tingere le stoffe.
+MNG|del latte di cavalla fermentato|Kumis|Si chiama airag, o kumis: è leggermente alcolico e frizzante. Va mescolato migliaia di volte, così chiunque entri nella yurta dà una girata.
+LKA|che dà il nome alla cannella migliore|Cinnamomum verum|La cannella vera viene da Ceylon, il vecchio nome dell'isola. Portoghesi, olandesi e inglesi se la contesero anche per questa corteccia profumata.
+KHM|del pepe di Kampot|Pepe di Kampot|Era il pepe dei ristoranti di Parigi. Le piantagioni sparirono quasi del tutto sotto i Khmer rossi e sono rinate dagli anni Novanta. Oggi è un'indicazione protetta.
+ARG|dove il 29 del mese si mangiano gnocchi|Cucina argentina|È un'usanza portata dagli immigrati italiani. Sotto il piatto si mette una banconota, che porta fortuna: a fine mese la patata costava poco.
+TUR|dove è nata, forse, la baklava|Baklava|Gli strati di sfoglia si contano a decine. A Istanbul il sultano ne faceva distribuire vassoi ai giannizzeri a metà del Ramadan. Quella di Gaziantep è protetta dall'Unione europea.
+ZAF|del biltong, la carne secca a strisce|Biltong|Il nome olandese unisce "natica" e "lingua". I coloni la portavano nei lunghi viaggi sui carri, perché dura mesi senza frigorifero.
+MAR|dove si versa il tè alla menta dall'alto|Tè alla menta|Versarlo da lontano fa la schiuma e lo raffredda. Lo prepara di solito il padrone di casa, e rifiutarlo sarebbe scortese.
+KAZ|da cui viene l'antenata delle mele|Malus sieversii|Le mele di tutto il mondo discendono da quelle selvatiche di queste montagne. Almaty, l'antica capitale, ha la mela nel nome.
+ARM|del lavash, pane sottile cotto nella terra|Lavash|Si cuoce in pochi secondi contro le pareti del tonir, un forno interrato. Secco dura mesi. Alle nozze si appoggia sulle spalle degli sposi.
+UZB|dove il plov si cuoce in pentoloni enormi|Plov|Riso, carote, montone e spezie: si prepara per centinaia di invitati e di solito cucinano gli uomini. È patrimonio UNESCO.
+SEN|del thieboudienne, riso e pesce|Thieboudienne|Si mangia tutti insieme da un unico piatto grande. Nel 2021 l'UNESCO l'ha dichiarato patrimonio dell'umanità.
+HTI|dove l'indipendenza si festeggia con una zuppa|Soup joumou|È la soup joumou, di zucca. Gli schiavi la preparavano ma non potevano mangiarla: dal 1° gennaio 1804, giorno della libertà, tocca a tutti.
+CYP|dell'halloumi, il formaggio da grigliare|Halloumi|Sulla griglia non si scioglie, fa la crosta e "scricchiola" sotto i denti. Dal 2021 il nome è protetto in tutta l'Unione europea.
+BOL|della salteña, il fagottino ripieno di sugo|Empanada|È un'empanada con dentro un sugo liquido: bisogna morderla in piedi, dall'alto, senza farne cadere una goccia. Si mangia a metà mattina.
+USA|di Michael Jackson|Michael Jackson|È nato a Gary, in Indiana, nel 1958. Cantava con i fratelli già da bambino. "Thriller" è l'album più venduto di sempre, e il suo passo sembrava camminare all'indietro sulla Luna.
+GBR|di Ed Sheeran e Adele|Ed Sheeran|Ed Sheeran è nato ad Halifax, nel nord dell'Inghilterra, e da ragazzo suonava per strada a Londra. Adele invece è londinese.
+USA|di Billie Eilish|Billie Eilish|È nata a Los Angeles nel 2001. Le sue prime canzoni le registrò in cameretta con il fratello Finneas. A diciotto anni aveva già vinto i quattro Grammy più importanti.
+ITA|dove è nata l'opera|Opera|L'opera nacque a Firenze alla fine del Cinquecento. Per questo, in tutto il mondo, chi studia canto lirico deve imparare un po' di italiano.
+GBR|delle cornamuse e del kilt|Kilt|Siamo in Scozia. I disegni del tessuto a quadri, il tartan, sono legati alle famiglie, i clan. Le cornamuse accompagnavano i soldati in battaglia.
+AUS|del didgeridoo, il lungo tubo di legno|Didgeridoo|Lo suonano gli aborigeni australiani. È un ramo di eucalipto scavato dalle termiti: gli insetti fanno il lavoro e il musicista ci soffia dentro.
+USA|del rap e dell'hip hop|Hip hop|L'hip hop nasce nel Bronx, a New York. La data simbolo è l'11 agosto 1973, la festa in cui DJ Kool Herc fece girare i pezzi di batteria più ballati.
+CHE|dello jodel e del corno lungo tre metri|Corno delle Alpi|Il corno delle Alpi serviva ai pastori per chiamarsi da una valle all'altra. Si sente a chilometri di distanza.
+HUN|dei violini gitani e della czarda|Csárda|È una danza che parte lentissima e finisce a tutta velocità. Il nome viene dalle csárda, le osterie della campagna ungherese.
+NOR|del gruppo che chiese "cosa dice la volpe?"|Ylvis|"The Fox", del 2013, è dei fratelli comici Ylvis. Doveva essere uno scherzo per una trasmissione tv e ha superato il miliardo di visualizzazioni.
+KOR|del balletto di "Gangnam Style"|Gangnam Style|Gangnam è un quartiere ricco di Seul, e PSY prende in giro chi ci vive. Nel 2012 fu il primo video di YouTube a raggiungere un miliardo di visualizzazioni.
+KOR|di "Baby Shark"|Baby Shark|La versione con il balletto dei bambini è della casa coreana Pinkfong. È il video più visto di YouTube: oltre 10 miliardi di volte, più degli abitanti della Terra.
+JPN|dei concerti della cantante ologramma Hatsune Miku|Hatsune Miku|Ha i codini azzurri, sedici anni per sempre e non esiste: è un programma che canta. I suoi concerti però sono veri e pieni di gente.
+ESP|delle nacchere|Nacchere|In spagnolo si chiamano castañuelas, "castagnette", perché sembrano castagne. Una mano tiene il ritmo, l'altra fa i ricami.
+AUT|del concerto di Capodanno con i valzer|Concerto di Capodanno di Vienna|Lo suonano i Filarmonici di Vienna e finisce sempre con la Marcia di Radetzky, con il pubblico che batte le mani. I fiori in sala per anni li ha mandati Sanremo.
+JAM|del reggae|Reggae|Nasce alla fine degli anni Sessanta a Kingston. L'accento cade sui tempi "deboli", e fa venire voglia di dondolare. È patrimonio UNESCO dal 2018.
+TZA|dove è nato Freddie Mercury, a Zanzibar|Freddie Mercury|Farrokh Bulsara, questo il suo vero nome, nacque a Zanzibar nel 1946. A diciassette anni la famiglia fuggì in Inghilterra, dove nacquero i Queen.
+ZAF|delle vuvuzela, le trombette dei mondiali|Vuvuzela|Ai mondiali del 2010 sembrava di stare dentro un alveare. Una vuvuzela vicino all'orecchio supera i 110 decibel: molti stadi l'hanno vietata.
+IRL|con un'arpa come simbolo|Arpa celtica|È l'unico Stato con uno strumento musicale come stemma. Anche la Guinness usa un'arpa, girata però dall'altra parte.
+GBR|dei Queen, dei Rolling Stones e dei Pink Floyd|Rolling Stones|In pochi anni, tra i Sessanta e i Settanta, Londra ha dato al mondo tutti e tre i gruppi. Mick Jagger e Keith Richards si conoscevano dalle elementari.
+USA|di Elvis Presley|Elvis Presley|Nacque in Mississippi nel 1935 e visse a Memphis. La sua casa, Graceland, è una delle più visitate d'America. A undici anni voleva un fucile: la mamma gli regalò una chitarra.
+USA|dove è nato il jazz|Jazz|New Orleans, all'inizio del Novecento: qui si mescolarono blues, bande militari e ritmi africani. Al funerale la banda suona triste all'andata e allegra al ritorno.
+DEU|di Bach|Johann Sebastian Bach|Nacque a Eisenach nel 1685. Ebbe venti figli, e quattro diventarono compositori famosi. Fu anche messo in prigione per un mese perché voleva cambiare lavoro.
+DEU|dei Rammstein|Rammstein|Si sono formati a Berlino nel 1994. Il cantante Till Lindemann ha il patentino da fuochista: ai concerti le fiamme sono vere.
+RUS|del "Lago dei cigni"|Il lago dei cigni|Čajkovskij lo scrisse per il Bol'šoj di Mosca, nel 1877. Alla prima non piacque quasi a nessuno: il trionfo arrivò dopo la sua morte.
+USA|di "Despacito"|Despacito|Luis Fonsi e Daddy Yankee sono di Porto Rico, e il video è girato nel quartiere La Perla di San Juan. Porto Rico è un territorio degli Stati Uniti.
+COL|di Karol G e J Balvin|J Balvin|Sono tutti e due di Medellín, che oggi è una capitale del reggaeton. J Balvin da ragazzo faceva l'imbianchino negli Stati Uniti.
+SWE|dell'autore di tanti successi di Britney e Taylor Swift|Max Martin|Max Martin, di Stoccolma, ha scritto decine di numeri uno in classifica americana. "…Baby One More Time" era stata rifiutata da altri gruppi.
+SWE|degli Europe di "The Final Countdown"|Europe|Il gruppo si formò a Upplands Väsby, vicino a Stoccolma. Il giro di tastiera più famoso degli anni Ottanta era rimasto nel cassetto per anni.
+SWE|di Avicii|Avicii|Tim Bergling era nato a Stoccolma nel 1989. In "Wake Me Up" mescolò musica da discoteca e country: al primo ascolto il pubblico restò spiazzato.
+FRA|di Édith Piaf, che non rimpiange niente|Édith Piaf|Cantava per strada a Parigi. "Piaf" in argot vuol dire passerotto: era alta un metro e quarantasette. "La vie en rose" l'ha scritta lei.
+GRC|del sirtaki|Sirtaki|Sembra antichissimo, ma fu creato nel 1964 per il film "Zorba il greco". Mikis Theodorakis scrisse la musica.
+NLD|di Tiësto e di tanti re dei DJ|Tiësto|Tijs Verwest è di Breda. Nel 2004 fu il primo DJ a suonare a una cerimonia d'apertura delle Olimpiadi, ad Atene. Olandesi sono anche Armin van Buuren e Martin Garrix.
+JPN|dello strumento a tre corde delle geishe|Shamisen|È lo shamisen. Si suona con un plettro grande come una spatola. La cassa era ricoperta di pelle di gatto o di cane.
+RUS|della balalaika, chitarra triangolare|Balalaica|Ha tre corde e la cassa a triangolo. Quella più grande, il contrabbasso, si appoggia a terra su uno spigolo.
+BIH|di Goran Bregović|Goran Bregović|È nato a Sarajevo nel 1950, padre croato e madre serba. Prima delle musiche per i film di Kusturica era una rockstar con i Bijelo Dugme.
+SRB|della sagra delle trombe di Guča|Festival di Guča|Un paese di poche migliaia di abitanti viene invaso ogni estate da centinaia di migliaia di persone per la gara delle bande di ottoni.
+BEN|di Angélique Kidjo|Angélique Kidjo|È nata a Ouidah nel 1960 e ha vinto più Grammy, cantando in fon, yoruba, francese e inglese. Lasciò il paese per non dover cantare per il regime.
+FIN|dell'autore di "Finlandia"|Jean Sibelius|Sibelius la scrisse nel 1899, quando il paese era sotto lo zar. Era talmente patriottica che in certe occasioni si eseguiva con un titolo falso.
+CZE|della sinfonia "Dal nuovo mondo"|Antonín Dvořák|Dvořák la compose a New York nel 1893, con nostalgia della Boemia. Neil Armstrong ne portò una registrazione sulla missione Apollo 11.
+HUN|di Franz Liszt|Franz Liszt|Il paese in cui nacque nel 1811 oggi è in Austria, ma lui si sentiva ungherese. Alle sue ammiratrici capitava di svenire: la chiamavano Lisztomania.
+DZA|del raï di Khaled e "Aïcha"|Raï|Nasce a Orano. Parlava d'amore e di vino, e negli anni Novanta gli estremisti uccisero il cantante Cheb Hasni. Dal 2022 è patrimonio UNESCO.
+ETH|dell'ethio-jazz di Mulatu Astatke|Mulatu Astatke|Studiò a Londra e a Boston e mescolò il jazz con le scale etiopi di cinque note. Il mondo lo scoprì con il film "Broken Flowers".
+MNG|del canto con due voci da una gola sola|Canto difonico|Si chiama khöömii. Una nota resta bassa come un motore, l'altra fischia sopra. Si dice che imiti il vento e l'acqua delle montagne.
+IDN|del gamelan, orchestra di gong|Gamelan|È fatta di gong e metallofoni di bronzo accordati tra loro. Debussy la sentì all'Esposizione di Parigi del 1889 e ne restò folgorato.
+PRY|dell'arpa come strumento nazionale|Arpa paraguaiana|L'arpa arrivò con i missionari gesuiti. I guaraní impararono a costruirla in legno di cedro e a suonarla con le unghie.
+ZWE|della mbira, pianoforte da pollici|Mbira|È una tavoletta con lamelle di metallo da pizzicare con i pollici. Gli Shona la suonano tutta la notte per parlare con gli antenati.
+AZE|del mugham|Muğam|È un canto improvvisato su antiche scale. Una registrazione viaggia nello spazio dal 1977, sul disco d'oro delle sonde Voyager.
+USA|di Topolino|Topolino|Walt Disney lo creò nel 1928. Doveva chiamarsi Mortimer, ma la moglie trovò il nome troppo serio e propose Mickey. All'inizio la voce era quella di Disney stesso.
+USA|dei Simpson|I Simpson|Homer, Marge, Lisa e Maggie hanno i nomi dei genitori e delle sorelle dell'autore, Matt Groening. Vanno in onda dal 1989: nessun cartone americano è durato tanto.
+USA|di Spider-Man e degli Avengers|Uomo Ragno|L'Uomo Ragno nacque nel 1962 da Stan Lee e Steve Ditko. Vive nel Queens, a New York. L'editore non lo voleva: "la gente odia i ragni".
+JPN|di Naruto|Naruto|Il nome è quello della fettina bianca con la spirale rosa che galleggia nel ramen. L'autore, Masashi Kishimoto, l'ha disegnato per quindici anni.
+JPN|di Doraemon, il gatto robot|Doraemon|Viene dal XXII secolo ed è blu perché, dice la storia, un topo gli mangiò le orecchie e lui sbiancò dallo spavento. In Giappone è stato nominato ambasciatore dei cartoni.
+GBR|di Shaun, vita da pecora|Shaun, vita da pecora|I pupazzi sono di plastilina e si muovono uno scatto alla volta. In una giornata di lavoro gli animatori della Aardman, a Bristol, finiscono pochi secondi di film.
+GBR|di Mary Poppins|Mary Poppins|La tata con l'ombrello arriva a Londra con il vento dell'est. L'autrice, P. L. Travers, era nata in Australia e pianse alla prima del film Disney: i cartoni non le piacevano.
+GBR|di Peter Pan|Peter Pan|Lo inventò lo scrittore scozzese J. M. Barrie. Regalò tutti i diritti a un ospedale per bambini di Londra, che ci guadagna ancora oggi.
+GBR|di Alice nel paese delle meraviglie|Le avventure di Alice nel Paese delle Meraviglie|Lewis Carroll, professore di matematica a Oxford, inventò la storia durante una gita in barca, nel 1862, per una bambina di nome Alice.
+ITA|delle Winx|Winx Club|Le ha create Iginio Straffi, marchigiano, nel 2004. Da Loreto le fatine sono arrivate in più di cento paesi.
+ITA|di Geronimo Stilton|Geronimo Stilton|Il topo giornalista è un'idea di Elisabetta Dami, milanese: la inventò per i bambini di un ospedale. Porta il nome di un formaggio inglese.
+FRA|di Ladybug e Chat Noir|Miraculous|I due eroi saltano sui tetti di Parigi, e tra i luoghi della serie ci sono la Torre Eiffel e il Louvre. L'ideatore è il francese Thomas Astruc.
+FRA|del Gobbo di Notre-Dame|Notre-Dame de Paris (romanzo)|Victor Hugo scrisse il romanzo nel 1831 anche per salvare la cattedrale, che cadeva a pezzi. Funzionò: poco dopo cominciarono i restauri.
+FRA|del Piccolo Principe|Il piccolo principe|Lo scrisse e disegnò Antoine de Saint-Exupéry, che era un pilota. L'anno dopo sparì in volo. È tra i libri più tradotti del mondo.
+FRA|della Bella e la Bestia|La bella e la bestia|La fiaba uscì nel 1740, scritta da Madame de Villeneuve. Il castello del cartone Disney somiglia a quelli della Loira.
+FRA|dei Minions, nati in uno studio di Parigi|Illumination Studios Paris|I film li produce una società americana, ma i pupazzi gialli prendono vita a Parigi. Il regista Pierre Coffin fa anche le loro voci: un miscuglio di lingue con qualche parola italiana.
+DEU|di Biancaneve e dei sette nani|Biancaneve|La raccolsero i fratelli Grimm nel 1812. Nella loro versione la regina finisce a ballare con scarpe di ferro roventi: Disney preferì cambiare finale.
+DEU|di Hänsel e Gretel|Hänsel e Gretel|Due bambini, una strega e una casa di dolci nella foresta. In Germania a Natale si costruiscono ancora casette di pan di zenzero come la sua.
+GBR|di Winnie the Pooh|Winnie-the-Pooh|A. A. Milne inventò le storie per il figlio Christopher Robin. Winnie era il nome di un'orsa vera dello zoo di Londra, arrivata dal Canada.
+KEN TZA|del "Re Leone"|Il re leone|I disegnatori studiarono i paesaggi del Kenya. In swahili Simba vuol dire leone e Rafiki amico; "hakuna matata" si dice davvero.
+IND|del "Libro della giungla"|Il libro della giungla|Rudyard Kipling nacque a Bombay. Mowgli cresce con i lupi, l'orso Baloo e la pantera Bagheera: in hindi "bhalu" vuol dire proprio orso.
+CHN|di Jackie Chan|Jackie Chan|Jackie Chan è nato a Hong Kong. Fa da solo le scene pericolose e si è rotto quasi tutte le ossa. Nel "Karate Kid" del 2010 insegna kung fu a Pechino.
+MEX|di Speedy Gonzales|Speedy Gonzales|"Il topo più veloce del Messico" ha il sombrero e grida ¡Ándale! Un canale tv lo tolse per paura di offendere, ma furono i messicani a rivolerlo.
+AUS|di Bluey|Bluey|È una cagnolina della razza dei cani da mandria australiani. La serie è nata a Brisbane nel 2018, e nelle puntate si riconoscono case e parchi della città.
+RUS|di Masha e Orso|Maša e Orso|Lo fa uno studio di Mosca. L'autore dice di aver visto in spiaggia una bambina così scatenata che i turisti si nascondevano. Una puntata, quella della pappa, ha miliardi di visualizzazioni.
+KOR|delle "KPop Demon Hunters"|KPop Demon Hunters|Tre cantanti cacciano i demoni a colpi di canzoni per le strade di Seoul. È uscito nel 2025; tigre e gazza vengono dai dipinti popolari coreani.
+IRL|dei folletti con la pentola d'oro|Leprecauno|È il leprecauno, un folletto calzolaio con la barba. Nasconde l'oro alla fine dell'arcobaleno: se lo guardi fisso non può scappare.
+NLD|dell'inventore di Miffy, la coniglietta|Miffy|Il disegnatore Dick Bruna, di Utrecht, la creò nel 1955. Ha una croce al posto della bocca, così i bambini decidono se è allegra o triste.
+FIN|dei Mumin, troll che sembrano ippopotami|Mumin|Li inventò Tove Jansson, finlandese di lingua svedese. A Naantali c'è un parco a tema su un'isola, con la casa blu dei Mumin.
+IRQ|di Aladino, Alì Babà e Sinbad|Le mille e una notte|Molte storie delle "Mille e una notte" si svolgono a Baghdad, alla corte del califfo Harun al-Rashid. La racconta Sheherazade, una a notte, per salvarsi la vita.
+ITA|dove si svolge "Luca", il cartone Pixar|Luca (film)|Portorosso non esiste, ma somiglia alle Cinque Terre. Il regista Enrico Casarosa è cresciuto a Genova e il suo migliore amico si chiamava davvero Alberto.
+GBR|di 007 e di Sherlock Holmes|Sherlock Holmes|Sherlock abita al 221B di Baker Street, a Londra: oggi c'è un museo. James Bond lo inventò Ian Fleming, che aveva lavorato davvero per i servizi segreti della marina.
+NZL|della casa degli Hobbit, tra le pecore|Hobbiton Tolkien Tours|Il set è rimasto in piedi in una fattoria vicino a Matamata. Una quercia sopra casa Baggins era finta, con migliaia di foglie cucite a mano.
+JPN|di Godzilla|Godzilla|Nacque nel 1954, pochi anni dopo le bombe atomiche: il mostro si sveglia per colpa di un'esplosione nucleare. Il ruggito è un guanto di pelle strofinato su un contrabbasso.
+JPN|di Miyazaki e della "Città incantata"|La città incantata|Ha vinto l'Oscar nel 2003. Hayao Miyazaki ha fondato lo Studio Ghibli, che porta il nome di un vento del deserto e di un aereo italiano.
+GBR|di Mr. Bean|Mr. Bean|Rowan Atkinson, ingegnere elettrico laureato, lo descrive come "un bambino nel corpo di un adulto". Gli episodi originali sono appena quindici.
+GBR|di "Peaky Blinders"|Peaky Blinders|La banda esisteva davvero, a Birmingham, alla fine dell'Ottocento. Che nascondessero lamette nel berretto, invece, è quasi certamente una leggenda.
+DEU|di "Dark", dove si viaggia nel tempo|Dark (serie televisiva)|È la prima serie tedesca di Netflix. La cittadina di Winden non esiste, e per seguire le parentele molti spettatori hanno disegnato l'albero genealogico.
+DEU|di "Goodbye, Lenin!"|Good Bye, Lenin!|Un figlio finge che la Germania Est esista ancora per non spaventare la mamma, uscita dal coma dopo la caduta del Muro. Il vasetto di cetriolini è una star.
+FRA|di Lupin, il ladro gentiluomo|Arsenio Lupin|Arsenio Lupin nacque dalla penna di Maurice Leblanc nel 1905. Il Lupin III giapponese, con la giacca rossa, si presenta come suo nipote.
+FRA|di "Quasi amici"|Quasi amici - Intouchables|È una storia vera: l'uomo in carrozzina è Philippe Pozzo di Borgo, il suo aiutante Abdel Sellou. Il film è del 2011.
+FRA|del festival con la Palma d'oro|Festival di Cannes|È il festival di Cannes. La prima edizione doveva cominciare il 1° settembre 1939: scoppiò la guerra e si rimandò tutto al 1946.
+ESP|di Zorro interpretato da Antonio Banderas|Antonio Banderas|Banderas è di Málaga e da ragazzo voleva fare il calciatore: si ruppe un piede. È anche la voce del Gatto con gli stivali, in spagnolo e in inglese.
+AUT|di Arnold Schwarzenegger|Arnold Schwarzenegger|È nato a Thal, vicino a Graz. È stato campione di culturismo, Terminator e governatore della California. Gli dissero che con quel cognome non avrebbe sfondato.
+AUS|di Margot Robbie e di Hugh Jackman|Hugh Jackman|Wolverine è nato a Sydney, Barbie nel Queensland. Prima di Hollywood Hugh Jackman insegnava ginnastica in una scuola inglese.
+AUS|di "Mad Max"|Interceptor (film)|Il primo film, del 1979, costò pochissimo e lanciò Mel Gibson. Il regista George Miller faceva il medico al pronto soccorso, ed è anche quello di "Happy Feet".
+CAN|di Ryan Reynolds e di Jim Carrey|Ryan Reynolds|Il protagonista di "Deadpool" è di Vancouver, Jim Carrey viene dall'Ontario. Vancouver fa così spesso da controfigura alle città americane che la chiamano Hollywood del Nord.
+CUB|del "Vecchio e il mare"|Il vecchio e il mare|Hemingway visse a lungo vicino all'Avana, con decine di gatti. Il romanzo del 1952 parla di un vecchio pescatore e di un enorme marlin.
+MAR|di "Casablanca"|Casablanca (film)|Il film è ambientato lì, ma fu girato tutto in California. La frase "Suonala ancora, Sam" nel film non c'è.
+MAR|dove si gira nel villaggio di fango di Aït Ben Haddou|Aït-Ben-Haddou|Qui hanno girato "Il gladiatore" e "Il Trono di Spade". Le case sono di terra cruda e ci vivono ormai pochissime famiglie.
+JOR|dove Indiana Jones trova il Graal|Indiana Jones e l'ultima crociata|La facciata del tempio è il Tesoro di Petra. Dentro, in realtà, c'è solo una stanza vuota: l'interno del film era in uno studio inglese.
+THA|dell'isola di James Bond|Ko Tapu|Ko Tapu è uno scoglio a forma di chiodo, alto una ventina di metri. Dopo "L'uomo dalla pistola d'oro", del 1974, tutti la chiamano isola di James Bond.
+IRN|dove i film li fanno Panahi e Kiarostami|Jafar Panahi|A Jafar Panahi fu vietato di girare per vent'anni. Lui continuò di nascosto: un film uscì dal paese su una chiavetta, si racconta, nascosta in una torta. Nel 2025 ha vinto Cannes.
+ITA|dei film di Sergio Leone, ma girati altrove|Sergio Leone|Il West di Leone era quasi sempre in Spagna, vicino ad Almería. Il regista era romano, compagno di scuola di Ennio Morricone alle elementari.
+ESP|di Almodóvar|Pedro Almodóvar|È nato in un paesino della Mancia. Per anni lavorò alla compagnia telefonica e girava corti nel tempo libero.
+TUR|della serie sul sultano Solimano|Il secolo magnifico|"Il secolo magnifico" è stata vista da centinaia di milioni di persone. La Turchia è tra i primi paesi al mondo per serie tv esportate.
+GEO|dello scrittore Boris Akunin|Boris Akunin|Il creatore del detective Fandorin è nato in Georgia. Il suo vero nome è Grigorij Čchartišvili: in giapponese "akunin" vuol dire malvagio.
+BIH|del film "No Man's Land"|No Man's Land (film 2001)|Danis Tanović vinse l'Oscar nel 2002. Due soldati nemici restano bloccati nella stessa trincea, con un terzo sdraiato su una mina.
+NGA|di Nollywood|Nollywood|Produce circa duemila film l'anno, più di Hollywood. Agli inizi si giravano in pochi giorni e si vendevano in videocassetta al mercato.
+SEN|del regista Ousmane Sembène|Ousmane Sembène|È considerato il padre del cinema africano. Prima di girare film aveva fatto il muratore, il soldato e lo scaricatore di porto a Marsiglia.
+URY|del film sull'aereo caduto sulle Ande|La società della neve|"La società della neve" racconta la squadra di rugby di Montevideo precipitata nel 1972. In sedici si salvarono, dopo 72 giorni nel ghiaccio.
+SAU|del film "La bicicletta verde"|La bicicletta verde|È il primo lungometraggio girato tutto in Arabia Saudita. La regista Haifaa al-Mansour dirigeva spesso da un furgone, via radio, per non farsi vedere con gli uomini.
+BWA|di "Ma che siamo tutti matti?"|Ma che siamo tutti matti?|Una bottiglia di Coca-Cola cade da un aereo in un villaggio di boscimani, e tutti la vogliono. Il protagonista N!xau era un vero san del Kalahari.
+LBN|del film "Cafarnao"|Cafarnao - Caos e miracoli|Un bambino porta in tribunale i genitori per averlo messo al mondo. Il protagonista, Zain, era davvero un piccolo profugo siriano di Beirut.
+BTN|del film "Lunana", candidato all'Oscar|Lunana|"Lunana" parla di un maestro mandato nella scuola più isolata del mondo. Si girò con i pannelli solari, e uno yak vero stava in classe.
+ROU|del film "4 mesi, 3 settimane, 2 giorni"|4 mesi, 3 settimane, 2 giorni|Cristian Mungiu vinse la Palma d'oro nel 2007. Racconta un giorno solo, negli ultimi anni di Ceaușescu.
+JPN|di Pac-Man|Pac-Man|L'autore ebbe l'idea, racconta, guardando una pizza a cui mancava una fetta. In Giappone uscì nel 1980 con il nome Puck Man.
+JPN|di Sonic|Sonic the Hedgehog|Il porcospino blu nacque nel 1991 come risposta della SEGA a Super Mario. Il blu è quello del marchio, e le scarpe rosse ricordano quelle di Michael Jackson.
+JPN|di Hello Kitty|Hello Kitty|La disegnò Yūko Shimizu nel 1974. Per la casa Sanrio non è una gatta ma una bambina inglese, che pesa quanto tre mele.
+JPN|di Yu-Gi-Oh! e del Tamagotchi|Tamagotchi|Il pulcino digitale uscì nel 1996: il nome unisce "tamago", uovo, e orologio. In molte scuole fu vietato, perché suonava in classe quando aveva fame.
+USA|di Barbie|Barbie|Ruth Handler la chiamò come sua figlia Barbara e la presentò nel 1959. Barbie ha fatto l'astronauta quattro anni prima che l'uomo arrivasse sulla Luna.
+USA|di YouTube e Instagram|YouTube|Il primo video di YouTube, del 23 aprile 2005, dura 19 secondi: uno dei fondatori davanti agli elefanti dello zoo di San Diego.
+USA|dell'orsacchiotto Teddy|Orsacchiotto|Teddy era il soprannome del presidente Theodore Roosevelt: nel 1902 si rifiutò di sparare a un orso legato. Un negoziante di Brooklyn ne fece un peluche.
+USA|di Among Us|Among Us|Lo fecero in tre, nel 2018, e all'inizio non ci giocava quasi nessuno. Esplose due anni dopo, quando tutti erano chiusi in casa per la pandemia.
+CHN|dell'aquilone|Aquilone|I cinesi li fanno volare da più di duemila anni. Servivano anche in guerra, per misurare distanze e mandare segnali.
+CHN|del mahjong, il gioco con le tessere|Mahjong|Il mahjong si gioca in quattro con 144 tessere: il rumore, quando si mescolano, ricorda i passeri. I pupazzetti Labubu li vende invece una società di Pechino.
+JPN|degli origami e delle gru di carta|Origami|Si racconta che chi piega mille gru possa esprimere un desiderio. Lo fece la piccola Sadako, malata dopo la bomba di Hiroshima.
+DNK|del primo Legoland|Legoland|Aprì nel 1968 a Billund, accanto alla fabbrica. LEGO viene da "leg godt", gioca bene. Le ruotine dei modellini ne fanno il più grande produttore di pneumatici.
+DEU|dei Playmobil|Playmobil|Li inventò Hans Beck nel 1974. Sono alti 7,5 centimetri, per stare nella mano di un bambino, e sorridono sempre: non hanno il naso perché i bimbi non lo disegnano.
+HUN|del cubo colorato da rimettere a posto|Cubo di Rubik|Ernő Rubik, architetto di Budapest, lo costruì nel 1974 per i suoi studenti. Lui stesso ci mise un mese a risolverlo. Oggi il record è di circa tre secondi.
+GBR|di Fall Guys, la gara dei fagioli colorati|Fall Guys|È di uno studio di Londra. I concorrenti sembrano fagioli di gelatina, ma un disegno ufficiale mostra che dentro hanno uno scheletro piuttosto inquietante.
+FRA|dei Rabbids, i conigli matti|Rabbids|I conigli che urlano "BWAAH!" sono nati nel 2006 negli studi francesi di Ubisoft, dentro un gioco di Rayman. Nel 2017 hanno invaso il mondo di Super Mario.
+SWE|dei creatori di "It Takes Two"|It Takes Two|Lo studio è di Stoccolma e i suoi giochi si fanno solo in due. Il fondatore Josef Fares faceva il regista di film.
+VNM|di Axie Infinity, i mostriciattoli da scambiare|Axie Infinity|È nato in Vietnam nel 2018. Durante la pandemia, nelle Filippine, c'era chi ci si guadagnava da vivere allevando mostriciattoli.
+USA|del Monopoly|Monopoly|Lo inventò Elizabeth Magie nel 1904 per spiegare che i monopoli sono ingiusti. Trent'anni dopo un altro vendette l'idea come sua, e diventò milionario.
+JPN|di "The Legend of Zelda"|The Legend of Zelda|Shigeru Miyamoto pensò alle grotte che esplorava da bambino vicino a Kyoto. Il nome Zelda è quello della moglie dello scrittore Fitzgerald.
+JPN|di "Dark Souls" ed "Elden Ring"|Elden Ring|Sono di FromSoftware, di Tokyo. L'idea del regista Hidetaka Miyazaki: più muori, più la vittoria è bella. A "Elden Ring" collaborò l'autore del Trono di Spade.
+JPN|del sudoku, almeno nel nome|Sudoku|Il nome è giapponese, "numeri unici", ma il gioco moderno uscì nel 1979 su una rivista americana. L'antenato è del matematico svizzero Eulero.
+SWE|di "Battlefield"|Battlefield (serie)|Lo fa DICE, a Stoccolma. Il gruppo nacque da un gioco di flipper per computer fatto da studenti.
+GBR|di "Football Manager"|Football Manager|Lo inventarono due fratelli, Paul e Oliver Collyer, nella loro cameretta. Alcune squadre vere hanno usato il suo archivio per cercare talenti.
+GBR|delle freccette al pub|Freccette|Nei pub inglesi ci si gioca da più di un secolo. Il 20 sta in cima, tra l'1 e il 5: così chi punta in alto e sbaglia viene punito.
+CAN|di Trivial Pursuit|Trivial Pursuit|Lo inventarono due giornalisti a Montréal nel 1979, una sera in cui, giocando a Scarabeo, avevano perso dei pezzi. Ha venduto più di cento milioni di copie.
+CAN|di "Mass Effect" e BioWare|BioWare|BioWare è di Edmonton. La fondarono tre medici appena laureati: il primo programma era per studiare la gastroenterologia.
+DEU|di "Catan", il gioco delle isole e delle pecore|I coloni di Catan|Lo inventò Klaus Teuber, odontotecnico, nel suo seminterrato. Uscì nel 1995 e fece scoprire al mondo i giochi da tavolo tedeschi.
+ITA|di "Assetto Corsa", il simulatore di auto|Assetto Corsa|È della Kunos Simulazioni, che aveva la sede dentro l'autodromo di Vallelunga, vicino a Roma. Lo usano anche piloti veri.
+POL|di "This War of Mine", la guerra vista dai civili|This War of Mine|È di uno studio di Varsavia e si ispira all'assedio di Sarajevo. Nel 2020 è entrato tra le letture consigliate delle scuole polacche.
+CZE|di "Euro Truck Simulator", camion in giro per l'Europa|Euro Truck Simulator 2|È di SCS Software, a Praga. Milioni di persone si rilassano guidando un camion virtuale, e le città italiane si aggiunsero nel 2017.
+CHN|del go, il gioco con pietre bianche e nere|Go (gioco)|Ha più di 2.500 anni. Le partite possibili sono più degli atomi dell'universo visibile. Nel 2016 un computer batté il campione Lee Sedol.
+FIN|di "Max Payne" e "Alan Wake"|Remedy Entertainment|Sono di Remedy, a Espoo. La faccia del primo Max Payne è quella dello sceneggiatore Sam Lake: non c'erano soldi per un attore.
+FIN|di "Clash of Clans"|Clash of Clans|Lo fa Supercell, a Helsinki. Quando un gioco fallisce, in ufficio si stappa lo spumante: si festeggia quello che si è imparato.
+EGY|del senet, il gioco dei faraoni|Senet|Ha circa cinquemila anni. Nella tomba di Tutankhamon ce n'erano più copie. Le regole esatte nessuno le conosce più.
+IRQ|del Gioco reale di Ur|Gioco reale di Ur|Ha circa 4.500 anni. Le regole le ha ritrovate uno studioso del British Museum, Irving Finkel, su una tavoletta di argilla.
+IRN|da cui viene l'espressione "scacco matto"|Scacco matto|Dal persiano "shah mat": il re è senza scampo. Anche la parola "scacchi" viene da "shah", lo scià.
+NOR|del campione di scacchi Magnus Carlsen|Magnus Carlsen|È diventato grande maestro a tredici anni. Ha tenuto il titolo mondiale per dieci anni e poi l'ha lasciato: non aveva più voglia di difenderlo.
+AZE|dove è nato lo scacchista Garry Kasparov|Garri Kasparov|È nato a Baku nel 1963 e diventò campione del mondo a 22 anni. Nel 1997 perse contro un computer, Deep Blue.
+ARM|dove gli scacchi sono materia di scuola|Scacchi|Dal 2011 sono obbligatori alle elementari. Il campione del mondo Tigran Petrosian era di famiglia armena, e il suo viso è finito sulle banconote.
+KOR|dei tornei di StarCraft allo stadio|StarCraft|Negli anni Duemila due canali tv trasmettevano solo partite. I giocatori erano famosi come calciatori, con tanto di fan club.
+GHA|dell'oware, il gioco con semi e buche|Oware|È della famiglia dei mancala: si seminano 48 semi in dodici buche e si catturano quelli dell'avversario. È un gioco di calcolo, non di fortuna.
+KGZ|dove a cavallo ci si contende una capra|Buzkashi|Si chiama kok-boru: due squadre si strappano la carcassa di una capra e la buttano in una specie di pozzo. È lo sport più amato delle steppe.
+USA|del Super Bowl|Super Bowl|È la finale del football americano. Nella pausa canta una superstar e la pubblicità costa milioni di dollari per trenta secondi.
+USA|del baseball e delle cheerleader|Cheerleading|Il primo a guidare i cori fu uno studente maschio del Minnesota, nel 1898. Per decenni le cheerleader furono quasi solo ragazzi.
+GBR|del torneo di Wimbledon, sull'erba|Torneo di Wimbledon|Si gioca vestiti di bianco dal 1877. In due settimane il pubblico mangia decine di tonnellate di fragole con la panna. Un falco, Rufus, tiene lontani i piccioni.
+GBR|dove è nato il calcio moderno|Calcio (sport)|Le regole furono scritte a Londra nel 1863, in una birreria. Fino a pochi anni prima ogni scuola giocava a modo suo, e in alcune si poteva usare le mani.
+ITA|del Giro e della maglia rosa|Giro d'Italia|Si corre dal 1909. La maglia è rosa perché rosa è la carta della "Gazzetta dello Sport", il giornale che organizzò la gara.
+ITA|di Valentino Rossi|Valentino Rossi|È cresciuto a Tavullia, nelle Marche. Ha vinto nove titoli mondiali con il 46, il numero che usava suo padre Graziano.
+ESP|del Barcellona e del Real Madrid|El Clásico|La loro sfida si chiama El Clásico. Il Real ha vinto più Coppe dei Campioni di tutti; il Barça per più di cento anni non ha messo sponsor pagati sulla maglia.
+ESP|di Lamine Yamal|Lamine Yamal|È nato nel 2007 in Catalogna, padre marocchino e madre della Guinea Equatoriale. Ha vinto gli Europei il giorno dopo aver compiuto 17 anni.
+CHN|del ping pong|Tennistavolo|Nacque in Inghilterra, come passatempo dopo cena, ma i cinesi hanno vinto quasi tutte le medaglie olimpiche. Nel 1971 una partita aiutò Cina e Stati Uniti a fare pace.
+JPN|del judo e del karate|Jūdō|Il judo fu creato nel 1882 da Jigorō Kanō, che era piccolo e veniva preso in giro. Vuol dire "via della gentilezza": si vince usando la forza dell'altro.
+JPN|di Shohei Ohtani e di Holly e Benji|Capitan Tsubasa|"Holly e Benji" fece innamorare i giapponesi del calcio. Le partite duravano puntate intere, e il campo sembrava lungo chilometri. Anche Messi e Totti lo guardavano.
+NLD|dove si pattina sui canali gelati|Elfstedentocht|Quando il ghiaccio tiene, si corre la gara delle undici città: circa 200 km sui canali. L'ultima è del 1997, poi gli inverni sono stati troppo miti.
+NOR|con più medaglie alle Olimpiadi invernali|Giochi olimpici invernali|Ha meno abitanti della Lombardia, ma con gli sci ai piedi non la batte nessuno. Per i bambini più piccoli le gare si fanno senza classifica: conta divertirsi.
+AUS|del grande torneo di tennis di gennaio|Australian Open|È il primo torneo dello Slam dell'anno e si gioca a Melbourne in piena estate. Quando fa troppo caldo si chiude il tetto.
+BRA|della capoeira, mezza lotta e mezza danza|Capoeira|La crearono gli schiavi africani: facendo finta di ballare si allenavano a combattere. È patrimonio UNESCO.
+BRA|dello stadio Maracanã|Stadio Maracanã|Nel 1950 ci entrarono quasi 200.000 persone per la partita decisiva del mondiale. Il Brasile perse con l'Uruguay e da allora non usò più la maglia bianca.
+BRA|di Ayrton Senna|Ayrton Senna|Era nato a San Paolo nel 1960 e vinse tre mondiali. Sotto la pioggia sembrava imbattibile. Morì a Imola nel 1994.
+IND|di Virat Kohli, star del cricket|Virat Kohli|È nato a Delhi, e quando gioca l'India le strade si svuotano. Le partite più lunghe durano cinque giorni, con le pause per il pranzo e per il tè. 
+KEN ETH|dei corridori imbattibili degli altipiani|Kenya|Molti campioni si allenano vicino alla Rift Valley, a oltre 2.000 metri: lassù l'aria ha meno ossigeno e allena il cuore. Tanti da bambini andavano a scuola di corsa.
+CAN|dell'hockey su ghiaccio|Hockey su ghiaccio|È lo sport nazionale invernale. Il disco si tiene in freezer prima della partita, così non rimbalza, e può superare i 160 km all'ora.
+QAT|dei mondiali di calcio giocati a dicembre|Campionato mondiale di calcio 2022|D'estate si superano i 40 gradi, così nel 2022 si giocò in inverno. Uno degli stadi era fatto con 974 container, per poterlo smontare.
+FRA|della 24 Ore di Le Mans|24 Ore di Le Mans|Si corre dal 1923: tre piloti a turno, giorno e notte. I migliori percorrono più di 5.000 km senza mai spegnere davvero.
+MCO|di Charles Leclerc|Charles Leclerc|Il pilota della Ferrari è cresciuto a Monte Carlo: da piccolo guardava il Gran Premio dal balcone di un amico. Nel 2024 l'ha vinto lui.
+FIN|dei campionati di lancio del telefonino|Campionato mondiale di lancio del cellulare|Cominciò a Savonlinna nel 2000. I migliori superano i 100 metri. In Finlandia esistono anche le gare di chitarra finta e di corsa con la moglie in spalla.
+DEU|di Michael Schumacher|Michael Schumacher|È nato a Hürth, vicino a Colonia. Suo padre gestiva una pista di kart, e i primi pneumatici li recuperava dai rifiuti degli altri. Sette mondiali, cinque con la Ferrari.
+USA|di Michael Phelps e Simone Biles|Michael Phelps|Phelps ha vinto 23 ori olimpici, più di moltissimi paesi interi. Simone Biles ha cinque esercizi di ginnastica che portano il suo nome.
+USA|di Michael Jordan|Michael Jordan|È nato a Brooklyn. Al liceo lo lasciarono fuori dalla prima squadra: si allenò con rabbia, vinse sei titoli con Chicago e "volò" anche in un film con Bugs Bunny.
+GBR|di Harry Kane e David Beckham|David Beckham|Sono nati tutti e due nella zona di Londra. Beckham calciava le punizioni così bene che un film si intitola come lui: "Sognando Beckham".
+HUN|delle nuotatrici e della pallanuoto da leggenda|Pallanuoto|Ha più ori olimpici di tutti nella pallanuoto. Il paese non ha il mare, però è pieno di piscine e acque termali.
+NLD|di Johan Cruijff e del "calcio totale"|Johan Cruijff|È nato ad Amsterdam, a due passi dallo stadio dove la mamma puliva gli spogliatoi. Tre Palloni d'oro e un modo nuovo di giocare: tutti attaccano, tutti difendono.
+NLD|di Marco van Basten e Ruud Gullit|Marco van Basten|Con il Milan e con la nazionale vinsero tutto. Il gol al volo di Van Basten, nella finale degli Europei del 1988, è tra i più belli di sempre.
+IRL|del calcio gaelico e dell'hurling|Hurling|Nell'hurling si colpisce una pallina con una mazza di frassino e si gioca da migliaia di anni. I campioni non sono pagati: il lunedì tornano al lavoro.
+ESP|della pelota basca|Pelota basca|È dei Paesi Baschi. Con una cesta ricurva legata alla mano la palla supera i 300 km all'ora: per anni è stata la più veloce di tutti gli sport.
+CHE|dei lottatori che si tirano per i calzoni|Lotta svizzera|Si chiama Schwingen e si combatte nella segatura. Al vincitore della grande festa federale va in premio un toro.
+GBR|dove si rincorre una forma di formaggio giù per la collina|Cooper's Hill Cheese-Rolling and Wake|Succede vicino a Gloucester. Il formaggio supera i 100 km all'ora, i concorrenti rotolano. In palio c'è il formaggio.
+GBR|delle regate tra Oxford e Cambridge|Regata Oxford-Cambridge|Le due università si sfidano sul Tamigi dal 1829. Nel 1912 affondarono tutte e due le barche.
+NOR|dello sci di fondo e di Johannes Klæbo|Johannes Høsflot Klæbo|Klæbo corre in salita con gli sci ai piedi. A Milano-Cortina, nel 2026, ha vinto sei gare su sei.
+JAM|dei quattro atleti più veloci della staffetta 4×100|Staffetta 4×100 metri|Il record del mondo è del 2012: 36,84 secondi in quattro, con Usain Bolt per ultimo. Fa più di 39 km all'ora di media.
+PAK|dove si cuciono tanti palloni da calcio|Sialkot|A Sialkot si produce una grossa fetta dei palloni del mondo, compresi alcuni dei mondiali. Molti si cuciono ancora a mano.
+ETH|di Haile Gebrselassie|Haile Gebrselassie|Da bambino correva dieci chilometri per andare a scuola, con i libri sotto il braccio: anche da campione teneva il sinistro piegato così.
+SEN|della lotta con gli amuleti, più amata del calcio|Lotta senegalese|Prima di combattere i lottatori ballano e si versano addosso pozioni portafortuna. I grandi incontri riempiono gli stadi.
+MLI|della famiglia del calciatore Kanté|N'Golo Kanté|È nato a Parigi da genitori arrivati dal Mali, e ha vinto il mondiale con la Francia. Da ragazzo raccoglieva la spazzatura, e da campione girava con una piccola utilitaria.
+KAZ|del ciclismo dell'Astana e del pugile Golovkin|Gennadij Golovkin|Golovkin è di Karaganda, figlio di un minatore russo e di una coreana. "Astana" è la capitale, finita sulle maglie dei ciclisti.
+USA|della "partita" tra Bobby Fischer e il mondo|Bobby Fischer|È nato a Chicago nel 1943. Nel 1972 batté il sovietico Spasskij in piena guerra fredda: fu la partita di scacchi più seguita della storia.
+CUB|di Teófilo Stevenson, il pugile che disse no ai milioni|Teófilo Stevenson|Vinse tre ori olimpici di fila. Gli offrirono milioni per sfidare Muhammad Ali: "che cosa sono, davanti all'amore di otto milioni di cubani?".
+ECU|di Jefferson Pérez e Richard Carapaz|Richard Carapaz|Carapaz è cresciuto a quasi 3.000 metri con una bici recuperata dai rottami. Nel 2019 ha vinto il Giro d'Italia, nel 2021 l'oro olimpico.
+SVK|di Peter Sagan|Peter Sagan|È di Žilina: tre mondiali di ciclismo di fila. Da ragazzo si presentò a una gara con la bici da supermercato della sorella, e vinse.
+ZWE|di Kirsty Coventry, prima donna a capo delle Olimpiadi|Kirsty Coventry|È nata ad Harare e ha vinto sette medaglie olimpiche nel nuoto. Dal 2025 guida il Comitato olimpico: prima donna e prima africana.
+NAM|del velocista Frankie Fredericks|Frank Fredericks|Quattro argenti olimpici, tutti dietro a qualcuno di leggendario. È nato a Windhoek quando il paese non era ancora indipendente.
+UGA|di Joshua Cheptegei|Joshua Cheptegei|Ha avuto insieme i record del mondo dei 5.000 e dei 10.000 metri. A Parigi 2024 ha vinto l'oro. Da ragazzo giocava a calcio.
+BLR|di Aryna Sabalenka|Aryna Sabalenka|È di Minsk. Cominciò perché il padre, passando in auto, vide un campo da tennis e si fermò. Ha una tigre tatuata sul braccio.
+KAZ|per cui gioca Elena Rybakina|Elena Rybakina|È nata a Mosca e nel 2018 scelse il Kazakistan, che le pagava gli allenamenti. Nel 2022 ha vinto Wimbledon.
+DOM|di tanti campioni del baseball americano|Repubblica Dominicana|Circa un giocatore su dieci del campionato americano è nato qui. Le squadre hanno aperto vere scuole sull'isola per scoprire talenti.
+AFG|dove i cavalieri si contendono una carcassa|Buzkashi|È il buzkashi, che vuol dire "acchiappa la capra". Un cavallo si addestra per anni e gli ospiti d'onore pagano i premi.
+EST|dove si gira su un'altalena gigante, a 360 gradi|Kiiking|Si chiama kiiking. Più i bracci sono lunghi più è difficile fare il giro completo: il record supera i sette metri.
+FJI|che vinse il primo oro olimpico nel rugby a sette|Rugby a 7 ai Giochi della XXXI Olimpiade|A Rio nel 2016: 43 a 7 alla Gran Bretagna, gli antichi colonizzatori. In patria fu festa nazionale e l'allenatore finì sulle monete.
+CPV|isolano qualificato per la prima volta ai mondiali 2026|Nazionale di calcio di Capo Verde|Ha poco più di mezzo milione di abitanti, come Genova. Molti giocatori sono figli di emigranti e si sono conosciuti in ritiro.
+TON|del portabandiera a petto nudo e unto d'olio|Pita Taufatofua|Pita Taufatofua sfilò così a Rio 2016, e poi al gelo delle Olimpiadi invernali del 2018. Ha gareggiato nel taekwondo e nello sci di fondo.
+GNQ|del nuotatore "lento" di Sydney 2000|Eric Moussambani|Eric Moussambani aveva imparato a nuotare otto mesi prima, in una piscina d'albergo. Arrivò allo stremo, da solo, e lo stadio intero lo spinse al traguardo.
+BTN|dove lo sport nazionale è il tiro con l'arco|Tiro con l'arco|Il bersaglio è a circa 145 metri, il doppio delle Olimpiadi. Gli avversari cantano e ballano per distrarti.
+BFA|di Hugues Zango, campione del salto triplo|Hugues Fabrice Zango|Ha vinto la prima medaglia olimpica del suo paese, a Tokyo. Nel frattempo ha preso un dottorato in ingegneria elettrica.
+DMA|di Thea LaFond, oro nel salto triplo a Parigi|Thea LaFond|È la prima medaglia olimpica della storia per l'isola, che ha circa 70.000 abitanti. Lei lavorava anche come insegnante.
+LCA|della velocista Julien Alfred|Julien Alfred|A Parigi 2024 ha vinto i 100 metri: prima medaglia di sempre per la sua isola. Da piccola correva scalza, con la divisa di scuola.
+GRD|di Kirani James, oro nei 400 metri|Kirani James|Vinse a Londra nel 2012, a diciannove anni: è la prima medaglia olimpica dell'isola. Il governo diede mezza giornata di festa a tutti.
+SMR|più piccolo ad aver vinto una medaglia olimpica|San Marino ai Giochi della XXXII Olimpiade|Tre medaglie a Tokyo con cinque atleti. La prima fu il bronzo di Alessandra Perilli nel tiro a volo.
+USA|dell'aquila dalla testa bianca|Haliaeetus leucocephalus|Non è calva: "bald" in inglese antico voleva dire bianco. Benjamin Franklin la trovava un uccello prepotente, e lodava il tacchino.
+ITA|del lupo simbolo di Roma|Lupa capitolina|Una lupa allattò Romolo e Remo, dice la leggenda. Il lupo è l'animale simbolo non ufficiale d'Italia, dove oggi ne vivono più di tremila.
+IND|dove le mucche passeggiano per strada|Vacca sacra|Per gli induisti la mucca è sacra e va rispettata. Se una si sdraia in mezzo all'incrocio, il traffico le gira intorno.
+IND|dei cobra e degli incantatori di serpenti|Incantatore di serpenti|Il serpente non sente la musica: segue i movimenti del flauto. Oggi il mestiere è vietato, per proteggere i cobra.
+AUS|del diavolo della Tasmania|Sarcophilus harrisii|È grande come un cagnolino, ma ha un morso fortissimo e di notte urla: i primi coloni lo chiamarono diavolo per questo. Taz dei cartoni gli somiglia poco.
+AUS|dove i neonati saltano in un marsupio|Macropus|Un piccolo canguro nasce grande come un fagiolo. Si arrampica da solo nella tasca della mamma e ci resta per mesi.
+AUS|del wombat, che fa la cacca a cubetti|Vombatidae|È vero: l'intestino del wombat modella dadini perfetti, che non rotolano via e segnano il territorio. Chi l'ha studiato ha vinto un premio Ig Nobel.
+DEU|del pastore tedesco e del bassotto|Bassotto|"Dachshund" significa cane da tasso: il bassotto è lungo e basso per infilarsi nelle tane. Un bassotto, Waldi, fu la prima mascotte olimpica, a Monaco 1972.
+MEX|del chihuahua|Chihuahua (cane)|È il cane più piccolo del mondo e porta il nome dello stato messicano di Chihuahua. Discende forse dal techichi, il cane dei Toltechi.
+CHE|dei cani san Bernardo|Cane di San Bernardo|I frati del passo del Gran San Bernardo li usavano per trovare i viandanti nella neve. Il più famoso, Barry, salvò una quarantina di persone. La botticella al collo è un'invenzione dei pittori.
+CAN|dei castori e degli alci|Castor canadensis|Il castoro è uno dei simboli nazionali. In Canada c'è la diga di castori più lunga del mondo, oltre 700 metri: l'hanno scoperta con il satellite.
+CUB|dell'uccellino più piccolo del mondo|Mellisuga helenae|È il colibrì ape: cinque o sei centimetri con becco e coda, e pesa meno di due grammi. Le sue uova sono grandi come chicchi di caffè.
+NZL|con milioni di pecore e nessun serpente|Nuova Zelanda|Le pecore sono circa cinque per ogni abitante. Prima dell'uomo non c'erano mammiferi di terra, tranne i pipistrelli: per questo gli uccelli smisero di volare.
+KEN|dell'orfanotrofio per elefantini|David Sheldrick Wildlife Trust|A Nairobi i guardiani dormono accanto ai cuccioli rimasti soli e danno loro il biberon ogni tre ore. Quando sono grandi tornano nella savana.
+TZA|della grande corsa degli gnu nel Serengeti|Parco nazionale del Serengeti|Oltre un milione di gnu e zebre girano ogni anno in cerca d'erba, tra Tanzania e Kenya. Nei fiumi li aspettano i coccodrilli.
+IDN|degli oranghi e del rinoceronte di Giava|Pongo|In malese "orang hutan" significa uomo della foresta. Vivono solo nel Borneo, diviso con la Malesia, e a Sumatra. Ogni sera si fanno un letto nuovo di rami.
+BRA|del tucano, dei pappagalli e dei piranha|Amazzonia|Nell'Amazzonia vive circa una specie su dieci di tutte quelle conosciute. I piranha fanno meno paura di quanto si dica: molti mangiano semi e frutta.
+CRI|della rana verde dagli occhi rossi|Agalychnis callidryas|Di giorno dorme verde come una foglia. Se la svegliano spalanca di colpo gli occhi rossi, e il nemico resta a bocca aperta il tempo di farla scappare.
+ISL|dei cavallini pelosi e delle pulcinelle di mare|Islandese (cavallo)|I cavalli islandesi hanno un'andatura in più, il tölt: comoda come una poltrona. Se uno lascia l'isola, non può più tornare, per non portare malattie.
+JPN|del cane Hachikō, che aspettò il padrone|Hachikō|Per quasi dieci anni tornò ogni giorno alla stazione di Shibuya, a Tokyo, ad aspettare il padrone morto. Oggi lì c'è la sua statua, e ci si dà appuntamento.
+JPN|con un'isola piena di conigli|Ōkunoshima|Ōkunoshima ha centinaia di conigli che corrono incontro ai turisti. Durante la guerra lì si fabbricavano gas velenosi, in segreto: non era sulle mappe.
+JPN|dove i cervi si inchinano per un biscotto|Nara|A Nara più di mille cervi girano liberi nel parco. Hanno imparato a fare l'inchino per avere i cracker. Un tempo erano considerati messaggeri degli dei.
+LKA|dove gli elefantini hanno un orfanotrofio a Pinnawala|Pinnawala Elephant Orphanage|Aprì nel 1975 con cinque cuccioli. Due volte al giorno il branco attraversa la strada del paese per fare il bagno nel fiume.
+SWE|dove i cavalli di legno dipinti sono un simbolo|Cavallo di Dalarna|I boscaioli della Dalarna li intagliavano la sera per i bambini. Quello più grande è alto 13 metri.
+MNG|dei cammelli con due gobbe e dei cavalli selvaggi|Equus ferus przewalskii|Il cavallo di Przewalski era sparito in natura negli anni Sessanta. Lo hanno riportato qui dagli zoo d'Europa, e ora galoppa di nuovo.
+PAK|con il delfino cieco del fiume Indo|Platanista gangetica minor|L'acqua è così torbida che gli occhi non servono: si orienta con i suoni e nuota sul fianco. Ne restano circa duemila.
+ZAF|dei pinguini in spiaggia vicino a Città del Capo|Spheniscus demersus|A Boulders Beach si fa il bagno accanto ai pinguini. Li chiamano "asini" perché ragliano. Stanno diminuendo in fretta.
+NAM|dei leoni e degli elefanti del deserto|Parco nazionale d'Etosha|Gli elefanti del Namib camminano anche 70 km al giorno per trovare l'acqua. Le iene e i leoni arrivano fino alle spiagge, a caccia di foche.
+TON|dove si nuota con le balene|Tonga|Tra luglio e ottobre le megattere arrivano qui dall'Antartide per partorire. È uno dei pochi posti dove si può entrare in acqua con loro.
+GBR|dei corvi che proteggono la Torre di Londra|Corvi della Torre di Londra|Se i corvi se ne andranno il regno cadrà, dice la leggenda. Per sicurezza ce ne sono sempre almeno sei, con un guardiano tutto per loro.
+GBR|dove i cigni appartengono al re|Cygnus olor|Il re può rivendicare i cigni selvatici in acque aperte. Ogni estate sul Tamigi si contano, con barche a remi e divise rosse.
+CHN|della salamandra gigante e della tigre siberiana|Andrias davidianus|La salamandra gigante cinese può superare il metro e mezzo. Il suo verso ricorda il pianto di un neonato: in Cina la chiamano "pesce bambino".
+ROU|con più orsi bruni in Europa, Russia esclusa|Ursus arctos|Nei Carpazi ne vivono migliaia. In alcune cittadine scendono a frugare nei cassonetti, e i telefoni suonano per avvisare la gente.
+POL|della foresta dei bisonti europei|Foresta di Białowieża|Nel 1927 in natura non ne restava nessuno: rinacquero da una dozzina di animali degli zoo. A Białowieża, al confine con la Bielorussia, oggi sono centinaia.
+NOR|con un pinguino "generale" della guardia|Nils Olav|Nils Olav vive nello zoo di Edimburgo ed è la mascotte della Guardia reale norvegese. Lo hanno promosso più volte, con tanto di medaglia sull'ala.
+CHL|dei fenicotteri nel deserto di Atacama|Riserva nazionale Los Flamencos|Vivono nelle lagune salate a oltre 2.000 metri. Nascono grigi: diventano rosa per i minuscoli gamberetti che mangiano.
+ARG|dell'armadillo e dei capibara nei giardini|Hydrochoerus hydrochaeris|Il capibara è il roditore più grande del mondo e va d'accordo con tutti. In un quartiere ricco vicino a Buenos Aires ha invaso i prati.
+ETH|del lupo più raro del mondo|Canis simensis|Ne restano meno di cinquecento, sugli altipiani. Caccia i topi in mezzo alle mandrie dei babbuini gelada, che lo lasciano fare.
+UGA|degli scimpanzé e del becco a scarpa|Balaeniceps rex|Il becco a scarpa è alto un metro e mezzo e sta immobile per ore. Quando incontra qualcuno, batte il becco come una mitragliatrice.
+VNM|del rarissimo saola, l'unicorno d'Asia|Pseudoryx nghetinhensis|La scienza l'ha scoperto solo nel 1992, da corna appese nelle case dei cacciatori. Vive al confine con il Laos e nessun biologo l'ha mai visto libero.
+PRY|del tatù e del pecari del Chaco|Catagonus wagneri|Il pecari del Chaco era noto solo dai fossili: lo credevano estinto. Nel 1971 lo trovarono vivo e vegeto.
+COM|del celacanto, il pesce creduto estinto|Latimeria chalumnae|Si pensava fosse sparito con i dinosauri. Dopo il primo ritrovamento in Sudafrica nel 1938, il secondo arrivò qui nel 1952: i pescatori lo conoscevano benissimo.
+GTM|del quetzal, uccello che è anche una moneta|Pharomachrus mocinno|La coda del maschio può essere lunga un metro. Per i Maya ucciderlo era un delitto. In gabbia, si dice, muore: per questo è simbolo di libertà.
+RUS|dell'unica foca che vive in acqua dolce|Pusa sibirica|È la nerpa del lago Bajkal, il più profondo del mondo. Come sia arrivata lì, a migliaia di chilometri dal mare, è ancora un mistero.
+HRV|del cane dalmata|Dalmata|Prende il nome dalla Dalmazia. I cuccioli nascono tutti bianchi: le macchie arrivano dopo un paio di settimane.
+SVN|dei cavalli lipizzani|Lipizzano|Nacquero a Lipica nel 1580 per la corte d'Austria. I puledri sono scuri e diventano bianchi crescendo. Sono i ballerini della Scuola spagnola di Vienna.
+TKM|dei cavalli dal mantello d'oro|Akhal-Teke|Sono gli akhal-teke, con un pelo che brilla come metallo. Il paese ha un ministero e una festa per loro, e una statua d'oro del presidente a cavallo.
+HUN|del cane che sembra un mocio|Komondor|Il komondor ha cordoni di pelo fino a terra, che possono pesare diversi chili. Si confonde con le pecore e i lupi se ne accorgono tardi.
+COD|dell'okapi e dei bonobo|Okapia johnstoni|L'okapi ha le zampe a strisce come una zebra, ma è parente della giraffa: si pulisce le orecchie con la lingua. L'Occidente lo conobbe solo nel 1901.
+SYC|delle tartarughe giganti di Aldabra|Aldabrachelys gigantea|Sull'atollo di Aldabra ce ne sono circa 100.000, più degli abitanti del paese. Una, Jonathan, vive a Sant'Elena ed è nata intorno al 1832.
+MRT|delle foche monache di Capo Bianco|Monachus monachus|Nella penisola di Capo Bianco vive la colonia più grande di foche monache, uno dei mammiferi marini più rari del mondo.
+PNG|degli uccelli del paradiso|Paradisaeidae|I primi arrivarono in Europa imbalsamati e senza zampe: si credette che non toccassero mai terra. Uno è sulla bandiera.
+DMA|del pappagallo sisserou, che ha un posto in bandiera|Amazona imperialis|Vive solo sulle montagne dell'isola. È viola: per questo la bandiera di Dominica è tra le pochissime con un po' di viola. L'uragano Maria del 2017 lo ha quasi cancellato.
+TTO|dell'ibis scarlatto|Eudocimus ruber|Nasce grigio e diventa rosso fuoco mangiando granchi. Al tramonto a migliaia tornano a dormire nella palude di Caroni, e gli alberi sembrano in fiamme.
+WSM|del piccione "dal becco a denti", parente del dodo|Didunculus strigirostris|Il manumea vive solo qui ed è uno dei parenti più stretti del dodo ancora in vita. Ne restano forse poche decine.
+ITA|della torre che pende|Torre di Pisa|È a Pisa. Cominciò a inclinarsi già mentre la costruivano, nel XII secolo: il terreno è troppo molle. Alla fine del Novecento l'hanno raddrizzata di circa 40 centimetri.
+ITA|delle gondole e delle strade d'acqua|Gondola|A Venezia le ambulanze e i camion della spazzatura sono barche. Una gondola è storta apposta: un lato è più largo, per bilanciare chi rema da una parte sola.
+FRA|del Louvre e della Gioconda|Gioconda|Leonardo la portò con sé in Francia. Nel 1911 un imbianchino italiano la rubò nascondendola sotto il camice: diventò il quadro più famoso del mondo.
+FRA|di Notre-Dame|Cattedrale di Notre-Dame|È la cattedrale di Parigi, danneggiata da un incendio nel 2019 e riaperta nel dicembre 2024. Le api che vivevano sul tetto si salvarono tutte.
+FRA|del castello di Versailles|Reggia di Versailles|La fece costruire il Re Sole. La galleria più famosa ha 357 specchi. I giardini erano tanto grandi che servivano le gondole per girare sul canale.
+USA|di Disney World e di Las Vegas|Las Vegas|Las Vegas è in mezzo al deserto del Nevada e di notte è uno dei punti più luminosi della Terra visti dallo spazio. Disney World è grande come una città.
+USA|dei volti dei presidenti scolpiti nella roccia|Monte Rushmore|Sono Washington, Jefferson, Roosevelt e Lincoln, alti 18 metri ciascuno. Dietro la testa di Lincoln c'è una stanza segreta con i testi più importanti del paese.
+USA|del ponte rosso di San Francisco|Golden Gate Bridge|Il Golden Gate è del 1937. In realtà è arancione: doveva essere solo l'antiruggine, ma piacque così tanto che lo tennero, anche perché si vede nella nebbia.
+GBR|di Buckingham Palace e dei taxi neri|Buckingham Palace|Ha 775 stanze, 78 bagni e un bancomat privato. Se sul tetto sventola lo stendardo reale, il re è in casa.
+GBR|delle cabine del telefono rosse|Cabina telefonica rossa|Le disegnò l'architetto Giles Gilbert Scott negli anni Venti. Oggi molte sono diventate minuscole biblioteche, bar o hanno dentro un defibrillatore.
+CHN|dell'esercito di soldati di terracotta|Esercito di terracotta|Sono circa ottomila, a grandezza naturale, e ogni faccia è diversa. Li trovarono nel 1974 dei contadini che scavavano un pozzo.
+CHN|della Città proibita|Città Proibita|Ci vissero ventiquattro imperatori. Era vietata alla gente comune, da qui il nome. La leggenda dice che le stanze sono 9.999 e mezza: solo in cielo possono essere diecimila.
+DEU|del castello delle fiabe che ispirò Disney|Castello di Neuschwanstein|È Neuschwanstein, in Baviera. Lo volle re Ludwig II, che amava le leggende dei cavalieri e ci abitò pochi mesi appena.
+DEU|della Foresta Nera e dei suoi orologi a cucù|Orologio a cucù|È una montagna di abeti così fitti da sembrare neri. D'inverno i contadini intagliavano orologi di legno: il cucù non è svizzero, è di qui.
+ESP|dell'Alhambra e dei mulini di don Chisciotte|Alhambra|L'Alhambra di Granada fu l'ultimo palazzo dei re arabi in Spagna. I mulini della Mancia, invece, don Chisciotte li prese per giganti.
+MEX|delle spiagge di Cancún|Cancún|Negli anni Settanta era un'isola quasi deserta, con tre abitanti. La scelse un computer come posto ideale per i turisti.
+EGY|del canale di Suez|Canale di Suez|Aperto nel 1869, evita alle navi il giro dell'Africa. Nel 2021 una nave lunga 400 metri ci si incastrò di traverso e bloccò i commerci di mezzo mondo per sei giorni.
+GRC|di Santorini, con le case bianche e blu|Santorini|L'isola è quello che resta di un vulcano esploso più di tremila anni fa. Le case bianche riflettono il sole; i gradini si salgono anche a dorso d'asino.
+GRC|del monte degli dei, l'Olimpo|Olimpo|Con i suoi 2.917 metri è il più alto del paese. Gli antichi dicevano che Zeus ci abitasse con tutta la famiglia. Il primo a scalarlo davvero, nel 1913, fu un cacciatore di capre con due svizzeri.
+CAN|delle cascate del Niagara, insieme agli USA|Cascate del Niagara|La cascata più larga, quella a ferro di cavallo, è quasi tutta canadese. Una maestra di 63 anni, nel 1901, fu la prima a buttarsi in un barile: sopravvisse.
+JPN|del treno proiettile|Shinkansen|Lo shinkansen viaggia fino a 320 km all'ora. Il ritardo medio si misura in secondi. Il muso a becco copia quello del martin pescatore.
+JPN|dell'incrocio più affollato del mondo, a Tokyo|Shibuya|È a Shibuya. A ogni verde attraversano anche tremila persone insieme, in tutte le direzioni, e quasi nessuno si scontra.
+ARE|dell'isola a forma di palma|Palm Islands|È la Palm Jumeirah di Dubai, fatta di sabbia pescata dal fondo del mare. Quella del deserto non andava bene: è troppo liscia.
+ARE|dove si scia dentro un centro commerciale nel deserto|Ski Dubai|Fuori ci sono 40 gradi, dentro meno due. Ci vivono anche dei pinguini, che due volte al giorno sfilano sulla neve.
+DNK|dei giardini di Tivoli, un parco giochi antico|Giardini di Tivoli|Sono nel centro di Copenaghen dal 1843. Andersen li frequentava, e anche Walt Disney ci andò a prendere idee. Le montagne russe di legno hanno più di cento anni.
+CHE|del Cervino, insieme all'Italia|Cervino|Ha la forma di piramide che si vede sulle confezioni di cioccolato. La prima scalata, nel 1865, finì in tragedia: morirono quattro dei sette alpinisti.
+NPL|dell'Everest, insieme alla Cina|Everest|È alto 8.849 metri e cresce ancora di qualche millimetro l'anno. I nepalesi lo chiamano Sagarmatha. I primi in cima furono Hillary e lo sherpa Tenzing, nel 1953.
+MDV|delle camere d'albergo sott'acqua|Maldive|Ha più di mille isolette, quasi tutte disabitate. Ogni albergo ha la sua isola. Nel 2009 i ministri fecero una riunione sott'acqua, con le bombole, contro il riscaldamento del clima.
+TUR|del Gran Bazar con migliaia di botteghe|Gran Bazar|Ha più di 60 vie coperte e circa 4.000 negozi: è uno dei centri commerciali più antichi del mondo, nato nel Quattrocento. Il prezzo si contratta sempre.
+SGP|con una cascata dentro l'aeroporto|Aeroporto di Singapore-Changi|È alta 40 metri ed è la cascata al coperto più alta del mondo. L'aeroporto ha anche un giardino di farfalle, uno scivolo di quattro piani e un cinema.
+THA|del Budda sdraiato lungo 46 metri|Wat Pho|È a Bangkok, nel tempio Wat Pho, tutto ricoperto d'oro. Solo i piedi sono alti tre metri, decorati di madreperla.
+ZMB ZWE|delle cascate Vittoria|Cascate Vittoria|Gli abitanti le chiamano "il fumo che tuona": gli spruzzi si vedono da decine di chilometri. Il confine tra i due paesi passa proprio lì, sul fiume Zambesi.
+ZAF|della montagna piatta come un tavolo|Table Mountain|È sopra Città del Capo. Quando le nuvole la coprono, gli abitanti dicono che è stata messa la tovaglia. C'è anche una costellazione che porta il suo nome.
+NLD|del paese senza strade, solo canali, Giethoorn|Giethoorn|A Giethoorn si va in barca, a piedi o in bici. I canali li scavarono quelli che cercavano la torba. Il postino fa il giro in barca.
+ISL|dove due continenti si allontanano sotto i tuoi piedi|Þingvellir|A Þingvellir si cammina nella spaccatura tra l'America e l'Europa. Si allarga di circa due centimetri l'anno, più o meno come crescono le unghie.
+NOR|dei fiordi con pareti altissime|Fiordo|Li hanno scavati i ghiacciai. Il più lungo, il Sognefjord, entra nella terra per oltre 200 km ed è profondo più di 1.300 metri.
+AUS|della barriera corallina più grande|Grande barriera corallina|È lunga più di 2.000 km: la più grande struttura costruita da esseri viventi, animaletti di pochi millimetri. C'è perfino una cassetta della posta sott'acqua.
+AUS|della grande roccia rossa nel deserto|Uluru|È Uluru, alta 348 metri, sacra agli aborigeni. Al tramonto sembra accendersi. Dal 2019 è vietato salirci. Quel che si vede è solo la punta: il resto è sottoterra.
+BRA|della foresta amazzonica, per più di metà|Foresta amazzonica|Da sola è grande circa quanto l'Australia, e il Brasile ne ha circa il 60%. Il Rio delle Amazzoni porta più acqua dei sette fiumi successivi messi insieme.
+VEN|dove cadono più fulmini, sul lago Maracaibo|Fulmine del Catatumbo|Per quasi metà delle notti dell'anno il cielo lampeggia per ore. I marinai lo usavano come faro.
+RUS|del Cremlino e della Transiberiana|Transiberiana|Da Mosca a Vladivostok sono 9.288 km: sei o sette giorni in treno, otto fusi orari e quasi 400 stazioni.
+RUS|dell'Ermitage, con i gatti di guardia|Museo dell'Ermitage|A San Pietroburgo una cinquantina di gatti vive nei sotterranei del museo e tiene lontani i topi. Lavorano lì dal Settecento. Le opere sono circa tre milioni.
+AUT|del castello di Schönbrunn|Castello di Schönbrunn|È la reggia di Vienna, con 1.441 stanze. Mozart ci suonò a sei anni e, si racconta, chiese a Maria Antonietta di sposarlo. Ha lo zoo più antico del mondo.
+AUT|del paesino di Hallstatt, copiato in Cina|Hallstatt|I cinesi ne hanno costruito una copia identica, con chiesa e lago. L'originale ha meno di mille abitanti e una miniera di sale tra le più antiche del mondo.
+HUN|del palazzo del Parlamento sul Danubio|Parlamento di Budapest|Ha 691 stanze e una quarantina di chili d'oro nelle decorazioni. L'architetto diventò cieco prima di vederlo finito.
+HRV|dei laghi di Plitvice|Parco nazionale dei laghi di Plitvice|Sono sedici laghi a gradini, uniti da cascate, che cambiano colore secondo i minerali e la luce. Le dighe naturali crescono di circa un centimetro l'anno.
+ROU|del parlamento più pesante del mondo|Palazzo del Parlamento (Bucarest)|Lo volle il dittatore Ceaușescu: per fargli posto si abbatté un quartiere intero di Bucarest. Ha più di mille stanze e consuma corrente come una cittadina.
+PRT|delle azulejos, le piastrelle dipinte di blu|Azulejo|Coprono chiese, stazioni e case. Il nome non viene da "azzurro" ma dall'arabo "az-zulayj", pietra levigata.
+MLT|con i templi più vecchi delle piramidi|Templi megalitici di Malta|I templi di Ġgantija hanno più di 5.500 anni. La leggenda dice che li costruì una gigantessa, che si nutriva di fave e miele.
+ARG|del ghiacciaio Perito Moreno|Ghiacciaio Perito Moreno|Avanza fino a due metri al giorno. Ogni pochi anni forma una diga di ghiaccio sul lago, che poi crolla con un boato che la gente va apposta a sentire.
+CHL|dei telescopi puntati dal deserto di Atacama|Very Large Telescope|In certe stazioni non piove quasi mai: cielo limpido più di 300 notti l'anno. La NASA ci prova i robot per Marte.
+COL|della città murata di Cartagena|Cartagena (Colombia)|Le mura, lunghe circa 11 km, servivano a difendere l'oro dai pirati. Francis Drake riuscì lo stesso a farsi pagare un riscatto enorme.
+PER|delle linee di Nazca, disegni visibili dal cielo|Linee di Nazca|Un colibrì, un ragno, una scimmia grandi come campi da calcio, tracciati nel deserto circa duemila anni fa. A che servissero non si sa ancora.
+BOL|della funivia usata come metropolitana|Mi Teleférico|A La Paz, a 3.600 metri, i quartieri sono uno sopra l'altro. Le cabine colorate volano sui tetti: è la rete di funivie urbane più lunga del mondo.
+IRQ|della città-stato di Ur e delle ziggurat|Ziqqurat di Ur|La ziggurat di Ur ha circa 4.000 anni. Sui suoi mattoni ci sono le impronte lasciate, mentre asciugavano, da un cane.
+UZB|del mare d'Aral, dove le navi stanno nella sabbia|Lago d'Aral|Era il quarto lago del mondo. I fiumi furono deviati per il cotone e l'acqua è sparita quasi tutta. A Moynaq c'è un cimitero di navi in mezzo al deserto.
+NZL|della grotta illuminata da vermi luminosi|Waitomo Glowworm Caves|A Waitomo si naviga al buio sotto una "Via lattea" di larve. La luce attira i moscerini: più hanno fame, più brillano.
+TZA|di Zanzibar e del cratere Ngorongoro|Cratere di Ngorongoro|È il cono crollato di un vulcano, largo circa 20 km: dentro vivono migliaia di animali che quasi non ne escono mai.
+ESP|del Cammino di Santiago|Cammino di Santiago di Compostela|Ci arrivano ogni anno centinaia di migliaia di persone a piedi. La conchiglia era la prova di essere stati davvero fino all'oceano.
+MAR|della piazza degli incantatori, Jemaa el-Fna|Jamaa el Fna|A Marrakech ogni sera si riempie di cantastorie, acrobati e bancarelle. Per salvarla l'UNESCO inventò la categoria del patrimonio "immateriale".
+IRN|delle torri del vento e di Isfahan|Esfahan|"Isfahan è metà del mondo", dice un proverbio persiano. La sua piazza centrale è una delle più grandi della Terra, e un tempo ci si giocava a polo.
+KGZ|del grande lago salato Issyk-Kul|Ysyk-Köl|È a 1.600 metri di quota e non gela mai: il nome significa "lago caldo". In epoca sovietica ci si provavano i siluri in segreto.
+GEO|delle torri medievali dello Svaneti|Svaneti|Ogni famiglia aveva la sua torre di pietra, per difendersi dalle valanghe e dalle vendette dei vicini. A Ušguli si vive a oltre 2.000 metri.
+ARM|che vede l'Ararat ma non lo possiede|Ararat|Il monte dell'arca di Noè è in Turchia, ma sta nello stemma armeno. Quando i turchi protestarono, si racconta, risposero: "voi avete la luna sulla bandiera, è vostra?".
+MKD|del lago di Ocrida|Lago di Ocrida|È uno dei laghi più antichi del mondo, oltre un milione di anni. Ocrida, si diceva, aveva 365 chiese: una per ogni giorno.
+ALB|dei 173.000 bunker di cemento|Bunker in Albania|Li fece costruire il dittatore Enver Hoxha, per un'invasione mai arrivata. Oggi sono bar, stalle, musei e studi di tatuaggi.
+BIH|del ponte di Mostar|Stari Most|Fu distrutto dalla guerra nel 1993 e ricostruito nel 2004 con le stesse pietre. I ragazzi si tuffano da oltre 20 metri: è una tradizione secolare.
+LTU|della collina con centomila croci|Collina delle croci|I sovietici la spianarono con le ruspe più volte. Ogni notte la gente tornava a piantare croci nuove.
+KEN|del lago Turkana, il più grande in un deserto|Lago Turkana|È chiamato mare di giada per il colore. Sulle sue rive si trovò il "ragazzo del Turkana", uno scheletro di un milione e mezzo di anni.
+MOZ|dell'arcipelago di Bazaruto, coi dugonghi|Bazaruto|Il dugongo mangia erba marina come una mucca. Forse furono animali come lui a far credere ai marinai di aver visto le sirene.
+DJI|del lago Assal, più salato del Mar Morto|Lago Assal (Gibuti)|È a 155 metri sotto il livello del mare: il punto più basso dell'Africa. Le carovane di cammelli portavano il sale fino in Etiopia.
+YEM|dei grattacieli di fango di Shibam|Shibam|Case di terra cruda alte fino a undici piani, costruite dal Cinquecento. La chiamano la Manhattan del deserto. Va rifatto l'intonaco dopo ogni pioggia.
+TCD|dei laghi blu di Ounianga nel Sahara|Laghi di Ounianga|Sono 18 laghi in pieno deserto, tra i posti più aridi del mondo. Li alimenta acqua di migliaia di anni fa, che sale dal sottosuolo.
+CIV|della basilica grande come San Pietro, nella savana|Basilica di Nostra Signora della Pace di Yamoussoukro|Il presidente Houphouët-Boigny la volle nel suo paese natale. È più alta di San Pietro, ma i fedeli la riempiono di rado.
+TGO|delle case-torre dei Batammariba|Koutammakou|Sembrano piccoli castelli di fango. La casa per loro è come una persona: ha una bocca, uno stomaco e perfino un nome.
+BEN|della Venezia d'Africa, Ganvié|Ganvié|È un villaggio di palafitte con decine di migliaia di abitanti. Lo fondarono per sfuggire ai cacciatori di schiavi, a cui la religione vietava di combattere sull'acqua.
+GHA|del castello di Elmina|Castello di Elmina|Lo costruirono i portoghesi nel 1482. Da qui passò la tratta degli schiavi, attraverso la "porta del non ritorno".
+SUR|della capitale di legno, Paramaribo|Paramaribo|Le case bianche di legno seguono lo stile olandese. Sinagoga e moschea stanno una accanto all'altra e si dividono il parcheggio.
+GUY|delle cascate Kaieteur, nella giungla|Cascate Kaieteur|Il salto è di 226 metri, quattro volte più del Niagara, e di turisti ce ne sono pochissimi. Dietro l'acqua nidificano migliaia di rondoni.
+KNA|della fortezza di Brimstone Hill|Fortezza di Brimstone Hill|La chiamavano la Gibilterra dei Caraibi. La costruirono gli schiavi africani, in cent'anni, su un cono vulcanico.
+LCA|dei due Pitons, picchi sul mare|Pitons|Sono due coni vulcanici che spuntano dal mare, alti più di 700 metri. Stanno, stilizzati, anche sulla bandiera.
+FSM|di Nan Madol, la Venezia del Pacifico|Nan Madol|Sono circa cento isolotti artificiali fatti di colonne di basalto. Come le abbiano trasportate nessuno lo sa: la leggenda dice volando, grazie a due maghi.
+PLW|del lago con milioni di meduse innocue|Lago delle Meduse|Sono rimaste chiuse in un lago senza nemici e quasi non pungono più. Ogni giorno lo attraversano seguendo il sole, e ci si nuota in mezzo.
+USA|dell'iPhone|iPhone|Steve Jobs lo presentò nel 2007. La demo era piena di trucchi, perché il telefono si bloccava di continuo. In tutte le pubblicità segna l'ora della presentazione.
+USA|dei primi uomini sulla Luna|Apollo 11|Il 20 luglio 1969 Neil Armstrong e Buzz Aldrin camminarono sulla Luna. Le loro impronte sono ancora lì, perché non c'è vento a cancellarle.
+USA|della Coca-Cola|Coca-Cola|La inventò nel 1886 un farmacista di Atlanta, John Pemberton, come sciroppo contro il mal di testa. Il primo anno ne vendette nove bicchieri al giorno.
+USA|dei jeans|Jeans|Levi Strauss e il sarto Jacob Davis brevettarono i pantaloni con i rivetti nel 1873. Il nome però viene da Genova, e "denim" da Nîmes.
+ITA|della Vespa e della Lamborghini|Vespa (moto)|"Sembra una vespa!", disse Enrico Piaggio vedendola nel 1946. Ferruccio Lamborghini faceva trattori: passò alle auto dopo una discussione con Enzo Ferrari.
+ITA|di Galileo e del suo cannocchiale|Galileo Galilei|Con il cannocchiale scoprì le montagne della Luna e quattro satelliti di Giove. Sosteneva che la Terra gira, e per questo finì agli arresti in casa.
+ITA|di Maria Montessori|Maria Montessori|Fu tra le prime donne medico d'Italia. La sua idea: mobili a misura di bambino e "aiutami a fare da solo". Oggi le sue scuole sono in tutto il mondo.
+CHN|dove hanno inventato la bussola e la carta igienica|Bussola|Le prime bussole sembravano un cucchiaio di magnetite su un piatto, e servivano a sistemare bene le case. La carta igienica c'era già più di mille anni fa.
+FRA|della mongolfiera|Mongolfiera|I fratelli Montgolfier la fecero volare nel 1783. I primi passeggeri furono una pecora, un'anatra e un gallo, davanti al re, a Versailles.
+FRA|di Braille, l'alfabeto da leggere con le dita|Louis Braille|Louis Braille era cieco da quando aveva tre anni. Inventò il suo alfabeto a puntini a quindici, partendo da un codice segreto per soldati.
+FRA|di Jules Verne e del capitano Nemo|Jules Verne|Nato a Nantes, immaginò sottomarini e viaggi sulla Luna quando nessuno li aveva ancora fatti. Il suo razzo partiva dalla Florida, come quelli veri.
+GBR|di Charles Darwin e dell'evoluzione|Charles Darwin|Fece il giro del mondo in cinque anni su una nave, soffrendo il mal di mare. All'università aveva fondato un club per assaggiare animali strani.
+GBR|della locomotiva a vapore|Locomotiva a vapore|La prima corse in Galles nel 1804, costruita da Richard Trevithick. Vent'anni dopo Stephenson fece la prima linea per passeggeri: davanti camminava un uomo con la bandiera.
+GBR|di Newton e della mela|Isaac Newton|Newton stesso raccontò di aver pensato alla gravità vedendo cadere una mela. In testa però non gli cadde. L'albero, o un suo germoglio, è ancora vivo.
+DNK|del re vichingo che dà il nome al Bluetooth|Bluetooth|Il nome viene da Harald Dente Azzurro, re danese che unì popoli diversi: come il Bluetooth fa con gli apparecchi. Il simbolo unisce le sue iniziali in rune.
+CHE|del coltellino multiuso rosso|Coltellino svizzero|Nacque nel 1891 per i soldati: serviva ad aprire le scatolette e a smontare il fucile. È finito anche nello spazio, con gli astronauti.
+JPN|del QR code|Codice QR|Lo inventò nel 1994 un ingegnere della Denso Wave per seguire i pezzi delle auto. Ebbe l'idea giocando a go: sassolini neri e bianchi su una griglia.
+JPN|dei gabinetti con la tastiera|Washlet|Scaldano la tavoletta, spruzzano, asciugano e fanno musica per coprire i rumori. Prima di progettarli misurarono con cura centinaia di volontari.
+NLD|di Rembrandt e della "Ragazza con l'orecchino di perla"|Ragazza col turbante|La ragazza è di Vermeer, che dipinse poche decine di quadri. Rembrandt invece si ritrasse circa ottanta volte: aveva sempre un modello a disposizione.
+NLD|del microscopio|Microscopio|Lo costruirono i fabbricanti olandesi di lenti intorno al 1600. Antoni van Leeuwenhoek, un mercante di stoffe, fu il primo a vedere i batteri: li prese dai suoi denti.
+RUS|del primo cane nello spazio, Laika|Laika|Era una randagia di Mosca. Partì nel 1957 sullo Sputnik 2 e non poteva tornare. Oggi ha una statua, e tanti bambini portano fiori.
+EGY|dei geroglifici|Geroglifici egizi|Per secoli nessuno seppe leggerli. La chiave fu la Stele di Rosetta, con lo stesso testo in tre scritture: la decifrò Champollion nel 1822.
+GRC|di Socrate, Platone e Aristotele|Socrate|Socrate non scrisse mai nulla: lo raccontò Platone, che fu maestro di Aristotele, che fu maestro di Alessandro Magno. Una catena niente male.
+FIN|dell'inventore di Linux, col pinguino|Linus Torvalds|Linus Torvalds lo scrisse da studente a Helsinki nel 1991, "solo per hobby". Oggi c'è Linux dentro quasi tutti i telefoni Android.
+HRV|della cravatta e della matita a mina|Penkala|Slavoljub Penkala brevettò a Zagabria la matita meccanica nel 1906. La cravatta invece era il fazzoletto dei soldati croati, che piacque al Re Sole.
+IND|dove è nato lo zero|Zero|I matematici indiani lo trattarono da numero vero già nel VII secolo. Gli arabi lo portarono in Occidente, e Fibonacci in Italia: i mercanti all'inizio non si fidavano.
+KOR|dell'alfabeto inventato da un re|Hangŭl|Il re Sejong lo presentò nel 1446 perché tutti potessero imparare a leggere: "un uomo sveglio lo impara in una mattina". La forma delle lettere imita la bocca.
+AUT|delle palline di vetro con la neve|Palla di vetro con neve|Le inventò a Vienna Erwin Perzy, intorno al 1900, mentre cercava una lampada più forte per i chirurghi. La famiglia le fa ancora.
+SWE|dei premi Nobel|Premio Nobel|Alfred Nobel, inventore della dinamite, si racconta che lesse per sbaglio il proprio necrologio: "è morto il mercante di morte". Decise di farsi ricordare per altro.
+DEU|delle scarpe Adidas e Puma, fatte da due fratelli|Adidas|Adi e Rudolf Dassler litigarono e fondarono due aziende rivali nello stesso paesino, Herzogenaurach. Per anni gli abitanti guardavano prima le scarpe, poi la persona.
+DEU|dell'aspirina e dei raggi X|Wilhelm Röntgen|Röntgen scoprì i raggi X a Würzburg nel 1895. La prima radiografia fu la mano della moglie, che disse: "ho visto la mia morte".
+DEU|del Maggiolino Volkswagen|Volkswagen Maggiolino|Ne costruirono oltre 21 milioni, in 65 anni. Il motore è dietro, il bagagliaio davanti: molti clienti all'inizio pensavano che gliel'avessero rubato.
+GBR|di chi ha inventato il World Wide Web|Tim Berners-Lee|Tim Berners-Lee, londinese, lo inventò al CERN di Ginevra nel 1989 e lo regalò a tutti. Il suo capo scrisse sulla proposta: "vago, ma interessante".
+GBR|di Banksy|Banksy|Viene da Bristol e nessuno sa ufficialmente chi sia. Nel 2018 un suo quadro si autodistrusse, metà, appena venduto all'asta: oggi vale molto di più.
+GBR|di chi ha scoperto la penicillina|Alexander Fleming|Alexander Fleming tornò dalle vacanze nel 1928 e trovò la muffa in un piattino sporco. Intorno i batteri erano morti. Il disordine ha salvato milioni di persone.
+SRB|di Mileva Marić, prima moglie di Einstein|Mileva Marić|Mileva era una matematica e la prima moglie di Einstein. Lui le promise i soldi del Nobel anni prima di vincerlo, e mantenne la parola.
+IRL|di Oscar Wilde e di Joyce|Oscar Wilde|Dublino ha dato al mondo anche Beckett, Shaw e Yeats. Ogni 16 giugno la gente si veste come nel 1904 per rifare il giro di Leopold Bloom, il protagonista dell'"Ulisse".
+ESP|di Cervantes e di don Chisciotte|Miguel de Cervantes|Cervantes perse l'uso di una mano a Lepanto e fu schiavo ad Algeri per cinque anni. Cominciò a pensare a don Chisciotte, pare, in prigione.
+ESP|del lecca-lecca Chupa Chups|Chupa Chups|Il lecca-lecca nacque nel 1958 perché i bimbi si sporcavano le mani. Il logo a margherita lo disegnò Salvador Dalí, in un'ora, su un giornale.
+BEL|di Magritte e della pipa che non è una pipa|René Magritte|Sotto il disegno di una pipa scrisse: "questa non è una pipa". Aveva ragione: provate a fumarla. A Bruxelles c'è un museo tutto suo.
+BEL|dell'inventore del sassofono|Adolphe Sax|Adolphe Sax era di Dinant. Da bambino cadde da tre piani, bevve acido e ingoiò uno spillo: la mamma era sicura che non sarebbe campato.
+NZL|del primo uomo sull'Everest|Edmund Hillary|Edmund Hillary era un apicoltore di Auckland. Salì con Tenzing Norgay il 29 maggio 1953. Il suo volto è sulle banconote da cinque dollari.
+SYR|di Steve Jobs, per parte di padre|Steve Jobs|Il padre naturale di Steve Jobs era uno studente siriano, di Homs. Lui fu adottato da neonato da una famiglia della California.
+HUN|di Capa, il fotografo di guerra|Robert Capa|Endre Friedmann nacque a Budapest e inventò "Robert Capa" per vendere meglio le foto. Sbarcò in Normandia con la prima ondata.
+NOR|di Amundsen, primo al Polo Sud|Roald Amundsen|Arrivò il 14 dicembre 1911 con sci e cani, un mese prima dell'inglese Scott. Era partito dicendo a tutti che andava al Polo Nord.
+NOR|di Ibsen e della sua "Casa di bambola"|Henrik Ibsen|Nel 1879 fece scandalo: una donna lascia marito e figli per essere libera. In Germania lo costrinsero a scrivere un finale diverso.
+DNK|dell'architetto dell'Opera di Sydney|Jørn Utzon|Jørn Utzon vinse il concorso con pochi schizzi, ripescati, si dice, dal mucchio degli scartati. Litigò con il governo, se ne andò e non vide mai l'edificio finito.
+DNK|di Kierkegaard e di Niels Bohr|Niels Bohr|Bohr vinse il Nobel per l'atomo e giocava in porta: distratto, si mise a fare calcoli sul palo. La birreria Carlsberg gli regalò una casa.
+TUR|di Orhan Pamuk|Orhan Pamuk|Ha vinto il Nobel nel 2006. A Istanbul ha aperto un museo vero con gli oggetti di un suo romanzo, "Il museo dell'innocenza": ci sono 4.213 mozziconi.
+BGR|di Christo, che impacchettava i monumenti|Christo e Jeanne-Claude|Era nato a Gabrovo. Con la moglie Jeanne-Claude impacchettò il Reichstag. Nel 2016 fece camminare un milione di persone sul lago d'Iseo.
+ROU|dello scultore Brâncuși|Constantin Brâncuși|Andò a Parigi quasi tutto a piedi. Lasciò lo studio di Rodin perché "all'ombra dei grandi alberi non cresce nulla". La dogana americana tassò una sua scultura come utensile.
+LVA|dove è nato il pittore Mark Rothko|Mark Rothko|È nato a Daugavpils nel 1903 e da bambino emigrò in America. I suoi quadri sono solo grandi campi di colore, e c'è chi davanti ci piange.
+UZB|di Avicenna, nato vicino a Bukhara|Avicenna|A sedici anni curava già i malati. Il suo libro di medicina si studiò nelle università europee per circa cinque secoli.
+BGD|di Muhammad Yunus, il banchiere dei poveri|Muhammad Yunus|Inventò il microcredito: piccoli prestiti a chi non ha niente, soprattutto donne. Cominciò con 27 dollari di tasca sua, e nel 2006 ebbe il Nobel per la pace.
+LBN|dell'autore de "Il profeta"|Khalil Gibran|Khalil Gibran nacque a Bsharri e scrisse in inglese a New York. I versi di "Il profeta" si leggono a migliaia di matrimoni.
+GTM|di Rigoberta Menchú|Rigoberta Menchú|Attivista maya, Nobel per la pace nel 1992, a 33 anni. Lo spagnolo lo imparò da grande, per farsi ascoltare.
+KEN|di Wangari Maathai, la donna degli alberi|Wangari Maathai|Il suo movimento ha piantato decine di milioni di alberi. Nel 2004 fu la prima africana a ricevere il Nobel per la pace.
+LBR|di Ellen Johnson Sirleaf, prima presidente eletta in Africa|Ellen Johnson Sirleaf|Eletta nel 2005, è la prima donna presidente scelta dal voto in Africa. La chiamavano "lady di ferro". Ha avuto il Nobel per la pace nel 2011.
+GHA|di Kofi Annan|Kofi Annan|È stato segretario dell'ONU per dieci anni. In lingua akan i nomi dicono il giorno di nascita: Kofi vuol dire "nato di venerdì".
+COD|del dottor Mukwege|Denis Mukwege|È un ginecologo di Bukavu che ha curato decine di migliaia di donne vittime della guerra. Nobel per la pace nel 2018, opera ancora.
+NIC|del poeta Rubén Darío|Rubén Darío|Cambiò la poesia in lingua spagnola. Si racconta che a tre anni sapesse già leggere. La sua città natale oggi si chiama Ciudad Darío.
+SDN|del magnate dei telefoni che premia i buoni presidenti|Mo Ibrahim|Mo Ibrahim offre milioni di dollari ai capi di Stato africani che governano bene e poi se ne vanno. In molti anni non ha trovato nessuno da premiare.
+ITA|della Befana|Befana|Arriva nella notte tra il 5 e il 6 gennaio. Aveva detto di no ai Re Magi che la invitavano a Betlemme, racconta la storia: da allora cerca Gesù bambino casa per casa.
+ITA|del carnevale con le maschere di Arlecchino e Pulcinella|Arlecchino|Arlecchino viene da Bergamo, Pulcinella da Napoli. A Venezia un tempo si andava in maschera per mesi: così ricchi e poveri sembravano uguali.
+USA|del 4 luglio con i fuochi d'artificio|Giorno dell'indipendenza (Stati Uniti d'America)|Festeggia l'indipendenza del 1776. Nella stessa giornata si mangiano milioni di hot dog, e a Coney Island c'è la gara di chi ne manda giù di più in dieci minuti.
+USA|della marmotta che prevede il tempo|Giorno della marmotta|Il 2 febbraio, in Pennsylvania, la marmotta Phil esce dalla tana. Se vede la sua ombra l'inverno dura altre sei settimane. Sbaglia più di metà delle volte.
+FRA|della presa della Bastiglia, il 14 luglio|Festa nazionale francese|Quel giorno del 1789 la folla assaltò la prigione della Bastiglia. Dentro c'erano solo sette prigionieri. Oggi si balla nelle caserme dei pompieri.
+CHN|della festa delle barche a forma di drago|Festa delle barche drago|Ricorda il poeta Qu Yuan, che si gettò nel fiume. La gente corse in barca a cercarlo e buttò riso in acqua, perché i pesci mangiassero quello.
+CHN|della festa delle lanterne|Festa delle Lanterne|Cade nel quindicesimo giorno dell'anno cinese. Sulle lanterne si scrivono indovinelli: chi risponde vince un regalo.
+DEU|dove è nato l'albero di Natale|Albero di Natale|Le prime notizie vengono dalle terre tedesche, tra il Quattrocento e il Cinquecento. Lo si decorava con mele e biscotti. Anche il calendario dell'Avvento è un'invenzione tedesca.
+AUT|dei Krampus, i diavoli con le corna|Krampus|Il 5 dicembre san Nicola porta i dolci ai buoni e i Krampus spaventano gli altri. Le maschere di legno si intagliano a mano, anche in Alto Adige.
+NLD|di Sinterklaas, che arriva in barca|Sinterklaas|È san Nicola: arriva a novembre in piroscafo, dalla Spagna. Gli olandesi lo portarono in America, dove diventò Santa Claus.
+NLD|dove per la festa del re tutti si vestono di arancione|Festa del Re|È il 27 aprile, compleanno di re Guglielmo Alessandro. L'arancione è il colore della famiglia, gli Orange. I bambini vendono i giocattoli vecchi sui marciapiedi.
+GBR|dove si brucia il pupazzo di Guy Fawkes|Notte dei falò|Nel 1605 Guy Fawkes voleva far saltare il Parlamento con la polvere da sparo. Ogni 5 novembre si accendono falò. La sua maschera è quella di "V per Vendetta".
+ESP|dove a Capodanno si mangiano dodici chicchi d'uva|Dodici chicchi d'uva|Uno per ogni rintocco della mezzanotte, senza strozzarsi. L'usanza prese piede nel 1909, quando i contadini di Alicante avevano troppa uva da vendere.
+ESP|dove si corre davanti ai tori|Festa di San Firmino|A Pamplona, dal 7 al 14 luglio, vestiti di bianco con il fazzoletto rosso. La corsa dura circa tre minuti. La rese famosa Hemingway.
+ESP|dei re Magi che portano i regali, più di Babbo Natale|Re Magi|I regali arrivano il 6 gennaio. La sera prima i Magi sfilano nelle città lanciando caramelle, e si mangia una ciambella con una sorpresa dentro.
+SWE|di santa Lucia con le candele in testa|Santa Lucia|Il 13 dicembre una ragazza vestita di bianco porta una corona di luci. La santa è siciliana, ma nel buio dell'inverno svedese la sua luce piaceva molto.
+SWE|dove ogni anno bruciano una capra di paglia gigante|Capra di Gävle|A Gävle, dal 1966, si costruisce una capra di Natale alta 13 metri. Non si potrebbe, ma quasi ogni due anni qualcuno le dà fuoco. Il pubblico la sorveglia in webcam.
+ISL|con tredici Babbi Natale dispettosi|Jólasveinar|Sono gli Jólasveinar: uno ruba le salsicce, uno sbatte le porte, uno lecca i cucchiai. La mamma è una gigantessa e il gatto mangia chi non ha ricevuto vestiti nuovi.
+JPN|della festa dei bambini con le carpe di stoffa|Koinobori|Il 5 maggio sui tetti sventolano carpe colorate, una per ogni persona di famiglia. La carpa risale la corrente: è l'augurio di crescere forti.
+JPN|della festa delle bambole|Hinamatsuri|Il 3 marzo le famiglie con bambine espongono le bambole dell'imperatore e dell'imperatrice. Bisogna metterle via subito, altrimenti, si dice, la figlia si sposerà tardi.
+IND|della festa delle luci, il Diwali|Divali|Per giorni si accendono milioni di lampade a olio, per far trovare la strada di casa al dio Rama. È il trionfo del bene sul male, con montagne di dolci.
+IND|dove le sorelle legano un braccialetto ai fratelli|Raksha Bandhan|È il Raksha Bandhan. Il fratello promette di proteggere la sorella e le fa un regalo. Il braccialetto si può spedire anche per posta.
+GRC|dove a Pasqua si sbattono le uova rosse|Uovo di Pasqua|Vince chi resta con l'uovo intero: porterà fortuna tutto l'anno. A Corfù, il sabato santo, dai balconi si lanciano enormi vasi pieni d'acqua.
+CHE|dove si fa esplodere un pupazzo di neve|Sechseläuten|È il Böögg di Zurigo, pieno di petardi. Si brucia in aprile per cacciare l'inverno: più in fretta gli scoppia la testa, più bella sarà l'estate.
+THA|dove si liberano mille lanterne nel cielo|Loi Krathong|A Chiang Mai, in una notte di novembre, il cielo si riempie di luci. Sui fiumi intanto galleggiano cestini di foglie con una candela, che portano via la sfortuna.
+PER|della festa del Sole degli Inca|Inti Raymi|L'Inti Raymi si celebra a Cusco il 24 giugno, quando lì è inverno. Gli spagnoli l'avevano vietato; nel 1944 è tornato, con centinaia di attori.
+VNM|della festa del Têt|Tết|È il capodanno lunare. Il primo ospite che entra in casa decide la fortuna di tutto l'anno, così le famiglie lo scelgono prima e gli chiedono di passare.
+MEX|delle pentolacce piene di caramelle|Pignatta|Si chiamano piñata. Quella classica ha sette punte, come i peccati capitali: a colpirla bendati si vince il male, e la ricompensa piove dall'alto.
+MEX|delle ragazze in abito da principessa per i 15 anni|Quinceañera|È la quinceañera: ballo, torta e dama d'onore. A volte la festa costa quanto un matrimonio. Il padre le cambia le scarpe basse con i tacchi.
+RUS|dove gli auguri li porta Nonno Gelo|Ded Moroz|Ded Moroz arriva a Capodanno, non a Natale, con la nipote Sneguročka fatta di neve. In epoca sovietica prese il posto dei santi.
+RUS|della settimana dei blinì, prima della Quaresima|Maslenica|La Maslenica saluta l'inverno. I blinì, tondi e dorati, sono come piccoli soli. Alla fine si brucia un pupazzo di paglia.
+HUN|dei mostri pelosi che spaventano l'inverno|Busójárás|A Mohács, a carnevale, uomini con maschere di legno e pelli di pecora attraversano il Danubio in barca. Una leggenda dice che così spaventarono i turchi.
+POL|dove a Pasquetta ci si tira secchiate d'acqua|Śmigus-dyngus|Si chiama śmigus-dyngus. Una volta i ragazzi bagnavano le ragazze che piacevano loro: restare asciutte era un'offesa.
+POL|dove la vigilia si lascia un posto vuoto a tavola|Wigilia|È per l'ospite inatteso. Si comincia quando appare la prima stella, i piatti sono dodici e senza carne, e sotto la tovaglia si mette il fieno.
+CZE|dove a Natale si mangia la carpa tenuta nella vasca|Carpa|Molte famiglie la comprano viva e la tengono qualche giorno nella vasca da bagno. I bambini le danno un nome, e poi nessuno vuole più mangiarla.
+DEU|dove prima delle nozze si rompono i piatti|Polterabend|È il Polterabend: la sera prima gli amici rompono piatti davanti a casa e gli sposi spazzano insieme. Il vetro no: porta sfortuna.
+BGR|dove a marzo ci si lega un filo bianco e rosso|Marteniza|È la marteniza. Si porta finché non si vede una cicogna o un albero in fiore, poi si appende a un ramo. Si fa anche in Romania.
+KOR|dove il compleanno si festeggia con la zuppa di alghe|Miyeok-guk|È la stessa zuppa che mangiano le mamme dopo il parto. Prima di un esame invece è vietata: le alghe scivolano, e scivola via anche la promozione.
+KOR|dove i single si consolano con gli spaghetti neri|Black Day (Corea del Sud)|È il Black Day, il 14 aprile. Chi non ha ricevuto niente a San Valentino mangia i jajangmyeon, noodle in salsa di soia nera, con gli altri single.
+JPN|dove a San Valentino sono le donne a regalare cioccolato|San Valentino (festa)|Lo danno a fidanzati e colleghi. Gli uomini ricambiano un mese dopo, il 14 marzo, nel White Day, e il regalo dovrebbe valere il triplo.
+TUR|dei dervisci che girano su se stessi|Mevlevi|I dervisci di Konya pregano girando, una mano verso il cielo e una verso la terra. Il cappello alto è la pietra tombale del loro orgoglio.
+BOL|dove si comprano oggetti minuscoli per farli avverare|Alasitas|Alla fiera delle Alasitas, a gennaio, si comprano casette, auto e soldi in miniatura per il dio Ekeko. Entro l'anno, si spera, diventeranno veri.
+BRA|dove a Capodanno ci si veste di bianco e si saltano sette onde|Iemanjá|È per Iemanjá, la dea del mare: un'onda, un desiderio. Sulla spiaggia di Copacabana si ritrovano due milioni di persone, e in acqua si lasciano fiori.
+COL|del carnevale di Barranquilla|Carnevale di Barranquilla|È il secondo più grande del mondo, dicono i colombiani. "Chi lo vive se lo gode" è il motto. Alla fine si piange il funerale di Joselito, che risorge l'anno dopo.
+IRN|dove si salta sul fuoco prima del capodanno|Nawrūz|Il Nawruz arriva con la primavera. In tavola si mettono sette cose che iniziano con la S. Si festeggia da circa tremila anni, dal Kurdistan all'Asia centrale.
+EST|dove la libertà si è conquistata cantando|Rivoluzione cantata|Tra il 1987 e il 1991 centinaia di migliaia di persone si trovarono a cantare canzoni vietate. Ogni cinque anni un coro di 30.000 voci riempie ancora Tallinn.
+MDG|dove si balla con gli antenati fuori dalla tomba|Famadihana|È la famadihana: ogni pochi anni si riesumano i morti, li si avvolge in seta nuova e si balla con loro. Intanto si raccontano le novità di famiglia.
+IDN|dell'isola che si ferma per un giorno di silenzio|Nyepi|A Bali, per il Nyepi, niente luci, lavoro o viaggi. Chiude perfino l'aeroporto. La sera prima si fa un gran baccano per attirare i demoni, che poi trovano l'isola vuota.
+PHL|con il Natale che comincia a settembre|Natale nelle Filippine|Le canzoni di Natale partono appena il mese finisce in "-ber". È la stagione natalizia più lunga del mondo, con lanterne a stella ovunque.
+ETH|dove l'Epifania è una festa d'acqua, il Timkat|Timkat|Ricorda il battesimo di Gesù. I preti portano in processione le copie dell'Arca dell'Alleanza, coperte di broccato, e all'alba la folla si tuffa.
+BHS|della parata Junkanoo, con campanacci e costumi di carta|Junkanoo|Si fa il 26 dicembre e a Capodanno. Nacque nei soli giorni di riposo che avevano gli schiavi. I costumi enormi sono di carta crespa.
+MNG|dei tre giochi degli uomini: lotta, cavallo e arco|Naadam|È il Naadam, a luglio. I fantini sono bambini e corrono per più di dieci chilometri. I lottatori hanno il petto scoperto: si racconta che una volta vinse una donna travestita.
+NER|della gara di bellezza maschile Gerewol|Gerewol|Gli uomini wodaabe si truccano, roteano gli occhi e mostrano i denti per ore. A giudicare e a scegliere sono le donne.
+SWZ|della danza delle canne, davanti al re|Umhlanga (cerimonia)|Migliaia di ragazze portano le canne per riparare il recinto della regina madre. Il re, che ha molte mogli, a volte ne sceglie una nuova.
+BTN|dove sulle case si dipingono portafortuna molto maschili|Drukpa Kunley|È merito di Drukpa Kunley, il "monaco pazzo" del Quattrocento, che scacciava i demoni in modo poco pudico. I simboli tengono lontane invidia e malelingue.
+BEN|dove il voodoo ha un giorno di festa nazionale|Vudù|È il 10 gennaio. Il voodoo è nato in questa zona dell'Africa ed è una religione vera, con milioni di fedeli: le bamboline con gli spilli sono roba da film.
+LVA|dove a san Giovanni si corre nudi all'alba|Jāņi|La notte di Jāņi si sta svegli attorno ai falò, con corone di quercia, formaggio e birra. A Kuldīga i più coraggiosi attraversano il ponte di corsa, senza vestiti.
+FIN|con una sauna ogni due abitanti|Sauna|Ci sono circa tre milioni di saune per cinque milioni e mezzo di abitanti. Ce n'è una anche in Parlamento, e ce n'era una in una cabina della ruota panoramica.
+USA|che ha comprato l'Alaska|Alaska|La comprarono dai russi nel 1867 per 7,2 milioni di dollari. Molti risero: "la ghiacciaia". Trent'anni dopo ci trovarono l'oro, e poi il petrolio.
+ITA|con due piccoli Stati al suo interno|Enclave ed exclave|Sono San Marino e la Città del Vaticano. Nel mondo c'è un solo altro Stato circondato da un unico paese: il Lesotho, dentro il Sudafrica.
+AUS|che è un paese e anche un continente|Australia|È grande quasi come tre quarti d'Europa, ma ha meno abitanti della Pianura padana e del Centro Italia messi insieme. Quasi tutti vivono vicino al mare.
+CHN|con un solo fuso orario, ma larghissimo|Fuso orario|Dovrebbe averne cinque, ma vale per tutti l'ora di Pechino. All'estremo ovest, d'inverno, il sole sorge verso le dieci del mattino.
+JPN|dove i distributori automatici vendono di tutto|Distributore automatico|Ce ne sono milioni, quasi uno ogni trenta abitanti: zuppe calde, ombrelli, uova, perfino insetti. Quasi nessuno li rovina.
+FRA|dove si mangiano le lumache|Escargot|Si chiamano escargot e si servono con burro, aglio e prezzemolo. I francesi ne mangiano migliaia di tonnellate l'anno, e hanno pinze e forchettine apposta.
+GBR|dove saltare la fila è quasi un delitto|Regno Unito|I britannici alla coda tengono moltissimo. Guidano a sinistra, forse per un'abitudine dei cavalieri: così la spada restava dalla parte giusta.
+CAN|dove un villaggio si è costruito un UFO porto|St. Paul (Canada)|A St. Paul, in Alberta, dal 1967 c'è una pista di atterraggio per dischi volanti. Finora non è arrivato nessuno, a parte i turisti.
+VAT|che stampa francobolli e ha guardie in calzoni a strisce|Guardia svizzera pontificia|Le guardie sono tutte svizzere, alte almeno 1,74. L'uniforme a strisce gialle, rosse e blu è fatta di 154 pezzi di stoffa.
+MCO|che sta tutto in due chilometri quadrati|Principato di Monaco|È il secondo Stato più piccolo del mondo. Per avere più spazio ha riempito un pezzo di mare. A piedi si attraversa in meno di un'ora.
+SMR|tutto su un monte, circondato dall'Italia|San Marino|Si dice fondata nel 301 da un tagliapietre, Marino. È la repubblica più antica del mondo. Napoleone le offrì più terra: rispose "no, grazie".
+EGY|quasi tutto deserto, con la gente lungo un fiume|Egitto|Circa il 95% degli abitanti vive su una striscia di terra lungo il Nilo. Vista di notte dallo spazio, la valle sembra un fiore luminoso con il gambo.
+ISL|dove non ci sono zanzare, o quasi|Islanda|Per secoli è stata uno dei pochissimi posti senza. Nell'ottobre 2025, però, un appassionato ne ha trovate tre in giardino.
+ISL|dove l'elenco del telefono è in ordine di nome|Patronimico islandese|Quasi nessuno ha un cognome: Jón, figlio di Einar, è Jón Einarsson, e sua sorella Einarsdóttir. Anche il presidente si chiama per nome.
+CHE|con un posto nel rifugio antiatomico per tutti|Svizzera|Ci sono circa 370.000 rifugi, più posti che abitanti. Tanti li usano come cantina, per il vino o per gli sci.
+NOR|di Tromsø, dove d'estate il sole non tramonta|Sole di mezzanotte|A Tromsø il sole non tramonta da fine maggio a fine luglio. In inverno, in cambio, resta sotto l'orizzonte per circa due mesi.
+NOR|dove è vietato morire, dice la leggenda di Longyearbyen|Longyearbyen|Alle Svalbard il terreno è così gelato che i corpi non si decompongono: il cimitero non accetta più bare. Morire non è reato, ma è scomodo.
+IND|con 22 lingue riconosciute dalla Costituzione|Lingue dell'India|Le lingue riconosciute dalla Costituzione sono 22, quelle parlate centinaia. Su una banconota il valore è scritto in 17 lingue.
+BGR|dove per dire sì si scuote la testa|Bulgaria|Qui il sì e il no con la testa sono al contrario del nostro. I bulgari lo sanno e a volte, con gli stranieri, li invertono: così non ci si capisce più.
+MDV|più basso del mondo|Maldive|L'altezza media è di un metro e mezzo: il punto più alto non supera un canestro da basket. Il mare che sale qui fa davvero paura.
+SAU|che compra sabbia e cammelli all'estero|Arabia Saudita|La sabbia del deserto, levigata dal vento, non va bene per il cemento, così arriva anche dall'Australia. In compenso c'è un concorso di bellezza per cammelli: niente botox, chi bara è squalificato.
+BOL|con la marina militare ma senza il mare|Bolivia|Perse la costa in una guerra con il Cile, alla fine dell'Ottocento. La marina si allena sul lago Titicaca, e ogni 23 marzo si festeggia il Giorno del mare.
+PER|con isole galleggianti fatte di canne|Uros|Sul lago Titicaca gli Uros vivono su isole di canne intrecciate, che marciscono da sotto: ogni poco se ne aggiunge uno strato. Se litighi con il vicino, tagli l'isola in due.
+KAZ|grande nove volte l'Italia e senza mare vero|Kazakistan|È il più grande paese del mondo senza sbocco sull'oceano. Si affaccia sul Caspio, che è un lago salato.
+MNG|dove i cavalli sono più delle persone|Mongolia|I bambini imparano a cavalcare prima di andare a scuola. Un terzo della popolazione è nomade e sposta la casa, la gher, più volte l'anno.
+NZL|con la collina dal nome lungo 85 lettere|Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu|Racconta di Tamatea, l'uomo dalle ginocchia grosse che suonò il flauto per il suo amore. Il cartello è lungo una decina di metri.
+GBR|con il paese gallese dal nome di 58 lettere|Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch|Lo allungarono apposta nell'Ottocento per attirare i turisti alla stazione. Funziona ancora: tutti si fermano a fotografare il cartello.
+SWE|con un albergo di ghiaccio che si scioglie ogni anno|Icehotel|È a Jukkasjärvi. Si ricostruisce ogni inverno con i blocchi del fiume. In camera ci sono meno cinque gradi e si dorme su pelli di renna.
+SWE|che in una notte passò a guidare a destra|Dagen H|Era il 3 settembre 1967, alle cinque del mattino. Tutti si fermarono, cambiarono lato e ripartirono. Il giorno dopo ci furono meno incidenti del solito.
+NLD|che ha fabbricato un'intera provincia dal mare|Flevoland|È il Flevoland, asciugato nel Novecento. Dove oggi ci sono città e fattorie si pescavano aringhe, e arando saltano fuori relitti di navi.
+BEL|con un paese a pezzi incastrato in quello olandese|Baarle-Hertog|A Baarle il confine passa in mezzo ai bar. La nazionalità di una casa la decide la porta d'ingresso, e c'è chi l'ha spostata per pagare meno tasse.
+BEL|rimasto 541 giorni senza governo|Belgio|Successe tra il 2010 e il 2011: fiamminghi e valloni non si mettevano d'accordo. Il paese funzionò lo stesso, e la gente festeggiò il record in piazza, con le patatine.
+DEU|dove di domenica è vietato usare il tosaerba|Germania|La domenica è il giorno del silenzio, per legge. Niente trapano, niente tosaerba, negozi chiusi: i vicini telefonano davvero.
+JPN|dove si dorme in capsule grandi come un letto|Hotel a capsule|Il primo hotel a capsule aprì a Osaka nel 1979. Dentro ci sono la luce, la tv e poco altro. Lo usa chi perde l'ultimo treno.
+JPN|dove tante aziende hanno più di mille anni|Kongō Gumi|Un'impresa di Osaka, la Kongō Gumi, costruisce templi dal 578. Ci sono anche alberghi alle terme gestiti dalla stessa famiglia da decine di generazioni.
+KOR|dove fino al 2023 tutti avevano un anno in più|Età coreana|Si nasceva già di un anno, e a Capodanno se ne aggiungeva un altro a tutti. Un bimbo nato il 31 dicembre il giorno dopo ne aveva due. La legge è cambiata nel 2023.
+PRK|dove l'anno si contava dalla nascita del capo|Calendario Juche|L'anno 1 era il 1912, quando nacque Kim Il-sung. Il calendario Juche è rimasto accanto al nostro per decenni.
+TUR|di Istanbul, a cavallo di due continenti|Istanbul|A Istanbul si va dall'Europa all'Asia in metropolitana, sotto il Bosforo. È la più grande città del mondo a cavallo di due continenti.
+TUR|con intere città scavate sottoterra|Derinkuyu|Derinkuyu scende per circa 85 metri e ci potevano vivere migliaia di persone, con stalle, chiese e cantine. La ritrovò nel 1963 un uomo che ristrutturava casa.
+EGY|la cui capitale nuova sorge in mezzo al deserto|Nuova capitale amministrativa|Il Cairo scoppia: oltre venti milioni di persone. La nuova città, a 45 km, ha già il grattacielo più alto d'Africa.
+IND|dove i fattorini consegnano 200.000 pranzi al giorno|Dabbawala|I dabbawala di Mumbai ritirano il pranzo a casa e lo portano in ufficio, in bici e in treno. Molti non sanno leggere: usano simboli colorati, e sbagliano pochissimo.
+PHL|con un'isola nel lago di un'isola nel lago di un'isola|Vulcano Taal|È il vulcano Taal, sull'isola di Luzon: un'isola in un lago, con dentro un lago che aveva un'altra isoletta. L'eruzione del 2020 ha cambiato tutto.
+WSM|che nel 2011 cancellò il 30 dicembre|Samoa|Per avere gli stessi giorni di Australia e Nuova Zelanda saltò la linea del cambio di data. Chi compiva gli anni quel giorno restò senza festa.
+ZWE|che stampò banconote da 100.000 miliardi|Dollaro zimbabwese|Nel 2009 non bastava per la spesa. I prezzi raddoppiavano ogni giorno. Oggi quella banconota vale di più come souvenir.
+GEO|dove il brindisi lo guida un "maestro"|Tamada|È il tamada: a tavola decide i brindisi, che possono essere decine e durare ore. Deve essere poeta, attore e reggere bene il vino.
+FSM|dove si usavano monete di pietra pesanti tonnellate|Pietre Rai|Sull'isola di Yap le monete rai restano dove sono e cambia solo il proprietario. Una affondò in mare: vale lo stesso, perché tutti sanno di chi è.
+KIR|che festeggia il Capodanno per primo|Kiribati|Nel 1995 spostò la linea del cambio di data. Le sue isole più a est sono 14 ore avanti rispetto a Londra: quando da noi sono le undici di mattina del 31, lì è già festa.
+LIE|invaso per sbaglio dall'esercito svizzero|Liechtenstein|Nel 2007 una compagnia di 170 soldati sbagliò sentiero di notte. Il Liechtenstein, che non ha un esercito dal 1868, disse: "sono cose che capitano".
+AND|con due principi che non ci abitano|Andorra|Sono il presidente francese e il vescovo spagnolo di Urgell. Macron, quindi, è un principe. È così dal 1278.
+LUX|dove i mezzi pubblici sono gratis per tutti|Lussemburgo|È stato il primo paese a farlo, dal 2020: treni, tram e bus. Ogni mattina metà di chi lavora arriva dai paesi vicini.
+EST|dove si può diventare cittadini digitali|E-Residency|Dal 2014 chiunque può chiedere la residenza elettronica e aprire un'azienda da casa. Le tasse si pagano in cinque minuti. Per divorziare invece fino a poco fa bisognava andare di persona.
+CYP|con l'ultima capitale divisa da un muro|Nicosia|A Nicosia una linea dell'ONU taglia il centro dal 1974. L'aeroporto abbandonato ha ancora un aereo fermo sulla pista.
+ARE|che ha nominato un ministro della Felicità|Emirati Arabi Uniti|È stato creato nel 2016, insieme a quello della Tolleranza. L'anno dopo è arrivato anche quello per l'intelligenza artificiale, che aveva 27 anni.
+PAK|che ha la strada asfaltata internazionale più alta|Strada del Karakorum|Il passo Khunjerab, verso la Cina, è a quasi 4.700 metri. Per costruirla morirono centinaia di operai.
+MMR|con una capitale enorme e autostrade vuote|Naypyidaw|Naypyidaw fu costruita in segreto e inaugurata nel 2005, all'ora scelta dagli astrologi. Ha viali da venti corsie, e quasi nessuna macchina.
+IDN|che sta spostando la capitale nella giungla|Nusantara (città)|Giacarta affonda, anche di dieci centimetri l'anno in certi quartieri. La nuova città si chiama Nusantara, nel Borneo.
+LSO|africano tutto circondato da un altro paese|Lesotho|È circondato dal Sudafrica. Ha una pista da sci, in Africa, e i pastori portano coperte di lana al posto del cappotto.
+GMB|che è largo poche decine di chilometri lungo un fiume|Gambia|La leggenda dice che il confine lo decise la gittata dei cannoni inglesi. In realtà lo tracciarono a tavolino, a Parigi, inglesi e francesi.
+MOZ|con un kalashnikov sulla bandiera|Bandiera del Mozambico|È l'unica bandiera nazionale con un fucile moderno. Accanto ci sono una zappa e un libro: difesa, agricoltura e scuola.
+GAB|dove l'uranio si accese da solo, due miliardi di anni fa|Oklo|A Oklo l'uranio nella roccia si accese da solo, per centinaia di migliaia di anni. Lo scoprirono nel 1972 dei tecnici francesi: mancava un po' di uranio nei conti.
+CMR|del lago che uccise nel sonno, il Nyos|Lago Nyos|Nel 1986 il lago Nyos liberò una nube di anidride carbonica: morirono circa 1.700 persone. Oggi dei tubi fanno uscire il gas poco alla volta.
+PLW|dove all'arrivo si firma una promessa ai bambini|Palau|Dal 2017 sul passaporto viene stampato un giuramento da firmare: "prometto di camminare leggero". L'hanno scritto con i bambini delle isole.
+ITA|dei gladiatori|Gladiatore|Combattevano nelle arene, spesso schiavi ma a volte volontari in cerca di fama. Mangiavano orzo e legumi: li chiamavano "mangiatori d'orzo". Non sempre si moriva.
+ITA|di Pompei, sepolta dal vulcano|Pompei antica|Il Vesuvio la coprì di cenere nel 79 d.C. Sono rimaste intatte le botteghe, le scritte sui muri e il cartello "attenti al cane".
+ITA|di Giulio Cesare|Gaio Giulio Cesare|Fu ucciso alle Idi di marzo del 44 a.C. con 23 pugnalate. Da giovane fu rapito dai pirati: si offese perché il riscatto richiesto era troppo basso.
+ITA|di Cristoforo Colombo, che partì per gli spagnoli|Cristoforo Colombo|Era di Genova. Nel 1492 cercava l'Asia e trovò l'America, ma morì convinto di aver raggiunto le Indie. Per questo diciamo ancora "indiani".
+FRA|di Giovanna d'Arco|Giovanna d'Arco|Era una contadina di diciassette anni quando guidò l'esercito e liberò Orléans. La bruciarono come strega; cinque secoli dopo l'hanno fatta santa.
+FRA|dei tre moschettieri|I tre moschettieri|D'Artagnan esisteva davvero. I moschettieri sono quattro, in realtà, e nel romanzo di Alexandre Dumas usano quasi sempre la spada.
+JPN|dei samurai e dei ninja|Samurai|I samurai seguivano il codice bushidō. I ninja erano spie: vestivano da contadini, non di nero. Il costume nero viene dal teatro.
+EGY|delle mummie|Mummia|Il corpo si metteva a seccare nel sale per quaranta giorni. Il cervello si tirava fuori dal naso con un uncino. Mummificavano anche gatti e coccodrilli.
+GBR|di Robin Hood|Robin Hood|Rubava ai ricchi per dare ai poveri nella foresta di Sherwood. Nelle ballate più antiche, però, i soldi se li teneva.
+GBR|di re Artù e dei cavalieri della Tavola rotonda|Re Artù|La tavola era rotonda perché nessuno sedesse a capotavola. Se Artù sia esistito davvero, gli storici non lo sanno ancora.
+GBR|del mostro di Loch Ness|Mostro di Loch Ness|Nessie abiterebbe un lago scozzese profondo più di 200 metri. La foto famosa del 1934 era un sottomarino giocattolo con una testa finta.
+USA|dei cowboy e del Far West|Cowboy|I primi cowboy furono messicani, i vaqueros. Circa uno su quattro era nero. Il cappello da western nacque nel 1865: prima molti portavano la bombetta.
+USA|di Pocahontas|Pocahontas|Era figlia di un capo indiano della Virginia. Sposò un inglese coltivatore di tabacco e morì a Londra a circa vent'anni. "Pocahontas" era il soprannome: la dispettosa.
+USA|degli alieni di Roswell|Incidente di Roswell|Nel 1947 qualcosa cadde nel deserto del Nuovo Messico. Era un pallone sonda segreto. Oggi a Roswell anche i lampioni hanno gli occhi da alieno.
+GRC|del Minotauro e del labirinto|Minotauro|Mezzo uomo e mezzo toro, viveva a Creta. Teseo lo uccise e ritrovò l'uscita grazie al filo di Arianna, che poi abbandonò su un'isola.
+GRC|di Alessandro Magno|Alessandro Magno|Nato a Pella, a 30 anni aveva conquistato un impero fino all'India. Ebbe Aristotele come insegnante. Chiamò una città Bucefala, come il suo cavallo.
+GRC|dei 300 guerrieri di Leonida|Battaglia delle Termopili|Alle Termopili, nel 480 a.C., gli Spartani bloccarono l'esercito persiano per tre giorni. "Deponi le armi", disse il re Serse. "Vieni a prenderle".
+TUR|del cavallo di Troia|Troia|Troia era sulla costa dell'attuale Turchia. La trovò nell'Ottocento Heinrich Schliemann, seguendo i versi di Omero. All'ingresso oggi c'è un cavallo di legno.
+DEU|del pifferaio magico|Pifferaio di Hamelin|Liberò Hamelin dai topi, ma non fu pagato e portò via 130 bambini. Forse dietro c'è un fatto vero del 1284. Nella via dove passarono è ancora vietato suonare.
+DEU|del muro che divideva in due una città|Muro di Berlino|Il Muro di Berlino durò dal 1961 al 1989. Cadde in una notte, anche per l'errore di un portavoce che in tv disse: "da subito".
+CHE|di Guglielmo Tell e della mela|Guglielmo Tell|Dovette colpire con la balestra una mela sulla testa del figlio. Ci riuscì. È l'eroe nazionale, ma forse non è mai esistito.
+NLD|di Anna Frank|Anna Frank|Scrisse il suo diario nascosta per due anni in un alloggio segreto di Amsterdam. Era nata in Germania. Il diario lo pubblicò il padre, unico sopravvissuto.
+MEX|degli Aztechi|Aztechi|Costruirono la capitale su un lago, dove videro un'aquila su un cactus: è il disegno della bandiera. Usavano i semi di cacao come monete.
+PER|degli Inca e di una lingua fatta di nodi|Quipu|Gli Inca non avevano la scrittura, ma i quipu: cordicelle con nodi per contare raccolti e persone. Nessuno li ha ancora decifrati del tutto.
+CHN|dove arrivò Marco Polo|Marco Polo|Partì da Venezia a diciassette anni e ci rimase per diciassette, alla corte di Kublai Khan. Dettò il libro in prigione, a un compagno di cella.
+CHN|della seta, tenuta segreta per secoli|Seta|Una principessa scoprì la seta, dice la leggenda, quando un bozzolo le cadde nel tè. Rivelare il segreto era punito con la morte.
+PRT|dei navigatori Vasco da Gama e Magellano|Ferdinando Magellano|Magellano organizzò il primo giro del mondo, ma morì nelle Filippine a metà strada. Di cinque navi ne tornò una, con 18 uomini.
+RUS|della casa della strega Baba Jaga|Baba Jaga|La sua capanna cammina su zampe di gallina, e lei vola in un mortaio. A volte mangia i bambini, a volte li aiuta: dipende da come sono educati.
+RUS|degli zar e delle uova di Fabergé|Uova Fabergé|Ogni Pasqua lo zar ne regalava uno alla moglie, con una sorpresa dentro. Ne fecero una cinquantina: alcuni mancano ancora all'appello.
+SWE|della nave che affondò dopo un chilometro|Vasa (galeone)|Il Vasa partì nel 1628 e affondò quasi subito: era troppo stretto e pesante di cannoni. Lo hanno ripescato dopo 333 anni, e oggi ha un museo.
+ISL|dei primi europei che sbarcarono in America|Leif Erikson|Leif Erikson, nato in Islanda, arrivò in America circa cinque secoli prima di Colombo. La chiamò Vinland, terra del vino.
+ETH|della regina di Saba e di Lucy, l'antenata|Lucy (ominide)|Lucy visse circa 3,2 milioni di anni fa. Prese il nome da una canzone dei Beatles, che gli scienziati ascoltavano la sera del ritrovamento.
+HTI|della leggenda degli zombi|Zombi|Nasce nel voodoo haitiano: un morto che un mago costringe a lavorare. Più che degli zombi, la gente aveva paura di diventare schiava per sempre.
+BHS|dei pirati Barbanera e Anne Bonny|Barbanera|Nassau era la capitale dei pirati. Barbanera si metteva micce accese sotto il cappello per sembrare un demonio. Il Jolly Roger serviva a far arrendere senza combattere.
+MYS|dei pirati di Sandokan|Sandokan|La Tigre della Malesia vive a Mompracem, vicino al Borneo. Emilio Salgari la inventò a tavolino: non aveva mai lasciato l'Italia.
+COL|della leggenda dell'Eldorado|El Dorado|Il nuovo capo dei Muisca si copriva di polvere d'oro e si tuffava nel lago Guatavita. Gli spagnoli provarono a svuotarlo per anni.
+UKR|del disastro di Chernobyl|Disastro di Černobyl'|Esplose nella notte del 26 aprile 1986. La città vicina, Pryp"jat', è vuota da allora, e nei boschi sono tornati lupi e cavalli selvaggi.
+FRA|della regina Maria Antonietta|Maria Antonietta|La ghigliottinarono nel 1793. La frase "che mangino brioche" quasi certamente non la disse mai. Le sue ultime parole furono di scuse: aveva pestato un piede al boia.
+FRA|della Rivoluzione che inventò il metro|Metro|Nel 1791 il metro fu definito come una parte del meridiano terrestre. Provarono anche con l'orologio da dieci ore, ma quello non prese piede.
+GBR|da cui salpò il Titanic|RMS Titanic|Partì da Southampton il 10 aprile 1912. Aveva scialuppe per circa metà delle persone a bordo. L'orchestra suonò fino all'ultimo.
+GBR|di Jack lo squartatore|Jack lo squartatore|Uccise nel quartiere di Whitechapel nel 1888. Non fu mai preso: i sospettati sono più di cento, c'è perfino il nipote della regina Vittoria.
+JPN|del soldato che continuò la guerra per 29 anni|Hiroo Onoda|Hiroo Onoda restò nella giungla delle Filippine fino al 1974: pensava che i volantini fossero un trucco. Per convincerlo mandarono il suo vecchio comandante.
+JPN|delle prime città colpite dall'atomica|Bombardamenti atomici di Hiroshima e Nagasaki|Hiroshima e Nagasaki, 6 e 9 agosto 1945. Un uomo, Tsutomu Yamaguchi, era in tutte e due: sopravvisse, e visse fino a 93 anni.
+CZE|del Golem|Golem|Un rabbino di Praga modellò un gigante d'argilla e gli diede vita con una parola. Un sabato si dimenticò di spegnerlo. Riposerebbe ancora nella soffitta della sinagoga.
+CZE|dove i nemici si buttavano dalla finestra|Defenestrazione di Praga|Successe più di una volta. Quella del 1618 fece scoppiare la guerra dei Trent'anni. I tre caduti si salvarono: sotto, si dice, c'era un mucchio di letame.
+AUT|della principessa Sissi|Elisabetta di Baviera|Elisabetta era bavarese e a sedici anni diventò imperatrice. I capelli le arrivavano alle caviglie: per lavarli serviva un giorno intero.
+BIH|dell'attentato che accese la Prima guerra mondiale|Attentato di Sarajevo|A Sarajevo, il 28 giugno 1914, l'autista di Francesco Ferdinando sbagliò strada e si fermò proprio davanti a Gavrilo Princip.
+BEL|della sconfitta di Napoleone a Waterloo|Battaglia di Waterloo|Waterloo è vicino a Bruxelles. Il 18 giugno 1815 Napoleone aspettò che il terreno si asciugasse dalla pioggia, e quelle ore gli costarono l'impero.
+ROU|di Vlad l'Impalatore|Vlad III di Valacchia|Nacque, pare, a Sighișoara. "Dracula" vuol dire figlio del drago: il padre era nell'Ordine del Drago. In patria per molti è un eroe.
+CHL|del terremoto più forte mai misurato|Terremoto di Valdivia del 1960|Valdivia, 22 maggio 1960, magnitudo 9,5. L'onda attraversò il Pacifico e fece vittime anche in Giappone, un giorno dopo.
+CHL|dei 33 minatori salvati dopo 69 giorni|Incidente nella miniera di San José|Nel 2010 rimasero a quasi 700 metri sottoterra. Un bigliettino legato alla trivella disse: "stiamo bene nel rifugio, i 33". Il salvataggio lo guardò un miliardo di persone.
+ZAF|dell'apartheid|Apartheid|Era la separazione per legge tra bianchi e neri. Finì con il voto del 1994: Mandela, dopo 27 anni di prigione, diventò presidente.
+CUB|di Fidel Castro e della crisi dei missili|Fidel Castro|Prese il potere nel 1959 insieme a Che Guevara. La CIA provò a eliminarlo in mille modi, anche con un sigaro esplosivo.
+IND|dove il sale fece una rivoluzione|Marcia del sale|Nel 1930 Gandhi camminò per quasi 390 km fino al mare per raccogliere un pugno di sale, vietato dagli inglesi. Lo seguirono milioni di persone.
+TUN|di Annibale e degli elefanti|Annibale|Nel 218 a.C. passò le Alpi con 37 elefanti. Era nato a Cartagine, vicino all'odierna Tunisi. I Romani lo spiavano ancora vent'anni dopo.
+IRQ|delle prime leggi scritte, occhio per occhio|Codice di Hammurabi|Il re Hammurabi le fece incidere quasi 3.800 anni fa: 282 articoli. Se una casa crollava, il muratore rischiava la vita.
+MLI|dell'uomo più ricco di sempre, Mansa Musa|Mansa Musa|Nel 1324 andò alla Mecca con migliaia di persone e così tanto oro che, regalandolo, ne fece crollare il prezzo al Cairo per anni.
+ALB|di Scanderbeg, l'eroe con l'elmo di capra|Scanderbeg|Tenne testa agli Ottomani per 25 anni. Sull'elmo ha una testa di capra. L'aquila a due teste della bandiera era il suo stemma.
+LUX|del trattato firmato su un battello, Schengen|Accordi di Schengen|Nel 1985 cinque paesi firmarono su una nave sulla Mosella, davanti al paesino di Schengen, dove si toccano tre confini. Sembrava una cosa da poco.
+FIN|del cecchino chiamato "Morte bianca"|Simo Häyhä|Simo Häyhä, contadino, fermò da solo centinaia di soldati sovietici nell'inverno 1939-40. Teneva la neve in bocca per non far vedere il fiato.
+LTU|della catena umana lunga 600 km|Via Baltica|Il 23 agosto 1989 circa due milioni di persone si presero per mano da Vilnius a Tallinn, attraverso i tre paesi baltici, per chiedere l'indipendenza.
+PAN|del generale Noriega, snidato a colpi di rock|Manuel Noriega|Gli americani lo assediarono nell'ambasciata vaticana sparando musica rock a tutto volume, giorno e notte. Si arrese nel gennaio 1990.
+PRY|della guerra contro tre vicini in una volta sola|Guerra della triplice alleanza|Tra il 1864 e il 1870 combatté contro Brasile, Argentina e Uruguay insieme. Morì forse più di metà della popolazione, e gli uomini rimasti erano pochissimi.
+PHL|delle tremila scarpe di Imelda Marcos|Imelda Marcos|Quando la coppia scappò, nel 1986, la folla trovò nel palazzo migliaia di scarpe. Oggi molte sono in un museo: alcune le hanno rovinate le termiti.
+KEN|dove una principessa salì su un albero e scese regina|Treetops Hotel|Nel 1952 Elisabetta dormiva in un albergo su un albero quando morì suo padre, re Giorgio VI. Lo seppe solo il giorno dopo.
+TZA|della guerra durata 38 minuti|Guerra anglo-zanzibariana|Il 27 agosto 1896 le navi inglesi bombardarono il palazzo del sultano di Zanzibar. Fu la guerra più corta della storia: tra 38 e 45 minuti.
+HND|della "guerra del calcio" con El Salvador|Guerra del calcio|Nel 1969 le partite per andare ai mondiali fecero esplodere tensioni vecchie sui migranti. Durò circa cento ore e fece migliaia di morti.
+ISL|delle "guerre del merluzzo" vinte contro Londra|Guerra del merluzzo|Tra il 1958 e il 1976 gli islandesi tagliarono le reti ai pescherecci britannici. Senza un esercito, vinsero tutte e tre le volte.
+GRD|invaso dagli USA nel 1983|Invasione di Grenada|L'operazione si chiamava Urgent Fury. I soldati avevano mappe per turisti. Oggi ogni 25 ottobre è festa, il Giorno del ringraziamento.
+BFA|di Thomas Sankara|Thomas Sankara|Cambiò il nome al paese, vendette le Mercedes del governo e girava in Renault 5. Lo uccisero nel 1987. La sera suonava la chitarra.
+GHA|del primo paese dell'Africa nera indipendente, con Nkrumah|Kwame Nkrumah|Il 6 marzo 1957. Prima si chiamava Costa d'Oro. La stella nera della bandiera è diventata il nome della nazionale di calcio.
+RWA|dove un giorno al mese tutti puliscono le strade|Umuganda|È l'umuganda: l'ultimo sabato del mese si lavora insieme, presidente compreso. Aiuta anche a ricostruire la fiducia dopo il genocidio del 1994.
+VCT|del capo Chatoyer e dei Garifuna|Garifuna|I Garifuna discendono da africani e indigeni caraibici. Resistettero agli inglesi, che nel 1797 li deportarono su un'isola dell'Honduras.
+SLB|dell'isola di Guadalcanal|Campagna di Guadalcanal|Ci si combatté per sei mesi, dal 1942. Qui affondarono così tante navi che un braccio di mare si chiama "stretto dal fondo di ferro".
+LAO|più bombardato della storia|Laos|Tra il 1964 e il 1973 gli americani ci sganciarono oltre due milioni di tonnellate di bombe. Con i resti, in certi villaggi, si fanno cucchiai e case.
+SUR|scambiato con New York|Trattato di Breda (1667)|Nel 1667 gli olandesi tennero le piantagioni del Suriname e lasciarono agli inglesi New Amsterdam, cioè Manhattan. All'epoca sembrò un affare.
+JPN|dove grazie si dice "arigatō"|(lingua)|Spesso si accompagna con un piccolo inchino. Più è profondo, più il ringraziamento è serio. Prima di mangiare invece si dice "itadakimasu": ricevo con umiltà.
+FRA|dove il gallo fa "cocorico"|Onomatopea|Ogni lingua sente gli animali a modo suo: in Germania il gallo fa "kikeriki", in Inghilterra "cock-a-doodle-doo". Il gallo è anche il simbolo sportivo della Francia.
+DEU AUT|dove il gallo fa "kikeriki"|Onomatopea|In tedesco le parole si incollano tra loro: "guanto" è "Handschuh", cioè scarpa per la mano, e la tartaruga è "Schildkröte", il rospo con lo scudo.
+JPN|dove il cane fa "wan wan"|(lingua)|I giapponesi hanno parole anche per i suoni che non ci sono: "shiin" è il rumore del silenzio, "kira kira" quello di una cosa che luccica.
+CHN TWN|dove ciao si dice "nǐ hǎo"|(lingua)|Vuol dire "tu bene". Il cinese ha quattro toni: la sillaba "ma" può significare mamma, canapa, cavallo o sgridare, secondo come la si canta.
+DEU AUT|dove ti augurano "Gesundheit!" se starnutisci|(lingua)|Significa semplicemente "salute". Anche "asilo" parla tedesco in mezzo mondo: Kindergarten vuol dire giardino dei bambini.
+ITA|da cui vengono "ciao", "pizza" e "paparazzi"|Ciao|"Ciao" viene dal veneziano "s-ciavo": schiavo vostro. "Paparazzi" nasce dal fotografo Paparazzo del film "La dolce vita".
+GRC CYP|dove buongiorno si dice "kaliméra"|(lingua)|Moltissime nostre parole sono greche: telefono è "voce lontana", dinosauro "lucertola terribile", ippopotamo "cavallo di fiume".
+TUR|dove ciao si dice "merhaba"|(lingua)|È turca anche la parola yogurt. In turco le parole si allungano aggiungendo pezzi: una sola può valere una frase intera.
+RUS|dove sì si dice "da" e grazie "spasibo"|(lingua)|Il russo si scrive con l'alfabeto cirillico, che ha 33 lettere. La P si legge R e la H si legge N: leggere i cartelli è un gioco di spie.
+ISR|dove ci si saluta con "shalom"|Shalom|Vuol dire pace, ciao e arrivederci. L'ebraico si scrive da destra a sinistra. Per secoli si usò solo per pregare, poi tornò una lingua di tutti i giorni.
+IND NPL|dove ci si saluta con "namaste"|Namasté|Si dice a mani giunte, con un piccolo inchino. In sanscrito significa più o meno "mi inchino a te".
+KEN TZA|dove safari vuol dire viaggio|Safari|È swahili, come "simba" (leone) e "hakuna matata" (nessun problema). "Safari njema" si dice a chiunque parta, anche per andare a trovare la zia.
+NZL|dove ci si saluta con "kia ora" e naso contro naso|Hongi|"Kia ora" è māori e significa "stai bene". Il saluto naso contro naso si chiama hongi: si divide il respiro della vita.
+USA|dove, su certe isole, ci si saluta con "aloha"|Aloha|Alle Hawaii "aloha" vuol dire ciao, amore e addio. L'alfabeto hawaiano ha solo tredici lettere: il pesce simbolo delle isole ha un nome di ventuno.
+THA|dove 555 vuol dire "ahahah"|Lingua thailandese|In thailandese il numero 5 si dice "ha": tre cinque di fila sono una risata. Il saluto è "sawasdee", con le mani giunte.
+FIN|dove grazie si dice "kiitos"|(lingua)|Il finlandese ha quindici casi. Una sola parola, "kuusi palaa", può voler dire "sei pezzi", "l'abete brucia" o "la luna torna", tra le altre cose.
+HUN|dove grazie si dice "köszönöm"|(lingua)|L'ungherese non somiglia a nessuna lingua dei vicini: i suoi parenti più noti sono il finlandese e l'estone. Il cognome si mette prima del nome.
+POL|dove ciao si dice "cześć" e grazie "dziękuję"|(lingua)|Un famoso scioglilingua polacco parla di un grillo che frinisce tra le canne a Szczebrzeszyn. Provate a dirlo tre volte.
+KOR PRK|dove ciao si dice "annyeong"|(lingua)|Si dice anche per salutare chi va via. In coreano si parla in modo diverso secondo l'età di chi si ha davanti: per questo si chiede subito quanti anni hai.
+AUS|da cui vengono "boomerang" e "koala"|Boomerang|Sono parole dei popoli aborigeni. Non tutti i boomerang tornano indietro: quelli da caccia vanno dritti.
+NOR|da cui viene la parola "slalom"|Slalom gigante|In norvegese significa più o meno "pista in pendenza". Norvegese è anche "fiordo".
+ISL|da cui viene la parola "geyser"|Geysir|Geysir è il nome di una sorgente islandese che spruzzava acqua a decine di metri. La vicina Strokkur lo fa ancora, ogni pochi minuti.
+MEX|da cui vengono le parole "cioccolato" e "avocado"|Lingua nahuatl|Vengono dal nahuatl, la lingua degli Aztechi: "tomatl", "ahuacatl", "chocolatl". La parlano ancora circa un milione e mezzo di persone.
+IND|da cui vengono "pigiama" e "shampoo"|Pigiama|Il pigiama era un paio di pantaloni larghi. "Shampoo" viene da una parola hindi che vuol dire massaggiare.
+MHL|da cui viene la parola "bikini"|Bikini (costume da bagno)|È un atollo dove nel 1946 si provavano le bombe atomiche. Quattro giorni dopo uno stilista presentò il costume: doveva essere esplosivo.
+FIN|che in patria si chiama Suomi|(lingua)|Nessuno sa con certezza da dove venga il nome. "Finlandia" invece glielo diedero i vicini: i finlandesi non usano quasi mai la lettera F.
+DEU|che in patria si chiama Deutschland|(lingua)|I tedeschi hanno un nome diverso in ogni lingua: Germany, Allemagne, Niemcy in polacco, Saksa in finlandese. Dipende da quale tribù il vicino aveva conosciuto.
+ESP|che in patria si chiama España|(lingua)|Il nome viene dal latino Hispania. Forse i Fenici la chiamavano "terra dei conigli", perché ne era piena: sulle monete antiche ce n'è uno.
+GRC|che in patria si chiama Ellada|(lingua)|Gli abitanti si chiamano Elleni. "Greci" è il nome che diedero loro i Romani, dalla prima tribù che incontrarono.
+JPN|che in patria si chiama Nippon|(lingua)|Vuol dire "origine del sole": visto dalla Cina, il sole sorge da lì. Il disco rosso della bandiera dice la stessa cosa.
+CHN|il cui nome vuol dire "paese di mezzo"|Nomi della Cina|In cinese si chiama Zhōngguó. Gli antichi si pensavano al centro del mondo. Il carattere di "mezzo", 中, è un quadrato con una linea nel mezzo.
+AUT|che in patria si chiama Österreich|(lingua)|Vuol dire "regno dell'est". Con l'Australia la confondono in tanti: nei negozi di Vienna vendono magliette con scritto "niente canguri in Austria".
+SWE|che in patria si chiama Sverige|(lingua)|Significa "regno degli Svear", un'antica tribù. Lo svedese ha la parola "lagom": né troppo né troppo poco.
+EGY|che in patria si chiama Misr|(lingua)|È il nome arabo. "Egitto" viene dal greco, a sua volta dal nome di un tempio del dio Ptah a Menfi.
+HRV|che in patria si chiama Hrvatska|(lingua)|Sulle targhe e sulle maglie c'è scritto HR, sui siti ".hr". Da quel nome viene anche la nostra "cravatta".
+NLD|che in patria si chiama Nederland|(lingua)|Vuol dire terre basse. L'Olanda è solo una parte del paese, la più famosa: due province su dodici.
+HUN|che in patria si chiama Magyarország|(lingua)|È "il paese dei magiari". Il nome che usiamo noi viene da un'antica alleanza di dieci tribù, "On-ogur", e non dagli Unni.
+ALB|che in patria si chiama Shqipëria|(lingua)|Molti lo traducono "terra delle aquile". L'albanese è un ramo a sé tra le lingue europee, senza parenti stretti.
+NZL|chiamato dai māori "terra della lunga nuvola bianca"|Aotearoa|Aotearoa è il nome māori. Lo dice, secondo la leggenda, la moglie del navigatore Kupe vedendo la nuvola sopra l'isola.
+IRL|che in patria si chiama Éire|(lingua)|Viene dalla dea Ériu. L'irlandese è la prima lingua ufficiale, anche se quasi tutti parlano inglese. Per dire sì e no non ha una parola: si ripete il verbo.
+IND|che in hindi si chiama Bharat|(lingua)|È il nome di un re leggendario. È scritto anche nella Costituzione: "India, cioè Bharat". Il nome che usiamo noi viene dal fiume Indo.
+CHE|scritto CH sulle targhe, in latino|Svizzera|CH sta per Confoederatio Helvetica. Si scelse il latino per non fare torto a nessuna delle quattro lingue nazionali.
+MAR|il cui nome arabo vuol dire "il tramonto", l'occidente|Marocco|Al-Maghrib: per gli arabi era il punto più a ovest, dove cala il sole. Il nome che usiamo noi viene dalla città di Marrakech.
+JPN|da cui vengono "tsunami", "emoji" e "karaoke"|Maremoto|"Tsunami" è l'onda del porto, "emoji" un'immagine-carattere, "karaoke" un'orchestra vuota. "Kawaii" invece vuol dire carino, e là è una cosa seria.
+SRB|da cui viene la parola "vampiro"|Vampiro|Si diffuse in Europa nel Settecento, dopo alcuni casi di presunti morti viventi nei villaggi serbi. Ci andarono perfino i medici dell'imperatore.
+YEM|da cui vengono "moka" e i primi carichi di caffè|Mokha|Mokha era il porto da cui partiva il caffè per tutto il mondo. Per secoli portare fuori una pianta viva fu proibito.
+NLD|da cui vengono "yacht" e "polder"|Panfilo|Lo jacht era una barca veloce per dare la caccia ai pirati. Anche "Santa Claus", "Brooklyn" e "biscotto" all'americana, "cookie", sono olandesi.
+SWE|della "fika", la pausa caffè sacra|Fika|La fika è la pausa con caffè e dolcetto: in ufficio è quasi sacra. "Fika" è la parola "kaffi", caffè, con le sillabe girate.
+DNK|della parola "hygge", stare bene al caldo|Hygge|È la felicità di candele, coperta e amici. I danesi sono tra i primi consumatori di candele al mondo.
+PRT|della parola "saudade"|Saudade|È una nostalgia dolce per qualcosa che forse non tornerà. È il cuore del fado. In Brasile le hanno dedicato perfino una giornata.
+VNM|dove quasi un terzo della gente si chiama Nguyễn|Nguyễn|Molte famiglie lo presero per mostrarsi fedeli alla dinastia regnante. Per questo le persone si chiamano per nome, non per cognome.
+ESP|dove su una montagna si parla fischiando|Silbo gomero|Sull'isola di La Gomera, alle Canarie, il silbo si sente a chilometri, da una valle all'altra. I bambini lo studiano a scuola.
+KOR|del modo di dire "fighting!" per fare il tifo|(lingua)|I coreani gridano "hwaiting!", dall'inglese "fighting", prima di un esame o di una partita. Significa: forza, ce la fai!
+ZAF|con dodici lingue ufficiali|Lingue del Sudafrica|La dodicesima, dal 2023, è la lingua dei segni. L'inno è in cinque lingue. In xhosa alcune lettere si dicono schioccando la lingua.
+IDN|dove per fare il plurale si dice la parola due volte|Lingua indonesiana|"Anak" è un bambino, "anak-anak" i bambini. L'indonesiano è una seconda lingua per quasi tutti: nelle isole se ne parlano oltre settecento.
+GEO|che in patria si chiama Sakartvelo|(lingua)|Il georgiano ha un alfabeto tutto suo, di 33 lettere tonde e senza maiuscole. "Mamma" si dice "deda", e "mama" vuol dire papà.
+ARM|che in patria si chiama Hayastan|(lingua)|È la terra di Hayk, l'eroe leggendario. L'alfabeto armeno fu inventato nel 405 da un monaco, Mesrop Mashtots, che ha un monumento con le lettere di pietra.
+BTN|che in patria è "la terra del drago del tuono"|Bhutan|Druk Yul, in dzongkha. I tuoni sarebbero la voce dei draghi. Il re si chiama Druk Gyalpo, re drago.
+LTU|con la lingua più vicina all'antico indoeuropeo|Lingua lituana|Gli studiosi ci trovano parole quasi uguali al sanscrito di tremila anni fa. Fu vietato stamparla in lettere latine, e i libri entravano di contrabbando.
+MNE|il cui nome vuol dire monte nero|Montenegro|In patria è Crna Gora. Il nome viene dai boschi scurissimi del monte Lovćen, visti dal mare dai veneziani.
+EST|che in patria si chiama Eesti|(lingua)|L'estone non ha il futuro né il genere maschile e femminile: "né sesso né futuro", scherzano gli abitanti. Ha invece quattordici casi.
+MLT|dove ciao si dice "bonġu" e la lingua è mezza araba|Lingua maltese|Il maltese deriva dall'arabo di Sicilia, ma si scrive con le nostre lettere ed è pieno di parole siciliane. "Grazzi" non ha bisogno di traduzione.
+LKA|il cui vecchio nome ci ha dato "serendipità"|Serendipità|Serendip era il nome persiano dell'isola. In una fiaba tre principi trovavano sempre, per caso, cose che non cercavano.
+SWZ|che cambiò nome perché lo confondevano con la Svizzera|ESwatini|Il re lo annunciò nel 2018, per i cinquant'anni di indipendenza: "all'estero ci chiamano Switzerland". Significa terra degli Swazi.
+PRY|dove si parla guaraní, da cui viene "ananas"|Lingua guaraní|È una delle poche lingue indigene d'America parlata da quasi tutti, anche da chi non è indigeno. Il mix con lo spagnolo si chiama jopará.
+VUT|con più lingue per abitante al mondo|Vanuatu|Più di cento lingue per circa 300.000 persone. Tra loro si capiscono con il bislama: "pianoforte" si diceva, scherzando, cassa con i denti che piange se la colpisci.
+MDG|dove "piano piano" si dice "mora mora"|Lingua malgascia|È anche una filosofia di vita. Il malgascio è parente delle lingue del Borneo: i primi abitanti arrivarono in canoa attraverso l'Oceano Indiano.
+RWA|dove ciao si dice "muraho"|(lingua)|Il kinyarwanda lo parlano praticamente tutti: è raro, in Africa, che un paese intero abbia una sola lingua madre.
+FJI|dove si dice "bula!" a tutti|(lingua)|Vuol dire "vita", ed è ciao, benvenuto e salute. Con il "bula" si beve la kava, una radice amara che addormenta la lingua.
+PNG|dove il re Carlo è "nambawan pikinini bilong Misis Kwin"|Lingua tok pisin|È tok pisin, nato mescolando inglese e lingue locali: "primo figlio della signora regina". Lo capiscono milioni di persone.

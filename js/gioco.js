@@ -1,18 +1,18 @@
 // Fuori Rotta: regole, schermate e salvataggi.
-import{PAESI,DOMANDE}from'../dati/paesi.js?v=21';
-import{TERRITORI}from'../dati/territori.js?v=21';
-import{perche,ripete}from'./perche.js?v=21';
-import{INIZIO,oggi,delGiorno,aCaso}from'./giorni.js?v=21';
-import*as V from'./spazio.js?v=21';
-import*as G from'./globo.js?v=21';
+import{PAESI}from'../dati/paesi.js?v=22';
+import{TERRITORI}from'../dati/territori.js?v=22';
+import{perche,ripete}from'./perche.js?v=22';
+import{INIZIO,oggi,delGiorno,aCaso,chiavi,TUTTE}from'./giorni.js?v=22';
+import*as V from'./spazio.js?v=22';
+import*as G from'./globo.js?v=22';
 const $=i=>document.getElementById(i),B=document.body;
 const LIV=[['Comune',40,'#4db4ff','🔵'],['Insolito',55,'#3ddc84','🟢'],['Raro',70,'#ffd23f','🟡'],['Rarissimo',85,'#ff8a3d','🟠'],['Introvabile',100,'#a58bff','🟣']];
 const NO='#74808f',SCELTA='#ff7a29',LARGO=matchMedia('(orientation:landscape),(min-width:1050px)');
 // livelli: nome, età, secondi per domanda
 const LV={b:['Bambini','6-10 anni',120],r:['Ragazzi','11-15 anni',75],a:['Adulti','dai 16 anni',60]};
-const FAM=[['Vicini di casa','#ffa94d'],['In giro per il mondo','#3ddc97'],['Gioco di parole','#8fd0c0'],['Capitali','#6cc3ff'],['Numeri','#ffd23f'],['Natura','#8ee05a'],['Bandiere','#ff8659'],['Club esclusivi','#9db4ff'],['A tavola','#ffb02e'],['Musica','#f2b84b'],['Film e serie','#86a8ff'],['Giochi','#46dccb'],['Sport','#6bdc62'],['Animali','#ffcf4f'],['Posti da foto','#5ccaff'],['Lampi di genio','#ffe14d'],['Feste e tradizioni','#ff9a5c'],['Cose strane','#7fd6c8'],['Bandiera misteriosa','#ff8659'],['Forma misteriosa','#46dccb'],['Capitali','#6cc3ff'],['Trovalo','#8ee05a'],['Indovina chi','#ffcf4f'],['Un po\' di tutto','#ffa94d']];
+const FAM=[['Vicini di casa','#ffa94d'],['In giro per il mondo','#3ddc97'],['Gioco di parole','#8fd0c0'],['Capitali','#6cc3ff'],['Numeri','#ffd23f'],['Natura','#8ee05a'],['Bandiere','#ff8659'],['Club esclusivi','#9db4ff'],['A tavola','#ffb02e'],['Musica','#f2b84b'],['Film e serie','#86a8ff'],['Giochi','#46dccb'],['Sport','#6bdc62'],['Animali','#ffcf4f'],['Posti da foto','#5ccaff'],['Lampi di genio','#ffe14d'],['Feste e tradizioni','#ff9a5c'],['Cose strane','#7fd6c8'],['Bandiera misteriosa','#ff8659'],['Forma misteriosa','#46dccb'],['Capitali','#6cc3ff'],['Trovalo','#8ee05a'],['Indovina chi','#ffcf4f'],['Un po\' di tutto','#ffa94d'],['Parole dal mondo','#8fd0c0'],['Storie e leggende','#f2b84b']];
 const SUD=new Set('ARG BOL BRA CHL COL ECU GUY PER PRY SUR URY VEN'.split(' ')),zonaDi=p=>p.k!='America'?p.k:SUD.has(p.id)?'America del Sud':'America del Nord';
-const P=Object.fromEntries(PAESI.map(p=>[p.id,p])),DQ=Object.fromEntries(DOMANDE.map(q=>[q.id,q]));
+const P=Object.fromEntries(PAESI.map(p=>[p.id,p])),DQ={...TUTTE};
 const T=Object.fromEntries(TERRITORI.map(t=>[t.id,t]));
 const num=n=>n.toLocaleString('it-IT',{useGrouping:'always'});
 const con=p=>p.a?p.a+(p.a.endsWith("'")?'':' ')+p.n:p.n;
@@ -71,19 +71,22 @@ async function apriPaese(id){const t=T[id],p=t||P[id],mio=++turno;if(!B.dataset.
  <dl>${p.c?`<div><dt>${t?'Capoluogo':'Capitale'}</dt><dd>${p.c}</dd></div>`:''}${p.p?`<div><dt>Abitanti</dt><dd>${num(tondo(p.p))}</dd></div>`:''}<div><dt>Superficie</dt><dd>${superficie(p)}</dd></div></dl>${t?`<h4>Che posto è</h4><p>${t.u}</p><p class="dati">Non è uno Stato: nel gioco vale come ${con(P[t.s])}.</p>`:`<h4>La sua storia</h4><p class="storia"></p><h4>Lo sapevi?</h4><p>${p.u}</p>`}`;
  e.scrollTop=0;e.classList.remove('entra');void e.offsetWidth;e.classList.add('entra');centra();G.vola(id,900,{vicino:2500,quieto:true});
  if(t)return;
- try{storie??=(await import('../dati/storie.js?v=21')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
+ try{storie??=(await import('../dati/storie.js?v=22')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
  if(mio==turno)centra()}
 function chiudiPaese(){delete B.dataset.scopri;$('paese').innerHTML=''}
 $('paese').addEventListener('click',e=>{if(e.target.closest('.chiudi'))home(mia_vista)});
 addEventListener('keydown',e=>{if(e.key=='Escape'&&B.dataset.scopri)home(mia_vista)});
 
+// quello che si e' gia' visto, anche nelle spedizioni: l'Allenamento lo lascia per ultimo
+const allena=lv=>aCaso(lv,leggi('visti')||[]).map(q=>{DQ[q.id]=q;return q.id});
+const segnaVisti=q=>{const k=chiavi(q),s=new Set(k);scrivi('visti',[...(leggi('visti')||[]).filter(x=>!s.has(x)),...k])};
 function inizia(giorno,lv=livello,cal=false){chiudiPaese();daCal=cal;visto=null;if(giorno){const s=partita(giorno,lv);if(s){g=s;return g.fatta?fine():domanda()}
   // spedizione fatta con una versione vecchia: ci sono i punti ma non le risposte
   const p=registra()[giorno]?.[lv];if(p!=null){g={giorno,lv,q:delGiorno(giorno,lv),r:[],fatta:true,punti:p};g.r=g.q.map(()=>({p:null,l:null,persa:true}));return fine()}}
- g={giorno,lv,...(giorno&&giorno<oggi()?{recupero:true}:{}),q:giorno?delGiorno(giorno,lv):aCaso(lv),r:[],t0:null};domanda()}
+ g={giorno,lv,...(giorno&&giorno<oggi()?{recupero:true}:{}),q:giorno?delGiorno(giorno,lv):allena(lv),r:[],t0:null};domanda()}
 function tappe(){$('tappe').innerHTML=g.q.map((_,i)=>{const x=g.r[i];return`<li class="${i==(visto??g.r.length-(esito?1:0))?'ora':''}" style="${x?`background:${x.l==null?NO:LIV[x.l][2]}`:''}"></li>`}).join('');$('punti').textContent=g.punti??totale(g.r)}
 function dipingi(){G.pulisci();g.r.forEach(x=>{if(x.p)G.colora(x.p,x.l==null?NO:LIV[x.l][2],.6)})}
-function domanda(){turno++;const q=DQ[g.q[g.r.length]];esito=false;scelto=posto=null;B.dataset.fase='domanda';G.spegni(false);const s=$('scheda');intesta(q);riduci(false);
+function domanda(){turno++;const q=DQ[g.q[g.r.length]];esito=false;scelto=posto=null;B.dataset.fase='domanda';segnaVisti(q);G.spegni(false);const s=$('scheda');intesta(q);riduci(false);
  s.classList.remove('entra');void s.offsetWidth;s.classList.add('entra');
  G.pulisci();G.segna(null);barra();tappe();$('tempo').hidden=!g.giorno;vista('gioco');G.verso(G.vista.lon,Math.max(-30,Math.min(40,G.vista.lat)),1,700);
  if(g.giorno){g.t0??=Date.now();salva();fermo();orologio=setInterval(batti,200);batti()}}
@@ -109,7 +112,7 @@ function conferma(scaduto=false){if(esito||(!scelto&&!scaduto))return;fermo();co
  const mio=++turno;B.dataset.fase='giro';centra();G.vola(posto,900);giro(l,mio,()=>scopri(q,l,p))}
 
 // --- la roulette della rarità ---
-const FUORI=['Fuori rotta',0,'#9fabbb'],TESSERE=[...LIV,FUORI];let salta=false;new Image().src='img/anello.webp?v=21';
+const FUORI=['Fuori rotta',0,'#9fabbb'],TESSERE=[...LIV,FUORI];let salta=false;new Image().src='img/anello.webp?v=22';
 $('giro').addEventListener('click',()=>salta=true);
 function giro(l,mio,finito){salta=false;let chiuso=false;const fatto=()=>{if(!chiuso&&mio==turno){chiuso=true;finito()}};
  setTimeout(fatto,6000); // sicurezza: se l'animazione si inceppa il risultato esce lo stesso
@@ -231,5 +234,5 @@ $('b-oggi').onclick=()=>inizia(oggi());$('b-allena').onclick=()=>inizia(0);$('b-
 $('z-piu').onclick=()=>{riduci(true);G.ingrandisci(2)};$('z-meno').onclick=()=>{riduci(true);G.ingrandisci(.5)};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&B.dataset.vista=='home'&&!B.dataset.scopri)pannello()});
 
-try{const m=await(await fetch('dati/mondo.json?v=21')).json();G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id));$('dritta').hidden=!!leggi('dritta');home()}
+try{const m=await(await fetch('dati/mondo.json?v=22')).json();G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id));$('dritta').hidden=!!leggi('dritta');home()}
 catch(e){console.error(e);B.dataset.vista='home';$('home-nota').textContent=e.message=='webgl'?'Questo browser non riesce a disegnare il mappamondo. Prova con Chrome o Safari aggiornati.':'Il mappamondo non si è caricato. Controlla la connessione e ricarica la pagina.';$('b-oggi').disabled=$('b-allena').disabled=true}

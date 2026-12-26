@@ -1,4 +1,4 @@
-# famiglia|livello (b bambini+ragazzi, t tutti, r ragazzi+adulti, a adulti)|difficoltà 0-4|paesi|testo|nota
+# famiglia|livello (k solo bambini, b bambini+ragazzi, t tutti, r ragazzi+adulti, a adulti)|difficoltà 0-4|paesi|testo|nota
 cibo|b|0|ITA|dove è nata la pizza
 cibo|b|0|JPN|del sushi
 cibo|b|0|MEX|dei tacos e del guacamole
@@ -425,3 +425,748 @@ sport|r|0|ZAF NZL AUS GBR|che ha vinto la coppa del mondo di rugby|L'Inghilterra
 sport|r|0|URY ITA DEU BRA GBR ARG FRA ESP|che ha vinto i mondiali di calcio|Dal 1930 al 2026. L'Inghilterra vale come Regno Unito.
 animali|b|0|IND EGY MAR TUN SAU ARE JOR OMN DZA LBY SDN SOM ETH NER MRT MLI TCD KEN PAK QAT KWT YEM ERI DJI IRN IRQ SYR ISR AUS MNG CHN KAZ BHR UZB TKM AFG TUR NGA SEN|dove si incontrano cammelli o dromedari
 feste|b|0|AUS NZL ZAF ARG CHL URY PRY BRA NAM BWA ZWE MOZ MDG LSO SWZ MUS BOL PER ZMB MWI AGO TZA|dove a Natale è estate|Cioè nell'emisfero sud.
+# --- aggiunti il 26/12/2026 ---
+cibo|b|0|ITA|del tiramisù|
+cibo|b|0|FRA|dei croissant|
+cibo|b|0|JPN|del ramen|
+cibo|b|0|USA|dei pancake e del burro di arachidi|
+cibo|b|1|BEL|delle praline di cioccolato|
+cibo|b|1|AUT|dello strudel di mele|
+cibo|b|1|ESP|dei churros da inzuppare nella cioccolata|
+cibo|b|1|MEX|da cui arriva il peperoncino|
+cibo|b|1|GBR|del tè delle cinque|
+cibo|b|1|GRC|dell'insalata con la feta e le olive|
+cibo|b|1|JPN|del bento, il pranzo in scatola decorato|
+cibo|b|1|CIV|che coltiva più cacao di tutti|
+cibo|b|1|DEU|dei würstel con i crauti|
+cibo|b|1|IND|del naan e di mille tipi di curry|
+cibo|b|1|TUR|delle caramelle gommose al sapore di rosa|
+cibo|r|2|CUB|dei sigari arrotolati a mano|
+cibo|r|3|HND|per cui fu inventata l'espressione "repubblica delle banane"|
+cibo|b|2|ECU|primo esportatore di banane al mondo|
+cibo|b|2|KEN|che vende tè e rose a mezza Europa|
+cibo|b|1|NOR|del salmone che si mangia in tutto il mondo|
+cibo|r|2|JPN|dove il KFC è la cena di Natale|
+cibo|r|2|CHN|delle uova dei cent'anni|
+cibo|r|2|SWE|dell'aringa che puzza fino a gonfiare la lattina|
+cibo|r|2|NZL|che si contende la torta Pavlova con l'Australia|
+cibo|r|2|HUN|della paprika in polvere|
+cibo|r|2|ITA|dove il cappuccino non si ordina dopo pranzo|
+cibo|r|2|KOR|dove si guardano altri mangiare in diretta video|
+cibo|r|2|MEX|da cui vengono il cioccolato e la vaniglia|
+cibo|r|2|PER|con migliaia di varietà di patate|
+cibo|a|2|POL|della vodka con il filo d'erba|
+cibo|r|2|SGP|dove una bancarella di pollo ebbe la stella Michelin|
+cibo|r|1|CHE|del muesli|
+cibo|r|2|VNM|del panino bánh mì|
+cibo|r|2|IND|dove McDonald's non vende hamburger di manzo|
+cibo|r|3|BRA|dell'açaí, la bacca viola dell'Amazzonia|
+cibo|r|2|CAN|della pizza hawaiana, con l'ananas|
+cibo|r|2|GBR|dove è nato il sandwich|
+cibo|r|3|JAM|della salsa e della zuppa con l'ackee, frutto velenoso|
+cibo|r|3|FIN|della liquirizia salata|
+cibo|r|3|PRT|dove il baccalà ha più di 365 ricette|
+cibo|a|3|IRN|che raccoglie quasi tutto lo zafferano del mondo|
+cibo|a|3|MNG|del latte di cavalla fermentato|
+cibo|a|3|LKA|che dà il nome alla cannella migliore|
+cibo|a|3|KHM|del pepe di Kampot|
+cibo|a|3|ARG|dove il 29 del mese si mangiano gnocchi|
+cibo|a|3|TUR|dove è nata, forse, la baklava|
+cibo|a|3|ZAF|del biltong, la carne secca a strisce|
+cibo|a|3|MAR|dove si versa il tè alla menta dall'alto|
+cibo|a|4|KAZ|da cui viene l'antenata delle mele|
+cibo|a|4|ARM|del lavash, pane sottile cotto nella terra|
+cibo|a|4|UZB|dove il plov si cuoce in pentoloni enormi|
+cibo|a|4|SEN|del thieboudienne, riso e pesce|
+cibo|a|4|HTI|dove l'indipendenza si festeggia con una zuppa|
+cibo|a|4|CYP|dell'halloumi, il formaggio da grigliare|
+cibo|a|4|BOL|della salteña, il fagottino ripieno di sugo|
+musica|b|0|USA|di Michael Jackson|
+musica|b|0|GBR|di Ed Sheeran e Adele|
+musica|b|0|USA|di Billie Eilish|
+musica|b|0|ITA|dove è nata l'opera|
+musica|b|1|GBR|delle cornamuse e del kilt|
+musica|b|1|AUS|del didgeridoo, il lungo tubo di legno|
+musica|b|1|USA|del rap e dell'hip hop|
+musica|b|1|CHE|dello jodel e del corno lungo tre metri|
+musica|b|1|HUN|dei violini gitani e della czarda|
+musica|b|1|NOR|del gruppo che chiese "cosa dice la volpe?"|
+musica|b|0|KOR|del balletto di "Gangnam Style"|
+musica|b|1|KOR|di "Baby Shark"|
+musica|b|1|JPN|dei concerti della cantante ologramma Hatsune Miku|
+musica|b|1|ESP|delle nacchere|
+musica|b|1|AUT|del concerto di Capodanno con i valzer|
+musica|b|1|JAM|del reggae|
+musica|b|2|TZA|dove è nato Freddie Mercury, a Zanzibar|
+musica|b|2|ZAF|delle vuvuzela, le trombette dei mondiali|
+musica|b|2|IRL|con un'arpa come simbolo|
+musica|t|1|GBR|dei Queen, dei Rolling Stones e dei Pink Floyd|
+musica|r|1|USA|di Elvis Presley|
+musica|r|1|USA|dove è nato il jazz|
+musica|r|2|DEU|di Bach|
+musica|r|2|DEU|dei Rammstein|
+musica|r|2|RUS|del "Lago dei cigni"|
+musica|r|2|USA|di "Despacito"|
+musica|r|2|COL|di Karol G e J Balvin|
+musica|r|2|SWE|dell'autore di tanti successi di Britney e Taylor Swift|
+musica|r|2|SWE|degli Europe di "The Final Countdown"|
+musica|r|2|SWE|di Avicii|
+musica|r|2|FRA|di Édith Piaf, che non rimpiange niente|
+musica|r|3|GRC|del sirtaki|
+musica|r|3|NLD|di Tiësto e di tanti re dei DJ|
+musica|r|3|JPN|dello strumento a tre corde delle geishe|
+musica|r|3|RUS|della balalaika, chitarra triangolare|
+musica|a|3|BIH|di Goran Bregović|
+musica|a|3|SRB|della sagra delle trombe di Guča|
+musica|a|3|BEN|di Angélique Kidjo|
+musica|a|3|FIN|dell'autore di "Finlandia"|
+musica|a|3|CZE|della sinfonia "Dal nuovo mondo"|
+musica|a|3|HUN|di Franz Liszt|
+musica|a|3|DZA|del raï di Khaled e "Aïcha"|
+musica|a|4|ETH|dell'ethio-jazz di Mulatu Astatke|
+musica|a|4|MNG|del canto con due voci da una gola sola|
+musica|a|4|IDN|del gamelan, orchestra di gong|
+musica|a|4|PRY|dell'arpa come strumento nazionale|
+musica|a|4|ZWE|della mbira, pianoforte da pollici|
+musica|a|4|AZE|del mugham|
+schermo|b|0|USA|di Topolino|
+schermo|b|0|USA|dei Simpson|
+schermo|b|0|USA|di Spider-Man e degli Avengers|
+schermo|b|0|JPN|di Naruto|
+schermo|b|0|JPN|di Doraemon, il gatto robot|
+schermo|b|0|GBR|di Shaun, vita da pecora|
+schermo|b|0|GBR|di Mary Poppins|
+schermo|b|0|GBR|di Peter Pan|
+schermo|b|0|GBR|di Alice nel paese delle meraviglie|
+schermo|b|0|ITA|delle Winx|
+schermo|b|1|ITA|di Geronimo Stilton|
+schermo|b|1|FRA|di Ladybug e Chat Noir|
+schermo|b|1|FRA|del Gobbo di Notre-Dame|
+schermo|b|1|FRA|del Piccolo Principe|
+schermo|b|1|FRA|della Bella e la Bestia|
+schermo|b|1|FRA|dei Minions, nati in uno studio di Parigi|
+schermo|b|1|DEU|di Biancaneve e dei sette nani|
+schermo|b|1|DEU|di Hänsel e Gretel|
+schermo|b|1|GBR|di Winnie the Pooh|
+schermo|b|1|KEN TZA|del "Re Leone"|
+schermo|b|2|IND|del "Libro della giungla"|
+schermo|b|1|CHN|di Jackie Chan|
+schermo|b|1|MEX|di Speedy Gonzales|
+schermo|b|1|AUS|di Bluey|
+schermo|b|1|RUS|di Masha e Orso|
+schermo|b|2|KOR|delle "KPop Demon Hunters"|
+schermo|b|1|IRL|dei folletti con la pentola d'oro|
+schermo|b|1|NLD|dell'inventore di Miffy, la coniglietta|
+schermo|b|1|FIN|dei Mumin, troll che sembrano ippopotami|
+schermo|b|2|IRQ|di Aladino, Alì Babà e Sinbad|
+schermo|b|1|ITA|dove si svolge "Luca", il cartone Pixar|
+schermo|b|1|GBR|di 007 e di Sherlock Holmes|
+schermo|t|1|NZL|della casa degli Hobbit, tra le pecore|
+schermo|r|1|JPN|di Godzilla|
+schermo|r|1|JPN|di Miyazaki e della "Città incantata"|
+schermo|r|1|GBR|di Mr. Bean|
+schermo|r|1|GBR|di "Peaky Blinders"|
+schermo|r|2|DEU|di "Dark", dove si viaggia nel tempo|
+schermo|r|2|DEU|di "Goodbye, Lenin!"|
+schermo|r|2|FRA|di Lupin, il ladro gentiluomo|
+schermo|r|2|FRA|di "Quasi amici"|
+schermo|r|2|FRA|del festival con la Palma d'oro|
+schermo|r|2|ESP|di Zorro interpretato da Antonio Banderas|
+schermo|r|2|AUT|di Arnold Schwarzenegger|
+schermo|r|2|AUS|di Margot Robbie e di Hugh Jackman|
+schermo|r|2|AUS|di "Mad Max"|
+schermo|r|2|CAN|di Ryan Reynolds e di Jim Carrey|
+schermo|r|2|CUB|del "Vecchio e il mare"|
+schermo|r|2|MAR|di "Casablanca"|
+schermo|r|2|MAR|dove si gira nel villaggio di fango di Aït Ben Haddou|
+schermo|r|2|JOR|dove Indiana Jones trova il Graal|
+schermo|r|3|THA|dell'isola di James Bond|
+schermo|r|3|IRN|dove i film li fanno Panahi e Kiarostami|
+schermo|a|2|ITA|dei film di Sergio Leone, ma girati altrove|
+schermo|a|2|ESP|di Almodóvar|
+schermo|a|3|TUR|della serie sul sultano Solimano|
+schermo|a|3|GEO|dello scrittore Boris Akunin|
+schermo|a|3|BIH|del film "No Man's Land"|
+schermo|a|3|NGA|di Nollywood|
+schermo|a|3|SEN|del regista Ousmane Sembène|
+schermo|a|3|URY|del film sull'aereo caduto sulle Ande|
+schermo|a|3|SAU|del film "La bicicletta verde"|
+schermo|a|3|BWA|di "Ma che siamo tutti matti?"|
+schermo|a|3|LBN|del film "Cafarnao"|
+schermo|a|4|BTN|del film "Lunana", candidato all'Oscar|
+schermo|a|3|ROU|del film "4 mesi, 3 settimane, 2 giorni"|
+giochi|b|0|JPN|di Pac-Man|
+giochi|b|0|JPN|di Sonic|
+giochi|b|0|JPN|di Hello Kitty|
+giochi|b|0|JPN|di Yu-Gi-Oh! e del Tamagotchi|
+giochi|b|0|USA|di Barbie|
+giochi|b|0|USA|di YouTube e Instagram|
+giochi|b|0|USA|dell'orsacchiotto Teddy|
+giochi|b|0|USA|di Among Us|
+giochi|b|1|CHN|dell'aquilone|
+giochi|b|1|CHN|del mahjong, il gioco con le tessere|
+giochi|b|1|JPN|degli origami e delle gru di carta|
+giochi|b|1|DNK|del primo Legoland|
+giochi|b|1|DEU|dei Playmobil|
+giochi|k|1|HUN|del cubo colorato da rimettere a posto|
+giochi|b|1|GBR|di Fall Guys, la gara dei fagioli colorati|
+giochi|b|1|FRA|dei Rabbids, i conigli matti|
+giochi|b|1|SWE|dei creatori di "It Takes Two"|
+giochi|b|2|VNM|di Axie Infinity, i mostriciattoli da scambiare|
+giochi|r|1|USA|del Monopoly|
+giochi|r|2|JPN|di "The Legend of Zelda"|
+giochi|r|2|JPN|di "Dark Souls" ed "Elden Ring"|
+giochi|r|2|JPN|del sudoku, almeno nel nome|
+giochi|r|2|SWE|di "Battlefield"|
+giochi|r|2|GBR|di "Football Manager"|
+giochi|r|2|GBR|delle freccette al pub|
+giochi|r|2|CAN|di Trivial Pursuit|
+giochi|r|3|CAN|di "Mass Effect" e BioWare|
+giochi|r|3|DEU|di "Catan", il gioco delle isole e delle pecore|
+giochi|r|3|ITA|di "Assetto Corsa", il simulatore di auto|
+giochi|a|3|POL|di "This War of Mine", la guerra vista dai civili|
+giochi|a|3|CZE|di "Euro Truck Simulator", camion in giro per l'Europa|
+giochi|a|3|CHN|del go, il gioco con pietre bianche e nere|
+giochi|a|3|FIN|di "Max Payne" e "Alan Wake"|
+giochi|a|3|FIN|di "Clash of Clans"|
+giochi|a|3|EGY|del senet, il gioco dei faraoni|
+giochi|a|3|IRQ|del Gioco reale di Ur|
+giochi|a|3|IRN|da cui viene l'espressione "scacco matto"|
+giochi|a|3|NOR|del campione di scacchi Magnus Carlsen|
+giochi|a|3|AZE|dove è nato lo scacchista Garry Kasparov|
+giochi|a|4|ARM|dove gli scacchi sono materia di scuola|
+giochi|a|3|KOR|dei tornei di StarCraft allo stadio|
+giochi|a|4|GHA|dell'oware, il gioco con semi e buche|
+giochi|a|4|KGZ|dove a cavallo ci si contende una capra|
+sport|b|0|USA|del Super Bowl|
+sport|b|0|USA|del baseball e delle cheerleader|
+sport|b|0|GBR|del torneo di Wimbledon, sull'erba|
+sport|b|0|GBR|dove è nato il calcio moderno|
+sport|b|0|ITA|del Giro e della maglia rosa|
+sport|b|0|ITA|di Valentino Rossi|
+sport|b|0|ESP|del Barcellona e del Real Madrid|
+sport|b|0|ESP|di Lamine Yamal|
+sport|b|1|CHN|del ping pong|
+sport|b|1|JPN|del judo e del karate|
+sport|b|1|JPN|di Shohei Ohtani e di Holly e Benji|
+sport|b|1|NLD|dove si pattina sui canali gelati|
+sport|b|1|NOR|con più medaglie alle Olimpiadi invernali|
+sport|b|1|AUS|del grande torneo di tennis di gennaio|
+sport|b|1|BRA|della capoeira, mezza lotta e mezza danza|
+sport|b|1|BRA|dello stadio Maracanã|
+sport|b|1|BRA|di Ayrton Senna|
+sport|r|2|IND|di Virat Kohli, star del cricket|
+sport|b|2|KEN ETH|dei corridori imbattibili degli altipiani|
+sport|b|1|CAN|dell'hockey su ghiaccio|
+sport|b|2|QAT|dei mondiali di calcio giocati a dicembre|
+sport|b|1|FRA|della 24 Ore di Le Mans|
+sport|b|2|MCO|di Charles Leclerc|
+sport|b|2|FIN|dei campionati di lancio del telefonino|
+sport|r|1|DEU|di Michael Schumacher|
+sport|r|1|USA|di Michael Phelps e Simone Biles|
+sport|r|1|USA|di Michael Jordan|
+sport|r|1|GBR|di Harry Kane e David Beckham|
+sport|r|2|HUN|delle nuotatrici e della pallanuoto da leggenda|
+sport|r|2|NLD|di Johan Cruijff e del "calcio totale"|
+sport|r|2|NLD|di Marco van Basten e Ruud Gullit|
+sport|r|2|IRL|del calcio gaelico e dell'hurling|
+sport|r|2|ESP|della pelota basca|
+sport|r|2|CHE|dei lottatori che si tirano per i calzoni|
+sport|r|2|GBR|dove si rincorre una forma di formaggio giù per la collina|
+sport|r|2|GBR|delle regate tra Oxford e Cambridge|
+sport|r|2|NOR|dello sci di fondo e di Johannes Klæbo|
+sport|r|2|JAM|dei quattro atleti più veloci della staffetta 4×100|
+sport|r|3|PAK|dove si cuciono tanti palloni da calcio|
+sport|r|3|ETH|di Haile Gebrselassie|
+sport|r|3|SEN|della lotta con gli amuleti, più amata del calcio|
+sport|r|3|MLI|della famiglia del calciatore Kanté|
+sport|a|2|KAZ|del ciclismo dell'Astana e del pugile Golovkin|
+sport|a|2|USA|della "partita" tra Bobby Fischer e il mondo|
+sport|a|2|CUB|di Teófilo Stevenson, il pugile che disse no ai milioni|
+sport|a|3|ECU|di Jefferson Pérez e Richard Carapaz|
+sport|a|3|SVK|di Peter Sagan|
+sport|a|3|ZWE|di Kirsty Coventry, prima donna a capo delle Olimpiadi|
+sport|a|3|NAM|del velocista Frankie Fredericks|
+sport|a|3|UGA|di Joshua Cheptegei|
+sport|a|3|BLR|di Aryna Sabalenka|
+sport|a|3|KAZ|per cui gioca Elena Rybakina|
+sport|a|3|DOM|di tanti campioni del baseball americano|
+sport|a|3|AFG|dove i cavalieri si contendono una carcassa|
+sport|a|3|EST|dove si gira su un'altalena gigante, a 360 gradi|
+sport|a|4|FJI|che vinse il primo oro olimpico nel rugby a sette|
+sport|a|4|CPV|isolano qualificato per la prima volta ai mondiali 2026|
+sport|a|4|TON|del portabandiera a petto nudo e unto d'olio|
+sport|a|4|GNQ|del nuotatore "lento" di Sydney 2000|
+sport|a|4|BTN|dove lo sport nazionale è il tiro con l'arco|
+sport|a|4|BFA|di Hugues Zango, campione del salto triplo|
+sport|a|4|DMA|di Thea LaFond, oro nel salto triplo a Parigi|
+sport|a|4|LCA|della velocista Julien Alfred|
+sport|a|4|GRD|di Kirani James, oro nei 400 metri|
+sport|a|4|SMR|più piccolo ad aver vinto una medaglia olimpica|
+animali|b|0|USA|dell'aquila dalla testa bianca|
+animali|b|0|ITA|del lupo simbolo di Roma|
+animali|b|0|IND|dove le mucche passeggiano per strada|
+animali|b|1|IND|dei cobra e degli incantatori di serpenti|
+animali|b|1|AUS|del diavolo della Tasmania|
+animali|b|1|AUS|dove i neonati saltano in un marsupio|
+animali|b|1|AUS|del wombat, che fa la cacca a cubetti|
+animali|b|1|DEU|del pastore tedesco e del bassotto|
+animali|b|1|MEX|del chihuahua|
+animali|b|1|CHE|dei cani san Bernardo|
+animali|b|1|CAN|dei castori e degli alci|
+animali|b|1|CUB|dell'uccellino più piccolo del mondo|
+animali|b|2|NZL|con milioni di pecore e nessun serpente|
+animali|b|2|KEN|dell'orfanotrofio per elefantini|
+animali|b|2|TZA|della grande corsa degli gnu nel Serengeti|
+animali|b|1|IDN|degli oranghi e del rinoceronte di Giava|
+animali|b|1|BRA|del tucano, dei pappagalli e dei piranha|
+animali|b|2|CRI|della rana verde dagli occhi rossi|
+animali|b|1|ISL|dei cavallini pelosi e delle pulcinelle di mare|
+animali|b|1|JPN|del cane Hachikō, che aspettò il padrone|
+animali|b|2|JPN|con un'isola piena di conigli|
+animali|b|2|JPN|dove i cervi si inchinano per un biscotto|
+animali|b|2|LKA|dove gli elefantini hanno un orfanotrofio a Pinnawala|
+animali|b|2|SWE|dove i cavalli di legno dipinti sono un simbolo|
+animali|b|2|MNG|dei cammelli con due gobbe e dei cavalli selvaggi|
+animali|b|2|PAK|con il delfino cieco del fiume Indo|
+animali|b|2|ZAF|dei pinguini in spiaggia vicino a Città del Capo|
+animali|b|2|NAM|dei leoni e degli elefanti del deserto|
+animali|b|2|TON|dove si nuota con le balene|
+animali|r|2|GBR|dei corvi che proteggono la Torre di Londra|
+animali|r|2|GBR|dove i cigni appartengono al re|
+animali|r|2|CHN|della salamandra gigante e della tigre siberiana|
+animali|r|2|ROU|con più orsi bruni in Europa, Russia esclusa|
+animali|r|2|POL|della foresta dei bisonti europei|
+animali|r|2|NOR|con un pinguino "generale" della guardia|
+animali|r|2|CHL|dei fenicotteri nel deserto di Atacama|
+animali|r|2|ARG|dell'armadillo e dei capibara nei giardini|
+animali|r|3|ETH|del lupo più raro del mondo|
+animali|r|3|UGA|degli scimpanzé e del becco a scarpa|
+animali|r|3|VNM|del rarissimo saola, l'unicorno d'Asia|
+animali|r|3|PRY|del tatù e del pecari del Chaco|
+animali|a|3|COM|del celacanto, il pesce creduto estinto|
+animali|a|3|GTM|del quetzal, uccello che è anche una moneta|
+animali|a|3|RUS|dell'unica foca che vive in acqua dolce|
+animali|a|3|HRV|del cane dalmata|
+animali|a|3|SVN|dei cavalli lipizzani|
+animali|a|3|TKM|dei cavalli dal mantello d'oro|
+animali|a|3|HUN|del cane che sembra un mocio|
+animali|a|3|COD|dell'okapi e dei bonobo|
+animali|a|3|SYC|delle tartarughe giganti di Aldabra|
+animali|a|3|MRT|delle foche monache di Capo Bianco|
+animali|a|4|PNG|degli uccelli del paradiso|
+animali|a|4|DMA|del pappagallo sisserou, che ha un posto in bandiera|
+animali|a|4|TTO|dell'ibis scarlatto|
+animali|a|4|WSM|del piccione "dal becco a denti", parente del dodo|
+luoghi|b|0|ITA|della torre che pende|
+luoghi|b|0|ITA|delle gondole e delle strade d'acqua|
+luoghi|b|0|FRA|del Louvre e della Gioconda|
+luoghi|b|0|FRA|di Notre-Dame|
+luoghi|b|0|FRA|del castello di Versailles|
+luoghi|b|0|USA|di Disney World e di Las Vegas|
+luoghi|b|0|USA|dei volti dei presidenti scolpiti nella roccia|
+luoghi|b|0|USA|del ponte rosso di San Francisco|
+luoghi|b|0|GBR|di Buckingham Palace e dei taxi neri|
+luoghi|b|0|GBR|delle cabine del telefono rosse|
+luoghi|b|0|CHN|dell'esercito di soldati di terracotta|
+luoghi|b|0|CHN|della Città proibita|
+luoghi|b|1|DEU|del castello delle fiabe che ispirò Disney|
+luoghi|b|1|DEU|della Foresta Nera e dei suoi orologi a cucù|
+luoghi|b|1|ESP|dell'Alhambra e dei mulini di don Chisciotte|
+luoghi|b|1|MEX|delle spiagge di Cancún|
+luoghi|b|1|EGY|del canale di Suez|
+luoghi|b|1|GRC|di Santorini, con le case bianche e blu|
+luoghi|b|1|GRC|del monte degli dei, l'Olimpo|
+luoghi|b|1|CAN|delle cascate del Niagara, insieme agli USA|
+luoghi|b|1|JPN|del treno proiettile|
+luoghi|b|1|JPN|dell'incrocio più affollato del mondo, a Tokyo|
+luoghi|b|1|ARE|dell'isola a forma di palma|
+luoghi|b|1|ARE|dove si scia dentro un centro commerciale nel deserto|
+luoghi|b|1|DNK|dei giardini di Tivoli, un parco giochi antico|
+luoghi|b|1|CHE|del Cervino, insieme all'Italia|
+luoghi|b|2|NPL|dell'Everest, insieme alla Cina|
+luoghi|b|2|MDV|delle camere d'albergo sott'acqua|
+luoghi|b|2|TUR|del Gran Bazar con migliaia di botteghe|
+luoghi|b|2|SGP|con una cascata dentro l'aeroporto|
+luoghi|b|2|THA|del Budda sdraiato lungo 46 metri|
+luoghi|b|2|ZMB ZWE|delle cascate Vittoria|
+luoghi|b|2|ZAF|della montagna piatta come un tavolo|
+luoghi|b|2|NLD|del paese senza strade, solo canali, Giethoorn|
+luoghi|b|2|ISL|dove due continenti si allontanano sotto i tuoi piedi|
+luoghi|b|1|NOR|dei fiordi con pareti altissime|
+luoghi|b|1|AUS|della barriera corallina più grande|
+luoghi|b|1|AUS|della grande roccia rossa nel deserto|
+luoghi|b|1|BRA|della foresta amazzonica, per più di metà|
+luoghi|b|2|VEN|dove cadono più fulmini, sul lago Maracaibo|
+luoghi|r|1|RUS|del Cremlino e della Transiberiana|
+luoghi|r|2|RUS|dell'Ermitage, con i gatti di guardia|
+luoghi|r|2|AUT|del castello di Schönbrunn|
+luoghi|r|2|AUT|del paesino di Hallstatt, copiato in Cina|
+luoghi|r|2|HUN|del palazzo del Parlamento sul Danubio|
+luoghi|r|2|HRV|dei laghi di Plitvice|
+luoghi|r|2|ROU|del parlamento più pesante del mondo|
+luoghi|r|2|PRT|delle azulejos, le piastrelle dipinte di blu|
+luoghi|r|2|MLT|con i templi più vecchi delle piramidi|
+luoghi|r|2|ARG|del ghiacciaio Perito Moreno|
+luoghi|r|2|CHL|dei telescopi puntati dal deserto di Atacama|
+luoghi|r|2|COL|della città murata di Cartagena|
+luoghi|r|2|PER|delle linee di Nazca, disegni visibili dal cielo|
+luoghi|r|2|BOL|della funivia usata come metropolitana|
+luoghi|r|3|IRQ|della città-stato di Ur e delle ziggurat|
+luoghi|r|3|UZB|del mare d'Aral, dove le navi stanno nella sabbia|
+luoghi|r|3|NZL|della grotta illuminata da vermi luminosi|
+luoghi|r|3|TZA|di Zanzibar e del cratere Ngorongoro|
+luoghi|a|2|ESP|del Cammino di Santiago|
+luoghi|a|3|MAR|della piazza degli incantatori, Jemaa el-Fna|
+luoghi|a|3|IRN|delle torri del vento e di Isfahan|
+luoghi|a|3|KGZ|del grande lago salato Issyk-Kul|
+luoghi|a|3|GEO|delle torri medievali dello Svaneti|
+luoghi|a|3|ARM|che vede l'Ararat ma non lo possiede|
+luoghi|a|3|MKD|del lago di Ocrida|
+luoghi|a|3|ALB|dei 173.000 bunker di cemento|
+luoghi|a|3|BIH|del ponte di Mostar|
+luoghi|a|3|LTU|della collina con centomila croci|
+luoghi|a|3|KEN|del lago Turkana, il più grande in un deserto|
+luoghi|a|3|MOZ|dell'arcipelago di Bazaruto, coi dugonghi|
+luoghi|a|4|DJI|del lago Assal, più salato del Mar Morto|
+luoghi|a|4|YEM|dei grattacieli di fango di Shibam|
+luoghi|a|4|TCD|dei laghi blu di Ounianga nel Sahara|
+luoghi|a|4|CIV|della basilica grande come San Pietro, nella savana|
+luoghi|a|4|TGO|delle case-torre dei Batammariba|
+luoghi|a|4|BEN|della Venezia d'Africa, Ganvié|
+luoghi|a|4|GHA|del castello di Elmina|
+luoghi|a|4|SUR|della capitale di legno, Paramaribo|
+luoghi|a|4|GUY|delle cascate Kaieteur, nella giungla|
+luoghi|a|4|KNA|della fortezza di Brimstone Hill|
+luoghi|a|4|LCA|dei due Pitons, picchi sul mare|
+luoghi|a|4|FSM|di Nan Madol, la Venezia del Pacifico|
+luoghi|a|4|PLW|del lago con milioni di meduse innocue|
+genio|b|0|USA|dell'iPhone|
+genio|b|0|USA|dei primi uomini sulla Luna|
+genio|b|0|USA|della Coca-Cola|
+genio|b|0|USA|dei jeans|
+genio|b|0|ITA|della Vespa e della Lamborghini|
+genio|b|0|ITA|di Galileo e del suo cannocchiale|
+genio|b|0|ITA|di Maria Montessori|
+genio|b|1|CHN|dove hanno inventato la bussola e la carta igienica|
+genio|b|1|FRA|della mongolfiera|
+genio|b|1|FRA|di Braille, l'alfabeto da leggere con le dita|
+genio|b|1|FRA|di Jules Verne e del capitano Nemo|
+genio|b|1|GBR|di Charles Darwin e dell'evoluzione|
+genio|b|1|GBR|della locomotiva a vapore|
+genio|b|1|GBR|di Newton e della mela|
+genio|b|1|DNK|del re vichingo che dà il nome al Bluetooth|
+genio|b|1|CHE|del coltellino multiuso rosso|
+genio|b|1|JPN|del QR code|
+genio|b|1|JPN|dei gabinetti con la tastiera|
+genio|b|1|NLD|di Rembrandt e della "Ragazza con l'orecchino di perla"|
+genio|b|1|NLD|del microscopio|
+genio|b|1|RUS|del primo cane nello spazio, Laika|
+genio|b|2|EGY|dei geroglifici|
+genio|b|2|GRC|di Socrate, Platone e Aristotele|
+genio|b|2|FIN|dell'inventore di Linux, col pinguino|
+genio|b|2|HRV|della cravatta e della matita a mina|
+genio|b|2|IND|dove è nato lo zero|
+genio|b|2|KOR|dell'alfabeto inventato da un re|
+genio|b|1|AUT|delle palline di vetro con la neve|
+genio|b|1|SWE|dei premi Nobel|
+genio|r|2|DEU|delle scarpe Adidas e Puma, fatte da due fratelli|
+genio|r|2|DEU|dell'aspirina e dei raggi X|
+genio|r|2|DEU|del Maggiolino Volkswagen|
+genio|r|2|GBR|di chi ha inventato il World Wide Web|
+genio|r|2|GBR|di Banksy|
+genio|r|2|GBR|di chi ha scoperto la penicillina|
+genio|r|2|SRB|di Mileva Marić, prima moglie di Einstein|
+genio|r|2|IRL|di Oscar Wilde e di Joyce|
+genio|r|2|ESP|di Cervantes e di don Chisciotte|
+genio|r|2|ESP|del lecca-lecca Chupa Chups|
+genio|r|2|BEL|di Magritte e della pipa che non è una pipa|
+genio|r|2|BEL|dell'inventore del sassofono|
+genio|r|2|NZL|del primo uomo sull'Everest|
+genio|r|2|SYR|di Steve Jobs, per parte di padre|
+genio|a|3|HUN|di Capa, il fotografo di guerra|
+genio|a|3|NOR|di Amundsen, primo al Polo Sud|
+genio|a|3|NOR|di Ibsen e della sua "Casa di bambola"|
+genio|a|3|DNK|dell'architetto dell'Opera di Sydney|
+genio|a|3|DNK|di Kierkegaard e di Niels Bohr|
+genio|a|3|TUR|di Orhan Pamuk|
+genio|a|3|BGR|di Christo, che impacchettava i monumenti|
+genio|a|3|ROU|dello scultore Brâncuși|
+genio|a|3|LVA|dove è nato il pittore Mark Rothko|
+genio|a|3|UZB|di Avicenna, nato vicino a Bukhara|
+genio|a|3|BGD|di Muhammad Yunus, il banchiere dei poveri|
+genio|a|3|LBN|dell'autore de "Il profeta"|
+genio|a|3|GTM|di Rigoberta Menchú|
+genio|a|3|KEN|di Wangari Maathai, la donna degli alberi|
+genio|a|3|LBR|di Ellen Johnson Sirleaf, prima presidente eletta in Africa|
+genio|a|4|GHA|di Kofi Annan|
+genio|a|4|COD|del dottor Mukwege|
+genio|a|4|NIC|del poeta Rubén Darío|
+genio|a|4|SDN|del magnate dei telefoni che premia i buoni presidenti|
+feste|b|0|ITA|della Befana|
+feste|b|0|ITA|del carnevale con le maschere di Arlecchino e Pulcinella|
+feste|b|0|USA|del 4 luglio con i fuochi d'artificio|
+feste|b|0|USA|della marmotta che prevede il tempo|
+feste|b|0|FRA|della presa della Bastiglia, il 14 luglio|
+feste|b|0|CHN|della festa delle barche a forma di drago|
+feste|b|1|CHN|della festa delle lanterne|
+feste|b|1|DEU|dove è nato l'albero di Natale|
+feste|b|1|AUT|dei Krampus, i diavoli con le corna|
+feste|b|1|NLD|di Sinterklaas, che arriva in barca|
+feste|b|1|NLD|dove per la festa del re tutti si vestono di arancione|
+feste|b|1|GBR|dove si brucia il pupazzo di Guy Fawkes|
+feste|b|1|ESP|dove a Capodanno si mangiano dodici chicchi d'uva|
+feste|b|1|ESP|dove si corre davanti ai tori|
+feste|b|1|ESP|dei re Magi che portano i regali, più di Babbo Natale|
+feste|b|1|SWE|di santa Lucia con le candele in testa|
+feste|b|1|SWE|dove ogni anno bruciano una capra di paglia gigante|
+feste|b|1|ISL|con tredici Babbi Natale dispettosi|
+feste|b|1|JPN|della festa dei bambini con le carpe di stoffa|
+feste|b|1|JPN|della festa delle bambole|
+feste|b|2|IND|della festa delle luci, il Diwali|
+feste|b|2|IND|dove le sorelle legano un braccialetto ai fratelli|
+feste|b|1|GRC|dove a Pasqua si sbattono le uova rosse|
+feste|b|1|CHE|dove si fa esplodere un pupazzo di neve|
+feste|b|2|THA|dove si liberano mille lanterne nel cielo|
+feste|b|2|PER|della festa del Sole degli Inca|
+feste|b|2|VNM|della festa del Têt|
+feste|b|1|MEX|delle pentolacce piene di caramelle|
+feste|b|1|MEX|delle ragazze in abito da principessa per i 15 anni|
+feste|r|2|RUS|dove gli auguri li porta Nonno Gelo|
+feste|r|2|RUS|della settimana dei blinì, prima della Quaresima|
+feste|r|2|HUN|dei mostri pelosi che spaventano l'inverno|
+feste|r|2|POL|dove a Pasquetta ci si tira secchiate d'acqua|
+feste|r|2|POL|dove la vigilia si lascia un posto vuoto a tavola|
+feste|r|2|CZE|dove a Natale si mangia la carpa tenuta nella vasca|
+feste|r|2|DEU|dove prima delle nozze si rompono i piatti|
+feste|r|2|BGR|dove a marzo ci si lega un filo bianco e rosso|
+feste|r|2|KOR|dove il compleanno si festeggia con la zuppa di alghe|
+feste|r|2|KOR|dove i single si consolano con gli spaghetti neri|
+feste|r|2|JPN|dove a San Valentino sono le donne a regalare cioccolato|
+feste|r|2|TUR|dei dervisci che girano su se stessi|
+feste|r|2|BOL|dove si comprano oggetti minuscoli per farli avverare|
+feste|r|2|BRA|dove a Capodanno ci si veste di bianco e si saltano sette onde|
+feste|r|2|COL|del carnevale di Barranquilla|
+feste|a|3|IRN|dove si salta sul fuoco prima del capodanno|
+feste|a|3|EST|dove la libertà si è conquistata cantando|
+feste|a|3|MDG|dove si balla con gli antenati fuori dalla tomba|
+feste|a|3|IDN|dell'isola che si ferma per un giorno di silenzio|
+feste|a|3|PHL|con il Natale che comincia a settembre|
+feste|a|3|ETH|dove l'Epifania è una festa d'acqua, il Timkat|
+feste|a|3|BHS|della parata Junkanoo, con campanacci e costumi di carta|
+feste|a|3|MNG|dei tre giochi degli uomini: lotta, cavallo e arco|
+feste|a|4|NER|della gara di bellezza maschile Gerewol|
+feste|a|4|SWZ|della danza delle canne, davanti al re|
+feste|a|4|BTN|dove sulle case si dipingono portafortuna molto maschili|
+feste|a|4|BEN|dove il voodoo ha un giorno di festa nazionale|
+feste|a|4|LVA|dove a san Giovanni si corre nudi all'alba|
+strano|b|1|FIN|con una sauna ogni due abitanti|
+strano|b|0|USA|che ha comprato l'Alaska|
+strano|b|0|ITA|con due piccoli Stati al suo interno|
+strano|b|0|AUS|che è un paese e anche un continente|
+strano|b|0|CHN|con un solo fuso orario, ma larghissimo|
+strano|b|0|JPN|dove i distributori automatici vendono di tutto|
+strano|b|0|FRA|dove si mangiano le lumache|
+strano|b|1|GBR|dove saltare la fila è quasi un delitto|
+strano|b|1|CAN|dove un villaggio si è costruito un UFO porto|
+strano|b|1|VAT|che stampa francobolli e ha guardie in calzoni a strisce|
+strano|b|1|MCO|che sta tutto in due chilometri quadrati|
+strano|b|1|SMR|tutto su un monte, circondato dall'Italia|
+strano|b|1|EGY|quasi tutto deserto, con la gente lungo un fiume|
+strano|b|1|ISL|dove non ci sono zanzare, o quasi|
+strano|b|1|ISL|dove l'elenco del telefono è in ordine di nome|
+strano|b|1|CHE|con un posto nel rifugio antiatomico per tutti|
+strano|b|1|NOR|di Tromsø, dove d'estate il sole non tramonta|
+strano|b|1|NOR|dove è vietato morire, dice la leggenda di Longyearbyen|
+strano|b|1|IND|con 22 lingue riconosciute dalla Costituzione|
+strano|b|2|BGR|dove per dire sì si scuote la testa|
+strano|b|2|MDV|più basso del mondo|
+strano|b|2|SAU|che compra sabbia e cammelli all'estero|
+strano|b|2|BOL|con la marina militare ma senza il mare|
+strano|b|2|PER|con isole galleggianti fatte di canne|
+strano|b|2|KAZ|grande nove volte l'Italia e senza mare vero|
+strano|b|2|MNG|dove i cavalli sono più delle persone|
+strano|b|2|NZL|con la collina dal nome lungo 85 lettere|
+strano|b|1|GBR|con il paese gallese dal nome di 58 lettere|
+strano|r|2|SWE|con un albergo di ghiaccio che si scioglie ogni anno|
+strano|r|2|SWE|che in una notte passò a guidare a destra|
+strano|r|2|NLD|che ha fabbricato un'intera provincia dal mare|
+strano|r|2|BEL|con un paese a pezzi incastrato in quello olandese|
+strano|r|2|BEL|rimasto 541 giorni senza governo|
+strano|r|2|DEU|dove di domenica è vietato usare il tosaerba|
+strano|r|2|JPN|dove si dorme in capsule grandi come un letto|
+strano|r|2|JPN|dove tante aziende hanno più di mille anni|
+strano|r|2|KOR|dove fino al 2023 tutti avevano un anno in più|
+strano|r|2|PRK|dove l'anno si contava dalla nascita del capo|
+strano|r|2|TUR|di Istanbul, a cavallo di due continenti|
+strano|r|2|TUR|con intere città scavate sottoterra|
+strano|r|2|EGY|la cui capitale nuova sorge in mezzo al deserto|
+strano|r|2|IND|dove i fattorini consegnano 200.000 pranzi al giorno|
+strano|r|3|PHL|con un'isola nel lago di un'isola nel lago di un'isola|
+strano|r|3|WSM|che nel 2011 cancellò il 30 dicembre|
+strano|r|3|ZWE|che stampò banconote da 100.000 miliardi|
+strano|r|3|GEO|dove il brindisi lo guida un "maestro"|
+strano|r|3|FSM|dove si usavano monete di pietra pesanti tonnellate|
+strano|r|3|KIR|che festeggia il Capodanno per primo|
+strano|a|3|LIE|invaso per sbaglio dall'esercito svizzero|
+strano|a|3|AND|con due principi che non ci abitano|
+strano|a|3|LUX|dove i mezzi pubblici sono gratis per tutti|
+strano|a|3|EST|dove si può diventare cittadini digitali|
+strano|a|3|CYP|con l'ultima capitale divisa da un muro|
+strano|a|3|ARE|che ha nominato un ministro della Felicità|
+strano|a|3|PAK|che ha la strada asfaltata internazionale più alta|
+strano|a|3|MMR|con una capitale enorme e autostrade vuote|
+strano|a|3|IDN|che sta spostando la capitale nella giungla|
+strano|a|4|LSO|africano tutto circondato da un altro paese|
+strano|a|4|GMB|che è largo poche decine di chilometri lungo un fiume|
+strano|a|4|MOZ|con un kalashnikov sulla bandiera|
+strano|a|4|GAB|dove l'uranio si accese da solo, due miliardi di anni fa|
+strano|a|4|CMR|del lago che uccise nel sonno, il Nyos|
+strano|a|4|PLW|dove all'arrivo si firma una promessa ai bambini|
+storia|b|0|ITA|dei gladiatori|
+storia|b|0|ITA|di Pompei, sepolta dal vulcano|
+storia|b|0|ITA|di Giulio Cesare|
+storia|b|0|ITA|di Cristoforo Colombo, che partì per gli spagnoli|
+storia|b|0|FRA|di Giovanna d'Arco|
+storia|b|0|FRA|dei tre moschettieri|
+storia|b|0|JPN|dei samurai e dei ninja|
+storia|b|0|EGY|delle mummie|
+storia|b|0|GBR|di Robin Hood|
+storia|b|0|GBR|di re Artù e dei cavalieri della Tavola rotonda|
+storia|b|0|GBR|del mostro di Loch Ness|
+storia|b|0|USA|dei cowboy e del Far West|
+storia|b|0|USA|di Pocahontas|
+storia|b|1|USA|degli alieni di Roswell|
+storia|b|1|GRC|del Minotauro e del labirinto|
+storia|b|1|GRC|di Alessandro Magno|
+storia|b|1|GRC|dei 300 guerrieri di Leonida|
+storia|b|1|TUR|del cavallo di Troia|
+storia|b|1|DEU|del pifferaio magico|
+storia|b|1|DEU|del muro che divideva in due una città|
+storia|b|1|CHE|di Guglielmo Tell e della mela|
+storia|b|1|NLD|di Anna Frank|
+storia|b|1|MEX|degli Aztechi|
+storia|b|1|PER|degli Inca e di una lingua fatta di nodi|
+storia|b|1|CHN|dove arrivò Marco Polo|
+storia|b|1|CHN|della seta, tenuta segreta per secoli|
+storia|b|1|PRT|dei navigatori Vasco da Gama e Magellano|
+storia|b|1|RUS|della casa della strega Baba Jaga|
+storia|b|1|RUS|degli zar e delle uova di Fabergé|
+storia|b|1|SWE|della nave che affondò dopo un chilometro|
+storia|b|2|ISL|dei primi europei che sbarcarono in America|
+storia|b|2|ETH|della regina di Saba e di Lucy, l'antenata|
+storia|b|2|HTI|della leggenda degli zombi|
+storia|b|2|BHS|dei pirati Barbanera e Anne Bonny|
+storia|b|2|MYS|dei pirati di Sandokan|
+storia|b|2|COL|della leggenda dell'Eldorado|
+storia|b|2|UKR|del disastro di Chernobyl|
+storia|r|2|FRA|della regina Maria Antonietta|
+storia|r|2|FRA|della Rivoluzione che inventò il metro|
+storia|r|2|GBR|da cui salpò il Titanic|
+storia|r|2|GBR|di Jack lo squartatore|
+storia|r|2|JPN|del soldato che continuò la guerra per 29 anni|
+storia|r|2|JPN|delle prime città colpite dall'atomica|
+storia|r|2|CZE|del Golem|
+storia|r|2|CZE|dove i nemici si buttavano dalla finestra|
+storia|r|2|AUT|della principessa Sissi|
+storia|r|2|BIH|dell'attentato che accese la Prima guerra mondiale|
+storia|r|2|BEL|della sconfitta di Napoleone a Waterloo|
+storia|r|2|ROU|di Vlad l'Impalatore|
+storia|r|2|CHL|del terremoto più forte mai misurato|
+storia|r|2|CHL|dei 33 minatori salvati dopo 69 giorni|
+storia|r|2|ZAF|dell'apartheid|
+storia|r|2|CUB|di Fidel Castro e della crisi dei missili|
+storia|r|2|IND|dove il sale fece una rivoluzione|
+storia|r|3|TUN|di Annibale e degli elefanti|
+storia|r|3|IRQ|delle prime leggi scritte, occhio per occhio|
+storia|r|3|MLI|dell'uomo più ricco di sempre, Mansa Musa|
+storia|r|3|ALB|di Scanderbeg, l'eroe con l'elmo di capra|
+storia|a|3|LUX|del trattato firmato su un battello, Schengen|
+storia|a|3|FIN|del cecchino chiamato "Morte bianca"|
+storia|a|3|LTU|della catena umana lunga 600 km|
+storia|a|3|PAN|del generale Noriega, snidato a colpi di rock|
+storia|a|3|PRY|della guerra contro tre vicini in una volta sola|
+storia|a|3|PHL|delle tremila scarpe di Imelda Marcos|
+storia|a|3|KEN|dove una principessa salì su un albero e scese regina|
+storia|a|3|TZA|della guerra durata 38 minuti|
+storia|a|3|HND|della "guerra del calcio" con El Salvador|
+storia|a|3|ISL|delle "guerre del merluzzo" vinte contro Londra|
+storia|a|3|GRD|invaso dagli USA nel 1983|
+storia|a|4|BFA|di Thomas Sankara|
+storia|a|4|GHA|del primo paese dell'Africa nera indipendente, con Nkrumah|
+storia|a|4|RWA|dove un giorno al mese tutti puliscono le strade|
+storia|a|4|VCT|del capo Chatoyer e dei Garifuna|
+storia|a|4|SLB|dell'isola di Guadalcanal|
+storia|a|4|LAO|più bombardato della storia|
+storia|a|4|SUR|scambiato con New York|
+parole|b|0|JPN|dove grazie si dice "arigatō"|
+parole|b|0|FRA|dove il gallo fa "cocorico"|
+parole|b|1|DEU AUT|dove il gallo fa "kikeriki"|
+parole|b|0|JPN|dove il cane fa "wan wan"|
+parole|b|0|CHN TWN|dove ciao si dice "nǐ hǎo"|
+parole|b|0|DEU AUT|dove ti augurano "Gesundheit!" se starnutisci|
+parole|b|0|ITA|da cui vengono "ciao", "pizza" e "paparazzi"|
+parole|b|1|GRC CYP|dove buongiorno si dice "kaliméra"|
+parole|b|1|TUR|dove ciao si dice "merhaba"|
+parole|b|1|RUS|dove sì si dice "da" e grazie "spasibo"|
+parole|b|1|ISR|dove ci si saluta con "shalom"|
+parole|b|1|IND NPL|dove ci si saluta con "namaste"|
+parole|b|1|KEN TZA|dove safari vuol dire viaggio|
+parole|b|1|NZL|dove ci si saluta con "kia ora" e naso contro naso|
+parole|b|1|USA|dove, su certe isole, ci si saluta con "aloha"|
+parole|b|2|THA|dove 555 vuol dire "ahahah"|
+parole|b|1|FIN|dove grazie si dice "kiitos"|
+parole|b|1|HUN|dove grazie si dice "köszönöm"|
+parole|b|1|POL|dove ciao si dice "cześć" e grazie "dziękuję"|
+parole|b|1|KOR PRK|dove ciao si dice "annyeong"|
+parole|b|1|AUS|da cui vengono "boomerang" e "koala"|
+parole|b|1|NOR|da cui viene la parola "slalom"|
+parole|b|1|ISL|da cui viene la parola "geyser"|
+parole|b|1|MEX|da cui vengono le parole "cioccolato" e "avocado"|
+parole|b|2|IND|da cui vengono "pigiama" e "shampoo"|
+parole|b|2|MHL|da cui viene la parola "bikini"|
+parole|b|1|FIN|che in patria si chiama Suomi|
+parole|b|1|DEU|che in patria si chiama Deutschland|
+parole|b|0|ESP|che in patria si chiama España|
+parole|b|1|GRC|che in patria si chiama Ellada|
+parole|b|1|JPN|che in patria si chiama Nippon|
+parole|b|2|CHN|il cui nome vuol dire "paese di mezzo"|
+parole|b|1|AUT|che in patria si chiama Österreich|
+parole|b|1|SWE|che in patria si chiama Sverige|
+parole|b|1|EGY|che in patria si chiama Misr|
+parole|b|1|HRV|che in patria si chiama Hrvatska|
+parole|b|1|NLD|che in patria si chiama Nederland|
+parole|r|2|HUN|che in patria si chiama Magyarország|
+parole|r|2|ALB|che in patria si chiama Shqipëria|
+parole|r|2|NZL|chiamato dai māori "terra della lunga nuvola bianca"|
+parole|r|2|IRL|che in patria si chiama Éire|
+parole|r|2|IND|che in hindi si chiama Bharat|
+parole|r|2|CHE|scritto CH sulle targhe, in latino|
+parole|r|2|MAR|il cui nome arabo vuol dire "il tramonto", l'occidente|
+parole|r|2|JPN|da cui vengono "tsunami", "emoji" e "karaoke"|
+parole|r|2|SRB|da cui viene la parola "vampiro"|
+parole|r|2|YEM|da cui vengono "moka" e i primi carichi di caffè|
+parole|r|2|NLD|da cui vengono "yacht" e "polder"|
+parole|r|2|SWE|della "fika", la pausa caffè sacra|
+parole|r|2|DNK|della parola "hygge", stare bene al caldo|
+parole|r|2|PRT|della parola "saudade"|
+parole|r|2|VNM|dove quasi un terzo della gente si chiama Nguyễn|
+parole|r|3|ESP|dove su una montagna si parla fischiando|
+parole|r|3|KOR|del modo di dire "fighting!" per fare il tifo|
+parole|r|3|ZAF|con dodici lingue ufficiali|
+parole|r|3|IDN|dove per fare il plurale si dice la parola due volte|
+parole|a|3|GEO|che in patria si chiama Sakartvelo|
+parole|a|3|ARM|che in patria si chiama Hayastan|
+parole|a|3|BTN|che in patria è "la terra del drago del tuono"|
+parole|a|3|LTU|con la lingua più vicina all'antico indoeuropeo|
+parole|a|3|MNE|il cui nome vuol dire monte nero|
+parole|a|3|EST|che in patria si chiama Eesti|
+parole|a|3|MLT|dove ciao si dice "bonġu" e la lingua è mezza araba|
+parole|a|3|LKA|il cui vecchio nome ci ha dato "serendipità"|
+parole|a|3|SWZ|che cambiò nome perché lo confondevano con la Svizzera|
+parole|a|4|PRY|dove si parla guaraní, da cui viene "ananas"|
+parole|a|4|VUT|con più lingue per abitante al mondo|
+parole|a|4|MDG|dove "piano piano" si dice "mora mora"|
+parole|a|4|RWA|dove ciao si dice "muraho"|
+parole|a|4|FJI|dove si dice "bula!" a tutti|
+parole|a|4|PNG|dove il re Carlo è "nambawan pikinini bilong Misis Kwin"|
