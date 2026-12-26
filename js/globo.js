@@ -1,5 +1,5 @@
 // Mappamondo in WebGL2, senza librerie esterne (solo earcut per riempire le forme).
-import{costruisci,pezzi}from'./geometria.js?v=46';
+import{costruisci,pezzi}from'./geometria.js?v=47';
 const RAD=Math.PI/180,TEX=256,RMAX=900000;// RMAX: raggio massimo del globo in punti (il Vaticano diventa largo circa 150 punti)
 const cv=document.getElementById('globo'),sg=document.getElementById('segni'),cx=sg.getContext('2d');
 const gl=cv.getContext('webgl2',{antialias:true,alpha:false,stencil:true});
@@ -99,10 +99,12 @@ export function prepara(topo,ids){
  pulisci();misuraSchermo();new ResizeObserver(misuraSchermo).observe(document.body);requestAnimationFrame(ciclo);
  // il dettaglio (coste fini, fiumi, laghi, montagne) arriva dopo, mentre si gioca già
  foto('terra',texT,gl.RGB8,gl.RGB);foto('mare',texS,gl.RGB8,gl.RGB);foto('rilievo',texR,gl.R8,gl.RED).then(l=>{if(l){larga=l;rilievo=1;sporco=true}});
- const w=new Worker(new URL('./dettaglio.js?v=46',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(ordine)}
-async function foto(nome,t,i,f){try{const r=await fetch(`dati/${nome}.webp?v=46`);if(!r.ok)throw Error(r.status);const im=await createImageBitmap(await r.blob());gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,i,f,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const l=im.width;im.close();sporco=true;return l}catch(e){console.warn(nome,e)}}
+ fine=()=>{fine=null;const w=new Worker(new URL('./dettaglio.js?v=47',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(ordine)}}
+// mappa fine: si carica la prima volta che si ingrandisce (serve sopra R 560), non all'apertura: su iPhone la pagina chiedeva troppa memoria
+let fine=null;
+async function foto(nome,t,i,f){try{const r=await fetch(`dati/${nome}.webp?v=47`);if(!r.ok)throw Error(r.status);const im=await createImageBitmap(await r.blob());gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,i,f,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const l=im.width;im.close();sporco=true;return l}catch(e){console.warn(nome,e)}}
 // le montagne piu' fini (file grande) si scaricano solo quando si ingrandisce, e solo se il telefono le regge
-let fini=false;function montagne(){if(fini||!rilievo||R*dpr<1500)return;fini=true;if(gl.getParameter(gl.MAX_TEXTURE_SIZE)<8192||(navigator.deviceMemory||8)<4)return;foto('rilievo-fine',texR,gl.R8,gl.RED).then(l=>{if(l){larga=l;sporco=true}})}
+let fini=false;function montagne(){if(fini||!rilievo||R*dpr<1500)return;fini=true;if(gl.getParameter(gl.MAX_TEXTURE_SIZE)<8192||(navigator.deviceMemory||(navigator.maxTouchPoints?2:8))<4)return;foto('rilievo-fine',texR,gl.R8,gl.RED).then(l=>{if(l){larga=l;sporco=true}})}
 export const dettaglio=()=>!!(alta&&acque&&rilievo);
 // se il centro cade fuori dal paese (forme strette o a mezzaluna) si cerca il punto più interno
 function interno(p){const[x0,y0,x1,y1]=p.box,k=Math.cos(p.lat*RAD),g=bassa.gruppi.find(g=>g.n==p.n),P=bassa.pts;let m=-1,s=[p.lon,p.lat];
@@ -177,7 +179,7 @@ function disegna(t){R=base()*vista.zoom;gl.viewport(0,0,cv.width,cv.height);cons
  const lo=vista.lon*RAD,la=vista.lat*RAD,N=[Math.fround(lo),lo-Math.fround(lo),Math.fround(la),la-Math.fround(la)],forza=rilievo*(1.15-.75*Math.min(1,Math.max(0,Math.log(R/2500)/Math.log(16))));
  const usa=k=>{const{p,u}=PR[k];gl.useProgram(p);gl.uniform2f(u.uC,ox*dpr+sx*dpr,(H-oy)*dpr);gl.uniform1f(u.uR,R*dpr);if(u.uV)gl.uniform4f(u.uV,...v);if(u.uN)gl.uniform4f(u.uN,...N);if(u.uG)gl.uniform1f(u.uG,grigio);if(u.uZ)gl.uniform1f(u.uZ,Math.max(0,Math.min(1,(4.5-vista.zoom)/3)));if(u.uS)gl.uniform2f(u.uS,W*dpr,H*dpr);if(u.uD)gl.uniform1f(u.uD,dpr);
   if(u.uM){gl.uniform1i(u.uM,1);gl.uniform1f(u.uE,forza);gl.uniform1f(u.uX,larga)}if(u.uQ)gl.uniform1i(u.uQ,k=='mare'?4:3);if(u.uO){gl.uniform3f(u.uO,...O);gl.uniform2f(u.uW,...Wv);gl.uniform3f(u.uK,...K)}return u};
- const diag=Math.max(Math.hypot(ox,oy),Math.hypot(W-ox,oy),Math.hypot(ox,H-oy),Math.hypot(W-ox,H-oy))/R,ang=diag>=.93?9:Math.asin(diag),g=alta&&R>560?alta:bassa;
+ const diag=Math.max(Math.hypot(ox,oy),Math.hypot(W-ox,oy),Math.hypot(ox,H-oy),Math.hypot(W-ox,H-oy))/R,ang=diag>=.93?9:Math.asin(diag),g=alta&&R>560?alta:bassa;if(fine&&R>440)fine();
  const facce=g=>{gl.bindVertexArray(g.vT);for(const x of g.gruppi)if(taglia(x.box,ang))gl.drawElements(gl.TRIANGLES,x.count,gl.UNSIGNED_INT,x.start*4)};
  const tratti=g=>{gl.bindVertexArray(g.vL);const a=gl.getAttribLocation(PR.linea.p,'s'),b=gl.getAttribLocation(PR.linea.p,'t');for(const c of g.celle)if(taglia(c.box,ang)){gl.bindBuffer(gl.ARRAY_BUFFER,g.bS);gl.vertexAttribPointer(a,4,gl.FLOAT,false,0,c.start*16);gl.bindBuffer(gl.ARRAY_BUFFER,g.bT);gl.vertexAttribPointer(b,1,gl.FLOAT,false,0,c.start*4);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,c.count)}};
  usa('mare');gl.bindVertexArray(vuoto);gl.drawArrays(gl.TRIANGLES,0,3);
