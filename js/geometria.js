@@ -1,5 +1,5 @@
 // Da confini compressi (topojson) a triangoli e linee per la scheda grafica. Usato dalla pagina e dal lavoratore in sottofondo.
-import earcut from'./earcut.js?v=22';
+import earcut from'./earcut.js?v=23';
 const RAD=Math.PI/180;
 // in quante parti dividere un tratto lungo: come i triangoli (sempre a meta'), cosi' linee e colori combaciano anche da vicino
 export const pezzi=(x,y,u,v)=>{let k=1,l=Math.hypot(u-x,v-y);while(l>=4){l/=2;k*=2}return k};
