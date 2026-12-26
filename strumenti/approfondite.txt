@@ -1253,7 +1253,7 @@
 >ARG|È il pato, una specie di pallacanestro a cavallo: lo ha deciso una legge del 1953.
 >CAN|È l'hockey su ghiaccio: lo ha deciso una legge del 1994.
 >CHL|È il rodeo cileno: lo ha deciso una legge del 1962.
->COL|È il tejo: si lancia un disco di metallo contro bersagli pieni di polvere da sparo: lo ha deciso una legge del 2000.
+>COL|È il tejo: si lancia un disco di metallo contro bersagli pieni di polvere da sparo. Lo ha deciso una legge del 2000.
 >MEX|È la charrería, una gara di abilità a cavallo: lo ha deciso una legge del 1933.
 >NPL|È la pallavolo: lo ha deciso una legge del 2017.
 >PHL|È l'arnis, un'arte marziale con i bastoni: lo ha deciso una legge del 2009.
