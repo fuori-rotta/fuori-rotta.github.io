@@ -1,5 +1,5 @@
 // Il volo del giorno: i punti della sfida decidono fin dove arriva il razzo. Ogni giorno si riparte dalla Terra.
-import*as Volo from'./volo.js?v=24';
+import*as Volo from'./volo.js?v=25';
 const AL=9.461e12; // un anno luce in km
 // tutte le tappe: nome, "hai superato...", "sei arrivato...", distanza dalla Terra in km (per i pianeti: circa la più breve possibile), che posto è
 const POSTI={
@@ -95,10 +95,12 @@ export const icona=id=>disegno(DISI[id]||DIS[id]);
 const cielo=()=>document.getElementById('volo'),scritta=km=>x=>misura(km(x),3);
 export const ferma=()=>Volo.ferma(cielo());
 // area(): rettangolo libero dove la scena si sistema quando compare la scheda
+// ruota: {l, voci, da, a, su} fa girare la roulette nella stessa scena, prima della partenza
 // il volo del giorno. da: punti che aveva gia' (il razzo riparte da li'). Riaprendo un risultato (subito) il razzo e' gia' fermo alla tappa
-export function parti(punti,subito,area,arrivato,da=0){const x=posto(punti);return Volo.vola({V:cielo(),tappe:TAPPE,da:subito?x:posto(da),fine:x,testo:scritta(km),subito,area,arrivato})}
+export function parti(punti,subito,area,arrivato,da=0,ruota){const x=posto(punti);return Volo.vola({V:cielo(),tappe:TAPPE,da:subito?x:posto(da),fine:x,testo:scritta(km),subito,area,arrivato,ruota})}
 // tutto il viaggio, dalla Terra fino a dove si e' arrivati sommando i giorni
 export function rivivi(punti,area,arrivato){const w=viaggio(punti),fine=w.i+w.f;return Volo.vola({V:cielo(),tappe:LUNGO,da:0,fine,testo:scritta(x=>{const i=Math.min(LUNGO.length-1,Math.floor(x)),A=LUNGO[i],Z=LUNGO[i+1],f=x-i;return!Z?A.d:i<CURVATURA?A.q+(Z.q-A.q)*f:A.d*(Z.d/A.d)**f}),durata:Math.max(3000,Math.min(20000,2200+fine*850)),area,arrivato})}
+export const preparaPremi=Volo.preparaPremi;
 // le immagini delle prossime tappe si scaricano mentre si pensa alla risposta
 export const prepara=punti=>Volo.prepara(TAPPE.slice(Math.max(1,tappa(punti)),tappa(punti)+4).map(t=>t.id));
 export const preparaTutto=()=>Volo.prepara(LUNGO.map(t=>t.id));
