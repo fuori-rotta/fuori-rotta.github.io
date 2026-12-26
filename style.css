@@ -124,16 +124,22 @@ dd{margin:0;font-weight:800;line-height:1.2}
 .giro{display:none;position:fixed;pointer-events:auto;cursor:pointer;--ora:var(--testo)}
 [data-fase=giro] .giro{display:block;animation:entra .3s}
 @keyframes entra{from{transform:translate(var(--sx,0),2rem);opacity:0}}
-.finestra{position:relative;overflow:hidden;background:var(--scuro);border-radius:1.5rem;height:7.8rem;box-shadow:0 0 0 .14rem var(--ora),0 0 2.4rem #4aa8ff40}
-.finestra::before,.finestra::after{content:"";position:absolute;left:50%;z-index:2;border:.95rem solid transparent;transform:translateX(-50%)}
-.finestra::before{top:0;border-top-color:#fff;border-bottom:0}
-.finestra::after{bottom:0;border-bottom-color:#fff;border-top:0}
-.nastro{position:absolute;left:50%;top:.95rem;display:flex;gap:.6rem;will-change:transform}
-.tessera{width:8.8rem;height:5.5rem;flex:none;border-radius:1rem;background:linear-gradient(#ffffff3d,transparent 55%) var(--c);color:#0a1428;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:.05rem}
-.tessera b{font:800 1.15rem/1.1 var(--titolo)}
-.tessera span{font:800 2.1rem/1 var(--titolo)}
-.fermo .tessera{opacity:.22;transition:opacity .25s}
-.fermo .tessera.vinta{opacity:1;animation:vinta .6s}
+/* il buco nero sta fermo al centro, le rarita' gli passano dentro come stelle; misure in em: per rimpicciolire basta il carattere */
+.finestra{position:relative;overflow:hidden;height:9.6em;border:1.5px solid var(--ora);border-radius:1.6rem;background:radial-gradient(circle at 50% 4.1em,#0e2450,#071330 9em,#050b19);box-shadow:0 0 1.6rem #02081899}
+.finestra::before,.finestra::after{content:"";position:absolute;pointer-events:none}
+.finestra::before{left:50%;top:4.1em;width:5.7em;height:5.7em;margin:-2.85em;border-radius:50%;background:#020308;box-shadow:0 0 2.6em .3em var(--ora)}
+.finestra::after{inset:0;background:url(img/anello.webp?v=19) 50% calc(4.1em - 6.5em)/13em 13em no-repeat,linear-gradient(90deg,#050b19 2%,#050b1900 26% 74%,#050b19 98%)}
+.nastro{position:absolute;left:50%;top:1.5em;display:flex;gap:.2em;will-change:transform}
+.tessera{width:7.3em;flex:none;display:flex;flex-direction:column-reverse;align-items:center;gap:1em;color:var(--c)}
+.tessera span{width:5.2em;height:5.2em;border-radius:50%;display:grid;place-items:center;border:.09em solid var(--c);background:radial-gradient(circle at 50% 30%,#14305f,#071330 70%);box-shadow:inset 0 0 1.1em -.2em var(--c)}
+.tessera span::before{content:attr(data-n);font:800 2em/1 var(--titolo);color:#fff}
+.tessera b{font-size:1.12em;line-height:1.1;white-space:nowrap}
+.fermo .tessera{opacity:.15;transition:opacity .25s}
+.fermo .tessera.vinta{opacity:1}
+.fermo .vinta span{background:radial-gradient(circle at 50% 30%,#fff,var(--c) 62%);animation:vinta .6s}
+.fermo .vinta span::before{color:#0a1428}
+.fermo .finestra::after{animation:cattura .6s}
+@keyframes cattura{35%{transform:scale(1.14)}65%{transform:scale(.98)}}
 @keyframes vinta{35%{transform:scale(1.16) rotate(-3deg)}60%{transform:scale(.97)}}
 [data-fase=esito] .esito{animation:sali .4s}
 @keyframes sali{from{transform:translateY(2.5rem);opacity:0}}
@@ -402,9 +408,7 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   #gioco{left:max(.6rem,env(safe-area-inset-left));top:.6rem;bottom:.6rem;width:18rem;gap:.5rem}
   .barra{bottom:.6rem;left:calc(50% + 9.3rem)}
   .giro{bottom:.6rem;left:calc(50% + 9.3rem);width:calc(100vw - 21rem)}
-  .finestra{height:6.2rem}
-  .nastro{top:.7rem}
-  .tessera{height:4.8rem}
+  .finestra{font-size:.76rem}
   [data-fase=esito] #nota,[data-fase=esito] #famiglia{display:none}
   [data-fase=esito] h2{font-size:1.08rem}
   [data-fase=esito] .btn{min-height:2.8rem;font-size:1.1rem}

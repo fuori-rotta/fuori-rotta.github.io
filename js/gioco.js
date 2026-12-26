@@ -1,10 +1,10 @@
 // Fuori Rotta: regole, schermate e salvataggi.
-import{PAESI,DOMANDE}from'../dati/paesi.js?v=18';
-import{TERRITORI}from'../dati/territori.js?v=18';
-import{perche,ripete}from'./perche.js?v=18';
-import{INIZIO,oggi,delGiorno,aCaso}from'./giorni.js?v=18';
-import*as V from'./spazio.js?v=18';
-import*as G from'./globo.js?v=18';
+import{PAESI,DOMANDE}from'../dati/paesi.js?v=19';
+import{TERRITORI}from'../dati/territori.js?v=19';
+import{perche,ripete}from'./perche.js?v=19';
+import{INIZIO,oggi,delGiorno,aCaso}from'./giorni.js?v=19';
+import*as V from'./spazio.js?v=19';
+import*as G from'./globo.js?v=19';
 const $=i=>document.getElementById(i),B=document.body;
 const LIV=[['Comune',40,'#4db4ff','🔵'],['Insolito',55,'#3ddc84','🟢'],['Raro',70,'#ffd23f','🟡'],['Rarissimo',85,'#ff8a3d','🟠'],['Introvabile',100,'#a58bff','🟣']];
 const NO='#74808f',SCELTA='#ff7a29',LARGO=matchMedia('(orientation:landscape),(min-width:1050px)');
@@ -71,7 +71,7 @@ async function apriPaese(id){const t=T[id],p=t||P[id],mio=++turno;if(!B.dataset.
  <dl>${p.c?`<div><dt>${t?'Capoluogo':'Capitale'}</dt><dd>${p.c}</dd></div>`:''}${p.p?`<div><dt>Abitanti</dt><dd>${num(tondo(p.p))}</dd></div>`:''}<div><dt>Superficie</dt><dd>${superficie(p)}</dd></div></dl>${t?`<h4>Che posto è</h4><p>${t.u}</p><p class="dati">Non è uno Stato: nel gioco vale come ${con(P[t.s])}.</p>`:`<h4>La sua storia</h4><p class="storia"></p><h4>Lo sapevi?</h4><p>${p.u}</p>`}`;
  e.scrollTop=0;e.classList.remove('entra');void e.offsetWidth;e.classList.add('entra');centra();G.vola(id,900,{vicino:2500,quieto:true});
  if(t)return;
- try{storie??=(await import('../dati/storie.js?v=18')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
+ try{storie??=(await import('../dati/storie.js?v=19')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
  if(mio==turno)centra()}
 function chiudiPaese(){delete B.dataset.scopri;$('paese').innerHTML=''}
 $('paese').addEventListener('click',e=>{if(e.target.closest('.chiudi'))home(mia_vista)});
@@ -109,15 +109,15 @@ function conferma(scaduto=false){if(esito||(!scelto&&!scaduto))return;fermo();co
  const mio=++turno;B.dataset.fase='giro';centra();G.vola(posto,900);giro(l,mio,()=>scopri(q,l,p))}
 
 // --- la roulette della rarità ---
-const FUORI=['Fuori rotta',0,'#9fabbb'],TESSERE=[...LIV,FUORI];let salta=false;
+const FUORI=['Fuori rotta',0,'#9fabbb'],TESSERE=[...LIV,FUORI];let salta=false;new Image().src='img/anello.webp?v=19';
 $('giro').addEventListener('click',()=>salta=true);
 function giro(l,mio,finito){salta=false;let chiuso=false;const fatto=()=>{if(!chiuso&&mio==turno){chiuso=true;finito()}};
  setTimeout(fatto,6000); // sicurezza: se l'animazione si inceppa il risultato esce lo stesso
  const fine=l==null?5:l,n=38,v=[];
  for(let i=0;i<n+4;i++){let k;do k=Math.floor(Math.random()*6);while(k===v.at(-1)||(i==n-1&&k==fine));v.push(k)}
  v[n]=fine;v[n+1]=fine==4?5:4; // accanto a quella giusta c'è sempre la più ambita: un po' di brivido
- const nastro=$('nastro'),G0=$('giro');G0.classList.remove('fermo');nastro.innerHTML=v.map(k=>`<div class="tessera" style="--c:${TESSERE[k][2]}"><b>${TESSERE[k][0]}</b><span>${TESSERE[k][1]}</span></div>`).join('');
- const passo=nastro.children[1].offsetLeft-nastro.children[0].offsetLeft,meta=nastro.children[0].offsetWidth/2,scarto=(Math.random()-.5)*passo*.62,arrivo=n*passo+scarto,parte=2*passo;let t0=performance.now(),prima=-1;
+ const nastro=$('nastro'),G0=$('giro');G0.classList.remove('fermo');nastro.innerHTML=v.map(k=>`<div class="tessera" style="--c:${TESSERE[k][2]}"><b>${TESSERE[k][0]}</b><span data-n="${TESSERE[k][1]}"></span></div>`).join('');
+ const[r0,r1]=[0,1].map(i=>nastro.children[i].getBoundingClientRect()),passo=r1.left-r0.left,meta=r0.width/2,scarto=(Math.random()-.5)*passo*.62,arrivo=n*passo+scarto,parte=2*passo;let t0=performance.now(),prima=-1;
  const D=3600,quadro=t=>{if(mio!=turno)return;let k=Math.max(0,Math.min(1,(t-t0)/D));if(salta&&k<.86){t0=t-D*.86;k=.86;salta=false}
   const e=1-(1-k)**3.6,x=parte+(arrivo-parte)*e,i=Math.round(x/passo);nastro.style.transform=`translateX(${-x-meta}px)`;
   if(i!=prima){prima=i;const c=TESSERE[v[i]][2];G.tinta(c,.16);G0.style.setProperty('--ora',c);if(k>.5)navigator.vibrate?.(8)}
@@ -216,5 +216,5 @@ $('b-oggi').onclick=()=>inizia(oggi());$('b-allena').onclick=()=>inizia(0);$('b-
 $('z-piu').onclick=()=>{riduci(true);G.ingrandisci(2)};$('z-meno').onclick=()=>{riduci(true);G.ingrandisci(.5)};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&B.dataset.vista=='home'&&!B.dataset.scopri)pannello()});
 
-try{const m=await(await fetch('dati/mondo.json?v=18')).json();G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id));$('dritta').hidden=!!leggi('dritta');home()}
+try{const m=await(await fetch('dati/mondo.json?v=19')).json();G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id));$('dritta').hidden=!!leggi('dritta');home()}
 catch(e){console.error(e);B.dataset.vista='home';$('home-nota').textContent=e.message=='webgl'?'Questo browser non riesce a disegnare il mappamondo. Prova con Chrome o Safari aggiornati.':'Il mappamondo non si è caricato. Controlla la connessione e ricarica la pagina.';$('b-oggi').disabled=$('b-allena').disabled=true}

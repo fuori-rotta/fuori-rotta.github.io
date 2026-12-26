@@ -1,5 +1,5 @@
 # Disegna il titolo: lettere morbide (Alegreya Sans SC, OFL) e, al posto della O di ROTTA, il buco nero preso dall'immagine di Massimo.
-# python strumenti/titolo.py strumenti/fonti/titolo.png strumenti/fonti/AlegreyaSansSC-Bold.ttf  ->  img/titolo.webp, img/icona.png
+# python strumenti/titolo.py strumenti/fonti/titolo.png strumenti/fonti/AlegreyaSansSC-Bold.ttf  ->  img/titolo.webp, img/icona.png, img/anello.webp
 import numpy as np,cv2,sys
 from PIL import Image,ImageDraw,ImageFont
 src=np.array(Image.open(sys.argv[1]).convert('RGB')).astype(np.float32)
@@ -62,3 +62,6 @@ o.save('img/titolo.webp',quality=88,method=6);print('titolo',o.size)
 # iconcina: il buco nero
 r=128;i=Image.fromarray(src[CY-r:CY+r,CX-r:CX+r].astype(np.uint8));y,x=np.mgrid[:2*r,:2*r]
 i.putalpha(Image.fromarray((np.clip(r-2-np.hypot(x-r,y-r),0,1)*255).astype(np.uint8)));i.resize((96,96),Image.LANCZOS).save('img/icona.png',optimize=True)
+# anello vuoto per la roulette: solo la luce, il centro e' trasparente
+im,al=buco(R0);L=im.shape[0]//2;y,x=np.mgrid[-L:L,-L:L];d=np.hypot(x,y);al=np.minimum(al,im.max(2)/255)*np.clip((d-97)/9,0,1)
+i=Image.fromarray(np.dstack([im,al*255]).clip(0,255).astype(np.uint8)).crop((L-240,L-240,L+240,L+240));i.save('img/anello.webp',quality=86,method=6)
