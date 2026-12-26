@@ -32,7 +32,7 @@ h4{font:800 1.15rem/1.2 var(--titolo);margin:1rem 0 .25rem}
 /* tasti della stessa materia del titolo: pieni, lisci, senza bordo; il principale (uno per schermata) e' chiaro come le lettere e ha il buco nero in fondo */
 .btn{position:relative;min-height:3.5rem;padding:.5rem 1.5rem;border-radius:1.3rem;font:700 1.24rem/1.02 var(--punte);letter-spacing:.055em;word-spacing:.08em;text-transform:uppercase;text-align:center;transition:transform .1s,filter .15s}
 .pieno{--buco:4.9rem;padding-right:4.1rem;color:#0b2146;background:radial-gradient(circle at calc(100% - 1.95rem) 50%,#ffb84d 1.2rem,#ffd793 2.1rem,#fff1d2b3 3.2rem,#fff1d200 5.4rem),linear-gradient(#fff 8%,#e3f2ff 48%,#8cc1f5);box-shadow:0 .3rem 1.4rem #02081899}
-.pieno::after{content:"";position:absolute;right:calc(1.95rem - var(--buco)/2);top:50%;width:var(--buco);height:var(--buco);translate:0 -50%;background:url(img/buco.webp?v=34) center/100% no-repeat;pointer-events:none}
+.pieno::after{content:"";position:absolute;right:calc(1.95rem - var(--buco)/2);top:50%;width:var(--buco);height:var(--buco);translate:0 -50%;background:url(img/buco.webp?v=35) center/100% no-repeat;pointer-events:none}
 .vuoto{color:#e9f5ff;background:linear-gradient(#3b6295e6,#203f6ce6);box-shadow:0 .3rem 1.2rem #02081880}
 .btn:hover{filter:brightness(1.06)}
 .btn:active{transform:scale(.97)}
@@ -246,6 +246,11 @@ body:is([data-vista=home],[data-vista=gioco],[data-vista=fine],[data-vista=paesi
 @media (max-width:1049.98px) and (orientation:landscape){#b-suono{right:1rem;top:1rem}:is([data-vista=home],[data-vista=gioco],[data-vista=paesi]) #b-suono{top:7.5rem}}
 @media (max-width:1049.98px) and (orientation:portrait){#b-suono{right:1.25rem;top:calc(1.25rem + var(--sicuro-su))}[data-vista=gioco] #b-suono{top:auto;bottom:calc(12.75rem + var(--sicuro-giu))}[data-fase=esito] #b-suono{display:none!important}}
 @media (max-width:440px) and (orientation:portrait){#b-suono{right:.75rem;top:calc(.75rem + var(--sicuro-su))}[data-vista=gioco] #b-suono{bottom:calc(11.85rem + var(--sicuro-giu))}}
+/* nella pagina iniziale solo il disegnino, tenue e nell'angolo: non deve disturbare il titolo. L'area da toccare resta di 44 punti */
+[data-vista=home] #b-suono[aria-pressed]{background:none;box-shadow:none;color:#a9c4e6;opacity:.5}
+[data-vista=home] #b-suono svg{width:1.1rem;stroke-width:2}
+@media (hover:hover){[data-vista=home] #b-suono[aria-pressed]:hover{opacity:1}}
+@media (max-width:1049.98px) and (orientation:portrait){[data-vista=home] #b-suono{right:.1rem;top:calc(.1rem + var(--sicuro-su))}}
 #fine{z-index:2}
 [data-fase=volo] #finale{visibility:hidden}
 body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
@@ -337,7 +342,7 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 .manca-a b{color:var(--sole)}
 #viaggio ol{position:relative;list-style:none;padding:.9rem var(--lato) .3rem;margin:0 calc(var(--lato)*-1);display:flex;gap:.2rem;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;touch-action:pan-x pan-y;-webkit-mask:linear-gradient(90deg,transparent,#000 1.4rem calc(100% - 1.4rem),transparent);mask:linear-gradient(90deg,transparent,#000 1.4rem calc(100% - 1.4rem),transparent)}
 #viaggio ol li{flex:none;width:5.6rem;justify-content:flex-start;font-size:.9rem;font-weight:600;line-height:1.12;color:#8fa6c4}
-#viaggio ol i{width:3.7rem;height:3.7rem;margin-bottom:.25rem;background:url(img/tappe/tutte.webp?v=34) 0 0/600% 400%;filter:grayscale(.85) brightness(.5)}
+#viaggio ol i{width:3.7rem;height:3.7rem;margin-bottom:.25rem;background:url(img/tappe/tutte.webp?v=35) 0 0/600% 400%;filter:grayscale(.85) brightness(.5)}
 #viaggio ol .presa{color:#eaf3ff}
 #viaggio ol .presa i{filter:none}
 #viaggio ol .qui{color:var(--sole)}
