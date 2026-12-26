@@ -6,17 +6,23 @@
 <title>Fuori Rotta: il gioco dei paesi più insoliti</title>
 <meta name="description" content="Cinque domande di geografia al giorno. Trova il paese giusto sul mappamondo: più è insolito, più punti fai.">
 <meta name="theme-color" content="#060d1c">
-<link rel="icon" type="image/png" href="img/icona.png?v=37">
+<link rel="manifest" href="app.webmanifest">
+<link rel="apple-touch-icon" href="img/app-apple.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fuori Rotta">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="icon" type="image/png" href="img/icona.png?v=38">
 <link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/alegreya-sc-bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=37">
+<link rel="stylesheet" href="style.css?v=38">
 </head>
 <body data-vista="carico">
 <canvas id="globo" aria-label="Mappamondo da girare"></canvas>
 <canvas id="segni" aria-hidden="true"></canvas>
 
 <main id="home" class="vista">
-  <h1 id="logo"><img src="img/titolo.webp?v=37" alt="Fuori Rotta" width="1000" height="468" fetchpriority="high"></h1>
+  <h1 id="logo"><img src="img/titolo.webp?v=38" alt="Fuori Rotta" width="1000" height="468" fetchpriority="high"></h1>
   <div class="scheda" id="pannello">
     <p class="motto">Trova il paese giusto. Meglio ancora, quello a cui non pensa nessuno.</p>
     <div class="livelli" id="livelli" role="group" aria-label="Chi gioca?"></div>
@@ -67,6 +73,6 @@
 <div id="viaggio" role="dialog" aria-label="Il mio viaggio" hidden></div>
 <div id="calendario" role="dialog" aria-label="Calendario delle spedizioni" hidden></div>
 <div id="avviso" role="status"></div>
-<script type="module" src="js/gioco.js?v=37"></script>
+<script type="module" src="js/gioco.js?v=38"></script>
 </body>
 </html>

@@ -1,0 +1,59 @@
+// I salvataggi da portare altrove: un file con tutto il viaggio, da mandare o conservare, e il suo ritorno. Anche l'app: installazione e gioco senza internet.
+// gioco.js passa in C quello che serve. Il file arriva da fuori: si ricostruisce pezzo per pezzo e si tiene solo cio' che il gioco riconosce.
+const ha=Object.hasOwn,intero=(x,a,b)=>Number.isInteger(x)&&x>=a&&x<=b;
+const TOCCO=matchMedia('(pointer:coarse)'),APPLE=/iPhone|iPad|iPod/.test(navigator.userAgent)||/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1;
+export const APP=matchMedia('(display-mode:standalone)').matches||navigator.standalone===true;
+
+// --- riquadro con una domanda e uno o due tasti ---
+export function chiedi(titolo,html,tasti){document.getElementById('riparti')?.remove();const d=document.createElement('div');d.id='riparti';d.setAttribute('role','dialog');d.setAttribute('aria-label',titolo);
+ d.innerHTML=`<div class="scheda"><h2>${titolo}</h2>${html}<div class="tasti">${tasti.map(([t],i)=>`<button class="btn ${i?'vuoto':'pieno'}" data-r="${i}">${t}</button>`).join('')}</div></div>`;
+ d.onclick=e=>{const b=e.target.closest('[data-r]');if(!b&&e.target!=d)return;d.remove();if(b)tasti[b.dataset.r][1]?.()};document.body.append(d);d.querySelector('.btn').focus({preventScroll:true})}
+
+// --- salva ---
+export function pacco(C){const partite={},v=C.registra();for(const n in v)for(const lv in v[n]){const s=C.leggi(`partita-${lv}-${n}`);if(s?.fatta)partite[lv+'-'+n]=s}
+ return{gioco:'fuori-rotta',formato:1,viaggio:v,partite,serie:Object.fromEntries(Object.keys(C.LV).map(l=>[l,C.leggi('storia-'+l)])),trofei:C.leggi('trofei')||{},visti:C.leggi('visti')||[]}}
+export async function salva(C){const g=new Date,nome=`Fuori-Rotta-viaggio-${g.getDate()}-${g.getMonth()+1}-${g.getFullYear()}.txt`,
+ f=new File([`Il mio viaggio di Fuori Rotta. Per riprenderlo su un altro telefono o computer: apri ${location.origin+location.pathname} poi "Il mio viaggio", "Riprendi un viaggio", e scegli questo file.\n\n`+JSON.stringify(pacco(C))],nome,{type:'text/plain'});
+ if(TOCCO.matches&&navigator.canShare?.({files:[f]}))try{return await navigator.share({files:[f]})}catch(e){if(e.name=='AbortError')return}
+ const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=nome;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);
+ chiedi('Viaggio salvato',`<p>Il file <b>${nome}</b> è tra i file scaricati. Mandalo dove vuoi, per esempio con WhatsApp o per mail: sull'altro dispositivo apri Il mio viaggio e premi <b>Riprendi un viaggio</b>.</p>`,[['Ho capito']])}
+
+// --- riprendi ---
+export function leggiPacco(C,testo){const i=testo.indexOf('{'),d=JSON.parse(testo.slice(i));if(i<0||d?.gioco!='fuori-rotta'||d.formato!==1||!d.viaggio||typeof d.viaggio!='object')throw Error('file');
+ const v={},partite={},oggi=C.oggi();
+ for(const n of Object.keys(d.viaggio))if(/^[1-9]\d{0,4}$/.test(n)&&+n<=oggi)for(const lv in C.LV){const p=d.viaggio[n]?.[lv];if(!intero(p,0,500))continue;(v[n]??={})[lv]=p;
+  const s=d.partite?.[lv+'-'+n];if(s&&Array.isArray(s.q)&&Array.isArray(s.r)&&s.q.length&&s.q.length==s.r.length&&s.q.every(q=>typeof q=='string'&&ha(C.DQ,q))){
+   const r=s.r.map(x=>{const y={p:ha(C.P,x?.p)?x.p:null,l:intero(x?.l,0,4)?x.l:null};if(!y.p)y.l=null;if(y.p&&ha(C.T,x.t))y.t=x.t;return y});
+   if(C.totale(r)===p)partite[lv+'-'+n]={giorno:+n,lv,...(s.recupero===true?{recupero:true}:{}),q:[...s.q],r,t0:null,fatta:true}}}
+ const serie={};for(const lv in C.LV){const s=d.serie?.[lv];if(intero(s?.ultimo,1,oggi)&&intero(s.serie,1,s.ultimo))serie[lv]={serie:s.serie,ultimo:s.ultimo,record:intero(s.record,0,500)?s.record:0}}
+ return{v,partite,serie,visti:Array.isArray(d.visti)?d.visti.filter(x=>typeof x=='string'&&x.length<80).slice(-2e4):[]}}
+// i giorni gia' giocati qui restano come sono; si aggiungono solo quelli che mancano. Rifarlo con lo stesso file non cambia niente
+export const nuovi=(C,d)=>{const v=C.registra();return Object.keys(d.v).flatMap(n=>Object.keys(d.v[n]).filter(lv=>v[n]?.[lv]==null).map(lv=>[n,lv]))};
+export function unisci(C,d){const l=nuovi(C,d),v=C.registra(),t=C.leggi('trofei')||{},sc=(k,x)=>{C.scrivi(k,x);if(JSON.stringify(C.leggi(k))!=JSON.stringify(x))throw Error('memoria')};
+ for(const[n,lv]of l){const s=d.partite[lv+'-'+n];if(s){sc(`partita-${lv}-${n}`,s);for(const id of C.vinti(s))t[id]=(t[id]||0)+1}else localStorage.removeItem(`fuorirotta-partita-${lv}-${n}`)}
+ for(const[n,lv]of l)(v[n]??={})[lv]=d.v[n][lv];
+ sc('viaggio',v);sc('trofei',t); // il viaggio per ultimo: se la memoria e' piena si puo' riprovare senza contare niente due volte
+ for(const lv in C.LV){const gg=Object.keys(v).map(Number).filter(n=>v[n][lv]!=null);if(!gg.length)continue;
+  // giorni di fila: quelli giocati nel loro giorno, contati sulle partite unite
+  const veri=new Set(gg.filter(n=>{const s=C.leggi(`partita-${lv}-${n}`);return s?.fatta&&!s.recupero})),u=Math.max(0,...veri);let k=0;while(veri.has(u-k))k++;
+  const m=[C.leggi('storia-'+lv),d.serie[lv],k&&{serie:k,ultimo:u}].filter(Boolean).sort((a,b)=>b.ultimo-a.ultimo||b.serie-a.serie)[0];if(m)C.scrivi('storia-'+lv,{serie:m.serie,ultimo:m.ultimo,record:Math.max(...gg.map(n=>v[n][lv]))})}
+ const qui=C.leggi('visti')||[],s=new Set(qui);C.scrivi('visti',[...d.visti.filter(x=>!s.has(x)),...qui]);C.scrivi('guida',1);return l.length}
+export function riprendi(C,fatto){const i=document.createElement('input');i.type='file';if(APPLE)i.accept='.txt,text/plain';i.hidden=true;document.body.append(i);
+ i.onchange=async()=>{const f=i.files[0];i.remove();if(!f)return;let d;try{if(f.size>3e7)throw 0;d=leggiPacco(C,await f.text())}catch{return chiedi('Non è un viaggio',`<p>Questo file non è un viaggio di Fuori Rotta. Cerca quello che si chiama <b>Fuori-Rotta-viaggio</b>, con la data in fondo.</p>`,[['Scegli un altro file',()=>riprendi(C,fatto)],['Annulla']])}
+  const n=Object.values(d.v).flatMap(Object.values),k=nuovi(C,d).length,qui=Object.values(C.registra()).flatMap(Object.values).length,sp=x=>x==1?'1 spedizione':x+' spedizioni';
+  if(!k)return chiedi(n.length?'Hai già tutto':'Viaggio vuoto',`<p>${n.length?'Le spedizioni di questo file ci sono già tutte su questo dispositivo.':'In questo file non c\'è ancora nessuna spedizione.'}</p>`,[['Va bene']]);
+  chiedi('Riprendo questo viaggio?',`<p>Nel file ci sono <b>${sp(n.length)}</b>, a <b>${C.distanza(n)}</b> dalla Terra.${qui?` Su questo dispositivo ne hai già ${qui}: ${qui==1?'resta com\'è':'restano come sono'} e aggiungo ${k==1?'quella che manca':`le ${k} che mancano`}.`:''}</p>`,[['Riprendi',()=>{try{const m=unisci(C,d);fatto(m==1?'Fatto: 1 spedizione aggiunta':`Fatto: ${m} spedizioni aggiunte`)}catch{chiedi('Memoria piena','<p>Il browser non ha più spazio per salvare. Libera un po\' di memoria e riprova: non hai perso niente.</p>',[['Ho capito']])}}],['Annulla']])};
+ i.oncancel=()=>i.remove();i.click()}
+
+// --- l'app ---
+let invito=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();invito=e});addEventListener('appinstalled',()=>{invito=null;tutto()});
+export const siInstalla=()=>!APP&&(!!invito||APPLE);
+export function installa(C){if(invito&&!APPLE){const e=invito;invito=null;return e.prompt()}
+ chiedi('Metti il gioco sul telefono',`<ol><li>Premi il tasto <b>Condividi</b> del browser, il quadrato con la freccia in su. Se non lo vedi, è dentro i tre puntini.</li><li>Scorri e scegli <b>Aggiungi alla schermata Home</b>.</li><li>Premi <b>Aggiungi</b>.</li></ol>${Object.keys(C.registra()).length?'<p>Prima salva il tuo viaggio: l\'app potrebbe partire da zero. Poi, dentro l\'app, premi <b>Riprendi un viaggio</b>.</p>':''}`,[['Ho capito']])}
+const tutto=()=>navigator.serviceWorker?.ready.then(r=>r.active?.postMessage('tutto'));
+// si attiva online; in locale solo con ?app, altrimenti durante le prove si vedrebbero i file vecchi
+export function avviaApp(libero){if(APP)navigator.storage?.persist?.().catch(()=>{});if(!('serviceWorker'in navigator)||/^(localhost|127\.)/.test(location.hostname)&&!new URLSearchParams(location.search).has('app'))return;
+ const c=navigator.serviceWorker;let prima=!!c.controller,nuova=false,r=null;c.addEventListener('controllerchange',()=>{nuova=prima;prima=true;if(APP)tutto()});
+ c.register('sw.js',{updateViaCache:'none'}).then(x=>{r=x;if(APP)tutto()},e=>console.warn(e));
+ // versione nuova: si passa a quella tornando sul gioco, e solo se si e' nella pagina iniziale
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)return;if(nuova&&libero())location.reload();else r?.update().catch(()=>{})})}

@@ -1,12 +1,13 @@
 // Fuori Rotta: regole, schermate e salvataggi.
-import{PAESI}from'../dati/paesi.js?v=37';
-import{TERRITORI}from'../dati/territori.js?v=37';
-import{perche,ripete,giusta,percheTerritorio}from'./perche.js?v=37';
-import{INIZIO,oggi,delGiorno,aCaso,chiavi,TUTTE}from'./giorni.js?v=37';
-import*as V from'./spazio.js?v=37';
-import*as S from'./suoni.js?v=37';
-import*as G from'./globo.js?v=37';
-import*as GU from'./guida.js?v=37';
+import{PAESI}from'../dati/paesi.js?v=38';
+import{TERRITORI}from'../dati/territori.js?v=38';
+import{perche,ripete,giusta,percheTerritorio}from'./perche.js?v=38';
+import{INIZIO,oggi,delGiorno,aCaso,chiavi,TUTTE}from'./giorni.js?v=38';
+import*as V from'./spazio.js?v=38';
+import*as S from'./suoni.js?v=38';
+import*as G from'./globo.js?v=38';
+import*as GU from'./guida.js?v=38';
+import*as SA from'./salva.js?v=38';
 const $=i=>document.getElementById(i),B=document.body;
 const LIV=[['Comune',40,'#4db4ff','🔵'],['Insolito',55,'#3ddc84','🟢'],['Raro',70,'#ffd23f','🟡'],['Rarissimo',85,'#ff8a3d','🟠'],['Introvabile',100,'#a58bff','🟣']];
 const NO='#74808f',SCELTA='#ff7a29',LARGO=matchMedia('(orientation:landscape),(min-width:1050px)');
@@ -77,7 +78,7 @@ async function apriPaese(id){const t=T[id],p=t||P[id],mio=++turno;if(!B.dataset.
  <dl>${p.c?`<div><dt>${t?'Capoluogo':'Capitale'}</dt><dd>${p.c}</dd></div>`:''}${p.p?`<div><dt>Abitanti</dt><dd>${num(tondo(p.p))}</dd></div>`:''}<div><dt>Superficie</dt><dd>${superficie(p)}</dd></div></dl>${t?`<h4>Che posto è</h4><p>${t.u}</p><p class="dati">Non è uno Stato: in partita conta da solo e anche come ${con(P[t.s])}.</p>`:`<h4>La sua storia</h4><p class="storia"></p><h4>Lo sapevi?</h4><p>${p.u}</p>`}`;
  e.scrollTop=0;e.classList.remove('entra');void e.offsetWidth;e.classList.add('entra');centra();G.vola(id,900,{vicino:2500,quieto:true});
  if(t)return;
- try{storie??=(await import('../dati/storie.js?v=37')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
+ try{storie??=(await import('../dati/storie.js?v=38')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
  if(mio==turno)centra()}
 function chiudiPaese(){delete B.dataset.scopri;$('paese').innerHTML=''}
 $('paese').addEventListener('click',e=>{if(e.target.closest('.chiudi'))home(mia_vista)});
@@ -137,8 +138,8 @@ const tondo=n=>{const k=10**Math.max(0,Math.floor(Math.log10(n))-2);return Math.
 $('esito').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id=='b-avanti')return visto!=null?(visto<g.q.length-1?rivedi(visto+1):fine()):g.fatta?fine(true):domanda();G.vola(b.dataset.p,900);const q=DQ[g.q[ind()]];G.segna(b.dataset.p,LIV[q.liv[q.ok.indexOf(b.dataset.p)]][2]);avviso(P[b.dataset.p].n)});
 function serie(){const s=leggi('storia-'+g.lv)||{};if(!g.recupero&&!(s.ultimo>=g.giorno))scrivi('storia-'+g.lv,{serie:s.ultimo==g.giorno-1?(s.serie||0)+1:1,ultimo:g.giorno,record:Math.max(s.record||0,totale(g.r))});
  const t=leggi('trofei')||{};for(const id of vinti())t[id]=(t[id]||0)+1;scrivi('trofei',t)}
-const imprese=()=>{const r=g.r.map((x,i)=>{const a=x.p&&autore(DQ[g.q[i]],x);return{l:x.l,k:a&&(a.k||a.z.split(' ')[0])}});return V.IMPRESE.filter(i=>i.ok(r))};
-const vinti=()=>imprese().map(i=>i.id);
+const imprese=(s=g)=>{const r=s.r.map((x,i)=>{const a=x.p&&autore(DQ[s.q[i]],x);return{l:x.l,k:a&&(a.k||a.z.split(' ')[0])}});return V.IMPRESE.filter(i=>i.ok(r))};
+const vinti=s=>imprese(s).map(i=>i.id);
 
 const voce=(q,o)=>q.r&&q.s!=18&&q.s!=19&&q.s!=21?q.r.find(x=>x[0].includes(o))?.[1]||'':'';
 const riga=(q,x)=>!q.r?maiu(q.t):x.l==null?FAM[q.s][0]:q.s==18?'La sua bandiera':q.s==19?'La sua forma':q.s==20?'Capitale: '+voce(q,x.p):q.s==21?'Trovato sul mappamondo':q.s==22?voce(q,x.p):'Il paese '+voce(q,x.p);
@@ -191,9 +192,9 @@ const tutti=v=>Object.values(v).flatMap(Object.values);
 const data=(n,o)=>new Intl.DateTimeFormat('it-IT',{timeZone:'UTC',...o}).format(INIZIO+(n-1)*864e5);
 let foglio='giorni',mostrati=30,premiati=24;
 // la finestra sullo spazio: a sinistra l'ultima tappa raggiunta, in fondo la prossima, il razzo nel punto esatto della strada. Immagini di strumenti/ritratti.cjs
-const RITRATTO=(t,c)=>`<img class="${c} ${t.r[0]=='c'?'luce':t.r.slice(6)}" src="img/${t.r}.webp?v=37" alt="">`,
+const RITRATTO=(t,c)=>`<img class="${c} ${t.r[0]=='c'?'luce':t.r.slice(6)}" src="img/${t.r}.webp?v=38" alt="">`,
  CIELO=(()=>{let k=77;const c=()=>(k=k*16807%2147483647)/2147483647;return Array.from({length:90},()=>{const g=c();return`<circle cx="${(c()*100).toFixed(1)}%" cy="${(c()*100).toFixed(1)}%" r="${(.4+g*g*1.1).toFixed(2)}" fill="${c()>.8?'#ffe3b8':'#d5e6ff'}" opacity="${(.25+g*.6).toFixed(2)}"/>`}).join('')})();
-const tratta=({A,Z,distanza,manca})=>`<div class="tratta"><div class="spazio" aria-hidden="true"><svg class="cielo">${CIELO}</svg>${RITRATTO(A,'da')}<svg class="via"><path class="resto"/><path class="fatta"/></svg>${Z?`${RITRATTO(Z,'a')}<b class="verso">${Z.n}</b>`:''}<i class="navetta"><u></u><img src="img/volo/razzo.webp?v=37" alt=""></i></div>
+const tratta=({A,Z,distanza,manca})=>`<div class="tratta"><div class="spazio" aria-hidden="true"><svg class="cielo">${CIELO}</svg>${RITRATTO(A,'da')}<svg class="via"><path class="resto"/><path class="fatta"/></svg>${Z?`${RITRATTO(Z,'a')}<b class="verso">${Z.n}</b>`:''}<i class="navetta"><u></u><img src="img/volo/razzo.webp?v=38" alt=""></i></div>
  <p class="quanto${distanza.length>16?' lunga':''}">Sei a <b>${distanza}</b> dalla Terra</p>${Z?`<p class="manca-a">${/^1 /.test(manca)?'Manca':'Mancano'} <b>${manca}</b> per arrivare ${Z.a}</p>`:''}</div>`;
 // la curva si calcola sulla misura vera del riquadro
 let viaggioOra=null;
@@ -211,15 +212,18 @@ function apriViaggio(){const v=registra(),t=leggi('trofei')||{},punti=tutti(v),w
  ${tratta(w)}${w.i?'<button class="btn pieno guarda" data-f="volo">Guarda il viaggio</button>':''}
  <div class="due"><button class="mio-viaggio vai-paesi" data-f="paesi">${MONDINO}<span><b>I miei paesi</b>${Object.keys(raccolta()).length} su ${PAESI.length} trovati</span></button>
  <button class="mio-viaggio vai-paesi" data-f="guida"><svg class="dritto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.500"/><path d="M9.300 9.500a2.800 2.800 0 1 1 4.100 2.500c-1 .5-1.400 1.100-1.400 2.100M12 17v.01"/></svg><span><b>Come si gioca</b>Rivedi il giro guidato</span></button></div>
+ <div class="due sempre">${w.i||giorni.length?`<button class="mio-viaggio vai-paesi" data-f="salva">${LINEA('<path d="M16 20V4M10 9.500L16 3.500L22 9.500M9 14H5.500V28H26.500V14H23"/>')}<span><b>Salva il viaggio</b>Per un altro dispositivo</span></button>`:''}<button class="mio-viaggio vai-paesi" data-f="riprendi">${LINEA('<path d="M16 4V20M10 14.500L16 20.500L22 14.500M5.500 20V28H26.500V20"/>')}<span><b>Riprendi un viaggio</b>Da un file salvato</span></button>
+ ${SA.siInstalla()?`<button class="mio-viaggio vai-paesi installa" data-f="installa">${LINEA('<rect x="9" y="3" width="14" height="26" rx="3"/><path d="M16 9V18M12.500 15L16 18.500L19.500 15M14.500 25H17.500"/>')}<span><b>Installa il gioco</b>Con la sua icona, anche senza internet</span></button>`:''}</div>
  ${w.i?`<p class="nota"><b>${A.n}.</b> ${A.t}</p>`:''}<p class="nota">${!Z?'Hai attraversato tutto l\'universo osservabile.':luce?'Da Voyager 1 in poi le distanze sono enormi: ogni 300 punti arrivi alla tappa dopo, sempre più lontano.':'La strada di tutti i giorni si somma.'}${A.d>6e9?'':' Un\'ora luce è la strada che la luce fa in un\'ora: circa un miliardo di km.'}</p>
  <div class="fogli"><button data-f="giorni" aria-pressed="${foglio=='giorni'}">Giorno per giorno</button><button data-f="trofei" aria-pressed="${foglio=='trofei'}">Trofei: ${P1.filter(x=>x[1]).length}</button></div>
  ${foglio=='giorni'?(giorni.length?elenco+(giorni.length>mostrati?'<button class="ancora" data-f="ancora">Mostra i giorni prima</button>':''):'<p class="vuoto-viaggio">Il razzo è ancora sulla Terra. Gioca la spedizione di oggi per partire.</p>'):GR.map(([n,l])=>`<h4>${n}</h4><ul>${l.slice(0,l.length>40?premiati:99).map(([x,si,no])=>`<li class="${si?'':'manca'}">${x.id?V.icona(x.id):'<i class="ritratto ignoto">?</i>'}<b>${x.n}</b><span>${si?(si>1?`${si} volte`:si===true?'raggiunta':'vinto'):no}</span></li>`).join('')}</ul>${l.length>Math.max(40,premiati)?'<button class="ancora" data-f="premi">Mostra le tappe prima</button>':''}`).join('')}</div>`;$('viaggio').hidden=false;rotta(w);V.preparaTutto(punti)}
-$('viaggio').onclick=e=>{if(e.target.id=='viaggio'||e.target.closest('.chiudi'))return $('viaggio').hidden=true;const d=e.target.closest('[data-n]');if(d){$('viaggio').hidden=true;return inizia(+d.dataset.n,d.dataset.l)}const f=e.target.closest('[data-f]')?.dataset.f;if(!f)return;if(f=='volo')return rivivi();if(f=='paesi')return apriPaesi();if(f=='guida'){$('viaggio').hidden=true;return guida()}const y=$('viaggio').firstChild.scrollTop;if(f=='ancora')mostrati+=30;else if(f=='premi')premiati+=48;else foglio=f;apriViaggio();$('viaggio').firstChild.scrollTop=y};
-addEventListener('keydown',e=>{if(e.key=='Escape')if(B.dataset.vista=='paesi')indietro();else $('viaggio').hidden=$('calendario').hidden=true});$('b-viaggio').onclick=()=>{foglio='giorni';mostrati=30;premiati=24;apriViaggio()};
+$('viaggio').onclick=e=>{if(e.target.id=='viaggio'||e.target.closest('.chiudi'))return $('viaggio').hidden=true;const d=e.target.closest('[data-n]');if(d){$('viaggio').hidden=true;return inizia(+d.dataset.n,d.dataset.l)}const f=e.target.closest('[data-f]')?.dataset.f;if(!f)return;if(f=='volo')return rivivi();if(f=='paesi')return apriPaesi();if(f=='guida'){$('viaggio').hidden=true;return guida()}if(f=='salva')return SA.salva(CS);if(f=='riprendi')return SA.riprendi(CS,m=>{pannello();apriViaggio();avviso(m)});if(f=='installa')return SA.installa(CS);const y=$('viaggio').firstChild.scrollTop;if(f=='ancora')mostrati+=30;else if(f=='premi')premiati+=48;else foglio=f;apriViaggio();$('viaggio').firstChild.scrollTop=y};
+addEventListener('keydown',e=>{if(e.key=='Escape')if($('riparti'))$('riparti').remove();else if(B.dataset.vista=='paesi')indietro();else $('viaggio').hidden=$('calendario').hidden=true});$('b-viaggio').onclick=()=>{foglio='giorni';mostrati=30;premiati=24;apriViaggio()};
 // --- i miei paesi: tutti quelli indovinati nelle spedizioni (l'Allenamento non conta), presi dalle partite salvate. I tre livelli insieme ---
 // {paese:{l: rarita' migliore, v:[{n: giorno, lv: livello, q: domanda, l, t}]}}
 function raccolta(){const R={};try{for(let i=0;i<localStorage.length;i++){const m=/^fuorirotta-partita-([bra])-(\d+)$/.exec(localStorage.key(i)),s=m&&leggi(`partita-${m[1]}-${m[2]}`);if(!Array.isArray(s?.r))continue;s.r.forEach((x,j)=>{if(!P[x.p]||!LIV[x.l])return;const o=R[x.p]??={l:-1,v:[]};o.l=Math.max(o.l,x.l);o.v.push({n:+m[2],lv:m[1],q:s.q[j],l:x.l,x})})}}catch{}
  for(const k in R)R[k].v.sort((a,b)=>b.n-a.n);return R}
+const CS={leggi,scrivi,LV,DQ,P,T,totale,oggi,registra,vinti,distanza:p=>V.viaggio(p).distanza};
 let mioPaese=null,mioCont=null,daFine=false,mie={};
 const CONT={Africa:[18,3,1.5],America:[-84,8,1.15],Asia:[92,30,1.5],Europa:[16,53,2.5],Oceania:[152,-22,1.6]},MONDINO=`<svg class="dritto" viewBox="0 0 32 32" fill="none" stroke="#a5e4ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="12"/><path d="M4 16H28M16 4C8.500 11 8.500 21 16 28C23.500 21 23.500 11 16 4"/><circle cx="21.500" cy="11" r="2.600" fill="#ffc565" stroke="#ffc565"/></svg>`,
  INDIETRO='<button class="tondo chiudi" aria-label="Indietro"><svg viewBox="0 0 24 24"><path d="M14.500 5l-7 7 7 7"/></svg></button>',anello=(k,t)=>`<i class="anello${k>=1?' pieno-a':''}" style="--k:${Math.min(1,k)*360}deg">${k>=1?'<svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>':t}</i>`;
@@ -288,5 +292,14 @@ function chiediProve(){const d=document.createElement('div');d.id='riparti';d.se
  d.innerHTML=`<div class="scheda"><h2>Azzero le prove?</h2><p>Tolgo da questo dispositivo le spedizioni del 25 e del 26 dicembre, in tutti e tre i livelli, con i loro punti e trofei. Poi le potrai rigiocare.</p><div class="tasti"><button class="btn pieno" data-r="si">Azzera</button><button class="btn vuoto" data-r="no">Lascia tutto</button></div></div>`;
  d.onclick=e=>{const r=e.target.closest('[data-r]')?.dataset.r;if(!r)return;if(r=='si'){togliProve();pannello();avviso('Fatto: le prove sono state tolte')}via()};B.append(d)}
 
-try{const m=await(await fetch('dati/mondo.json?v=37')).json();G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id));$('dritta').hidden=!!leggi('dritta');home();if(new URLSearchParams(location.search).has('riparti'))chiediProve();else if(nuovo())guida();setTimeout(V.preparaPremi,1500)}
+// --- il tasto indietro del telefono: chiude quello che e' aperto e torna alla pagina iniziale; da li' esce dal gioco ---
+const dentro=()=>!!$('riparti')||GU.attiva()||!$('viaggio').hidden||!$('calendario').hidden||!!B.dataset.scopri||!['home','carico'].includes(B.dataset.vista);
+let torno=false;const allinea=()=>{const d=dentro();if(d&&!history.state?.d)history.pushState({d:1},'');else if(!d&&history.state?.d){torno=true;history.back()}};
+function unPasso(){if($('riparti'))return $('riparti').remove();if(GU.attiva())return document.querySelector('#guida .salta,#guida .btn')?.click();if(!$('viaggio').hidden)return $('viaggio').hidden=true;if(!$('calendario').hidden)return $('calendario').hidden=true;
+ const v=B.dataset.vista;if(v=='paesi')return indietro();if(v=='gioco'&&visto!=null)return fine();if(v=='fine'&&$('b-home'))return $('b-home').click();if(v=='home')return home(mia_vista);home()}
+addEventListener('popstate',()=>{if(torno)torno=false;else if(dentro())unPasso();setTimeout(allinea,60)});
+for(const e of['click','keyup'])document.addEventListener(e,()=>setTimeout(allinea,80));
+
+SA.avviaApp(()=>!dentro());
+try{const m=await(await fetch('dati/mondo.json?v=38')).json();G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id));$('dritta').hidden=!!leggi('dritta');home();if(new URLSearchParams(location.search).has('riparti'))chiediProve();else if(nuovo())guida();setTimeout(allinea,60);setTimeout(V.preparaPremi,1500)}
 catch(e){console.error(e);B.dataset.vista='home';$('home-nota').textContent=e.message=='webgl'?'Questo browser non riesce a disegnare il mappamondo. Prova con Chrome o Safari aggiornati.':'Il mappamondo non si è caricato. Controlla la connessione e ricarica la pagina.';$('b-oggi').disabled=$('b-allena').disabled=true}
