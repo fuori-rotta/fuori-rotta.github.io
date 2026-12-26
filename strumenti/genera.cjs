@@ -185,6 +185,9 @@ const CUR={};{let k;for(const R of fs.readFileSync(path.join(__dirname,'curiose.
  const ok=[...new Set(pp.split(' ').map(c=>{if(c[0]=='*'){c=c.slice(1);sor.add(c)}if(!P[c])throw Error(i+' '+c);return c}))].sort((a,b)=>sor.has(a)-sor.has(b)||P[b].fama-P[a].fama),m=ok.length;
  const z=m-sor.size,molte=sor.size>=m/5;// se le sorprese bastano per l'Introvabile, le altre si dividono le quattro rarita' sotto
  k={id:'cur-'+i,s,t,n,ok,liv:ok.map((o,j)=>sor.has(o)?4:molte?Math.floor(j*4/z):Math.min(4,Math.floor(j*5/m))),l:LV[l],c:1};Q.push(k);CUR[k.id]=sp?{'*':sp}:{}}}
+// risposte approfondite (quale, dove, quando): le automatiche riempiono i vuoti, quelle a mano vincono su tutto
+for(const[f,vince]of[['approfondite.txt',false],['approfondite-mano.txt',true]]){let k;const O=Object.fromEntries(Q.filter(q=>q.c).map(q=>[q.id,q]));for(const R of fs.readFileSync(path.join(__dirname,f),'utf8').trim().split(/\r?\n/)){if(!R||R[0]=='#')continue;
+ if(R[0]=='@'){k=O['cur-'+R.slice(1)];if(!k)throw Error(f+' '+R);continue}const[c,t]=R.slice(1).split('|');if(R[0]!='>'||!t||!k.ok.includes(c))throw Error(f+' '+k.id+' '+R);if(vince||!CUR[k.id][c])CUR[k.id][c]=t}}
 // --- domande da guardare e da indovinare, una per paese ---
 const forme=J('forme.json');
 for(const i of ids){const p=P[i],k=posto[i],d=Math.min(4,Math.floor(k/36)),lv=(b,r,a0=0)=>(k<b?'b':'')+(k<r?'r':'')+(k>=a0?'a':''),uno=(s,id,t,l,x={})=>l&&U.push({id:id+i,s,t,n:'',ok:[i],liv:[d],l,...x});

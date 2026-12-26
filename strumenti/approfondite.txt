@@ -1,0 +1,1673 @@
+# GENERATO da ap-testi.mjs (cartella strumenti/fonti/curiose/cur): non correggere qui, ma in approfondite-mano.txt che vince su questo.
+@li-stadio45
+>IND|Il più grande è il Narendra Modi Stadium, ad Ahmedabad: 132.000 posti. Poi c'è lo Yuva Bharati Krirangan, a Calcutta, con 85.000.
+>PRK|Il più grande è lo stadio Rungrado 1° maggio, a Pyongyang: 113.281 posti. Poi c'è lo stadio Kim Il-sung, a Pyongyang, con 50.000.
+>USA|Il più grande è il Michigan Stadium, ad Ann Arbor: 107.601 posti. Poi c'è il Beaver Stadium, con 106.572.
+>AUS|Il più grande è il Melbourne Cricket Ground: 100.024 posti. Poi c'è lo Stadium Australia, a Sydney, con 82.500.
+>ESP|Il più grande è il Camp Nou, a Barcellona: 99.354 posti. Poi c'è lo stadio Santiago Bernabéu, a Madrid, con 83.186.
+>ZAF|Il più grande è il Soccer City Stadium, a Johannesburg: 94.736 posti. Poi c'è l'Ellis Park Stadium, a Johannesburg, con 62.567.
+>EGY|Il più grande è lo stadio Misr, a Nuova Capitale: 93.940 posti. Poi c'è lo stadio Borg El Arab, ad Alessandria d'Egitto, con 86.000.
+>GBR|Il più grande è lo stadio di Wembley, a Londra: 90.000 posti. Poi c'è lo stadio di Twickenham, a Londra, con 82.000.
+>QAT|Il più grande è lo stadio Iconico di Lusail: 88.966 posti. Poi c'è lo stadio Al-Bayt, ad Al Khor, con 70.736.
+>MEX|Il più grande è lo stadio Azteca, a Città del Messico: 87.523 posti. Poi c'è lo stadio olimpico universitario, a Città del Messico, con 63.186.
+>MYS|Il più grande è lo stadio nazionale di Bukit Jalil, a Kuala Lumpur: 87.500 posti. Poi c'è il Sultan Mizan Zainal Abidin Stadium, a Kuala Terengganu, con 50.000.
+>ARG|Il più grande è lo stadio Monumental Antonio Vespucio Liberti, a Buenos Aires: 85.018 posti. Poi c'è lo stadio Alberto José Armando, a Buenos Aires, con 57.200.
+>IRL|Il più grande è il Croke Park, a Dublino: 82.300 posti. Poi c'è il Semple Stadium, a Thurles, con 55.000.
+>IDN|Il più grande è il Jakarta International Stadium, a Giacarta: 82.000 posti. Poi c'è lo stadio Gelora Bung Karno, a Giacarta, con 77.193.
+>DEU|Il più grande è il Westfalenstadion, a Dortmund: 81.365 posti. Poi c'è l'Allianz Arena, a Monaco di Baviera, con 75.024.
+>FRA|Il più grande è lo Stade de France, a Saint-Denis: 81.338 posti. Poi c'è lo stadio Vélodrome, a Marsiglia, con 67.344.
+>RUS|Il più grande è lo stadio Lužniki, a Mosca: 81.000 posti. Poi c'è lo stadio San Pietroburgo, con 68.134.
+>PER|Il più grande è lo stadio Monumentale, a Lima: 80.093 posti. Poi c'è lo stadio nazionale del Perù, a Lima, con 53.086.
+>ITA|Il più grande è lo stadio Giuseppe Meazza, a Milano: 80.018 posti. Poi c'è lo stadio olimpico, a Roma, con 70.634.
+>CHN|Il più grande è lo stadio del Centro olimpico del Guangdong, a Canton: 80.012 posti. Poi c'è lo stadio nazionale di Pechino, con 80.000.
+>COD|Il più grande è lo Stade des Martyrs, a Kinshasa: 80.000 posti. Poi c'è lo Stade Tata Raphaël, a Kinshasa, con 60.000.
+>IRN|Il più grande è lo stadio Azadi, a Teheran: 78.116 posti. Poi c'è il Naghsh-e Jahan Stadium, a Esfahan, con 75.000.
+>TUR|Il più grande è lo stadio olimpico Atatürk, a Istanbul: 77.563 posti. Poi c'è lo stadio Ali Sami Yen, a Istanbul, con 52.652.
+>MAR|Il più grande è lo stadio di Tangeri: 75.000 posti. Poi c'è lo stadio Moulay Abdallah, a Rabat, con 69.500.
+>BRA|Il più grande è lo stadio Maracanã, a Rio de Janeiro: 73.139 posti. Poi c'è lo stadio nazionale Mané Garrincha, a Brasilia, con 69.910.
+>JPN|Il più grande è lo stadio internazionale di Yokohama: 72.327 posti. Poi c'è lo stadio nazionale del Giappone, a Tokyo, con 67.750.
+>GRC|Il più grande è lo stadio olimpico Spyros Louīs, ad Atene: 72.080 posti. Poi c'è lo stadio Panathinaiko, ad Atene, con 45.000.
+>UKR|Il più grande è lo stadio olimpico, a Kiev: 70.050 posti. Poi c'è la Donbass Arena, a Donec'k, con 52.518.
+>KOR|Il più grande è lo stadio olimpico, a Seul: 68.900 posti. Poi c'è il Seoul World Cup Stadium, a Seul, con 66.806.
+>AZE|È lo stadio olimpico, a Baku: 68.700 posti.
+>PRT|Il più grande è lo stadio da Luz, a Lisbona: 68.100 posti. Poi c'è lo stadio José Alvalade, a Lisbona, con 52.095.
+>HUN|È il Puskás Aréna, a Budapest: 67.215 posti.
+>COL|Il più grande è lo stadio metropolitano Roberto Meléndez, a Barranquilla: 65.000 posti. Poi c'è lo stadio Atanasio Girardot, a Medellín, con 44.863.
+>SOM|È il Mogadishu Stadium, a Mogadiscio: 65.000 posti.
+>IRQ|È lo stadio internazionale di Bassora: 65.000 posti.
+>MWI|È il Kamuzu Stadium, a Blantyre: 65.000 posti.
+>TUN|È lo stadio Hammadi Agrebi, a Radès: 65.000 posti.
+>LBY|Il più grande è lo stadio 11 giugno, a Tripoli: 65.000 posti. Poi c'è lo stadio 28 marzo, a Bengasi, con 40.000.
+>SAU|Il più grande è lo stadio Città dello sport Re Abd Allah, a Gedda: 65.000 posti. Poi c'è lo stadio internazionale Re Fahd, a Riad, con 58.398.
+>DZA|Il più grande è lo stadio 5 luglio 1962, ad Algeri: 64.200 posti. Poi c'è il 19 May 1956 Stadium, ad Annaba, con 56.000.
+>URY|Il più grande è lo stadio del Centenario, a Montevideo: 60.235 posti. Poi c'è lo stadio Campeón del Siglo, a Montevideo, con 40.700.
+>COG|È lo Stade Municipal de Kintélé, a Brazzaville: 60.055 posti.
+>CIV|Il più grande è lo stadio olimpico Alassane Ouattara, ad Abidjan: 60.012 posti. Poi c'è lo stadio Bouaké, con 40.000.
+>ETH|Il più grande è il Bahir Dar Stadium, a Bahar Dar: 60.000 posti. Poi c'è lo stadio dei Tigrè, a Macallè, con 60.000.
+>TZA|È il Benjamin Mkapa Stadium, a Dar es Salaam: 60.000 posti.
+>KWT|È lo stadio internazionale Jaber Al-Ahmad, ad Al Kuwait: 60.000 posti.
+>KHM|È il Morodok Techo National Stadium, a Phnom Penh: 60.000 posti.
+>NGA|Il più grande è lo stadio nazionale di Abuja, ad Abuja: 60.000 posti. Poi c'è lo stadio nazionale, a Lagos, con 45.000.
+>ZMB|Il più grande è lo stadio nazionale degli Eroi, a Lusaka: 60.000 posti. Poi c'è il Levy Mwanawasa Stadium, a Ndola, con 44.000.
+>ZWE|È il National Sports Stadium, a Harare: 60.000 posti.
+>CMR|Il più grande è lo stadio Paul Biya, a Yaoundé: 60.000 posti. Poi c'è il Complesso polisportivo di Japoma, a Douala, con 50.000.
+>SEN|È lo stadio Léopold Sédar Senghor, a Dakar: 60.000 posti.
+>ECU|Il più grande è lo stadio monumentale Isidro Romero Carbo, a Guayaquil: 59.283 posti. Poi c'è lo stadio Rodrigo Paz Delgado, a Quito, con 41.575.
+>POL|Il più grande è lo stadio nazionale di Varsavia: 58.580 posti. Poi c'è lo stadio della Slesia, a Chorzów, con 55.211.
+>CAN|Il più grande è lo stadio del Commonwealth, a Edmonton: 56.302 posti. Poi c'è lo stadio olimpico, a Montréal, con 56.040.
+>NLD|Il più grande è la Johan Cruijff Arena, ad Amsterdam: 55.445 posti. Poi c'è lo stadio Feijenoord, a Rotterdam, con 49.850.
+>ROU|È l'arena Națională, a Bucarest: 55.000 posti.
+>SGP|È lo stadio nazionale: 55.000 posti.
+>CUB|È lo stadio Latino-Americano, all'Avana: 55.000 posti.
+>KEN|È il Moi International Sports Centre, a Nairobi: 55.000 posti.
+>TWN|Il più grande è il World Games Stadium, a Kaohsiung: 55.000 posti. Poi c'è il Taipei Dome, con 40.575.
+>BGR|Il più grande è il Plovdiv Stadium: 55.000 posti. Poi c'è lo stadio nazionale Vasil Levski, a Sofia, con 43.230.
+>ARM|È lo stadio Hrazdan, a Erevan: 54.208 posti.
+>GEO|È lo stadio Boris Paichadze, a Tbilisi: 53.279 posti.
+>SYR|Il più grande è lo stadio internazionale di Aleppo, ad Aleppo: 53.200 posti. Poi c'è il Latakia Sports City Stadium, a Laodicea, con 45.000.
+>VEN|Il più grande è lo stadio Monumental di Maturín: 52.000 posti. Poi c'è lo stadio metropolitano di Mérida, con 42.500.
+>KGZ|È la Biškek Arena: 51.000 posti.
+>SWE|Il più grande è la Strawberry Arena, a Stoccolma: 50.653 posti. Poi c'è l'Ullevi, a Göteborg, con 43.000.
+>BEL|È lo stadio Re Baldovino, a Bruxelles: 50.024 posti.
+>NZL|È l'Eden Park, ad Auckland: 50.000 posti.
+>MLI|È lo stadio 26 marzo, a Bamako: 50.000 posti.
+>AGO|È lo stadio nazionale 11 novembre, a Luanda: 50.000 posti.
+>LBN|È lo stadio Città dello sport Camille Chamoun, a Beirut: 49.500 posti.
+>SRB|È lo stadio Rajko Mitić, a Belgrado: 49.450 posti.
+>PAK|Il più grande è il Jinnah Sports Stadium, a Islamabad: 48.900 posti. Poi c'è il Lahore National Hockey Stadium, con 45.000.
+>CHL|Il più grande è lo stadio nazionale Julio Martínez Prádanos, a Santiago del Cile: 48.665 posti. Poi c'è lo stadio Monumental David Arellano, a Santiago del Cile, con 47.017.
+>AUT|È lo stadio Ernst Happel, a Vienna: 48.500 posti.
+>THA|È lo stadio Rajamangala, a Bangkok: 48.000 posti.
+>RWA|È l'Amahoro National Stadium, a Kigali: 45.508 posti.
+>UGA|È lo stadio nazionale Mandela, a Kampala: 45.202 posti.
+>TKM|È lo stadio olimpico, ad Aşgabat: 45.000 posti.
+>PRY|Il più grande è lo stadio General Pablo Rojas, ad Asunción: 45.000 posti. Poi c'è lo stadio Defensores del Chaco, ad Asunción, con 42.354.
+>MOZ|Il più grande è l'estadio de Machava, a Maputo: 45.000 posti. Poi c'è lo stadio nazionale di Zimpeto, a Maputo, con 42.055.
+>GAB|Il più grande è lo Stade Omar Bongo, a Libreville: 45.000 posti. Poi c'è lo stadio di Angondjé, ad Angondjé, con 40.000.
+>ARE|È lo stadio Città dello sport Zayed, ad Abu Dhabi: 45.000 posti.
+@li-scacchi
+>DNK|Il primo fu Bent Larsen, nel 1956. In tutto il paese ne ha avuti 17.
+>AZE|Il primo fu Magerramov, Elmar, nel 1992. In tutto il paese ne ha avuti 32.
+>IRN|Il primo fu Ehsan Ghaem Maghami, nel 2001. In tutto il paese ne ha avuti 21.
+>UZB|Il primo fu Alexander Graf, nel 1992. In tutto il paese ne ha avuti 26.
+>KAZ|Il primo fu Asanov, Bolat, nel 1994. In tutto il paese ne ha avuti 24.
+>FRA|Il primo fu Ossip Bernstein, nel 1950. In tutto il paese ne ha avuti 56.
+>CUB|Il primo fu Silvino García Martínez, nel 1975. In tutto il paese ne ha avuti 37.
+>HUN|Il primo fu Géza Maróczy, nel 1950. Judit Polgár è considerata la più forte giocatrice di sempre. In tutto il paese ne ha avuti 68.
+>GBR|Il primo fu Jacques Mieses, nel 1950. In tutto il paese ne ha avuti 53.
+>IND|Il primo fu Viswanathan Anand, nel 1988. Viswanathan Anand è stato campione del mondo, e nel 2024 lo è diventato Gukesh, a 18 anni. In tutto il paese ne ha avuti 98.
+>JOR|È Al Khatib Ahmad, Grande Maestro dal 2023.
+>EGY|Il primo fu Ahmed Adly, nel 2005. In tutto il paese ne ha avuti 7.
+>RUS|Il primo fu Isaak Jefremovyč Boleslavs'kyj, nel 1950. Tra i più famosi Garri Kasparov, campione del mondo dal 1985 al 2000. In tutto il paese ne ha avuti 363.
+>NOR|Il primo fu Simen Agdestein, nel 1985. Il più famoso è Magnus Carlsen, campione del mondo dal 2013 al 2023. In tutto il paese ne ha avuti 20.
+>ARM|Il primo fu Aršak Petrosyan, nel 1984. In tutto il paese ne ha avuti 45.
+>UKR|Il primo fu Ėduard Gufel'd, nel 1967. In tutto il paese ne ha avuti 108.
+>SWE|Il primo fu Gideon Ståhlberg, nel 1950. In tutto il paese ne ha avuti 24.
+>QAT|Il primo fu Mohamad Al-Modiahki, nel 1998.
+>BLR|Il primo fu Kovalev, Andrei, nel 1992. In tutto il paese ne ha avuti 22.
+>GRC|Il primo fu Vasileios Kotrōnias, nel 1990. In tutto il paese ne ha avuti 19.
+>TUR|Il primo fu Suat Atalık, nel 1994. In tutto il paese ne ha avuti 17.
+>ESP|Il primo fu Arturo Pomar, nel 1962. In tutto il paese ne ha avuti 52.
+>ARG|Il primo fu Miguel Najdorf, nel 1950. In tutto il paese ne ha avuti 36.
+>TKM|Il primo fu Babakuli Annakov, nel 1998. In tutto il paese ne ha avuti 9.
+>TJK|Il primo fu Magaram Magomedov, nel 1998.
+>SRB|Il primo fu Milan Draško, nel 1993. In tutto il paese ne ha avuti 49.
+>MNE|Il primo fu Milan Draško, nel 1993. In tutto il paese ne ha avuti 30.
+>POL|Il primo fu Akiba Rubinstein, nel 1950. In tutto il paese ne ha avuti 59.
+>PHL|Il primo fu Eugenio Torre, nel 1974. In tutto il paese ne ha avuti 17.
+>PRT|Il primo fu António Antunes, nel 1994.
+>DEU|Il primo fu Friedrich Sämisch, nel 1950. In tutto il paese ne ha avuti 105.
+>IDN|Il primo fu Herman Suradiradja, nel 1978. In tutto il paese ne ha avuti 9.
+>COL|Il primo fu Alonso Zapata, nel 1984. In tutto il paese ne ha avuti 12.
+>ISL|Il primo fu Friðrik Ólafsson, nel 1958. In tutto il paese ne ha avuti 15.
+>BGR|Il primo fu Milko Bobocov, nel 1961. Veselin Topalov è stato campione del mondo. In tutto il paese ne ha avuti 43.
+>USA|Il primo fu Reuben Fine, nel 1950. Il più famoso è Bobby Fischer, campione del mondo nel 1972. In tutto il paese ne ha avuti 98.
+>GEO|Il primo fu Zurab Sturua, nel 1991. In tutto il paese ne ha avuti 31.
+>CAN|Il primo fu Daniel Yanofsky, nel 1964. In tutto il paese ne ha avuti 16.
+>ISR|Il primo fu Yair Kraidman, nel 1976. In tutto il paese ne ha avuti 48.
+>CZE|Il primo fu Jiří Lechtýnský, nel 1982. In tutto il paese ne ha avuti 30.
+>IRL|È Alexander Baburin, Grande Maestro dal 1996.
+>PRY|Il primo fu Axel Bachmann, nel 2007.
+>ROU|Il primo fu Florin Gheorghiu, nel 1965. In tutto il paese ne ha avuti 28.
+>CHN|Il primo fu Ye Rongguang, nel 1990. Ding Liren è stato campione del mondo dal 2023 al 2024. In tutto il paese ne ha avuti 60.
+>AUT|Il primo fu Ernst Grünfeld, nel 1950. In tutto il paese ne ha avuti 12.
+>BRA|Il primo fu Henrique da Costa Mecking, nel 1972. In tutto il paese ne ha avuti 15.
+>ITA|Il primo fu Sergio Mariotti, nel 1974. In tutto il paese ne ha avuti 19.
+>MNG|Il primo fu Khatanbaatar, Bazar, nel 1999. In tutto il paese ne ha avuti 8.
+>NLD|Il primo fu Max Euwe, nel 1950. In tutto il paese ne ha avuti 45.
+>TUN|Il primo fu Slim Bouaziz, nel 1993.
+>BIH|Il primo fu Faruk Bistrić, nel 2003. In tutto il paese ne ha avuti 6.
+>MKD|Il primo fu Vlatko Bogdanovski, nel 1993. In tutto il paese ne ha avuti 8.
+>MDA|Il primo fu Viktor Bologan, nel 1991. In tutto il paese ne ha avuti 10.
+>FIN|Il primo fu Heikki Westerinen, nel 1975. In tutto il paese ne ha avuti 6.
+>SVN|Il primo fu Dražen Sermek, nel 1994. In tutto il paese ne ha avuti 10.
+>HRV|Il primo fu Komljenović, Davorin, nel 1991. In tutto il paese ne ha avuti 20.
+>AUS|Il primo fu Walter Browne, nel 1970. In tutto il paese ne ha avuti 11.
+>CHE|Il primo fu Joseph Gallagher, nel 1990. In tutto il paese ne ha avuti 7.
+>VNM|Il primo fu Đào Thiên Hải, nel 1995. In tutto il paese ne ha avuti 12.
+>LTU|Il primo fu Vladas Mikėnas, nel 1987. In tutto il paese ne ha avuti 13.
+>CHL|Il primo fu Iván Morovic, nel 1986. In tutto il paese ne ha avuti 6.
+>PER|Il primo fu Esteban Canal, nel 1977. In tutto il paese ne ha avuti 12.
+>NZL|È Murray Chandler, Grande Maestro dal 1983.
+>BEL|Il primo fu Albéric O'Kelly de Galway, nel 1956. In tutto il paese ne ha avuti 8.
+>LUX|È Alberto David, Grande Maestro dal 1998.
+>AND|Il primo fu Óscar de la Riva, nel 2004.
+>ALB|È Erald Dervishi, Grande Maestro dal 1998.
+>SVK|Il primo fu Ľubomír Ftáčnik, nel 1980. In tutto il paese ne ha avuti 16.
+>LVA|Il primo fu Edvīns Ķeņģis, nel 1991. In tutto il paese ne ha avuti 13.
+>MEX|Il primo fu Carlos Torre Repetto, nel 1977. In tutto il paese ne ha avuti 8.
+>VEN|Il primo fu Eduardo Iturrizaga, nel 2008.
+>SGP|Il primo fu Wong Meng Kong, nel 1999.
+>CRI|Il primo fu Alejandro Ramírez, nel 2004.
+>DZA|Il primo fu Aimen Rizouk, nel 2007.
+>MAR|È Hicham Hamdouchi, Grande Maestro dal 1994.
+>BGD|Il primo fu Niaz Murshed, nel 1987. In tutto il paese ne ha avuti 5.
+>EST|Il primo fu Mihhail Rõtšagov, nel 1997. In tutto il paese ne ha avuti 7.
+>PAK|È Mir Sultan Khan, Grande Maestro dal 2024.
+>ECU|È Carlos Matamoros Franco, Grande Maestro dal 2002.
+>DOM|È Ramón Mateo, Grande Maestro dal 2008.
+>URY|È Andrés Rodríguez Vila, Grande Maestro dal 1997.
+>ARE|Il primo fu Taleb Moussa, nel 2004.
+>ZMB|È Amon Simutowe, Grande Maestro dal 2009.
+>ZAF|È Kenny Solomon, Grande Maestro dal 2015.
+>TWN|È Song, Raymond, Grande Maestro dal 2023.
+>MYS|È Yeoh, Li Tian, Grande Maestro dal 2025.
+>KGZ|È Leonid Yurtaev, Grande Maestro dal 1996.
+>BOL|È Zambrana, Osvaldo, Grande Maestro dal 2007.
+>MMR|È Zaw Win Lay, Grande Maestro dal 2000.
+@l2-statue
+>IND|La più alta è la statua dell'Unità, nel Gujarat: 182 metri, finita nel 2018. Un'altra è la statua della Fede, 106 metri.
+>CHN|La più alta è Buddha Zhōngyuán, nella contea di Lǔshān: 128 metri, finita nel 2008. Un'altra è Guanyin di Guishan, 99 metri.
+>MMR|La più alta è Laykyun Setkyar, a Monywa: 115,8 metri, finita nel 2008. Un'altra è Statue of Gautama Buddha, 77,9 metri.
+>JPN|La più alta è Ushiku Daibutsu: 100 metri, finita nel 1993. Un'altra è Sendai Kannon, 92 metri.
+>THA|La più alta è Grande Buddha della Thailandia, ad Ang Thong: 93 metri, finita nel 2008. Un'altra è Phra Buddha Chok, 75 metri.
+>RUS|È La Madre Patria chiama!, a Volgograd: 85 metri, finita nel 1967.
+>IDN|La più alta è Garuda Wisnu Kencana statue: 76 metri, finita nel 2018. Un'altra è Jesus Blessed Sibea-bea, 61 metri.
+>VNM|La più alta è Buddha Statue, a Sơn Tây: 72 metri, finita nel 2020.
+>UKR|È Madre Ucraina, a Kiev: 62 metri, finita nel 1981.
+>TWN|La più alta è Maitreya, nella contea di Hsinchu: 56,7 metri, finita nel 2011. Un'altra è Statue of Zheng Chenggong, 54 metri.
+>SEN|È Monumento al Rinascimento africano, a Ouakam: 50 metri, finita nel 2008.
+>MEX|È Guerrero Chimalli, a Chimalhuacán: 50 metri, finita nel 2014.
+>POL|È Our Lady of Mercy, a Konotopie: 40,6 metri, finita nel 2026.
+>LKA|La più alta è Kande Vihara Buddha, ad Aluthgama: 48,8 metri, finita nel 2002. Un'altra è Batamulla Kanda Statue, 41 metri.
+>VEN|È Monumento a la Virgen de la Paz, a Trujillo: 47 metri, finita nel 1983.
+>USA|È la statua della Libertà, a New York: 46 metri, finita nel 1886.
+>BRA|La più alta è Nossa Senhora de Fátima, nella zona di Ceará: 45 metri, finita nel 2016. Un'altra è Santa Rita de Cassia, 42 metri.
+>BOL|È Virgen del Socavon, a Cerro Santa Bárbara: 45 metri, finita nel 2013.
+>NPL|È la statua Kailashnath Mahadev, a Sanga: 43,5 metri, finita nel 2003.
+>MYS|È la statua di Lord Murugan, alle grotte Batu: 42,7 metri, finita nel 2006.
+>BTN|È Buddha Dordenma, a Kuenselphodrang: 42,2 metri, finita nel 2015.
+>TUR|È Maschera di Atatürk, nel distretto di Buca: 42 metri, finita nel 2009.
+>KHM|È Buddha at Peam Mongkol Borey Pagoda: 41,4 metri, finita nel 2021.
+@l2-hotel
+>ARE|Il più alto è il Ciel Tower, a Dubai: 377 metri e 82 piani.
+>CHN|Il più alto è lo Shimao International Plaza, a Shanghai: 333 metri e 60 piani.
+>THA|Il più alto è il Baiyoke Tower II, a Bangkok: 304 metri e 85 piani.
+>TWN|È lo Sky Taipei: 280 metri e 56 piani.
+>SAU|Il più alto è l'Abraj Al Bait, alla Mecca: 279 metri e 58 piani.
+>BHR|È il Four Seasons Hotel, a Manama: 270 metri e 60 piani.
+>IDN|Il più alto è il Raffles Jakarta, a Giacarta: 253,3 metri e 52 piani.
+>MYS|Il più alto è il Wyndham Ion Majestic, a Genting Highlands: 253 metri e 50 piani.
+>KHM|È il Peak Shangri-La, a Phnom Penh: 236 metri e 58 piani.
+>USA|Il più alto è il 1717 Broadway, a New York: 229,4 metri e 68 piani.
+>SGP|Il più alto è lo Swissôtel The Stamford: 226 metri e 73 piani.
+>KOR|Il più alto è il Jeju Dream Hotel Tower: 213 metri e 62 piani.
+>RUS|È l'hotel Ucraina, a Mosca: 206 metri e 34 piani.
+>MEX|È l'hotel Riu Plaza Guadalajara: 204 metri e 42 piani.
+>QAT|È il City Center Hotel, a Doha: 200 metri e 58 piani.
+@l2-dighealte
+>TJK|La più alta è la diga di Usoi, sul fiume Morghab: 567 metri, finita nel 1911.
+>CAN|La più alta è la Barrier, sul fiume Rubble Creek: 500 metri.
+>CHN|La più alta è la diga Shuangjiangkou, sul fiume Dadu: 312 metri, finita nel 2026.
+>CHE|La più alta è la Grande Dixence, sul fiume Grande Dixence: 285 metri, finita nel 1964.
+>GEO|È la diga di Inguri, sul fiume Enguri: 271,5 metri, finita nel 1978.
+>TUR|La più alta è la diga di Yusufeli, sul fiume Çoruh: 270 metri, finita nel 2021.
+>ITA|La più alta è la diga del Vajont, sul fiume Vajont: 261,6 metri, finita nel 1959.
+>MEX|La più alta è la diga Manuel Moreno Torres (Chicoasén), sul fiume Grijalva: 261 metri, finita nel 1980.
+>IND|La più alta è la diga Tehri, sul fiume Bhagirathi: 260,5 metri, finita nel 2006.
+>NZL|È il lago Waikaremoana, sul fiume Waikaretāheke: 250 metri.
+>COL|La più alta è la diga Alberto Lleras (Guavio), sul fiume Guavio: 243 metri, finita nel 1989.
+>ETH|La più alta è la diga Gilgel Gibe III, sul fiume Omo: 243 metri, finita nel 2015.
+>RUS|La più alta è la diga Sayano Shushenskaya, sul fiume Enisej: 242 metri, finita nel 1985.
+>USA|La più alta è la diga di Oroville, sul fiume Feather: 234,7 metri, finita nel 1968.
+>HND|È la diga di El Cajón, sul fiume Humuya: 234 metri, finita nel 1985.
+>IRN|La più alta è la diga Karun-4, sul fiume Karun: 230 metri, finita nel 2010.
+>MNE|È la diga di Mratinje, sul fiume Piva: 220 metri, finita nel 1976.
+>KGZ|È la diga di Toktogul, sul fiume Naryn: 215 metri, finita nel 1974.
+>BRA|La più alta è la diga Irapé, sul fiume Jequitinhonha: 208 metri, finita nel 2006.
+>MYS|La più alta è la diga Bakun, sul fiume Balui: 205 metri, finita nel 2011.
+>ESP|La più alta è la diga di Almendra, sul fiume Tormes: 202 metri, finita nel 1970.
+>AUT|La più alta è la diga Kölnbrein, sul fiume Malta: 200 metri, finita nel 1977.
+>PHL|È la diga di San Roque, sul fiume Agno: 200 metri, finita nel 2003.
+>PRY|È la diga di Itaipú, sul fiume Paraná: 196 metri, finita nel 1984.
+>ISL|È la centrale idroelettrica di Kárahnjúkar, sul fiume Jökulsá á Dal: 193 metri, finita nel 2009.
+>JPN|La più alta è la diga di Kurobe, sul fiume Kurobe: 186 metri, finita nel 1963.
+>LSO|È la diga di Katse, sul fiume Malibamat'so: 185 metri, finita nel 1996.
+>TWN|È la diga Techi, sul fiume Dajia: 181 metri, finita nel 1974.
+>FRA|La più alta è la diga Tignes: 180 metri, finita nel 1952.
+>AUS|La più alta è la diga Dartmouth, sul fiume Mitta Mitta: 180 metri, finita nel 1979.
+>ARG|È la diga di Piedra del Águila, sul fiume Limay: 180 metri, finita nel 1993.
+>UZB|La più alta è la : 180 metri, finita nel 2023.
+>GRC|La più alta è la diga Thissavros, sul fiume Mesta: 172 metri, finita nel 1996.
+>MOZ|È la diga di Cabora Bassa, sul fiume Zambesi: 171 metri, finita nel 1974.
+>ECU|La più alta è la diga di Paute, sul fiume Paute: 170 metri, finita nel 1983.
+>ALB|La più alta è la diga Fierza, sul fiume Drin: 167 metri, finita nel 1978.
+>VEN|È la diga di Guri, sul fiume Caroní: 162 metri, finita nel 1969.
+>CHL|La più alta è la diga di Los Leones, sul fiume Los Leones: 160 metri, finita nel 1999.
+>KEN|È la diga Turkwel, sul fiume Turkwel: 155 metri, finita nel 1991.
+>THA|È la diga Bhumibol, sul fiume Ping: 154 metri, finita nel 1964.
+@capocannonieri
+>ITA|L'ultimo è stato Mateo Retegui, con 25 gol nel campionato 2024-25. Prima di lui Ciro Immobile.
+>ARG|L'ultimo è stato Lautaro Martínez, con 17 gol nel campionato 2025-26. Prima di lui Mauro Icardi.
+>SWE|L'ultimo è stato Zlatan Ibrahimović, con 28 gol nel campionato 2011-12. Prima di lui Gunnar Nordahl.
+>FRA|L'ultimo è stato David Trezeguet, con 24 gol nel campionato 2001-02. Prima di lui Michel Platini.
+>BRA|L'ultimo è stato Márcio Amoroso, con 22 gol nel campionato 1998-99. Prima di lui Luís Vinício.
+>DNK|L'ultimo è stato Harald Nielsen, con 21 gol nel campionato 1963-64. Prima di lui John Hansen.
+>CHE|L'ultimo è stato Ernest Peterly, con 22 gol nel campionato 1909-10. Prima di lui Hans Kämpfer.
+>URY|L'ultimo è stato Edinson Cavani, con 29 gol nel campionato 2012-13. Prima di lui Héctor Puricelli.
+>AUT|L'ultimo è stato Antonio Powolny, con 22 gol nel campionato 1926-27. Prima di lui Heinrich Schönfeld.
+>HUN|L'ultimo è stato István Nyers, con 26 gol nel campionato 1948-49. Prima di lui Ferenc Hirzer.
+>NLD|L'ultimo è stato Marco van Basten, con 25 gol nel campionato 1991-92.
+>UKR|L'ultimo è stato Andrij Ševčenko, con 24 gol nel campionato 2003-04.
+>BIH|È stato Edin Džeko, con 29 gol nel campionato 2016-17.
+>GBR|L'ultimo è stato John Charles, con 28 gol nel campionato 1957-58. Prima di lui Edoardo Bosio.
+>DEU|È stato Oliver Bierhoff, con 27 gol nel campionato 1997-98.
+>PRT|È stato Cristiano Ronaldo, con 29 gol nel campionato 2020-21.
+>NGA|È stato Victor Osimhen, con 26 gol nel campionato 2022-23.
+@li-minareti
+>DZA|Il più alto è quello della grande moschea di Algeri, ad Algeri: 265 metri.
+>MAR|Il più alto è quello della moschea di Hassan II, a Casablanca: 210 metri.
+>IDN|Il più alto è quello di Menara Pemuda dan Perdamaian, a Indramayu: 201 metri.
+>MYS|Il più alto è quello della moschea Sultan Salahuddin Abdul Aziz, a Shah Alam: 142,3 metri.
+>EGY|Il più alto è quello dell'Egypt's Islamic Cultural Center, nella nuova capitale: 140 metri.
+>VEN|Il più alto è quello di Mosque of Sheikh Ibrahim Al-Ibrahim, a Caracas: 113 metri.
+>SAU|Il più alto è quello della moschea del Profeta, a Medina: 105 metri.
+>PAK|Il più alto è quello di Grand Jamia Mosque, Karachi: 99 metri.
+>OMN|Il più alto è quello della grande moschea del sultano Qabus, a Mascate: 91,5 metri.
+>TUR|Il più alto è quello della moschea Selimiye, a Edirne: 70,9 metri.
+>SRB|Il più alto è quello di Delimeđe: 77,2 metri.
+>IND|Il più alto è quello di Qutb Minar, a Delhi: 72,5 metri.
+>BIH|Il più alto è quello di Pećigrad: 71 metri.
+>AFG|Il più alto è quello del minareto di Jam, nel distretto di Shahrak: 65 metri.
+>CZE|Il più alto è quello di Minaret, a Lednice: 62 metri.
+>TKM|Il più alto è quello del minareto Kutlug Timur, a Kunya-Urgench: 60 metri.
+>UZB|Il più alto è quello del minareto Islam Khoja, a Khiva: 56,6 metri.
+>AZE|Il più alto è quello della moschea Juma, a Balakən: 44 metri.
+>KGZ|Il più alto è quello del minareto Uzgen: 27,5 metri.
+>ISR|Il più alto è quello della moschea Mahmoudiya, a Tel Aviv: 18 metri.
+@li-moschee
+>SAU|La più grande è l'Al-Masjid al-Ḥarām, alla Mecca: può accogliere 4.000.000 persone.
+>IRN|La più grande è il santuario dell'Imam Reza, a Mashhad: 267.069 metri quadrati.
+>PAK|La più grande è la moschea Grand Jamia, a Karachi: può accogliere 800.000 persone.
+>ISR|È l'Al-Aqsa, a Gerusalemme: può accogliere 400.000 persone.
+>IDN|La più grande è la moschea Istiqlal, a Giacarta: 93.200 metri quadrati.
+>KAZ|È la moschea Astana Grand, ad Astana: 68.062 metri quadrati.
+>EGY|La più grande è l'Egypt's Islamic Cultural Center, nella nuova capitale.
+>IND|La più grande è la Taj-ul-Masajid, a Bhopal: 23.000 metri quadrati.
+>DZA|La più grande è la moschea 1st November of 1954 Great, a Batna: può accogliere 30.000 persone.
+>MAR|È la moschea di Hassan II, a Casablanca.
+>SYR|È la grande moschea degli Omayyadi, a Damasco.
+>IRQ|È la grande moschea del Venerdì, a Samarra: può accogliere 60.000 persone.
+>YEM|È la moschea Al Saleh, a Sana'a: può accogliere 45.000 persone.
+>BGD|La più grande è la Baitul Mukarram, a Dacca: può accogliere 42.000 persone.
+>ARE|È la gran moschea dello Sceicco Zayed, ad Abu Dhabi: può accogliere 41.000 persone.
+>RUS|La più grande è la moschea Pride of Muslims: può accogliere 30.000 persone.
+>SEN|È la moschea Massalikoul Djinane, a Dakar: può accogliere 30.000 persone.
+>QAT|È la moschea Imam Muhammad ibn Abd al-Wahhab, a Doha: può accogliere 30.000 persone.
+>NGA|È la moschea nazionale di Abuja, ad Abuja: può accogliere 25.000 persone.
+>MYS|La più grande è la moschea Sultan Salahuddin Abdul Aziz, a Shah Alam: può accogliere 24.000 persone.
+>GIN|È la grand Mosque of Conakry: può accogliere 20.000 persone.
+>CHN|È la moschea di Id Kah, a Kashgar: può accogliere 20.000 persone.
+>OMN|È la grande moschea del sultano Qabus, a Mascate: può accogliere 20.000 persone.
+>PHL|La più grande è la moschea Marawi Grand: può accogliere 20.000 persone.
+@li-pennoni
+>EGY|Il pennone è nella nuova capitale: 202 metri, alzato nel 2021. È alto come un palazzo di 63 piani.
+>AZE|Il pennone è a Baku: 195 metri, alzato nel 2024. È alto come un palazzo di 61 piani.
+>RUS|Il pennone è a San Pietroburgo: 175 metri, alzato nel 2023. È alto come un palazzo di 55 piani.
+>SAU|Il pennone è a Gedda: 171 metri, alzato nel 2014. È alto come un palazzo di 53 piani.
+>TJK|Il pennone è a Dušanbe: 165 metri, alzato nel 2011. È alto come un palazzo di 52 piani.
+>PRK|Il pennone è a Kijŏng-dong: 160 metri, alzato nel 1982. È alto come un palazzo di 50 piani.
+>IRN|Il pennone è a Teheran: 150 metri, alzato nel 2012. È alto come un palazzo di 47 piani.
+>PAK|Il pennone è a Wagah: 135 metri, alzato nel 2025. È alto come un palazzo di 42 piani.
+>TKM|Il pennone è ad Aşgabat: 133 metri, alzato nel 2008. È alto come un palazzo di 42 piani.
+>JOR|Il pennone è ad Aqaba: 130 metri, alzato nel 2004. È alto come un palazzo di 41 piani.
+>IND|Il pennone è ad Attari: 127 metri, alzato nel 2023. È alto come un palazzo di 40 piani.
+>OMN|Il pennone è a Mascate: 126 metri, alzato nel 2025. È alto come un palazzo di 39 piani.
+>ARE|Il pennone è ad Abu Dhabi: 123 metri, alzato nel 2001. È alto come un palazzo di 38 piani.
+>MYS|Il pennone è a Shah Alam: 120 metri, alzato nel 2026. È alto come un palazzo di 38 piani.
+>USA|Il pennone è a Sheboygan: 120 metri, alzato nel 2014. È alto come un palazzo di 38 piani.
+>MEX|Il pennone è a Piedras Negras: 120 metri, alzato nel 2010. È alto come un palazzo di 38 piani.
+>TUR|Il pennone è nel distretto di Kavak: 116 metri, alzato nel 2010. È alto come un palazzo di 36 piani.
+>BGR|Il pennone è a Rozhen: 111 metri, alzato nel 2023. È alto come un palazzo di 35 piani.
+>SYR|Il pennone è a Damasco: 110 metri, alzato nel 2025. È alto come un palazzo di 34 piani.
+>UKR|Il pennone è a Charkiv: 102 metri, alzato nel 2021. È alto come un palazzo di 32 piani.
+>FIN|Il pennone è a Hamina: 100 metri, alzato nel 2019. È alto come un palazzo di 31 piani.
+>BRA|Il pennone è a Brasilia: 100 metri, alzato nel 1972. È alto come un palazzo di 31 piani.
+>KOR|Il pennone è a Daeseong-dong: 100 metri, alzato nel 1982. È alto come un palazzo di 31 piani.
+>IDN|Il pennone è a Nusantara: 79 metri, alzato nel 2024. È alto come un palazzo di 25 piani.
+>MNG|Il pennone è a Ulan Bator: 65 metri, alzato nel 2026. È alto come un palazzo di 20 piani.
+>VNM|Il pennone è nella provincia di Tây Ninh: 63 metri, alzato nel 2023. È alto come un palazzo di 20 piani.
+@li-fari
+>FRA|Il più alto è il faro Île Vierge, in Bretagna: 83 metri, costruito nel 1902.
+>ITA|Il più alto è la lanterna di Genova: 76 metri, costruito nel 1543.
+>RUS|Il più alto è il faro Lesnoy Mole Rear Range, a San Pietroburgo: 73 metri, costruito nel 1986.
+>CHN|Il più alto è il faro Mulantou, sull'isola di Hainan: 72 metri, costruito nel 1995.
+>DEU|Il più alto è il Wangerooge: 67 metri, costruito nel 1969.
+>ARG|Il più alto è il faro Recalada a Bahía Blanca, a Monte Hermoso: 67 metri, costruito nel 1906.
+>NLD|È il faro Maasvlakte: 66 metri, costruito nel 1974.
+>POL|È il faro Świnoujście: 65 metri, costruito nel 1857.
+>UKR|È il faro Adziogol, a Cherson: 64 metri, costruito nel 1911.
+>USA|È il faro Cape Hatteras, nella Carolina del Nord: 64 metri, costruito nel 1870.
+>ESP|È il faro Chipiona: 62 metri, costruito nel 1867.
+>PRT|È il faro di Praia da Barra, ad Aveiro: 62 metri, costruito nel 1893.
+>BRA|È il faro Calcanhar, a Touros: 62 metri, costruito nel 1912.
+>MDG|È il faro Nosy Alañaña, nella provincia di Toamasina: 60 metri, costruito nel 1932.
+@li-alberi
+>CHL|Si chiama Gran Abuelo: è un cipresso della Patagonia, nel sud del paese. Ha circa 5.500 anni.
+>USA|È un pino dai coni setolosi, in California. Ha circa 5.100 anni.
+>GBR|È un tasso, a Llangernyw. Ha circa 4.000 anni.
+>IRN|Si chiama Cipresso di Abarkuh: è un cipresso, ad Abarkūh. Ha circa 4.500 anni.
+>TUR|Si chiama Gümeli Porsuğu: è un tasso, a Zonguldak. Ha circa 4.100 anni.
+>PRT|Si chiama Oliveira do Mouchão: è un olivo, a Mouriscas. Ha circa 3.350 anni.
+>ITA|Si chiama S'Ozzastru: è un olivo, a Luras. Ha circa 3.000 anni.
+>TWN|È un cipresso di Taiwan, nel parco nazionale di Alishan. Ha circa 3.000 anni.
+>BRA|È un jequitibá, a Santa Rita do Passa Quatro. Ha circa 3.000 anni.
+>JPN|È un canforo, a Takeo. Ha circa 3.000 anni.
+>LKA|Si chiama Sri Maha Bodhi: è un fico sacro, ad Anurādhapura. Ha circa 2.300 anni.
+>IRL|È un tasso, a Ballyconnell. Ha circa 2.000 anni.
+>GRC|È un olivo, sull'isola di Zante. Ha circa 2.000 anni.
+>KOR|Si chiama Ulleungdo Hyangnamu: è un ginepro cinese, nella contea di Ulleung. Ha circa 2.000 anni.
+>MNE|Si chiama Stara Maslina: è un olivo, ad Antivari Vecchia. Ha circa 2.250 anni.
+>AZE|Si chiama Skhtorashen: è un platano, nel distretto di Xocavənd. Ha circa 2.050 anni.
+>RUS|È un tasso, a Soči. Ha circa 2.000 anni.
+>ESP|Si chiama Tejo Milenario: è un tasso, a Cazorla. Ha circa 2.000 anni.
+>CAN|È un larice, a Kananaskis. Ha circa 1.950 anni.
+>BGR|È una quercia, a Granit. Ha circa 1.700 anni.
+>DNK|Si chiama Kongeegen: è una quercia, sull'isola di Selandia. Ha circa 1.500 anni.
+>LTU|È una quercia, a Stelmužė. Ha circa 1.500 anni.
+>CZE|È un tasso, a Vilémovice. Ha circa 1.500 anni.
+>FRA|Si chiama Aubépines: è un biancospino, a Saint-Mars-sur-la-Futaie. Ha circa 1.500 anni.
+>MEX|Si chiama Albero di Tule: è un cipresso di Montezuma, a Santa María del Tule. Ha circa 1.450 anni.
+>NZL|Si chiama Te Matua Ngahere: è un kauri, nella foresta di Waipoua. Ha circa 1.200 anni.
+>POL|Si chiama Cis Henrykowski: è un tasso, a Henryków Lubański. Ha circa 1.250 anni.
+>ARG|Si chiama Algarrobo Abuelo: è un carrubo americano, a Villa de Merlo. Ha circa 1.200 anni.
+>LBN|È un olivo, a Bcheeleh. Ha circa 850 anni.
+@li-palazzoni
+>AUT|Il più grande è l'Hofburg, a Vienna: 300.407 metri quadrati.
+>FRA|Il più grande è il palazzo del Louvre, a Parigi: 244.000 metri quadrati.
+>RUS|Il più grande è il palazzo d'Inverno, a San Pietroburgo: 233.345 metri quadrati.
+>BRN|È l'Istana Nurul Iman, a Bandar Seri Begawan: 200.000 metri quadrati.
+>VAT|È il palazzo Apostolico: 162.000 metri quadrati.
+>CHN|Il più grande è il Città Proibita: 150.000 metri quadrati.
+>POL|Il più grande è il castello di Malbork: 143.000 metri quadrati.
+>ESP|Il più grande è il palazzo reale di Madrid: 135.000 metri quadrati.
+>ARE|È il Qasr Al Watan, ad Abu Dhabi: 134.275 metri quadrati.
+>ITA|Il più grande è la reggia di Caserta: 130.000 metri quadrati.
+>IND|Il più grande è il Jai Villas Palace, a Gwalior: 115.000 metri quadrati.
+>EGY|Il più grande è il palazzo 'Abidin, al Cairo: 108.000 metri quadrati.
+>MYS|È l'Istana Negara, a Kuala Lumpur: 90.082 metri quadrati.
+>NLD|Il più grande è il Binnenhof, all'Aia: 90.000 metri quadrati.
+>GBR|Il più grande è il Buckingham Palace, a Londra: 77.000 metri quadrati.
+>TUR|Il più grande è il palazzo di Çırağan, a Istanbul: 76.000 metri quadrati.
+>CZE|È il castello di Praga: 70.000 metri quadrati.
+>SWE|È il palazzo reale, a Stoccolma: 61.210 metri quadrati.
+>DEU|Il più grande è il castello di Mannheim: 60.000 metri quadrati.
+>DNK|Il più grande è il palazzo di Christiansborg, a Copenaghen: 51.660 metri quadrati.
+>KOR|È il Gyeongbokgung, a Seul: 45.000 metri quadrati.
+>HUN|È il castello di Buda, a Budapest: 44.674 metri quadrati.
+>LBN|È il Grand Serail, a Beirut: 39.970 metri quadrati.
+>PRT|È il palazzo nazionale di Mafra: 39.948 metri quadrati.
+>BEL|È il palazzo reale di Bruxelles: 33.027 metri quadrati.
+>LVA|È il palazzo Jelgava: 21.000 metri quadrati.
+>BRA|È il Paço de São Cristóvão, a Rio de Janeiro: 13.616 metri quadrati.
+@li-museiarte
+>FRA|I più grandi sono il museo del Louvre, a Parigi (dal 1792), e il Musée national d'art moderne, a Parigi.
+>RUS|I più grandi sono l'Ermitage, a San Pietroburgo (dal 1764), e la galleria Tret'jakov, a Mosca.
+>CHN|I più grandi sono il museo nazionale della Cina, a Pechino (dal 1959), e il museo di Nanchino.
+>USA|I più grandi sono il Metropolitan Museum of Art, a New York (dal 1870), e il Dia Beacon.
+>VAT|Sono i Musei Vaticani (dal 1506).
+>EGY|È il Grande museo egizio, a Giza (dal 2023).
+>GBR|I più grandi sono il Victoria and Albert Museum, a Londra (dal 1852), e il British Museum, a Londra.
+>KOR|I più grandi sono il museo nazionale della Corea, a Seul (dal 1909), e il National Museum of Modern and Contemporary Art, a Gwacheon.
+>DEU|I più grandi sono il Germanisches Nationalmuseum, a Norimberga (dal 1852), e il Pergamonmuseum, a Berlino.
+>UKR|È l'Arsenale Mystec'kyj, a Kiev (dal 2006).
+>BEL|I più grandi sono il museo di arte e storia, a Bruxelles (dal 1835), e il Kanal, a Bruxelles.
+>AUS|I più grandi sono la national Gallery of Victoria, a Melbourne (dal 1861), e l'Art Gallery of New South Wales, a Sydney.
+>ISR|I più grandi sono il museo d'Israele, a Gerusalemme (dal 1965), e il museo d'arte di Tel Aviv.
+>JPN|I più grandi sono il museo nazionale di Tokyo (dal 1872), e il centro nazionale delle arti di Tokyo.
+>SGP|È la galleria nazionale di Singapore (dal 2015).
+>BRA|I più grandi sono il Museu Oscar Niemeyer, a Curitiba (dal 2002), e la pinacoteca dello stato di San Paolo.
+>ESP|I più grandi sono il museo del Prado, a Madrid (dal 1819), e il museo Nacional Centro de Arte Reina Sofía, a Madrid.
+>ITA|I più grandi sono la biennale di Venezia (dal 1895), e il museo nazionale di Capodimonte, a Napoli.
+>TWN|I più grandi sono il museo nazionale Taiwanese delle Belle Arti, a Taichung (dal 1988), e il Taipei Fine Arts Museum.
+>CZE|È il Národní galerie, a Praga (dal 1796).
+>CAN|I più grandi sono l'Art Gallery of Ontario, a Toronto (dal 1900), e il museo delle belle arti di Montréal.
+>CHE|I più grandi sono il Kunsthaus di Zurigo (dal 1910), e il Kunstmuseum Basel, a Basilea.
+>HUN|È il museo di belle arti di Budapest (dal 1906).
+>HRV|È il Mimara Museum, a Zagabria (dal 1980).
+>KAZ|È l'Almaty Museum of Arts, ad Almaty (dal 2025).
+>ARE|È il Louvre Abu Dhabi, ad Abu Dhabi (dal 2017).
+@li-museivisti
+>CHN|Il più visitato è il museo del Palazzo, a Pechino: 19.000.000 visitatori in un anno. Poi il palazzo d'Estate, con 17.381.000.
+>FRA|Il più visitato è il museo del Louvre, a Parigi: 9.000.000 visitatori in un anno. Poi la reggia di Versailles, con 8.400.000.
+>GBR|Il più visitato è il museo di storia naturale, a Londra: 7.117.000 visitatori in un anno. Poi il British Museum, con 6.440.120.
+>KOR|Il più visitato è il Gyeongbokgung, a Seul: 6.887.000 visitatori in un anno. Poi il museo nazionale della Corea, con 6.507.483.
+>USA|Il più visitato è il Metropolitan Museum of Art, a New York: 5.984.091 visitatori in un anno. Poi American Museum of Natural History, con 5.400.000.
+>MEX|È il museo nazionale di antropologia, a Città del Messico: 3.700.000 visitatori in un anno.
+>RUS|Il più visitato è il museo russo, a San Pietroburgo: 5.087.276 visitatori in un anno. Poi Ermitage, con 3.846.375.
+>ESP|Il più visitato è il museo del Prado, a Madrid: 3.457.057 visitatori in un anno. Poi il palazzo di Cristallo, con 1.318.823.
+>TUR|È il Mausoleo di Mevlana, a Konya: 3.048.000 visitatori in un anno.
+>ITA|Il più visitato è la galleria degli Uffizi, a Firenze: 2.908.828 visitatori in un anno. Poi la galleria dell'Accademia, con 2.189.103.
+>TWN|Il più visitato è il National Museum of Natural Science, a Taichung: 2.854.455 visitatori in un anno. Poi il National Science and Technology Museum, con 1.875.372.
+>JPN|Il più visitato è il museo nazionale della natura e delle scienze, a Tokyo: 2.634.997 visitatori in un anno. Poi il museo nazionale di Tokyo, con 2.460.000.
+>NLD|Il più visitato è il Rijksmuseum, ad Amsterdam: 2.500.000 visitatori in un anno. Poi il Van Gogh Museum, con 1.840.000.
+>AUS|Il più visitato è l'Art Gallery of New South Wales, a Sydney: 2.369.339 visitatori in un anno. Poi la national Gallery of Victoria, con 1.580.303.
+>SGP|È la galleria nazionale di Singapore: 2.040.481 visitatori in un anno.
+>POL|Il più visitato è il museo nazionale di Cracovia: 1.859.484 visitatori in un anno. Poi il museo nazionale di Varsavia, con 1.500.655.
+>AUT|È il Kunsthistorisches Museum, a Vienna: 1.688.509 visitatori in un anno.
+>GRC|È il museo dell'Acropoli di Atene, ad Atene: 1.451.727 visitatori in un anno.
+>BRA|È il centro Cultural Banco do Brasil, a San Paolo: 1.364.208 visitatori in un anno.
+@li-biblioteche
+>GBR|La più grande è la British Library, a Londra: circa 200 milioni tra libri e altri documenti.
+>USA|La più grande è la biblioteca del Congresso, a Washington: circa 178 milioni tra libri e altri documenti.
+>TUR|È la Nation's Library, ad Ankara: circa 142 milioni tra libri e altri documenti.
+>RUS|La più grande è la biblioteca di Stato russa, a Mosca: circa 129 milioni tra libri e altri documenti.
+>CHN|La più grande è la shanghai Library: circa 58 milioni tra libri e altri documenti.
+>DNK|È la biblioteca reale, a Copenaghen: circa 45 milioni tra libri e altri documenti.
+>JPN|È la biblioteca della Dieta nazionale del Giappone, a Tokyo: circa 44 milioni tra libri e altri documenti.
+>DEU|La più grande è la biblioteca nazionale tedesca, a Lipsia: circa 44 milioni tra libri e altri documenti.
+>FRA|È la biblioteca nazionale di Francia, a Parigi: circa 42 milioni tra libri e altri documenti.
+>ESP|È la biblioteca nazionale di Spagna, a Madrid: circa 33 milioni tra libri e altri documenti.
+>CAN|La più grande è la Library and Archives Canada, a Ottawa: circa 27 milioni tra libri e altri documenti.
+>SWE|È la biblioteca nazionale svedese, a Stoccolma: circa 18 milioni tra libri e altri documenti.
+>UKR|È la biblioteca nazionale ucraina Vernadskij, a Kiev: circa 16 milioni tra libri e altri documenti.
+>IRN|È la biblioteca nazionale dell'Iran, a Teheran: circa 15 milioni tra libri e altri documenti.
+>POL|È la biblioteca nazionale polacca, a Varsavia: circa 11 milioni tra libri e altri documenti.
+>AUS|È la biblioteca nazionale australiana, a Canberra: circa 21 milioni tra libri e altri documenti.
+@li-dighe
+>CAN|La più potente è la centrale Robert-Bourassa, sul fiume La Grande: 5.616 megawatt.
+>CHN|La più potente è la diga delle Tre Gole, sul fiume Azzurro: 22.500 megawatt.
+>GHA|È la diga di Akosombo: 1.020 megawatt.
+>COL|La più potente è la centrale San Carlos: 1.240 megawatt.
+>PRT|È la diga di Aldeadávila: 1.139 megawatt.
+>ESP|È la diga di Aldeadávila: 1.139 megawatt.
+>ARG|La più potente è la diga di Yacyretá, sul fiume Paraná: 3.100 megawatt.
+>EGY|È la diga di Assuan: 2.100 megawatt.
+>TUR|La più potente è la diga di Atatürk: 2.400 megawatt.
+>MYS|È la diga Bakun: 2.520 megawatt.
+>USA|La più potente è la diga Grand Coulee, sul fiume Columbia: 6.809 megawatt.
+>BRA|La più potente è la diga di Itaipú, sul fiume Paraná: 14.000 megawatt.
+>CHE|È la centrale Bieudron: 1.269 megawatt.
+>RUS|La più potente è la diga Sayano-Shushenskaya, sul fiume Enisej: 6.400 megawatt.
+>MOZ|È la diga di Cabora Bassa: 2.075 megawatt.
+>VEN|La più potente è la diga di Guri, sul fiume Caroní: 10.235 megawatt.
+>MEX|La più potente è la diga Chicoasén: 2.430 megawatt.
+>IDN|È la diga Cirata: 1.008 megawatt.
+>ECU|La più potente è Coca Codo Sinclair: 1.500 megawatt.
+>UKR|È la centrale idroelettrica del Dnepr: 1.578 megawatt.
+>GEO|È la diga di Inguri: 1.300 megawatt.
+>PAK|La più potente è la diga di Tarbela, sul fiume Indo: 4.888 megawatt.
+>ETH|La più potente è Grand Ethiopian Renaissance Dam, sul fiume Nilo Azzurro: 5.150 megawatt.
+>FRA|È la diga Grand'Maison: 1.800 megawatt.
+>VNM|La più potente è la diga di Sơn La: 2.400 megawatt.
+>COD|È Dighe Inga: 1.424 megawatt.
+>ROU|È la centrale Iron Gate I: 2.372 megawatt.
+>SRB|È la centrale Iron Gate I: 2.372 megawatt.
+>PRY|La più potente è la diga di Itaipú, sul fiume Paraná: 14.000 megawatt.
+>TZA|È la diga Julius Nyerere: 2.115 megawatt.
+>ZMB|È la diga di Kariba: 1.626 megawatt.
+>ZWE|È la diga di Kariba: 1.626 megawatt.
+>IRN|La più potente è la diga Karun-3: 2.280 megawatt.
+>NOR|È la centrale Kvilldal: 1.240 megawatt.
+>AGO|È la diga Laúca: 2.070 megawatt.
+>PER|È Mantaro-Tablachaca Hydroelectric Complex: 1.008 megawatt.
+>SDN|La più potente è la diga di Roseires: 1.800 megawatt.
+>IRQ|È la diga di Mosul: 1.052 megawatt.
+>LAO|La più potente è la diga di Xayaburi: 1.285 megawatt.
+>TJK|È la diga di Nurek, sul fiume Vahš: 3.015 megawatt.
+>URY|È la diga del Salto Grande: 1.890 megawatt.
+>BTN|È Tala Hydroelectricity Project: 1.020 megawatt.
+>KGZ|È la diga di Toktogul: 1.260 megawatt.
+@l2-pontisosp
+>TUR|Il più lungo è il ponte dei Dardanelli: 2.023 metri tra una torre e l'altra, aperto nel 2022.
+>JPN|Il più lungo è il ponte dello stretto di Akashi: 1.991 metri tra una torre e l'altra, aperto nel 1998.
+>CHN|Il più lungo è il ponte Yanji Yangtze River: 1.860 metri tra una torre e l'altra, aperto nel 2026.
+>DNK|È Storebæltsforbindelsen: 1.624 metri tra una torre e l'altra, aperto nel 1998.
+>KOR|Il più lungo è il ponte Yi Sun-sin: 1.545 metri tra una torre e l'altra, aperto nel 2012.
+>GBR|Il più lungo è Humber Bridge: 1.410 metri tra una torre e l'altra, aperto nel 1981.
+>NOR|Il più lungo è il ponte di Hardanger: 1.310 metri tra una torre e l'altra, aperto nel 2013.
+>USA|Il più lungo è il ponte di Verrazzano: 1.298 metri tra una torre e l'altra, aperto nel 1964.
+>SWE|È il ponte di Höga Kusten: 1.210 metri tra una torre e l'altra, aperto nel 1997.
+>ROU|È il ponte di Brăila: 1.120 metri tra una torre e l'altra, aperto nel 2023.
+>PRT|È il ponte 25 Aprile: 1.013 metri tra una torre e l'altra, aperto nel 1966.
+@l2-cascate
+>VEN|La più alta è Salto Angel: 979 metri.
+>ZAF|Sono le cascate del Tugela: 947 metri.
+>PER|Le più alte sono le cascate Tres Hermanas: 914 metri.
+>USA|Le più alte sono le cascate Oloʻupena: 900 metri.
+>NOR|La più alta è Skorga: 875 metri.
+>CAN|Le più alte sono le cascate James Bruce: 840 metri.
+>NZL|Le più alte sono le cascate Browne: 836 metri.
+>ZWE|Le più alte sono le cascate Mutarazi: 762 metri.
+>FRA|La più alta è Cascades de Trou de Fer: 725 metri.
+>MYS|Sono le cascate Kadamaian: 700 metri.
+>CHL|È Cascada de Ventisquero Colgante: 549 metri.
+>JPN|È la cascata di Hannoki: 500 metri.
+>MEX|È Cascada de Piedra Bolada: 453 metri.
+@l2-laghiprof
+>RUS|Il più profondo è il lago Bajkal: 1.642 metri.
+>TZA|Il più profondo è il lago Tanganica: 1.470 metri.
+>COD|Il più profondo è il lago Tanganica: 1.470 metri.
+>BDI|È il lago Tanganica: 1.470 metri.
+>ZMB|È il lago Tanganica: 1.470 metri.
+>KAZ|È il mar Caspio: 1.025 metri.
+>TKM|È il mar Caspio: 1.025 metri.
+>AZE|È il mar Caspio: 1.025 metri.
+>IRN|È il mar Caspio: 1.025 metri.
+>CHL|Il più profondo è il lago O'Higgins/San Martín: 799 metri.
+>MWI|È il lago Malawi: 706 metri.
+>MOZ|È il lago Malawi: 706 metri.
+>KGZ|È il lago Ysyk-Köl: 668 metri.
+>CAN|Il più profondo è Grande Lago degli Schiavi: 614 metri.
+>USA|Il più profondo è il lago Crater: 594 metri.
+>IDN|Il più profondo è il lago Matano: 590 metri.
+>NOR|Il più profondo è il lago Hornindalsvatnet: 514 metri.
+>TJK|È il lago Sarez: 505 metri.
+>RWA|È il lago Kivu: 480 metri.
+>NZL|Il più profondo è il lago Hauroko: 462 metri.
+>TUR|È il lago di Van: 451 metri.
+>ITA|È il lago di Como: 425 metri.
+>JPN|È il lago Tazawa: 423 metri.
+@li-laghigrandi
+>IRN|È il mar Caspio: 389.000 chilometri quadrati, profondo fino a 1.025 metri.
+>KAZ|È il mar Caspio: 389.000 chilometri quadrati, profondo fino a 1.025 metri. C'è anche il lago Balqaş.
+>TKM|È il mar Caspio: 389.000 chilometri quadrati, profondo fino a 1.025 metri. C'è anche il lago Sarygamysh.
+>AZE|È il mar Caspio: 389.000 chilometri quadrati, profondo fino a 1.025 metri.
+>RUS|È il mar Caspio: 389.000 chilometri quadrati, profondo fino a 1.025 metri. C'è anche il lago Bajkal.
+>CAN|È il lago Superiore: 82.100 chilometri quadrati, profondo fino a 406 metri. C'è anche il lago Huron.
+>USA|È il lago Superiore: 82.100 chilometri quadrati, profondo fino a 406 metri. C'è anche il lago Huron.
+>TZA|È il lago Vittoria: 59.940 chilometri quadrati, profondo fino a 81 metri. C'è anche il lago Tanganica.
+>UGA|È il lago Vittoria: 59.940 chilometri quadrati, profondo fino a 81 metri. C'è anche il lago Alberto.
+>KEN|È il lago Vittoria: 59.940 chilometri quadrati, profondo fino a 81 metri. C'è anche il lago Turkana.
+>COD|È il lago Tanganica: 32.900 chilometri quadrati, profondo fino a 1.470 metri. C'è anche il lago Alberto.
+>BDI|È il lago Tanganica: 32.900 chilometri quadrati, profondo fino a 1.470 metri.
+>ZMB|È il lago Tanganica: 32.900 chilometri quadrati, profondo fino a 1.470 metri. C'è anche il lago Mweru.
+>MWI|È il lago Malawi: 29.600 chilometri quadrati, profondo fino a 706 metri.
+>MOZ|È il lago Malawi: 29.600 chilometri quadrati, profondo fino a 706 metri.
+>PER|È il lago Titicaca: 8.372 chilometri quadrati, profondo fino a 281 metri.
+>BOL|È il lago Titicaca: 8.372 chilometri quadrati, profondo fino a 281 metri.
+>NIC|È il lago Nicaragua: 8.264 chilometri quadrati, profondo fino a 26 metri.
+>ETH|È il lago Turkana: 6.405 chilometri quadrati, profondo fino a 109 metri. C'è anche il lago Tana.
+>KGZ|È il lago Ysyk-Köl: 6.236 chilometri quadrati, profondo fino a 668 metri.
+>SWE|È il lago Vänern: 5.650 chilometri quadrati, profondo fino a 106 metri.
+>CHN|È il lago Qinghai: 4.489 chilometri quadrati, profondo fino a 32,8 metri. C'è anche il lago Chanka.
+>FIN|È il lago Saimaa: 4.380 chilometri quadrati, profondo fino a 82 metri.
+>UZB|È il lago Sarygamysh: 3.955 chilometri quadrati, profondo fino a 40 metri.
+>TUR|È il lago di Van: 3.755 chilometri quadrati, profondo fino a 451 metri.
+>EST|È il lago dei Ciudi: 3.555 chilometri quadrati, profondo fino a 15,3 metri.
+>MNG|È il lago Uvs Nuur: 3.350 chilometri quadrati, profondo fino a 22 metri.
+@l2-isolegrandi
+>FRA|La più grande è Grande Terre: 16.368 chilometri quadrati.
+>AUS|La più grande è la Tasmania: 64.333 chilometri quadrati.
+>DNK|La più grande è la Groenlandia: 2.108.459 chilometri quadrati.
+>IDN|La più grande è la Nuova Guinea: 773.751 chilometri quadrati.
+>PNG|La più grande è la Nuova Guinea: 773.751 chilometri quadrati.
+>BRN|È il Borneo: 723.154 chilometri quadrati.
+>MYS|È il Borneo: 723.154 chilometri quadrati.
+>MDG|È il Madagascar: 592.521 chilometri quadrati.
+>CAN|La più grande è l'isola di Baffin: 507.205 chilometri quadrati.
+>JPN|La più grande è Honshū: 228.296 chilometri quadrati.
+>GBR|La più grande è la Gran Bretagna: 218.635 chilometri quadrati.
+>NZL|La più grande è l'isola del Sud: 150.683 chilometri quadrati.
+>CUB|La più grande è Cuba: 105.468 chilometri quadrati.
+>PHL|La più grande è Luzon: 104.835 chilometri quadrati.
+>ISL|È l'Islanda: 100.261 chilometri quadrati.
+>IRL|È l'Irlanda: 83.721 chilometri quadrati.
+>DOM|È Hispaniola: 74.366 chilometri quadrati.
+>HTI|È Hispaniola: 74.366 chilometri quadrati.
+>RUS|La più grande è Sachalin: 74.237 chilometri quadrati.
+>LKA|È Sri Lanka: 65.916 chilometri quadrati.
+>ARG|È l'isola Grande della Terra del Fuoco: 47.272 chilometri quadrati.
+>CHL|La più grande è l'isola Grande della Terra del Fuoco: 47.272 chilometri quadrati.
+>NOR|La più grande è Spitsbergen: 37.380 chilometri quadrati.
+>TWN|È Taiwan: 35.936 chilometri quadrati.
+>CHN|La più grande è Hainan: 34.243 chilometri quadrati.
+>BRA|La più grande è Marajó: 31.388 chilometri quadrati.
+>TLS|È Timor: 28.791 chilometri quadrati.
+>ITA|La più grande è la Sicilia: 25.498 chilometri quadrati.
+>JAM|È la Giamaica: 11.037 chilometri quadrati.
+>FJI|La più grande è Viti Levu: 10.691 chilometri quadrati.
+>USA|La più grande è l'isola di Hawaii: 10.493 chilometri quadrati.
+>CYP|È Cipro: 9.284 chilometri quadrati.
+>GRC|La più grande è Creta: 8.296 chilometri quadrati.
+>SLB|La più grande è Guadalcanal: 5.394 chilometri quadrati.
+>TTO|È Trinidad: 4.859 chilometri quadrati.
+>ECU|È Isabela: 4.737 chilometri quadrati.
+>VUT|La più grande è Espiritu Santo: 3.960 chilometri quadrati.
+>ESP|La più grande è Maiorca: 3.630 chilometri quadrati.
+>YEM|È Socotra: 3.619 chilometri quadrati.
+>BHS|La più grande è Andros: 3.427 chilometri quadrati.
+>SWE|La più grande è Gotland: 3.022 chilometri quadrati.
+>EST|La più grande è Saaremaa: 2.702 chilometri quadrati.
+>COL|È l'isola Margarita: 2.100 chilometri quadrati.
+>GNQ|È Bioko: 1.950 chilometri quadrati.
+>SVK|È Žitný ostrov: 1.900 chilometri quadrati.
+>MUS|È Mauritius: 1.873 chilometri quadrati.
+>KOR|È l'isola di Jeju: 1.845 chilometri quadrati.
+>WSM|La più grande è Savai'i: 1.714 chilometri quadrati.
+>FIN|La più grande è Soisalo: 1.635 chilometri quadrati.
+>TZA|È Unguja: 1.602 chilometri quadrati.
+>IND|La più grande è Andaman Centrale: 1.508 chilometri quadrati.
+>IRN|È Qeshm: 1.496 chilometri quadrati.
+>MMR|È l'isola Ramree: 1.406 chilometri quadrati.
+>BGD|È Bhola: 1.295 chilometri quadrati.
+>SEN|È Morfil: 1.250 chilometri quadrati.
+>MEX|È l'isola di Tiburón: 1.202 chilometri quadrati.
+>COM|È Grande Comore: 1.019 chilometri quadrati.
+@l2-isoleabit
+>IDN|La più abitata è Giava: circa 156,9 milioni di abitanti.
+>JPN|La più abitata è Honshū: circa 102,6 milioni di abitanti.
+>GBR|La più abitata è la Gran Bretagna: circa 66,3 milioni di abitanti.
+>PHL|La più abitata è Luzon: circa 64,3 milioni di abitanti.
+>MDG|È il Madagascar: circa 32 milioni di abitanti.
+>AUS|È l'Australia: circa 25,3 milioni di abitanti.
+>TWN|È Taiwan: circa 23,9 milioni di abitanti.
+>IND|È l'isola di Salsette: circa 23,7 milioni di abitanti.
+>BRN|È il Borneo: circa 23,7 milioni di abitanti.
+>MYS|È il Borneo: circa 23,7 milioni di abitanti.
+>DOM|È Hispaniola: circa 22,3 milioni di abitanti.
+>HTI|È Hispaniola: circa 22,3 milioni di abitanti.
+>LKA|È Sri Lanka: circa 22 milioni di abitanti.
+>PNG|È la Nuova Guinea: circa 14,8 milioni di abitanti.
+>CHN|La più abitata è Hainan: circa 10,1 milioni di abitanti.
+>CUB|È Cuba: circa 10,1 milioni di abitanti.
+>USA|La più abitata è Long Island: circa 8,1 milioni di abitanti.
+>IRL|È l'Irlanda: circa 7 milioni di abitanti.
+>SGP|È l'isola Singapore: circa 6 milioni di abitanti.
+>ITA|La più abitata è la Sicilia: circa 4,8 milioni di abitanti.
+>TLS|È Timor: circa 3,2 milioni di abitanti.
+>JAM|È la Giamaica: circa 3 milioni di abitanti.
+>DNK|È la Selandia: circa 2,4 milioni di abitanti.
+>CAN|È l'isola di Montréal: circa 2 milioni di abitanti.
+>BGD|È Bhola: 1.758.000 abitanti.
+>BRA|La più abitata è l'isola di São Luís: 1.381.000 abitanti.
+>TZA|È Unguja: 1.346.000 abitanti.
+>CYP|È Cipro: 1.268.000 abitanti.
+>TTO|È Trinidad: 1.267.000 abitanti.
+>BHR|È l'isola Bahrain: 1.222.000 abitanti.
+>MUS|È Mauritius: 1.219.000 abitanti.
+>FRA|È la Martinica: 390.000 abitanti.
+>COM|È Grande Comore: 370.000 abitanti.
+>BHS|È New Providence: 211.000 abitanti.
+>CHL|È Chiloé: 187.000 abitanti.
+>IRN|È Abadan: 100.000 abitanti.
+@li-isolalta
+>USA|Sull'isola di Hawaii la cima più alta è Mauna Kea: 4.207 metri.
+>IDN|Sull'isola di Nuova Guinea la cima più alta è Puncak Jaya: 4.884 metri.
+>JPN|Sull'isola di Honshū la cima più alta è Fuji: 3.776 metri.
+>ESP|Sull'isola di Tenerife la cima più alta è Teide: 3.715 metri.
+>ITA|Sull'isola di Sicilia la cima più alta è Etna: 3.403 metri.
+>PHL|Sull'isola di Mindanao la cima più alta è il monte Apo: 2.954 metri.
+>CPV|Sull'isola di Fogo la cima più alta è Pico do Fogo: 2.829 metri.
+>PNG|Sull'isola di Bougainville la cima più alta è il monte Balbi: 2.715 metri.
+>COM|Sull'isola di Grande Comore la cima più alta è Karthala: 2.361 metri.
+>PRT|Sull'isola di Pico la cima più alta è il monte Pico: 2.351 metri.
+>RUS|Sull'isola di Atlasov la cima più alta è Alaid Volcano: 2.339 metri.
+>SLB|Sull'isola di Guadalcanal la cima più alta è il monte Popomanaseu: 2.335 metri.
+>NOR|Sull'isola di Jan Mayen la cima più alta è Beerenberg: 2.277 metri.
+>CAN|Sull'isola di Ellesmere la cima più alta è il monte Barbeau: 2.616 metri.
+>ISL|Sull'isola di Islanda la cima più alta è Hvannadalshnjúkur: 2.110 metri.
+>STP|Sull'isola di São Tomé la cima più alta è Pico de São Tomé: 2.024 metri.
+@l2-centri
+>IRN|Il più grande è l'Iran Mall, a Teheran, aperto nel 2018.
+>KWT|È l'Avenues Mall, nel governatorato di al-Farwaniyya, aperto nel 2007.
+>MYS|Il più grande è l'IOI City Mall, a Putrajaya, aperto nel 2014.
+>CHN|Il più grande è l'Haikou International Duty Free City, aperto nel 2022.
+>PHL|Il più grande è lo SM Mall of Asia, a Pasay, aperto nel 2006.
+>THA|Il più grande è il Future Park Rangsit, nel distretto di Thanyaburi, aperto nel 1995.
+>IRQ|È l'Iraq Mall, a Baghdad, aperto nel 2026.
+>USA|Il più grande è l'American Dream Meadowlands, a East Rutherford, aperto nel 2019.
+>TWN|Il più grande è il Dream Mall, a Kaohsiung, aperto nel 2007.
+>KOR|È il Lotte World Mall, a Seul, aperto nel 2014.
+>BGD|È il Jamuna Future Park, a Dacca, aperto nel 2013.
+>PAN|È l'Albrook Mall, a Panama, aperto nel 2002.
+>IDN|Il più grande è il Mal Taman Anggrek, a Giacarta, aperto nel 1996.
+>CAN|È il West Edmonton Mall, aperto nel 1981.
+>ARE|È il Dubai Mall, aperto nel 2008.
+>PAK|Il più grande è il Lucky One Mall, a Karachi, aperto nel 2017.
+>BHR|È l'Avenues, Bahrain, a Bahrain Bay, aperto nel 2017.
+>IND|È il Sarath City Capital Mall, a Hyderabad, aperto nel 2019.
+>SAU|È il Mall of Arabia, a Gedda, aperto nel 2010.
+>RUS|È il Greenwich Mall, a Ekaterinburg, aperto nel 2006.
+>BRA|È il centro Comercial Aricanduva, a San Paolo, aperto nel 1991.
+>VEN|È il centro Sambil, a Caracas, aperto nel 1998.
+>COL|È il centro Comercial Santafé, a Bogotà, aperto nel 2006.
+@l2-aeroporti
+>USA|Il più affollato è l'aeroporto internazionale di Atlanta-Hartsfield-Jackson: 106,3 milioni di passeggeri in un anno. Poi l'aeroporto internazionale di Dallas-Fort Worth.
+>ARE|È l'aeroporto internazionale di Dubai: 95,2 milioni di passeggeri in un anno.
+>JPN|È l'aeroporto internazionale di Tokyo: 91,7 milioni di passeggeri in un anno.
+>CHN|Il più affollato è l'aeroporto di Shanghai-Pudong: 85 milioni di passeggeri in un anno. Poi l'aeroporto di Canton-Baiyun.
+>GBR|È l'aeroporto di Londra-Heathrow: 84,5 milioni di passeggeri in un anno.
+>TUR|Il più affollato è l'aeroporto di Istanbul: 84,4 milioni di passeggeri in un anno. Poi l'aeroporto internazionale di Istanbul-Sabiha Gökçen.
+>IND|Il più affollato è l'aeroporto internazionale di Delhi: 78,1 milioni di passeggeri in un anno. Poi l'aeroporto internazionale Chhatrapati Shivaji.
+>KOR|È l'aeroporto internazionale di Seul-Incheon: 74,1 milioni di passeggeri in un anno.
+>FRA|È l'aeroporto di Parigi Charles de Gaulle: 72 milioni di passeggeri in un anno.
+>SGP|È l'aeroporto di Singapore-Changi: 70 milioni di passeggeri in un anno.
+>NLD|È l'aeroporto di Amsterdam-Schiphol: 68,8 milioni di passeggeri in un anno.
+>ESP|Il più affollato è l'aeroporto di Madrid-Barajas: 68,1 milioni di passeggeri in un anno. Poi l'aeroporto di Barcellona-El Prat.
+>MYS|È l'aeroporto internazionale di Kuala Lumpur: 63,4 milioni di passeggeri in un anno.
+>DEU|È l'aeroporto di Francoforte sul Meno: 63,2 milioni di passeggeri in un anno.
+>THA|È l'aeroporto internazionale di Bangkok-Suvarnabhumi: 62,9 milioni di passeggeri in un anno.
+>IDN|È l'aeroporto internazionale di Giacarta-Soekarno-Hatta: 55 milioni di passeggeri in un anno.
+>QAT|È l'aeroporto internazionale Hamad: 54,3 milioni di passeggeri in un anno.
+>SAU|È l'aeroporto internazionale di Gedda-Re Abd al-Aziz: 53,4 milioni di passeggeri in un anno.
+>PHL|È l'aeroporto internazionale di Manila-Ninoy Aquino: 52 milioni di passeggeri in un anno.
+>ITA|È l'aeroporto di Roma-Fiumicino: 50,9 milioni di passeggeri in un anno.
+>TWN|È l'aeroporto di Taipei-Taoyuan: 47,8 milioni di passeggeri in un anno.
+>CAN|È l'aeroporto internazionale di Toronto-Pearson: 47,3 milioni di passeggeri in un anno.
+>BRA|È l'aeroporto di San Paolo-Guarulhos-Governatore André Franco Montoro: 47,2 milioni di passeggeri in un anno.
+@l2-legno
+>POL|È questo: Torre radio di Gliwice, a Gliwice, 112 metri, del 1935.
+>USA|Il più alto è questo: Randsburg Wash Target Test Towers, a Naval Air Weapons Station China Lake, 109,7 metri, del 1951.
+>THA|È questo: Sanctuary of Truth, a Pattaya, 105 metri, del 1981.
+>SWE|Il più alto è questo: Wind of Change, a Skara, 103,3 metri, del 2023.
+>DEU|Il più alto è questo: Hannover-Marienwerder Wind Turbine, a Hannover, 100 metri, del 2012.
+>AUT|Il più alto è questo: Pyramidenkogel, a Maria Wörth, 100 metri, del 2013.
+>NOR|Il più alto è questo: Mjøstårnet, a Brumunddal, 85,4 metri, del 2019.
+>ROU|Il più alto è questo: Monastero di Sapata-Peri, a Săpânța, 75 metri, del 2013.
+>NLD|Il più alto è questo: HAUT, ad Amsterdam, 73 metri, del 2021.
+>CHN|Il più alto è questo: Yongding Pagoda, a Pechino, 69,7 metri, del 2012.
+>CHE|È questo: Arbo, a Risch-Rotkreuz, 60 metri, del 2019.
+>CAN|Il più alto è questo: Église Sainte-Marie, a Church Point, 57,6 metri, del 1905.
+>FRA|Il più alto è questo: Tour Hypérion, a Bordeaux, 57 metri, del 2021.
+>KOR|È questo: T Express, a Everland, 56 metri, del 2009.
+>SGP|Il più alto è questo: Eunoia Junior College, 56 metri, del 2019.
+>JPN|Il più alto è questo: Tōdai-ji, a Nara, 48,6 metri, del 1709.
+>FIN|Il più alto è questo: Light House, a Joensuu, 48 metri, del 2019.
+>RUS|Il più alto è questo: Church of the Ascension, a Piyala, 45 metri, del 1654.
+>SUR|È questo: Cattedrale dei Santi Pietro e Paolo, a Paramaribo, 44 metri, del 1885.
+>GUY|È questo: St. George's Cathedral, a Georgetown, 43,5 metri, del 1892.
+>HUN|Il più alto è questo: Érd Cellphone Transmission Tower, 40 metri, del 2015.
+>ITA|È questo: Brugherio Cellphone Transmission Tower, a Brugherio, 40 metri, del 2021.
+>HRV|Il più alto è questo: Podcrkavlje Cellphone Transmission Tower, a Podcrkavlje, 40 metri, del 2023.
+>VNM|È questo: Roaring Timbers, a Sun World Hon Thom Nature Park, 32,4 metri, del 2022.
+>IRL|È questo: Cú Chulainn Coaster, a Emerald Park, 32 metri, del 2015.
+>TUR|È questo: Orfanotrofio greco-ortodosso di Prinkipo, a Istanbul, 24 metri, del 1903.
+@l2-sabbia
+>CAN|I più grandi sono il deserto artico, 13.900.000 chilometri quadrati, e il Columbia Basin.
+>FIN|È il deserto artico, 13.900.000 chilometri quadrati.
+>ISL|È il deserto artico, 13.900.000 chilometri quadrati.
+>NOR|È il deserto artico, 13.900.000 chilometri quadrati.
+>RUS|È il deserto artico, 13.900.000 chilometri quadrati.
+>SWE|È il deserto artico, 13.900.000 chilometri quadrati.
+>USA|I più grandi sono il deserto artico, 13.900.000 chilometri quadrati, e il deserto del Gran Bacino.
+>DZA|È il deserto del Sahara, 9.200.000 chilometri quadrati.
+>TCD|È il deserto del Sahara, 9.200.000 chilometri quadrati.
+>EGY|I più grandi sono il deserto del Sahara, 9.200.000 chilometri quadrati, e il deserto Arabico.
+>ERI|I più grandi sono il deserto del Sahara, 9.200.000 chilometri quadrati, e il deserto dei Dancali.
+>LBY|È il deserto del Sahara, 9.200.000 chilometri quadrati.
+>MLI|È il deserto del Sahara, 9.200.000 chilometri quadrati.
+>MRT|È il deserto del Sahara, 9.200.000 chilometri quadrati.
+>MAR|È il deserto del Sahara, 9.200.000 chilometri quadrati.
+>NER|È il deserto del Sahara, 9.200.000 chilometri quadrati.
+>SDN|È il deserto del Sahara, 9.200.000 chilometri quadrati.
+>TUN|È il deserto del Sahara, 9.200.000 chilometri quadrati.
+>IRQ|I più grandi sono il deserto Arabico, 2.330.000 chilometri quadrati, e il deserto siriaco.
+>ISR|È il deserto Arabico, 2.330.000 chilometri quadrati.
+>JOR|I più grandi sono il deserto Arabico, 2.330.000 chilometri quadrati, e il deserto siriaco.
+>KWT|È il deserto Arabico, 2.330.000 chilometri quadrati.
+>OMN|È il deserto Arabico, 2.330.000 chilometri quadrati.
+>QAT|È il deserto Arabico, 2.330.000 chilometri quadrati.
+>SAU|I più grandi sono il deserto Arabico, 2.330.000 chilometri quadrati, e il deserto siriaco.
+>ARE|È il deserto Arabico, 2.330.000 chilometri quadrati.
+>YEM|È il deserto Arabico, 2.330.000 chilometri quadrati.
+>AUS|I più grandi sono il grande deserto australiano, 1.371.000 chilometri quadrati, e il Gran Deserto Victoria.
+>CHN|I più grandi sono il deserto del Gobi, 1.295.000 chilometri quadrati, e il deserto del Taklamakan.
+>MNG|È il deserto del Gobi, 1.295.000 chilometri quadrati.
+>BWA|È il Kalahari, 900.000 chilometri quadrati.
+>NAM|I più grandi sono il Kalahari, 900.000 chilometri quadrati, e il deserto del Namib.
+>ZAF|I più grandi sono il Kalahari, 900.000 chilometri quadrati, e il deserto del Namib.
+>ARG|È il deserto patagonico, 673.000 chilometri quadrati.
+>CHL|I più grandi sono il deserto patagonico, 673.000 chilometri quadrati, e il deserto di Atacama.
+>SYR|È il deserto siriaco, 500.000 chilometri quadrati.
+>MEX|I più grandi sono il deserto di Chihuahua, 175.000 chilometri quadrati, e il deserto di Sonora.
+>TKM|I più grandi sono il deserto del Karakum, 350.000 chilometri quadrati, e l'altopiano di Ustyurt.
+>KAZ|I più grandi sono l'altopiano di Ustyurt, 200.000 chilometri quadrati, e il deserto del Kizilkum.
+>UZB|I più grandi sono l'altopiano di Ustyurt, 200.000 chilometri quadrati, e il deserto del Kizilkum.
+>IND|I più grandi sono il deserto del Thar, 264.091 chilometri quadrati, e il Ladakh.
+>PAK|È il deserto del Thar, 264.091 chilometri quadrati.
+>ETH|I più grandi sono l'Ogaden, 200.000 chilometri quadrati, e il deserto dei Dancali.
+>SOM|È l'Ogaden, 200.000 chilometri quadrati.
+>AFG|I più grandi sono il Dasht-e Margoh, 150.000 chilometri quadrati, e il Rigestan.
+>PER|È il deserto di Atacama, 54.000 chilometri quadrati.
+>DJI|È il deserto dei Dancali, 136.956 chilometri quadrati.
+>KEN|È il deserto del Chalbi, 98.000 chilometri quadrati.
+>AGO|È il deserto del Namib, 81.000 chilometri quadrati.
+>IRN|I più grandi sono il Dasht-e Kavir, 77.000 chilometri quadrati, e il Dasht-e Lut.
+>SEN|È il Ferlo, 70.000 chilometri quadrati.
+@vincif1
+>GBR|Il più vincente è Lewis Hamilton: 106 Gran Premi. Poi Nigel Mansell (31) e Jackie Stewart (27).
+>DEU|Il più vincente è Michael Schumacher: 91 Gran Premi. Poi Sebastian Vettel (53) e Nico Rosberg (23).
+>BRA|Il più vincente è Ayrton Senna: 41 Gran Premi. Poi Nelson Piquet (23) e Emerson Fittipaldi (14).
+>FRA|Il più vincente è Alain Prost: 51 Gran Premi. Poi René Arnoux (7) e Jacques Laffite (6).
+>NLD|È Max Verstappen: 76 Gran Premi.
+>FIN|Il più vincente è Kimi Räikkönen: 21 Gran Premi. Poi Mika Häkkinen (20) e Valtteri Bottas (10).
+>ITA|Il più vincente è Alberto Ascari: 13 Gran Premi. Poi Andrea Kimi Antonelli (10) e Riccardo Patrese (6).
+>AUS|Il più vincente è Jack Brabham: 14 Gran Premi. Poi Alan Jones (12) e Mark Webber (9).
+>AUT|Il più vincente è Niki Lauda: 25 Gran Premi. Poi Gerhard Berger (10) e Jochen Rindt (6).
+>ARG|Il più vincente è Juan Manuel Fangio: 24 Gran Premi. Poi Carlos Reutemann (12) e José Froilán González (2).
+>ESP|Il più vincente è Fernando Alonso: 32 Gran Premi. Poi Carlos Sainz Jr. (4).
+>USA|Il più vincente è Mario Andretti: 12 Gran Premi. Poi Dan Gurney (4) e Phil Hill (3).
+>CAN|Il più vincente è Jacques Villeneuve: 11 Gran Premi. Poi Gilles Villeneuve (6).
+>NZL|Il più vincente è Denny Hulme: 8 Gran Premi. Poi Bruce McLaren (4).
+>SWE|Il più vincente è Ronnie Peterson: 10 Gran Premi. Poi Jo Bonnier (1) e Gunnar Nilsson (1).
+>BEL|Il più vincente è Jacky Ickx: 8 Gran Premi. Poi Thierry Boutsen (3).
+>ZAF|È Jody Scheckter: 10 Gran Premi.
+>MCO|È Charles Leclerc: 9 Gran Premi.
+>MEX|Il più vincente è Sergio Pérez: 6 Gran Premi. Poi Pedro Rodríguez (2).
+>CHE|Il più vincente è Clay Regazzoni: 5 Gran Premi. Poi Jo Siffert (2).
+>COL|È Juan Pablo Montoya: 7 Gran Premi.
+>POL|È Robert Kubica: un Gran Premio, Gran Premio del Canada 2008.
+>VEN|È Pastor Maldonado: un Gran Premio, Gran Premio di Spagna 2012.
+@vincigiro
+>ITA|Il Giro l'hanno vinto in tanti. Chi l'ha vinto più volte: Fausto Coppi (5), Alfredo Binda (5) e Felice Gimondi (3). L'ultimo: Vincenzo Nibali, nel 2016.
+>BEL|Eddy Merckx (1968, 1970, 1972, 1973 e 1974), Johan De Muynck (1978) e Michel Pollentier (1977).
+>FRA|Bernard Hinault (1980, 1982 e 1985), Jacques Anquetil (1960 e 1964) e Laurent Fignon (1989).
+>ESP|Alberto Contador (2008 e 2015) e Miguel Indurain (1992 e 1993).
+>CHE|Tony Rominger (1995), Carlo Clerici (1954) e Hugo Koblet (1950).
+>RUS|Denis Men'šov (2009), Pavel Tonkov (1996) e Evgenij Berzin (1994).
+>COL|Egan Bernal (2021) e Nairo Quintana (2014).
+>SVN|Tadej Pogačar (2024) e Primož Roglič (2023).
+>LUX|Charly Gaul (1956 e 1959).
+>SWE|Gösta Pettersson (1971).
+>IRL|Stephen Roche (1987).
+>USA|Andrew Hampsten (1988).
+>CAN|Ryder Hesjedal (2012).
+>NLD|Tom Dumoulin (2017).
+>ECU|Richard Carapaz (2019).
+>AUS|Jai Hindley (2022).
+>DNK|Jonas Vingegaard (2026).
+@missuniverso
+>USA|Ne ha avute 9: Miriam Stevenson (1954), Carol Morris (1956), Linda Bement (1960), Sylvia Hitchcock (1967), Shawn Weatherly (1980), Chelsi Smith (1995), Brook Lee (1997), Olivia Culpo (2012) e R'Bonney Gabriel (2022).
+>VEN|Ne ha avute 6: Maritza Sayalero (1979), Irene Sáez (1981), Bárbara Palacios (1986), Alicia Machado (1996), Dayana Mendoza (2008) e María Gabriela Isler (2013).
+>MEX|Ne ha avute 4: Lupita Jones (1991), Ximena Navarrete (2010), Andrea Meza (2020) e Fátima Bosch (2025).
+>PHL|Ne ha avute 4: Gloria Diaz (1969), Margie Moran (1973), Pia Wurtzbach (2015) e Catriona Gray (2018).
+>IND|Ne ha avute 3: Sushmita Sen (1994), Lara Dutta (2000) e Harnaaz Sandhu (2021).
+>ZAF|Ne ha avute 3: Margaret Gardiner (1978), Demi-Leigh Nel-Peters (2017) e Zozibini Tunzi (2019).
+>SWE|Ne ha avute 3: Hillevi Rombin (1955), Margareta Arvidsson (1966) e Yvonne Ryding (1984).
+>FRA|Ne ha avute 2: Christiane Martel (1953) e Iris Mittenaere (2016).
+>COL|Ne ha avute 2: Luz Marina Zuluaga (1958) e Paulina Vega (2014).
+>JPN|Ne ha avute 2: Akiko Kojima (1959) e Riyo Mori (2007).
+>CAN|Ne ha avute 2: Karen Dianne Baldwin (1982) e Natalie Glebova (2005).
+>AUS|Ne ha avute 2: Kerry Anne Wells (1972) e Jennifer Hawkins (2004).
+>TTO|Ne ha avute 2: Janelle Commissiong (1977) e Wendy Fitzwilliam (1998).
+>THA|Ne ha avute 2: Apasra Hongsakula (1965) e Porntip Nakhirunkanok (1988).
+>FIN|Ne ha avute 2: Armi Kuusela (1952) e Anne Pohtamo (1975).
+>BRA|Ne ha avute 2: Iêda Maria Vargas (1963) e Martha Vasconcellos (1968).
+>DNK|È stata Victoria Kjær Theilvig, nel 2024.
+>NIC|È stata Sheynnis Palacios, nel 2023.
+>AGO|È stata Leila Lopes, nel 2011.
+>DOM|È stata Amelia Vega, nel 2003.
+>BWA|È stata Mpule Kwelagobe, nel 1999.
+>NAM|È stata Michelle McLean, nel 1992.
+>NOR|È stata Mona Grudt, nel 1990.
+>NLD|È stata Angela Visser, nel 1989.
+>CHL|È stata Cecilia Bolocco, nel 1987.
+>NZL|È stata Lorraine Downes, nel 1983.
+>ISR|È stata Rina Mor, nel 1976.
+>ESP|È stata Amparo Muñoz, nel 1974.
+>LBN|È stata Georgina Rizk, nel 1971.
+>GRC|È stata Corinna Tsopei, nel 1964.
+>ARG|È stata Norma Nolan, nel 1962.
+>DEU|È stata Marlene Schmidt, nel 1961.
+>PER|È stata Gladys Zender, nel 1957.
+>RUS|È stata Oksana Fëdorova, nel 2002.
+@mo-motogp
+>ITA|Il più vincente è Giacomo Agostini: 122 vittorie. Poi Valentino Rossi (115) e Max Biaggi (42).
+>ESP|Il più vincente è Marc Márquez: 106 vittorie. Poi Ángel Nieto (90) e Jorge Lorenzo (68).
+>AUS|Il più vincente è Michael Doohan: 54 vittorie. Poi Casey Stoner (45) e Wayne Gardner (18).
+>JPN|Il più vincente è Tetsuya Harada: 17 vittorie. Poi Daijirō Katō (17) e Noboru Ueda (13).
+>DEU|Il più vincente è Anton Mang: 42 vittorie. Poi Ralf Waldmann (20) e Hans-Georg Anscheidt (14).
+>FRA|Il più vincente è Johann Zarco: 18 vittorie. Poi Fabio Quartararo (12) e Christian Sarron (7).
+>CHE|Il più vincente è Luigi Taveri: 30 vittorie. Poi Stefan Dörflinger (18) e Thomas Lüthi (17).
+>NLD|Il più vincente è Jan de Vries: 14 vittorie. Poi Hans Spaan (9) e Henk van Kessel (7).
+>ZAF|Il più vincente è Kork Ballington: 31 vittorie. Poi Brad Binder (17) e Jon Ekerold (7).
+>FIN|Il più vincente è Mika Kallio: 16 vittorie. Poi Jarno Saarinen (15) e Teuvo Länsivuori (8).
+>VEN|Il più vincente è Carlos Lavado: 19 vittorie. Poi Johnny Cecotto (14) e Ivan Palazzese (2).
+>NZL|Il più vincente è Hugh Anderson: 25 vittorie. Poi Ken Mudford (1) e Rod Coleman (1).
+>SWE|Il più vincente è Kent Andersson: 18 vittorie. Poi Börje Jansson (4) e Leif Gustafsson (1).
+>COL|È David Alonso: 21 vittorie.
+>PRT|È Miguel Oliveira: 17 vittorie.
+>SMR|Il più vincente è Manuel Poggiali: 12 vittorie. Poi Alex De Angelis (4).
+>AUT|Il più vincente è Rupert Hollaus: 5 vittorie. Poi August Auinger (5) e Bert Schneider (1).
+>ARG|Il più vincente è Sebastián Porto: 7 vittorie. Poi Jorge Kissling (1) e Benedicto Caldarella (1).
+>TUR|Il più vincente è Deniz Öncü: 5 vittorie. Poi Can Öncü (1).
+>CAN|È Link: 3 vittorie.
+>THA|È Somkiat Chantra: 2 vittorie.
+>GBR|Il più vincente è Mike Hailwood: 76 vittorie. Poi Phil Read (52) e John Surtees (38).
+>CZE|Il più vincente è Lukáš Pešek: 2 vittorie. Poi Karel Abraham (1) e Filip Salač (1).
+>USA|Il più vincente è Eddie Lawson: 31 vittorie. Poi Freddie Spencer (27) e Kevin Schwantz (25).
+>BRA|Il più vincente è Alex Barros: 7 vittorie. Poi Diogo Moreira (5) e Eric Granado (3).
+>HUN|Il più vincente è Gábor Talmácsi: 9 vittorie. Poi János Drapál (4).
+>BEL|Il più vincente è Didier de Radiguès: 4 vittorie. Poi Juliaan Vanzeebroeck (3) e Xavier Siméon (1).
+>MYS|Il più vincente è Khairul Idham Pawi: 2 vittorie. Poi Hakim Danish (1).
+@anfiteatri
+>ALB|Per esempio a Durazzo. Quello più grande è lungo 132 metri.
+>DZA|Per esempio a Lambaesis, a Cherchell e a M'lili (l'antica Gemellae).
+>AUT|Per esempio a Bregenz, a Petronell-Carnuntum (l'antica Carnunto) e a Leibnitz (l'antica Flavia Solva).
+>BGR|Per esempio a Sofia (l'antica Serdica), a Stara Zagora e a Hisarja (l'antica Diocletianopolis). Quello più grande è lungo 60 metri.
+>HRV|Per esempio a Pola, a Salona e nella regione di Sebenico e Tenin (l'antica Burnum). Quello più grande è lungo 132 metri.
+>CYP|Per esempio a Pafo (l'antica Nea Pafos) e a Salamina.
+>GBR|Per esempio a Chester (l'antica Deva Victrix), a Silchester (l'antica Calleva Atrebatum) e a Colchester (l'antica Camulodunum). Quello più grande è lungo 98 metri.
+>FRA|Per esempio a Tours, ad Autun e a Metz. Quello più grande è lungo 156 metri.
+>DEU|Per esempio a Treviri (l'antica Augusta Treverorum), ad Arnsburg e a Castra Vetera. Quello più grande è lungo 71 metri.
+>GRC|Per esempio a Corinto e a Gortina.
+>HUN|Per esempio a Budapest (l'antica Aquincum) e a Tác.
+>ISR|Per esempio a Cesarea marittima, a Beit Guvrin (l'antica Eleutheropolis) e a Beit She'an.
+>ITA|Per esempio a Roma, a Santa Maria Capua Vetere (l'antica Capua) e a Verona. Quello più grande è lungo 189 metri.
+>LBN|Per esempio a Batrun.
+>LBY|Per esempio a Cirene, a Leptis Magna e a Tolemaide.
+>MAR|Per esempio a Lixus.
+>NLD|Per esempio a Nimega.
+>PRT|Per esempio a Bobadela, a Condeixa-a-Nova e a Tavira (l'antica Balsa).
+>ROU|Per esempio a Vețel (l'antica Micia), a Mirșid (l'antica Porolissum) e a Sarmizegetusa.
+>SRB|Per esempio a Stari Kostolac (l'antica Viminacium).
+>ESP|Per esempio a Italica, a Tarragona e a Mérida (l'antica Emerita Augusta). Quello più grande è lungo 157 metri.
+>CHE|Per esempio ad Augst, ad Avenches e a Berna (l'antica Brenodurum).
+>SYR|Per esempio a Bosra e a Dura Europos.
+>TUN|Per esempio a Cartagine, a El Jem (l'antica Thysdrus) e a Utina. Quello più grande è lungo 156 metri.
+>TUR|Per esempio ad Anazarbo, ad Antiochia e a Cizico.
+@li-ponterom
+>TUR|Per esempio il ponte sull'Esepo, a Cizico.
+>SYR|Per esempio il ponte romano di Ain Diwar, ad Ain Diwar, sul fiume Tigri.
+>ESP|Per esempio il ponte romano sul fiume Albarregas, a Mérida.
+>LUX|Per esempio Alte Sauerbrücke, a Echternach, sul fiume Sûre.
+>DEU|Per esempio Alte Sauerbrücke, a Echternach, sul fiume Sûre.
+>IRN|Per esempio Band-e Kaisar, a Shushtar, sul fiume Karun.
+>LBN|Per esempio Bridge at Maameltein, a Beirut.
+>AUT|Per esempio Bridge at Oberzeiring, sul fiume Blahbach.
+>ISR|Per esempio Jisr Jindas, a Lod, sul fiume Nahal Ayalon.
+>GBR|Per esempio il ponte di Chesters, a Cilurnum, sul fiume Tyne.
+>HRV|Per esempio Cinque Ponti, a Salona.
+>ITA|Per esempio Cloaca di Porta San Clementino, a Graviscae, sul fiume Marta.
+>TUN|Per esempio Culverts in Siliana valley, a Maktar.
+>GRC|Per esempio il ponte Eleusis.
+>ALB|Per esempio il ponte Hadji Bektari, sul fiume Shkumbi.
+>JOR|Per esempio il ponte dell'incontro, a Gesher, sul fiume Giordano.
+>FRA|Per esempio Pont de Boissezon, sul fiume Bénovie.
+>DZA|Per esempio Pont de Duperré, sul fiume Oued Chelif.
+>BEL|Per esempio Pont de Montignies-St Christophe, sul fiume Hantes.
+>LBY|Per esempio Pont d'Oued Ziuna, a Tolemaide.
+>PRT|Per esempio il ponte romano di Catribana, a Sintra, sul fiume Bolelas.
+>AND|Per esempio Pont de Santa Coloma, sul fiume Valira.
+>IRQ|Per esempio Delal, a Zakho, sul fiume Piccolo Khabur.
+@li-acquedotto
+>DZA|Per esempio l'acquedotto di Saldae, a Toudja.
+>BGR|Per esempio Plovdiv: era lungo 30 chilometri.
+>HRV|Per esempio Burnum, nella regione di Sebenico e Tenin: era lungo 33 chilometri.
+>CYP|Per esempio l'acquedotto di Kamares, a Larnaca.
+>FRA|Per esempio l'acquedotto di Luynes: era lungo 1.825 chilometri.
+>DEU|Per esempio l'acquedotto Eifel: era lungo 130 chilometri.
+>GRC|Per esempio l'acquedotto di Herodes Atticus, a Doliana.
+>ISR|Per esempio l'acquedotto di Caesarea upper, a Cesarea marittima: era lungo 5 chilometri.
+>ITA|Per esempio l'acquedotto romano del Serino, a Napoli: era lungo 140 chilometri.
+>JOR|Per esempio l'acquedotto di Gadara.
+>LBN|Per esempio l'acquedotto di Zubaida, a Beirut.
+>MAR|Per esempio l'acquedotto di Volubilis.
+>MKD|Per esempio l'acquedotto di Skopje.
+>PRT|Per esempio Aqueduto de São Sebastião, a Coimbra.
+>ESP|Per esempio l'acquedotto di Segovia: era lungo 28 chilometri.
+>SYR|Per esempio l'acquedotto di Hama.
+>TUN|Per esempio l'acquedotto di Zaghouan, a Cartagine: era lungo 132 chilometri.
+>TUR|Per esempio l'acquedotto di Valente, a Istanbul.
+>GBR|Per esempio Dolaucothi Gold Mines, a Pumsaint.
+>LBY|Per esempio Tolemaide: era lungo 8 chilometri.
+@expo
+>GBR|Londra 1851 e Londra 1862. Quella del 1862 ebbe 6,1 milioni di visitatori.
+>FRA|Ne ha ospitate 9. Tra le altre: Parigi 1855, Parigi 1867, Lione 1949 e Lilla 1951. Quella del 1900 ebbe 50,9 milioni di visitatori.
+>AUT|Vienna 1873. Ebbe 7,3 milioni di visitatori.
+>USA|Ne ha ospitate 11. Tra le altre: Filadelfia 1876, Chicago 1893, Knoxville 1982 e New Orleans 1984. Quella del 1939 ebbe 45 milioni di visitatori.
+>ESP|Barcellona 1888, Barcellona 1929, Siviglia 1992 e Saragozza 2008. Quella del 1992 ebbe 41,8 milioni di visitatori.
+>BEL|Ne ha ospitate 7. Tra le altre: Bruxelles 1897, Liegi 1905, Liegi 1939 e Bruxelles 1958. Quella del 1958 ebbe 41,5 milioni di visitatori.
+>ITA|Ne ha ospitate 7. Tra le altre: Milano 1906, Roma 1953, Genova 1992 e Milano 2015. Quella del 2015 ebbe 22,2 milioni di visitatori.
+>HTI|Port-au-Prince 1949.
+>CAN|Montréal 1967 e Vancouver 1986. Quella del 1967 ebbe 55 milioni di visitatori.
+>JPN|Osaka 1970, Prefettura di Okinawa 1975, Tsukuba 1985, Prefettura di Aichi 2005 e Osaka 2025. Quella del 1970 ebbe 64,2 milioni di visitatori.
+>DEU|Berlino Ovest 1957, Monaco di Baviera 1965 e Hannover 2000. Quella del 2000 ebbe 18,1 milioni di visitatori.
+>CHN|Shanghai 2010. Ebbe 73,1 milioni di visitatori.
+>ARE|Dubai 2020. Ebbe 24,1 milioni di visitatori.
+>AUS|Brisbane 1988. Ebbe 18,6 milioni di visitatori.
+>SWE|Stoccolma 1936, Stoccolma 1949 e Helsingborg 1955.
+>FIN|Helsinki 1938.
+>ISR|Gerusalemme 1953 e Ḃeyt Dagan 1956.
+>HUN|Budapest 1971. Ebbe 1,9 milioni di visitatori.
+>BGR|Plovdiv 1981, Plovdiv 1985 e Plovdiv 1991.
+>KOR|Daejeon 1993 e Yeosu 2012. Quella del 1993 ebbe 14 milioni di visitatori.
+>PRT|Lisbona 1998. Ebbe 10,1 milioni di visitatori.
+>KAZ|Astana 2017. Ebbe 4 milioni di visitatori.
+@eiffel
+>CHN|È a Harbin, alta 336 metri. Un'altra è a Shenzhen.
+>JPN|È a Minato, alta 332,5 metri. Un'altra è a Nagoya.
+>USA|È a Las Vegas, alta 164,6 metri. Un'altra è a Mason.
+>DEU|È a Ismaning, alta 163 metri. Un'altra è a Berlino.
+>FRA|È a Lione, alta 101 metri. Un'altra è a Chambretaud.
+>PAK|È a Bahria Town Lahore, alta 80 metri. Un'altra è a Bahria Town Karachi.
+>GTM|È a Città del Guatemala, alta 75 metri.
+>CZE|È a Praga, alta 63,5 metri.
+>MEX|È a Gómez Palacio, alta 58 metri.
+>ROU|È a Slobozia, alta 54 metri.
+>RUS|È a Parizh, alta 50 metri. Un'altra è a Krasnojarsk.
+>AUS|È a Sydney, alta 46 metri. Un'altra è a Brisbane.
+>DNK|È a Copenaghen, alta 43,5 metri. Un'altra è a Taastrup.
+>COL|È a Sabaneta, alta 42 metri.
+>MAR|È a Fès, alta 39 metri.
+>ITA|È a Vicenza, alta 38 metri. Un'altra è sul monte Amiata.
+>IDN|È nella reggenza di Tasikmalaya, alta 36 metri. Un'altra è a Tangerang.
+>UKR|È a Charkiv, alta 35 metri. Un'altra è a Kiev.
+>BGR|È a Varna, alta 32,4 metri.
+>IRN|È a Malayer, alta 32 metri. Un'altra è nella zona di Kish.
+>ISR|È a Netivot, alta 32 metri.
+>ESP|È a Torrejón de Ardoz, alta 30,4 metri.
+>BRA|È a Umuarama, alta 30 metri. Un'altra è a Bauru.
+>BLR|È a Paryž, alta 30 metri.
+>UZB|È a Samarcanda, alta 30 metri.
+>GRC|È a Filiatra, alta 26 metri.
+>POL|È a Rybnik, alta 15 metri.
+>BEL|È a Bruxelles, alta 13 metri.
+>IND|È a Kota, alta 12 metri.
+>AUT|È a Klagenfurt am Wörthersee, alta 12 metri.
+>VNM|È nella provincia di Long An, alta 11 metri.
+>CAN|È a Montmartre, alta 8,5 metri.
+>AZE|È a Baku, alta 3 metri.
+@grattacieli
+>CHN|Il più alto è lo Shanghai Tower: 632 metri e 128 piani, del 2015. Poi il Ping An Finance Centre, 599,1 metri.
+>ARE|Il più alto è il Burj Khalifa, a Dubai: 828 metri e 163 piani, del 2010. Poi il Marina 101, 425 metri.
+>MYS|Il più alto è il Merdeka 118, a Kuala Lumpur: 678,9 metri e 118 piani, del 2024. Poi The Exchange 106, 453,6 metri.
+>SAU|Il più alto è l'Abraj Al Bait, alla Mecca: 601 metri e 120 piani, del 2012. Poi il Capital Market Authority Tower, 385 metri.
+>KOR|Il più alto è il Lotte World Tower, a Seul: 554,5 metri e 123 piani, del 2017. Poi l'Haeundae LCT The Sharp Landmark Tower, 411,6 metri.
+>USA|Il più alto è l'One World Trade Center, a New York: 541,3 metri e 104 piani, del 2014. Poi il Central Park Tower, 472,4 metri.
+>TWN|È il Taipei 101: 508 metri e 101 piani, del 2004.
+>RUS|Il più alto è il Lachta-centr, a San Pietroburgo: 462 metri e 87 piani, del 2019. Poi la torre della Federazione, 373,7 metri.
+>VNM|È il Landmark 81, a Ho Chi Minh: 461,2 metri e 81 piani, del 2018.
+>KWT|È l'Al Hamra Tower, ad Al Kuwait: 412,6 metri e 80 piani, del 2011.
+>EGY|È l'Iconic Tower, nella nuova capitale: 393,8 metri e 77 piani, del 2023.
+>IDN|È l'Autograph Tower, a Giacarta: 382,9 metri e 75 piani, del 2022.
+@li-skyline
+>CHN|Shenzhen ha 504 palazzi alti almeno 150 metri. Canton ne ha 220.
+>USA|New York ha 328 palazzi alti almeno 150 metri. Chicago ne ha 137.
+>ARE|Dubai ha 298 palazzi alti almeno 150 metri. Abu Dhabi ne ha 47.
+>IND|Mumbai ha 244 palazzi alti almeno 150 metri. Hyderabad ne ha 65.
+>MYS|Kuala Lumpur ha 205 palazzi alti almeno 150 metri. Penang ne ha 39.
+>THA|Bangkok ha 204 palazzi alti almeno 150 metri.
+>JPN|Tokyo ha 200 palazzi alti almeno 150 metri. Osaka ne ha 47.
+>CAN|Toronto ha 120 palazzi alti almeno 150 metri.
+>IDN|Giacarta ha 117 palazzi alti almeno 150 metri.
+>RUS|Mosca ha 108 palazzi alti almeno 150 metri.
+>SGP|Singapore ha 103 palazzi alti almeno 150 metri.
+>KOR|Seul ha 87 palazzi alti almeno 150 metri. Busan ne ha 77.
+>AUS|Melbourne ha 79 palazzi alti almeno 150 metri. Sydney ne ha 58.
+>PAN|Panama ha 69 palazzi alti almeno 150 metri.
+>PHL|Makati ha 59 palazzi alti almeno 150 metri.
+>QAT|Doha ha 58 palazzi alti almeno 150 metri.
+>TUR|Istanbul ha 57 palazzi alti almeno 150 metri.
+>GBR|Londra ha 43 palazzi alti almeno 150 metri.
+>BRA|Balneário Camboriú ha 32 palazzi alti almeno 150 metri.
+>MEX|Città del Messico ha 31 palazzi alti almeno 150 metri.
+>SAU|Riad ha 30 palazzi alti almeno 150 metri.
+@li-circuitifia
+>AUS|Per esempio il circuito Albert Park, a Melbourne, lungo 5,3 chilometri, e il Surfers Paradise Street Circuit, a Gold Coast.
+>MEX|Per esempio l'autodromo Hermanos Rodríguez, a Città del Messico, lungo 4,3 chilometri, e l'Autódromo Internacional Miguel E. Abed, ad Amozoc.
+>PRT|Per esempio l'Autódromo Internacional do Algarve, a Portimão, lungo 4,7 chilometri, e il circuito de Estoril.
+>ITA|Per esempio l'autodromo internazionale del Mugello, a Scarperia e San Piero, lungo 5,2 chilometri, e l'autodromo Enzo e Dino Ferrari, a Imola.
+>BRA|Per esempio il circuito di Interlagos, a San Paolo, lungo 4,3 chilometri, e l'Autódromo Velo Città, a Mogi Guaçu.
+>BHR|È il Bahrain International Circuit, a Sakhir, lungo 5,4 chilometri.
+>AZE|È il circuito di Baku, lungo 6 chilometri.
+>THA|Per esempio il circuito internazionale di Buriram, lungo 4,6 chilometri, e il Bangsaen Street Circuit, a Bang Saen.
+>ESP|Per esempio il circuito di Barcellona-Catalogna, a Montmeló, lungo 4,7 chilometri, e il circuito di Jerez de la Frontera.
+>MCO|È il circuito di Monte Carlo, lungo 3,3 chilometri.
+>FRA|Per esempio il circuito di Nevers Magny-Cours, lungo 4,4 chilometri, e il circuito Paul Ricard, a Le Castellet.
+>BEL|È il circuito di Spa-Francorchamps, a Stavelot, lungo 7 chilometri.
+>CAN|Per esempio il circuito di Montréal, lungo 4,4 chilometri, e il Mosport Park, a Bowmanville.
+>USA|Per esempio il circuito delle Americhe, ad Austin, lungo 5,5 chilometri, e l'Indianapolis Motor Speedway.
+>NLD|Per esempio il circuito di Zandvoort, lungo 4,3 chilometri, e il TT Circuit Assen, ad Assen.
+>ARE|Per esempio il Dubai Autodrome, lungo 5,4 chilometri, e il circuito di Yas Marina, ad Abu Dhabi.
+>JPN|Per esempio il circuito del Fuji, a Oyama, lungo 4,6 chilometri, e il circuito di Suzuka.
+>DEU|Per esempio l'Hockenheimring, lungo 4,6 chilometri, e il Nürburgring.
+>HUN|Per esempio l'Hungaroring, a Mogyoród, lungo 4,4 chilometri, e il circuito del Balaton Park, a Balatonfőkajár.
+>RUS|È l'Igora Drive, a Novozhilovo, lungo 5,2 chilometri.
+>SAU|È il circuito di Gedda, lungo 6,2 chilometri.
+>QAT|È il circuito di Lusail, lungo 5,4 chilometri.
+>SGP|È il Singapore Street Circuit, lungo 5,1 chilometri.
+>MYS|È il circuito di Sepang, lungo 5,5 chilometri.
+>AUT|È il Red Bull Ring, a Spielberg, lungo 4,3 chilometri.
+>CHN|Per esempio il circuito di Shanghai, nella zona di Jiading, lungo 5,5 chilometri, e il Chengdu Tianfu International Circuit, a Tianfu New Area.
+>GBR|Per esempio il circuito di Silverstone, lungo 5,9 chilometri, e il circuito di Brands Hatch, a West Kingsdown.
+>TUR|È il circuito di Istanbul, a Tuzla, lungo 5,3 chilometri.
+>CZE|Per esempio l'autodromo di Most, lungo 4,2 chilometri, e il circuito di Brno.
+>SVK|È lo Slovakiaring, a Orechová Potôň, lungo 5,9 chilometri.
+>MAR|Per esempio il circuito di Marrakech, lungo 1,7 chilometri, e il Circuit Sidi Daoui de Oued Zem.
+>KOR|Per esempio l'Inje Speedium, nella contea di Inje, lungo 3,9 chilometri, e il circuito internazionale di Corea, nella contea di Yeongam.
+>ZAF|Per esempio il circuito di Kyalami, a Midrand, lungo 4,5 chilometri, e il Killarney Motor Racing Complex, a Città del Capo.
+>TWN|È il circuito internazionale di Lihpao, a Taichung, lungo 3,5 chilometri.
+>BGR|È l'A1 Motor Park, a Samokov, lungo 3,9 chilometri.
+>NZL|Per esempio il circuito di Manfeild, a Feilding, lungo 3 chilometri, e l'Hampton Downs Motorsport Park, a Te Kauwhata.
+>IDN|Per esempio il circuito internazionale ePrix di Giacarta, lungo 2,4 chilometri, e il circuito di Mandalika, nella reggenza di Lombok Centrale.
+>IND|Per esempio il Madras Motor Race Track, a Chennai, lungo 3,7 chilometri, e il Kari Motor Speedway, a Coimbatore.
+>ARG|È il circuito di Buenos Aires, lungo 4,1 chilometri.
+>URY|È l'Autódromo Víctor Borrat Fabini, a El Pinar, lungo 3,1 chilometri.
+>HRV|È l'Automotodrom Grobnik, a Zaule di Liburnia, lungo 4,2 chilometri.
+>DNK|È il Jyllands-Ringen, a Silkeborg, lungo 2,3 chilometri.
+>IRL|È il Mondello Park, a Caragh, lungo 3,5 chilometri.
+>SWE|Per esempio il Ring Knutstorp, nella zona di Kågeröd, lungo 2,1 chilometri, e l'Höljesbanan.
+>POL|È il Tor Poznań, a Przeźmierowo, lungo 4,1 chilometri.
+>LVA|Per esempio il Biķernieki Complex Sports Base, a Riga, lungo 1,3 chilometri, e il Musa Bauska.
+>FIN|È il Kymi Ring, a Kausala, lungo 1,2 chilometri.
+>NOR|È il Lånkebanen, a Hell, lungo 1,1 chilometri.
+>LTU|È il Vilkyciai Circuit, a Priekulė, lungo 0,9 chilometri.
+@l2-alberonaz
+>AFG|È il pino afghano.
+>ALB|È l'olivo.
+>AGO|È il baobab, che nel tronco conserva migliaia di litri d'acqua.
+>ARG|È il ceibo, dai fiori rossi.
+>AUS|È l'acacia dorata: i suoi fiori gialli hanno ispirato il verde e l'oro delle maglie sportive.
+>BHS|È il lignum vitae, uno dei legni più duri e pesanti che esistano: affonda nell'acqua.
+>BGD|È l'albero del mango.
+>BLR|È la quercia.
+>BLZ|È il mogano, dal legno rossastro usato per i mobili di lusso.
+>BTN|È il cipresso del Bhutan.
+>BRA|È il pau-brasil: il paese ha preso il nome proprio da questo albero, usato per tingere di rosso le stoffe.
+>KHM|È la palma di Palmira.
+>CAN|È l'acero: la sua foglia è anche sulla bandiera.
+>CHL|È l'araucaria.
+>CHN|È il ginkgo, una specie che esisteva già ai tempi dei dinosauri.
+>COL|È la palma da cera del Quindío, la palma più alta del mondo.
+>CRI|È il guanacaste, dalla chioma larghissima.
+>HRV|È la quercia.
+>CUB|È la palma reale.
+>CYP|È la quercia dorata, che cresce solo su quest'isola.
+>CZE|È il tiglio.
+>DNK|È il faggio.
+>DOM|È il mogano, dal legno rossastro usato per i mobili di lusso.
+>ECU|È l'albero della china: dalla corteccia si ricava il chinino, la prima medicina contro la malaria.
+>SLV|È il maquilishuat, che fiorisce di rosa.
+>EST|È la quercia.
+>FIN|È la betulla.
+>DEU|È la quercia.
+>GRC|È l'olivo.
+>GTM|È la ceiba, un albero gigantesco e sacro per i Maya.
+>HTI|È la palma reale.
+>HUN|È l'olmo.
+>HND|È l'ocote, un pino.
+>IND|È il baniano: dai rami scendono radici che diventano nuovi tronchi, così un solo albero sembra un bosco.
+>IDN|È il teak, un legno che resiste all'acqua.
+>IRL|È la rovere, una quercia.
+>IRN|È il cipresso.
+>ISR|È l'olivo.
+>ITA|È il corbezzolo: foglie verdi, fiori bianchi e frutti rossi, i colori della bandiera. Non è una scelta ufficiale.
+>JAM|È l'ibisco blu.
+>JPN|È il ciliegio: quando fiorisce si fa festa sotto i rami.
+>LAO|È il frangipani, dai fiori profumati.
+>LVA|È la quercia.
+>LBN|È il cedro: sta anche al centro della bandiera.
+>LTU|È la quercia.
+>MKD|È il pino macedone.
+>MDG|È il baobab, che nel tronco conserva migliaia di litri d'acqua.
+>MYS|È il merbau, un albero dal legno scuro e durissimo.
+>MDV|È la palma da cocco.
+>MLT|È il cipresso di Barberia, che qui chiamano għargħar.
+>MEX|È l'ahuehuete, il cipresso di Montezuma.
+>MDA|È la quercia.
+>NPL|È il rododendro.
+>NZL|È la felce argentata: è anche sulla maglia degli All Blacks.
+>NIC|È il madroño, dalla corteccia liscia e rossastra.
+>PRK|È il pino.
+>PAK|È il cedro dell'Himalaya.
+>PAN|È l'albero di Panamá.
+>PRY|È il lapacho.
+>PER|È l'albero della china: dalla corteccia si ricava il chinino contro la malaria. Sta anche nello stemma.
+>PHL|È il narra, dal legno rosso e profumato.
+>POL|È la quercia.
+>PRT|È la quercia da sughero: da qui arrivano i tappi di mezzo mondo.
+>QAT|È il giuggiolo spina di Cristo, che resiste al deserto.
+>ROU|È la quercia.
+>RUS|È il larice siberiano.
+>SAU|È la palma da datteri: è anche nello stemma.
+>SEN|È il baobab: è anche nello stemma.
+>SRB|È la quercia.
+>SVK|È il tiglio.
+>SVN|È il tiglio: la sua foglia è un simbolo del paese.
+>ESP|È il leccio, che qui dà le ghiande ai maiali del prosciutto iberico.
+>ZAF|È lo yellowwood, un albero dal legno giallo.
+>KOR|Qui i simboli sono l'ibisco e il pino rosso.
+>LKA|È l'albero del ferro di Ceylon, dal legno durissimo.
+>SWE|È la betulla di Ornäs, dalle foglie frastagliate.
+>TZA|È il mpingo, il legno nero con cui si fanno clarinetti e oboi.
+>THA|È la cassia, che fiorisce a grappoli gialli.
+>ARE|È il ghaf, che trova l'acqua sotto il deserto con radici lunghissime.
+>GBR|È la quercia.
+>USA|È la quercia.
+>URY|È il ceibo, dai fiori rossi.
+>VEN|È l'araguaney, che fiorisce tutto d'oro.
+>YEM|È l'albero del sangue di drago: ha la forma di un ombrello e una resina rossa. Cresce sull'isola di Socotra.
+@l2-sportnaz
+>ARG|È il pato, una specie di pallacanestro a cavallo: lo ha deciso una legge del 1953.
+>CAN|È l'hockey su ghiaccio: lo ha deciso una legge del 1994.
+>CHL|È il rodeo cileno: lo ha deciso una legge del 1962.
+>COL|È il tejo: si lancia un disco di metallo contro bersagli pieni di polvere da sparo: lo ha deciso una legge del 2000.
+>MEX|È la charrería, una gara di abilità a cavallo: lo ha deciso una legge del 1933.
+>NPL|È la pallavolo: lo ha deciso una legge del 2017.
+>PHL|È l'arnis, un'arte marziale con i bastoni: lo ha deciso una legge del 2009.
+>KOR|È il taekwondo: lo ha deciso una legge del 2018.
+>LKA|È la pallavolo: lo ha deciso una legge del 1991.
+>URY|È le destrezas criollas, prove di abilità a cavallo dei gauchos: lo ha deciso una legge del 2006.
+>AFG|È il buzkashi: a cavallo ci si contende la carcassa di una capra.
+>ATG|È il cricket.
+>AUT|È lo sci alpino.
+>BGD|È il kabaddi: si entra nel campo avversario, si tocca un rivale e si torna indietro senza riprendere fiato.
+>BRB|È il cricket.
+>BTN|È il tiro con l'arco.
+>BRA|È il calcio.
+>KHM|È il bokator, un'antica arte marziale.
+>CHN|È il ping pong.
+>CUB|È il baseball.
+>CZE|È l'hockey su ghiaccio.
+>DNK|È il calcio.
+>DOM|È il baseball.
+>EST|È la pallacanestro.
+>FJI|È il rugby.
+>FIN|È il pesäpallo, il baseball alla finlandese.
+>GEO|È il rugby.
+>GRD|È il cricket.
+>GUY|È il cricket.
+>HTI|È il calcio.
+>IND|È il cricket.
+>IDN|È il badminton.
+>IRN|È la lotta libera.
+>IRL|È la famiglia dei giochi gaelici, come il calcio gaelico e l'hurling.
+>ITA|È il calcio.
+>JAM|È il cricket.
+>JPN|È il baseball.
+>LVA|È l'hockey su ghiaccio.
+>LTU|È la pallacanestro.
+>MDG|È il rugby.
+>MYS|È il sepak takraw: una pallavolo giocata con i piedi.
+>MUS|È il calcio.
+>MNG|È il tiro con l'arco.
+>MNE|È la pallanuoto.
+>MMR|È il chinlone: ci si passa una palla di vimini senza farla cadere.
+>NRU|È il football australiano.
+>NZL|È il rugby.
+>NOR|È lo sci di fondo.
+>PAK|È l'hockey su prato.
+>PAN|È il baseball.
+>PNG|È il rugby a 13.
+>PER|È la paleta frontón, con racchette di legno e un muro.
+>POL|È lo speedway, le corse di moto senza freni su terra.
+>ROU|È l'oină, un gioco antico simile al baseball.
+>RUS|È il bandy, una specie di hockey con la palla su un campo di ghiaccio grande come quello da calcio.
+>SAU|È la corsa dei cammelli.
+>SRB|È la pallacanestro.
+>SVN|È lo sci alpino.
+>SWE|È il calcio.
+>TWN|È il baseball.
+>TJK|È il gushtigiri, la lotta tradizionale.
+>THA|È la muay thai, la boxe thailandese.
+>TUR|È il cirit: due squadre a cavallo si lanciano bastoni di legno.
+>USA|È il baseball.
+@li-monorotaia
+>BRA|È a Gramado (monorotaia Aldeia do Papai Noel), dal 2009.
+>CHN|È a Shenzhen (monorotaia Window of the World), dal 1993.
+>EGY|È al Cairo (monorotaia East Nile), dal 2026.
+>DEU|È in Bassa Sassonia (Rasti-Land), dal 1978.
+>IND|È a Mumbai, dal 2014.
+>ITA|È a Ravenna (Mirabilandia), dal 1992.
+>JPN|È a Tokyo, dal 1964.
+>MYS|È a Kuala Lumpur, dal 2003.
+>SGP|È (Sentosa Express), dal 2007.
+>KOR|È a Daejeon (National Science Museum Maglev Train), dal 1993.
+>THA|È a Bangkok (Yellow Line), dal 2023.
+>TKM|È ad Aşgabat (monorotaia di Ashgabat), dal 2016.
+>ARE|È a Dubai (Monorotaia Palm Jumeirah), dal 2009.
+>BEL|È a Lichtaart (Bobbejaanland), dal 1961.
+>CAN|È a Granby, dal 1980.
+>DNK|È a Billund.
+>FIN|È a Helsinki (Linnanmäki), dal 1979.
+>FRA|È a Rang-du-Fliers (Parc Bagatelle), dal 1983.
+>IDN|È nella reggenza di Indramayu (Indramayu), dal 2018.
+>IRL|È a Listowel (Lartigue Monorail), dal 2003.
+>NLD|È all'Aia (monorotaia Drievliet Amusement Park), dal 1968.
+>POL|È a Zator (Energylandia), dal 2019.
+>RUS|È a San Pietroburgo (Divo Ostro), dal 2016.
+>UKR|È a Jalta (Dreamwood), dal 2018.
+>ESP|È a Salou (PortAventura World), dal 2011.
+>ZAF|È a Johannesburg, dal 2010.
+>TWN|È a Guanxi (Leofoo Village Theme Park).
+>VNM|È (Sun World Monorail, Asia Park), dal 2016.
+@l2-capvecchia
+>MAR|Prima di oggi lo fu anche Meknès, fino al 1727.
+>LBY|Prima di oggi lo fu anche Beida, fino al 1969.
+>AGO|Prima di oggi lo fu anche Jamba, fino al 2002.
+>COG|Prima di oggi lo fu anche Kisangani, fino al 1965.
+>TZA|Prima di oggi lo fu anche Dar es Salaam, fino al 1996.
+>BDI|Prima di oggi lo fu anche Bujumbura, fino al 2018.
+>UGA|Prima di oggi lo fu anche Entebbe, fino al 1962.
+>MWI|Prima di oggi lo fu anche Zomba, fino al 1975.
+>MOZ|Prima di oggi lo fu anche Isola di Mozambico, fino al 1898.
+>CPV|Prima di oggi lo fu anche Cidade Velha, fino al 1770.
+>CIV|Prima di oggi lo fu anche Abidjan, fino al 1983.
+>GNB|Prima di oggi lo fu anche Boé, fino al 1974.
+>NGA|Prima di oggi lo fu anche Lagos, fino al 1991.
+>KAZ|Prima di oggi lo fu anche Almaty, fino al 1998.
+>PRK|Prima di oggi lo fu anche Kaesŏng, fino al 1392.
+>KHM|Prima di oggi lo fu anche Phnom Penh, fino al 1887.
+>IDN|Prima di oggi lo fu anche Yogyakarta, fino al 1950.
+>MMR|Prima di oggi lo fu anche Yangon, fino al 2005.
+>PHL|Prima di oggi lo fu anche Cebu, fino al 1578.
+>PAK|Prima di oggi lo fu anche Rawalpindi, fino al 1967.
+>BGD|Prima di oggi lo fu anche Mujibnagar, fino al 1972.
+>LKA|Prima di oggi lo fu anche Sri Jayawardenapura Kotte, fino al 1565.
+>OMN|Prima di oggi lo fu anche Salalah, fino al 1970.
+>YEM|Prima di oggi lo fu anche Aden, fino al 1990.
+>ARM|Prima di oggi lo fu anche Goris, fino al 1921.
+>AZE|Prima di oggi lo fu anche Gəncə, fino al 1918.
+>HUN|Prima di oggi lo fu anche Buda, fino al 1873.
+>AUT|Prima di oggi lo fu anche Vienna, fino al 1918.
+>POL|Prima di oggi lo fu anche Łódź, fino al 1947.
+>UKR|Prima di oggi lo fu anche Chust, fino al 1939.
+>DNK|Prima di oggi lo fu anche Copenaghen, fino al 1814.
+>NOR|Prima di oggi lo fu anche Oslo, fino al 1925.
+>FIN|Prima di oggi lo fu anche Vaasa, fino al 1918.
+>IRL|Prima di oggi lo fu anche Kilkenny, fino al 1651.
+>LTU|Prima di oggi lo fu anche Senieji Trakai, fino al 1323.
+>SWE|Prima di oggi lo fu anche Uppsala, fino al 1436.
+>GBR|Prima di oggi lo fu anche Govan, fino al 1034.
+>ITA|Prima di oggi lo fu anche Trieste, fino al 1954.
+>MLT|Prima di oggi lo fu anche Rabat, fino al 1801.
+>ALB|Prima di oggi lo fu anche Durazzo, fino al 1920.
+>HRV|Prima di oggi lo fu anche Fiume, fino al 1924.
+>MNE|Prima di oggi lo fu anche Cettigne, fino al 1918.
+>SRB|Prima di oggi lo fu anche Belgrado, fino al 2006.
+>PRT|Prima di oggi lo fu anche Coimbra, fino al 1255.
+>FRA|Prima di oggi lo fu anche Vichy, fino al 1944.
+>DEU|Prima di oggi lo fu anche Bonn, fino al 1990.
+>AUS|Prima di oggi lo fu anche Melbourne, fino al 1927.
+>FJI|Prima di oggi lo fu anche Levuka, fino al 1877.
+>MHL|Prima di oggi lo fu anche Jaluit, fino al 1978.
+>FSM|Prima di oggi lo fu anche Kolonia, fino al 1989.
+>NZL|Prima di oggi lo fu anche Auckland, fino al 1865.
+>PLW|Prima di oggi lo fu anche Koror, fino al 2006.
+>SLB|Prima di oggi lo fu anche Tulagi, fino al 1942.
+>VEN|Prima di oggi lo fu anche Coro, fino al 1578.
+>BRA|Prima di oggi lo fu anche Rio de Janeiro, fino al 1960.
+>CHL|Prima di oggi lo fu anche Perquenco, fino al 1862.
+>PER|Prima di oggi lo fu anche Tacna, fino al 1839.
+@li-razzi
+>FRA|Dall'isola del Levante, nel Mediterraneo, e dalla base di Hammaguir nel Sahara. Oggi la Francia lancia dalla Guyana, vicino all'equatore.
+>DZA|La base di Hammaguir, nel Sahara, fu usata dalla Francia fino al 1967.
+>EGY|Da Jabal Hamzah, nel deserto, tra il 1962 e il 1973.
+>KEN|Dal Centro spaziale Broglio, una piattaforma italiana in mezzo al mare davanti a Malindi, dal 1964 al 1988.
+>LBY|Da Sabha, nel Sahara, tra il 1981 e il 1987.
+>MRT|Da Nouadhibou, nel 1973.
+>ZAF|Dal centro di Overberg, sulla costa del sud.
+>CHN|Da Jiuquan, nel deserto: la base è attiva dal 1970.
+>IND|Da Sriharikota, su un'isola: lì c'è il Centro spaziale Satish Dhawan, attivo dal 1971.
+>IDN|Dalla base della LAPAN, attiva dal 1965.
+>IRN|Tra le basi c'è quella di Shahroud.
+>IRQ|Da Al-Anbar, nel 1989.
+>ISR|Da Palmachim, sul mare: è attiva dal 1987.
+>JPN|Tra le basi c'è quella di Uchinoura, attiva dal 1962.
+>RUS|Le basi più usate sono Pleseck, nel nord, e Bajkonur, che però sta in Kazakistan.
+>KAZ|Da Bajkonur: è partito da lì Jurij Gagarin, il primo uomo nello spazio.
+>PRK|Dalla base di Sohae, attiva dal 2012.
+>KOR|Dal Centro spaziale di Naro, su un'isola del sud.
+>MDV|Dall'isola di Gan.
+>OMN|Da Etlaq, attiva dal 2024.
+>PAK|Da Sonmiani, sul mare Arabico, dagli anni Sessanta.
+>TWN|Dalla contea di Pingtung, nel sud, dal 1988.
+>BGR|Da Ahtopol, sul mar Nero, tra il 1984 e il 1990.
+>DEU|Da Peenemünde, sul Baltico, tra il 1942 e il 1945: lì nacquero i missili V2.
+>GRC|Da Koroni, tra il 1966 e il 1989.
+>ITA|Dal poligono di Salto di Quirra, in Sardegna, dal 1964.
+>NOR|Da Andøya, un'isola dell'Artico, dal 1962: i razzi studiano le aurore boreali.
+>POL|Da Łeba, sul Baltico, tra il 1963 e il 1973.
+>ESP|Da El Arenosillo, in Andalusia, dal 1966.
+>SWE|Tra le basi c'è Kronogård, usata dal 1961 al 1964.
+>GBR|Da South Uist, un'isola della Scozia, dal 1959.
+>CAN|Da Churchill, sulla baia di Hudson, tra il 1954 e il 1998.
+>DNK|Dalla base di Pituffik, in Groenlandia, tra il 1964 e il 1980.
+>USA|Da Cape Canaveral, in Florida, partirono anche gli astronauti della Luna.
+>ARG|Tra le basi c'è CELPA, attiva dal 1962.
+>BRA|Dalla Barreira do Inferno, vicino a Natal, dal 1965.
+>PER|Da Chilca, a sud di Lima, tra il 1974 e il 1983.
+>SUR|Da Coronie, nel 1965.
+>NLD|Da Coronie, nel Suriname, che allora era olandese: era il 1965.
+>AUS|Da Woomera, nel deserto, dagli anni Cinquanta.
+>MHL|Dall'atollo di Kwajalein, una base americana.
+>NZL|Dalla penisola di Mahia parte il razzo Electron.
+@li-ottovolanti
+>SAU|Una è Falcons Flight, nel parco Six Flags Qiddiya City.
+>USA|Una è Top Thrill 2, nel parco Cedar Point.
+>ESP|Una è Red Force, nel parco PortAventura World.
+>JPN|Una è Steel Dragon 2000, nel parco Nagashima Spa Land.
+>CAN|Una è Leviathan, nel parco Canada's Wonderland.
+>KOR|Una è Monimo RUSH, nel parco Everland.
+>SWE|Una è Wildfire, nel parco Kolmården zoo safari.
+>DEU|Una è Colossos - Kampf der Giganten, nel parco Heide Park.
+>ARE|Una è Formula Rossa, nel parco Ferrari World.
+>CHN|Una è Python in Bamboo Forest, nel parco Nanchang Sunac Land.
+>GBR|Una è The Smiler, nel parco Alton Towers.
+>ITA|È Altair, nel parco Cinecittà World.
+>RUS|È Velikolukskiy Myasokombinat-2, nel parco isola Wonder.
+>TUR|È LightSpeed, nel parco Wonderland Eurasia.
+>GTM|È Avalancha, nel parco Xetulul.
+>AUS|È Green Lantern, nel parco Warner Bros. Movie World.
+>FRA|Una è Timber Drop, nel parco Fraispertuis City.
+>IRL|È Cú Chulainn, nel parco Emerald Park.
+@li-diamanti
+>AGO|Per esempio 4 February Stone (404,2 carati) e Lulo Rose (170 carati).
+>RUS|Per esempio 80th anniversary of Victory in the Great Patriotic War (468,3 carati) e 26th Congress of the Communist Party of the Soviet Union (342,6 carati).
+>IND|Per esempio Koh-i-Noor (793 carati) e Gran Mogol (780 carati).
+>ZAF|Per esempio Cullinan (3.106 carati).
+>USA|Per esempio Uncle Sam (40,2 carati) e Amarillo Starlight (16,4 carati).
+>AUS|Per esempio Argyle Pink Jubilee (12,8 carati).
+>BRA|Per esempio Sergio (3.167 carati) e Vargas Diamond (726,6 carati).
+>BWA|Per esempio Graff Lesedi La Rona (1.111 carati).
+>LSO|Per esempio Lesotho Legend (910 carati) e Lesotho Promise (603 carati).
+>SLE|Per esempio Star of Sierra Leone (968,9 carati) e Sierra Leone Diamond (709 carati).
+>TZA|Per esempio Williamson pink diamond (54,5 carati) e Williamson Pink Star (32,3 carati).
+@mo-missmondo
+>IND|Ne ha avute 5: Reita Faria (1966), Aishwarya Rai (1994), Diana Hayden (1997), Yukta Mookhey (1999) e Manushi Chhillar (2017).
+>VEN|Ne ha avute 6: Susana Duijm (1955), Pilín León (1981), Astrid Carolina Herrera Irrazábal (1984), Ninibeth Leal (1991), Jacqueline Aguilera Marcano (1995) e Ivian Sarcos (2011).
+>JAM|Ne ha avute 4: Carole Joan Crawford (1963), Cindy Breakspeare (1976), Lisa Hanna (1993) e Toni-Ann Singh (2019).
+>GBR|Ne ha avute 4: Rosemarie Frankland (1961), Ann Sydney (1964), Helen Morgan (1974) e Sarah-Jane Hutt (1983).
+>ZAF|Ne ha avute 2: Penelope Anne Coelen (1958) e Rolene Strauss (2014).
+>USA|Ne ha avute 3: Marjorie Wallace (1973), Gina Tolleson (1990) e Alexandria Mills (2010).
+>ISL|Ne ha avute 3: Hólmfríður Karlsdóttir (1985), Linda Pétursdóttir (1988) e Unnur Birna Vilhjálmsdóttir (2005).
+>SWE|Ne ha avute 2: Kiki Håkansson (1951) e Mary Stavin (1977).
+>DOM|Ne ha avute 2: Mariasela Álvarez (1982) e Joheirry Mola (2026).
+>CZE|Ne ha avute 2: Taťána Kuchařová (2006) e Krystyna Pyszková (2023).
+>POL|Ne ha avute 2: Aneta Kręglicka (1989) e Karolina Bielawska (2021).
+>CHN|Ne ha avute 2: Zhang Zilin (2007) e Yu Wenxia (2012).
+>RUS|Ne ha avute 2: Julia Kourotchkina (1992) e Ksenija Suchinova (2008).
+>PER|Ne ha avute 2: Madeleine Hartog Bell (1967) e María Julia Mantilla (2004).
+>AUT|Ne ha avute 2: Eva Rueber-Staier (1969) e Ulla Weigerstorfer (1987).
+>ARG|Ne ha avute 2: Norma Gladys Cappagli (1960) e Silvana Suárez (1978).
+>AUS|Ne ha avute 2: Penelope Plummer (1968) e Belinda Green (1972).
+>NLD|Ne ha avute 2: Corine Rottschäfer (1959) e Catharina Lodders (1962).
+>THA|È stata Suchata Chuangsri, nel 2025.
+>MEX|È stata Vanessa Ponce, nel 2018.
+>ESP|È stata Mireia Lalaguna, nel 2015.
+>PHL|È stata Megan Young, nel 2013.
+>IRL|È stata Rosanna Davison, nel 2003.
+>TUR|È stata Azra Akın, nel 2002.
+>NGA|È stata Agbani Darego, nel 2001.
+>ISR|È stata Linor Abargil, nel 1998.
+>GRC|È stata Irene Skliva, nel 1996.
+>TTO|È stata Giselle Laronde, nel 1986.
+>BRA|È stata Lucia Tavares Petterle, nel 1971.
+>GRD|È stata Jennifer Hosten, nel 1970.
+>FIN|È stata Marita Lindahl, nel 1957.
+>DEU|Ne ha avute 2: Petra Schürmann (1956) e Gabriella Brum (1980).
+>EGY|È stata Antigone Costanda, nel 1954.
+>FRA|È stata Denise Perrier, nel 1953.
+@li-teatro
+>ALB|Per esempio a Byllis, a Sofratikë (l'antica Hadrianopolis) e a Pojani (l'antica Apollonia). Quello più grande è largo 81 metri.
+>DZA|Per esempio a Cherchell (l'antica Iol Caesarea), ad Annaba (l'antica Ippona) e a Khamissa (l'antica Thubursicum). Quello più grande è largo 130 metri.
+>AUT|Per esempio a Zollfeld (l'antica Claudium Virunum), nella zona di Vorarlberg (l'antica Brigantium) e a Petronell-Carnuntum (l'antica Castrum Legionarium). Quello più grande è largo 70 metri.
+>ARM|Per esempio ad Artaschat.
+>BEL|Per esempio a Blicquy e a Fontaine-Valmont. Quello più grande è largo 70 metri.
+>BGR|Per esempio a Plovdiv, a Kasnakovo e a Nikyup (l'antica Nicopoli sull'Istro). Quello più grande è largo 82 metri.
+>HRV|Per esempio a Pola, a Salona e a Lissa. Quello più grande è largo 82 metri.
+>CYP|Per esempio a Salamis e a Kourion (l'antica Curio). Quello più grande è largo 104 metri.
+>EGY|Per esempio a el-Bahnasa (l'antica Ossirinco), a El Sheikh Ibada (l'antica Antinopoli) e ad Alessandria d'Egitto. Quello più grande è largo 122 metri.
+>FRA|Per esempio ad Autun (l'antica Augustodunum), a Soissons (l'antica Augusta Suessionum) e a Vienne. Quello più grande è largo 148 metri.
+>DEU|Per esempio a Magonza (l'antica Mogontiacum). Quello più grande è largo 116 metri.
+>GRC|Per esempio a Delfi e ad Atene. Quello più grande è largo 53 metri.
+>ISR|Per esempio a Beit She'an (l'antica Scythopolis), a Cesarea marittima e a Tzippori (l'antica Sefforis). Quello più grande è largo 109 metri.
+>ITA|Per esempio a Roma e a Taormina (l'antica Tauromenium). Quello più grande è largo 150 metri.
+>JOR|Per esempio ad Amman (l'antica Philadelphia), a Petra e a Umm Qais (l'antica Gadara). Quello più grande è largo 102 metri.
+>LBY|Per esempio a Sabrata, a Homs (l'antica Leptis Magna) e a Tolmeita. Quello più grande è largo 93 metri.
+>LUX|Per esempio a Dalheim (l'antica Ricciacum) e a Echternach. Quello più grande è largo 63 metri.
+>MLT|Per esempio a Mdina (l'antica Melite).
+>MAR|Per esempio a Larache (l'antica Lixus). Quello più grande è largo 55 metri.
+>MKD|Per esempio a Gradsko (l'antica Stobi), a Bitola (l'antica Eraclea Lincestide) e a Skopje (l'antica Scupi). Quello più grande è largo 65 metri.
+>PRT|Per esempio a Lisbona (l'antica Olisipo) e a Braga.
+>ESP|Per esempio a Saragozza (l'antica Caesaraugusta), a Mérida (l'antica Emerita Augusta) e a Cartagena. Quello più grande è largo 106 metri.
+>CHE|Per esempio ad Avenches, ad Augst e a Lenzburg. Quello più grande è largo 105 metri.
+>SYR|Per esempio ad Apamea, a Bosra e a Palmira. Quello più grande è largo 139 metri.
+>TUN|Per esempio a Cartagine, a Thugga e a Sidi el Hani (l'antica Vicus Augusti). Quello più grande è largo 105 metri.
+>TUR|Per esempio a Selçuk (l'antica Efeso), a Mileto e a Bergama (l'antica Pergamo). Quello più grande è largo 140 metri.
+>GBR|Per esempio a Colchester (l'antica Camulodunum), a Canterbury (l'antica Durovernum Cantiacorum) e a Cirencester (l'antica Corinium Dobunnorum). Quello più grande è largo 85 metri.
+@li-stadio60
+>IND|Il più grande è il Narendra Modi Stadium, ad Ahmedabad: 132.000 posti. Poi c'è lo Yuva Bharati Krirangan, a Calcutta, con 85.000.
+>PRK|Il più grande è lo stadio Rungrado 1° maggio, a Pyongyang: 113.281 posti.
+>USA|Il più grande è il Michigan Stadium, ad Ann Arbor: 107.601 posti. Poi c'è il Beaver Stadium, con 106.572.
+>AUS|Il più grande è il Melbourne Cricket Ground: 100.024 posti. Poi c'è lo Stadium Australia, a Sydney, con 82.500.
+>ESP|Il più grande è il Camp Nou, a Barcellona: 99.354 posti. Poi c'è lo stadio Santiago Bernabéu, a Madrid, con 83.186.
+>ZAF|Il più grande è il Soccer City Stadium, a Johannesburg: 94.736 posti. Poi c'è l'Ellis Park Stadium, a Johannesburg, con 62.567.
+>EGY|Il più grande è lo stadio Misr, a Nuova Capitale: 93.940 posti. Poi c'è lo stadio Borg El Arab, ad Alessandria d'Egitto, con 86.000.
+>GBR|Il più grande è lo stadio di Wembley, a Londra: 90.000 posti. Poi c'è lo stadio di Twickenham, a Londra, con 82.000.
+>QAT|Il più grande è lo stadio Iconico di Lusail: 88.966 posti. Poi c'è lo stadio Al-Bayt, ad Al Khor, con 70.736.
+>MEX|Il più grande è lo stadio Azteca, a Città del Messico: 87.523 posti. Poi c'è lo stadio olimpico universitario, a Città del Messico, con 63.186.
+>MYS|Il più grande è lo stadio nazionale di Bukit Jalil, a Kuala Lumpur: 87.500 posti.
+>ARG|Il più grande è lo stadio Monumental Antonio Vespucio Liberti, a Buenos Aires: 85.018 posti.
+>IRL|Il più grande è il Croke Park, a Dublino: 82.300 posti.
+>IDN|Il più grande è il Jakarta International Stadium, a Giacarta: 82.000 posti. Poi c'è lo stadio Gelora Bung Karno, a Giacarta, con 77.193.
+>DEU|Il più grande è il Westfalenstadion, a Dortmund: 81.365 posti. Poi c'è l'Allianz Arena, a Monaco di Baviera, con 75.024.
+>FRA|Il più grande è lo Stade de France, a Saint-Denis: 81.338 posti. Poi c'è lo stadio Vélodrome, a Marsiglia, con 67.344.
+>RUS|Il più grande è lo stadio Lužniki, a Mosca: 81.000 posti. Poi c'è lo stadio San Pietroburgo, con 68.134.
+>PER|Il più grande è lo stadio Monumentale, a Lima: 80.093 posti.
+>ITA|Il più grande è lo stadio Giuseppe Meazza, a Milano: 80.018 posti. Poi c'è lo stadio olimpico, a Roma, con 70.634.
+>CHN|Il più grande è lo stadio del Centro olimpico del Guangdong, a Canton: 80.012 posti. Poi c'è lo stadio nazionale di Pechino, con 80.000.
+>COD|Il più grande è lo Stade des Martyrs, a Kinshasa: 80.000 posti. Poi c'è lo Stade Tata Raphaël, a Kinshasa, con 60.000.
+>IRN|Il più grande è lo stadio Azadi, a Teheran: 78.116 posti. Poi c'è il Naghsh-e Jahan Stadium, a Esfahan, con 75.000.
+>TUR|Il più grande è lo stadio olimpico Atatürk, a Istanbul: 77.563 posti.
+>MAR|Il più grande è lo stadio di Tangeri: 75.000 posti. Poi c'è lo stadio Moulay Abdallah, a Rabat, con 69.500.
+>BRA|Il più grande è lo stadio Maracanã, a Rio de Janeiro: 73.139 posti. Poi c'è lo stadio nazionale Mané Garrincha, a Brasilia, con 69.910.
+>JPN|Il più grande è lo stadio internazionale di Yokohama: 72.327 posti. Poi c'è lo stadio nazionale del Giappone, a Tokyo, con 67.750.
+>GRC|Il più grande è lo stadio olimpico Spyros Louīs, ad Atene: 72.080 posti.
+>UKR|Il più grande è lo stadio olimpico, a Kiev: 70.050 posti.
+>KOR|Il più grande è lo stadio olimpico, a Seul: 68.900 posti. Poi c'è il Seoul World Cup Stadium, a Seul, con 66.806.
+>AZE|È lo stadio olimpico, a Baku: 68.700 posti.
+>PRT|Il più grande è lo stadio da Luz, a Lisbona: 68.100 posti.
+>HUN|È il Puskás Aréna, a Budapest: 67.215 posti.
+>COL|Il più grande è lo stadio metropolitano Roberto Meléndez, a Barranquilla: 65.000 posti.
+>SOM|È il Mogadishu Stadium, a Mogadiscio: 65.000 posti.
+>IRQ|È lo stadio internazionale di Bassora: 65.000 posti.
+>MWI|È il Kamuzu Stadium, a Blantyre: 65.000 posti.
+>TUN|È lo stadio Hammadi Agrebi, a Radès: 65.000 posti.
+>LBY|Il più grande è lo stadio 11 giugno, a Tripoli: 65.000 posti.
+>SAU|Il più grande è lo stadio Città dello sport Re Abd Allah, a Gedda: 65.000 posti.
+>DZA|Il più grande è lo stadio 5 luglio 1962, ad Algeri: 64.200 posti.
+>URY|Il più grande è lo stadio del Centenario, a Montevideo: 60.235 posti.
+>COG|È lo Stade Municipal de Kintélé, a Brazzaville: 60.055 posti.
+>CIV|Il più grande è lo stadio olimpico Alassane Ouattara, ad Abidjan: 60.012 posti.
+>ETH|Il più grande è il Bahir Dar Stadium, a Bahar Dar: 60.000 posti. Poi c'è lo stadio dei Tigrè, a Macallè, con 60.000.
+>TZA|È il Benjamin Mkapa Stadium, a Dar es Salaam: 60.000 posti.
+>KWT|È lo stadio internazionale Jaber Al-Ahmad, ad Al Kuwait: 60.000 posti.
+>KHM|È il Morodok Techo National Stadium, a Phnom Penh: 60.000 posti.
+>NGA|Il più grande è lo stadio nazionale di Abuja, ad Abuja: 60.000 posti.
+>ZMB|Il più grande è lo stadio nazionale degli Eroi, a Lusaka: 60.000 posti.
+>ZWE|È il National Sports Stadium, a Harare: 60.000 posti.
+>CMR|Il più grande è lo stadio Paul Biya, a Yaoundé: 60.000 posti.
+>SEN|È lo stadio Léopold Sédar Senghor, a Dakar: 60.000 posti.
+@li-stadio80
+>IND|Il più grande è il Narendra Modi Stadium, ad Ahmedabad: 132.000 posti. Poi c'è lo Yuva Bharati Krirangan, a Calcutta, con 85.000.
+>PRK|Il più grande è lo stadio Rungrado 1° maggio, a Pyongyang: 113.281 posti.
+>USA|Il più grande è il Michigan Stadium, ad Ann Arbor: 107.601 posti. Poi c'è il Beaver Stadium, con 106.572.
+>AUS|Il più grande è il Melbourne Cricket Ground: 100.024 posti. Poi c'è lo Stadium Australia, a Sydney, con 82.500.
+>ESP|Il più grande è il Camp Nou, a Barcellona: 99.354 posti. Poi c'è lo stadio Santiago Bernabéu, a Madrid, con 83.186.
+>ZAF|Il più grande è il Soccer City Stadium, a Johannesburg: 94.736 posti.
+>EGY|Il più grande è lo stadio Misr, a Nuova Capitale: 93.940 posti. Poi c'è lo stadio Borg El Arab, ad Alessandria d'Egitto, con 86.000.
+>GBR|Il più grande è lo stadio di Wembley, a Londra: 90.000 posti. Poi c'è lo stadio di Twickenham, a Londra, con 82.000.
+>QAT|Il più grande è lo stadio Iconico di Lusail: 88.966 posti.
+>MEX|Il più grande è lo stadio Azteca, a Città del Messico: 87.523 posti.
+>MYS|Il più grande è lo stadio nazionale di Bukit Jalil, a Kuala Lumpur: 87.500 posti.
+>ARG|Il più grande è lo stadio Monumental Antonio Vespucio Liberti, a Buenos Aires: 85.018 posti.
+>IRL|Il più grande è il Croke Park, a Dublino: 82.300 posti.
+>IDN|Il più grande è il Jakarta International Stadium, a Giacarta: 82.000 posti.
+>DEU|Il più grande è il Westfalenstadion, a Dortmund: 81.365 posti.
+>FRA|Il più grande è lo Stade de France, a Saint-Denis: 81.338 posti.
+>RUS|Il più grande è lo stadio Lužniki, a Mosca: 81.000 posti.
+>PER|Il più grande è lo stadio Monumentale, a Lima: 80.093 posti.
+>ITA|Il più grande è lo stadio Giuseppe Meazza, a Milano: 80.018 posti.
+>CHN|Il più grande è lo stadio del Centro olimpico del Guangdong, a Canton: 80.012 posti. Poi c'è lo stadio nazionale di Pechino, con 80.000.
+>COD|Il più grande è lo Stade des Martyrs, a Kinshasa: 80.000 posti.
+@metro
+>DZA|È ad Algeri, aperta nel 2011.
+>ARG|È a Buenos Aires, aperta nel 1913.
+>ARM|È a Erevan, aperta nel 1981.
+>AUS|È a Sydney, aperta nel 2019.
+>AUT|È a Vienna, aperta nel 1978.
+>AZE|È a Baku, aperta nel 1967.
+>BGD|È a Dacca, aperta nel 2022.
+>BLR|È a Minsk, aperta nel 1984.
+>BEL|È a Bruxelles, aperta nel 1976.
+>BRA|La prima è stata quella di San Paolo, nel 1974. Oggi le città con la metropolitana sono 8.
+>BGR|È a Sofia, aperta nel 1998.
+>CAN|La prima è stata quella di Toronto, nel 1954. Poi Montréal (1966) e Vancouver (1985).
+>CHL|È a Santiago del Cile, aperta nel 1975.
+>CHN|La prima è stata quella di Pechino, nel 1971. Oggi le città con la metropolitana sono 47.
+>COL|È a Medellín, aperta nel 1995.
+>CZE|È a Praga, aperta nel 1974.
+>DNK|È a Copenaghen, aperta nel 2002.
+>DOM|È a Santo Domingo, aperta nel 2009.
+>ECU|È a Quito, aperta nel 2023.
+>EGY|È al Cairo, aperta nel 1987.
+>FIN|È a Helsinki, aperta nel 1982.
+>FRA|La prima è stata quella di Parigi, nel 1900. Poi Marsiglia (1977), Lione (1978) e Lilla (1983).
+>IRN|La prima è stata quella di Teheran, nel 2000. Poi Mashhad (2011), Shiraz (2014), Esfahan (2015), Tabriz (2015) e Karaj (2023).
+>ITA|La prima è stata quella di Roma, nel 1955. Poi Milano (1964), Genova (1990), Napoli (1993), Catania (1999), Torino (2006) e Brescia (2013).
+>JPN|La prima è stata quella di Osaka, nel 1933. Oggi le città con la metropolitana sono 12.
+>KAZ|La prima è stata quella di Almaty, nel 2011. Poi Astana (2026).
+>PRK|È a Pyongyang, aperta nel 1973.
+>KOR|La prima è stata quella di Seul, nel 1974. Poi Busan (1985), Daegu (1997), Incheon (1999), Jeonnam-Gwangju (2004), Daejeon (2006) e Gimpo (2019).
+>MYS|È a Kuala Lumpur, aperta nel 1996.
+>MEX|La prima è stata quella di Città del Messico, nel 1969. Poi Monterrey (1991) e Guadalajara (1994).
+>NLD|La prima è stata quella di Rotterdam, nel 1968. Poi Amsterdam (1977).
+>NGA|È a Lagos, aperta nel 2023.
+>NOR|È a Oslo, aperta nel 1966.
+>PAK|È a Lahore, aperta nel 2020.
+>PAN|È a Panama, aperta nel 2014.
+>PER|È a Lima, aperta nel 2011.
+>PHL|È a Manila, aperta nel 1984.
+>POL|È a Varsavia, aperta nel 1995.
+>PRT|È a Lisbona, aperta nel 1959.
+>QAT|È a Doha, aperta nel 2019.
+>ROU|È a Bucarest, aperta nel 1979.
+>RUS|La prima è stata quella di Mosca, nel 1935. Poi San Pietroburgo (1955), Nizhny Novgorod (1985), Novosibirsk (1986), Samara (1987), Ekaterinburg (1991) e Kazan' (2005).
+>SAU|La prima è stata quella della Mecca, nel 2010. Poi Riad (2024).
+>SGP|È stata aperta nel 1987.
+>ESP|La prima è stata quella di Madrid, nel 1919. Poi Barcellona (1924) e Bilbao (1995).
+>SWE|È a Stoccolma, aperta nel 1950.
+>CHE|È a Losanna, aperta nel 2008.
+>TWN|La prima è stata quella di Taipei, nel 1996. Poi Kaohsiung (2008), Taoyuan (2017), New Taipei (2018) e Taichung (2021).
+>THA|È a Bangkok, aperta nel 1999.
+>TUR|La prima è stata quella di Istanbul, nel 1989. Poi Ankara (1997), İzmir (2000), Bursa (2002) e Adana (2009).
+>UKR|La prima è stata quella di Kiev, nel 1960. Poi Charkiv (1975) e Dnipro (1995).
+>ARE|È a Dubai, aperta nel 2009.
+>GBR|La prima è stata quella di Londra, nel 1890. Poi Glasgow (1896).
+>USA|La prima è stata quella di Chicago, nel 1892. Oggi le città con la metropolitana sono 13.
+>UZB|È a Tashkent, aperta nel 1977.
+>VEN|La prima è stata quella di Caracas, nel 1983. Poi Maracaibo (2006) e Valencia (2006).
+>VNM|La prima è stata quella di Hanoi, nel 2021. Poi Ho Chi Minh (2024).

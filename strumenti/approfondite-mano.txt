@@ -1,0 +1,293 @@
+# Risposte approfondite scritte a mano: @codice della domanda (come in curiose.txt), poi >PAESE|testo. Vincono su quelle di curiose.txt e di approfondite.txt.
+# Il testo sta da solo: dice QUALE cosa, dove, quando, perche'. Fonti: le pagine indicate in curiose.txt.
+@li-aziende
+>JPN|La più antica del mondo è la Kongō Gumi: costruisce templi dal 578. L'albergo più vecchio è il Nishiyama Onsen Keiunkan, alle terme, aperto nel 705. In Giappone le aziende con secoli di storia sono centinaia.
+>AUT|A Salisburgo c'è lo St. Peter Stiftskulinarium, un ristorante dentro un'abbazia: è nominato già nell'803. Nel 1229 aprì invece la birreria Hofstetten.
+>DEU|La cantina Staffelter Hof fa vino sulla Mosella dall'862. L'abbazia di Weihenstephan, vicino a Monaco, produce birra dal 1040: è considerata la birreria più antica del mondo ancora aperta.
+>FRA|La Monnaie de Paris, la zecca che conia le monete francesi, esiste dall'864. Il castello di Goulaine fa vino dall'anno 1000.
+>GBR|La Royal Mint, la zecca che conia le monete inglesi, esiste dall'886. L'albergo The Olde Bell, a Hurley, ospita viaggiatori dal 1135.
+>ITA|È la Pontificia Fonderia Marinelli, ad Agnone, in Molise: fa campane dal 1040. Poi vengono i vini di Barone Ricasoli, in Toscana, dal 1141, e l'Antica trattoria Bagutto di Milano, dal 1284.
+>DNK|È il Munke Mølle, un mulino nato nel 1135: all'inizio era dei monaci, e il nome vuol dire proprio "mulino dei monaci".
+>CHN|Il ristorante Ma Yu Ching, a Kaifeng, è famoso per il pollo e risale al 1153. A Pechino il Bianyifang cucina l'anatra dal 1416 e la bottega Liubiju vende verdure sottaceto dal 1530.
+>POL|La birreria di Lwówek è del 1209. Le miniere di sale di Bochnia e Wieliczka, vicino a Cracovia, sono del Duecento: nella seconda c'è una chiesa scolpita nel sale.
+>ESP|È la Casa de Ganaderos di Saragozza, nata nel 1218: una cooperativa di pastori che alleva pecore da otto secoli. La cantina Raventós fa vino dal 1497.
+>CHE|È la locanda Sternen, un ristorante aperto dal 1230. A Interlaken un albergo riceve ospiti dal 1323.
+>UKR|È la salina di Drohobyč, che ricava sale dall'acqua salata del sottosuolo dal 1250. A Tysmenycja si lavorano pellicce dal 1638.
+>SWE|È la Stora Enso: nel 1288 era una miniera di rame, oggi produce carta e legno. A Skultuna si fanno oggetti in ottone dal 1607.
+>SVK|È la zecca di Kremnica: conia monete dal 1328. La città era ricca di miniere d'oro.
+>NLD|È la birreria Brand, del 1340. L'Hotel de Draak, "il drago", ospita viaggiatori dal 1397.
+>CZE|È la birreria di Broumov, del 1348. A Praga la birreria U Fleků serve birra scura dal 1499, ed è ancora sempre piena.
+>BEL|È la Stella Artois: la birreria di Lovanio da cui nasce esisteva già nel 1366. A Bruges il Café Vlissinghe è aperto dal 1515.
+>EST|È la Raeapteek, la farmacia sulla piazza del municipio di Tallinn: vende medicine dal 1422. Un tempo c'erano anche polveri di pipistrello e di corno di unicorno.
+>IRL|È la Rathbornes, che fa candele dal 1488: quattro anni prima che Colombo arrivasse in America.
+>PRT|Sono le poste portoghesi, nate nel 1520 per volere del re. La Kopke, la casa di vino Porto più antica, è del 1638.
+>MEX|È la Casa de Moneda, la zecca di Città del Messico: conia monete dal 1534, prima nelle Americhe.
+>HUN|È l'Alföldi, una tipografia di Debrecen che stampa libri dal 1561.
+>PER|È la zecca di Lima, che conia monete dal 1565: qui arrivava l'argento delle Ande.
+>BIH|È l'officina dei fabbri Zonić, che battono il ferro dal 1569.
+>TUR|È il Çemberlitaş Hamamı, un bagno turco di Istanbul aperto nel 1584. Ci si può ancora andare a fare il bagno di vapore.
+>LVA|È la birreria di Cēsis, nata nel 1590 in un castello.
+>COL|È la zecca della Colombia, che conia monete dal 1621.
+>USA|È la Zildjian, che fa piatti per batteria: nacque a Istanbul nel 1623 e si trasferì in America nel Novecento. Fra quelle nate sul posto, la fattoria Field View è del 1639.
+>FIN|È la Fiskars, nata nel 1649 come ferriera. È quella delle forbici con i manici arancioni.
+>NOR|È la fonderia di Ulefoss, che lavora il ferro dal 1657.
+>BRA|Sono le poste brasiliane, nate nel 1663. La zecca è di poco dopo: conia monete dal 1694.
+>LTU|È la Gubernija, una birreria di Šiauliai del 1665.
+@l2-nobelmed
+>DEU|Sono stati più di venti. Robert Koch lo ebbe nel 1905 per i suoi studi sulla tubercolosi. Nel 2026 Peter Hegemann e Georg Nagel lo hanno avuto per le proteine che si accendono con la luce.
+>GBR|Più di trenta. Alexander Fleming lo ebbe nel 1945 per la penicillina, il primo antibiotico. Michael Houghton, nel 2020, per la scoperta del virus dell'epatite C.
+>DNK|Henrik Dam lo ebbe nel 1943 per la scoperta della vitamina K, quella che ferma il sangue. Niels Jerne nel 1984, per come si difende il corpo.
+>RUS|Ivan Pavlov, nel 1904: è quello dei cani che sbavavano al suono di un campanello. Poi Il'ja Mečnikov, nel 1908, per le cellule che mangiano i microbi.
+>ITA|Rita Levi-Montalcini lo ebbe nel 1986: scoprì la sostanza che fa crescere i nervi. Il primo era stato Camillo Golgi nel 1906, che trovò il modo di vedere le cellule del cervello. L'ultimo è Mario Capecchi, nel 2007.
+>ESP|Santiago Ramón y Cajal, nel 1906: disegnò le cellule del cervello una per una e divise il premio con l'italiano Golgi. Severo Ochoa lo ebbe nel 1959, per gli studi sull'RNA.
+>FRA|Luc Montagnier lo ebbe nel 2008 per la scoperta del virus dell'AIDS, insieme a Françoise Barré-Sinoussi. In tutto sono più di dieci.
+>CHE|Rolf Zinkernagel, nel 1996, scoprì come le difese del corpo riconoscono una cellula malata. Edmond Fischer lo aveva avuto nel 1992.
+>SWE|Svante Pääbo, nel 2022: ha letto il DNA dell'uomo di Neandertal e ha scoperto che ne abbiamo ancora un pezzetto. Arvid Carlsson lo ebbe nel 2000 per gli studi sul cervello.
+>AUT|Karl von Frisch, nel 1973: capì che le api danzano per dire alle altre dove sono i fiori. Karl Landsteiner lo ebbe nel 1930 per i gruppi sanguigni.
+>HUN|Katalin Karikó, nel 2023: le sue scoperte sull'RNA hanno reso possibili i vaccini contro il Covid. Georg von Békésy lo ebbe nel 1961 per aver capito come sente l'orecchio.
+>BEL|Albert Claude e Christian de Duve, nel 1974: guardarono dentro le cellule e scoprirono le loro parti più piccole.
+>CAN|Frederick Banting, nel 1923: scoprì l'insulina, che salva la vita ai malati di diabete. Aveva solo 32 anni.
+>NLD|Christiaan Eijkman, nel 1929: studiando delle galline malate capì che nel cibo serve la vitamina B1. Nikolaas Tinbergen lo ebbe nel 1973 per gli studi sugli animali.
+>USA|Più di cento, più di ogni altro paese. Nel 1962 James Watson lo ebbe per la forma del DNA, la doppia elica. Nel 2026 è toccato a Karl Deisseroth.
+>AUS|Barry Marshall e Robin Warren, nel 2005: scoprirono che l'ulcera viene da un batterio. Per dimostrarlo Marshall ne bevve un bicchiere.
+>ARG|Bernardo Houssay, nel 1947: fu il primo sudamericano a vincere un Nobel per la scienza. César Milstein lo ebbe nel 1984, per gli anticorpi fatti in laboratorio.
+>PRT|António Egas Moniz, nel 1949, per la lobotomia: un'operazione al cervello che oggi non si fa più, perché rovinava i malati.
+>POL|Tadeusz Reichstein, nel 1950, per gli studi sul cortisone. Era nato a Włocławek e lavorava in Svizzera.
+>ZAF|Allan Cormack, nel 1979: con i suoi calcoli è nata la TAC, la macchina che guarda dentro il corpo. Sydney Brenner lo ebbe nel 2002.
+>NZL|Maurice Wilkins, nel 1962: con i raggi X aiutò a scoprire la forma del DNA, la doppia elica.
+>FIN|Ragnar Granit, nel 1967: studiò come l'occhio vede i colori.
+>IND|Har Gobind Khorana, nel 1968: aiutò a leggere il codice genetico. Era nato in un villaggio dove la sua famiglia era quasi l'unica che sapeva leggere.
+>ROU|George Palade, nel 1974: scoprì i ribosomi, le piccole fabbriche di proteine dentro le cellule.
+>VEN|Baruj Benacerraf, nato a Caracas, nel 1980: scoprì i geni che decidono come il corpo riconosce i nemici.
+>JPN|Tasuku Honjo, nel 2018, per una nuova cura contro i tumori. Shimon Sakaguchi, nel 2025, per le cellule che tengono a bada le nostre difese.
+>NOR|May-Britt ed Edvard Moser, nel 2014: scoprirono le cellule che ci fanno da navigatore nel cervello. Allora erano marito e moglie.
+>IRL|William Campbell, nel 2015: con la sua medicina contro i vermi si salvano dalla cecità milioni di persone in Africa.
+>CHN|Tu Youyou, nel 2015: trovò una cura contro la malaria leggendo un'antica ricetta cinese a base di artemisia.
+>LBN|Ardem Patapoutian, nato a Beirut, nel 2021: scoprì come sentiamo una carezza o una stretta di mano.
+@l2-nobelfis
+>DEU|Il primo in assoluto fu Wilhelm Röntgen, nel 1901, per i raggi X. Albert Einstein lo ebbe per il 1921. In tutto sono più di venti.
+>NLD|Hendrik Lorentz e Pieter Zeeman, nel 1902, per gli studi sulla luce. Nel 1999 è toccato a Gerardus 't Hooft e Martinus Veltman, per le particelle più piccole.
+>FRA|Pierre e Marie Curie, nel 1903, per la radioattività, insieme a Henri Becquerel. Alain Aspect lo ha avuto nel 2022 per i fotoni gemelli.
+>GBR|Roger Penrose, nel 2020: dimostrò con i calcoli che i buchi neri devono esistere. Joseph Thomson lo ebbe nel 1906, dopo aver scoperto l'elettrone.
+>IRL|Ernest Walton, nel 1951: con John Cockcroft riuscì per la prima volta a spezzare un atomo con una macchina.
+>USA|Più di cento. Richard Feynman lo ebbe nel 1965 per gli studi su luce ed elettroni. Nel 2017 è toccato a chi ha "sentito" le onde gravitazionali.
+>SWE|Anne L'Huillier, nel 2023, per i lampi di luce più brevi mai creati. È nata in Francia e lavora a Lund.
+>DNK|Niels Bohr, nel 1922: spiegò com'è fatto l'atomo. Nel 1975 lo vinse anche suo figlio Aage.
+>IND|Chandrasekhara Venkata Raman, nel 1930, per come la luce cambia colore quando attraversa le cose. Fu il primo asiatico a vincere un Nobel per la scienza.
+>AUT|Erwin Schrödinger, nel 1933: è quello del gatto nella scatola, vivo e morto insieme. Anton Zeilinger lo ha avuto nel 2022.
+>ITA|Guglielmo Marconi, nel 1909, per la radio. Enrico Fermi, nel 1938, per gli studi sul nucleo dell'atomo: dopo il premio non tornò in Italia e andò in America. L'ultimo è Giorgio Parisi, nel 2021.
+>JPN|Hideki Yukawa, nel 1949, fu il primo giapponese. Takaaki Kajita lo ebbe nel 2015: scoprì che i neutrini, particelle quasi invisibili, hanno una massa.
+>RUS|Pëtr Kapica, nel 1978, per il freddo estremo. Žores Alfërov, nel 2000: le sue ricerche servono ai laser e ai telefonini.
+>CHE|Michel Mayor e Didier Queloz, nel 2019: nel 1995 trovarono 51 Pegasi b, il primo pianeta attorno a una stella come il Sole.
+>CAN|Donna Strickland, nel 2018, per i laser usati anche per operare gli occhi. Geoffrey Hinton, nel 2024, per le basi dell'intelligenza artificiale.
+>CHN|Charles Kao, nel 2009: capì come far viaggiare la luce nelle fibre di vetro. È così che oggi arriva internet.
+>AUS|Brian Schmidt, nel 2011: osservando stelle che esplodono scoprì che l'universo si allarga sempre più in fretta.
+>BEL|François Englert, nel 2013: aveva previsto, insieme a Robert Brout e a Peter Higgs, la famosa "particella di Dio".
+@po-nobelchim
+>NLD|Jacobus van 't Hoff vinse il primo in assoluto, nel 1901. Ben Feringa lo ha avuto nel 2016: costruisce macchine grandi come molecole.
+>SWE|Svante Arrhenius, nel 1903: fu anche tra i primi a calcolare che l'anidride carbonica scalda la Terra. Tomas Lindahl lo ebbe nel 2015, per come il DNA si ripara.
+>GBR|Dorothy Hodgkin lo ebbe nel 1964: scoprì com'è fatta la penicillina. Nel 2024 è toccato a Demis Hassabis, che indovina la forma delle proteine con l'intelligenza artificiale.
+>FRA|Marie Curie, nel 1911, per la scoperta del radio e del polonio. Sua figlia Irène lo vinse nel 1935, insieme al marito.
+>NZL|Ernest Rutherford, nel 1908: scoprì che un elemento radioattivo si trasforma in un altro. Alan MacDiarmid lo ebbe nel 2000, per la plastica che conduce l'elettricità.
+>POL|Marie Curie, nel 1911: era nata a Varsavia e chiamò "polonio" un elemento in onore del suo paese.
+>CHE|Jacques Dubochet, nel 2017: congelando le molecole in un attimo riuscì a fotografarle. Kurt Wüthrich lo ebbe nel 2002.
+>USA|Più di ottanta. Linus Pauling lo ebbe nel 1954 e poi vinse anche quello per la pace. Jennifer Doudna, nel 2020, per le "forbici" che tagliano il DNA.
+>AUT|Max Perutz, nato a Vienna, nel 1962: scoprì la forma dell'emoglobina, che porta l'ossigeno nel sangue.
+>DEU|Otto Hahn, per il 1944: scoprì che il nucleo dell'uranio si può spezzare. Benjamin List lo ha avuto nel 2021.
+>HUN|George de Hevesy, per il 1943: usava atomi radioattivi come spie, per seguirli nel corpo. Per sospetto, li mise pure negli avanzi della pensione dove mangiava.
+>FIN|Artturi Virtanen, nel 1945: trovò il modo di conservare il foraggio delle mucche per tutto l'inverno.
+>CAN|Gerhard Herzberg, nel 1971, per lo studio delle molecole con la luce. Michael Smith nel 1993, per il modo di cambiare un pezzetto di DNA.
+>RUS|Nikolaj Semënov, nel 1956: spiegò le reazioni a catena, come le esplosioni. Aleksej Ekimov nel 2023, per i puntini luminosi che oggi colorano certi televisori.
+>ITA|Giulio Natta, nel 1963, l'unico italiano: al Politecnico di Milano creò il polipropilene, la plastica di vaschette, tappi e secchi. In Italia si chiamava Moplen.
+>NOR|Lars Onsager, nel 1968, e l'anno dopo Odd Hassel, che studiò la forma delle molecole.
+>ARG|Luis Leloir, nel 1970: scoprì come il corpo trasforma e mette da parte gli zuccheri. Lavorava in un laboratorio così povero che aggiustava da solo gli strumenti.
+>AUS|John Cornforth, nel 1975, per gli studi sulla forma delle molecole. Era diventato sordo da ragazzo.
+>BEL|Ilya Prigogine, nel 1977: spiegò come dal disordine può nascere l'ordine.
+>JPN|Susumu Kitagawa, nel 2025: crea materiali pieni di minuscoli buchi, che catturano i gas come spugne. Il primo giapponese era stato Kenichi Fukui, nel 1981.
+>TWN|Yuan T. Lee, nel 1986: studiò che cosa succede quando due molecole si scontrano.
+>MEX|Mario Molina, nel 1995: scoprì che i gas delle bombolette bucano lo strato di ozono. Anche grazie a lui sono stati vietati.
+>DNK|Morten Meldal, nel 2022: inventò un modo per agganciare le molecole come i mattoncini. Jens Skou lo ebbe nel 1997.
+>EGY|Ahmed Zewail, nel 1999: con lampi laser brevissimi riuscì a "filmare" gli atomi che si muovono.
+>ISR|Dan Shechtman, nel 2011: trovò cristalli che tutti credevano impossibili. All'inizio lo presero in giro. Ada Yonath lo ebbe nel 2009.
+>ZAF|Michael Levitt, nato a Pretoria, nel 2013: insegnò ai computer a imitare le molecole.
+>ROU|Stefan Hell, nato ad Arad, nel 2014: inventò un microscopio che vede cose che si credevano troppo piccole.
+>TUR|Aziz Sancar, nel 2015: scoprì come le cellule riparano il DNA rovinato dal sole.
+>TUN|Moungi Bawendi, nel 2023: suo padre era tunisino. Ha imparato a produrre i "punti quantici", granelli che brillano di colori diversi.
+@letteratura
+>FRA|Il primo in assoluto fu Sully Prudhomme, nel 1901. Albert Camus lo ebbe nel 1957, l'ultima è Annie Ernaux, nel 2022. Con 16 premi la Francia è prima al mondo.
+>DEU|Thomas Mann, nel 1929, per "I Buddenbrook". Günter Grass nel 1999, per libri come "Il tamburo di latta".
+>NOR|Bjørnstjerne Bjørnson, nel 1903: scrisse anche l'inno norvegese. L'ultimo è Jon Fosse, nel 2023.
+>ESP|Juan Ramón Jiménez, nel 1956: è l'autore di "Platero e io", la storia di un asinello. Camilo José Cela lo ebbe nel 1989.
+>POL|Henryk Sienkiewicz, nel 1905, l'autore di "Quo vadis?". Poi la poetessa Wisława Szymborska, nel 1996, e Olga Tokarczuk, per il 2018.
+>ITA|Sono sei: Giosuè Carducci nel 1906, Grazia Deledda per il 1926, Luigi Pirandello nel 1934, Salvatore Quasimodo nel 1959, Eugenio Montale nel 1975 e Dario Fo nel 1997.
+>GBR|Rudyard Kipling, nel 1907, l'autore del "Libro della giungla": aveva 41 anni, ed è ancora il più giovane. Nel 1953 lo ebbe anche Winston Churchill.
+>IRL|William Butler Yeats, George Bernard Shaw, Samuel Beckett e Seamus Heaney. Per un paese così piccolo è un record.
+>SWE|Selma Lagerlöf, nel 1909: fu la prima donna. Scrisse "Il viaggio meraviglioso di Nils Holgersson", il bambino che vola con le oche.
+>BEL|Maurice Maeterlinck, nel 1911, autore della fiaba "L'uccellino azzurro".
+>IND|Rabindranath Tagore, nel 1913, il primo non europeo. Scrisse anche gli inni di India e Bangladesh.
+>DNK|Johannes Vilhelm Jensen, per il 1944. Prima di lui, nel 1917, Karl Gjellerup e Henrik Pontoppidan se lo divisero.
+>CHE|Carl Spitteler, per il 1919. Poi Hermann Hesse, nel 1946: era nato in Germania ma viveva in Svizzera. Scrisse "Siddharta".
+>USA|Ernest Hemingway, nel 1954, per "Il vecchio e il mare". Toni Morrison nel 1993. Bob Dylan nel 2016, per le parole delle sue canzoni.
+>FIN|Frans Eemil Sillanpää, nel 1939, per i racconti sui contadini del suo paese.
+>CHL|Due poeti: Gabriela Mistral, nel 1945, una maestra di campagna, e Pablo Neruda, nel 1971.
+>ISL|Halldór Laxness, nel 1955: riportò in vita l'arte delle antiche saghe. Il suo romanzo più famoso è "Gente indipendente".
+>RUS|Boris Pasternak, nel 1958, per "Il dottor Živago": il governo lo costrinse a rifiutarlo. Aleksandr Solženicyn lo ebbe nel 1970.
+>AUT|Elfriede Jelinek, nel 2004, e Peter Handke, nel 2019.
+>HUN|Imre Kertész, nel 2002: raccontò Auschwitz, dove era stato da ragazzo. Nel 2025 è toccato a László Krasznahorkai.
+>GRC|Due poeti: Giorgos Seferis, nel 1963, che faceva l'ambasciatore, e Odysseas Elytis, nel 1979.
+>ISR|Shmuel Yosef Agnon, nel 1966, per i racconti sulla vita degli ebrei. La sua faccia è finita su una banconota.
+>GTM|Miguel Ángel Asturias, nel 1967: nei suoi libri vivono i miti dei Maya.
+>JPN|Yasunari Kawabata, nel 1968, per libri come "Il paese delle nevi". Kenzaburō Ōe lo ebbe nel 1994.
+>AUS|Patrick White, nel 1973, che portò l'Australia nei grandi romanzi.
+>CAN|Alice Munro, nel 2013, la regina dei racconti brevi. Anne Carson, nel 2026.
+>BGR|Elias Canetti, nel 1981: era nato a Ruse, sul Danubio, e scriveva in tedesco.
+>COL|Gabriel García Márquez, nel 1982, l'autore di "Cent'anni di solitudine".
+>NGA|Wole Soyinka, nel 1986: fu il primo scrittore africano a vincerlo.
+>EGY|Nagib Mahfuz, nel 1988: raccontò le strade e i vicoli del Cairo. È l'unico che scriveva in arabo.
+>MEX|Il poeta Octavio Paz, nel 1990. Fu anche ambasciatore in India.
+>ZAF|Nadine Gordimer, nel 1991, e J. M. Coetzee, nel 2003. Tutti e due hanno raccontato l'apartheid, quando bianchi e neri vivevano divisi per legge.
+>LCA|Il poeta Derek Walcott, nel 1992. L'isola ha meno di 200.000 abitanti e due premi Nobel.
+>PRT|José Saramago, nel 1998, l'autore di "Cecità". Da giovane faceva il meccanico.
+>CHN|Mo Yan, nel 2012, l'autore di "Sorgo rosso". Il suo nome d'arte vuol dire "non parlare".
+>TUR|Orhan Pamuk, nel 2006: i suoi libri raccontano Istanbul. Ha creato davvero il "Museo dell'innocenza" di un suo romanzo.
+>MUS|J. M. G. Le Clézio, nel 2008: è francese, ma la sua famiglia viene da qui e ha anche il passaporto mauriziano.
+>ROU|Herta Müller, nel 2009: nata in Romania, scrive in tedesco e ha raccontato la dittatura di Ceaușescu.
+>PER|Mario Vargas Llosa, nel 2010, l'autore di "La città e i cani". Si era anche candidato a presidente.
+>BLR|Svetlana Aleksievič, nel 2015: scrive libri con le voci di chi c'era, come "Preghiera per Černobyl'".
+>TZA|Abdulrazak Gurnah, nel 2021: è nato a Zanzibar e da ragazzo si rifugiò in Inghilterra.
+>KOR|Han Kang, nel 2024, l'autrice della "Vegetariana": è la prima donna asiatica a vincerlo.
+@l2-capvecchia
+>EGY|Prima del Cairo ce ne sono state tante: Menfi al tempo delle piramidi, Alessandria con Cleopatra, poi Fustat fino al 969.
+>MAR|Le "città imperiali" sono quattro: Marrakech, Fès, Meknès e Rabat. A turno sono state tutte capitali.
+>LBY|Bengasi fu capitale dell'emirato di Cirenaica dal 1949 al 1951, e Al Bayda prese il posto di Tripoli negli anni Sessanta.
+>GNQ|Malabo, sull'isola di Bioko, è stata la capitale fino al 2026. Il governo si è spostato sulla terraferma.
+>TZA|Dar es Salaam lo è stata fino al 1996: la nuova capitale, Dodoma, è al centro del paese.
+>BDI|Bujumbura, sul lago Tanganica, lo è stata fino al 2018. Oggi è Gitega.
+>UGA|Entebbe, sul lago Vittoria, lo fu fino al 1962. Oggi è Kampala, ed Entebbe ha l'aeroporto.
+>MWI|Zomba lo fu fino al 1975, poi toccò a Lilongwe.
+>MOZ|Era una piccola isola, l'Isola di Mozambico: capitale fino al 1898. Il paese ha preso il nome da lì.
+>CPV|Cidade Velha, la "città vecchia", lo fu fino al 1770. Oggi è Praia.
+>CIV|Ne ha cambiate quattro: Grand-Bassam, Bingerville, Abidjan fino al 1983 e infine Yamoussoukro.
+>GNB|Bolama, su un'isola, lo fu fino al 1941. Poi toccò a Bissau.
+>NGA|Lagos lo fu fino al 1991. Abuja è stata costruita apposta, al centro del paese.
+>KAZ|Almaty lo fu fino agli anni Novanta. Poi il governo si spostò nel nord, nella città che oggi si chiama Astana.
+>RUS|San Pietroburgo lo fu per circa due secoli, dal 1712 al 1918, con una breve pausa. Poi si tornò a Mosca.
+>CHN|Ne ha avute molte: Xi'an, che si chiamava Chang'an, Luoyang, Kaifeng, Hangzhou e Nanchino. Nanchino vuol dire "capitale del sud", Pechino "capitale del nord".
+>JPN|Kyoto lo fu per più di mille anni, dal 794 al 1868. Prima ancora era stata Nara.
+>PRK|Kaesong fu la capitale del regno di Goryeo dal 919 al 1392. Da Goryeo viene il nome "Corea".
+>KHM|Angkor, quella dei grandi templi, lo fu fino al 1431. Poi ci furono Longvek e Oudong.
+>IDN|Yogyakarta lo fu durante la guerra d'indipendenza, tra il 1946 e il 1950. Ora si costruisce Nusantara, nel Borneo.
+>LAO|Luang Prabang, la città dei templi, era la capitale del re. Oggi è Vientiane.
+>MMR|Yangon lo fu fino al 2005. Naypyidaw è stata costruita apposta, lontano dal mare.
+>PHL|Quezon City lo fu dal 1948 al 1976, poi si tornò a Manila.
+>VNM|Huế, con la sua città imperiale, lo fu dal 1802 al 1945. Poi, con il paese diviso in due, il Sud ebbe Saigon e il Nord Hanoi.
+>PAK|Karachi lo fu fino al 1959, poi Rawalpindi mentre si costruiva Islamabad.
+>BGD|Nel 1971, durante la guerra d'indipendenza, il governo provvisorio aveva la capitale a Mujibnagar.
+>LKA|Colombo lo fu fino al 1982. Molto prima erano state Anuradhapura, Polonnaruwa e Kandy.
+>OMN|Salalah, nel sud, fu la residenza del sultano dal 1932 al 1970. Oggi è Mascate.
+>YEM|Aden fu la capitale dello Yemen del Sud, dal 1967 al 1990. Poi i due Yemen si unirono.
+>AZE|Per qualche mese del 1918 fu Ganja, prima di Baku.
+>HUN|Prima di Budapest c'era Buda. Nel 1873 si unì a Pest e a Óbuda, e nacque una città sola.
+>POL|Cracovia lo fu per secoli, prima di Varsavia. Lì venivano incoronati e sepolti i re.
+>BGR|Prima di Sofia ci furono Pliska, Preslav e Veliko Tărnovo, che lo fu ancora nel 1878-79.
+>DNK|Roskilde lo fu fino al 1443, poi toccò a Copenaghen.
+>NOR|Trondheim e Bergen lo furono nel Medioevo. Oslo poi si chiamò Christiania fino al 1925.
+>FIN|Turku lo fu fino al 1812, poi toccò a Helsinki.
+>LTU|Kaunas lo fu dal 1922 al 1940. Prima ancora, nel Medioevo, Kernavė e Trakai.
+>SWE|Nel Medioevo il centro del regno era Uppsala, fino al 1436. Poi toccò a Stoccolma.
+>GBR|Winchester lo fu nel Medioevo, per il regno d'Inghilterra, prima di Londra.
+>ITA|Torino fu la prima, dal 1861. Poi Firenze, dal 1865 al 1871, e infine Roma.
+>MLT|Mdina, la "città silenziosa", lo fu fino al 1530. Poi Birgu, e dal 1571 La Valletta.
+>ALB|Valona lo fu dal 1912 al 1914: lì venne dichiarata l'indipendenza. Oggi è Tirana.
+>HRV|Varaždin lo fu dal 1756 al 1776. Un grande incendio la distrusse e si passò a Zagabria.
+>ROU|Iași prese il posto di Bucarest dal 1916 al 1918, durante la Prima guerra mondiale.
+>MNE|Cettigne lo fu fino al 1918. È una cittadina tra i monti, e molti la chiamano ancora la vecchia capitale.
+>SRB|Kragujevac lo fu dal 1818 al 1841, poi toccò a Belgrado.
+>PRT|Prima Guimarães, dal 1128, poi Coimbra. Nel 1255 toccò a Lisbona.
+>FRA|Dal 1940 al 1944, durante l'occupazione tedesca, il governo stava a Vichy, una città termale.
+>DEU|Bonn fu la capitale della Germania Ovest dal 1949 al 1990. Poi si tornò a Berlino.
+>HND|Comayagua lo fu fino al 1880, poi toccò a Tegucigalpa.
+>CRI|Cartago lo fu fino al 1823, poi toccò a San José.
+>CUB|Santiago lo fu nel Cinquecento, prima dell'Avana.
+>GTM|Antigua lo fu fino al Settecento: i terremoti del 1773 la rovinarono e si costruì Città del Guatemala.
+>JAM|Spanish Town lo fu fino al 1872, poi toccò a Kingston.
+>NIC|León e Granada se la contesero per anni. Nel 1852 si scelse Managua, che sta a metà strada.
+>AUS|Melbourne lo fu fino al 1927. Sydney e Melbourne la volevano tutte e due, così si costruì Canberra.
+>FJI|Levuka lo fu dal 1874 al 1877. Oggi è Suva.
+>MHL|Jabor, sull'atollo di Jaluit, era la capitale coloniale. Oggi è Majuro.
+>FSM|Kolonia lo fu fino al 1989. Oggi è Palikir, lì vicino.
+>NZL|Prima Okiato, solo per un anno, poi Auckland dal 1841 al 1865. Infine Wellington.
+>PLW|Koror lo fu fino al 2006. Oggi è Ngerulmud, una delle capitali più piccole del mondo.
+>SLB|Tulagi lo fu fino al 1942. Oggi è Honiara.
+>VEN|Coro lo fu dal 1527 al 1578, poi toccò a Caracas.
+>BRA|Salvador lo fu dal 1549 al 1763, Rio de Janeiro fino al 1960. Poi si costruì Brasilia in mezzo al nulla.
+>CHL|Concepción lo fu dal 1565 al 1575, poi si tornò a Santiago.
+>PER|Cusco era la capitale degli Inca. Nel 1535 gli spagnoli scelsero Lima, sul mare.
+>UKR|Tra le capitali del passato c'è Leopoli, dal 1272 al 1349. Dal 1919 al 1934 lo fu Charkiv.
+@l2-sportnaz
+>ESP|È il calcio: la nazionale ha vinto il Mondiale nel 2010.
+>GBR|In Inghilterra è il cricket, in Galles il rugby.
+@metro
+>DEU|La prima è stata quella di Berlino, nel 1902. Ce l'hanno anche Amburgo (1912), Monaco di Baviera (1971) e Norimberga (1972).
+>GRC|È ad Atene. Scavando le gallerie hanno trovato così tanti reperti antichi che alcune stazioni sembrano musei.
+>HUN|È a Budapest, aperta nel 1896: fu la prima dell'Europa continentale.
+>IND|La prima è stata quella di Calcutta, nel 1984. Oggi ce ne sono più di venti.
+>IDN|È a Giacarta, aperta nel 2019.
+>GEO|È a Tbilisi, aperta nel 1966.
+@l2-dighealte
+>TJK|La diga di Usoi l'ha fatta la natura: nel 1911 una frana enorme chiuse un fiume. È alta 567 metri e dietro si è formato un lago. Quella di Nurek, costruita dall'uomo, arriva a 300.
+>CAN|La più alta costruita dall'uomo è la diga Mica, sul fiume Columbia: 243 metri.
+>NZL|È una diga naturale: una frana ha chiuso la valle e ha formato il lago Waikaremoana.
+>ITA|È quella del Vajont, alta 261,6 metri. Nel 1963 una frana cadde nel lago e l'onda distrusse Longarone. La diga è ancora in piedi.
+@eiffel
+>GBR|È quella di Blackpool, in riva al mare: 158 metri, aperta nel 1894.
+>FRA|Quella vera è a Parigi: 330 metri, costruita per l'Expo del 1889. A Lione ce n'è una più piccola, sulla collina di Fourvière.
+>JPN|È la Tokyo Tower, bianca e arancione: 332,9 metri, qualche metro più alta dell'originale.
+>USA|La più famosa è a Las Vegas: è alta la metà di quella vera, e sotto c'è un casinò.
+@li-isolalta
+>NZL|Sull'isola del Sud c'è l'Aoraki, o monte Cook: 3.724 metri.
+>AUS|Sull'isola Heard, vicino all'Antartide, c'è un vulcano attivo coperto di ghiaccio: 2.745 metri.
+>FRA|Alla Riunione, nell'oceano Indiano, il Piton des Neiges arriva a 3.070 metri.
+>ITA|In Sicilia c'è l'Etna: 3.403 metri. È uno dei vulcani più attivi del mondo.
+>ISL|Tutto il paese è un'isola: la cima più alta è lo Hvannadalshnjúkur, 2.110 metri.
+>RUS|Sull'isola Atlasov, nelle Curili, c'è il vulcano Alaid: 2.339 metri.
+>JPN|Sull'isola di Honshū c'è il monte Fuji: 3.776 metri.
+@l2-isoleabit
+>NZL|La più abitata è l'isola del Nord: ci vive circa il 75% della popolazione, compresi gli abitanti di Auckland e Wellington.
+@li-acquedotto
+>FRA|Il pezzo più famoso è il Pont du Gard: tre file di archi, alto 49 metri. Portava l'acqua a Nîmes, a 50 chilometri dalla sorgente.
+>ESP|È quello di Segovia: più di cento archi in granito, senza malta tra una pietra e l'altra.
+@li-ponterom
+>ITA|A Roma ci sono ponte Fabricio, del 62 avanti Cristo, che è ancora in uso, e ponte Sant'Angelo, voluto dall'imperatore Adriano.
+>ESP|Il più bello è quello di Alcántara, sul fiume Tago, voluto dall'imperatore Traiano.
+>GBR|Un ponte romano passava sul Tamigi, nel punto dove nacque Londra.
+@li-monorotaia
+>GBR|È a Beaulieu, dentro il museo nazionale dell'automobile, dal 1974.
+>DEU|Quella di Wuppertal è sospesa sopra il fiume e funziona dal 1901.
+@li-dighe
+>ROU|È la centrale delle Porte di Ferro, sul Danubio, divisa con la Serbia.
+>SRB|È la centrale delle Porte di Ferro, sul Danubio, divisa con la Romania.
+>COD|Sono le dighe di Inga, sul fiume Congo.
+@l2-aeroporti
+>JPN|È quello di Tokyo-Haneda: 91,7 milioni di passeggeri in un anno.
+@li-diamanti
+>ZAF|È il Cullinan, il più grande mai trovato tra quelli da gioielli: 3.106 carati, più di mezzo chilo. Oggi i suoi pezzi sono nei gioielli della corona inglese.
+>IND|Il Koh-i-Noor, "montagna di luce": oggi è nei gioielli della corona inglese.
+>RUS|Tra gli altri, uno da 342,5 carati chiamato "26° Congresso del Partito comunista".
+@l2-legno
+>ITA|A Brugherio, vicino a Milano, c'è una torre per i cellulari alta 40 metri, fatta di legno.
+@li-diamanti
+>COD|Da qui vengono l'Incomparable, 890 carati, e il Millennium Star, 777.
+@po-nobelchim
+>CZE|Jaroslav Heyrovský, nel 1959: inventò la polarografia, un modo per scoprire cosa c'è sciolto in un liquido usando la corrente elettrica.
+@li-moschee
+>EGY|È nella nuova capitale, vicino al Cairo, dentro il grande Centro culturale islamico.
+>MAR|È la moschea di Hassan II, a Casablanca: è costruita in parte sull'oceano e il minareto è alto 210 metri.
+>SYR|È la grande moschea degli Omayyadi, a Damasco: ha circa 1.300 anni.
+@li-monorotaia
+>SGP|È il Sentosa Express: dal 2007 porta all'isola dei parchi di divertimento.
+>VNM|È a Da Nang, in un parco di divertimenti, dal 2016.
+>JPN|La più famosa è a Tokyo: porta all'aeroporto di Haneda dal 1964.
+>ITA|A Bologna il Marconi Express collega stazione e aeroporto dal 2020. Un'altra è a Mirabilandia, vicino a Ravenna.
+@li-ottovolanti
+>ITA|È Altair, nel parco Cinecittà World, vicino a Roma: ti mette a testa in giù dieci volte.
