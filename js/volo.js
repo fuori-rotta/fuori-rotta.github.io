@@ -48,16 +48,16 @@ void main(){float n=nube(p*1.7+uT),r=length(p),a=smoothstep(.95,.15,r+(n-.5)*.9)
 let gl,C,G,tex={},foto={},turno=0;
 // le immagini si scaricano mentre si gioca: al momento del volo sono gia' pronte
 const carica=n=>foto[n]??=new Promise((si,no)=>{const i=new Image;i.onload=()=>i.decode().then(()=>si(i),()=>si(i));i.onerror=()=>{delete foto[n];no(Error('immagine '+n))};i.src='img/volo/'+n+'.webp'+Q});
-export const prepara=()=>Promise.all(Object.values(MONDI).map(m=>carica(m.t)));
+export const prepara=()=>Promise.all([...Object.values(MONDI).map(m=>m.t),'razzo'].map(carica));
 async function monta(){
  if(!C){C=document.createElement('canvas');C.addEventListener('webglcontextlost',e=>{e.preventDefault();G=null});C.addEventListener('webglcontextrestored',()=>monta().catch(()=>{}));gl=C.getContext('webgl2',{alpha:false,antialias:false,powerPreference:'high-performance'})}
  if(!gl)throw Error('manca WebGL2');
- const im=await Promise.all(Object.values(MONDI).map(async m=>[m.t,await carica(m.t)]));if(G)return;const P={};
+ const im=await Promise.all(Object.values(MONDI).map(async m=>[m.t,await carica(m.t)]));await carica('razzo');if(G)return;const P={};
  for(const[n,s]of Object.entries(SH)){const p=gl.createProgram();s.forEach((t,i)=>{const o=gl.createShader(i?gl.FRAGMENT_SHADER:gl.VERTEX_SHADER);gl.shaderSource(o,t);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS)&&!gl.isContextLost())throw Error(n+': '+gl.getShaderInfoLog(o));gl.attachShader(p,o)});gl.linkProgram(p);const u={};for(let i=gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);i--;){const a=gl.getActiveUniform(p,i);u[a.name]=gl.getUniformLocation(p,a.name)}P[n]={p,u}}
  for(const[n,i]of im){const t=tex[n]=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,i);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);const a=gl.getExtension('EXT_texture_filter_anisotropic');if(a)gl.texParameteri(gl.TEXTURE_2D,a.TEXTURE_MAX_ANISOTROPY_EXT,4)}
  gl.bindVertexArray(gl.createVertexArray());gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);G=P}
-// il razzo di adesso, ripulito dal contorno nero e illuminato da sinistra come i pianeti; poi al suo posto va l'immagine di Massimo
-const RAZZO=`<svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="rz1"><stop offset="0" stop-color="#cfe0f2"/><stop offset=".28" stop-color="#fff"/><stop offset=".62" stop-color="#b3c6dc"/><stop offset="1" stop-color="#4b6284"/></linearGradient><linearGradient id="rz2"><stop offset="0" stop-color="#ff9a4f"/><stop offset=".3" stop-color="#ffb877"/><stop offset=".65" stop-color="#e2602a"/><stop offset="1" stop-color="#8a2f14"/></linearGradient><linearGradient id="rz3" y2="1"><stop offset="0" stop-color="#e2602a"/><stop offset="1" stop-color="#8f3215"/></linearGradient><radialGradient id="rz4" cx=".35" cy=".3"><stop offset="0" stop-color="#d9f2ff"/><stop offset=".5" stop-color="#4fa3d8"/><stop offset="1" stop-color="#123a66"/></radialGradient></defs><path d="M37 60C26 65 21 74 21 88C28 82 34 79 41 78Z" fill="url(#rz2)"/><path d="M63 60C74 65 79 74 79 88C72 82 66 79 59 78Z" fill="url(#rz3)"/><path d="M42 78H58L60 85H40Z" fill="#33435c"/><path d="M50 6C65 21 68 48 61 79H39C32 48 35 21 50 6Z" fill="url(#rz1)"/><path d="M50 6C57 13 61.500 21 63.700 30Q50 35 36.300 30C38.500 21 43 13 50 6Z" fill="url(#rz2)"/><circle cx="50" cy="46" r="8.500" fill="#6d84a3"/><circle cx="50" cy="46" r="6.500" fill="url(#rz4)"/><path d="M48.500 62H51.500V86H48.500Z" fill="#c9502a"/></svg>`;
+// il razzo e' l'immagine di Massimo (strumenti/razzo.py)
+const RAZZO=`<img src="img/volo/razzo.webp${Q}" alt="">`;
 const liscia=(a,b,v)=>{v=Math.max(0,Math.min(1,(v-a)/(b-a)));return v*v*(3-2*v)},fermata=x=>{const i=Math.floor(x+1e-6);return i+(x-i)*RESTO};
 export function ferma(V){turno++;V.hidden=true}
 /* tappe = elenco di {id,n}; da, fine = posizioni; testo(x) = distanza da mostrare; area() = rettangolo libero dalla scheda; arrivato() = il volo e' finito */
@@ -86,10 +86,10 @@ export async function vola({V,tappe,da,fine,testo,area,arrivato}){const mio=++tu
    if(o.foto){if(X-R<W&&X+R>0){const u=usa('foto'),an=-.16+Math.sin(s*.25)*.05;gl.bindTexture(gl.TEXTURE_2D,tex[o.t]);gl.uniform2f(u.uI,Math.cos(an),Math.sin(an));riq(u,X,Y,R*1.2,R*1.2,d)}}else mondo(o,X,Y,R);
    const n=N[i-1],h=o.foto?R*.62:R,lw=n.offsetWidth/2+12;n.style.opacity=liscia(1.75,1.3,z)*liscia(.24,.36,z)*(1-cor*.35);n.style.transform=`translate(${Math.max(lw,Math.min(W-lw,X))}px,${Y+h+10}px) translate(-50%,0) scale(${Math.max(.72,Math.min(1,.62/z))})`}
   // il razzo
-  const fr=x-Math.floor(x+1e-6),L=Math.max(74,Math.min(340,M*.25))*(1-.10*cor),tosse=fermo&&k<1?[.10,.42].reduce((p,c)=>p+Math.max(0,1-Math.abs(k-c)/.07),0):0,deriva=fermo?liscia(.5,1,k):0;
+  const fr=x-Math.floor(x+1e-6),L=Math.max(84,Math.min(400,M*.32))*(1-.10*cor),tosse=fermo&&k<1?[.10,.42].reduce((p,c)=>p+Math.max(0,1-Math.abs(k-c)/.07),0):0,deriva=fermo?liscia(.5,1,k):0;
   const rx=vx+Math.sin(s*1.1)*M*.008+(fermo?deriva*M*.03:0)+tosse*Math.sin(s*60)*2.5,ry=vy+ah*(.485-.05*fr*(chiuso?1:.4))-tosse*L*.10+deriva*L*.12+Math.sin(s*1.7)*M*.006-cor*M*.05,ro=Math.sin(s*.9)*1.2+deriva*9+tosse*Math.sin(s*50)*3;
   const F=fermo?tosse*.55:Math.min(1,.16+cor*.95+(k<.3?liscia(0,.05,k)*.5*(1-k/.3):0))*(1+.06*Math.sin(s*47)),ang=ro*Math.PI/180;
-  if(F>.01){u=usa('fiamma');gl.uniform1f(u.uF,F);gl.uniform1f(u.uT,s%60);const y0=L*.34;riq(u,rx-Math.sin(ang)*y0,ry+Math.cos(ang)*y0+L*.53,L*.62,L*.8,d)}
-  if(fermo)[.10,.42].forEach((c,i)=>{const w=(t-t0)/D-c;if(w>0&&w<.75){u=usa('sbuffo');const z=w/.75;gl.uniform1f(u.uF,.8*(1-z)*liscia(0,.06,w));gl.uniform1f(u.uT,i*9+z*.5);const l=L*(.13+.42*Math.sqrt(z));riq(u,rx+(i?-1:1)*L*.16*z,ry+L*(.50+.5*z),l,l,d)}});
+  if(F>.01){u=usa('fiamma');gl.uniform1f(u.uF,F);gl.uniform1f(u.uT,s%60);const y0=L*.43;riq(u,rx-Math.sin(ang)*y0,ry+Math.cos(ang)*y0+L*.53,L*.80,L*.8,d)}
+  if(fermo)[.10,.42].forEach((c,i)=>{const w=(t-t0)/D-c;if(w>0&&w<.75){u=usa('sbuffo');const z=w/.75;gl.uniform1f(u.uF,.8*(1-z)*liscia(0,.06,w));gl.uniform1f(u.uT,i*9+z*.5);const l=L*(.13+.42*Math.sqrt(z));riq(u,rx+(i?-1:1)*L*.16*z,ry+L*(.56+.5*z),l,l,d)}});
   Z.style.width=L+'px';Z.style.transform=`translate(${rx-L/2}px,${ry-L/2}px) rotate(${ro}deg)`;K.textContent=testo(x)};
  requestAnimationFrame(quadro)}
