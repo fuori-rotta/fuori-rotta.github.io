@@ -15,6 +15,7 @@ const PASSI=[
  {t:'La spedizione di oggi',d:'b-oggi',x:()=>'Cinque domande al giorno, uguali per tutti e <b>con il tempo che scorre</b>. Più punti fai, più il razzo va lontano: con 500 arrivi a Plutone.'},
  {t:'Allenamento',d:'b-allena',x:()=>'Giochi quanto vuoi e senza tempo. I punti però non contano.'},
  {t:'I giorni passati e il tuo viaggio',d:'coppia',x:()=>'Nel <b>Calendario</b> recuperi le spedizioni che hai saltato. In <b>Il mio viaggio</b> trovi la strada fatta, i trofei e i paesi che hai indovinato.'},
+ {t:'Porta il viaggio con te',d:'b-viaggio',x:()=>`In <b>Il mio viaggio</b> puoi salvare tutto in un file e riprenderlo su un altro telefono o computer.${C.app?'':' Da lì puoi anche <b>installare il gioco</b>: avrà la sua icona e funzionerà senza internet.'}`},
  {t:'Un mondo da esplorare',x:()=>'Anche da questa pagina puoi toccare un paese: ti racconta la sua storia e una curiosità.'},
  {t:'Tutto qui!',d:'b-viaggio',x:()=>'Se vuoi rivedere questo giro, apri <b>Il mio viaggio</b> e premi <b>Come si gioca</b>. Buon viaggio!',si:'Ho capito'}];
 export const attiva=()=>n>=0;
