@@ -211,6 +211,19 @@ body[data-vista=gioco] .zoom,body[data-vista=home] .zoom{display:flex}
 .contakm{z-index:1}
 .contakm::before{content:"";position:absolute;z-index:-1;inset:-3rem 0 -1.6rem;background:linear-gradient(#060d1ce6 55%,#060d1c00)}
 .salta-volo{text-shadow:0 0 .5rem #060d1c,0 0 .9rem #060d1c,0 1px 3px #060d1c}
+/* volo in prospettiva (js/volo.js), per ora solo nella pagina di prova */
+#volo.volo3d{background:#060d1c}
+.volo3d canvas{position:absolute;inset:0;width:100%;height:100%}
+.nome{position:absolute;left:0;top:0;opacity:0;white-space:nowrap;color:#f2f8ff;font:700 1.35rem/1 var(--punte);letter-spacing:.05em;text-shadow:0 0 .5rem #060d1c,0 0 .2rem #060d1c;pointer-events:none;will-change:transform,opacity}
+.razzo3d{position:absolute;left:0;top:0;will-change:transform;pointer-events:none}
+.razzo3d svg{display:block;width:100%}
+.prova{position:absolute;z-index:2;right:2rem;top:50%;width:24rem;translate:0 -50%;transition:opacity .3s,transform .45s}
+.prova:not(.via){transition-delay:.35s}
+.prova.via{opacity:0;transform:translateY(2rem);pointer-events:none}
+.prove{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:.9rem}
+.prove .btn{padding:.5rem .4rem;font-size:1.05rem}
+@media (orientation:portrait){.prova{right:.6rem;left:.6rem;bottom:calc(.6rem + var(--sicuro-giu));top:auto;width:auto;max-width:34rem;margin:auto;translate:none}}
+@media (max-width:980px) and (orientation:landscape){.prova{right:.6rem;width:19rem;padding:.7rem .8rem}.prove{gap:.4rem;margin-top:.5rem}.prove .btn{min-height:2.7rem;font-size:.9rem}.volo3d .salta-volo{left:auto;right:1.4rem}}
 #fine{z-index:2}
 [data-fase=volo] #finale{visibility:hidden}
 body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
