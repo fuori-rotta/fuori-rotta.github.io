@@ -1,0 +1,344 @@
+# "Ci sei andato vicino": quando si sbaglia una domanda a cinque indizi, un fatto sul paese scelto legato a uno degli indizi.
+# @inizio di uno o piu' indizi, separati da ;     poi  codice|fatto
+@del terremoto più forte
+JPN|Il terremoto più forte in Giappone è stato quello del 2011: magnitudo 9,1, con uno tsunami che colpì la centrale di Fukushima.
+USA|In Alaska, nel 1964, ci fu il secondo più forte mai misurato: magnitudo 9,2.
+IDN|Quello del 2004 davanti a Sumatra, magnitudo 9,1, è tra i tre più forti mai misurati: lo tsunami arrivò fino in Africa.
+RUS|In Kamčatka, nel 1952, ce ne fu uno di magnitudo circa 9: è tra i cinque più forti mai misurati.
+ITA|Il più grave del Novecento fu quello di Messina e Reggio Calabria del 1908, di magnitudo circa 7,1.
+TUR|Il 6 febbraio 2023 la colpì una scossa di magnitudo 7,8, seguita poche ore dopo da un'altra quasi uguale.
+MEX|Quello del 1985, di magnitudo 8,0, devastò Città del Messico, costruita su un antico lago.
+CHN|Qui ci fu il terremoto con più vittime della storia: nello Shaanxi, nel 1556, circa 830.000 morti.
+PRT|Quello del 1755 distrusse Lisbona: gli studiosi stimano una magnitudo tra 8,5 e 9.
+NPL|Nel 2015 una scossa di magnitudo 7,8 fece cadere una valanga anche al campo base dell'Everest.
+HTI|Quello del 2010 aveva magnitudo 7,0, ma fu tra i più letali di sempre perché colpì vicino alla capitale.
+ECU|Nel 1906, al confine con la Colombia, ce ne fu uno di magnitudo 8,8: tra i più forti mai misurati.
+IND|Nel 1950, in Assam, ce ne fu uno di magnitudo circa 8,7.
+@dell'Everest;del Kilimangiaro;del monte Fuji;del Cervino;del monte degli dei;della montagna piatta
+ITA|La cima più alta è il Monte Bianco, 4.806 metri, in comune con la Francia.
+FRA|La cima più alta è il Monte Bianco, 4.806 metri, in comune con l'Italia.
+CHE|La cima più alta non è il Cervino ma la Punta Dufour, 4.634 metri, sul Monte Rosa.
+PAK|Qui c'è il K2, 8.611 metri: è la seconda montagna del mondo e molti la considerano più difficile dell'Everest.
+IND|La cima più alta è il Kangchenjunga, 8.586 metri: è la terza del mondo.
+CHN|Il confine con il Nepal passa proprio sulla cima dell'Everest.
+NPL|Qui ci sono otto delle quattordici montagne che superano gli 8.000 metri.
+ARG|Qui c'è l'Aconcagua, 6.961 metri: è la montagna più alta fuori dall'Asia.
+USA|La cima più alta è il Denali, in Alaska: 6.190 metri.
+CAN|La cima più alta è il monte Logan, 5.959 metri.
+KEN|Il monte Kenya, 5.199 metri, è il secondo dell'Africa dopo il Kilimangiaro.
+TUR|La cima più alta è l'Ararat, 5.137 metri, dove la tradizione fa fermare l'arca di Noè.
+RUS|La cima più alta è l'Elbrus, 5.642 metri, nel Caucaso.
+MEX|La cima più alta è il Pico de Orizaba, un vulcano di oltre 5.600 metri.
+ECU|La cima del Chimborazo è il punto più lontano dal centro della Terra: più dell'Everest, perché il pianeta è rigonfio all'equatore.
+PER|La cima più alta è il Huascarán, 6.768 metri.
+ESP|La cima più alta è un vulcano su un'isola: il Teide, 3.715 metri, a Tenerife.
+GRC|La cima più alta è l'Olimpo, circa 2.918 metri: la casa degli dei.
+IDN|La cima più alta è il Puncak Jaya, 4.884 metri: è a due passi dall'equatore e ha ancora un po' di ghiaccio.
+NZL|La cima più alta è il monte Cook, 3.724 metri.
+AUT|La cima più alta è il Grossglockner, 3.798 metri.
+DEU|La cima più alta è lo Zugspitze, 2.962 metri, sul confine con l'Austria.
+AUS|La cima più alta è il monte Kosciuszko, 2.228 metri: è la più bassa tra le vette massime dei continenti.
+GBR|La cima più alta è il Ben Nevis, in Scozia: 1.345 metri.
+BTN|Il Gangkhar Puensum, 7.570 metri, è la montagna più alta che nessuno ha mai scalato: qui è vietato.
+CHL|L'Ojos del Salado, 6.893 metri, è il vulcano più alto del mondo.
+MAR|La cima più alta è il Toubkal, 4.167 metri, sull'Atlante.
+SVN|La cima più alta è il Triglav, 2.864 metri: è disegnata anche sulla bandiera.
+MYS|La cima più alta è il monte Kinabalu, 4.095 metri, nel Borneo.
+DNK|Il punto più alto arriva a 171 metri: qui le montagne non ci sono proprio.
+NLD|Il punto più alto in Europa è una collina di circa 322 metri, dove si incontrano tre paesi.
+IRN|La cima più alta è il Damavand, un vulcano di circa 5.600 metri.
+@della cascata più alta;delle cascate del Niagara;delle cascate Vittoria;delle cascate Kaieteur
+ARG|Qui ci sono le cascate dell'Iguazú, in comune con il Brasile: circa 275 salti d'acqua uno accanto all'altro.
+BRA|Qui ci sono le cascate dell'Iguazú, in comune con l'Argentina: circa 275 salti d'acqua uno accanto all'altro.
+ZAF|Le cascate del Tugela, misurate fino a 983 metri, si contendono il primo posto con il Salto Angel.
+ITA|La cascata delle Marmore, 165 metri, è artificiale: la crearono i Romani nel 271 avanti Cristo.
+CHE|Le cascate del Reno, a Sciaffusa, sono tra le più potenti d'Europa.
+ISL|La Dettifoss è tra le cascate più potenti d'Europa.
+USA|Le cascate del Niagara sono divise con il Canada: una parte sta qui.
+VEN|Qui c'è il Salto Angel, la più alta del mondo: 979 metri.
+ZMB|Le cascate Vittoria sono divise con lo Zimbabwe.
+ZWE|Le cascate Vittoria sono divise con lo Zambia.
+@con più laghi al mondo;del grande lago salato;del lago Turkana;del lago Assal;dell'unica foca che vive in acqua dolce;del lago di Bled;del lago di Ocrida
+FIN|È chiamata "la terra dei mille laghi", ma ne ha circa 188.000.
+SWE|I laghi sono quasi 100.000: il più grande, il Vänern, è quindici volte il lago di Garda.
+RUS|Qui c'è il Baikal, il lago più profondo del mondo: 1.642 metri.
+USA|Il lago Superiore, diviso con il Canada, è grande quasi quanto l'Austria.
+TZA|Il Tanganica, 1.470 metri, è il secondo lago più profondo del mondo.
+UGA|Divide con Kenya e Tanzania il lago Vittoria, il più grande dell'Africa.
+MWI|Nel lago Malawi vivono più specie di pesci che in ogni altro lago del mondo.
+ITA|Il più grande è il lago di Garda, 370 km². Il più profondo è quello di Como, oltre 400 metri.
+PER|Divide con la Bolivia il Titicaca, il grande lago navigabile più alto del mondo: 3.812 metri.
+BOL|Divide con il Perù il Titicaca, il grande lago navigabile più alto del mondo: 3.812 metri.
+JOR|Si affaccia sul Mar Morto, dieci volte più salato del mare: ci si galleggia senza nuotare.
+ISR|Si affaccia sul Mar Morto, dieci volte più salato del mare: ci si galleggia senza nuotare.
+KAZ|Si affaccia sul Caspio, il lago più grande del mondo, così grande che lo chiamano mare.
+ARM|Qui c'è il lago Sevan, a circa 1.900 metri di quota.
+CAN|Ha più laghi di tutto il resto del mondo messo insieme.
+@della grande roccia rossa nel deserto;dei telescopi puntati;della Skeleton Coast;quasi tutto deserto;dei laghi blu di Ounianga
+MNG|Qui c'è il Gobi, un deserto freddo: d'inverno si va sotto i 30 gradi sotto zero.
+DZA|È il paese più grande dell'Africa e più di quattro quinti sono Sahara.
+SAU|Qui c'è il Rub al-Khali, "il quarto vuoto": è la distesa di sabbia più grande del mondo.
+BWA|Più di due terzi del paese sono occupati dal Kalahari.
+NAM|Il deserto del Namib è considerato il più antico del mondo.
+CHN|Il nome del Taklamakan, secondo la tradizione, vuol dire "ci entri e non ne esci".
+ESP|Il deserto di Tabernas, in Andalusia, ha fatto da Far West per i film di Sergio Leone.
+AUS|Quasi un quinto del paese è deserto, ma la grande maggioranza della gente vive vicino al mare.
+MAR|Alle dune di Erg Chebbi arriva una parte del Sahara.
+CHL|L'Atacama è il deserto non polare più arido del mondo.
+@del grattacielo più alto;delle torri Petronas
+CHN|Qui c'è la Shanghai Tower: 632 metri, la terza del mondo.
+SAU|Qui c'è la torre dell'orologio della Mecca, 601 metri. A Gedda ne stanno costruendo una di almeno un chilometro.
+MYS|Il Merdeka 118, 679 metri, è il secondo più alto del mondo.
+KOR|Qui c'è la Lotte World Tower di Seul: 555 metri.
+USA|Il più alto è il One World Trade Center: 541 metri, cioè 1.776 piedi, come l'anno dell'indipendenza.
+TWN|Il Taipei 101, 508 metri, è stato il più alto del mondo dal 2004 al 2010.
+RUS|Qui c'è il più alto d'Europa: il Lakhta Center di San Pietroburgo, 462 metri.
+VNM|Il più alto è il Landmark 81: 461 metri.
+POL|La Varso Tower di Varsavia, 310 metri, è la più alta dell'Unione europea.
+GBR|Il più alto è lo Shard di Londra: circa 310 metri.
+JPN|La Tokyo Skytree arriva a 634 metri, ma è una torre e non un grattacielo.
+ITA|Il più alto è la torre Unicredit di Milano: 231 metri con la guglia.
+EGY|Nella nuova capitale c'è il più alto dell'Africa: 394 metri.
+@dove si parlano più di 800 lingue;con dodici lingue;con 22 lingue;con più lingue per abitante
+CHE|Di lingue nazionali ne ha quattro: tedesco, francese, italiano e romancio.
+BOL|Ne ha 37 ufficiali: lo spagnolo e 36 lingue indigene.
+IDN|Qui se ne parlano circa 700: è il secondo paese al mondo.
+NGA|Qui se ne parlano circa 500: è il terzo paese al mondo.
+ZWE|Ne ha 16 ufficiali: è un primato mondiale nella Costituzione.
+PNG|Qui se ne parlano più di 800: è il primo paese al mondo.
+IND|La Costituzione ne riconosce 22, ma se ne parlano centinaia.
+BEL|Ne ha tre ufficiali: olandese, francese e tedesco.
+LUX|Ne usa tre: lussemburghese, francese e tedesco.
+SGP|Ne ha quattro ufficiali: inglese, malese, cinese mandarino e tamil.
+ITA|Oltre all'italiano, la legge protegge dodici lingue di minoranza, dal sardo al ladino.
+CMR|Qui se ne parlano circa 250.
+ZAF|Ne ha dodici ufficiali: dal 2023 anche la lingua dei segni.
+@con più biciclette che persone
+DNK|A Copenaghen ci sono più biciclette che automobili.
+BEL|Il ciclismo è quasi una religione: qui è nato Eddy Merckx.
+CHN|È il più grande produttore di biciclette del mondo.
+ITA|Qui il Giro si corre dal 1909.
+@con più pecore che persone;con milioni di pecore;dove i cavalli sono più
+ISL|Anche qui le pecore sono più delle persone.
+URY|Ci sono più di tre mucche per ogni abitante.
+NZL|Le pecore sono più di quattro per ogni abitante: negli anni Ottanta erano oltre venti.
+AUS|Le pecore sono più di 70 milioni, quasi tre per abitante.
+MNG|Gli animali al pascolo sono circa venti per ogni abitante.
+@sparso su tutti e quattro;con un'isola piena di gatti;con un'isola nel lago
+SWE|È il paese con più isole al mondo: circa 267.000, quasi tutte disabitate.
+NOR|Ha più di 200.000 isole, contando anche gli scogli.
+FIN|Ha quasi 200.000 isole, contando quelle nei laghi.
+IDN|Ha più di 17.000 isole.
+PHL|Ha più di 7.600 isole.
+JPN|Nel 2023 le ha ricontate: sono 14.125, il doppio di quanto si pensava.
+GRC|Ha migliaia di isole, ma gli abitanti stanno in circa 227.
+HRV|Ha più di mille isole: ci abita gente in una cinquantina.
+@della fonduta;del formaggio Gouda;dell'insalata con la feta;del brunost;dell'halloumi
+FRA|Il generale de Gaulle si chiedeva come governare un paese con 246 formaggi diversi.
+ITA|Il Parmigiano Reggiano si faceva già nel Medioevo: ogni forma pesa circa 40 kg.
+GBR|Il cheddar prende il nome da un villaggio inglese, dove maturava nelle grotte.
+CHE|L'Emmental ha i buchi per colpa di minuscoli frammenti di fieno finiti nel latte.
+GRC|Solo quella fatta qui può chiamarsi feta nell'Unione europea.
+NLD|Il Gouda prende il nome dalla città dove si vendeva, non da dove si faceva.
+CYP|L'halloumi si griglia perché non si scioglie.
+@della birra Guinness;dove è nata la birra Pilsner
+CZE|È il paese che beve più birra per abitante.
+DEU|La legge bavarese sulla purezza della birra è del 1516.
+BEL|La cultura della birra belga è patrimonio dell'UNESCO dal 2016.
+NLD|Qui è nata la Heineken.
+DNK|Qui è nata la Carlsberg: nei suoi laboratori fu inventata la scala del pH.
+MEX|Da qui viene la Corona, tra le birre più vendute al mondo.
+IRL|Il Guinness dei primati nacque proprio per risolvere le discussioni nei pub.
+@dove, secondo la leggenda, una capra;da cui vengono "moka";della "fika"
+BRA|È il primo produttore di caffè al mondo da più di 150 anni.
+VNM|È il secondo produttore di caffè al mondo. Ad Hanoi si beve anche con l'uovo sbattuto.
+ITA|La macchina per l'espresso nacque a Torino: il primo brevetto è del 1884.
+FIN|È tra i popoli che bevono più caffè al mondo: circa 12 kg a testa all'anno.
+COL|È il terzo produttore di caffè al mondo.
+TUR|A Istanbul aprirono alcuni dei primi caffè della storia, nel Cinquecento.
+AUT|I caffè di Vienna sono nella lista dei beni culturali immateriali dell'UNESCO in Austria.
+@che coltiva più cacao;delle praline;del Toblerone;da cui vengono il cioccolato
+GHA|È stato a lungo il secondo produttore di cacao, dopo la Costa d'Avorio.
+CHE|Qui nel 1875 nacque il cioccolato al latte.
+ITA|Il gianduiotto nacque a Torino: si aggiungevano nocciole perché il cacao costava troppo.
+BEL|La pralina ripiena nacque a Bruxelles nel 1912.
+MEX|Gli Aztechi bevevano il cacao amaro e usavano i semi come moneta.
+GBR|La prima tavoletta di cioccolato da mangiare fu fatta a Bristol nel 1847.
+@primo esportatore di banane;per cui fu inventata l'espressione "repubblica
+IND|È il primo produttore di banane al mondo, ma se le mangia quasi tutte.
+CRI|È tra i primi esportatori di banane e di ananas.
+UGA|È tra i paesi che mangiano più banane: il piatto nazionale, il matoke, è fatto con quelle verdi.
+GTM|È tra i primi esportatori di banane al mondo.
+PHL|È il primo esportatore di banane dell'Asia.
+@del tè delle cinque;dove si versa il tè;che vende tè e rose
+CHN|È il primo produttore di tè al mondo. La leggenda racconta di foglie cadute per caso nell'acqua calda di un imperatore.
+IND|È il secondo produttore di tè al mondo: famosi il Darjeeling e l'Assam.
+TUR|È tra i paesi che bevono più tè al mondo: più di 3 kg a testa all'anno.
+LKA|Il tè Ceylon prende il nome antico di quest'isola.
+JPN|La cerimonia del tè può durare quattro ore.
+KEN|È il primo esportatore di tè nero.
+ARG|Qui al posto del tè si beve il mate, con la cannuccia di metallo.
+@del treno proiettile;del Cremlino e della Transiberiana
+CHN|Ha la rete di treni veloci più lunga del mondo. Il treno magnetico di Shanghai supera i 400 km all'ora.
+FRA|Il TGV ha il primato dei treni su ruote: 574,8 km all'ora, nel 2007.
+CHE|Qui c'è la galleria ferroviaria più lunga del mondo: il San Gottardo, 57 km.
+ESP|Ha la rete di treni veloci più lunga d'Europa.
+ITA|La Direttissima Roma-Firenze, del 1977, fu la prima linea veloce d'Europa.
+DEU|L'ICE viaggia fino a 300 km all'ora.
+IND|Le ferrovie danno lavoro a più di un milione di persone.
+AUS|Qui c'è il binario dritto più lungo del mondo: 478 km senza una curva.
+@delle piramidi e della Sfinge;delle piramidi di Meroe;di Tikal;delle mummie
+MEX|La piramide più grande del mondo per volume è qui, a Cholula: sembra una collina con una chiesa sopra.
+SDN|Ha più piramidi dell'Egitto: circa duecento, più piccole e appuntite.
+EGY|La piramide di Cheope è rimasta la costruzione più alta del mondo per quasi quattromila anni.
+ITA|Una piramide c'è anche a Roma: è la tomba di Caio Cestio, del 12 avanti Cristo circa.
+PER|Le piramidi di Caral hanno circa la stessa età di quelle egizie.
+GTM|Le piramidi maya di Tikal superano i 60 metri.
+CHL|Le mummie dei Chinchorro sono più antiche di quelle egizie di circa duemila anni.
+@di Pompei
+ISL|È uno dei paesi con più vulcani attivi: in media c'è un'eruzione ogni quattro o cinque anni.
+IDN|L'eruzione del Tambora, nel 1815, fece saltare l'estate in Europa l'anno dopo.
+PHL|L'eruzione del Pinatubo, nel 1991, abbassò la temperatura della Terra di circa mezzo grado.
+JPN|Ha più di 100 vulcani attivi: il Fuji eruttò l'ultima volta nel 1707.
+GRC|L'eruzione di Santorini, più di 3.500 anni fa, forse ispirò il mito di Atlantide.
+USA|Nelle Hawaii il Kīlauea è tra i vulcani più attivi del mondo.
+COD|Il Nyiragongo ha avuto a lungo uno dei più grandi laghi di lava del mondo.
+CHL|Ha circa 90 vulcani attivi.
+@del carnevale più famoso;del carnevale di Barranquilla;del carnevale con le maschere
+DEU|Il carnevale di Colonia comincia l'11 novembre alle 11 e 11.
+TTO|Il suo carnevale è il più famoso dei Caraibi: qui sono nati i tamburi fatti con i bidoni.
+ITA|A Viareggio sfilano carri di cartapesta alti come palazzi.
+BOL|Al carnevale di Oruro si balla la danza dei diavoli, patrimonio dell'UNESCO.
+FRA|A quello di Nizza c'è la battaglia dei fiori.
+BEL|A Binche, il martedì grasso, i Gilles lanciano arance alla folla.
+ESP|Quello di Tenerife è tra i più grandi del mondo.
+BRA|A Rio sfilano scuole di samba con migliaia di persone ciascuna.
+@di Gagarin;dei primi uomini sulla Luna;del primo cane nello spazio
+IND|Nel 2023 è stato il primo paese ad arrivare vicino al polo sud della Luna.
+CHN|Nel 2019 è stata la prima ad atterrare sulla faccia nascosta della Luna.
+JPN|Nel 2024 è arrivato sulla Luna con una sonda finita a testa in giù.
+KAZ|Da qui, dalla base di Baikonur, partì Gagarin.
+USA|Dodici persone hanno camminato sulla Luna: erano tutte americane.
+RUS|Da qui venivano il primo satellite, il primo uomo e la prima donna nello spazio.
+ITA|Samantha Cristoforetti è stata la prima europea a comandare la Stazione spaziale.
+VNM|Phạm Tuân, nel 1980, fu il primo asiatico nello spazio.
+CUB|Arnaldo Tamayo Méndez, nel 1980, fu il primo cubano nello spazio.
+GBR|La prima britannica nello spazio, Helen Sharman, vinse il posto rispondendo a un annuncio alla radio.
+FRA|Nel 1963 mandò nello spazio una gatta, Félicette, che tornò viva.
+@con l'unica bandiera che non è un rettangolo;con la bandiera diversa sui due lati;con un kalashnikov
+CHE|La sua bandiera è quadrata: lo è anche quella del Vaticano, e nessun'altra.
+VAT|La sua bandiera è quadrata: lo è anche quella della Svizzera, e nessun'altra.
+QAT|La sua bandiera è la più allungata del mondo: larga più del doppio dell'altezza.
+DNK|La sua è tra le bandiere nazionali più antiche ancora in uso.
+CYP|Sulla sua bandiera c'è disegnato il paese stesso: succede anche in Kosovo.
+@con un solo fuso orario
+FRA|È il paese con più fusi orari, dodici, grazie ai territori lontani.
+RUS|Ha undici fusi orari: quando a Kaliningrad è mattina, in Kamčatka è già sera.
+IND|Il suo orario è sfasato di mezz'ora: quando da noi è mezzogiorno d'inverno, lì sono le 16:30.
+NPL|Il suo orario è sfasato di tre quarti d'ora, una rarità.
+ESP|Usa l'ora di Roma, anche se si trova sotto Londra.
+USA|Contando Alaska e Hawaii ha sei fusi orari principali.
+AUS|Ha zone con mezz'ora di differenza: per esempio Adelaide.
+@della Statua della Libertà;del Cristo con le braccia aperte
+IND|Qui c'è la statua più alta del mondo: la Statua dell'Unità, 182 metri, il doppio di quella della Libertà col piedistallo.
+FRA|La Statua della Libertà fu costruita qui e spedita in casse. A Parigi ne resta una piccola.
+PRT|Anche Lisbona ha il suo Cristo a braccia aperte: guarda la città dall'altra parte del fiume.
+BOL|Il Cristo di Cochabamba è più alto di quello di Rio.
+POL|Il Cristo di Świebodzin, 33 metri, è più alto di quello di Rio.
+ITA|Anche a Maratea c'è un Cristo a braccia aperte: 21 metri, sul mare.
+CHN|Il Buddha del Tempio di Primavera, 128 metri, è tra le statue più alte del mondo.
+JPN|Il Buddha di Ushiku, 120 metri col piedistallo, è tra le statue più alte del mondo.
+@del Grand Canyon
+NAM|Il canyon del Fish River è il più grande dell'Africa.
+PER|Il canyon del Colca è profondo più di 3.000 metri: quasi il doppio del Grand Canyon.
+MNE|Il canyon della Tara, 1.300 metri, è tra i più profondi d'Europa.
+FRA|Le gole del Verdon arrivano a circa 700 metri.
+MEX|Il Canyon del Rame è un insieme di gole più esteso del Grand Canyon.
+@del canale che unisce due oceani;del canale di Suez
+GRC|Qui c'è il canale di Corinto: 6 km, largo appena 21 metri in basso.
+CHN|Il Gran Canale, circa 1.800 km, è il più lungo del mondo.
+DEU|Il canale di Kiel è tra i canali artificiali più trafficati del mondo.
+EGY|Il canale di Suez aprì nel 1869. Nel 2021 una nave messa di traverso lo bloccò per sei giorni.
+FRA|Qui era nato Ferdinand de Lesseps, che costruì Suez e poi fallì a Panama.
+@della Grande muraglia
+GBR|Il Vallo di Adriano, 118 km, segnava il confine nord dei Romani.
+IND|Le mura del forte di Kumbhalgarh sono lunghe circa 36 km.
+IRN|La muraglia di Gorgan, quasi 200 km, è seconda solo a quella cinese tra le muraglie antiche.
+HRV|Le mura di Ston, più di 5 km, proteggevano le saline di Ragusa.
+@di Tromsø
+FIN|Anche qui, a nord, il sole non tramonta: in Lapponia resta su per più di due mesi.
+SWE|Anche qui, a nord, il sole non tramonta: a Kiruna resta su per più di un mese.
+RUS|A Murmansk il sole d'estate non tramonta per circa due mesi.
+ISL|A giugno non fa mai buio davvero, anche se il sole tramonta per qualche ora.
+CAN|Nel nord, sopra il Circolo polare, il sole d'estate non tramonta.
+@della torre che pende
+DEU|Il campanile di Suurhusen pende più di quello di Pisa.
+ESP|Le torri KIO di Madrid sono inclinate di 15 gradi una verso l'altra, apposta.
+ARE|Il Capital Gate di Abu Dhabi è inclinato di 18 gradi, apposta.
+@della barriera corallina più grande
+EGY|La barriera corallina del Mar Rosso resiste al caldo meglio di quasi tutte le altre.
+BLZ|Qui c'è la seconda barriera corallina più lunga del mondo, quella mesoamericana.
+IDN|È nel Triangolo dei coralli: ospita più specie di corallo di quasi ogni altro posto.
+@del Colosseo;dell'anfiteatro di El Jem;dei gladiatori
+TUN|L'anfiteatro di El Jem poteva ospitare circa 35.000 persone.
+HRV|L'anfiteatro di Pola ha ancora tutto l'anello esterno.
+FRA|Nell'arena di Nîmes si fanno ancora spettacoli e concerti.
+ITA|Al Colosseo entravano circa 50.000 persone, con ingressi numerati.
+@di Hollywood;di Bollywood;di Nollywood
+IND|È il paese che fa più film al mondo.
+NGA|Nollywood fa più film di Hollywood ogni anno.
+ITA|È il paese che ha vinto più Oscar per il miglior film straniero.
+FRA|È il paese che ha più candidature all'Oscar per il miglior film straniero.
+KOR|"Parasite", nel 2020, fu il primo film non in inglese a vincere l'Oscar come miglior film.
+@dell'aquila dalla testa bianca
+MEX|L'aquila è anche sulla sua bandiera, con un serpente nel becco.
+PHL|L'aquila delle Filippine è tra le più grandi e rare del mondo.
+ALB|Il nome con cui gli abitanti chiamano il paese viene spesso spiegato come "terra delle aquile".
+# bandiere che si confondono: =due paesi|spiegazione
+=IDN MCO|sono quasi identiche, rosso sopra e bianco sotto: cambia solo la forma, più corta quella di Monaco
+=POL IDN|hanno gli stessi colori, ma invertiti: in Polonia il bianco sta sopra
+=POL MCO|hanno gli stessi colori, ma invertiti: in Polonia il bianco sta sopra
+=TCD ROU|sono quasi identiche: cambia appena il tono del blu
+=ROU MDA|hanno le stesse tre strisce, ma la Moldavia ci mette lo stemma con l'aquila
+=ROU AND|hanno gli stessi colori, ma Andorra ci mette lo stemma
+=IRL CIV|hanno gli stessi tre colori in ordine inverso: in Irlanda il verde è vicino all'asta
+=ITA IRL|cambiano solo per una striscia: rossa in Italia, arancione in Irlanda
+=ITA MEX|hanno gli stessi tre colori, ma il Messico ci mette l'aquila con il serpente
+=ITA HUN|hanno gli stessi tre colori, ma in Ungheria le strisce sono orizzontali
+=NLD LUX|hanno le stesse tre strisce: in Lussemburgo il blu è più chiaro
+=FRA NLD|hanno gli stessi tre colori: verticali in Francia, orizzontali nei Paesi Bassi
+=AUS NZL|hanno la bandiera britannica e la Croce del Sud: in Nuova Zelanda le stelle sono quattro e rosse
+=USA LBR|si somigliano perché la Liberia fu fondata da ex schiavi americani: ma ha una stella sola
+=USA MYS|hanno tutte e due le strisce rosse e bianche e il riquadro blu, ma in Malesia ci sono la luna e una stella
+=SVN SVK|hanno le stesse tre strisce e lo stemma a sinistra: in Slovenia lo stemma ha il monte Triglav, in Slovacchia la doppia croce
+=RUS SVN|hanno le stesse tre strisce, ma la Slovenia ci mette lo stemma
+=RUS SVK|hanno le stesse tre strisce, ma la Slovacchia ci mette lo stemma
+=RUS SRB|hanno gli stessi tre colori, ma in Serbia il rosso sta sopra
+=SEN MLI|hanno le stesse tre strisce: in Senegal al centro c'è una stella verde
+=MLI GIN|hanno gli stessi tre colori in ordine inverso: in Mali il verde è vicino all'asta
+=SEN CMR|hanno gli stessi colori e una stella: in Camerun la striscia centrale è rossa e la stella è gialla
+=NOR ISL|hanno la stessa croce a colori invertiti: rosso lo sfondo norvegese, blu quello islandese
+=NOR DNK|hanno lo stesso sfondo rosso e la croce, ma in quella norvegese c'è anche il blu
+=SWE FIN|hanno la stessa croce spostata a sinistra, simbolo dei paesi nordici
+=COL ECU|hanno gli stessi colori, ma l'Ecuador ci mette lo stemma con il condor
+=COL VEN|hanno gli stessi tre colori, ma il Venezuela ci mette un arco di stelle
+=ECU VEN|hanno gli stessi tre colori, eredità di una patria comune, la Grande Colombia
+=SLV NIC|sono quasi uguali: due strisce blu e lo stemma con i vulcani in mezzo
+=SLV HND|hanno le stesse strisce: in Honduras al centro ci sono cinque stelle
+=NIC HND|hanno le stesse strisce: in Honduras al centro ci sono cinque stelle
+=QAT BHR|hanno lo stesso bordo a denti: marrone quella del Qatar, rossa quella del Bahrein
+=TUN TUR|hanno tutte e due luna e stella su fondo rosso, ma in Tunisia stanno in un cerchio bianco
+=JPN BGD|hanno tutte e due un disco rosso: in Bangladesh lo sfondo è verde
+=JPN PLW|hanno tutte e due un disco: a Palau è giallo su sfondo azzurro ed è la luna
+=IND NER|hanno arancione, bianco e verde: al centro l'India ha una ruota, il Niger un disco
+=EGY YEM|hanno le stesse tre strisce: in Egitto al centro c'è l'aquila
+=EGY IRQ|hanno le stesse tre strisce: in Egitto al centro c'è l'aquila, in Iraq una scritta
+=IRQ YEM|hanno le stesse tre strisce: in Iraq al centro c'è una scritta
+=JOR SDN|hanno gli stessi colori e un triangolo a sinistra: rosso in Giordania, verde in Sudan
+=KWT ARE|hanno gli stessi quattro colori arabi: rosso, bianco, verde e nero
+=GHA BOL|hanno gli stessi tre colori: il Ghana ha una stella nera al centro
+=GHA ETH|hanno gli stessi tre colori: quelli dell'Etiopia li hanno copiati tanti paesi africani
+=THA CRI|hanno gli stessi colori scambiati: in Thailandia la striscia centrale è blu, in Costa Rica è rossa
+=AUT LVA|hanno strisce rosse e bianche: in Lettonia il rosso è scurissimo e il bianco è sottile
+=BEL DEU|hanno gli stessi tre colori: verticali in Belgio, orizzontali in Germania
+=VNM CHN|sono rosse con stelle gialle: una sola in Vietnam, cinque in Cina

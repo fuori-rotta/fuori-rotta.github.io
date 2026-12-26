@@ -174,6 +174,7 @@ fs.readFileSync(path.join(__dirname,'pop.txt'),'utf8').trim().split(/\r?\n/).for
  ok.sort((a,b)=>P[b].fama-P[a].fama);const m=ok.length;const m3=m<3;(m3?U:Q).push({id:'pop-'+f+'-'+norm(t).replace(/[^A-Z0-9]/g,'').slice(-22)+ok[0],s,t,n,ok,liv:m<3?ok.map(()=>+d):ok.map((_,k)=>m<5?Math.round(k*4/(m-1)):Math.floor(k*5/m)),l:LV[l]});np++});
 // --- domande curiose con tante risposte (curiose.txt): c=1, per ora solo nell'Allenamento ---
 const CUR={};{let k;for(const R of fs.readFileSync(path.join(__dirname,'curiose.txt'),'utf8').trim().split(/\r?\n/)){if(R[0]=='#')continue;
+ if(R[0]=='<'){const[c,t]=R.slice(1).split('|');if(k.ok.includes(c)||!P[c]||!t)throw Error(R);CUR[k.id]['-'+c]=t;continue}
  if(R[0]=='>'){const[c,t]=R.slice(1).split('|');if(!k.ok.includes(c)||!t)throw Error(R);CUR[k.id][c]=t;continue}
  const[i,f,l,t,n,sp,pp]=R.slice(1).split('|'),sor=new Set,s=EXTRA[f]||8+FAM.indexOf(f);if(s<8||!LV[l])throw Error(R);
  const ok=[...new Set(pp.split(' ').map(c=>{if(c[0]=='*'){c=c.slice(1);sor.add(c)}if(!P[c])throw Error(i+' '+c);return c}))].sort((a,b)=>sor.has(a)-sor.has(b)||P[b].fama-P[a].fama),m=ok.length;
@@ -219,6 +220,9 @@ fs.mkdirSync(path.join(R,'dati'),{recursive:true});
  for(const[c,...t]of L('perche-paesi.txt',5))SA.p[c]=t;for(const i of ids)if(!SA.p[i])throw Error('spiegazione paese '+i);
  for(const[k,c,t]of L('perche-domande.txt',3)){if(!Q.some(q=>q.id==k||q.t.startsWith(k))&&!/^lin-/.test(k))throw Error('spiegazione senza domanda: '+k);for(const x of c.split(' ')){if(x!='*'&&!P[x])throw Error(k+' '+x);(SA.d[k]??={})[x]=t}}
  Object.assign(SA.d,CUR);
+ // "ci sei andato vicino" (quasi.txt): q = argomenti [[inizio degli indizi],{paese:fatto}], b = bandiere simili
+ SA.q=[];SA.b={};{let k;for(const R of fs.readFileSync(path.join(__dirname,'quasi.txt'),'utf8').trim().split(/\r?\n/)){if(R[0]=='#')continue;if(R[0]=='@'){const f=R.slice(1).split(';').filter(Boolean);for(const x of f)if(!U.some(q=>q.t.startsWith(x)))throw Error('quasi: '+x);SA.q.push([f,k={}]);continue}
+  const[c,x]=R.split('|');if(R[0]=='='){const v=c.slice(1).split(' ');if(!v.every(o=>P[o]))throw Error(R);SA.b[v.sort().join('-')]=x}else{if(!P[c]||!x)throw Error(R);k[c]=x}}}
  for(const[c,g,a]of L('colonie.txt',3)){if(!P[c])throw Error(c);SA.c[c]=[g,+a]}
  fs.writeFileSync(path.join(R,'dati','sapere.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const SAPERE='+JSON.stringify(SA)+';\n')}
 fs.writeFileSync(path.join(R,'dati','paesi.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const PAESI='+JSON.stringify(paesi)+';\nexport const DOMANDE='+JSON.stringify(Q)+';\n');
