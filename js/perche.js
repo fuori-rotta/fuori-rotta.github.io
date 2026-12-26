@@ -1,14 +1,14 @@
 // Il perché di ogni risposta: prende i dati veri del paese scelto e li mette a confronto con la domanda.
 // Ogni pezzo della domanda diventa una "prova" {ok, f}: f comincia con un verbo (il soggetto si aggiunge) oppure con la maiuscola.
-import{PAESI,DOMANDE}from'../dati/paesi.js?v=27';
-import{FATTI,LINGUE}from'../dati/fatti.js?v=27';
+import{PAESI,DOMANDE}from'../dati/paesi.js?v=28';
+import{FATTI,LINGUE}from'../dati/fatti.js?v=28';
 const P=Object.fromEntries(PAESI.map(p=>[p.id,{...p,...FATTI[p.id],nk:p.k,id:p.id,cap:FATTI[p.id].c}]));
 const num=n=>n.toLocaleString('it-IT',{useGrouping:'always'}),maiu=s=>s[0].toUpperCase()+s.slice(1);
 const con=p=>p.a?p.a+(p.a.endsWith("'")?'':' ')+p.n:p.n,di=p=>({il:'del ',lo:'dello ',la:'della ',"l'":"dell'",i:'dei ',gli:'degli ',le:'delle '}[p.a]||'di ')+p.n;
 const tanti=p=>['i','gli','le'].includes(p.a),donna=p=>p.a=='la'||p.a=='le'||(p.a!='il'&&p.a!='lo'&&p.a!='gli'&&p.a!='i'&&/a$/.test(p.n)&&p.n!='Vanuatu');
 // il verbo si accorda con il paese: "ha" / "hanno", "è attraversato" / "sono attraversate"
-const PL={ha:'hanno','è':'sono',fa:'fanno',usa:'usano',guida:'guidano',faceva:'facevano',confina:'confinano',affaccia:'affacciano',trova:'trovano',misura:'misurano',inizia:'iniziano',finisce:'finiscono',sta:'stanno',arriva:'arrivano',raccoglie:'raccolgono',divide:'dividono',produce:'producono',estrae:'estraggono',porta:'portano',manca:'mancano',incontra:'incontrano'};
-const accorda=(p,t)=>{const w=t.split(' ');for(let i=0;i<Math.min(w.length,3);i++)if(PL[w[i]]){const e=w[i]=='è';if(tanti(p))w[i]=PL[w[i]];if(e)for(let j=i+1;j<w.length&&j<i+4;j++)if(w[j]=='stato,'){w[j]=donna(p)?tanti(p)?'state,':'stata,':tanti(p)?'stati,':'stato,';break}else if(/^(attraversato|bagnato|stato|fatto|diventato|nato|andato|arrivato|entrato|candidato|piccolo|tranquillo)$/.test(w[j])){w[j]=w[j].slice(0,-1)+(donna(p)?tanti(p)?'e':'a':tanti(p)?'i':'o');if(w[j+1]=='indipendente'&&tanti(p))w[j+1]='indipendenti';if(!/^stat/.test(w[j]))break}else if(w[j]=='grande'){if(tanti(p))w[j]='grandi';break};break}return w.join(' ')};
+const PL={ha:'hanno','è':'sono',fa:'fanno',usa:'usano',guida:'guidano',faceva:'facevano',confina:'confinano',affaccia:'affacciano',trova:'trovano',misura:'misurano',inizia:'iniziano',finisce:'finiscono',sta:'stanno',arriva:'arrivano',raccoglie:'raccolgono',divide:'dividono',produce:'producono',estrae:'estraggono',porta:'portano',manca:'mancano',incontra:'incontrano',sorvola:'sorvolano',nasconde:'nascondono',pesca:'pescano',alleva:'allevano',spende:'spendono',festeggia:'festeggiano','può':'possono','ha,':'hanno,'};
+const accorda=(p,t)=>{const w=t.split(' ');for(let i=0;i<Math.min(w.length,3);i++)if(PL[w[i]]){const e=w[i]=='è';if(tanti(p))w[i]=PL[w[i]];if(e)for(let j=i+1;j<w.length&&j<i+4;j++)if(w[j]=='stato,'){w[j]=donna(p)?tanti(p)?'state,':'stata,':tanti(p)?'stati,':'stato,';break}else if(/^(attraversato|bagnato|stato|fatto|corto|diventato|nato|andato|arrivato|entrato|candidato|piccolo|tranquillo)$/.test(w[j])){w[j]=w[j].slice(0,-1)+(donna(p)?tanti(p)?'e':'a':tanti(p)?'i':'o');if(w[j+1]=='indipendente'&&tanti(p))w[j+1]='indipendenti';if(!/^stat/.test(w[j]))break}else if(w[j]=='grande'){if(tanti(p))w[j]='grandi';break};break}const f=w.join(' ');if(!tanti(p))return f;const g=donna(p)?'lunghe':'lunghi';return f.replace(/\b(un|una) (suo|sua)\b/g,'$1 loro').replace(/\b(tutto|tutta) su[oa]\b/g,'$1 loro').replace(/\bi suoi\b/g,'i loro').replace(/\b(della|la) sua\b/g,'$1 loro').replace(', o ha avuto',', o hanno avuto').replace('perché è lungo','perché sono '+g)};
 const elenco=(a,max=8)=>{if(a.length==max+1)max++;const r=a.slice(0,max),n=a.length-r.length;return n>0?r.join(', ')+` e altri ${n}`:r.length>1?r.slice(0,-1).join(', ')+' e '+r.at(-1):r[0]||''};
 const cifre=n=>{const v=+n.toPrecision(3);return v>=1e6?num(+(v/1e6).toPrecision(3))+(v==1e6?' milione':' milioni'):num(v)};
 const gente=n=>{const c=cifre(n);return`circa ${c}${/milion/.test(c)?' di':''} abitanti`},spazio=n=>`circa ${num(n<10?n:+n.toPrecision(3))} km²`;
@@ -102,7 +102,7 @@ function prove(p,q){const i=q.id,m=i.split('-'),x=P[m[1]];
 for(const p of Object.values(P)){p.v2=FATTI[p.id].v;p.v=PAESI.find(x=>x.id==p.id).v}
 
 // --- il testo enciclopedico per le risposte giuste: si carica in sottofondo, senza bloccare il gioco ---
-let S=null;export const pronto=import('../dati/sapere.js?v=27').then(m=>{S=m.SAPERE},()=>{});
+let S=null;export const pronto=import('../dati/sapere.js?v=28').then(m=>{S=m.SAPERE},()=>{});
 const NOME=0,BAND=1,CAP=2,TERRA=3,CHI={GBR:['i britannici','britannica'],FRA:['i francesi','francese'],ESP:['gli spagnoli','spagnola'],PRT:['i portoghesi','portoghese'],BEL:['i belgi','belga'],NLD:['gli olandesi','olandese'],AUS:['gli australiani','australiana'],NZL:['i neozelandesi','neozelandese'],ZAF:['i sudafricani','sudafricana']};
 // l'origine del nome va annunciata: "Viene dal fiume Indo" da solo non si capisce
 const origine=t=>'Origine del nome: '+(/^(Viene|Forse|Dal?|Dalla|Dall'|Dai|Dagli|Significa|Il|La|Lo|Un|Una|È|È|Come|Prende|Porta|Era|Unisce|I|Per|Sta|Secondo|Compare|Inventato|Si|Incerta:?|Incerta,|Nella|Sette|Fu)(?= )|^(Dall'|L'orig)/.test(t)?t[0].toLowerCase()+t.slice(1):t);
@@ -156,4 +156,4 @@ export function perche(q,id){const p=P[id],si=q.ok.includes(id),Con=maiu(con(p))
  const quasi=!si&&S?.d[q.id]?.['-'+id];
  if(q.c&&!si&&id=='ITA'&&/Italia\b/.test(q.t))return{ok:false,t:"L'Italia era già nella domanda: ne serviva un altro."};
  const no=!si&&/^che non /.test(q.t);
- const t=q.t.replace(/^che /,'').replace(no?/^non (ha mai |)/:/$^/,(_,m)=>m?'ha già ':'').replace(si?/$^/:/, almeno in parte$/,'');return{ok:si,t:(q.t.startsWith('che ')?`${Con} ${si||no?'':'non '}${accorda(p,t)}.`:`${Con} ${si?'':'non '}${tanti(p)?'sono':'è'} tra i paesi ${q.t}.`)+(quasi?` Ci sei andato vicino: ${quasi[0].toLowerCase()+quasi.slice(1)}`:nota.trim()?` (${nota.trim().replace(/\.$/,'')}.)`:'')+poi}}
+ const t=q.t.replace(/^che /,'').replace(no?/^non (ha mai |ha nessuna |)/:/$^/,(_,m)=>m=='ha mai '?'ha già ':m?'ha almeno una ':'').replace(si?/$^/:/, almeno in parte$/,'');const molti=q.t.replace(/^che (\S+)/,(m,v)=>'che '+(PL[v]||v)),strana=!si&&!no&&/^che ha .*(al massimo|\bsol[oi] )/.test(q.t);return{ok:si,t:(strana?`${Con} non ${tanti(p)?'sono':'è'} tra i paesi ${molti}.`:q.t.startsWith('che ')?`${Con} ${si||no?'':'non '}${accorda(p,t)}.`:`${Con} ${si?'':'non '}${tanti(p)?'sono':'è'} tra i paesi ${q.t}.`)+(quasi?` Ci sei andato vicino: ${quasi[0].toLowerCase()+quasi.slice(1)}`:nota.trim()?` (${nota.trim().replace(/\.$/,'')}.)`:'')+poi}}

@@ -12,3 +12,5 @@ Caratteri: Figtree e Alegreya Sans SC, SIL Open Font License 1.1.
 Mammiferi (dove vivono gli animali): Mammal Diversity Database 2.5, licenza CC BY 4.0.
 Elenchi delle domande curiose: voci di Wikipedia in inglese, licenza CC BY-SA 4.0, indicate per ogni domanda in strumenti/curiose.txt.
 Uccelli: elenchi "List of birds of ..." di Wikipedia in inglese, licenza CC BY-SA 4.0. Patrimonio mondiale: elenco UNESCO World Heritage Centre. Fusi orari: archivio IANA, pubblico dominio.
+Raccolti e allevamenti: FAO, FAOSTAT, licenza CC BY 4.0. Altri numeri dei paesi: Banca Mondiale e Our World in Data, licenza CC BY 4.0.
+Aeroporti: OurAirports, pubblico dominio. Città, montagne e zone del mondo: Natural Earth, pubblico dominio.

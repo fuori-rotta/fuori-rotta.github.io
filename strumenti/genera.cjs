@@ -165,6 +165,8 @@ for(const q of Q){const i=q.id,x=i.match(/^conf-(\w+)/);let l='';
  if(/^(isola|mare|grande|nomare|colverde|colgiallo|colnero)-|^ini-[A-Z]$|^lett-[45]$|^b-(nero|rb|bb|rbb|vgr|vbr|due|rosso|blu)$|^(p100|a2m|stan|land|punti|nordici|caraibi|sahara|alpi|mezzaluna|sole|animale|croce|jack|euro|ue|equatore|med|g7|re|doppia|cugual|p1|a1k|a1m|pieno|isgr|ande|himalaya|nilo|amazzonia|rosso|balcani|mondiali|campioni|estate|inverno|sinistra|val-(peso|dollar)|lin-(spa|fra|eng|por|ara)|piup-(ITA|ESP)|piua-(FRA|EGY))$|^cap-[A-Z]$|^vic-(ITA|FRA)-(1200|1500|2000)$/.test(i)||(x&&posto[x[1]]<22))l+='b';
  if(!/^(due|come|popo|confm|confs|vic-(?!ITA|FRA|ESP)|val-|mena|piua|clett|fine|sud-|nord-)|^(zambesi|senegal|parana|kalahari|carpazi|lagociad|tanganica|guinea|geo-capri|exporto|borneo|eq5|grpochi|natonoue|uere)$/.test(i)&&!(x&&posto[x[1]]>85))l+='r';
  if(!/^mare-|^ini-|^lett-|^isola-|^col|^p5-|^nord-Eur/.test(i))l+='a';
+ // con tante risposte giuste quasi ogni domanda va bene per tutti: serve a non ripetersi per un anno
+ if(q.ok.length>7){if(l=='r')l='ra';if((l=='a'||!l)&&!/^(grpochi|natonoue|guinea|carpazi|val-dinar|mena|piu)/.test(i))l='ra';if(l=='ra'&&!/^(g20|nato|asean|commonwealth|noue|natonoue|urss|atomica|exspagna|univoc|nomaregr|nomarepic|pictanti|confs|confm|val|geo-green|vic-(?!ITA|FRA|ESP))/.test(i))l='bra'}
  q.l=l||'a';q.t='che '+q.t.replace(/ e è /g,' ed è ').replace(/^è un paese nordico$/,'fa parte dei paesi nordici')}
 // --- domande pop ---
 const U=[]; // domande a risposta sola: più sotto si uniscono a cinque a cinque

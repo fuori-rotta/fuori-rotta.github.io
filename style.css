@@ -32,7 +32,7 @@ h4{font:800 1.15rem/1.2 var(--titolo);margin:1rem 0 .25rem}
 /* tasti della stessa materia del titolo: pieni, lisci, senza bordo; il principale (uno per schermata) e' chiaro come le lettere e ha il buco nero in fondo */
 .btn{position:relative;min-height:3.5rem;padding:.5rem 1.5rem;border-radius:1.3rem;font:700 1.24rem/1.02 var(--punte);letter-spacing:.055em;word-spacing:.08em;text-transform:uppercase;text-align:center;transition:transform .1s,filter .15s}
 .pieno{--buco:4.9rem;padding-right:4.1rem;color:#0b2146;background:radial-gradient(circle at calc(100% - 1.95rem) 50%,#ffb84d 1.2rem,#ffd793 2.1rem,#fff1d2b3 3.2rem,#fff1d200 5.4rem),linear-gradient(#fff 8%,#e3f2ff 48%,#8cc1f5);box-shadow:0 .3rem 1.4rem #02081899}
-.pieno::after{content:"";position:absolute;right:calc(1.95rem - var(--buco)/2);top:50%;width:var(--buco);height:var(--buco);translate:0 -50%;background:url(img/buco.webp?v=27) center/100% no-repeat;pointer-events:none}
+.pieno::after{content:"";position:absolute;right:calc(1.95rem - var(--buco)/2);top:50%;width:var(--buco);height:var(--buco);translate:0 -50%;background:url(img/buco.webp?v=28) center/100% no-repeat;pointer-events:none}
 .vuoto{color:#e9f5ff;background:linear-gradient(#3b6295e6,#203f6ce6);box-shadow:0 .3rem 1.2rem #02081880}
 .btn:hover{filter:brightness(1.06)}
 .btn:active{transform:scale(.97)}
@@ -139,7 +139,7 @@ body[data-vista=gioco] .zoom,body[data-vista=home] .zoom,body[data-vista=paesi] 
 #avviso.su{opacity:1;transform:translate(-50%,0)}
 .totale{font:800 4.4rem/1 var(--titolo);letter-spacing:-.03em;color:var(--sole)}
 .totale small{font-size:1.5rem;color:var(--testo)}
-#finale,#viaggio .scheda,#calendario .scheda{background:#0a1428f7}
+#finale,#viaggio .scheda,#calendario .scheda,#riparti .scheda{background:#0a1428f7}
 #finale{overflow-y:auto;overscroll-behavior:contain}
 #finale .giudizio{margin:.5rem 0 .9rem;font-weight:700;font-size:1.08rem;line-height:1.3}
 .riepilogo{list-style:none;padding:0;margin:.5rem 0 .6rem;display:grid;gap:.45rem}
@@ -281,8 +281,8 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 .griglia .aperta small{color:#e3f2ff}
 .griglia .ora small{color:#6a3c00}
 .griglia .oggi{box-shadow:0 0 0 .13rem var(--sole),0 0 .9rem #ffc56566}
-#viaggio,#calendario{position:absolute;inset:0;z-index:4;display:grid;place-items:center;padding:1rem;background:#040a18b3}
-#calendario .scheda{width:min(33rem,100%)}
+#viaggio,#calendario,#riparti{position:absolute;inset:0;z-index:4;display:grid;place-items:center;padding:1rem;background:#040a18b3}
+#calendario .scheda,#riparti .scheda{width:min(33rem,100%)}
 #viaggio .scheda{width:min(44rem,100%)}
 #viaggio .scheda,#calendario .scheda{max-height:100%;overflow-y:auto;overscroll-behavior:contain;animation:entra2 .3s}
 #viaggio h2,#calendario h2{margin-bottom:.3rem}
@@ -325,7 +325,9 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 h4,.famiglia,.chi h3,.traguardo h3,.mese h3,#viaggio h2,#calendario h2,.perche b,.altre,.rarita,.riepilogo b,.insieme b,.imprese b,.percorso small,.giorno p b,#viaggio li b,.fogli button,.ancora{font-family:var(--punte);font-weight:700;letter-spacing:.03em;word-spacing:.08em;font-variant-numeric:lining-nums}
 .famiglia{font-size:1.08rem}
 .chi h3{font-size:1.7rem}
-#viaggio h2,#calendario h2{font-size:1.85rem}
+#viaggio h2,#calendario h2,#riparti h2{font-size:1.85rem}
+#riparti h2{font-family:var(--punte)}
+#riparti p{margin:.6rem 0 1.2rem;line-height:1.45}
 /* linguetta che riduce la domanda: serve solo sul telefono e sul tablet dritti */
 .piega{display:none;position:absolute;left:50%;bottom:-1.15rem;translate:-50% 0;z-index:1;width:4.2rem;height:1.9rem;border-radius:1rem;background:linear-gradient(#3b6295,#203f6c);place-items:center}
 .piega svg{width:1.3rem;fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
