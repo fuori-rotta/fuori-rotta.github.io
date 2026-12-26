@@ -32,7 +32,7 @@ h4{font:800 1.15rem/1.2 var(--titolo);margin:1rem 0 .25rem}
 /* tasti della stessa materia del titolo: pieni, lisci, senza bordo; il principale (uno per schermata) e' chiaro come le lettere e ha il buco nero in fondo */
 .btn{position:relative;min-height:3.5rem;padding:.5rem 1.5rem;border-radius:1.3rem;font:700 1.24rem/1.02 var(--punte);letter-spacing:.055em;word-spacing:.08em;text-transform:uppercase;text-align:center;transition:transform .1s,filter .15s}
 .pieno{--buco:4.9rem;padding-right:4.1rem;color:#0b2146;background:radial-gradient(circle at calc(100% - 1.95rem) 50%,#ffb84d 1.2rem,#ffd793 2.1rem,#fff1d2b3 3.2rem,#fff1d200 5.4rem),linear-gradient(#fff 8%,#e3f2ff 48%,#8cc1f5);box-shadow:0 .3rem 1.4rem #02081899}
-.pieno::after{content:"";position:absolute;right:calc(1.95rem - var(--buco)/2);top:50%;width:var(--buco);height:var(--buco);translate:0 -50%;background:url(img/buco.webp?v=20) center/100% no-repeat;pointer-events:none}
+.pieno::after{content:"";position:absolute;right:calc(1.95rem - var(--buco)/2);top:50%;width:var(--buco);height:var(--buco);translate:0 -50%;background:url(img/buco.webp?v=21) center/100% no-repeat;pointer-events:none}
 .vuoto{color:#e9f5ff;background:linear-gradient(#3b6295e6,#203f6ce6);box-shadow:0 .3rem 1.2rem #02081880}
 .btn:hover{filter:brightness(1.06)}
 .btn:active{transform:scale(.97)}
@@ -121,7 +121,7 @@ dd{margin:0;font-weight:800;line-height:1.2}
 .finestra{position:relative;overflow:hidden;height:9.6em;border:1.5px solid var(--ora);border-radius:1.6rem;background:radial-gradient(circle at 50% 4.1em,#0e2450,#071330 9em,#050b19);box-shadow:0 0 1.6rem #02081899}
 .finestra::before,.finestra::after{content:"";position:absolute;pointer-events:none}
 .finestra::before{left:50%;top:4.1em;width:5.7em;height:5.7em;margin:-2.85em;border-radius:50%;background:#020308;box-shadow:0 0 2.6em .3em var(--ora)}
-.finestra::after{inset:0;background:url(img/anello.webp?v=20) 50% calc(4.1em - 6.5em)/13em 13em no-repeat,linear-gradient(90deg,#050b19 2%,#050b1900 26% 74%,#050b19 98%)}
+.finestra::after{inset:0;background:url(img/anello.webp?v=21) 50% calc(4.1em - 6.5em)/13em 13em no-repeat,linear-gradient(90deg,#050b19 2%,#050b1900 26% 74%,#050b19 98%)}
 .nastro{position:absolute;left:50%;top:1.5em;display:flex;gap:.2em;will-change:transform}
 .tessera{width:7.3em;flex:none;display:flex;flex-direction:column-reverse;align-items:center;gap:1em;color:var(--c)}
 .tessera span{width:5.2em;height:5.2em;border-radius:50%;display:grid;place-items:center;border:.09em solid var(--c);background:radial-gradient(circle at 50% 30%,#14305f,#071330 70%);box-shadow:inset 0 0 1.1em -.2em var(--c)}
@@ -176,7 +176,7 @@ body[data-vista=gioco] .zoom,body[data-vista=home] .zoom{display:flex}
 .stelle{position:absolute;left:0;right:0;top:-460px;bottom:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='460' height='460'%3E%3Cg fill='%23fff'%3E%3Ccircle cx='70' cy='72' r='1.4'/%3E%3Ccircle cx='250' cy='130' r='2'/%3E%3Ccircle cx='390' cy='330' r='2.5'/%3E%3Ccircle cx='140' cy='300' r='1.8'/%3E%3C/g%3E%3Ccircle fill='%23ffe0a8' cx='345' cy='217' r='1.9'/%3E%3C/svg%3E");will-change:transform}
 .stelle.b{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='340'%3E%3Cg fill='%23fff' opacity='.8'%3E%3Ccircle cx='60' cy='80' r='1.6'/%3E%3Ccircle cx='210' cy='40' r='2'/%3E%3Ccircle cx='290' cy='190' r='1.5'/%3E%3Ccircle cx='120' cy='250' r='2.2'/%3E%3C/g%3E%3C/svg%3E")}
 .rotta{position:absolute;left:0;top:0;--passo:200px;--lato:min(28vw,11rem);will-change:transform}
-.rotta::before{content:"";position:absolute;left:-1px;bottom:0;width:2px;height:calc(var(--passo)*13);background:linear-gradient(#9ad4ff,#9ad4ff);opacity:.22}
+.rotta::before{content:"";position:absolute;left:-1px;bottom:0;width:2px;height:calc(var(--passo)*var(--n));background:linear-gradient(#9ad4ff,#9ad4ff);opacity:.22}
 .sosta{position:absolute;width:9rem;margin-left:-4.5rem;bottom:calc(var(--passo)*var(--i));transform:translateY(50%);text-align:center}
 .sosta.sx{left:calc(var(--lato)*-1)}.sosta.dx{left:var(--lato)}
 .sosta svg{display:block;width:8.4rem;margin:auto}
@@ -194,6 +194,23 @@ body[data-vista=gioco] .zoom,body[data-vista=home] .zoom{display:flex}
 .contakm{position:absolute;left:0;right:0;top:calc(1.4rem + var(--sicuro-su));text-align:center;color:#fff;font:800 2.3rem/1 var(--titolo);text-shadow:0 0 1rem #060d1c,0 1px 3px #060d1c;font-variant-numeric:tabular-nums}
 .salta-volo{position:absolute;left:0;right:0;bottom:calc(1.4rem + var(--sicuro-giu));text-align:center;color:#fff;font-weight:700}
 .arrivato .contakm,.arrivato .salta-volo{display:none}
+/* risposta sbagliata: il motore tossisce e il razzo non parte */
+.guasto .razzo svg{animation:tossisce .5s 2}
+.guasto .fiamma{animation:singhiozzo .5s 2 both}
+@keyframes tossisce{20%{transform:translate(-.2rem,-.35rem) rotate(-4deg)}45%{transform:translate(.2rem,0) rotate(4deg)}70%{transform:translate(-.12rem,-.12rem) rotate(-2deg)}}
+@keyframes singhiozzo{0%,60%{opacity:1;transform:scale(.7,.5)}30%,100%{opacity:0;transform:scale(.4,.1)}}
+.guasto.arrivato .fiamma{animation:none;opacity:0}
+.conquiste{list-style:none;padding:0;margin:.7rem 0;display:flex;flex-wrap:wrap;gap:.5rem 1.1rem}
+.conquiste li{display:flex;align-items:center;gap:.6rem}
+.conquiste svg{width:3rem;height:3rem;padding:.35rem;border-radius:50%;background:radial-gradient(circle,#1b3a68,#0b1a34)}
+.conquiste .nuovo svg{box-shadow:0 0 0 1.5px var(--sole),0 0 1rem #ffc56580}
+.conquiste span{font-size:.9rem;line-height:1.2;color:var(--tenue)}
+.conquiste .nuovo span{color:var(--sole)}
+.conquiste b{display:block;font:700 1.1rem/1.1 var(--punte);letter-spacing:.03em;color:var(--testo)}
+.guarda{width:100%;margin-bottom:.8rem}
+.contakm{z-index:1}
+.contakm::before{content:"";position:absolute;z-index:-1;inset:-3rem 0 -1.6rem;background:linear-gradient(#060d1ce6 55%,#060d1c00)}
+.salta-volo{text-shadow:0 0 .5rem #060d1c,0 0 .9rem #060d1c,0 1px 3px #060d1c}
 #fine{z-index:2}
 [data-fase=volo] #finale{visibility:hidden}
 body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
