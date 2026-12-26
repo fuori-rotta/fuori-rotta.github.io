@@ -1,11 +1,12 @@
 // Fuori Rotta: regole, schermate e salvataggi.
-import{PAESI}from'../dati/paesi.js?v=30';
-import{TERRITORI}from'../dati/territori.js?v=30';
-import{perche,ripete}from'./perche.js?v=30';
-import{INIZIO,oggi,delGiorno,aCaso,chiavi,TUTTE}from'./giorni.js?v=30';
-import*as V from'./spazio.js?v=30';
-import*as S from'./suoni.js?v=30';
-import*as G from'./globo.js?v=30';
+import{PAESI}from'../dati/paesi.js?v=31';
+import{TERRITORI}from'../dati/territori.js?v=31';
+import{perche,ripete}from'./perche.js?v=31';
+import{INIZIO,oggi,delGiorno,aCaso,chiavi,TUTTE}from'./giorni.js?v=31';
+import*as V from'./spazio.js?v=31';
+import*as S from'./suoni.js?v=31';
+import*as G from'./globo.js?v=31';
+import*as GU from'./guida.js?v=31';
 const $=i=>document.getElementById(i),B=document.body;
 const LIV=[['Comune',40,'#4db4ff','🔵'],['Insolito',55,'#3ddc84','🟢'],['Raro',70,'#ffd23f','🟡'],['Rarissimo',85,'#ff8a3d','🟠'],['Introvabile',100,'#a58bff','🟣']];
 const NO='#74808f',SCELTA='#ff7a29',LARGO=matchMedia('(orientation:landscape),(min-width:1050px)');
@@ -73,7 +74,7 @@ async function apriPaese(id){const t=T[id],p=t||P[id],mio=++turno;if(!B.dataset.
  <dl>${p.c?`<div><dt>${t?'Capoluogo':'Capitale'}</dt><dd>${p.c}</dd></div>`:''}${p.p?`<div><dt>Abitanti</dt><dd>${num(tondo(p.p))}</dd></div>`:''}<div><dt>Superficie</dt><dd>${superficie(p)}</dd></div></dl>${t?`<h4>Che posto è</h4><p>${t.u}</p><p class="dati">Non è uno Stato: nel gioco vale come ${con(P[t.s])}.</p>`:`<h4>La sua storia</h4><p class="storia"></p><h4>Lo sapevi?</h4><p>${p.u}</p>`}`;
  e.scrollTop=0;e.classList.remove('entra');void e.offsetWidth;e.classList.add('entra');centra();G.vola(id,900,{vicino:2500,quieto:true});
  if(t)return;
- try{storie??=(await import('../dati/storie.js?v=30')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
+ try{storie??=(await import('../dati/storie.js?v=31')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
  if(mio==turno)centra()}
 function chiudiPaese(){delete B.dataset.scopri;$('paese').innerHTML=''}
 $('paese').addEventListener('click',e=>{if(e.target.closest('.chiudi'))home(mia_vista)});
@@ -103,10 +104,10 @@ G.alTocco(id=>{const v=B.dataset.vista;if(v=='paesi'){if(id&&id!='_'&&P[T[id]?.s
  if(id=='_')return avviso('Qui non c\'è uno Stato da scegliere');
  if(v=='home'){if(id!=B.dataset.scopri){S.scegli();apriPaese(id)}return}
  const t=T[id],forma=id;if(t)id=t.s; // un territorio vale come il suo paese
- S.scegli();G.pulisci();scelto=id;posto=forma;G.alza(forma,SCELTA);G.segna(forma,SCELTA);G.lancia(forma,'#ffd23f');if(t)avviso(`${t.n}: vale come ${con(P[id])}`);navigator.vibrate?.(12);const e=$('scelto');barra();e.classList.remove('salta');void e.offsetWidth;e.classList.add('salta')});
+ S.scegli();G.pulisci();scelto=id;posto=forma;G.alza(forma,SCELTA);G.segna(forma,SCELTA);G.lancia(forma,'#ffd23f');if(t)avviso(`${t.n}: vale come ${con(P[id])}`);navigator.vibrate?.(12);const e=$('scelto');barra();e.classList.remove('salta');void e.offsetWidth;e.classList.add('salta');GU.succede('scelto')});
 let ta=0;function avviso(t){const a=$('avviso');a.textContent=t;a.classList.add('su');clearTimeout(ta);ta=setTimeout(()=>a.classList.remove('su'),2200)}
 
-function conferma(scaduto=false){if(esito||(!scelto&&!scaduto))return;fermo();const q=DQ[g.q[g.r.length]],l=voto(q,scelto),p=scelto&&P[scelto];
+function conferma(scaduto=false){if(esito||(!scelto&&!scaduto))return;fermo();GU.succede('conferma');const q=DQ[g.q[g.r.length]],l=voto(q,scelto),p=scelto&&P[scelto];
  g.r.push({p:scelto,l,...(T[posto]?{t:posto}:{})});g.t0=null;esito=true;if(g.r.length==g.q.length){g.fatta=true;if(g.giorno)serie()}salva();if(g.fatta&&g.giorno)registra(g);
  
  // prima il razzo, poi la spiegazione
@@ -126,7 +127,7 @@ function scopri(q,l,p){const calma=visto!=null,x=g.r[ind()];if(!calma)S.risposta
  const altre=q.ok.map((o,i)=>[o,q.liv[i]]).filter(x=>x[0]!=scelto).reverse();
  const e=$('esito');e.style.setProperty('--c',l==null?'#c3ccd8':c);
  e.innerHTML=testa+(altre.length?`<p class="altre">${l==null?'Andavano bene':'Andavano bene anche'}, dalla più preziosa</p><ul class="elenco">${altre.map(([o,v])=>`<li><button data-p="${o}" style="--c:${LIV[v][2]}" title="${LIV[v][0]}"><span>${P[o].n}${voce(q,o)?`<small>${voce(q,o)}</small>`:''}</span></button></li>`).join('')}</ul>`:'')+`<div class="piede"><button class="btn pieno" id="b-avanti">${calma?(visto<g.q.length-1?'Domanda dopo':'Torna al riepilogo'):g.fatta?'Vedi il risultato':'Prossima domanda'}</button></div>`;
- B.dataset.fase='esito';e.scrollTop=0;tappe();centra();if(p)G.vola(p.id,800);if(l!=null){if(calma)e.querySelector('.piu').textContent='+'+LIV[l][1];else conta(e.querySelector('.piu'),LIV[l][1],mio)}}
+ B.dataset.fase='esito';e.scrollTop=0;tappe();centra();if(p)G.vola(p.id,800);if(l!=null){if(calma)e.querySelector('.piu').textContent='+'+LIV[l][1];else conta(e.querySelector('.piu'),LIV[l][1],mio)}GU.succede('esito')}
 function conta(e,n,mio){const t0=performance.now(),f=t=>{if(mio!=turno)return;const k=Math.max(0,Math.min(1,(t-t0)/700));e.textContent='+'+Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
 const superficie=p=>num(p.m<10?p.m:Math.round(p.m))+'\u00a0km²';
 const tondo=n=>{const k=10**Math.max(0,Math.floor(Math.log10(n))-2);return Math.round(n/k)*k};
@@ -149,10 +150,10 @@ function conquiste(da,t,solo){const v=registra();let max=0;for(const n in v)for(
  if(!g.giorno)max=MASSIMO;
  const c=V.TAPPE.filter(x=>x.p>da&&x.p<=t&&(!solo||x.p>max));return c.length?`<ul class="conquiste">${c.map(x=>`<li class="${x.p>max?'nuovo':''}">${V.icona(x.id)}<span><b>${x.n}</b>${solo?'':x.p>max?'Trofeo nuovo!':x.p==t?'Raggiunta':'Superata'}</span></li>`).join('')}</ul>`:''}
 function tragitto(ruota){turno++;const mio=turno,t=totale(g.r),da=totale(g.r.slice(0,-1)),su=t>da,n=V.tappa(t),T1=V.TAPPE[n],T2=V.TAPPE[n+1],[es,dove]=V.esito(t);
- $('finale').innerHTML=`<p class="dati">${g.giorno?'Risposta':'Allenamento, risposta'} ${g.r.length} di ${g.q.length}</p><div class="traguardo"><span class="medaglia">${V.icona(T1.id)}</span><div><p>${su?['','Il razzo è arrivato','Il razzo ha superato'][es]:['Il razzo è ancora','Il razzo resta fermo','Il razzo resta fermo, poco oltre'][es]}</p><h3>${dove}</h3></div></div>
+ $('finale').innerHTML=`<p class="dati">${g.giorno?'Risposta':g.guida?'Domanda di prova':'Allenamento, risposta'} ${g.guida?'':`${g.r.length} di ${g.q.length}`}</p><div class="traguardo"><span class="medaglia">${V.icona(T1.id)}</span><div><p>${su?['','Il razzo è arrivato','Il razzo ha superato'][es]:['Il razzo è ancora','Il razzo resta fermo','Il razzo resta fermo, poco oltre'][es]}</p><h3>${dove}</h3></div></div>
  <p class="strada"><b>${su?'+'+(t-da):0} <small>punti</small></b><span>${n?V.distanza(t):'0 km'}<small>${t} punti in tutto</small></span></p>${conquiste(da,t)}
- <p class="giudizio">${su||g.fatta?'':t?'Con la prossima risposta giusta riparte da qui. ':'Con la prossima risposta giusta si parte. '}${T2?`${g.fatta?'Mancavano':'Mancano'} <strong>${T2.p-t} punti</strong> per arrivare ${T2.a}.`:''}</p><div class="tasti piede"><button class="btn pieno" id="b-dopo">Vedi la risposta</button></div>`;
- G.pulisci();G.segna(null);vista('fine');$('finale').scrollTop=0;B.dataset.fase='volo';V.parti(t,false,libera,()=>{if(mio==turno){B.dataset.fase='';if(su)navigator.vibrate?.([20,30,40]);if($('finale').querySelector('.conquiste .nuovo'))S.trofeo()}},da,ruota&&{...ruota,da,a:t,su:MASSIMO})}
+ <p class="giudizio">${su||g.fatta?'':t?'Con la prossima risposta giusta riparte da qui. ':'Con la prossima risposta giusta si parte. '}${T2&&!g.guida?`${g.fatta?'Mancavano':'Mancano'} <strong>${T2.p-t} punti</strong> per arrivare ${T2.a}.`:''}</p><div class="tasti piede"><button class="btn pieno" id="b-dopo">Vedi la risposta</button></div>`;
+ G.pulisci();G.segna(null);vista('fine');$('finale').scrollTop=0;B.dataset.fase='volo';V.parti(t,false,libera,()=>{if(mio==turno){B.dataset.fase='';if(su)navigator.vibrate?.([20,30,40]);if($('finale').querySelector('.conquiste .nuovo'))S.trofeo();GU.succede('arrivo')}},da,ruota&&{...ruota,da,a:t,su:MASSIMO})}
 // tutto il viaggio rivisto dalla Terra fino a oggi
 function rivivi(){const punti=tutti(registra()),w=V.viaggio(punti),giorni=punti.filter(p=>p).length;$('viaggio').hidden=true;turno++;const mio=turno;
  $('finale').innerHTML=`<div class="traguardo"><span class="medaglia">${V.icona(w.A.id)}</span><div><p>${w.f?'Il tuo razzo ha superato':'Il tuo razzo è arrivato'}</p><h3>${w.f?w.A.s||w.A.n:w.A.a}</h3></div></div>
@@ -250,6 +251,11 @@ $('b-suono').onclick=()=>{const s=S.cambia();altoparlante();avviso(s?'Suoni acce
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!b.disabled&&b.id!='b-suono'&&b.id!='b-conferma')b.matches('.chiudi,#b-esci,#b-home')?S.chiudi():S.tasto()},true);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&B.dataset.vista=='home'&&!B.dataset.scopri)pannello()});
 
+// --- il giro guidato (guida.js): parte da solo la prima volta, poi con il punto di domanda ---
+const guida=()=>GU.avvia({casa:()=>home(),prova(){chiudiPaese();daCal=false;visto=null;g={giorno:0,guida:true,lv:livello,q:['conf-ITA'],r:[],t0:null};domanda()},avvicina(){riduci(true);G.verso(11,45,innerHeight<520?6:LARGO.matches?3:4,900)},scelto:()=>con(P[scelto]),punti:()=>totale(g.r),rarita:()=>LIV,finita(){scrivi('guida',1);if(g?.guida)home()}});
+$('b-guida').onclick=guida;
+const nuovo=()=>{if(leggi('guida')||Object.keys(leggi('viaggio')||{}).length)return false;try{return!Object.keys(localStorage).some(k=>k.startsWith('fuorirotta-partita-'))}catch{return false}};
+
 // --- indirizzo con ?riparti: toglie le prove fatte il 25 e il 26 dicembre 2026 (spedizioni 1 e 2) su questo telefono o computer ---
 // ripeterlo non fa danni: i giorni dopo, il livello e i suoni restano come sono
 const PROVE=[1,2];
@@ -263,5 +269,5 @@ function chiediProve(){const d=document.createElement('div');d.id='riparti';d.se
  d.innerHTML=`<div class="scheda"><h2>Azzero le prove?</h2><p>Tolgo da questo dispositivo le spedizioni del 25 e del 26 dicembre, in tutti e tre i livelli, con i loro punti e trofei. Poi le potrai rigiocare.</p><div class="tasti"><button class="btn pieno" data-r="si">Azzera</button><button class="btn vuoto" data-r="no">Lascia tutto</button></div></div>`;
  d.onclick=e=>{const r=e.target.closest('[data-r]')?.dataset.r;if(!r)return;if(r=='si'){togliProve();pannello();avviso('Fatto: le prove sono state tolte')}via()};B.append(d)}
 
-try{const m=await(await fetch('dati/mondo.json?v=30')).json();G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id));$('dritta').hidden=!!leggi('dritta');home();if(new URLSearchParams(location.search).has('riparti'))chiediProve();setTimeout(V.preparaPremi,1500)}
+try{const m=await(await fetch('dati/mondo.json?v=31')).json();G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id));$('dritta').hidden=!!leggi('dritta');home();if(new URLSearchParams(location.search).has('riparti'))chiediProve();else if(nuovo())guida();setTimeout(V.preparaPremi,1500)}
 catch(e){console.error(e);B.dataset.vista='home';$('home-nota').textContent=e.message=='webgl'?'Questo browser non riesce a disegnare il mappamondo. Prova con Chrome o Safari aggiornati.':'Il mappamondo non si è caricato. Controlla la connessione e ricarica la pagina.';$('b-oggi').disabled=$('b-allena').disabled=true}

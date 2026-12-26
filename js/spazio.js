@@ -1,5 +1,5 @@
 // Il volo del giorno: i punti della sfida decidono fin dove arriva il razzo. Ogni giorno si riparte dalla Terra.
-import*as Volo from'./volo.js?v=30';
+import*as Volo from'./volo.js?v=31';
 const AL=9.461e12; // un anno luce in km
 // tutte le tappe: nome, "hai superato...", "sei arrivato...", distanza dalla Terra in km (per i pianeti: circa la più breve possibile), che posto è
 const POSTI={
