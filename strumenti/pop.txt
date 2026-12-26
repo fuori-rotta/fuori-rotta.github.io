@@ -400,7 +400,7 @@ strano|a|3|LSO|tutto sopra i 1.000 metri di quota
 animali|t|0|KEN TZA ZAF BWA NAM ZMB ZWE MOZ UGA ETH SSD CAF CMR TCD SDN BEN BFA NER NGA SEN COD AGO SOM MWI RWA SWZ IND|dove vivono leoni in libertà
 animali|t|0|KEN TZA UGA ZAF NAM BWA ZWE ZMB ETH SOM SSD NER TCD CMR CAF COD MOZ AGO SWZ RWA MWI|dove vivono giraffe in libertà
 animali|t|0|CAN NOR RUS USA DNK|dove vivono gli orsi polari|La Groenlandia vale come Danimarca.
-animali|t|0|ZAF NAM ARG CHL PER ECU AUS NZL|dove vivono pinguini in libertà
+animali|t|0|ZAF NAM ARG CHL PER ECU AUS NZL AGO FRA GBR|dove vivono pinguini in libertà
 animali|t|0|IND BGD NPL BTN RUS CHN THA MYS IDN MMR|dove vivono tigri in libertà
 animali|t|0|IND LKA THA MMR LAO KHM VNM MYS IDN BGD NPL BTN CHN|dove vivono elefanti asiatici
 animali|t|0|NOR SWE FIN RUS CAN USA ISL MNG DNK GBR CHN|dove vivono renne o caribù

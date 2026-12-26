@@ -1,6 +1,6 @@
 // Quali domande escono in ogni giorno: uguali per tutti, si cambia a mezzanotte ora italiana. Usato dalla pagina e da strumenti/congela.cjs.
-import{DOMANDE}from'../dati/paesi.js?v=25';
-import*as VE from'../dati/passate.js?v=25';
+import{DOMANDE}from'../dati/paesi.js?v=26';
+import*as VE from'../dati/passate.js?v=26';
 export const INIZIO=Date.UTC(2026,11,25);
 export const oggi=()=>{const[a,m,g]=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()).split('-').map(Number);return Math.max(1,Math.round((Date.UTC(a,m-1,g)-INIZIO)/864e5)+1)};
 const caso=s=>()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
@@ -9,8 +9,11 @@ const mescola=(a,r)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(
 const{PASSATE}=VE;
 // tutte le domande, comprese quelle delle spedizioni gia' uscite che oggi non si pescano piu'
 export const TUTTE=Object.fromEntries([...DOMANDE,...(VE.VECCHIE||[])].map(q=>[q.id,q]));
+const CINQUE=[18,19,20,21,22,23,25],SCOLASTICHE=/^(come|popo|mena|piup|piua|clett|lat41|lat40e|nord|sud|p5|p510|medio|vuoto|c1|c5)-/;
+// vecchie domande che ora hanno la gemella tra le curiose: restano solo nelle spedizioni
+const GEMELLE=/(LEONIINLIBERTA|TIGRIINLIBERTA|GIRAFFEINLIBERTA|RENNEOCARIBU|PINGUINIINLIBERTA|VINTOLEUROVISION|IMPEROROMANO)[A-Z]{3}$/;
 const CASELLE=[[8,9,10,11,12,24],[13,14,15,16,17,23,25],[18,19,20,21,22],[0,1,2,3],[4,5,6,7]];
-const gruppo=(lv,k)=>gruppo[lv+k]??=DOMANDE.filter(q=>q.l.includes(lv)&&CASELLE[k].includes(q.s)).map(q=>q.id);
+const gruppo=(lv,k)=>gruppo[lv+k]??=DOMANDE.filter(q=>!q.c&&q.l.includes(lv)&&CASELLE[k].includes(q.s)).map(q=>q.id);
 // ogni casella gira tutte le sue domande prima di ripeterne una
 const compila=(lv,pesca,r)=>mescola([0,1,2,3,4].map(k=>pesca(gruppo(lv,k),k)),r);
 export const delGiorno=(n,lv)=>{const f=PASSATE[lv]?.[n];if(f?.every(i=>TUTTE[i]))return[...f];const z=lv.charCodeAt(0)*131;return compila(lv,(g,k)=>{const x=n-1;return mescola(g,caso(k*1000+z+Math.floor(x/g.length)))[x%g.length]},caso(n*7919+z))};
@@ -27,9 +30,11 @@ export function aCaso(lv,visti=[]){const eta=new Map(visti.map((k,i)=>[k,i])),da
  const pesca=(a,e)=>{const m=a.map(x=>[x,e(x)]),n=m.filter(x=>x[1]<0);return(n.length?C(n):C(m.sort((x,y)=>x[1]-y[1]).slice(0,Math.ceil(m.length/4))))[0]};
  const componi=s=>{const f=F[s],r=[];for(const k of[0,1,2,3,4]){const L=Object.values(f.righe[k]).filter(x=>!x[0].split(' ').some(o=>r.some(y=>y[0].split(' ').includes(o))));if(!L.length)return null;r.push(pesca(L,x=>riga(s,x)))}
   const ok=[],liv=[];r.forEach((x,k)=>x[0].split(' ').forEach(o=>{ok.push(o);liv.push(k)}));return{id:'a'+s+lv+sigla(r.map(x=>x[1]).join()),s,t:f.t,n:f.n,ok,liv,l:lv,r:mescola(r,Math.random)}};
- return mescola(CASELLE.map(c=>{const S=c.filter(s=>F[s]);
-  // una famiglia esce tanto piu' spesso quante piu' cose nuove ha ancora
-  const peso=S.map(s=>{const f=F[s],i=f.intere.filter(nuova).length,g=Math.min(...f.righe.map(b=>Object.values(b).filter(x=>riga(s,x)<0).length));return{s,i,g:s==23?Math.min(g,6):g}}),tot=peso.reduce((a,x)=>a+x.i+x.g,0);
-  let q=null;for(let prove=0;!q&&prove<20;prove++){let p,n;if(tot){let d=Math.random()*tot;p=peso.find(x=>(d-=x.i+x.g)<0)||peso[0];n=Math.random()*(p.i+p.g)<p.i}else{p=C(peso);const f=F[p.s];n=f.intere.length&&(!Object.keys(f.righe[0]).length||Math.random()<.2)}
-   q=n?pesca(F[p.s].intere,x=>da(chiavi(x)[0])):componi(p.s)}
-  for(const k of chiavi(q))eta.set(k,ora++);return q}),Math.random)}
+ // Quasi tutte hanno tante risposte giuste (richiesta di Massimo): tre curiose e due di geografia.
+ // Solo ogni tanto (una partita su quattro) una delle due di geografia lascia il posto a una a cinque righe.
+ const CU=DOMANDE.filter(q=>q.c&&q.l.includes(lv)),GE=DOMANDE.filter(q=>!q.r&&!q.c&&q.l.includes(lv)&&q.ok.length>7&&!SCOLASTICHE.test(q.id)&&!GEMELLE.test(q.id)),out=[],fam=new Set,cinque=Math.random()<.25;
+ const vedi=q=>{for(const k of chiavi(q))eta.set(k,ora++);out.push(q);fam.add(q.s)};
+ const tra=L=>{const a=L.filter(q=>!out.includes(q)),b=a.filter(q=>!fam.has(q.s)&&nuova(q));return pesca(b.length?b:a,q=>da(chiavi(q)[0]))};
+ for(let k=0;k<3;k++)vedi(tra(CU));vedi(tra(GE));
+ let q=null;if(cinque)for(let p=0;!q&&p<20;p++){const s=C(CINQUE);if(F[s])q=componi(s)}vedi(q||tra(GE));
+ return mescola(out,Math.random)}

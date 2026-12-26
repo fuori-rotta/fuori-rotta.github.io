@@ -1,0 +1,824 @@
+# Domande curiose con tante risposte giuste (stile voluto da Massimo). Riga @ = domanda, riga > = spiegazione di un paese.
+# @codice|famiglia|livello|domanda|nota|spiegazione per tutti|paesi (* = risposta a sorpresa, vale Introvabile)|fonte
+@an-leone|animali|t|dove vivono leoni liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|In Africa ne restano poche decine di migliaia. Un secolo fa erano molti di più.|AGO *BEN BWA BFA CMR CAF TCD COD SWZ ETH GNB *IND KEN MWI MOZ NAM NER NGA SEN SOM ZAF SSD SDN TZA UGA ZMB ZWE RWA|Mammal Diversity Database 2.5
+>IND|Sono gli ultimi leoni asiatici: vivono tutti nella zona della foresta di Gir, nel Gujarat.
+>BEN|Vivono nel parco del Pendjari: sono tra gli ultimi leoni dell'Africa occidentale.
+>RWA|Erano scomparsi: sono stati riportati nel parco dell'Akagera nel 2015.
+@an-elefante|animali|t|dove vivono elefanti liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|Ci sono tre specie: quello di savana e quello di foresta in Africa, più quello asiatico, con le orecchie più piccole.|BGD BTN KHM *CHN IND IDN LAO MYS MMR *NPL LKA THA VNM AGO BEN BWA BFA CMR CAF TCD CIV COD ERI SWZ ETH GHA GIN GNB KEN LBR MWI MLI MOZ NAM NER NGA RWA SEN SLE SOM ZAF SSD TZA TGO UGA ZMB ZWE GNQ GAB COG|Mammal Diversity Database 2.5
+>CHN|Pochi, nello Yunnan: è l'elefante asiatico.
+>NPL|Vivono nella pianura ai piedi dell'Himalaya: è l'elefante asiatico.
+@an-tigre|animali|b|dove vivono tigri libere|Contano i paesi dove la presenza è certa, territori lontani compresi.|La tigre è il felino più grande del mondo. Ogni esemplare ha strisce diverse, come le nostre impronte digitali.|BGD *BTN CHN IND IDN LAO MYS MMR NPL *RUS THA|Mammal Diversity Database 2.5
+>RUS|È la tigre siberiana: vive nella neve dell'estremo oriente russo.
+>BTN|Qui le tigri salgono in montagna, anche oltre i 4.000 metri.
+@an-leopardo|animali|r|dove vivono leopardi liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|È il grande felino più diffuso: si adatta a foreste, montagne, deserti e anche alla periferia delle città.|AFG AGO ARM AZE BGD BEN BTN BWA BFA BDI KHM CMR CAF TCD CHN CIV COD DJI EGY GNQ ERI SWZ ETH GAB GHA GIN GNB IND IDN IRN IRQ KEN LBR MWI MYS MLI MOZ MMR NAM NPL NER NGA *OMN PAK COG *RUS RWA SAU SEN SLE SOM ZAF SSD LKA SDN TZA THA TUR TKM UGA YEM ZMB ZWE|Mammal Diversity Database 2.5
+>OMN|È il leopardo d'Arabia, rarissimo: sopravvive sui monti del Dhofar.
+>RUS|Nell'estremo oriente russo vive il leopardo dell'Amur, uno dei felini più rari del mondo.
+@an-nevi|animali|r|dove vive il leopardo delle nevi|Contano i paesi dove la presenza è certa, territori lontani compresi.|Vive sulle montagne dell'Asia centrale e usa la lunga coda per l'equilibrio e come sciarpa.|AFG BTN CHN IND KAZ KGZ MNG NPL PAK RUS TJK *UZB|Mammal Diversity Database 2.5
+>UZB|Pochissimi, sulle montagne al confine con Tagikistan e Kirghizistan.
+@an-giaguaro|animali|t|dove vivono giaguari liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|È il felino più grande delle Americhe e nuota molto bene.|ARG BLZ BOL BRA COL CRI ECU *FRA GTM GUY HND MEX NIC PAN PRY PER SUR *USA VEN|Mammal Diversity Database 2.5
+>FRA|Merito della Guyana francese: è in Sud America, ma è Francia a tutti gli effetti.
+>USA|Ogni tanto qualche maschio arriva in Arizona dal Messico.
+@an-puma|animali|r|dove vivono puma liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|È il mammifero selvatico con la zona più lunga delle Americhe: dal Canada alla Patagonia.|ARG BLZ BOL BRA CAN CHL COL CRI ECU SLV *FRA GTM GUY HND MEX NIC PAN PRY PER SUR USA VEN|Mammal Diversity Database 2.5
+>FRA|Merito della Guyana francese: è in Sud America, ma è Francia a tutti gli effetti.
+@an-ghepardo|animali|r|dove vivono ghepardi liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|È l'animale terrestre più veloce, ma regge lo scatto solo per poche centinaia di metri.|*DZA AGO BEN BWA BFA CAF TCD SWZ ETH *IRN KEN MLI MOZ NAM NER ZAF SSD TZA UGA ZMB ZWE|Mammal Diversity Database 2.5
+>IRN|Sono gli ultimi ghepardi asiatici: ne restano pochissimi.
+>DZA|È il ghepardo del Sahara, rarissimo: vive tra le montagne del deserto.
+@an-ippopotamo|animali|t|dove vivono ippopotami liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|Passa il giorno in acqua e di notte esce a brucare. Dell'elenco fa parte anche l'ippopotamo pigmeo.|CIV GIN *LBR SLE AGO BEN BWA BFA BDI CMR CAF TCD COD GNQ SWZ ETH GAB GMB GHA *GNB KEN MWI MLI MOZ NAM NER NGA COG RWA SEN SOM ZAF SSD SDN TZA TGO UGA ZMB ZWE|Mammal Diversity Database 2.5
+>LBR|Qui vive il raro ippopotamo pigmeo, molto più piccolo e solitario.
+>GNB|Alle isole Bijagós ci sono ippopotami che entrano perfino in mare.
+@an-giraffa|animali|b|dove vivono giraffe libere|Contano i paesi dove la presenza è certa, territori lontani compresi.|Il collo è lunghissimo, ma ha solo sette vertebre: come il nostro.|CMR CAF TCD COD KEN *NER SSD SDN UGA BWA MOZ NAM ZAF ZMB ZWE ETH SOM TZA RWA AGO SWZ MWI|Mammal Diversity Database 2.5
+>NER|Sono le ultime giraffe dell'Africa occidentale: vivono non lontano dalla capitale.
+@an-zebra|animali|b|dove vivono zebre libere|Contano i paesi dove la presenza è certa, territori lontani compresi.|Ogni zebra ha un disegno di strisce diverso da tutte le altre.|ETH KEN AGO BWA COD SWZ MWI MOZ NAM RWA ZAF SSD TZA UGA ZMB ZWE|Mammal Diversity Database 2.5
+@an-rinoceronte|animali|t|dove vivono rinoceronti liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|Ne esistono cinque specie: due in Africa e tre in Asia.|*IDN BWA SWZ KEN MOZ NAM ZAF UGA ZMB ZWE AGO MWI RWA TZA IND *NPL|Mammal Diversity Database 2.5
+>IDN|Qui vivono due specie rarissime, il rinoceronte di Giava e quello di Sumatra.
+>NPL|È il rinoceronte indiano, con un corno solo: vive nel parco di Chitwan.
+@an-orso|animali|t|dove vivono orsi bruni liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|In Europa ce ne sono molti più di quanto si pensi, soprattutto nei Carpazi e nei Balcani.|AFG ALB ARM AZE BLR BIH BGR CAN CHN HRV EST FIN FRA GEO GRC IND IRN *IRQ ITA *JPN KAZ KOS KGZ LVA LBN MNG MNE NPL PRK MKD NOR PAK POL ROU RUS SRB SVK SVN ESP SWE *SYR TJK TUR UKR USA UZB|Mammal Diversity Database 2.5
+>ITA|Vivono in Trentino e, con la sottospecie marsicana, in Abruzzo.
+>JPN|Sono gli orsi dell'isola di Hokkaido, nel nord.
+>IRQ|Pochi, sulle montagne del nord.
+>SYR|È la sottospecie siriana, dal pelo chiaro: era quasi scomparsa.
+@an-lupo|animali|t|dove vivono lupi liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|È l'antenato di tutti i cani, dal chihuahua all'alano.|AFG ALB ARM AUT AZE BLR BEL BTN BIH BGR CAN CHN HRV CZE DNK EST FIN FRA GEO DEU GRC HUN IND IRN IRQ ISR ITA JOR KAZ KOS KWT KGZ LVA LBN LIE LTU *LUX MEX MDA MNG MNE MMR NPL NLD PRK MKD NOR *OMN PAK POL PRT QAT ROU RUS SAU SRB SVK SVN KOR ESP SWE CHE SYR TJK TUR TKM UKR ARE USA UZB YEM|Mammal Diversity Database 2.5
+>ITA|Negli anni Settanta era quasi scomparso: oggi è tornato su tutto l'Appennino e sulle Alpi.
+>LUX|È tornato da poco, dopo più di un secolo di assenza.
+>OMN|È il lupo arabo, piccolo e magro, adatto al deserto.
+@an-renna|animali|b|dove vivono renne o caribù|Contano i paesi dove la presenza è certa, territori lontani compresi.|In Nord America si chiama caribù. È l'unico cervo in cui anche le femmine hanno le corna.|CAN FIN *DNK *MNG NOR RUS USA GBR CHN SWE ISL|Mammal Diversity Database 2.5
+>MNG|Qui il popolo Tsaatan, i nomadi delle renne, le alleva e le cavalca.
+>DNK|Vivono in Groenlandia, che fa parte del regno di Danimarca.
+>ISL|Furono portate dalla Norvegia nel Settecento: oggi vivono libere nell'est.
+>GBR|Un branco vive sui monti Cairngorm, in Scozia.
+@an-alce|animali|r|dove vivono alci libere|Contano i paesi dove la presenza è certa, territori lontani compresi.|È il cervo più grande del mondo: un maschio può superare i 500 kg.|BLR CAN CHN HRV CZE EST FIN DEU HUN *KAZ LVA LTU MDA *MNG NOR POL ROU RUS SVK SWE UKR USA|Mammal Diversity Database 2.5
+>MNG|Vive nelle foreste del nord, vicino alla Siberia.
+>KAZ|Vive nelle foreste del nord, vicino alla Siberia.
+@an-lince|animali|r|dove vivono linci libere|Contano i paesi dove la presenza è certa, territori lontani compresi.|Si riconosce dai ciuffi neri sulle orecchie. Ne esistono quattro specie.|CAN USA AFG ARM AUT AZE BIH BGR CHN HRV CZE EST FIN FRA GEO DEU HUN IND IRN IRQ KAZ KGZ LVA LIE LTU MNG NPL PRK NOR PAK POL ROU RUS SVK SVN SWE CHE TJK TUR TKM UKR UZB *PRT ESP *MEX|Mammal Diversity Database 2.5
+>PRT|È la lince iberica, che ha rischiato di sparire: qui è stata reintrodotta.
+>MEX|È la lince rossa, più piccola: vive anche nei deserti del nord.
+@an-castoro|animali|r|dove vivono castori liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|Costruisce dighe con tronchi e fango. I suoi denti sono arancioni perché contengono ferro.|CAN *MEX USA AUT BLR BEL BIH BGR CHN HRV CZE DNK EST FIN FRA DEU HUN ITA KAZ LVA LIE LTU LUX *MNG MNE NLD NOR POL ROU RUS SRB SVK SVN ESP SWE CHE UKR|Mammal Diversity Database 2.5
+>ITA|Mancava da circa cinque secoli: è ricomparso nel 2018 in Friuli.
+>MNG|È il castoro europeo, che arriva fin qui lungo pochi fiumi.
+>MEX|È il castoro americano: vive lungo i fiumi del nord, anche tra i deserti.
+@an-bradipo|animali|t|dove vivono bradipi liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|Scende dall'albero circa una volta a settimana, per fare i bisogni.|BRA PAN *FRA GUY SUR VEN *ARG BOL COL CRI ECU HND NIC PRY PER|Mammal Diversity Database 2.5
+>FRA|Merito della Guyana francese: è in Sud America, ma è Francia a tutti gli effetti.
+>ARG|Pochi, nelle foreste dell'estremo nord.
+@an-formichiere|animali|r|dove vivono formichieri liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|Non ha denti: usa una lingua lunga fino a 60 cm e può mangiare decine di migliaia di insetti al giorno.|BOL BRA COL *FRA GUY SUR *TTO VEN BLZ CRI ECU GTM HND MEX NIC PAN PER ARG PRY SLV URY|Mammal Diversity Database 2.5
+>FRA|Merito della Guyana francese: è in Sud America, ma è Francia a tutti gli effetti.
+>TTO|A Trinidad vive il piccolo formichiere serico, grande come uno scoiattolo.
+@an-armadillo|animali|r|dove vivono armadilli liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|Il nome è spagnolo e significa "piccolo corazzato".|ARG BOL PRY BRA PER COL CRI ECU PAN VEN *FRA GUY SUR BLZ SLV GTM HND MEX NIC *USA *GRD TTO URY|Mammal Diversity Database 2.5
+>FRA|Merito della Guyana francese: è in Sud America, ma è Francia a tutti gli effetti.
+>GRD|È l'armadillo a nove fasce, arrivato fin su quest'isola.
+>USA|È l'armadillo a nove fasce, molto comune in Texas.
+@an-gorilla|animali|t|dove vivono gorilla liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|Sono i primati più grandi del mondo e mangiano quasi solo foglie, germogli e frutta.|COD RWA UGA *AGO CMR CAF GNQ GAB *NGA COG|Mammal Diversity Database 2.5
+>AGO|Solo nell'enclave di Cabinda, a nord, coperta di foresta.
+>NGA|Qui vive il gorilla di Cross River: ne restano poche centinaia.
+@an-scimpanze|animali|r|dove vivono scimpanzé o bonobo liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|Sono i nostri parenti più stretti: abbiamo in comune quasi tutto il DNA.|COD BDI CMR CAF CIV GNQ GAB GHA GIN GNB LBR *MLI NGA COG RWA *SEN SLE SSD TZA UGA|Mammal Diversity Database 2.5
+>COD|È l'unico paese al mondo dove vivono i bonobo.
+>MLI|Vivono nel sud-ovest, in una savana molto calda.
+>SEN|Nel sud-est si fanno lance con i rami per cacciare e si riparano dal caldo nelle grotte.
+@an-iena|animali|r|dove vivono iene libere|Contano i paesi dove la presenza è certa, territori lontani compresi.|La "risata" della iena è un verso di agitazione. È più vicina ai gatti che ai cani.|AGO BEN BWA BFA BDI CMR CAF TCD CIV COD DJI ERI SWZ ETH GAB GMB GHA GIN GNB KEN MWI MLI MRT MOZ NAM NER NGA COG RWA SEN SLE SOM ZAF SSD SDN TZA TGO UGA ZMB ZWE AFG DZA ARM AZE GEO *IND IRN IRQ ISR JOR LBN LBY MAR NPL OMN PAK SAU SYR TJK TUN *TUR TKM UZB YEM EGY|Mammal Diversity Database 2.5
+>IND|È la iena striata, quella che vive anche in Asia.
+>TUR|È la iena striata: qui è rarissima.
+@an-pangolino|animali|a|dove vivono pangolini liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|È l'unico mammifero coperto di squame. È anche tra gli animali più colpiti dal traffico illegale.|IND MMR NPL *PAK LKA PHL KHM IDN LAO MYS THA VNM BGD CHN *TWN CMR CAF CIV COD GNQ GAB GHA GIN LBR NGA COG SLE AGO BEN BDI GNB KEN RWA SSD TZA TGO UGA ZMB SEN BWA TCD SWZ ETH MWI MOZ NAM ZAF SDN ZWE|Mammal Diversity Database 2.5
+>TWN|È uno dei pochi posti dove il pangolino cinese è protetto bene.
+>PAK|È il pangolino indiano, che arriva fin qui.
+@an-tapiro|animali|r|dove vivono tapiri liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|Sembra un maiale con la proboscide, ma i suoi parenti sono cavalli e rinoceronti.|BLZ COL CRI GTM HND MEX NIC PAN *IDN MYS *MMR *THA ECU PER ARG BOL BRA *FRA GUY PRY SUR VEN|Mammal Diversity Database 2.5
+>FRA|Merito della Guyana francese: è in Sud America, ma è Francia a tutti gli effetti.
+>IDN|È il tapiro della Malesia, bianco e nero: vive a Sumatra.
+>THA|È il tapiro della Malesia, bianco e nero.
+>MMR|È il tapiro della Malesia, bianco e nero.
+@an-capibara|animali|t|dove vivono capibara liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|È il roditore più grande del mondo: può superare i 50 kg.|ARG BOL BRA COL ECU *FRA GUY PRY PER SUR URY VEN *PAN|Mammal Diversity Database 2.5
+>FRA|Merito della Guyana francese: è in Sud America, ma è Francia a tutti gli effetti.
+>PAN|È il capibara minore, un po' più piccolo.
+@an-vampiri|animali|t|dove vivono i pipistrelli vampiro|Contano i paesi dove la presenza è certa, territori lontani compresi.|Sono solo tre specie su più di mille: fanno un taglietto e leccano il sangue, soprattutto di uccelli e bestiame.|ARG BLZ BOL BRA CHL COL CRI ECU SLV *FRA GTM GUY HND MEX NIC PAN PRY PER SUR *TTO URY VEN|Mammal Diversity Database 2.5
+>FRA|Merito della Guyana francese: è in Sud America, ma è Francia a tutti gli effetti.
+>TTO|Vivono anche qui, a due passi dal Venezuela.
+@an-volpivolanti|animali|r|dove vivono le volpi volanti, i pipistrelli giganti|Contano i paesi dove la presenza è certa, territori lontani compresi.|Mangiano frutta e nettare e possono avere un'apertura alare di un metro e mezzo.|PNG SLB SYC AUS IDN VUT COM *FRA TZA *JPN PHL TWN TLS KHM MYS MDV MMR THA VNM *USA FSM BGD BTN IND NPL PAK LKA MUS PLW MDG FJI WSM TON BRN SGP|Mammal Diversity Database 2.5
+>FRA|Vivono a Mayotte e in Nuova Caledonia, che sono territori francesi.
+>USA|Vivono a Guam e nelle Samoa Americane.
+>JPN|Vivono nelle isole del sud, come Okinawa.
+@an-fennec|animali|t|dove vive il fennec, la volpe del deserto|Contano i paesi dove la presenza è certa, territori lontani compresi.|Ha orecchie enormi, che servono a sentire le prede sotto la sabbia e a disperdere il calore.|DZA TCD EGY LBY MLI MRT MAR NER SDN TUN|Mammal Diversity Database 2.5
+@an-stambecco|animali|a|dove vivono stambecchi o capre selvatiche|Contano i paesi dove la presenza è certa, territori lontani compresi.|Nell'elenco ci sono tutte le specie: dallo stambecco delle Alpi al markhor del Pakistan.|ARM AZE GEO IRN IRQ PAK RUS TUR TKM AFG IND TJK UZB AUT FRA DEU ITA LIE CHE EGY ISR JOR OMN SAU SDN SYR *YEM PRT *ESP CHN KAZ KGZ MNG *ETH|Mammal Diversity Database 2.5
+>ITA|Tutti gli stambecchi delle Alpi discendono dai pochi salvati nel Gran Paradiso.
+>ETH|Lo stambecco del Semien vive solo qui.
+>ESP|È lo stambecco iberico.
+>YEM|È lo stambecco della Nubia, che vive anche nel deserto.
+@an-camoscio|animali|a|dove vivono camosci liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|Gli zoccoli si allargano e fanno presa sulla roccia: può saltare anche sei metri.|FRA ITA ESP ALB AUT AZE BIH BGR HRV GEO DEU GRC KOS MNE MKD POL ROU RUS SRB SVK SVN CHE *TUR|Mammal Diversity Database 2.5
+>ITA|Ce ne sono due: quello delle Alpi e quello d'Abruzzo.
+>TUR|Vive sui monti dell'Anatolia e del Mar Nero.
+@an-marmotta|animali|r|dove vivono marmotte libere|Contano i paesi dove la presenza è certa, territori lontani compresi.|Dorme per circa sei mesi l'anno e il cuore rallenta fino a pochi battiti al minuto.|CHN KAZ KGZ MNG RUS *UKR CAN USA AFG *IND PAK TJK UZB NPL AUT FRA DEU ITA LIE POL ROU SVK SVN *ESP CHE|Mammal Diversity Database 2.5
+>UKR|È la marmotta delle steppe, il bobak.
+>IND|Vive in alta montagna, sull'Himalaya.
+>ESP|È stata portata sui Pirenei nel Novecento.
+@an-bisonte|animali|r|dove vivono bisonti liberi|Contano i paesi dove la presenza è certa, territori lontani compresi.|Ne esistono due specie, quello americano e quello europeo. Il bisonte europeo era sparito in natura ed è stato salvato.|CAN *MEX USA BLR BGR *DEU LVA LTU POL ROU RUS SVK UKR|Mammal Diversity Database 2.5
+>MEX|Un piccolo branco vive nel nord.
+>DEU|È il bisonte europeo, reintrodotto.
+@an-facocero|animali|b|dove vivono facoceri, come Pumbaa del Re Leone|Contano i paesi dove la presenza è certa, territori lontani compresi.|Quando corre tiene la coda dritta come un'antenna. Per mangiare si inginocchia.|ETH KEN SOM AGO BEN BWA BFA BDI CMR CAF TCD CIV COD DJI ERI SWZ GMB GHA GIN GNB LSO LBR MWI MLI MRT MOZ NAM NER NGA RWA SEN SLE ZAF SSD SDN TZA TGO UGA ZMB ZWE|Mammal Diversity Database 2.5
+@an-scoiattolo|animali|b|dove vive lo scoiattolo rosso|Contano i paesi dove la presenza è certa, territori lontani compresi.|Nasconde semi e nocciole per l'inverno e ne dimentica una parte: così pianta alberi.|ALB AUT BLR BEL BIH BGR CHN HRV CZE DNK EST FIN FRA DEU GRC HUN *IRL ITA *JPN KAZ KOS KGZ LVA LIE LTU LUX MDA MNG MNE NLD PRK MKD NOR POL PRT ROU RUS SRB SVK SVN KOR ESP SWE CHE TUR UKR GBR|Mammal Diversity Database 2.5
+>JPN|Vive nell'isola di Hokkaido, nel nord.
+>IRL|Resiste, anche se lo scoiattolo grigio arrivato dall'America gli ha tolto spazio.
+@an-dugongo|animali|a|dove vive il dugongo|Contano i paesi dove la presenza è certa, territori lontani compresi.|È la "mucca di mare": bruca le erbe del fondo. Forse ha ispirato le leggende sulle sirene.|AUS *BHR BRN KHM CHN COM DJI TLS EGY ERI IND IDN ISR *JPN JOR KEN KWT MDG MYS MUS *FRA MOZ MMR OMN PLW PNG PHL QAT SAU SYC SGP SLB SOM LKA SDN TZA THA ARE VNM YEM|Mammal Diversity Database 2.5
+>FRA|Vive nelle acque della Nuova Caledonia e di Mayotte.
+>JPN|Pochissimi, attorno a Okinawa.
+>BHR|Nel Golfo Persico c'è una delle popolazioni più grandi del mondo.
+@an-ghiottone|animali|a|dove vive il ghiottone, il vero "Wolverine"|Contano i paesi dove la presenza è certa, territori lontani compresi.|È grande come un cane medio ma tiene testa ai lupi. In inglese si chiama wolverine, come l'eroe degli X-Men.|CAN CHN EST FIN MNG NOR RUS SWE USA|Mammal Diversity Database 2.5
+@an-oritteropo|animali|a|dove vive l'oritteropo, il primo animale del dizionario inglese|Contano i paesi dove la presenza è certa, territori lontani compresi.|In inglese è aardvark, "maiale di terra" in afrikaans. Mangia formiche e termiti con una lingua lunga e appiccicosa.|AGO BEN BWA BFA BDI CMR CAF TCD CIV COD DJI GNQ ERI SWZ ETH GAB GMB GHA GIN GNB KEN LSO LBR MWI MLI MRT MOZ NAM NER NGA COG RWA SEN SLE SOM ZAF SSD SDN TZA UGA ZMB ZWE|Mammal Diversity Database 2.5
+@an-orsi|animali|a|dove vive almeno una specie di orso|Contano i paesi dove la presenza è certa, territori lontani compresi.|Le specie sono otto: dal polare al panda, dal malese a quello dagli occhiali.|CHN *BOL COL ECU *PER VEN BGD *BRN KHM IND IDN LAO MYS MMR THA VNM BTN NPL LKA CAN MEX USA AFG ALB ARM AZE BLR BIH BGR HRV EST FIN FRA GEO GRC IRN IRQ ITA JPN KAZ KOS KGZ LVA LBN MNG MNE PRK MKD NOR PAK POL ROU RUS SRB SVK SVN ESP SWE SYR TJK TUR UKR UZB *DNK KOR TWN|Mammal Diversity Database 2.5
+>BOL|È l'orso dagli occhiali, l'unico del Sud America.
+>PER|È l'orso dagli occhiali, come Paddington, che viene proprio dal Perù.
+>BRN|È l'orso malese, il più piccolo del mondo.
+>DNK|È l'orso polare: vive in Groenlandia.
+@an-gazzella|animali|a|dove vivono gazzelle libere|Contano i paesi dove la presenza è certa, territori lontani compresi.|Il nome viene dall'arabo. Alcune specie bevono pochissimo: prendono l'acqua dalle piante.|SSD BFA CMR CAF TCD MLI MRT NER NGA SEN SDN KEN TZA ERI ETH IRN ISR OMN SAU ARE YEM AFG IND PAK DZA MAR TUN DJI EGY LBY SOM JOR TUR IRQ KWT QAT SYR *AZE CHN GEO KAZ KGZ *MNG TJK TKM UZB UGA|Mammal Diversity Database 2.5
+>AZE|È la gazzella gozzuta, che vive nelle steppe secche.
+>MNG|È la gazzella gozzuta, del deserto del Gobi.
+@pinguini|animali|b|dove vivono pinguini liberi|Valgono anche le isole lontane che appartengono al paese.|Quasi tutti vivono nell'emisfero sud, ma solo poche specie stanno davvero in Antartide.|ARG AUS CHL *NAM NZL ZAF *ECU PER *FRA *GBR AGO|Wikipedia (en): Penguin; Galápagos penguin; Humboldt penguin
+>ECU|È il pinguino delle Galápagos, che vive proprio sull'equatore.
+>FRA|Vivono a milioni nelle isole francesi dell'oceano Indiano meridionale.
+>NAM|È il pinguino africano, che fa il nido vicino al deserto.
+>GBR|Vivono nelle Falkland e in Georgia del Sud, territori britannici.
+@mcdonald|cibo|t|dove oggi c'è un McDonald's|Vale anche se c'è un solo ristorante.|Il primo fuori dagli Stati Uniti aprì in Canada nel 1967.|USA CAN CRI AUS GBR FSM JPN NLD PAN DEU FRA SLV SWE GTM CHN BHS NZL CHE IRL AUT BEL BRA SGP ESP DNK PHL MYS NOR TWN AND FIN THA ITA LUX VEN MEX CUB TUR AZE ARG PRT SRB KOR HUN CHL IDN GRC URY CZE POL MCO BRN MAR ISR SVN SAU KWT OMN EGY BGR BHR LVA ARE EST ROU MLT COL SVK ZAF QAT HND HRV *WSM FJI *LIE LTU IND PER JOR PRY DOM TTO UKR CYP ECU *SUR MDA NIC LBN PAK GEO MUS VNM|Wikipedia (en): List of countries with McDonald's restaurants
+>LIE|Ce n'è almeno uno anche in questo paese minuscolo.
+>WSM|Le hanno anche su quest'isola del Pacifico.
+>SUR|È uno dei pochi della zona ad averlo.
+@mcaddio|cibo|r|dove McDonald's c'era, ma ha chiuso|Conta chi oggi non ne ha più nessuno.|Le ragioni sono diverse: vendite basse, crisi economiche, guerre.|BRB BOL JAM MNE ISL MKD SMR RUS BLR BIH KAZ LKA|Wikipedia (en): List of countries with McDonald's restaurants
+>ISL|Chiuse il 31 ottobre 2009, durante la crisi economica.
+>BOL|Chiuse nel 2002: vendeva troppo poco.
+>RUS|Uscì nel 2022, dopo l'invasione dell'Ucraina.
+>BRB|Restò aperto poco più di un anno, tra il 1989 e il 1990.
+>SMR|L'unico ristorante chiuse nel 2019, dopo vent'anni esatti.
+>JAM|Chiuse nel 2005, dopo dieci anni.
+@ikea|strano|t|dove ha aperto almeno un negozio IKEA|Conta anche chi oggi non ce l'ha più.|Il primo negozio aprì nel 1958 ad Älmhult, in Svezia.|SWE NOR DNK CHE DEU JPN AUS CAN AUT NLD SGP ESP FRA *ISL SAU BEL KWT USA GBR ITA HUN POL CZE ARE SVK TWN FIN MYS CHN RUS GRC ISR PRT TUR ROU CYP IRL *DOM BGR THA QAT LTU EGY JOR HRV IDN KOR MAR SRB IND LVA BHR UKR SVN MEX PHL *OMN CHL EST COL NZL|Wikipedia (en): IKEA
+>DOM|È stato uno dei primi di tutta l'America Latina.
+>ISL|C'è dal 1981 ed è uno dei più a nord del mondo.
+>OMN|Ha aperto anche qui.
+@starbucks|cibo|r|dove c'è uno Starbucks|Conta chi ha almeno un locale.|Il primo aprì a Seattle nel 1971. Il nome viene da un personaggio di Moby Dick.|USA CHN EGY ZAF MAR JPN KOR TUR TWN IDN THA PHL IND SAU MYS ARE SGP VNM KWT LBN KAZ KHM BHR QAT JOR CYP OMN AZE BRN *LAO GBR FRA ESP DEU POL NLD IRL ROU CZE ITA CHE GRC HUN PRT NOR AUT BEL MLT BGR DNK SVK SRB FIN LUX *AND ISL MCO SWE CAN MEX CRI SLV GTM TTO BHS JAM PAN DOM BRB AUS NZL BRA ARG CHL PER COL URY ECU BOL PRY *GUY|Wikipedia (en): Starbucks
+>ITA|Arrivò solo nel 2018, a Milano: la città che aveva ispirato il fondatore.
+>AND|Ce l'ha anche questo piccolo paese dei Pirenei.
+>LAO|C'è anche qui, nel cuore del sud-est asiatico.
+>GUY|C'è anche in questo angolo del Sud America.
+@legoland|giochi|t|dove c'è un parco Legoland|Vale anche il parco acquatico.|Il primo aprì nel 1968 a Billund, dove è nata la LEGO.|DNK GBR USA DEU *MYS *ARE JPN KOR CHN ITA|Wikipedia (en): Legoland
+>ITA|È un parco acquatico, dentro Gardaland.
+>MYS|Fu il primo dell'Asia: aprì nel 2012.
+>ARE|È a Dubai.
+@caffe|cibo|r|che è tra i grandi coltivatori di caffè|Contano i principali produttori del mondo.|Il caffè cresce solo nella fascia calda attorno all'equatore.|BRA VNM IDN COL ETH HND UGA PER IND CAF GTM GIN MEX *LAO NIC *CHN CIV CRI TZA VEN MDG KEN PNG *YEM PHL RWA KHM BOL DOM TGO AGO THA PAN MWI|Wikipedia (en): List of countries by coffee production
+>ETH|È la patria del caffè: la pianta selvatica viene dalle sue foreste.
+>CHN|Lo coltiva nello Yunnan, dove è cresciuto moltissimo negli ultimi anni.
+>LAO|Lo coltiva sull'altopiano dei Bolaven.
+>YEM|Dal suo porto di Mokha viene la parola "moka".
+@cacao|cibo|t|dove si coltiva il cacao||Il nome scientifico, Theobroma, vuol dire "cibo degli dèi".|CIV IDN GHA ECU NGA CMR BRA PER SLE COL DOM UGA COD PNG IND LBR VEN MEX TGO GIN MDG TZA COG GTM PHL BOL SLB STP HTI HND VNM VUT CUB LKA CRI DMA GNQ GUY *WSM AGO MYS SLV PAN TTO VCT BLZ FJI GRD JAM TLS CAF THA GAB *COM FSM LCA SUR|Wikipedia (en): List of countries by cocoa production
+>CIV|È il primo produttore: da qui viene circa un terzo del cacao del mondo.
+>WSM|Lo coltivano anche su queste isole del Pacifico.
+>COM|Lo coltivano anche su queste isole dell'oceano Indiano.
+@metro|luoghi|t|dove c'è almeno una metropolitana||La prima fu quella di Londra, nel 1863: i treni andavano a vapore.|DZA ARG *ARM AUS AUT AZE BGD BLR BEL BRA BGR CAN CHL CHN COL CZE DNK *DOM ECU EGY FIN FRA IRN ITA JPN KAZ *PRK KOR MYS MEX NLD *NGA NOR PAK PAN PER PHL POL PRT QAT ROU RUS SAU SGP ESP SWE CHE TWN THA TUR UKR ARE GBR USA UZB VEN VNM DEU GRC HUN IND IDN GEO|Wikipedia (en): List of metro systems
+>PRK|A Pyongyang è tra le più profonde del mondo.
+>DOM|È a Santo Domingo ed è aperta dal 2009.
+>ARM|A Erevan c'è dal 1981: è dei tempi sovietici.
+>NGA|È a Lagos, aperta da pochi anni.
+@veloci|luoghi|r|dove corrono treni ad alta velocità|Contano le linee da almeno 200-250 km all'ora.|Il primo fu lo Shinkansen giapponese, nel 1964.|JPN CHN FRA ITA ESP DEU KOR AUT BEL DNK FIN *IDN *MAR NLD NOR POL PRT RUS SAU *SRB SWE CHE TWN TUR GBR USA *UZB|Wikipedia (en): High-speed rail
+>UZB|Il treno Afrosiyob collega Tashkent a Samarcanda.
+>MAR|Al Boraq, tra Tangeri e Casablanca, è stato il primo dell'Africa.
+>IDN|Il Whoosh collega Giacarta e Bandung ed è stato il primo del sud-est asiatico.
+>SRB|Collega Belgrado con Novi Sad e il nord.
+@nucleare|luoghi|a|che ha una centrale nucleare in funzione||L'Italia ne aveva quattro: le ha chiuse dopo il referendum del 1987.|USA CHN FRA RUS KOR IND CAN JPN UKR GBR ESP SWE PAK CZE SVK BEL FIN HUN CHE ARE ARG BRA BLR BGR MEX ROU ZAF IRN NLD *ARM *SVN *BGD|Wikipedia (en): Nuclear power by country
+>ARM|La sua unica centrale dà circa un terzo dell'elettricità.
+>BGD|Il suo primo reattore si è acceso nell'autunno del 2026.
+>SVN|È a Krško ed è in comune con la Croazia.
+@senzatreni|luoghi|r|dove non c'è una ferrovia pubblica in funzione||Alcuni l'avevano e l'hanno chiusa, altri non l'hanno mai costruita.|ATG BHS BRB BLZ BRN BDI CPV CAF COM CYP DMA GNQ GMB GRD GNB GUY HTI ISL KIR LBN LBY MLT FSM NIC OMN PLW PNG RWA LCA WSM SMR STP SLB SOM SUR TON TTO VUT YEM AND BHR BTN TCD TLS KWT MDV MHL VCT SYC TUV|Wikipedia (en): List of countries by rail transport network size
+>ISL|Ne ha avuta solo una piccola, per costruire il porto di Reykjavik.
+>CYP|Ce l'aveva: chiuse nel 1951.
+>MLT|Ce l'aveva, tra La Valletta e Medina: chiuse nel 1931.
+>SMR|Quella che arrivava da Rimini fu distrutta nella Seconda guerra mondiale.
+>LBN|I binari ci sono ancora, ma la guerra civile fermò i treni.
+@senzafiumi|luoghi|r|dove non scorre nessun fiume perenne|Contano solo i fiumi che hanno acqua tutto l'anno.|Nei deserti ci sono gli uadi, letti secchi che si riempiono solo quando piove.|KWT MDV QAT SAU ARE YEM BHR DJI LBY MLT MCO *VAT KIR MHL NRU *TON TUV|Wikipedia (en): List of countries without rivers
+>SAU|È il paese più grande del mondo senza fiumi.
+>LBY|Per avere acqua ha costruito un enorme "fiume artificiale" di tubi sotto il deserto.
+>VAT|Il Tevere gli passa accanto, ma resta tutto in Italia.
+>TON|L'acqua piovana si perde subito nella roccia corallina.
+@isoladivisa|luoghi|r|che divide un'isola di mare con un altro paese|Valgono anche le isole piccolissime e i territori lontani.|L'isola divisa più grande è la Nuova Guinea.|PNG IDN MYS BRN IRL GBR DOM HTI CHL ARG TLS DEU POL *FRA *NLD *CAN DNK SWE *FIN|Wikipedia (en): List of divided islands
+>NLD|Divide con la Francia l'isola caraibica di Saint-Martin.
+>FRA|Divide con i Paesi Bassi l'isola caraibica di Saint-Martin.
+>FIN|Divide con la Svezia lo scoglio di Märket, dove il confine fa una strana curva per il faro.
+>CAN|Divide l'isola Hans con la Danimarca: per anni si sono "combattuti" a colpi di whisky e grappa.
+>DNK|Divide l'isola Hans con il Canada: per anni si sono "combattuti" a colpi di whisky e grappa.
+>DEU|Divide con la Polonia l'isola di Usedom.
+@torripendenti|luoghi|r|dove c'è una torre pendente|Valgono anche campanili, minareti e grattacieli nati storti.|Quella di Pisa non è nemmeno la più inclinata del mondo.|CHN IND *IRQ MYS PHL LKA *ARE BEL CZE EST FRA DEU HUN IRL ITA NLD *MKD POL ROU RUS SRB SVK ESP CHE UKR GBR CAN MEX USA ZAF AUS NZL|Wikipedia (en): List of leaning towers
+>DEU|Il campanile di Suurhusen pende più della torre di Pisa.
+>ARE|Il Capital Gate di Abu Dhabi è stato costruito storto apposta.
+>IRQ|È il grande minareto di Mosul, detto "il gobbo".
+>MKD|È una torre dell'orologio.
+@eiffel|luoghi|t|dove c'è una Torre Eiffel, vera o copia|Contano le copie grandi, non i souvenir.|Nel mondo ci sono decine di copie: alcune superano i 100 metri.|GBR CHN JPN USA DEU FRA *PAK *GTM CZE MEX ROU RUS AUS DNK COL MAR ITA IDN UKR BGR IRN ISR ESP BRA BLR UZB GRC POL BEL IND AUT VNM GEO CAN AZE MYS LUX MNG CUB PHL SRB|Wikipedia (en): Eiffel Tower replicas and derivatives
+>GBR|La torre di Blackpool, alta 158 metri, fu ispirata a quella di Parigi.
+>CZE|La torre di Petřín, a Praga, è del 1891: due anni dopo l'originale.
+>PAK|È a Lahore, nel quartiere Bahria Town.
+>GTM|È la Torre del Reformador, in mezzo a un incrocio della capitale.
+>JPN|La Tokyo Tower le somiglia, ma è qualche metro più alta.
+@littleitaly|luoghi|t|dove c'è una Little Italy o un quartiere italiano||Tra il 1861 e gli anni Settanta partirono dall'Italia più di 20 milioni di persone.|AUS CAN *NZL GBR USA *IRL ARG BRA CHL *KEN ZAF|Wikipedia (en): Little Italy
+>KEN|È Malindi, sul mare: ci vivono così tanti italiani che molti abitanti parlano la nostra lingua.
+>IRL|È il quartiere italiano di Dublino.
+>NZL|È Island Bay, a Wellington, dove arrivarono pescatori italiani.
+>ARG|La Boca, a Buenos Aires, fu fondata dai genovesi.
+@capconfine|luoghi|a|che ha la capitale proprio sul confine||Le due capitali più vicine del mondo (Roma e Vaticano a parte) sono Kinshasa e Brazzaville, una di fronte all'altra.|PRY CAF BWA SVK COG *DNK COD TGO LSO MCO TCD ITA SMR *SGP LIE VAT LAO|Wikipedia (en): List of national capitals situated on an international border
+>ITA|Roma confina con il Vaticano, che le sta dentro.
+>DNK|Copenaghen guarda la Svezia: le unisce il ponte di Øresund.
+>SVK|Bratislava confina con Austria e Ungheria insieme.
+>SGP|La città è anche lo Stato, a due passi da Malesia e Indonesia.
+@duecapitali|luoghi|a|che divide i compiti della capitale tra due o più città|Contano anche le sedi di fatto del governo.|A volte è un compromesso, a volte la nuova capitale non ha mai preso davvero il posto della vecchia.|BEN BOL BDI *SWZ CIV MYS NLD ZAF *KOR LKA YEM|Wikipedia (en): List of countries with multiple capitals
+>ZAF|Ne ha tre: Pretoria, Città del Capo e Bloemfontein.
+>NLD|La capitale è Amsterdam, ma il governo sta all'Aia.
+>KOR|Molti ministeri si sono spostati nella città nuova di Sejong.
+>SWZ|Mbabane per l'amministrazione, Lobamba per il re e il parlamento.
+@grattacieli|luoghi|t|che ha un grattacielo di almeno 350 metri|Vale anche se non è ancora aperto a tutti.|Il più alto del mondo è il Burj Khalifa di Dubai: 828 metri.|CHN ARE MYS SAU KOR USA TWN RUS *VNM *KWT *EGY IDN|Wikipedia (en): List of tallest buildings
+>EGY|È nella nuova capitale costruita nel deserto, vicino al Cairo.
+>KWT|È la torre Al Hamra, che sembra avvolta in un mantello.
+>VNM|È il Landmark 81 di Ho Chi Minh.
+>RUS|Il Lakhta Center di San Pietroburgo è il più alto d'Europa.
+@anfiteatri|luoghi|r|dove c'è un anfiteatro romano|Valgono anche i resti.|Il Colosseo è il più grande, ma ne furono costruiti più di 200.|ALB DZA AUT BGR HRV CYP *GBR FRA DEU GRC HUN ISR ITA LBN LBY MAR *NLD PRT ROU SRB ESP *CHE SYR TUN TUR|Wikipedia (en): List of Roman amphitheatres
+>TUN|Quello di El Jem è tra i più grandi e meglio conservati.
+>HRV|Quello di Pola ha ancora tutto l'anello esterno.
+>GBR|Se ne è trovato uno perfino sotto il municipio della City di Londra.
+>NLD|I resti sono a Nimega.
+>CHE|Ad Avenches e in altre città romane.
+@expo|luoghi|r|che ha ospitato un'Expo|Contano quelle mondiali e quelle specializzate.|La prima fu a Londra nel 1851. La Torre Eiffel nacque per quella del 1889.|GBR FRA AUT USA ESP BEL ITA *HTI CAN JPN DEU CHN ARE AUS SWE FIN *ISR HUN *BGR KOR PRT *KAZ|Wikipedia (en): List of world expositions
+>ITA|Milano nel 1906 e nel 2015, e altre più piccole come Genova nel 1992.
+>HTI|Port-au-Prince, 1949: la città compiva 200 anni.
+>KAZ|Astana, 2017: il tema era l'energia del futuro.
+>BGR|Plovdiv, nel 1981 e in altre due occasioni.
+>ISR|Una piccola Expo negli anni Cinquanta.
+@crociati|luoghi|a|dove c'è un castello dei crociati|Contano quelli del Medio Oriente.|Li costruirono tra il 1098 e il 1300 circa i cavalieri arrivati dall'Europa.|CYP TUR SYR LBN ISR *EGY JOR|Wikipedia (en): List of Crusader castles
+>SYR|Il Krak dei Cavalieri è il più famoso di tutti.
+>JOR|Kerak e Shobak controllavano la strada verso il Mar Rosso.
+>EGY|È su un'isoletta del Mar Rosso, vicino a Taba.
+@piatti|luoghi|r|dove nessuna montagna arriva a 500 metri||Le Maldive sono il paese più piatto di tutti: il punto più alto è a circa 5 metri.|BHS BHR BRB BLR DNK EST GMB GNB KIR KWT LVA *LTU MLT MHL *MDA *MCO NRU PLW QAT SGP TUV VAT|Wikipedia (en): List of elevation extremes by country
+>BHS|Il suo punto più alto è a 63 metri.
+>BHR|Il suo punto più alto è a 134 metri.
+>BRB|Il suo punto più alto è a 340 metri.
+>BLR|Il suo punto più alto è a 345 metri.
+>DNK|Il suo punto più alto è a 171 metri.
+>EST|Il suo punto più alto è a 318 metri.
+>GMB|Il suo punto più alto è a 51 metri.
+>GNB|Il suo punto più alto è a 266 metri.
+>KIR|Il suo punto più alto è a 81 metri.
+>KWT|Il suo punto più alto è a 291 metri.
+>LVA|Il suo punto più alto è a 312 metri.
+>LTU|Il suo punto più alto è a 294 metri.
+>MLT|Il suo punto più alto è a 253 metri.
+>MHL|Il suo punto più alto è a 10 metri.
+>MDA|Il suo punto più alto è a 430 metri.
+>MCO|Il suo punto più alto è a 162 metri.
+>NRU|Il suo punto più alto è a 65 metri.
+>PLW|Il suo punto più alto è a 242 metri.
+>QAT|Il suo punto più alto è a 103 metri.
+>SGP|Il suo punto più alto è a 164 metri.
+>TUV|Il suo punto più alto è a 7 metri.
+>VAT|Il suo punto più alto è a 75 metri.
+@sottomare|luoghi|r|che ha un punto sotto il livello del mare|Contano le terre asciutte e le rive dei laghi.|Il punto più basso di tutti è la riva del Mar Morto, circa 440 metri sotto.|DZA ARG AUS AZE BEL DNK DJI DOM EGY *ERI ETH FRA DEU GRC IND IRN ISR ITA JPN JOR *KAZ LBY LTU MRT MEX MAR NLD *NZL PER *POL QAT RUS SAU *SWE SYR TUN TKM UKR ARE GBR USA UZB VEN|Wikipedia (en): List of elevation extremes by country
+>DZA|Il suo punto più basso è circa 40 metri sotto il mare.
+>ARG|Il suo punto più basso è circa 105 metri sotto il mare.
+>AUS|Il suo punto più basso è circa 15 metri sotto il mare.
+>AZE|Il suo punto più basso è circa 28 metri sotto il mare.
+>BEL|Il suo punto più basso è circa 4 metri sotto il mare.
+>DNK|Il suo punto più basso è circa 7 metri sotto il mare.
+>DJI|Il suo punto più basso è circa 155 metri sotto il mare.
+>DOM|Il suo punto più basso è circa 45 metri sotto il mare.
+>EGY|Il suo punto più basso è circa 133 metri sotto il mare.
+>ERI|Il suo punto più basso è circa 75 metri sotto il mare.
+>ETH|Il suo punto più basso è circa 125 metri sotto il mare.
+>FRA|Il suo punto più basso è circa 10 metri sotto il mare.
+>DEU|Il suo punto più basso è circa 3,5 metri sotto il mare.
+>GRC|Il suo punto più basso è circa 6 metri sotto il mare.
+>IND|Il suo punto più basso è circa 2,7 metri sotto il mare.
+>IRN|Il suo punto più basso è circa 28 metri sotto il mare.
+>ISR|Il suo punto più basso è circa 440 metri sotto il mare.
+>ITA|Il suo punto più basso è circa 3,2 metri sotto il mare. È nel Ferrarese, vicino al delta del Po.
+>JPN|Il suo punto più basso è circa 4 metri sotto il mare.
+>JOR|Il suo punto più basso è circa 440 metri sotto il mare.
+>KAZ|Il suo punto più basso è circa 134 metri sotto il mare.
+>LBY|Il suo punto più basso è circa 47 metri sotto il mare.
+>LTU|Il suo punto più basso è circa 4,9 metri sotto il mare.
+>MRT|Il suo punto più basso è circa 5 metri sotto il mare.
+>MEX|Il suo punto più basso è circa 10 metri sotto il mare.
+>MAR|Il suo punto più basso è circa 55 metri sotto il mare.
+>NLD|Il suo punto più basso è circa 6,8 metri sotto il mare. Circa un quarto del paese è sotto il mare, protetto dalle dighe.
+>NZL|Il suo punto più basso è circa 2 metri sotto il mare.
+>PER|Il suo punto più basso è circa 34 metri sotto il mare.
+>POL|Il suo punto più basso è circa 2,2 metri sotto il mare.
+>QAT|Il suo punto più basso è circa 6 metri sotto il mare.
+>RUS|Il suo punto più basso è circa 28 metri sotto il mare.
+>SAU|Il suo punto più basso è circa 17,5 metri sotto il mare.
+>SWE|Il suo punto più basso è circa 2,4 metri sotto il mare.
+>SYR|Il suo punto più basso è circa 214 metri sotto il mare.
+>TUN|Il suo punto più basso è circa 17 metri sotto il mare.
+>TKM|Il suo punto più basso è circa 110 metri sotto il mare.
+>UKR|Il suo punto più basso è circa 5 metri sotto il mare.
+>ARE|Il suo punto più basso è circa 17,5 metri sotto il mare.
+>GBR|Il suo punto più basso è circa 2,8 metri sotto il mare.
+>USA|Il suo punto più basso è circa 85,5 metri sotto il mare.
+>UZB|Il suo punto più basso è circa 12 metri sotto il mare.
+>VEN|Il suo punto più basso è circa 12 metri sotto il mare.
+@gelo|luoghi|r|dove si è scesi almeno una volta sotto i 40 gradi sotto zero|Contano i record ufficiali misurati a terra.|A −40 le scale Celsius e Fahrenheit segnano lo stesso numero.|*AFG ARM CHN JPN KAZ KGZ MNG PRK RUS TUR AUT BLR *BIH CZE EST FIN *FRA DEU *ITA LVA LTU NOR POL *SVK SWE CHE UKR CAN|Wikipedia (en): List of countries and territories by extreme temperatures
+>AFG|Il record è −52,2 gradi.
+>ARM|Il record è −46,3 gradi.
+>CHN|Il record è −53 gradi.
+>JPN|Il record è −41 gradi.
+>KAZ|Il record è −57 gradi.
+>KGZ|Il record è −53,6 gradi.
+>MNG|Il record è −55,6 gradi.
+>PRK|Il record è −43,6 gradi.
+>RUS|Il record è −67,8 gradi.
+>TUR|Il record è −45,6 gradi.
+>AUT|Il record è −52,6 gradi.
+>BLR|Il record è −42,2 gradi.
+>BIH|Il record è −43,5 gradi.
+>CZE|Il record è −42,2 gradi.
+>EST|Il record è −43,5 gradi.
+>FIN|Il record è −51,5 gradi.
+>FRA|Il record è −41,2 gradi.
+>DEU|Il record è −45,9 gradi.
+>ITA|Il record è −50,6 gradi.
+>LVA|Il record è −43,2 gradi.
+>LTU|Il record è −42,9 gradi.
+>NOR|Il record è −51,4 gradi.
+>POL|Il record è −41,1 gradi.
+>SVK|Il record è −41 gradi.
+>SWE|Il record è −52,6 gradi.
+>CHE|Il record è −42,5 gradi.
+>UKR|Il record è −41,9 gradi.
+>CAN|Il record è −63 gradi.
+@secchi|luoghi|r|dove in un anno cadono in media meno di 300 mm di pioggia|È la media di tutto il paese.|A Roma ne cadono circa 800 mm.|NAM MLI SOM SYR *KAZ SDN LBY *MNG *CPV IRN DJI IRQ TUN UZB YEM TKM NER OMN KWT JOR MRT DZA BHR ARE QAT SAU EGY|Wikipedia (en): List of countries by average annual precipitation
+>NAM|In media ne cadono circa 285 mm l'anno.
+>MLI|In media ne cadono circa 282 mm l'anno.
+>SOM|In media ne cadono circa 282 mm l'anno.
+>SYR|In media ne cadono circa 252 mm l'anno.
+>KAZ|In media ne cadono circa 250 mm l'anno.
+>SDN|In media ne cadono circa 250 mm l'anno.
+>LBY|In media ne cadono circa 250 mm l'anno.
+>MNG|In media ne cadono circa 241 mm l'anno.
+>CPV|In media ne cadono circa 228 mm l'anno.
+>IRN|In media ne cadono circa 228 mm l'anno.
+>DJI|In media ne cadono circa 220 mm l'anno.
+>IRQ|In media ne cadono circa 216 mm l'anno.
+>TUN|In media ne cadono circa 207 mm l'anno.
+>UZB|In media ne cadono circa 206 mm l'anno.
+>YEM|In media ne cadono circa 167 mm l'anno.
+>TKM|In media ne cadono circa 161 mm l'anno.
+>NER|In media ne cadono circa 151 mm l'anno.
+>OMN|In media ne cadono circa 125 mm l'anno.
+>KWT|In media ne cadono circa 121 mm l'anno.
+>JOR|In media ne cadono circa 111 mm l'anno.
+>MRT|In media ne cadono circa 92 mm l'anno.
+>DZA|In media ne cadono circa 89 mm l'anno.
+>BHR|In media ne cadono circa 83 mm l'anno.
+>ARE|In media ne cadono circa 78 mm l'anno.
+>QAT|In media ne cadono circa 74 mm l'anno.
+>SAU|In media ne cadono circa 59 mm l'anno.
+>EGY|In media ne cadono circa 18 mm l'anno.
+@piovosi|luoghi|r|dove in un anno cadono in media più di 2.000 mm di pioggia|È la media di tutto il paese.|Due metri d'acqua: più dell'altezza di una persona.|COL *STP *TUV PNG SLB PAN CRI WSM MYS BRN IDN TON BGD FJI *SLE *LBR GUY GRD PHL SUR SYC LCA NIC ECU BTN TTO MMR DMA JAM VEN MUS VUT|Wikipedia (en): List of countries by average annual precipitation
+>COL|In media ne cadono circa 3.240 mm l'anno.
+>STP|In media ne cadono circa 3.200 mm l'anno.
+>TUV|In media ne cadono circa 3.200 mm l'anno.
+>PNG|In media ne cadono circa 3.142 mm l'anno.
+>SLB|In media ne cadono circa 3.028 mm l'anno.
+>PAN|In media ne cadono circa 2.928 mm l'anno.
+>CRI|In media ne cadono circa 2.926 mm l'anno.
+>WSM|In media ne cadono circa 2.880 mm l'anno.
+>MYS|In media ne cadono circa 2.875 mm l'anno.
+>BRN|In media ne cadono circa 2.722 mm l'anno.
+>IDN|In media ne cadono circa 2.702 mm l'anno.
+>TON|In media ne cadono circa 2.700 mm l'anno.
+>BGD|In media ne cadono circa 2.666 mm l'anno.
+>FJI|In media ne cadono circa 2.592 mm l'anno.
+>SLE|In media ne cadono circa 2.526 mm l'anno.
+>LBR|In media ne cadono circa 2.391 mm l'anno.
+>GUY|In media ne cadono circa 2.387 mm l'anno.
+>GRD|In media ne cadono circa 2.350 mm l'anno.
+>PHL|In media ne cadono circa 2.348 mm l'anno.
+>SUR|In media ne cadono circa 2.331 mm l'anno.
+>SYC|In media ne cadono circa 2.330 mm l'anno.
+>LCA|In media ne cadono circa 2.301 mm l'anno.
+>NIC|In media ne cadono circa 2.280 mm l'anno.
+>ECU|In media ne cadono circa 2.274 mm l'anno.
+>BTN|In media ne cadono circa 2.200 mm l'anno.
+>TTO|In media ne cadono circa 2.200 mm l'anno.
+>MMR|In media ne cadono circa 2.091 mm l'anno.
+>DMA|In media ne cadono circa 2.083 mm l'anno.
+>JAM|In media ne cadono circa 2.051 mm l'anno.
+>VEN|In media ne cadono circa 2.044 mm l'anno.
+>MUS|In media ne cadono circa 2.041 mm l'anno.
+>VUT|In media ne cadono circa 2.000 mm l'anno.
+@mondialifatti|sport|t|che ha giocato almeno un Mondiale di calcio maschile|Per i paesi che non esistono più vale chi ne ha ereditato i risultati.|Solo il Brasile li ha giocati tutti.|BRA DEU ARG ITA MEX ESP GBR FRA BEL URY CHE SWE SRB KOR USA NLD RUS CZE PRT PRY HUN POL SVK CHL JPN CMR AUT AUS HRV IRN SAU BGR MAR TUN COL ROU CRI NGA DNK GHA ECU DZA PER SEN CIV NOR ZAF EGY CAN HND IRL GRC TUR NZL BOL QAT COD BIH HTI IRQ PAN PRK SLV SVN *CPV JOR UZB *CUB *IDN ISR ARE JAM CHN TTO UKR ISL *KWT TGO AGO|Wikipedia (en): National team appearances in the FIFA World Cup
+>IDN|Nel 1938, quando si chiamava Indie orientali olandesi: perse 6-0 con l'Ungheria e tornò a casa.
+>CUB|Nel 1938 arrivò fino ai quarti di finale.
+>CPV|Ha debuttato nel 2026.
+>KWT|Nel 1982, in Spagna: un principe scese in campo per far annullare un gol.
+>HTI|Nel 1974 segnò a Zoff, che non prendeva gol da 1.142 minuti.
+@unmondiale|sport|a|che ha giocato un solo Mondiale di calcio maschile|Contando anche quello del 2026.|Per qualcuno è stato un lampo: tre partite e a casa.|CPV JOR UZB CUB IDN ISR ARE JAM CHN TTO UKR ISL KWT TGO AGO|Wikipedia (en): National team appearances in the FIFA World Cup
+>ISL|Nel 2018: con circa 350.000 abitanti era il paese più piccolo ad arrivarci.
+>CHN|Nel 2002: tre sconfitte e nessun gol.
+>ISR|Nel 1970, in Messico: pareggiò anche con l'Italia.
+>UKR|Nel 2006: la fermò l'Italia nei quarti, 3-0.
+>CUB|Nel 1938, e arrivò ai quarti di finale.
+>IDN|Nel 1938, come Indie orientali olandesi: giocò una partita sola.
+>TTO|Nel 2006, in Germania.
+>JAM|Nel 1998, in Francia: la squadra si chiamava Reggae Boyz.
+>TGO|Nel 2006, in Germania.
+>AGO|Nel 2006, in Germania.
+>KWT|Nel 1982, in Spagna.
+>ARE|Nel 1990, in Italia.
+>CPV|Nel 2026.
+>JOR|Nel 2026.
+>UZB|Nel 2026.
+@controitalia|sport|r|che ha giocato contro l'Italia ai Mondiali di calcio|Contano le partite dei Mondiali maschili, non le qualificazioni.|L'Italia ha vinto quattro volte: 1934, 1938, 1982 e 2006.|ARG AUS AUT BEL BRA BGR CMR CHL *CRI HRV CZE ECU GBR FRA DEU GHA HTI HUN *ISR MEX NLD *NZL NGA PRK NOR PRY PER POL IRL SVK KOR RUS ESP SWE CHE UKR USA URY|Wikipedia (en): Italy at the FIFA World Cup
+>PRK|Nel 1966 vinse 1-0 con gol di Pak Doo-ik: una delle figuracce più famose del nostro calcio.
+>KOR|Nel 2002 ci eliminò al golden gol, con l'arbitro Moreno.
+>HTI|Nel 1974 passò in vantaggio, poi vincemmo 3-1.
+>NZL|Nel 2010 finì 1-1.
+>ISR|Nel 1970 finì 0-0.
+>CRI|Nel 2014 ci batté 1-0.
+>SVK|Nel 2010 vinse 3-2 e ci mandò a casa.
+>DEU|La semifinale del 1970, 4-3, è chiamata "la partita del secolo".
+>FRA|La finale del 2006 la vincemmo ai rigori.
+@capocannonieri|sport|r|che ha avuto un capocannoniere della Serie A||È chi segna più gol in un campionato: il premio è nato nel 1924.|ITA ARG SWE FRA BRA DNK CHE URY AUT HUN NLD UKR *BIH *GBR DEU PRT *NGA|Wikipedia (en): Capocannoniere
+>NGA|Victor Osimhen, nell'anno dello scudetto del Napoli.
+>BIH|Edin Džeko, con la Roma.
+>UKR|Andrij Ševčenko, due volte con il Milan.
+>PRT|Cristiano Ronaldo, con la Juventus.
+>SWE|Gunnar Nordahl vinse cinque volte. Poi toccò a Ibrahimović.
+>GBR|John Charles, il gigante gallese della Juventus, nel 1958.
+@pallonedoro|sport|t|che ha avuto un Pallone d'oro|Conta il premio maschile.|Fino al 1994 potevano vincerlo solo i giocatori europei.|NLD UKR FRA ARG DEU PRT GBR ITA BRA ESP BGR HRV CZE DNK HUN *LBR|Wikipedia (en): Ballon d'Or
+>LBR|George Weah nel 1995: è l'unico africano, e poi è diventato presidente.
+>ITA|Rivera, Paolo Rossi, Roberto Baggio e Cannavaro (Sivori vinse da italiano nato in Argentina).
+>HRV|Luka Modrić nel 2018.
+>BGR|Hristo Stoičkov nel 1994.
+>UKR|Tre volte: Blochin, Belanov e Ševčenko.
+>DNK|Allan Simonsen nel 1977.
+@vincif1|sport|r|che ha avuto un pilota vincitore di un Gran Premio di Formula 1||I Gran Premi si corrono dal 1950.|IRL GBR DEU BRA FRA NLD FIN ITA AUS AUT ARG ESP USA CAN NZL SWE BEL ZAF MCO MEX CHE COL *POL *VEN|Wikipedia (en): List of Formula One Grand Prix winners
+>VEN|Pastor Maldonado in Spagna nel 2012: fu la sua unica vittoria.
+>POL|Robert Kubica in Canada nel 2008.
+>MCO|Charles Leclerc, con la Ferrari.
+>ZAF|Jody Scheckter, campione con la Ferrari nel 1979.
+>COL|Juan Pablo Montoya.
+>IRL|Eddie Irvine, anche con la Ferrari.
+@gpf1|sport|t|dove si è corso un Gran Premio di Formula 1|Contano quelli validi per il Mondiale.|L'Italia c'è sempre stata, dal 1950.|ARG AZE BHR MEX MCO QAT SGP ZAF USA AUS AUT BEL BRA CAN CHN FRA DEU HUN *IND ITA JPN MYS *MAR NLD PRT RUS SAU KOR ESP SWE *CHE TUR ARE GBR|Wikipedia (en): List of Formula One Grands Prix
+>MAR|Una volta sola, a Casablanca nel 1958.
+>CHE|Negli anni Cinquanta: poi il paese vietò le corse in circuito.
+>IND|Tre volte, tra il 2011 e il 2013.
+@vincigiro|sport|a|che ha avuto un vincitore del Giro d'Italia|Conta la classifica finale maschile.|Il primo straniero fu lo svizzero Hugo Koblet, nel 1950.|ITA BEL FRA ESP CHE RUS COL SVN LUX *SWE IRL USA *CAN NLD *ECU AUS DNK|Wikipedia (en): List of Giro d'Italia general classification winners
+>ECU|Richard Carapaz nel 2019.
+>CAN|Ryder Hesjedal nel 2012, per 16 secondi.
+>SWE|Gösta Pettersson nel 1971.
+>USA|Andrew Hampsten nel 1988, dopo la tormenta di neve sul Gavia.
+>BEL|Eddy Merckx vinse cinque volte.
+>COL|Nairo Quintana nel 2014 ed Egan Bernal nel 2021.
+@partegiro|sport|r|da cui è partito il Giro d'Italia|Contano anche le partenze da un territorio del paese.|Le partenze dall'estero sono cominciate nel 1965.|ITA SMR MCO BEL VAT GRC FRA NLD *DNK GBR *ISR HUN *ALB BGR|Wikipedia (en): Giro d'Italia
+>SMR|Fu la prima partenza dall'estero, nel 1965.
+>VAT|Nel 1974, con la benedizione del Papa.
+>GRC|Da Atene nel 1996, per i cento anni delle Olimpiadi.
+>GBR|Da Belfast, nel 2014.
+>ISR|Da Gerusalemme, nel 2018.
+>DNK|Da Herning, nel 2012.
+>ALB|Da Durazzo, nel 2025.
+>HUN|Da Budapest, nel 2022.
+>BGR|Da Nesebar, nel 2026.
+@partetour|sport|a|da cui è partito il Tour de France|Conta la corsa maschile.|La prima partenza dall'estero fu ad Amsterdam, nel 1954.|FRA NLD BEL DEU ESP LUX GBR *DNK *IRL ITA *MCO CHE|Wikipedia (en): Grand Départ
+>ITA|Da Firenze, nel 2024: era la prima volta.
+>IRL|Da Dublino, nel 1998.
+>DNK|Da Copenaghen, nel 2022.
+>MCO|Dal Principato, nel 2009.
+@coppaafrica|sport|r|che ha vinto la Coppa d'Africa di calcio|Conta il torneo maschile.|Si gioca dal 1957.|EGY CMR GHA NGA CIV SEN DZA COD ZMB TUN MAR *SDN ZAF *ETH *COG|Wikipedia (en): Africa Cup of Nations
+>EGY|È il più vincente: sette volte.
+>ETH|Nel 1962, in casa.
+>SDN|Nel 1970, in casa.
+>COG|Nel 1972.
+>ZMB|Nel 2012, a poca distanza da dove era morta la sua nazionale in un incidente aereo nel 1993.
+>ZAF|Nel 1996, con Nelson Mandela a consegnare la coppa.
+@rugby|sport|r|che ha giocato almeno una Coppa del Mondo di rugby|Conta il torneo maschile, compresi i qualificati al 2027.|La prima fu nel 1987, in Nuova Zelanda e Australia.|NZL AUS GBR FRA IRL ZAF JPN USA ARG CAN CHL FJI GEO ITA *CIV NAM PRT ROU *RUS WSM ESP TON URY *ZWE|Wikipedia (en): Rugby World Cup
+>CIV|Una volta sola, nel 1995.
+>ZWE|Alle prime due edizioni, nel 1987 e nel 1991.
+>RUS|Nel 2011 e nel 2019.
+>ITA|Ha giocato tutte le edizioni.
+@zeromedaglie|sport|r|che non ha mai vinto una medaglia alle Olimpiadi|Contano estive e invernali, fino al 2026, tra chi ha partecipato.|Il più popoloso senza medaglie è il Bangladesh, con circa 175 milioni di abitanti.|AND AGO ATG BGD BLZ BEN BTN *BOL BIH BRN KHM CAF TCD COM COG *COD SLV GNQ GMB GIN GNB HND KIR LAO LSO LBR LBY MDG MWI MDV MLI *MLT MHL MRT FSM MCO MMR NRU NPL NIC OMN PLW PNG RWA KNA STP SYC SLE SLB SOM SSD TLS TUV VUT YEM|Wikipedia (en): All-time Olympic Games medal table
+>MCO|Il suo principe Alberto II ha partecipato cinque volte, nel bob.
+>AND|Ci prova anche d'inverno, con gli sciatori.
+>BIH|Ha ospitato i Giochi invernali del 1984, a Sarajevo, ma faceva parte della Jugoslavia.
+>BOL|Non ne ha mai vinta una, pur partecipando da quasi un secolo.
+>MLT|Ci prova dal 1928.
+>COD|È tra i più grandi e popolosi senza nemmeno una medaglia.
+@slam|sport|a|che ha avuto un vincitore di uno Slam di tennis, nel singolare maschile|Contano Australian Open, Roland Garros, Wimbledon e US Open, dalle origini.|Vincerli tutti e quattro nello stesso anno è riuscito solo a Don Budge e Rod Laver.|CZE DEU USA AUS GBR ESP SWE SRB CHE FRA ITA ARG NZL RUS BRA *EGY AUT HRV *ECU *HUN MEX NLD ZAF|Wikipedia (en): List of Grand Slam men's singles champions
+>ITA|Nicola Pietrangeli, Adriano Panatta e Jannik Sinner.
+>EGY|Jaroslav Drobný vinse Wimbledon nel 1954 con passaporto egiziano.
+>ECU|Andrés Gómez al Roland Garros nel 1990.
+>HUN|József Asbóth al Roland Garros nel 1947.
+@eurovision|musica|t|che ha partecipato almeno una volta all'Eurovision||Si canta dal 1956. L'idea venne guardando il Festival di Sanremo.|ALB AND ARM *AUS AUT *AZE BLR BEL BIH BGR HRV CYP CZE DNK EST FIN FRA GEO DEU GRC HUN ISL IRL ISR ITA LVA LTU LUX MLT MDA MCO MNE *MAR NLD MKD NOR POL PRT ROU RUS SMR SRB SVK SVN ESP SWE CHE TUR UKR GBR|Wikipedia (en): List of countries in the Eurovision Song Contest
+>MAR|Una volta sola, nel 1980.
+>AUS|Dal 2015: era un invito per i 60 anni, poi è rimasta.
+>AZE|Ha anche vinto, nel 2011.
+>ITA|Ha vinto tre volte: Cinquetti nel 1964, Cutugno nel 1990 e i Måneskin nel 2021.
+>SMR|Partecipa dal 2008.
+@vincieurovision|musica|r|che ha vinto l'Eurovision|La vittoria della Jugoslavia vale per la Croazia.|Chi vince ospita il concorso l'anno dopo.|AUT *AZE BEL BGR DNK *EST FIN FRA DEU GRC IRL ISR ITA *LVA LUX *MCO NLD NOR PRT RUS SRB ESP SWE CHE TUR UKR GBR HRV|Wikipedia (en): List of countries in the Eurovision Song Contest
+>MCO|Nel 1971.
+>AZE|Nel 2011.
+>LVA|Nel 2002.
+>EST|Nel 2001.
+>LUX|Cinque volte, sempre con cantanti stranieri.
+>FIN|Nel 2006, con i Lordi vestiti da mostri.
+>ITA|Nel 1964, nel 1990 e nel 2021.
+>BGR|Nel 2026.
+>SWE|Sette volte: la prima con gli ABBA, nel 1974.
+>IRL|Sette volte, di cui tre di fila.
+>HRV|Vinse nel 1989 per la Jugoslavia, con un gruppo di Zara.
+@bond|schermo|r|dove è ambientata almeno una scena di James Bond|Contano i film ufficiali: vale il paese mostrato nella storia.|Il primo film, del 1962, si svolge in Giamaica, dove Ian Fleming scriveva i romanzi.|JAM GBR RUS TUR ITA MEX USA CHE FRA BHS NOR JPN PRT EGY ZAF NLD DEU CHN LBN THA CAN AUT PLW MLT MAR BRA GTM ALB GRC ESP CUB IND ISL SVK AFG PAK MCO VNM AZE *KAZ PRK KOR CZE *UGA *MDG SRB MNE *HTI PAN BOL CHL VAT|Wikipedia (en): List of James Bond film locations
+>ITA|Venezia, Cortina, Matera, il lago di Garda: Bond ci torna spesso.
+>MDG|È qui l'inseguimento sulla gru, all'inizio di Casino Royale.
+>UGA|Casino Royale comincia proprio qui.
+>HTI|In Quantum of Solace.
+>KAZ|In Il mondo non basta.
+>MNE|È qui la partita a poker di Casino Royale.
+>BOL|In Quantum of Solace.
+@disney|schermo|b|dove è ambientato un film animato Disney o Pixar|Vale anche una parte del film.|I disegnatori Disney viaggiano spesso nei posti veri prima di disegnarli.|MEX COL CHN GBR ITA FRA GRC *PER AUS *VEN IND USA *CAN JPN BRA ARG CHL *BOL|film Disney e Pixar
+>MEX|È il paese di Coco e del Giorno dei morti.
+>COL|È il paese di Encanto e della famiglia Madrigal.
+>CHN|È il paese di Mulan.
+>GBR|Robin Hood, Peter Pan, La carica dei 101 e, in Scozia, Ribelle - The Brave.
+>ITA|Pinocchio e Luca, che è ambientato in Liguria.
+>FRA|Gli Aristogatti, La bella e la bestia, Il gobbo di Notre Dame e Ratatouille.
+>GRC|È il paese di Hercules.
+>PER|Le follie dell'imperatore è ispirato agli Inca.
+>AUS|Alla ricerca di Nemo si svolge tra la barriera corallina e Sydney.
+>VEN|Le cascate di Up sono ispirate al Salto Angel, il più alto del mondo.
+>IND|È il paese del Libro della giungla.
+>USA|Toy Story, Cars, Lilli e il vagabondo e tanti altri.
+>CAN|Red è ambientato a Toronto.
+>JPN|Una parte di Cars 2 si svolge a Tokyo.
+>BRA|In Saludos Amigos, del 1942, Paperino incontra il pappagallo José Carioca.
+>ARG|In Saludos Amigos, del 1942, Pippo diventa un gaucho.
+>CHL|In Saludos Amigos, del 1942, l'aereo Pedro attraversa le Ande.
+>BOL|In Saludos Amigos, del 1942, Paperino visita il lago Titicaca.
+@missuniverso|schermo|r|che ha avuto una Miss Universo||Il concorso esiste dal 1952.|USA VEN MEX PHL IND ZAF SWE FRA COL JPN CAN AUS TTO THA FIN BRA DNK NIC *AGO DOM PAN *BWA *NAM NOR NLD CHL NZL ISR ESP *LBN GRC ARG DEU PER RUS|Wikipedia (en): List of Miss Universe titleholders
+>BWA|Mpule Kwelagobe vinse nel 1999.
+>AGO|Leila Lopes vinse nel 2011.
+>NAM|Michelle McLean vinse nel 1992.
+>LBN|Georgina Rizk vinse nel 1971.
+>FIN|La prima di tutte, Armi Kuusela, nel 1952.
+>DNK|Victoria Kjær Theilvig vinse nel 2024.
+@onu90|storia|a|che è entrato nell'ONU dal 1990 in poi||Molti nacquero dalla fine dell'Unione Sovietica e della Jugoslavia, ma non tutti.|AND ARM AZE BIH HRV CZE *PRK ERI EST GEO KAZ *KIR KGZ LVA LIE LTU MHL FSM *MCO MNE NAM NRU MKD PLW *KOR MDA SMR SRB SVK SVN SSD *CHE TJK TLS *TON TKM TUV UZB|Wikipedia (en): Member states of the United Nations
+>AND|È entrato nell'ONU nel 1993.
+>ARM|È entrato nell'ONU nel 1992.
+>AZE|È entrato nell'ONU nel 1992.
+>BIH|È entrato nell'ONU nel 1992.
+>HRV|È entrato nell'ONU nel 1992.
+>CZE|È entrato nell'ONU nel 1993.
+>PRK|È entrato nell'ONU nel 1991. Entrò lo stesso giorno della Corea del Sud.
+>ERI|È entrato nell'ONU nel 1993.
+>EST|È entrato nell'ONU nel 1991.
+>GEO|È entrato nell'ONU nel 1992.
+>KAZ|È entrato nell'ONU nel 1992.
+>KIR|È entrato nell'ONU nel 1999.
+>KGZ|È entrato nell'ONU nel 1992.
+>LVA|È entrato nell'ONU nel 1991.
+>LIE|È entrato nell'ONU nel 1990.
+>LTU|È entrato nell'ONU nel 1991.
+>MHL|È entrato nell'ONU nel 1991.
+>FSM|È entrato nell'ONU nel 1991.
+>MCO|È entrato nell'ONU nel 1993.
+>MNE|È entrato nell'ONU nel 2006.
+>NAM|È entrato nell'ONU nel 1990.
+>NRU|È entrato nell'ONU nel 1999.
+>MKD|È entrato nell'ONU nel 1993.
+>PLW|È entrato nell'ONU nel 1994.
+>KOR|È entrato nell'ONU nel 1991. Entrò lo stesso giorno della Corea del Nord.
+>MDA|È entrato nell'ONU nel 1992.
+>SMR|È entrato nell'ONU nel 1992.
+>SRB|È entrato nell'ONU nel 2000.
+>SVK|È entrato nell'ONU nel 1993.
+>SVN|È entrato nell'ONU nel 1992.
+>SSD|È entrato nell'ONU nel 2011. È l'ultimo arrivato.
+>CHE|È entrato nell'ONU nel 2002. Prima un referendum aveva detto di no.
+>TJK|È entrato nell'ONU nel 1992.
+>TLS|È entrato nell'ONU nel 2002.
+>TON|È entrato nell'ONU nel 1999.
+>TKM|È entrato nell'ONU nel 1992.
+>TUV|È entrato nell'ONU nel 2000.
+>UZB|È entrato nell'ONU nel 1992.
+@elisabetta|storia|r|che ha avuto come regina Elisabetta II|Contano gli Stati indipendenti di cui è stata sovrana, anche per pochi anni.|In 70 anni di regno fu regina di 32 paesi diversi.|GBR CAN AUS NZL *ZAF *PAK LKA GHA *NGA SLE TZA JAM TTO UGA KEN MWI MLT *GMB GUY BRB MUS FJI BHS GRD PNG SLB TUV LCA VCT BLZ ATG KNA|Wikipedia (en): List of states headed by Elizabeth II
+>PAK|Fino al 1956, quando diventò una repubblica.
+>ZAF|Fino al 1961, quando diventò una repubblica.
+>MLT|Fino al 1974. Da giovane sposa ci aveva anche abitato.
+>NGA|Dal 1960 al 1963.
+>BRB|Fino al 2021: è stato l'ultimo a lasciarla.
+>GMB|Dal 1965 al 1970.
+@papafrancesco|storia|r|dove è andato in viaggio papa Francesco|Italia e Vaticano esclusi.|Dall'elezione nel 2013 non tornò mai nella sua Argentina.|BRA JOR ISR KOR ALB FRA TUR LKA PHL BIH ECU BOL PRY CUB USA KEN UGA CAF MEX GRC ARM POL GEO *AZE *SWE EGY PRT COL *MMR BGD CHL PER CHE IRL LTU LVA EST PAN ARE MAR BGR MKD ROU MOZ MDG MUS THA JPN IRQ HUN SVK CYP MLT CAN KAZ *BHR COD SSD *MNG IDN PNG TLS SGP LUX BEL|Wikipedia (en): List of pastoral visits of Pope Francis
+>BRA|Fu il suo primo viaggio, nel 2013.
+>JOR|Ci andò nel 2014.
+>ISR|Ci andò nel 2014.
+>KOR|Ci andò nel 2014.
+>ALB|Ci andò nel 2014.
+>FRA|Ci andò nel 2014.
+>TUR|Ci andò nel 2014.
+>LKA|Ci andò nel 2015.
+>PHL|Ci andò nel 2015.
+>BIH|Ci andò nel 2015.
+>ECU|Ci andò nel 2015.
+>BOL|Ci andò nel 2015.
+>PRY|Ci andò nel 2015.
+>CUB|Ci andò nel 2015.
+>USA|Ci andò nel 2015.
+>KEN|Ci andò nel 2015.
+>UGA|Ci andò nel 2015.
+>CAF|Qui aprì il Giubileo, nel 2015.
+>MEX|Ci andò nel 2016.
+>GRC|Ci andò nel 2016.
+>ARM|Ci andò nel 2016.
+>POL|Ci andò nel 2016.
+>GEO|Ci andò nel 2016.
+>AZE|Ci andò nel 2016.
+>SWE|Ci andò nel 2016.
+>EGY|Ci andò nel 2017.
+>PRT|Ci andò nel 2017.
+>COL|Ci andò nel 2017.
+>MMR|Ci andò nel 2017.
+>BGD|Ci andò nel 2017.
+>CHL|Ci andò nel 2018.
+>PER|Ci andò nel 2018.
+>CHE|Ci andò nel 2018.
+>IRL|Ci andò nel 2018.
+>LTU|Ci andò nel 2018.
+>LVA|Ci andò nel 2018.
+>EST|Ci andò nel 2018.
+>PAN|Ci andò nel 2019.
+>ARE|Fu il primo papa nella penisola arabica, nel 2019.
+>MAR|Ci andò nel 2019.
+>BGR|Ci andò nel 2019.
+>MKD|Ci andò nel 2019.
+>ROU|Ci andò nel 2019.
+>MOZ|Ci andò nel 2019.
+>MDG|Ci andò nel 2019.
+>MUS|Ci andò nel 2019.
+>THA|Ci andò nel 2019.
+>JPN|Ci andò nel 2019.
+>IRQ|Fu il primo papa a visitarlo, nel 2021.
+>HUN|Ci andò nel 2021.
+>SVK|Ci andò nel 2021.
+>CYP|Ci andò nel 2021.
+>MLT|Ci andò nel 2022.
+>CAN|Ci andò nel 2022.
+>KAZ|Ci andò nel 2022.
+>BHR|Ci andò nel 2022.
+>COD|Ci andò nel 2023.
+>SSD|Ci andò nel 2023.
+>MNG|Fu il primo papa a visitarla: i cattolici sono circa 1.500. Era il 2023.
+>IDN|Ci andò nel 2024.
+>PNG|Ci andò nel 2024.
+>TLS|Ci andò nel 2024.
+>SGP|Ci andò nel 2024.
+>LUX|Ci andò nel 2024.
+>BEL|Ci andò nel 2024.
+@colombo|storia|r|dove sbarcò Cristoforo Colombo nei suoi viaggi in America|Contano gli sbarchi, anche su isole che oggi sono territori, e la partenza.|Fece quattro viaggi tra il 1492 e il 1504 e restò convinto di essere arrivato in Asia.|ESP BHS CUB HTI DOM JAM TTO VEN HND NIC CRI PAN *PRT *CPV *FRA *USA|Wikipedia (en): Voyages of Christopher Columbus
+>BHS|Qui sbarcò il 12 ottobre 1492: fu la prima terra.
+>FRA|Sbarcò in Guadalupa, che oggi è francese.
+>CPV|Ci fece tappa durante il terzo viaggio.
+>USA|Arrivò a Porto Rico e nelle Isole Vergini, mai sul continente nordamericano.
+>PRT|Al ritorno del primo viaggio si fermò alle Azzorre e a Lisbona.
+>HND|Lo raggiunse nel quarto viaggio.
+>VEN|Fu il suo primo sbarco sul continente sudamericano.
+>TTO|Fu lui a darle il nome di Trinidad.
+>JAM|Nel quarto viaggio ci restò bloccato per un anno.
+@magellano|storia|a|dove passò il viaggio di Magellano, il primo giro del mondo|Conta tutta la spedizione, dal 1519 al 1522.|Partirono in circa 270 e solo 18 completarono il giro, senza Magellano. Il racconto lo scrisse il vicentino Pigafetta.|ESP BRA *URY ARG CHL *USA PHL *BRN IDN *TLS CPV|Wikipedia (en): Magellan expedition
+>PHL|Magellano fu ucciso qui, nella battaglia di Mactan.
+>USA|Si fermarono a Guam, che oggi è americana.
+>BRN|Pigafetta descrisse il palazzo del sultano e i suoi elefanti.
+>CHL|Qui c'è lo stretto che porta il suo nome.
+>TLS|Fecero tappa a Timor sulla via del ritorno.
+>CPV|Al ritorno si fermarono per il cibo e scoprirono di aver perso un giorno.
+>URY|Esplorarono il Río de la Plata cercando un passaggio.
+@imperoromano|storia|t|che è stato, almeno in parte, dentro l'Impero romano|Anche solo per un pezzo o per poco tempo.|Al massimo della grandezza ci viveva circa un quinto dell'umanità.|ITA SMR VAT FRA MCO ESP AND PRT GBR BEL NLD LUX DEU CHE *LIE AUT SVN HRV BIH MNE ALB GRC MKD KOS SRB BGR ROU HUN SVK UKR TUR CYP SYR LBN ISR JOR EGY LBY TUN DZA MAR MLT *ARM *IRQ *SAU CZE GEO MDA|Wikipedia (en): Roman Empire
+>ARM|Fu provincia romana per pochi anni, sotto Traiano.
+>SAU|Nell'oasi di Hegra i Romani lasciarono un presidio, nel nord-ovest.
+>IRQ|La Mesopotamia fu conquistata da Traiano, ma durò poco.
+>ROU|È la Dacia di Traiano: la lingua rumena viene dal latino.
+>LIE|Ci passava una strada militare e c'era un forte.
+>GBR|A nord costruirono il Vallo di Adriano.
+@senzaesercito|storia|r|che non ha un esercito|Conta chi non ha forze armate permanenti.|Di solito hanno la polizia, e spesso un grande paese ha promesso di difenderli.|AND CRI DMA GRD ISL KIR LIE MHL *MUS FSM MCO NRU PLW PAN LCA VCT WSM SLB TUV VUT VAT|Wikipedia (en): Conscription by country; List of countries without armed forces
+>ISL|È nella NATO, ma non ha un esercito.
+>CRI|Lo abolì nel 1948.
+>LIE|Lo sciolse nel 1868, perché costava troppo.
+>PAN|Lo abolì dopo l'intervento americano del 1989.
+>MUS|Ha solo polizia e guardia costiera.
+>VAT|Le guardie svizzere proteggono il Papa, ma non sono un esercito.
+@nomipersone|parole|r|che porta il nome di una persona|Contano anche santi e re, ma solo le origini più accreditate.|Contando le ipotesi incerte, sono più di trenta.|BOL COL DOM SLV SWZ *KIR MHL *MUS *MOZ PER PHL KNA LCA VCT SMR STP SAU *SYC USA *UZB|Wikipedia (en): List of countries named after people
+>BOL|Da Simón Bolívar, che la liberò dalla Spagna.
+>COL|Da Cristoforo Colombo.
+>DOM|Da san Domenico.
+>SLV|Vuol dire "il Salvatore": è Gesù.
+>SWZ|Dal re Mswati II.
+>KIR|È la pronuncia locale di Gilbert, dal capitano inglese Thomas Gilbert.
+>MHL|Dal capitano inglese John Marshall.
+>MUS|Dal principe olandese Maurizio di Nassau.
+>MOZ|Forse da Mussa Bin Bique, un mercante arabo.
+>PER|Forse da Birú, un capo locale.
+>PHL|Dal re di Spagna Filippo II.
+>KNA|Da san Cristoforo.
+>LCA|Da santa Lucia.
+>VCT|Da san Vincenzo di Saragozza.
+>SMR|Da san Marino, il tagliapietre che l'avrebbe fondato.
+>STP|Da san Tommaso.
+>SAU|Dalla famiglia dei Saud.
+>SYC|Da Moreau de Séchelles, ministro delle finanze del re di Francia.
+>USA|"America" viene dal fiorentino Amerigo Vespucci.
+>UZB|Forse da Öz Beg, un khan del Trecento.
+@letteratura|genio|a|che ha avuto un premio Nobel per la letteratura|Conta il paese indicato dalla Fondazione Nobel.|Il più giovane fu Rudyard Kipling, a 41 anni.|FRA GBR USA DEU SWE POL ESP ITA RUS IRL NOR CAN DNK AUT CHL GRC JPN HUN *ISL ZAF CHE CHN AUS BLR BEL BGR COL EGY FIN GTM IND ISR *MUS MEX NGA PER PRT ROU *LCA KOR *TZA TUR|Wikipedia (en): List of Nobel laureates in Literature
+>ITA|Sei: Carducci, Deledda, Pirandello, Quasimodo, Montale e Dario Fo.
+>LCA|Derek Walcott nel 1992: un Nobel in un'isola con meno di 200.000 abitanti.
+>ISL|Halldór Laxness nel 1955.
+>TZA|Abdulrazak Gurnah nel 2021: è nato a Zanzibar.
+>MUS|Le Clézio nel 2008, che è anche francese.
+>COL|Gabriel García Márquez nel 1982.
+>KOR|Han Kang nel 2024.
+>CHL|Gabriela Mistral e Pablo Neruda.
+>GTM|Miguel Ángel Asturias nel 1967.
+@nozze|storia|a|dove due persone dello stesso sesso possono sposarsi|Contano le leggi nazionali.|I primi furono i Paesi Bassi, nel 2001.|NLD BEL ESP CAN ZAF NOR SWE USA MEX PRT ISL ARG DNK BRA FRA URY NZL GBR LUX IRL COL FIN MLT DEU AUS AUT TWN *ECU CRI CHL CHE SVN *CUB AND *EST GRC *LIE THA|Wikipedia (en): Same-sex marriage
+>TWN|Nel 2019: è stato il primo in Asia.
+>THA|Dal gennaio 2025.
+>ZAF|Dal 2006: è l'unico in Africa.
+>ECU|Dal 2019.
+>CUB|Dal 2022, con un referendum.
+>LIE|Dal 2025.
+>EST|Dal 2024.
+@ferragosto|feste|t|dove il 15 agosto è festa|Contano le feste nazionali e quelle di una parte del paese.|Per i cattolici è l'Assunzione di Maria. Il nome "Ferragosto" viene dalle feste dell'imperatore Augusto.|AND AUT BEL BDI CMR CAF CHL COG CIV HRV COL CRI CYP TLS FRA GAB GRC GEO GIN HTI ITA LBN LIE LTU LUX MKD MDG MLT MUS MCO MNE PRY PHL POL PRT ROU RWA *SEN SYC SVN ESP SYR TGO *VUT DEU CHE BIH GTM *IND *KOR *PRK VAT|Wikipedia (en): Assumption of Mary; National day
+>IND|È la festa dell'indipendenza, del 1947.
+>KOR|È la festa della liberazione dal Giappone, del 1945.
+>PRK|È la festa della liberazione dal Giappone, del 1945.
+>LIE|È anche la festa nazionale.
+>COG|È anche la festa dell'indipendenza.
+>SEN|È festa anche se quasi tutti gli abitanti sono musulmani.
+>POL|È anche la festa delle forze armate.
+>VUT|È festa anche in queste isole del Pacifico.
+>CRI|È anche la festa della mamma.
+@luglio|feste|r|che fa festa nazionale a luglio||Luglio è uno dei mesi con più feste nazionali del calendario.|DZA BHS BLR BEL BDI CAN CPV COL *COM FRA *KIR LBR MWI MDV PER RWA *SLB SOM SSD *STP USA VUT VEN EGY ARG *PLW *MNG|Wikipedia (en): National day
+>USA|Il 4 luglio, per l'indipendenza del 1776.
+>ARG|Il 9 luglio, per l'indipendenza del 1816.
+>PLW|Il 9 luglio, festa della costituzione.
+>MNG|L'11 luglio comincia il Naadam: lotta, corse di cavalli e tiro con l'arco.
+>FRA|Il 14 luglio, per la presa della Bastiglia.
+>CAN|Il 1° luglio.
+>BEL|Il 21 luglio, giuramento del primo re.
+>PER|Il 28 luglio.
+>COL|Il 20 luglio.
+>VEN|Il 5 luglio.
+>DZA|Il 5 luglio.
+>EGY|Il 23 luglio, per la rivoluzione del 1952.
+>BLR|Il 3 luglio, liberazione di Minsk nel 1944.
+>BHS|Il 10 luglio.
+>KIR|Il 12 luglio.
+>COM|Il 6 luglio.
+>SLB|Il 7 luglio.
+>STP|Il 12 luglio.
+>SSD|Il 9 luglio, dal 2011.
+>CPV|Il 5 luglio.
+>LBR|Il 26 luglio.
+>MWI|Il 6 luglio.
+>MDV|Il 26 luglio.
+>RWA|Il 1° luglio.
+>BDI|Il 1° luglio.
+>SOM|Il 1° luglio.
+>VUT|Il 30 luglio.
+@oralegale|strano|r|dove in estate si spostano le lancette avanti di un'ora|Vale anche se lo fa solo una parte del paese.|Nel mondo lo fa solo una minoranza dei paesi. Ai tropici non serve: il giorno dura quasi sempre uguale.|BHS CAN *HTI MEX USA CUB ALB AND BIH KOS LIE MDA MCO MNE MKD NOR SMR SRB CHE UKR GBR VAT *LBN ISR *EGY *CHL AUS NZL AUT BEL BGR HRV CYP CZE DNK EST FIN FRA DEU GRC HUN IRL ITA LVA LTU LUX MLT NLD POL PRT ROU SVK SVN ESP SWE|Wikipedia (en): Daylight saving time by country
+>EGY|L'ha rimessa nel 2023, per risparmiare energia.
+>HTI|È tra i pochi dei Caraibi a farlo.
+>AUS|Lo fa solo una parte del paese, e l'ora legale comincia a ottobre.
+>CHL|Lo fa al contrario di noi: l'estate è a dicembre.
+>LBN|Nel 2023 una lite sulla data divise il paese in due orari per qualche giorno.
+@eclissi|strano|r|dove si vedrà l'eclissi totale di Sole del 2 agosto 2027|Conta dove il Sole sparirà del tutto. In Italia sarà parziale, quasi totale a Lampedusa.|Vicino a Luxor il buio durerà più di sei minuti.|ESP MAR DZA TUN LBY EGY SAU YEM *SOM *GBR|Wikipedia (en): Solar eclipse of August 2, 2027
+>EGY|A Luxor il buio durerà più di sei minuti.
+>GBR|Si vedrà da Gibilterra.
+>ESP|Si vedrà dall'Andalusia, un anno dopo quella del 2026.
+>SOM|L'ombra passerà sulla punta del Corno d'Africa.
+>SAU|Passerà anche sulla Mecca.
+@cartaidentita|strano|a|dove un italiano può entrare con la sola carta d'identità|Turismo, regole del 2026. Prima di partire controlla sempre.|Nell'Unione europea basta la carta d'identità valida per l'espatrio.|ALB AND AUT BEL BIH BGR HRV CYP CZE DNK *EGY EST FIN FRA *GEO DEU GRC HUN ISL IRL LVA LIE LTU LUX MLT *MDA MCO MNE NLD MKD NOR POL PRT ROU SMR SRB SVK SVN ESP SWE CHE *TUR VAT|Wikipedia (en): Visa requirements for Italian citizens
+>EGY|La carta d'identità basta, ma serve anche il visto.
+>GEO|È nel Caucaso, ma basta la carta d'identità.
+>TUR|Basta la carta d'identità, anche se non è nell'Unione europea.
+>MDA|Basta la carta d'identità, anche se non è nell'Unione europea.
+@leonestemma|strano|b|che ha almeno un leone nello stemma|Vale anche se è piccolo o ai lati dello scudo.|Negli stemmi il leone indica coraggio. In Europa i leoni liberi non ci sono più da circa duemila anni.|ARM *AUS BDI BEL BGR CAN CZE DMA DNK EST ESP FIN FJI GBR GEO GHA GMB GRD HRV IND KEN KHM LKA LUX LVA MAR MWI MMR MNE NLD NOR *PHL *PRY ROU SEN *SGP SLE SWE SWZ TCD *TGO *TUN|Wikipedia (en): Coat of arms of (tutti i paesi)
+>SGP|Il nome vuol dire "città del leone", ma lo stemma ha un leone e una tigre.
+>NOR|È lì dal Medioevo e tiene un'ascia.
+>CZE|Ha due code.
+>GBR|I tre leoni sono il simbolo dell'Inghilterra.
+>MAR|Due leoni dell'Atlante reggono lo scudo.
+>TGO|Due leoni rossi stanno in piedi ai lati.
+>AUS|È piccolo: sta nello stemma di uno dei suoi Stati.
+>PRY|È sul retro dello stemma, davanti a un palo con il berretto della libertà.
+>PHL|È il leone di León, ricordo dei secoli sotto la Spagna.
+>IND|È il capitello di Ashoka, con quattro leoni schiena contro schiena.
+>TUN|Tiene una scimitarra.
+>EST|Ne ha tre, blu: vengono dai re di Danimarca.
+>DNK|Ne ha tre, blu, circondati da cuori rossi.
+@aquilastemma|strano|t|che ha un'aquila nello stemma|Valgono anche le aquile a due teste e quella di Saladino.|L'aquila era già il simbolo delle legioni romane.|ALB ARM AUT CZE DEU EGY *GHA IDN IRQ JOR LIE MDA MEX MNE MWI *NAM NGA *PAN *PHL POL ROU RUS *SLB SRB SSD SWE SYR USA YEM ZMB *ZWE|Wikipedia (en): Coat of arms of (tutti i paesi)
+>ALB|È nera e ha due teste, come sulla bandiera.
+>MEX|Sta su un cactus con un serpente: è la leggenda della fondazione di Città del Messico.
+>RUS|Ha due teste: guarda a est e a ovest.
+>PAN|È l'arpia, tra le aquile più potenti del mondo.
+>PHL|È l'aquila americana, ricordo di quando le governavano gli Stati Uniti.
+>IDN|È il Garuda, l'uccello del mito.
+>USA|È l'aquila di mare testabianca.
+>GHA|Sono due, dorate, e portano al collo una stella nera.
+>SLB|Sta su un ramo, in cima allo scudo, tra due fregate, uccelli marini.
+>NAM|È l'aquila pescatrice africana.
+>EGY|È l'aquila di Saladino, usata anche da Iraq e Yemen.
+>ZWE|È l'uccello di Zimbabwe, trovato scolpito nelle antiche rovine: forse un'aquila.

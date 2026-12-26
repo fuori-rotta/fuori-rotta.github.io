@@ -9,3 +9,5 @@ Triangolazione della mappa: earcut, licenza ISC. Copyright (c) 2016 Mapbox.
 Volo del razzo, immagini di pubblico dominio con colori ritoccati: Luna (NASA/GSFC, LRO), Marte (NASA/JPL/USGS, Viking), Stazione Spaziale (NASA, ISS-56), Giove (NASA/JPL/SSI, Cassini, PIA07782), Plutone e Arrokoth (NASA/JHUAPL/SwRI, New Horizons), asteroidi Bennu (NASA/Goddard/University of Arizona), Eros (NASA/JPL/JHUAPL) e Ida (NASA/JPL), Voyager (NASA/JPL), Nebulosa di Orione, Pleiadi e campo profondo (NASA, ESA, Hubble), Andromeda (NASA/JPL-Caltech, GALEX, PIA04921). Saturno, Urano, Nettuno, Eris e Sedna sono disegnati da noi.
 Suoni: creati dal gioco, nessuna registrazione.
 Caratteri: Figtree e Alegreya Sans SC, SIL Open Font License 1.1.
+Mammiferi (dove vivono gli animali): Mammal Diversity Database 2.5, licenza CC BY 4.0.
+Elenchi delle domande curiose: voci di Wikipedia in inglese, licenza CC BY-SA 4.0, indicate per ogni domanda in strumenti/curiose.txt.

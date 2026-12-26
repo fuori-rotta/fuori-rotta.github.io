@@ -172,6 +172,13 @@ const FAM=['cibo','musica','schermo','giochi','sport','animali','luoghi','genio'
 fs.readFileSync(path.join(__dirname,'pop.txt'),'utf8').trim().split(/\r?\n/).forEach(R=>{if(R[0]=='#')return;let[f,l,d,ok,t,n='']=R.split('|');ok=ok.split(' ');const s=EXTRA[f]||8+FAM.indexOf(f);if(s<8||!LV[l]||ok.some(o=>!P[o]))throw Error(R);
  if(/Natale è estate/.test(t))ok=[...new Set([...ok,...ids.filter(i=>P[i].geo.sud)])];
  ok.sort((a,b)=>P[b].fama-P[a].fama);const m=ok.length;const m3=m<3;(m3?U:Q).push({id:'pop-'+f+'-'+norm(t).replace(/[^A-Z0-9]/g,'').slice(-22)+ok[0],s,t,n,ok,liv:m<3?ok.map(()=>+d):ok.map((_,k)=>m<5?Math.round(k*4/(m-1)):Math.floor(k*5/m)),l:LV[l]});np++});
+// --- domande curiose con tante risposte (curiose.txt): c=1, per ora solo nell'Allenamento ---
+const CUR={};{let k;for(const R of fs.readFileSync(path.join(__dirname,'curiose.txt'),'utf8').trim().split(/\r?\n/)){if(R[0]=='#')continue;
+ if(R[0]=='>'){const[c,t]=R.slice(1).split('|');if(!k.ok.includes(c)||!t)throw Error(R);CUR[k.id][c]=t;continue}
+ const[i,f,l,t,n,sp,pp]=R.slice(1).split('|'),sor=new Set,s=EXTRA[f]||8+FAM.indexOf(f);if(s<8||!LV[l])throw Error(R);
+ const ok=[...new Set(pp.split(' ').map(c=>{if(c[0]=='*'){c=c.slice(1);sor.add(c)}if(!P[c])throw Error(i+' '+c);return c}))].sort((a,b)=>sor.has(a)-sor.has(b)||P[b].fama-P[a].fama),m=ok.length;
+ const z=m-sor.size,molte=sor.size>=m/5;// se le sorprese bastano per l'Introvabile, le altre si dividono le quattro rarita' sotto
+ k={id:'cur-'+i,s,t,n,ok,liv:ok.map((o,j)=>sor.has(o)?4:molte?Math.floor(j*4/z):Math.min(4,Math.floor(j*5/m))),l:LV[l],c:1};Q.push(k);CUR[k.id]=sp?{'*':sp}:{}}}
 // --- domande da guardare e da indovinare, una per paese ---
 const forme=J('forme.json');
 for(const i of ids){const p=P[i],k=posto[i],d=Math.min(4,Math.floor(k/36)),lv=(b,r,a0=0)=>(k<b?'b':'')+(k<r?'r':'')+(k>=a0?'a':''),uno=(s,id,t,l,x={})=>l&&U.push({id:id+i,s,t,n:'',ok:[i],liv:[d],l,...x});
@@ -211,10 +218,11 @@ fs.mkdirSync(path.join(R,'dati'),{recursive:true});
  const pop=L('perche-pop.txt',4);for(const q of U)if(q.id.startsWith('pop-')){const r=pop.filter(r=>r[0].split(' ').sort().join()==[...q.ok].sort().join()&&q.t.startsWith(r[1]));if(r.length!=1||SA.i[q.t])throw Error('spiegazione indizio: '+q.t);SA.i[q.t]=r[0][3]}
  for(const[c,...t]of L('perche-paesi.txt',5))SA.p[c]=t;for(const i of ids)if(!SA.p[i])throw Error('spiegazione paese '+i);
  for(const[k,c,t]of L('perche-domande.txt',3)){if(!Q.some(q=>q.id==k||q.t.startsWith(k))&&!/^lin-/.test(k))throw Error('spiegazione senza domanda: '+k);for(const x of c.split(' ')){if(x!='*'&&!P[x])throw Error(k+' '+x);(SA.d[k]??={})[x]=t}}
+ Object.assign(SA.d,CUR);
  for(const[c,g,a]of L('colonie.txt',3)){if(!P[c])throw Error(c);SA.c[c]=[g,+a]}
  fs.writeFileSync(path.join(R,'dati','sapere.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const SAPERE='+JSON.stringify(SA)+';\n')}
 fs.writeFileSync(path.join(R,'dati','paesi.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const PAESI='+JSON.stringify(paesi)+';\nexport const DOMANDE='+JSON.stringify(Q)+';\n');
 // delle spedizioni gia' uscite si conservano intere solo le domande che non esistono piu' uguali
 {const F=path.join(R,'dati/passate.js'),[testa,v]=fs.readFileSync(F,'utf8').split('export const VECCHIE='),ora=Object.fromEntries(Q.map(q=>[q.id,JSON.stringify(q)])),V=JSON.parse(v.trim().replace(/;$/,'')).filter(q=>ora[q.id]!=JSON.stringify(q));fs.writeFileSync(F,testa+'export const VECCHIE='+JSON.stringify(V)+';\n');console.log('domande vecchie conservate:',V.length)}
-console.log('domande',Q.length,'| bambini',Q.filter(q=>q.l.includes('b')).length,'ragazzi',Q.filter(q=>q.l.includes('r')).length,'adulti',Q.filter(q=>q.l.includes('a')).length);
+console.log('curiose',Q.filter(q=>q.c).length,'domande',Q.length,'| bambini',Q.filter(q=>q.l.includes('b')).length,'ragazzi',Q.filter(q=>q.l.includes('r')).length,'adulti',Q.filter(q=>q.l.includes('a')).length);
 if(process.argv[3])for(const q of Q)console.log(q.s,q.l,q.id,'|',q.t,'|',q.ok.length,q.ok.map((o,k)=>P[o].nome+q.liv[k]).join(', '));
