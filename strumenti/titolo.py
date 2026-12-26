@@ -65,3 +65,6 @@ i.putalpha(Image.fromarray((np.clip(r-2-np.hypot(x-r,y-r),0,1)*255).astype(np.ui
 # anello vuoto per la roulette: solo la luce, il centro e' trasparente
 im,al=buco(R0);L=im.shape[0]//2;y,x=np.mgrid[-L:L,-L:L];d=np.hypot(x,y);al=np.minimum(al,im.max(2)/255)*np.clip((d-97)/9,0,1)
 i=Image.fromarray(np.dstack([im,al*255]).clip(0,255).astype(np.uint8)).crop((L-240,L-240,L+240,L+240));i.save('img/anello.webp',quality=86,method=6)
+# buco nero intero per il tasto principale
+im,al=buco(R0);L=im.shape[0]//2
+i=Image.fromarray(np.dstack([im,al*255]).clip(0,255).astype(np.uint8)).crop((L-190,L-190,L+190,L+190)).resize((220,220),Image.LANCZOS);i.save('img/buco.webp',quality=88,method=6)

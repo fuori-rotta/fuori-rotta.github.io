@@ -1,7 +1,7 @@
 /* ===== 1. BASE ===== */
 @font-face{font-family:Figtree;src:url(fonts/figtree-ext.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF}
 @font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
-@font-face{font-family:Punte;src:url(fonts/alegreya-sc.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:Punte;src:url(fonts/alegreya-sc-bold.woff2) format("woff2");font-weight:700;font-display:swap}
 :root{
   --notte:#060d1c; --testo:#eef5ff; --tenue:#a6bad4; --scuro:#0a1428;
   --pannello:rgba(8,17,36,.93); --vetro:rgba(140,190,255,.1); --filo:rgba(120,196,255,.32);
@@ -29,28 +29,20 @@ h2{font:800 1.6rem/1.15 var(--titolo);letter-spacing:-.01em;text-wrap:balance}
 h4{font:800 1.15rem/1.2 var(--titolo);margin:1rem 0 .25rem}
 .nota{color:var(--tenue);font-size:.95rem;line-height:1.35}
 .scheda{position:relative;background:var(--pannello);border:1px solid var(--filo);border-radius:1.4rem;padding:1.15rem 1.25rem 1.25rem;box-shadow:0 1rem 3rem #02081866}
-/* tasti nello stile del titolo: linee morbide, filo azzurro; oro acceso solo sul tasto principale, uno per schermata */
-.btn,.livelli button{border:var(--spesso) solid transparent;border-radius:1.15rem;background:var(--dentro) padding-box,var(--bordo) border-box;box-shadow:none}
-.btn{font:900 1.32rem/1 var(--punte);letter-spacing:.02em;word-spacing:.1em;padding-block:.5rem .62rem;min-height:3.5rem}
-.vuoto,.livelli button{--spesso:1.5px;--bordo:linear-gradient(170deg,#b9ecff,#3aa2ff 45%,#1b5fc4 70%,#7fd4ff);--dentro:linear-gradient(180deg,#0c2148,#071330)}
-.vuoto{color:#e4f4ff;box-shadow:0 0 1rem #2f9dff4d}
-.pieno{--spesso:2.5px;--bordo:linear-gradient(100deg,#ffb347,#fff6dc 22%,#ffc565 45%,#ff9a3a 62%,#fff1c9 84%,#ffb347);
-  --dentro:radial-gradient(4.5rem 1.1rem at 0 58%,#ffe2a0d9,#ff9a3a59 45%,#ff9a3a00),radial-gradient(4.5rem 1.1rem at 100% 42%,#ffe2a0d9,#ff9a3a59 45%,#ff9a3a00),radial-gradient(75% 95% at 50% 50%,#04050b 45%,#2b1706 82%,#6a3c10);
-  color:#fff4da;text-shadow:0 0 .7rem #04050b,0 0 .25rem #04050b;box-shadow:0 0 1.3rem #ffae4a73}
-.pieno:active{--dentro:radial-gradient(75% 95% at 50% 50%,#1c0f04 20%,#7a4613 75%,#ffc565)}
-.vuoto:active{--dentro:linear-gradient(180deg,#1a4a8f,#0e2c5e)}
-.livelli{padding:0;border:0;border-radius:0;background:none;gap:.35rem}
-.livelli button{--bordo:linear-gradient(#2a4568,#2a4568);--dentro:linear-gradient(#071229,#071229);padding:.5rem .3rem .6rem}
-.livelli b{font:900 1.22rem/1.1 var(--punte);letter-spacing:.02em}
-.livelli button[aria-pressed=true]{--bordo:linear-gradient(170deg,#e2f8ff,#4fb4ff 50%,#a5e4ff);--dentro:radial-gradient(90% 120% at 50% 0,#2b7fd6,#103a78 60%,#0a2350);box-shadow:0 0 1rem #3aa2ff66}
-.livelli button[aria-pressed=true] span{color:#cfe8ff}
-.btn{padding-inline:1.5rem;transition:transform .1s,filter .15s}
-.btn:hover{filter:brightness(1.08)}
+/* tasti della stessa materia del titolo: pieni, lisci, senza bordo; il principale (uno per schermata) e' chiaro come le lettere e ha il buco nero in fondo */
+.btn{position:relative;min-height:3.5rem;padding:.5rem 1.5rem;border-radius:1.3rem;font:700 1.24rem/1.02 var(--punte);letter-spacing:.055em;word-spacing:.08em;text-transform:uppercase;text-align:center;transition:transform .1s,filter .15s}
+.pieno{--buco:4.9rem;padding-right:4.1rem;color:#0b2146;background:radial-gradient(circle at calc(100% - 1.95rem) 50%,#ffb84d 1.2rem,#ffd793 2.1rem,#fff1d2b3 3.2rem,#fff1d200 5.4rem),linear-gradient(#fff 8%,#e3f2ff 48%,#8cc1f5);box-shadow:0 .3rem 1.4rem #02081899}
+.pieno::after{content:"";position:absolute;right:calc(1.95rem - var(--buco)/2);top:50%;width:var(--buco);height:var(--buco);translate:0 -50%;background:url(img/buco.webp?v=20) center/100% no-repeat;pointer-events:none}
+.vuoto{color:#e9f5ff;background:linear-gradient(#3b6295e6,#203f6ce6);box-shadow:0 .3rem 1.2rem #02081880}
+.btn:hover{filter:brightness(1.06)}
 .btn:active{transform:scale(.97)}
-.btn:disabled{--spesso:1.5px;--bordo:linear-gradient(#2a4568,#2a4568);--dentro:linear-gradient(#0a1830,#0a1830);box-shadow:none;color:#8096b3;text-shadow:none;cursor:default;filter:none;transform:none}
-.livelli{display:grid;grid-template-columns:repeat(3,1fr);margin:0 0 1rem}
-.livelli button{display:flex;flex-direction:column;align-items:center;line-height:1.2;color:var(--tenue)}
-.livelli button[aria-pressed=true]{color:#fff}
+.pieno:active::after{scale:1.12}
+.btn:disabled{background:#1a2f52;box-shadow:none;color:#8ba3c4;cursor:default;filter:none;transform:none}
+.btn:disabled::after{opacity:.22;filter:grayscale(1)}
+.livelli{display:grid;grid-template-columns:repeat(3,1fr);gap:.35rem;margin:0 0 1rem}
+.livelli button{display:flex;flex-direction:column;align-items:center;line-height:1.2;color:#b9cde6;padding:.5rem .3rem .55rem;border-radius:1.15rem}
+.livelli b{font:700 1.16rem/1.1 var(--punte);letter-spacing:.05em;text-transform:uppercase}
+.livelli button[aria-pressed=true]{color:#0b2146;background:linear-gradient(#fff 8%,#e3f2ff 48%,#a5d0f8);box-shadow:0 .2rem 1rem #02081880}
 .tondo{width:2.75rem;height:2.75rem;border-radius:50%;display:grid;place-items:center;flex:none}
 .tondo:active{transform:scale(.93)}
 .tondo svg{width:1.25rem;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
@@ -62,16 +54,17 @@ h4{font:800 1.15rem/1.2 var(--titolo);margin:1rem 0 .25rem}
 #home{z-index:1}
 [data-scopri] #home::before{opacity:0}
 #pannello .tasti{flex-wrap:nowrap}
-#pannello .btn{flex:1 1 auto;padding-inline:.7rem;white-space:nowrap}
+#pannello .btn{flex:1 1 auto;padding-left:1.1rem;white-space:nowrap}
+#pannello .vuoto{flex:0 1 auto;padding-inline:1rem}
 #pannello .nota{margin-top:.8rem}
 #dritta{display:none;z-index:2;position:absolute;background:#0a1428b8;border:1px solid var(--filo);border-radius:2rem;padding:.45rem 1rem;font:600 1rem/1.25 var(--titolo);pointer-events:none;animation:onda2 2.6s ease-in-out infinite}
 @keyframes onda2{50%{transform:translateY(-.35rem)}}
 body[data-vista=home] #dritta{display:block}
 body[data-vista=home] #dritta{border:0;border-radius:0;padding-inline:2.4rem;color:#cfe8ff;background:linear-gradient(90deg,#050b1900,#050b19d9 22% 78%,#050b1900)}
-.tondo{border:1.5px solid #6cc4ffb3;background:#071330e6;color:#cfeeff;box-shadow:0 0 .7rem #2f9dff59}
+.tondo{background:linear-gradient(#3b6295f2,#203f6cf2);color:#f2f9ff;box-shadow:0 .2rem .8rem #02081880}
 #home .coppia{border-top:0;background:linear-gradient(90deg,#5dbcff00,#7fd4ffb3 50%,#5dbcff00) top/100% 1px no-repeat}
 #home .mio-viaggio+.mio-viaggio{border-left:0;background:linear-gradient(#5dbcff00,#7fd4ff80 50%,#5dbcff00) left/1px 100% no-repeat}
-#home .mio-viaggio b{font:900 1.24rem/1.1 var(--punte);letter-spacing:.01em}
+#home .mio-viaggio b{font:700 1.2rem/1.1 var(--punte);letter-spacing:.03em}
 #home .mio-viaggio svg{rotate:none;width:2.1rem;margin:0;filter:drop-shadow(0 0 .3rem #2f9dff80)}
 /* scheda di un paese */
 #paese{display:none;overflow-y:auto;overscroll-behavior:contain}
@@ -128,7 +121,7 @@ dd{margin:0;font-weight:800;line-height:1.2}
 .finestra{position:relative;overflow:hidden;height:9.6em;border:1.5px solid var(--ora);border-radius:1.6rem;background:radial-gradient(circle at 50% 4.1em,#0e2450,#071330 9em,#050b19);box-shadow:0 0 1.6rem #02081899}
 .finestra::before,.finestra::after{content:"";position:absolute;pointer-events:none}
 .finestra::before{left:50%;top:4.1em;width:5.7em;height:5.7em;margin:-2.85em;border-radius:50%;background:#020308;box-shadow:0 0 2.6em .3em var(--ora)}
-.finestra::after{inset:0;background:url(img/anello.webp?v=19) 50% calc(4.1em - 6.5em)/13em 13em no-repeat,linear-gradient(90deg,#050b19 2%,#050b1900 26% 74%,#050b19 98%)}
+.finestra::after{inset:0;background:url(img/anello.webp?v=20) 50% calc(4.1em - 6.5em)/13em 13em no-repeat,linear-gradient(90deg,#050b19 2%,#050b1900 26% 74%,#050b19 98%)}
 .nastro{position:absolute;left:50%;top:1.5em;display:flex;gap:.2em;will-change:transform}
 .tessera{width:7.3em;flex:none;display:flex;flex-direction:column-reverse;align-items:center;gap:1em;color:var(--c)}
 .tessera span{width:5.2em;height:5.2em;border-radius:50%;display:grid;place-items:center;border:.09em solid var(--c);background:radial-gradient(circle at 50% 30%,#14305f,#071330 70%);box-shadow:inset 0 0 1.1em -.2em var(--c)}
@@ -155,7 +148,7 @@ dd{margin:0;font-weight:800;line-height:1.2}
 .dati{color:var(--tenue);font-size:.95rem}
 .altre{margin:.9rem 0 .5rem;font:800 1.15rem/1.2 var(--titolo)}
 .elenco{display:flex;flex-wrap:wrap;gap:.4rem;padding:0;list-style:none}
-.elenco button{padding:.25rem .7rem;min-height:2.3rem;border-radius:1.2rem;background:var(--vetro);border:1px solid var(--filo);font-size:.95rem;font-weight:700;display:flex;align-items:center;gap:.4rem}
+.elenco button{padding:.25rem .7rem;min-height:2.3rem;border-radius:1.1rem;background:var(--vetro);font-size:.95rem;font-weight:700;display:flex;align-items:center;gap:.4rem}
 .elenco button::before{content:"";width:.8rem;height:.8rem;border-radius:50%;background:var(--c);border:1px solid var(--filo)}
 .piede{position:sticky;bottom:0;background:linear-gradient(transparent,var(--scuro) .8rem);padding:1rem 0 1rem;margin-top:.2rem}
 .esito .btn{width:100%}
@@ -218,6 +211,10 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 .insieme svg{width:3rem;flex:none}
 .insieme b{display:block;font:800 1.1rem/1.15 var(--titolo);color:var(--sole)}
 #finale strong{font-weight:800;color:var(--sole)}
+#finale .tasti{flex-wrap:nowrap;gap:.6rem}
+#finale .btn{font-size:1.1rem}
+#finale .pieno{padding-left:1.1rem;flex:1 1 auto}
+#finale .vuoto{padding-inline:.9rem;flex:1 0 min-content}
 #finale h4{margin:.8rem 0 .4rem}
 .imprese{list-style:none;padding:0;display:grid;gap:.4rem}
 .imprese li{display:grid;grid-template-columns:2.6rem 1fr;gap:.7rem;align-items:center}
@@ -240,17 +237,18 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 .griglia i{font-style:normal;font-size:.85rem;font-weight:800;color:var(--tenue)}
 .griglia button,.griglia span{min-width:0;height:3.5rem;padding:0;border-radius:.8rem;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
 .griglia .fuori{color:#5d7391;font-weight:600}
-.griglia button{border:1px solid var(--filo);background:var(--vetro)}
+.griglia button{background:linear-gradient(#5b97d6,#2f69ab);color:#fff}
 .griglia button:active{transform:translateY(.12rem)}
 .griglia b{font:800 1.2rem/1.1 var(--titolo)}
 .griglia small{font-size:.76rem;font-weight:800;color:var(--sole)}
-.griglia .fatta{background:#2a6fb866;border-color:#7cc6ff66;color:#fff}
+.griglia .fatta{background:#1a305499;color:#dbe8f8}
+.griglia button:not(.fatta,.ora) small{color:#eaf5ff}
 .griglia .fatta small{color:var(--sole);font-size:.95rem}
-.griglia .aperta{border:1.5px solid #6cc4ff;background:#0c2148;color:#fff;box-shadow:0 0 .6rem #2f9dff40}
-.griglia .ora{border:2px solid transparent;background:radial-gradient(75% 85% at 50% 50%,#04050b 40%,#2b1706 82%,#6a3c10) padding-box,linear-gradient(120deg,#ffb347,#fff6dc 30%,#ff9a3a 65%,#ffe2a0) border-box;color:#fff4da;box-shadow:0 0 .9rem #ffae4a73}
-.griglia .aperta small{color:#a5e4ff}
-.griglia .ora small{color:var(--sole)}
-.griglia .oggi{box-shadow:0 0 0 .18rem var(--scuro),0 0 0 .28rem var(--forte)}
+.griglia .aperta{background:linear-gradient(#5f9fe0,#2f6bb0);color:#fff}
+.griglia .ora{background:radial-gradient(circle at 50% 118%,#ffb84d,#ffe0a6 38%,#fff1d200 72%),linear-gradient(#fff,#e3f2ff);color:#0b2146}
+.griglia .aperta small{color:#e3f2ff}
+.griglia .ora small{color:#6a3c00}
+.griglia .oggi{box-shadow:0 0 0 .13rem var(--sole),0 0 .9rem #ffc56566}
 #viaggio,#calendario{position:absolute;inset:0;z-index:4;display:grid;place-items:center;padding:1rem;background:#040a18b3}
 #calendario .scheda{width:min(33rem,100%)}
 #viaggio .scheda{width:min(44rem,100%)}
@@ -278,8 +276,8 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 #viaggio ol li{width:.48rem;height:.48rem;border-radius:50%;background:#ffffff38}
 #viaggio ol li.presa{background:var(--sole)}
 .fogli{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:.9rem 0 .2rem}
-.fogli button,.ancora{min-height:2.8rem;padding:.3rem .5rem;border:1px solid var(--filo);border-radius:1.15rem;background:#071229;font-size:1.08rem;line-height:1.1}
-.fogli button[aria-pressed=true]{border:1.5px solid transparent;background:radial-gradient(90% 120% at 50% 0,#2b7fd6,#103a78 60%,#0a2350) padding-box,linear-gradient(170deg,#e2f8ff,#4fb4ff 50%,#a5e4ff) border-box;box-shadow:0 0 1rem #3aa2ff66}
+.fogli button,.ancora{min-height:2.8rem;padding:.3rem .5rem;border-radius:1.15rem;background:#1a305499;color:#cfe0f5;font-size:1.05rem;line-height:1.1}
+.fogli button[aria-pressed=true]{color:#0b2146;background:linear-gradient(#fff 8%,#e3f2ff 48%,#a5d0f8)}
 .ancora{width:100%;margin-top:.6rem}
 .giorno{width:100%;text-align:left;display:grid;grid-template-columns:2.6rem 2.9rem 1fr auto;align-items:center;gap:.7rem;padding:.4rem .9rem .4rem .7rem;margin-top:.4rem;border-radius:1rem;background:var(--vetro)}
 .giorno time{text-align:center;font-size:.82rem;line-height:1.1;color:var(--tenue)}
@@ -292,12 +290,12 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 #viaggio li b{font:800 1.05rem/1.1 var(--titolo)}
 #viaggio li span{font-size:.84rem;color:var(--tenue);line-height:1.2;margin-top:.15rem}
 /* titoletti col carattere del titolo; domande, spiegazioni e numeri che scorrono restano in Figtree */
-h4,.famiglia,.chi h3,.traguardo h3,.mese h3,#viaggio h2,#calendario h2,.perche b,.altre,.tessera b,.rarita,.riepilogo b,.insieme b,.imprese b,.sosta b,.percorso small,.giorno p b,#viaggio li b,.fogli button,.ancora{font-family:var(--punte);font-weight:900;letter-spacing:.015em;word-spacing:.08em;font-variant-numeric:lining-nums}
+h4,.famiglia,.chi h3,.traguardo h3,.mese h3,#viaggio h2,#calendario h2,.perche b,.altre,.tessera b,.rarita,.riepilogo b,.insieme b,.imprese b,.sosta b,.percorso small,.giorno p b,#viaggio li b,.fogli button,.ancora{font-family:var(--punte);font-weight:700;letter-spacing:.03em;word-spacing:.08em;font-variant-numeric:lining-nums}
 .famiglia{font-size:1.08rem}
 .chi h3{font-size:1.7rem}
 #viaggio h2,#calendario h2{font-size:1.85rem}
 /* linguetta che riduce la domanda: serve solo sul telefono e sul tablet dritti */
-.piega{display:none;position:absolute;left:50%;bottom:-1.15rem;translate:-50% 0;z-index:1;width:4.2rem;height:1.9rem;border:1px solid var(--filo);border-radius:1rem;background:#1a3157;place-items:center}
+.piega{display:none;position:absolute;left:50%;bottom:-1.15rem;translate:-50% 0;z-index:1;width:4.2rem;height:1.9rem;border-radius:1rem;background:linear-gradient(#3b6295,#203f6c);place-items:center}
 .piega svg{width:1.3rem;fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
 
 /* ===== 2. DESKTOP (stile predefinito) ===== */
@@ -319,7 +317,7 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
 
 /* ===== 3. TABLET (441 - 1049.98px) ===== */
 @media (max-width:1049.98px) and (orientation:landscape){
-  #home .btn{font-size:1.14rem;padding-inline:.6rem}
+  #home .btn{font-size:1.08rem}
   #home .tasti{gap:.5rem}
   .sosta svg{width:6.4rem}
   .sosta b{font-size:1.1rem}
@@ -366,6 +364,9 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   #fine{left:1.25rem;right:1.25rem;width:auto;top:32%;bottom:calc(1.25rem + var(--sicuro-giu))}
   body[data-vista=fine] #fine{align-items:flex-end}
 }
+@media (min-width:441px) and (max-width:1049.98px) and (orientation:portrait){
+  #b-oggi br{display:none}
+}
 /* telefono ruotato */
 @media (max-width:980px) and (orientation:landscape){
   #logo{width:min(13.5rem,54vh)}
@@ -382,7 +383,9 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   .medaglia{width:4rem;height:4rem;padding:.45rem}
   .traguardo h3{font-size:1.25rem}
   #home-nota{font-size:.85rem}
-  #home .btn{padding-inline:.6rem;font-size:1.1rem;min-height:3rem}
+  #home .btn{font-size:1.02rem;min-height:3.1rem;letter-spacing:.04em}
+  #home .pieno{padding-left:.9rem}
+  #home .vuoto{padding-inline:.8rem}
   #home .tasti{gap:.5rem}
   #dritta{top:.7rem;right:4.4rem;font-size:.95rem}
   .famiglia{font-size:.9rem;margin-bottom:.3rem}
@@ -411,13 +414,17 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   .finestra{font-size:.76rem}
   [data-fase=esito] #nota,[data-fase=esito] #famiglia{display:none}
   [data-fase=esito] h2{font-size:1.08rem}
-  [data-fase=esito] .btn{min-height:2.8rem;font-size:1.1rem}
+  [data-fase=esito] .btn{min-height:2.8rem;font-size:1rem;letter-spacing:.03em;padding-left:.8rem}
+  .pieno{--buco:4.2rem;padding-right:3.6rem}
 }
 
 /* ===== 4. MOBILE (fino a 440px) ===== */
 @media (max-width:440px){
   .fogli button{font-size:.94rem;letter-spacing:0}
   body[data-vista=home] #dritta{padding-inline:1rem}
+  #finale .btn{font-size:clamp(.96rem,4.4vw,1.1rem);letter-spacing:.03em}
+  #finale .pieno{padding-left:.8rem;padding-right:3.8rem}
+  #finale .vuoto{padding-inline:.6rem}
   #home{left:1.1rem;right:1.1rem;top:calc(1rem + var(--sicuro-su));bottom:calc(.75rem + var(--sicuro-giu))}
   .motto{font-size:1rem;margin-bottom:.7rem}
   .livelli{margin-bottom:.8rem}
@@ -426,7 +433,9 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   .mio-viaggio svg{width:2.2rem}
   .mio-viaggio svg.dritto{width:1.6rem}
   .mio-viaggio+.mio-viaggio{padding-left:.8rem}
-  #home .btn{padding-inline:.7rem;font-size:clamp(1.06rem,4.75vw,1.3rem);min-height:3.3rem}
+  #home .btn{font-size:clamp(1rem,4.5vw,1.2rem);min-height:3.4rem;letter-spacing:.04em}
+  #home .pieno{padding-left:.9rem}
+  #home .vuoto{padding-inline:.8rem}
   #home .tasti{gap:.5rem}
   #home .mio-viaggio b{font-size:1.16rem}
   #home .mio-viaggio svg{width:1.9rem}
@@ -455,8 +464,6 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   .righe p{padding:.2rem .65rem;font-size:.98rem;line-height:1.2}
   .bandierine img,.forme canvas{width:calc((100% - 1.2rem)/3);max-width:5.6rem}
   .bandierine,.forme{gap:.45rem}
-  #finale .tasti{flex-wrap:nowrap}
-  #finale .tasti .btn{flex:1 1 auto;padding-inline:.8rem}
   .riepilogo button{padding-block:.35rem .4rem}
   [data-fase=esito] #famiglia{display:none}
 }
