@@ -1,4 +1,4 @@
-# codice|bandiera|nome|paese a cui appartiene|zona|capoluogo|superficie km²|abitanti (vuoto se non lo so)|testo
+# codice|bandiera|nome|paese a cui appartiene|zona|capoluogo|superficie km²|abitanti (vuoto se non ci vive nessuno stabilmente)|testo
 GRL|gl|Groenlandia|DNK|America del Nord|Nuuk|2166086|56831|È l'isola più grande del mondo, coperta quasi tutta di ghiaccio. Ha un governo suo, ma fa parte del Regno di Danimarca.
 FRO|fo|Isole Fær Øer|DNK|Europa|Tórshavn|1393|54862|Il nome vuol dire probabilmente "isole delle pecore". Hanno un governo e una nazionale di calcio propri.
 PRI|pr|Porto Rico|USA|America del Nord|San Juan|8870|3184835|Fu spagnola fino al 1898, poi passò agli Stati Uniti. Gli abitanti sono cittadini americani e parlano soprattutto spagnolo.
@@ -9,33 +9,33 @@ ASM|as|Samoa Americane|USA|Oceania|Pago Pago|199|46029|Sono la parte orientale d
 UMI|um|Isole minori degli Stati Uniti|USA|Oceania||34||Piccole isole sparse, quasi tutte nel Pacifico, senza abitanti fissi. Tra loro c'è l'atollo di Midway, celebre per la battaglia del 1942.
 NCL|nc|Nuova Caledonia|FRA|Oceania|Nouméa|18575|295333|La sua laguna è patrimonio dell'umanità. In tre referendum, dal 2018 al 2021, ha scelto di restare francese.
 PYF|pf|Polinesia francese|FRA|Oceania|Papeete|4167|282465|Oltre cento isole nel Pacifico, tra cui Tahiti e Bora Bora. Qui visse e dipinse Paul Gauguin.
-WLF|wf|Wallis e Futuna|FRA|Oceania|Mata-Utu|142||In queste isole esistono ancora tre re tradizionali, riconosciuti dalla Francia.
-SPM|pm|Saint-Pierre e Miquelon|FRA|America del Nord|Saint-Pierre|242||È quello che resta dell'impero francese in Nord America, a pochi chilometri dal Canada.
+WLF|wf|Wallis e Futuna|FRA|Oceania|Mata-Utu|142|11620|In queste isole esistono ancora tre re tradizionali, riconosciuti dalla Francia.
+SPM|pm|Saint-Pierre e Miquelon|FRA|America del Nord|Saint-Pierre|242|5819|È quello che resta dell'impero francese in Nord America, a pochi chilometri dal Canada.
 MAF|mf|Saint-Martin|FRA|America del Nord|Marigot|53|24941|È la metà francese di un'isola divisa in due: l'altra metà è olandese.
-BLM|bl|Saint-Barthélemy|FRA|America del Nord|Gustavia|21||Fu svedese per quasi un secolo: il capoluogo porta il nome del re Gustavo III.
+BLM|bl|Saint-Barthélemy|FRA|America del Nord|Gustavia|21|10562|Fu svedese per quasi un secolo: il capoluogo porta il nome del re Gustavo III.
 ATF|tf|Terre australi francesi|FRA|Africa|Port-aux-Français|7747||Isole fredde e ventose nell'oceano Indiano, abitate solo da scienziati, pinguini e foche.
 SXM|sx|Sint Maarten|NLD|America del Nord|Philipsburg|34|43923|È la metà olandese dell'isola. Gli aerei atterrano passando bassissimi sopra la spiaggia di Maho.
 CUW|cw|Curaçao|NLD|America del Nord|Willemstad|444|157060|È famosa per le case colorate del porto e per il liquore blu che porta il suo nome.
 ABW|aw|Aruba|NLD|America del Nord|Oranjestad|180|109545|Isola asciutta e ventosa a pochi chilometri dal Venezuela, con un governo proprio.
 GIB|gi|Gibilterra|GBR|Europa|Gibilterra|6|40126|Rocca britannica dal 1713, rivendicata dalla Spagna. Ci vivono le uniche scimmie selvatiche d'Europa.
-JEY|je|Jersey|GBR|Europa|Saint Helier|116||Isola vicinissima alla Francia che dipende dalla Corona britannica, con leggi proprie.
-GGY|gg|Guernsey|GBR|Europa|Saint Peter Port|78||Isola della Manica che dipende dalla Corona britannica. Qui Victor Hugo, in esilio, finì "I miserabili".
+JEY|je|Jersey|GBR|Europa|Saint Helier|116|104540|Isola vicinissima alla Francia che dipende dalla Corona britannica, con leggi proprie.
+GGY|gg|Guernsey|GBR|Europa|Saint Peter Port|78|64781|Isola della Manica che dipende dalla Corona britannica. Qui Victor Hugo, in esilio, finì "I miserabili".
 IMN|im|Isola di Man|GBR|Europa|Douglas|572|84118|Ha uno dei parlamenti più antichi del mondo e una gara di moto pericolosissima, il Tourist Trophy.
 BMU|bm|Bermuda|GBR|America del Nord|Hamilton|54|64555|Isole dell'Atlantico che danno il nome al famoso Triangolo delle Bermude.
 CYM|ky|Isole Cayman|GBR|America del Nord|George Town|264|75844|Tre isole note per le banche e per le razze con cui si nuota in acqua bassa.
 TCA|tc|Isole Turks e Caicos|GBR|America del Nord|Cockburn Town|948|46855|Isole di sabbia bianca a sud-est delle Bahamas.
 VGB|vg|Isole Vergini britanniche|GBR|America del Nord|Road Town|151|39732|Fu Cristoforo Colombo a dare il nome alle Vergini, in onore di sant'Orsola e delle sue compagne.
-AIA|ai|Anguilla|GBR|America del Nord|The Valley|91||È lunga e sottile: il nome viene proprio da "anguilla".
-MSR|ms|Montserrat|GBR|America del Nord|Plymouth|102||Nel 1997 il vulcano Soufrière Hills seppellì il capoluogo Plymouth, che oggi è una città fantasma.
-SHN|sh|Sant'Elena|GBR|Africa|Jamestown|394||Qui Napoleone passò gli ultimi anni in esilio e morì nel 1821.
-FLK|fk|Isole Falkland|GBR|America del Sud|Stanley|12173||Le amministra il Regno Unito, ma l'Argentina le rivendica e le chiama Malvinas. Nel 1982 fu guerra.
+AIA|ai|Anguilla|GBR|America del Nord|The Valley|91|16010|È lunga e sottile: il nome viene proprio da "anguilla".
+MSR|ms|Montserrat|GBR|America del Nord|Plymouth|102|4386|Nel 1997 il vulcano Soufrière Hills seppellì il capoluogo Plymouth, che oggi è una città fantasma.
+SHN|sh|Sant'Elena|GBR|Africa|Jamestown|394|5651|Qui Napoleone passò gli ultimi anni in esilio e morì nel 1821.
+FLK|fk|Isole Falkland|GBR|America del Sud|Stanley|12173|3662|Le amministra il Regno Unito, ma l'Argentina le rivendica e le chiama Malvinas. Nel 1982 fu guerra.
 SGS|gs|Georgia del Sud|GBR|America del Sud|King Edward Point|3903||Ci vivono enormi colonie di pinguini reali. Qui è sepolto l'esploratore Ernest Shackleton.
 IOT|io|Territorio britannico dell'oceano Indiano|GBR|Asia|Diego Garcia|60||Sono le isole Chagos, con una grande base militare. Le rivendica Mauritius.
-PCN|pn|Isole Pitcairn|GBR|Oceania|Adamstown|47||Ci vivono poche decine di persone, in gran parte discendenti degli ammutinati del Bounty.
-COK|ck|Isole Cook|NZL|Oceania|Avarua|236||Si governano da sole, in libera associazione con la Nuova Zelanda. Portano il nome del capitano James Cook.
-NIU|nu|Niue|NZL|Oceania|Alofi|260||Un'unica isola di corallo che si governa da sola, in libera associazione con la Nuova Zelanda.
-NFK|nf|Isola Norfolk|AUS|Oceania|Kingston|36||Fu una durissima colonia penale. Il suo pino altissimo è anche sulla bandiera.
-IOA|cx|Isola di Natale e Isole Cocos|AUS|Asia||149||Sull'Isola di Natale ogni anno milioni di granchi rossi attraversano le strade per andare al mare.
+PCN|pn|Isole Pitcairn|GBR|Oceania|Adamstown|47|35|Ci vivono poche decine di persone, in gran parte discendenti degli ammutinati del Bounty.
+COK|ck|Isole Cook|NZL|Oceania|Avarua|236|15040|Si governano da sole, in libera associazione con la Nuova Zelanda. Portano il nome del capitano James Cook.
+NIU|nu|Niue|NZL|Oceania|Alofi|260|1681|Un'unica isola di corallo che si governa da sola, in libera associazione con la Nuova Zelanda.
+NFK|nf|Isola Norfolk|AUS|Oceania|Kingston|36|2188|Fu una durissima colonia penale. Il suo pino altissimo è anche sulla bandiera.
+IOA|cx|Isola di Natale e Isole Cocos|AUS|Asia||149|2285|Sull'Isola di Natale ogni anno milioni di granchi rossi attraversano le strade per andare al mare.
 HMD|hm|Isole Heard e McDonald|AUS|Oceania||412||Isole disabitate vicino all'Antartide, con un vulcano attivo.
 HKG|hk|Hong Kong|CHN|Asia|Hong Kong|1104|7498900|Fu colonia britannica fino al 1997, quando tornò alla Cina. Ha moneta e regole proprie.
 MAC|mo|Macao|CHN|Asia|Macao|30|685900|Fu portoghese per oltre quattro secoli, fino al 1999. Oggi è una capitale mondiale dei casinò.

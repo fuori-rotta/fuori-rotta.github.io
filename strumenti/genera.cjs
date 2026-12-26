@@ -28,6 +28,8 @@ const cont={Europe:'Europa',Asia:'Asia',Africa:'Africa',Americas:'America',Ocean
 for(const p of Object.values(P))p.cont=[cont[p.reg]];
 for(const i of['RUS','TUR','CYP','GEO','ARM','AZE','KAZ'])P[i].cont=['Europa','Asia'];P.EGY.cont=['Africa','Asia'];
 const L=s=>s.split(' ');
+// articoli dei territori, per le frasi
+const ART={GRL:'la',FRO:'le',VIR:'le',MNP:'le',ASM:'le',UMI:'le',NCL:'la',PYF:'la',ATF:'le',IMN:"l'",BMU:'le',CYM:'le',TCA:'le',VGB:'le',FLK:'le',SGS:'la',IOT:'il',PCN:'le',COK:'le',NFK:"l'",IOA:"l'",HMD:'le'};
 const isole=L('ATG BHS BHR BRB BRN CPV COM CUB CYP DMA DOM FJI GRD HTI ISL IDN IRL JAM JPN KIR MDG MDV MLT MHL MUS FSM NRU NZL PLW PNG PHL KNA LCA VCT WSM STP SYC SGP SLB LKA TLS TON TTO TUV GBR VUT TWN');
 const LISTE={
  med:L('ESP FRA MCO ITA SVN HRV BIH MNE ALB GRC TUR CYP SYR LBN ISR EGY LBY TUN DZA MAR MLT'),
@@ -59,8 +61,9 @@ Object.assign(LISTE,{
  sole:L('ARG URY JPN MKD KGZ KAZ PHL NAM RWA MWI ATG NPL TWN KIR NER BGD ECU BOL SLV MNG CRI'),animale:L('ALB EGY MEX MDA MNE SRB ZMB KAZ KIR PNG UGA DMA ZWE ECU BOL GTM LKA BTN AND ESP HRV FJI PRY VEN PER'),
  arancio:L('IND CIV IRL NER ARM CYP ZMB BTN LKA MHL')});
 const CAT=['confini','continenti','nomi','capitali','numeri','natura','bandiere','mondo'];
-const Q=[],visti=new Map(),v=f=>ids.filter(i=>f(P[i])),scarti=[];
-const add=(slot,id,t,ok,nota='',max=75)=>{ok=[...new Set(ok)];for(const o of ok)if(!P[o])throw Error(id+o);
+let ULT=null;const REGOLE={}; // la regola di ogni domanda classica, da riprovare sui territori
+const Q=[],visti=new Map(),v=f=>{ULT=f;return ids.filter(i=>f(P[i]))},scarti=[];
+const add=(slot,id,t,ok,nota='',max=75)=>{REGOLE[id]=ULT;ULT=null;ok=[...new Set(ok)];for(const o of ok)if(!P[o])throw Error(id+o);
  // dal più noto al meno noto, in cinque fasce
  ok.sort((a,b)=>P[b].fama-P[a].fama);const n=ok.length,k=ok.join();if(n<3||n>max||visti.has(k)){scarti.push(id);return}visti.set(k,id);
  const liv=ok.map((_,k)=>n<5?Math.round(k*4/(n-1)):Math.floor(k*5/n));Q.push({id,s:slot,t,n:nota.trim(),ok,liv})};
@@ -204,8 +207,30 @@ for(const lv of'bra'){for(const s of[8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,
 {const buone=Q.filter(q=>new Set(q.liv).size==5);console.log('scartate perché senza tutte le rarità:',Q.length-buone.length);Q.length=0;Q.push(...buone)}
 const dop=new Set;for(const q of Q){if(dop.has(q.id))throw Error('id doppio '+q.id);dop.add(q.id)}
 const storie=Object.fromEntries(fs.readFileSync(path.join(__dirname,'storie.txt'),'utf8').trim().split(/\r?\n/).map(l=>l.split('|')));for(const i of ids)if(!storie[i])throw Error('storia '+i);
-// --- territori: non sono Stati, in partita valgono come il paese a cui appartengono ---
-const terr=fs.readFileSync(path.join(__dirname,'territori.txt'),'utf8').trim().split(/\r?\n/).filter(l=>l[0]!='#').map(l=>{const[id,f,n,s,z,c,m,p,u]=l.split('|');if(!P[s]||P[id]||!u||!fs.existsSync(path.join(R,'bandiere',f+'.svg')))throw Error('territorio '+l);return{id,f,n,s,z,c,m:+m,p:+p||0,u}});
+// --- territori: non sono Stati, ma in partita contano due volte: da soli e come il paese a cui appartengono (basta che una delle due sia vera) ---
+const terr=fs.readFileSync(path.join(__dirname,'territori.txt'),'utf8').trim().split(/\r?\n/).filter(l=>l[0]!='#').map(l=>{const[id,f,n,s,z,c,m,p,u]=l.split('|');if(!P[s]||P[id]||!u||!fs.existsSync(path.join(R,'bandiere',f+'.svg')))throw Error('territorio '+l);return{id,f,n,a:ART[id]||'',s,z,c,m:+m,p:+p||0,u}});
+const TP={},TE={},AG={},FT={};
+{const LT={isole:terr.map(t=>t.id).filter(i=>!L('GIB HKG MAC').includes(i)),re:terr.filter(t=>LISTE.re.includes(t.s)).map(t=>t.id),sinistra:[...L('HKG MAC VIR'),...terr.filter(t=>L('GBR AUS NZL').includes(t.s)&&!L('GIB IOT').includes(t.id)).map(t=>t.id)],ue:['MAF'],euro:L('SPM MAF BLM ATF'),nato:L('GRL FRO BMU GIB')};
+ const BT=J('bandiere-territori.json'),XY=J('capitali-territori.json'),CONT={GRL:['America'],IOT:['Asia'],ATF:['Africa']},VIC={GIB:['ESP'],SXM:['FRA'],MAF:['NLD'],HKG:['CHN'],MAC:['CHN']};
+ for(const t of terr){const c=C[t.id=='IOA'?'CXR':t.id],xy=XY[t.id];TP[t.id]={id:t.id,nome:t.n,art:t.a,cap:xy?[t.c]:[''],area:t.m,pop:t.p,mare:true,cont:CONT[t.id]||[t.z.split(' ')[0]],lingue:Object.keys(c.languages||{}),conf:VIC[t.id]||[],val:Object.values(c.currencies||{}).map(x=>x.name.toLowerCase()).join(),mon:Object.keys(c.currencies||{}),col:BT[t.f],geo:{polare:t.id=='GRL'?1:0,sud:L('ASM NCL PYF WLF ATF SHN FLK SGS IOT PCN COK NIU NFK IOA HMD').includes(t.id)?1:0},xy:xy||[NaN,NaN]}}
+ const da={isole,...LISTE};for(const k in LT)da[k].push(...LT[k]);
+ // liste chiuse: si dicono a mano
+ const MANO={med:'GIB',caraibi:'PRI VIR MAF BLM SXM CUW ABW CYM TCA VGB AIA MSR',atlaf:'SHN',indaf:'ATF',exspagna:'PRI GUM MNP',exporto:'MAC',sinistra:LT.sinistra.join(' '),sole:'GRL SXM NCL PYF',animale:'SHN SXM ASM VIR BMU JEY FLK AIA TCA CYM IOT SGS',natonoue:'GRL FRO','conf-ESP':'GIB','confs-ESP':'GIB','conf-CHN':'HKG MAC','confs-CHN':'HKG MAC',re:LT.re.join(' ')};
+ const buona=q=>q.c||q.r||q.id.startsWith('pop-')?null:REGOLE[q.id];
+ for(const q of Q){const f=buona(q),mano=MANO[q.id];if(!f&&!mano)continue;const cap=/capitale/.test(q.t);
+  const si=terr.filter(t=>!q.ok.includes(t.s)&&(mano?mano.split(' ').includes(t.id):(!cap||TP[t.id].cap[0])&&f(TP[t.id]))).map(t=>t.id);if(si.length)TE[q.id]={[si.join(' ')]:''};
+  // il paese con i suoi territori: conta solo per le grandezze (la Danimarca con la Groenlandia)
+  if(f&&/grande|km²/.test(q.t))for(const s of['DNK'])if(!q.ok.includes(s)&&q.id!='grande-'+s){const T1=terr.filter(t=>t.s==s);if(f({...P[s],area:P[s].area+T1.reduce((a,t)=>a+t.m,0),pop:P[s].pop+T1.reduce((a,t)=>a+t.p,0)}))(AG[q.id]??={})[s]=['GRL','']}}
+ for(const k in LT)da[k].length-=LT[k].length;
+ // domande curiose
+ let k;for(const R of fs.readFileSync(path.join(__dirname,'estero.txt'),'utf8').trim().split(/\r?\n/)){if(R[0]=='#')continue;
+  if(R[0]=='@'){k=Q.find(q=>q.id=='cur-'+R.slice(1));if(!k)console.log('estero senza domanda:',R);continue}if(!k)continue;const[c,a,b]=R.slice(1).split('|');
+  if(R[0]=='>'){for(const x of c.split(' '))if(!TP[x]||k.ok.includes(terr.find(t=>t.id==x).s))throw Error(k.id+' '+R);(TE[k.id]??={})[c]=a}else if(R[0]=='+'){if(!TP[a]||!P[c]||k.ok.includes(c))throw Error(k.id+' '+R);(AG[k.id]??={})[c]=[a,b]}else throw Error(R)}
+ const NM={fao:'faroese',kal:'groenlandese',cha:'chamorro',cal:'caroliniano',pap:'papiamento',smo:'samoano',nrf:'normanno',nfr:'normanno',glv:'mannese',rar:'maori delle Isole Cook',niu:'niueano',pih:'norfolkese',zho:'cinese'},VL=x=>new Intl.DisplayNames('it',{type:'currency',fallback:'none'}).of(x);
+ for(const t of terr){const p=TP[t.id];FT[t.id]={k:p.cont,s:1,i:+LT.isole.includes(t.id),c:p.cap,x:p.xy.map(n=>isNaN(n)?null:+n.toFixed(2)),b:p.col,l:p.lingue,v:p.conf,v2:p.mon.map(m=>VL(m)||m),e:['ue','euro','nato','re','sinistra'].filter(k=>LT[k].includes(t.id))}}
+ globalThis.NOMIT=NM;
+ fs.writeFileSync(path.join(R,'dati','estero.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\n// NOMIL lingue in piu\', FT dati dei territori, TE territori giusti da soli, AG paesi giusti contati con i loro territori\nexport const NOMIL='+JSON.stringify(NM)+';\nexport const FT='+JSON.stringify(FT)+';\nexport const TE='+JSON.stringify(TE)+';\nexport const AG='+JSON.stringify(AG)+';\n');
+ console.log('domande con territori giusti da soli',Object.keys(TE).length,'con il paese intero',Object.keys(AG).length)}
 fs.writeFileSync(path.join(R,'dati','territori.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const TERRITORI='+JSON.stringify(terr)+';\n');
 fs.writeFileSync(path.join(R,'dati','storie.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const STORIE='+JSON.stringify(storie)+';\n');
 const paesi=ids.map(i=>{const p=P[i];return{id:i,n:p.nome,a:p.art,c:p.cap[0],f:p.iso,k:p.cont[0],p:p.pop,m:p.area,u:p.cur,v:p.conf}});

@@ -1,7 +1,10 @@
 // Il perché di ogni risposta: prende i dati veri del paese scelto e li mette a confronto con la domanda.
 // Ogni pezzo della domanda diventa una "prova" {ok, f}: f comincia con un verbo (il soggetto si aggiunge) oppure con la maiuscola.
-import{PAESI,DOMANDE}from'../dati/paesi.js?v=31';
-import{FATTI,LINGUE}from'../dati/fatti.js?v=31';
+import{PAESI,DOMANDE}from'../dati/paesi.js?v=32';
+import{FATTI,LINGUE}from'../dati/fatti.js?v=32';
+import{TERRITORI}from'../dati/territori.js?v=32';
+import{NOMIL,FT,TE,AG}from'../dati/estero.js?v=32';
+Object.assign(LINGUE,NOMIL);
 const P=Object.fromEntries(PAESI.map(p=>[p.id,{...p,...FATTI[p.id],nk:p.k,id:p.id,cap:FATTI[p.id].c}]));
 const num=n=>n.toLocaleString('it-IT',{useGrouping:'always'}),maiu=s=>s[0].toUpperCase()+s.slice(1);
 const con=p=>p.a?p.a+(p.a.endsWith("'")?'':' ')+p.n:p.n,di=p=>({il:'del ',lo:'dello ',la:'della ',"l'":"dell'",i:'dei ',gli:'degli ',le:'delle '}[p.a]||'di ')+p.n;
@@ -17,14 +20,22 @@ const DOVE={Europa:'in Europa',Asia:'in Asia',Africa:'in Africa',America:'nelle 
 const cento=n=>(n==8||n==11||(n>79&&n<90)?"l'":'il ')+n+'%';
 const LIM={ITA:302000,SIC:25700};
 
+// --- territori (Curaçao, Groenlandia...): in partita contano da soli e anche come il paese a cui appartengono, basta che una delle due sia vera ---
+const TT=Object.fromEntries(TERRITORI.map(t=>[t.id,{...t,...FT[t.id],c:t.c,cap:FT[t.id].c,x:FT[t.id].x.map(n=>n??NaN)}]));
+// quanto vale un territorio che risponde giusto da solo: i piu' conosciuti un po' meno
+const NOTO={GRL:2,PRI:2,HKG:2,GIB:3,BMU:3,MAC:3,CUW:3,ABW:3,FRO:3,PYF:3};
+const cerca=(id,t)=>{const o=TE[id];for(const k in o)if(k.includes(t))return[o[k]];return null};
+// q domanda, id paese, t territorio toccato. Restituisce {l: rarita' o null, m: 'p' vale il paese, 't' vale il territorio da solo, 'i' vale il paese insieme ai suoi territori}
+export function giusta(q,id,t){const k=id?q.ok.indexOf(id):-1;if(k>=0)return{l:q.liv[k],m:'p'};if(t&&cerca(q.id,t))return{l:NOTO[t]??4,m:'t'};if(id&&AG[q.id]?.[id])return{l:4,m:'i'};return{l:null,m:'p'}}
+
 // --- prove ---
 const chiede=(ok,x)=>ok?`, ${x}`:`: la domanda chiedeva ${x}`;
 const luogo=(p,c)=>({ok:p.k.includes(c),f:`si trova ${p.k.map(k=>DOVE[k]).join(' e ')}${p.k.includes(c)?'':`, non ${DOVE[c]}`}`});
 const mare=(p,si)=>({ok:!!p.s==si,f:p.s?'ha il mare':`non ha il mare${['KAZ','TKM','AZE'].includes(p.id)?' (il Caspio conta come lago)':''}`});
 const isola=p=>({ok:!!p.i,f:p.i?'è fatto solo di isole':'non è fatto solo di isole'});
-const abitanti=(p,f,x)=>({ok:f(p.p),f:`ha ${gente(p.p)}${chiede(f(p.p),x)}`});
+const abitanti=(p,f,x)=>({ok:f(p.p),f:p.p?`ha ${gente(p.p)}${chiede(f(p.p),x)}`:'non ha abitanti stabili'});
 const area=(p,f,x)=>({ok:f(p.m),f:`misura ${spazio(p.m)}${chiede(f(p.m),x)}`});
-const densi=(p,f,x)=>{const d=p.p/p.m;return{ok:f(d),f:`ha circa ${d<10?num(+d.toFixed(1)):num(Math.round(d))} abitanti per km²${chiede(f(d),x)}`}};
+const densi=(p,f,x)=>{const d=p.p/p.m;return{ok:f(d),f:!d?'non ha abitanti stabili':`ha circa ${d<10?num(+d.toFixed(1)):num(Math.round(d))} abitanti per km²${chiede(f(d),x)}`}};
 const vicini=p=>p.v.length?elenco(p.v.map(i=>P[i].n)):'';
 const confina=(p,x)=>{const ok=p.v.includes(x.id);return{ok,f:ok?`confina con ${con(x)}`:p.v.length?`non confina via terra con ${con(x)}. Confini: ${vicini(p)}`:'non confina via terra con nessuno'}};
 const quanti=(p,f,x)=>{const n=p.v.length,ok=f(n);return{ok,f:(n?`confina con ${n==1?'un solo paese':n+' paesi'} (${vicini(p)})`:'non confina via terra con nessuno')+(ok?'':chiede(ok,x))}};
@@ -102,7 +113,7 @@ function prove(p,q){const i=q.id,m=i.split('-'),x=P[m[1]];
 for(const p of Object.values(P)){p.v2=FATTI[p.id].v;p.v=PAESI.find(x=>x.id==p.id).v}
 
 // --- il testo enciclopedico per le risposte giuste: si carica in sottofondo, senza bloccare il gioco ---
-let S=null;export const pronto=import('../dati/sapere.js?v=31').then(m=>{S=m.SAPERE},()=>{});
+let S=null;export const pronto=import('../dati/sapere.js?v=32').then(m=>{S=m.SAPERE},()=>{});
 const NOME=0,BAND=1,CAP=2,TERRA=3,CHI={GBR:['i britannici','britannica'],FRA:['i francesi','francese'],ESP:['gli spagnoli','spagnola'],PRT:['i portoghesi','portoghese'],BEL:['i belgi','belga'],NLD:['gli olandesi','olandese'],AUS:['gli australiani','australiana'],NZL:['i neozelandesi','neozelandese'],ZAF:['i sudafricani','sudafricana']};
 // l'origine del nome va annunciata: "Viene dal fiume Indo" da solo non si capisce
 const origine=t=>'Origine del nome: '+(/^(Viene|Forse|Dal?|Dalla|Dall'|Dai|Dagli|Significa|Il|La|Lo|Un|Una|È|È|Come|Prende|Porta|Era|Unisce|I|Per|Sta|Secondo|Compare|Inventato|Si|Incerta:?|Incerta,|Nella|Sette|Fu)(?= )|^(Dall'|L'orig)/.test(t)?t[0].toLowerCase()+t.slice(1):t);
@@ -128,13 +139,22 @@ export const ripete=(curio,t)=>{const a=[...parole(curio)],b=parole(t),n=a.filte
 // --- risposta sbagliata con cinque indizi: c'era andato vicino? altrimenti, per cosa e' famoso quel paese ---
 const AMBITO={8:'cibo',9:'musica',10:'film e cartoni',11:'giochi',12:'sport',13:'animali',14:'posti famosi',15:'invenzioni e grandi personaggi',16:'feste',17:'stranezze',24:'parole',25:'storia'};
 let IND=null;const indizi=()=>{if(!IND){IND={fam:{},di:{},chi:{}};for(const q of DOMANDE)if(q.r)for(const[c,t]of q.r){if(q.s==22)IND.chi[c]=t;if(AMBITO[q.s]){IND.fam[t]=q.s;if(!c.includes(' '))((IND.di[c]??={})[q.s]??=new Set).add(t)}}}return IND};
-const verso=p=>di(p).replace(/^d(i |el|ei|egli)/,(_,x)=>({'i ':'a ',el:'al',ei:'ai',egli:'agli'}[x]));
+export const verso=p=>di(p).replace(/^d(i |el|ei|egli)/,(_,x)=>({'i ':'a ',el:'al',ei:'ai',egli:'agli'}[x]));
 const bandiere=(q,p)=>{for(const[c]of q.r){const x=S?.b[[c,p.id].sort().join('-')];if(x)return` Ma ci sei andato vicino: quella ${di(P[c])} le somiglia. ${maiu(x)}.`}return''};
 function vicino(q,p){const no=`Nessuno dei cinque indizi portava ${verso(p)}`,I=indizi();if(!S)return no+'.';
  for(const[c,t]of q.r)for(const[f,d]of S.q)if(d[p.id]&&f.some(x=>t.startsWith(x)))return`${no}, ma ci sei andato vicino. ${d[p.id]}`;
  const fam=q.s==23?q.r.map(x=>I.fam[x[1]]):[q.s],mio=I.di[p.id]||{},usa=s=>[...mio[s]||[]].filter(t=>/^(d|c|pi|il |la |in |senza |per )/.test(t)).sort((a,b)=>(S.i[b]||'').length-(S.i[a]||'').length);
  for(const s of[...fam,...Object.keys(mio)]){const L=usa(s);if(L.length){const t=L[q.id.charCodeAt(q.id.length-1)%Math.min(3,L.length)];const Pp=con(p),e=tanti(p)?'sono':'è';return`${no}. ${fam.includes(+s)?`Se parliamo di ${AMBITO[s]}, ${Pp} ${e}`:`${maiu(Pp)}, invece, ${e}`} il paese ${t}.${S.i[t]?' '+S.i[t]:''}`}}
  return no+'.'}
+
+// spiegazione quando la risposta vale per il territorio (m='t') o per il paese con i suoi territori (m='i')
+const frase=(p,q)=>{const t=q.t.replace(/^che /,'');return q.t.startsWith('che ')?`${maiu(con(p))} ${accorda(p,t)}`:`${maiu(con(p))} ${tanti(p)?'sono':'è'} tra i posti ${q.t}`};
+export function percheTerritorio(q,id,t,m){
+ if(m=='i'){const[k,x]=AG[q.id][id],p=P[id],T1=TT[k],mq=TERRITORI.filter(o=>o.s==id).reduce((a,o)=>a+o.m,p.m),ab=TERRITORI.filter(o=>o.s==id).reduce((a,o)=>a+o.p,p.p);
+  return`${maiu(con(p))} ${tanti(p)?'comprendono':'comprende'} anche ${con(T1)}. ${x||(q.c?'':`Insieme misurano ${spazio(mq)}${/abitanti/.test(q.t)?` e hanno ${gente(ab)}: ${num(+(ab/mq).toFixed(1))} per km²`:''}.`)}`.trim()}
+ const p=TT[t],[x]=cerca(q.id,t);if(x)return`${frase(p,q)}. ${x}`;
+ let v=q.c?null:prove(p,q);if(v?.every(o=>o.ok)){let s=true;return v.map(o=>{if(/^\p{Lu}/u.test(o.f))return o.f+'.';const f=accorda(p,o.f.replace(/^non /,'')),y=(o.f.startsWith('non ')?'non ':'')+f,z=s?`${maiu(con(p))} ${y}.`:maiu(y)+'.';s=false;return z}).join(' ')}
+ return frase(p,q)+'.'}
 
 // q domanda, id paese scelto. Restituisce {ok, t}: t è la spiegazione
 export function perche(q,id){const p=P[id],si=q.ok.includes(id),Con=maiu(con(p)),[sa,solo]=si?sapere(q,p):['',false],poi=sa&&' '+sa;
@@ -157,3 +177,5 @@ export function perche(q,id){const p=P[id],si=q.ok.includes(id),Con=maiu(con(p))
  if(q.c&&!si&&id=='ITA'&&/Italia\b/.test(q.t))return{ok:false,t:"L'Italia era già nella domanda: ne serviva un altro."};
  const no=!si&&/^che non /.test(q.t);
  const t=q.t.replace(/^che /,'').replace(no?/^non (ha mai |ha nessuna |)/:/$^/,(_,m)=>m=='ha mai '?'ha già ':m?'ha almeno una ':'').replace(si?/$^/:/, almeno in parte$/,'');const molti=q.t.replace(/^che (\S+)/,(m,v)=>'che '+(PL[v]||v)),strana=!si&&!no&&/^che ha .*(al massimo|\bsol[oi] )/.test(q.t);return{ok:si,t:(strana?`${Con} non ${tanti(p)?'sono':'è'} tra i paesi ${molti}.`:q.t.startsWith('che ')?`${Con} ${si||no?'':'non '}${accorda(p,t)}.`:`${Con} ${si?'':'non '}${tanti(p)?'sono':'è'} tra i paesi ${q.t}.`)+(quasi?` Ci sei andato vicino: ${quasi[0].toLowerCase()+quasi.slice(1)}`:nota.trim()?` (${nota.trim().replace(/\.$/,'')}.)`:'')+poi}}
+
+export{TE,AG,TT,prove};

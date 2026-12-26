@@ -2653,13 +2653,13 @@
 >SVK|In classifica è il numero 29 su circa 160.
 >MNE|In classifica è il numero 30 su circa 160.
 @nu-vento|genio|t|dove almeno un decimo dell'elettricità viene dal vento||In Danimarca più di metà della corrente arriva dalle pale eoliche.|CHN USA DEU BRA GBR ESP TUR AUS SWE NLD POL FIN DNK ARG PRT BEL GRC IRL CHL AUT MAR ROU URY LTU HRV KEN CRI EST NIC LUX MNE|Wikipedia (en): Wind power by country
->CHN|Il vento ne fa circa il 11%.
+>CHN|Il vento ne fa circa l'11%.
 >USA|Il vento ne fa circa il 10%.
 >DEU|Il vento ne fa circa il 27%.
 >BRA|Il vento ne fa circa il 16%.
 >GBR|Il vento ne fa circa il 29%.
 >ESP|Il vento ne fa circa il 20%.
->TUR|Il vento ne fa circa il 11%.
+>TUR|Il vento ne fa circa l'11%.
 >AUS|Il vento ne fa circa il 14%.
 >SWE|Il vento ne fa circa il 23%.
 >NLD|Il vento ne fa circa il 25%.
@@ -2672,7 +2672,7 @@
 >GRC|Il vento ne fa circa il 21%.
 >IRL|Il vento ne fa circa il 38%.
 >CHL|Il vento ne fa circa il 13%.
->AUT|Il vento ne fa circa il 11%.
+>AUT|Il vento ne fa circa l'11%.
 >MAR|Il vento ne fa circa il 15%.
 >ROU|Il vento ne fa circa il 12%.
 >URY|Il vento ne fa circa il 41%.
@@ -2683,13 +2683,13 @@
 >EST|Il vento ne fa circa il 19%.
 >NIC|Il vento ne fa circa il 12%.
 >LUX|Il vento ne fa circa il 31%.
->MNE|Il vento ne fa circa il 11%.
+>MNE|Il vento ne fa circa l'11%.
 <NZL|Il vento ne fa circa il 10%.
-<NOR|Il vento ne fa circa il 8%.
-<FRA|Il vento ne fa circa il 8%.
-<ITA|Il vento ne fa circa il 8%.
-<MDA|Il vento ne fa circa il 8%.
-<CAN|Il vento ne fa circa il 8%.
+<NOR|Il vento ne fa circa l'8%.
+<FRA|Il vento ne fa circa l'8%.
+<ITA|Il vento ne fa circa l'8%.
+<MDA|Il vento ne fa circa l'8%.
+<CAN|Il vento ne fa circa l'8%.
 <JOR|Il vento ne fa circa il 7%.
 <PAN|Il vento ne fa circa il 7%.
 <KOS|Il vento ne fa circa il 7%.
@@ -2887,7 +2887,7 @@
 <ESP|Lo parlano circa 39 persone su 100.
 @nu-buddisti|feste|t|dove almeno una persona su dieci è buddista||Il buddismo è nato tra India e Nepal circa 2.500 anni fa.|THA MMR JPN VNM KHM LKA KOR MYS BTN LAO MNG NPL SGP TWN|Wikipedia (en): Buddhism by country
 >THA|I buddisti sono circa il 94%.
->MMR|I buddisti sono circa il 89%.
+>MMR|I buddisti sono circa l'89%.
 >JPN|I buddisti sono circa il 37%.
 >VNM|I buddisti sono circa il 23%.
 >KHM|I buddisti sono circa il 97%.
@@ -2903,16 +2903,16 @@
 <BRN|I buddisti sono circa il 9%.
 @nu-indu|feste|r|dove almeno una persona su cinquanta è induista||Fuori dall'Asia ci sono arrivati soprattutto i lavoratori indiani dell'Ottocento.|AUS BGD BTN CAN *FJI *GUY IND KWT MYS MUS NPL NZL OMN PAK QAT SYC SGP LKA *SUR *TTO ARE|Wikipedia (en): Hinduism by country
 >AUS|Gli induisti sono circa il 3%.
->BGD|Gli induisti sono circa il 8%.
+>BGD|Gli induisti sono circa l'8%.
 >BTN|Gli induisti sono circa il 23%.
 >CAN|Gli induisti sono circa il 2%.
 >FJI|Gli induisti sono circa il 28%.
 >GUY|Gli induisti sono circa il 25%.
->IND|Gli induisti sono circa il 80%.
+>IND|Gli induisti sono circa l'80%.
 >KWT|Gli induisti sono circa il 12%.
 >MYS|Gli induisti sono circa il 6%.
 >MUS|Gli induisti sono circa il 39%.
->NPL|Gli induisti sono circa il 81%.
+>NPL|Gli induisti sono circa l'81%.
 >NZL|Gli induisti sono circa il 3%.
 >OMN|Gli induisti sono circa il 3%.
 >PAK|Gli induisti sono circa il 2%.
@@ -18401,27 +18401,27 @@
 <NPL|I boschi coprono circa il 44% del territorio.
 @da-bosco5|luoghi|t|dove i boschi coprono meno del 5% del territorio||Senza alberi non vuol dire senza vita: ci sono deserti, steppe, ghiacci e isole di corallo.|AFG DZA BHR TCD DJI EGY ISL IRQ JOR KAZ KIR KWT LSO LBY MLT MRT MCO NRU NER OMN PAK QAT SAU SYR TJK TUN TKM ARE YEM|Banca Mondiale, World Development Indicators
 >AFG|I boschi coprono circa il 2% del territorio.
->DZA|I boschi coprono circa il 0,7% del territorio.
+>DZA|I boschi coprono circa lo 0,7% del territorio.
 >BHR|I boschi coprono circa il 5% del territorio.
 >TCD|I boschi coprono circa il 3% del territorio.
->DJI|I boschi coprono circa il 0,3% del territorio.
+>DJI|I boschi coprono circa lo 0,3% del territorio.
 >EGY|I boschi coprono circa il 0% del territorio.
->ISL|I boschi coprono circa il 0,6% del territorio.
+>ISL|I boschi coprono circa lo 0,6% del territorio.
 >IRQ|I boschi coprono circa il 2% del territorio.
->JOR|I boschi coprono circa il 0,8% del territorio.
+>JOR|I boschi coprono circa lo 0,8% del territorio.
 >KAZ|I boschi coprono circa l'1% del territorio.
 >KIR|I boschi coprono circa l'1% del territorio.
->KWT|I boschi coprono circa il 0,4% del territorio.
+>KWT|I boschi coprono circa lo 0,4% del territorio.
 >LSO|I boschi coprono circa l'1% del territorio.
->LBY|I boschi coprono circa il 0,1% del territorio.
+>LBY|I boschi coprono circa lo 0,1% del territorio.
 >MLT|I boschi coprono circa l'1% del territorio.
 >MRT|I boschi coprono circa l'1% del territorio.
 >MCO|I boschi coprono circa il 0% del territorio.
 >NRU|I boschi coprono circa il 0% del territorio.
->NER|I boschi coprono circa il 0,8% del territorio.
+>NER|I boschi coprono circa lo 0,8% del territorio.
 >OMN|I boschi coprono circa il 0% del territorio.
 >PAK|I boschi coprono circa il 4% del territorio.
->QAT|I boschi coprono circa il 0,1% del territorio.
+>QAT|I boschi coprono circa lo 0,1% del territorio.
 >SAU|I boschi coprono circa l'1% del territorio.
 >SYR|I boschi coprono circa il 3% del territorio.
 >TJK|I boschi coprono circa il 3% del territorio.
@@ -20143,34 +20143,34 @@
 <SRB|I campi coprono circa il 29% del territorio.
 <BFA|I campi coprono circa il 29% del territorio.
 @da-nocampi|luoghi|t|dove i campi coltivati coprono meno del 2% del territorio||Troppo freddo, troppo secco, troppa foresta o troppe rocce.|AND BHS BWA BRN CHL COG DJI GNQ GAB GUY ISL KWT LBY MRT MNG MNE NAM NZL OMN PLW PNG QAT SYC SGP SLB SOM SUR ARE VUT|Banca Mondiale, World Development Indicators
->AND|I campi coprono circa il 0,3% del territorio.
->BHS|I campi coprono circa il 0,8% del territorio.
->BWA|I campi coprono circa il 0,5% del territorio.
->BRN|I campi coprono circa il 0,8% del territorio.
+>AND|I campi coprono circa lo 0,3% del territorio.
+>BHS|I campi coprono circa lo 0,8% del territorio.
+>BWA|I campi coprono circa lo 0,5% del territorio.
+>BRN|I campi coprono circa lo 0,8% del territorio.
 >CHL|I campi coprono circa l'1,9% del territorio.
 >COG|I campi coprono circa l'1,6% del territorio.
->DJI|I campi coprono circa il 0,2% del territorio.
+>DJI|I campi coprono circa lo 0,2% del territorio.
 >GNQ|I campi coprono circa l'1,9% del territorio.
 >GAB|I campi coprono circa l'1,3% del territorio.
->GUY|I campi coprono circa il 0,4% del territorio.
+>GUY|I campi coprono circa lo 0,4% del territorio.
 >ISL|I campi coprono circa l'1,2% del territorio.
->KWT|I campi coprono circa il 0,4% del territorio.
+>KWT|I campi coprono circa lo 0,4% del territorio.
 >LBY|I campi coprono circa l'1% del territorio.
->MRT|I campi coprono circa il 0,4% del territorio.
->MNG|I campi coprono circa il 0,7% del territorio.
->MNE|I campi coprono circa il 0,7% del territorio.
+>MRT|I campi coprono circa lo 0,4% del territorio.
+>MNG|I campi coprono circa lo 0,7% del territorio.
+>MNE|I campi coprono circa lo 0,7% del territorio.
 >NAM|I campi coprono circa l'1% del territorio.
 >NZL|I campi coprono circa il 2% del territorio.
->OMN|I campi coprono circa il 0,3% del territorio.
->PLW|I campi coprono circa il 0,7% del territorio.
->PNG|I campi coprono circa il 0,7% del territorio.
+>OMN|I campi coprono circa lo 0,3% del territorio.
+>PLW|I campi coprono circa lo 0,7% del territorio.
+>PNG|I campi coprono circa lo 0,7% del territorio.
 >QAT|I campi coprono circa l'1,8% del territorio.
->SYC|I campi coprono circa il 0,3% del territorio.
->SGP|I campi coprono circa il 0,8% del territorio.
->SLB|I campi coprono circa il 0,8% del territorio.
+>SYC|I campi coprono circa lo 0,3% del territorio.
+>SGP|I campi coprono circa lo 0,8% del territorio.
+>SLB|I campi coprono circa lo 0,8% del territorio.
 >SOM|I campi coprono circa l'1,8% del territorio.
->SUR|I campi coprono circa il 0,3% del territorio.
->ARE|I campi coprono circa il 0,8% del territorio.
+>SUR|I campi coprono circa lo 0,3% del territorio.
+>ARE|I campi coprono circa lo 0,8% del territorio.
 >VUT|I campi coprono circa l'1,6% del territorio.
 <SAU|I campi coprono circa il 2% del territorio.
 <YEM|I campi coprono circa il 2,2% del territorio.
@@ -20277,7 +20277,7 @@
 <SVK|Circa l'1% della ricchezza prodotta.
 <EGY|Circa l'1% della ricchezza prodotta.
 <MYS|Circa l'1% della ricchezza prodotta.
-<THA|Circa il 0,9% della ricchezza prodotta.
+<THA|Circa lo 0,9% della ricchezza prodotta.
 @da-alti|strano|t|dove gli uomini sono alti in media almeno 178 centimetri||Gli olandesi sono tra i più alti: due secoli fa erano tra i più bassi d'Europa.|AUS BLR BEL BIH BGR CAN HRV CZE DNK EST FIN FRA DEU ISL IRL LVA LTU MNE NLD MKD NOR SRB SVK SVN SWE CHE UKR|Our World in Data
 >AUS|Gli uomini sono alti in media circa 179 centimetri.
 >BLR|Gli uomini sono alti in media circa 178 centimetri.

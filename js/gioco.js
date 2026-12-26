@@ -1,12 +1,12 @@
 // Fuori Rotta: regole, schermate e salvataggi.
-import{PAESI}from'../dati/paesi.js?v=31';
-import{TERRITORI}from'../dati/territori.js?v=31';
-import{perche,ripete}from'./perche.js?v=31';
-import{INIZIO,oggi,delGiorno,aCaso,chiavi,TUTTE}from'./giorni.js?v=31';
-import*as V from'./spazio.js?v=31';
-import*as S from'./suoni.js?v=31';
-import*as G from'./globo.js?v=31';
-import*as GU from'./guida.js?v=31';
+import{PAESI}from'../dati/paesi.js?v=32';
+import{TERRITORI}from'../dati/territori.js?v=32';
+import{perche,ripete,giusta,percheTerritorio}from'./perche.js?v=32';
+import{INIZIO,oggi,delGiorno,aCaso,chiavi,TUTTE}from'./giorni.js?v=32';
+import*as V from'./spazio.js?v=32';
+import*as S from'./suoni.js?v=32';
+import*as G from'./globo.js?v=32';
+import*as GU from'./guida.js?v=32';
 const $=i=>document.getElementById(i),B=document.body;
 const LIV=[['Comune',40,'#4db4ff','🔵'],['Insolito',55,'#3ddc84','🟢'],['Raro',70,'#ffd23f','🟡'],['Rarissimo',85,'#ff8a3d','🟠'],['Introvabile',100,'#a58bff','🟣']];
 const NO='#74808f',SCELTA='#ff7a29',LARGO=matchMedia('(orientation:landscape),(min-width:1050px)');
@@ -30,7 +30,10 @@ let livello=LV[leggi('livello')]?leggi('livello'):'r';
 // --- partita ---
 let visto=null,daCal=false; // visto: domanda che si sta riguardando; daCal: si torna al calendario
 let g=null,scelto=null,posto=null,esito=false,orologio=0,turno=0;
-const voto=(q,id)=>{const k=id?q.ok.indexOf(id):-1;return k<0?null:q.liv[k]};
+// un territorio conta da solo o come il suo paese; un paese conta anche insieme ai suoi territori (vedi giusta in perche.js)
+const voto=(q,id,t)=>giusta(q,id,T[t]?t:null).l;
+// chi ha risposto davvero: il territorio, se vale da solo, altrimenti il paese
+const autore=(q,x)=>x.t&&T[x.t]&&q&&giusta(q,x.p,x.t).m=='t'?T[x.t]:P[x.p];
 const totale=r=>r.reduce((a,x)=>a+(x.l==null?0:LIV[x.l][1]),0);
 const MASSIMO=500;
 // ogni spedizione resta salvata, con le risposte: una voce per giorno e livello
@@ -71,10 +74,10 @@ $('livelli').onclick=e=>{const b=e.target.closest('button');if(!b)return;livello
 let storie=null;
 async function apriPaese(id){const t=T[id],p=t||P[id],mio=++turno;if(!B.dataset.scopri)mia_vista=G.vista.zoom>1.5;B.dataset.scopri=id;scrivi('dritta',1);$('dritta').hidden=true;G.ruotaDaSolo(false);G.pulisci();G.alza(id,'#fff3d6');G.segna(null);G.lancia(id,FAM[p.n.length%23][1]);G.bandiera(`bandiere/${p.f}.svg`);navigator.vibrate?.(12);
  const e=$('paese');e.innerHTML=`<button class="tondo chiudi" aria-label="Chiudi"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="chi"><img src="bandiere/${p.f}.svg" alt="Bandiera"><div><h3>${p.n}</h3><span class="rarita">${t?'Territorio '+di(P[t.s]):zonaDi(p)}</span></div></div>
- <dl>${p.c?`<div><dt>${t?'Capoluogo':'Capitale'}</dt><dd>${p.c}</dd></div>`:''}${p.p?`<div><dt>Abitanti</dt><dd>${num(tondo(p.p))}</dd></div>`:''}<div><dt>Superficie</dt><dd>${superficie(p)}</dd></div></dl>${t?`<h4>Che posto è</h4><p>${t.u}</p><p class="dati">Non è uno Stato: nel gioco vale come ${con(P[t.s])}.</p>`:`<h4>La sua storia</h4><p class="storia"></p><h4>Lo sapevi?</h4><p>${p.u}</p>`}`;
+ <dl>${p.c?`<div><dt>${t?'Capoluogo':'Capitale'}</dt><dd>${p.c}</dd></div>`:''}${p.p?`<div><dt>Abitanti</dt><dd>${num(tondo(p.p))}</dd></div>`:''}<div><dt>Superficie</dt><dd>${superficie(p)}</dd></div></dl>${t?`<h4>Che posto è</h4><p>${t.u}</p><p class="dati">Non è uno Stato: in partita conta da solo e anche come ${con(P[t.s])}.</p>`:`<h4>La sua storia</h4><p class="storia"></p><h4>Lo sapevi?</h4><p>${p.u}</p>`}`;
  e.scrollTop=0;e.classList.remove('entra');void e.offsetWidth;e.classList.add('entra');centra();G.vola(id,900,{vicino:2500,quieto:true});
  if(t)return;
- try{storie??=(await import('../dati/storie.js?v=31')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
+ try{storie??=(await import('../dati/storie.js?v=32')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
  if(mio==turno)centra()}
 function chiudiPaese(){delete B.dataset.scopri;$('paese').innerHTML=''}
 $('paese').addEventListener('click',e=>{if(e.target.closest('.chiudi'))home(mia_vista)});
@@ -99,15 +102,15 @@ function intesta(q){const[fn,fc]=FAM[q.s],s=$('scheda');s.style.setProperty('--f
  s.classList.toggle('classica',!q.r);fi.classList.toggle('lunghe',(q.r||[]).reduce((a,x)=>a+x[1].length,0)>105)}
 const fermo=()=>{clearInterval(orologio);orologio=0};
 function batti(){const T=LV[g.lv][2],m=Math.max(0,T-(Date.now()-g.t0)/1000),t=$('tempo');t.style.setProperty('--q',m/T*100+'%');t.lastElementChild.textContent=Math.ceil(m);t.classList.toggle('poco',m<=10);if(m<=10&&m>0&&Math.ceil(m)!=batti.u)S.secondo(batti.u=Math.ceil(m));if(m<=0)conferma(true)}
-function barra(){const e=$('scelto');e.textContent=scelto?(T[posto]?`${P[scelto].n} (${T[posto].n})`:P[scelto].n):'Tocca un paese';e.classList.toggle('vuota',!scelto);$('b-conferma').disabled=!scelto}
+function barra(){const e=$('scelto');e.textContent=scelto?(T[posto]?`${T[posto].n} (${P[scelto].n})`:P[scelto].n):'Tocca un paese';e.classList.toggle('vuota',!scelto);$('b-conferma').disabled=!scelto}
 G.alTocco(id=>{const v=B.dataset.vista;if(v=='paesi'){if(id&&id!='_'&&P[T[id]?.s||id])S.scegli(),scheda(T[id]?.s||id);return}if(!id||esito||(v!='gioco'&&v!='home')||(v=='gioco'&&B.dataset.fase!='domanda'))return;
  if(id=='_')return avviso('Qui non c\'è uno Stato da scegliere');
  if(v=='home'){if(id!=B.dataset.scopri){S.scegli();apriPaese(id)}return}
- const t=T[id],forma=id;if(t)id=t.s; // un territorio vale come il suo paese
- S.scegli();G.pulisci();scelto=id;posto=forma;G.alza(forma,SCELTA);G.segna(forma,SCELTA);G.lancia(forma,'#ffd23f');if(t)avviso(`${t.n}: vale come ${con(P[id])}`);navigator.vibrate?.(12);const e=$('scelto');barra();e.classList.remove('salta');void e.offsetWidth;e.classList.add('salta');GU.succede('scelto')});
+ const t=T[id],forma=id;if(t)id=t.s; // un territorio conta da solo e come il suo paese
+ S.scegli();G.pulisci();scelto=id;posto=forma;G.alza(forma,SCELTA);G.segna(forma,SCELTA);G.lancia(forma,'#ffd23f');if(t)avviso(`${t.n}: vale anche come ${con(P[id])}`);navigator.vibrate?.(12);const e=$('scelto');barra();e.classList.remove('salta');void e.offsetWidth;e.classList.add('salta');GU.succede('scelto')});
 let ta=0;function avviso(t){const a=$('avviso');a.textContent=t;a.classList.add('su');clearTimeout(ta);ta=setTimeout(()=>a.classList.remove('su'),2200)}
 
-function conferma(scaduto=false){if(esito||(!scelto&&!scaduto))return;fermo();GU.succede('conferma');const q=DQ[g.q[g.r.length]],l=voto(q,scelto),p=scelto&&P[scelto];
+function conferma(scaduto=false){if(esito||(!scelto&&!scaduto))return;fermo();GU.succede('conferma');const q=DQ[g.q[g.r.length]],l=voto(q,scelto,posto),p=scelto&&P[scelto];
  g.r.push({p:scelto,l,...(T[posto]?{t:posto}:{})});g.t0=null;esito=true;if(g.r.length==g.q.length){g.fatta=true;if(g.giorno)serie()}salva();if(g.fatta&&g.giorno)registra(g);
  
  // prima il razzo, poi la spiegazione
@@ -116,14 +119,14 @@ function conferma(scaduto=false){if(esito||(!scelto&&!scaduto))return;fermo();GU
 
 const ind=()=>visto??g.r.length-1;
 function rivedi(i){turno++;V.ferma();visto=i;esito=true;const q=DQ[g.q[i]],x=g.r[i];scelto=x.p;posto=x.t||x.p;intesta(q);$('tempo').hidden=true;vista('gioco');if(!x.p){const m=G.centro(q.ok[q.liv.indexOf(Math.max(...q.liv))]);G.verso(m.lon,m.lat*.8,1.5,700)}scopri(q,x.l,x.p&&P[x.p])}
-function scopri(q,l,p){const calma=visto!=null,x=g.r[ind()];if(!calma)S.risposta(l!=null);$('scheda').classList.remove('corta');const mio=++turno,c=l==null?NO:LIV[l][2];$('domanda').textContent=q.r?(l==null?q.t:riga(q,x)):'Un paese '+q.t;
+function scopri(q,l,p){const calma=visto!=null,x=g.r[ind()];if(!calma)S.risposta(l!=null);$('scheda').classList.remove('corta');const mio=++turno,c=l==null?NO:LIV[l][2],terr=p&&T[posto],modo=p?giusta(q,p.id,terr?.id).m:'p',pp=p;if(p&&modo=='t')p=terr;$('domanda').textContent=q.r?(l==null?q.t:riga(q,x)):'Un paese '+q.t;
  // le altre risposte buone si accendono a cascata, dalle più note alle più rare
  G.pulisci();G.spegni(true);if(p){G.alza(p.id,l==null?'#9fabbb':c);G.segna(p.id,l==null?'#9fabbb':c);
   if(l==null){if(!calma)G.affonda()}else if(calma)G.bandiera(`bandiere/${p.f}.svg`);else{G.bandiera(`bandiere/${p.f}.svg`);G.lancia(p.id,c,1+l*.25);setTimeout(()=>{if(mio==turno)G.scoppia(p.id,[c,'#fff8e4',c],24+l*26)},80);if(l==4)setTimeout(()=>{if(mio==turno){G.lancia(p.id,'#ffd23f',1.6);G.scoppia(p.id,LIV.map(x=>x[2]),110)}},420);if(l>=3)navigator.vibrate?.([40,50,90])}}else G.segna(null);
  const lenti=q.ok.filter(o=>o!=p?.id);lenti.forEach((o,i)=>setTimeout(()=>{if(mio==turno)G.colora(o,LIV[q.liv[q.ok.indexOf(o)]][2],.35)},500+i*Math.min(70,1100/lenti.length)));
- const pq=p?perche(q,p.id).t:'';
+ const pq=!p?'':modo!='p'?percheTerritorio(q,pp.id,terr?.id,modo):(!terr?'':l==null?`Non andavano bene né ${con(terr)} né ${con(p)}. `:`${maiu(con(terr))} ${terr.a=='le'?'valgono':'vale'} anche come ${con(p)}. `)+perche(q,p.id).t;
  const testa=p?`<div class="chi"><img src="bandiere/${p.f}.svg" alt=""><div><h3>${p.n}</h3><span class="rarita">${l==null?'Fuori rotta':LIV[l][0]}</span></div><span class="piu">0</span></div>
- <div class="perche"><b>Perché</b><p>${T[posto]?`${T[posto].n}: vale come ${con(p)}. `:''}${pq}</p></div>${q.s==22&&l!=null||ripete(p.u,pq)?'':`<p class="curio">${p.u}</p>`}<p class="dati">Capitale ${p.c}. ${num(tondo(p.p))} abitanti, ${superficie(p)}.</p>`:`<div class="chi"><div><h3>${x.persa?'Le risposte giuste':'Tempo scaduto'}</h3></div>${x.persa?'':'<span class="piu">0</span>'}</div>`;
+ <div class="perche"><b>Perché</b><p>${pq}</p></div>${q.s==22&&l!=null||ripete(p.u,pq)?'':`<p class="curio">${p.u}</p>`}<p class="dati">${modo=='t'?`Vale anche come ${con(pp)}. ${p.c?`Capoluogo ${p.c}. `:''}`:`Capitale ${p.c}. `}${p.p?num(tondo(p.p))+' abitanti':'Nessun abitante stabile'}, ${superficie(p)}.</p>`:`<div class="chi"><div><h3>${x.persa?'Le risposte giuste':'Tempo scaduto'}</h3></div>${x.persa?'':'<span class="piu">0</span>'}</div>`;
  const altre=q.ok.map((o,i)=>[o,q.liv[i]]).filter(x=>x[0]!=scelto).reverse();
  const e=$('esito');e.style.setProperty('--c',l==null?'#c3ccd8':c);
  e.innerHTML=testa+(altre.length?`<p class="altre">${l==null?'Andavano bene':'Andavano bene anche'}, dalla più preziosa</p><ul class="elenco">${altre.map(([o,v])=>`<li><button data-p="${o}" style="--c:${LIV[v][2]}" title="${LIV[v][0]}"><span>${P[o].n}${voce(q,o)?`<small>${voce(q,o)}</small>`:''}</span></button></li>`).join('')}</ul>`:'')+`<div class="piede"><button class="btn pieno" id="b-avanti">${calma?(visto<g.q.length-1?'Domanda dopo':'Torna al riepilogo'):g.fatta?'Vedi il risultato':'Prossima domanda'}</button></div>`;
@@ -134,7 +137,7 @@ const tondo=n=>{const k=10**Math.max(0,Math.floor(Math.log10(n))-2);return Math.
 $('esito').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id=='b-avanti')return visto!=null?(visto<g.q.length-1?rivedi(visto+1):fine()):g.fatta?fine(true):domanda();G.vola(b.dataset.p,900);const q=DQ[g.q[ind()]];G.segna(b.dataset.p,LIV[q.liv[q.ok.indexOf(b.dataset.p)]][2]);avviso(P[b.dataset.p].n)});
 function serie(){const s=leggi('storia-'+g.lv)||{};if(!g.recupero&&!(s.ultimo>=g.giorno))scrivi('storia-'+g.lv,{serie:s.ultimo==g.giorno-1?(s.serie||0)+1:1,ultimo:g.giorno,record:Math.max(s.record||0,totale(g.r))});
  const t=leggi('trofei')||{};for(const id of vinti())t[id]=(t[id]||0)+1;scrivi('trofei',t)}
-const imprese=()=>{const r=g.r.map(x=>({l:x.l,k:x.p&&P[x.p].k}));return V.IMPRESE.filter(i=>i.ok(r))};
+const imprese=()=>{const r=g.r.map((x,i)=>{const a=x.p&&autore(DQ[g.q[i]],x);return{l:x.l,k:a&&(a.k||a.z.split(' ')[0])}});return V.IMPRESE.filter(i=>i.ok(r))};
 const vinti=()=>imprese().map(i=>i.id);
 
 const voce=(q,o)=>q.r&&q.s!=18&&q.s!=19&&q.s!=21?q.r.find(x=>x[0].includes(o))?.[1]||'':'';
@@ -162,7 +165,7 @@ function rivivi(){const punti=tutti(registra()),w=V.viaggio(punti),giorni=punti.
  G.pulisci();G.segna(null);vista('fine');$('finale').scrollTop=0;B.dataset.fase='volo';V.rivivi(punti,libera,()=>{if(mio==turno)B.dataset.fase=''})}
 function fine(parte){turno++;visto=null;fermo();esito=false;scelto=null;B.dataset.fase='';const t=g.punti??totale(g.r),k=t/MASSIMO,n=V.tappa(t),T1=V.TAPPE[n],T2=V.TAPPE[n+1],im=imprese(),[es,dove]=V.esito(t);
  const giudizio=k>=.85?'Rotta perfetta: vai dove non va nessuno.':k>=.65?'Gran viaggio, con tappe che pochi conoscono.':k>=.4?'Buon viaggio. La prossima volta osa di più: i paesi insoliti valgono il doppio.':'Partenza in salita. Un altro giro e si riparte.';
- const righe=`<ul class="riepilogo">${g.r.map((x,i)=>{const v=x.l==null?null:LIV[x.l];const q=DQ[g.q[i]];return`<li><button data-i="${i}" style="--c:${v?v[2]:'#9fabbb'}"><b>${x.persa?'Risposta non salvata':x.p?P[x.p].n:'Tempo scaduto'}</b><em>${x.persa?'':v?v[1]:0}</em><span>${riga(q,x)}</span><small>${x.l==4?'Hai dato la risposta migliore':'La migliore: '+migliore(q)}</small></button></li>`}).join('')}</ul>`,
+ const righe=`<ul class="riepilogo">${g.r.map((x,i)=>{const v=x.l==null?null:LIV[x.l];const q=DQ[g.q[i]];return`<li><button data-i="${i}" style="--c:${v?v[2]:'#9fabbb'}"><b>${x.persa?'Risposta non salvata':x.p?autore(q,x).n:'Tempo scaduto'}</b><em>${x.persa?'':v?v[1]:0}</em><span>${riga(q,x)}</span><small>${x.l==4?'Hai dato la risposta migliore':'La migliore: '+migliore(q)}</small></button></li>`}).join('')}</ul>`,
  capo=`<div class="traguardo"><span class="medaglia">${V.icona(T1.id)}</span><div><p>${g.giorno?quando()+' '+OGGI[es]:maiu(OGGI[es])}</p><h3>${dove}</h3></div></div>
  <p class="strada"><b>${t} <small>su ${MASSIMO}</small></b><span>${n?`${V.distanza(t)}<small>${V.chilometri(t)}</small>`:'0 km'}</span></p>`,
  strada=g.giorno?`<p class="giudizio">${T1.t}${T2?` <strong>Ti mancavano ${T2.p-t} punti per arrivare ${T2.a}.</strong>`:''}</p>${parte?(c=>c&&`<h4>Trofei nuovi</h4>${c}`)(conquiste(0,t,true)):''}${totaleViaggio(t)}
@@ -182,6 +185,8 @@ export const testo=()=>{const t=totale(g.r);return`Fuori Rotta, spedizione n. ${
 // punti di ogni giorno e livello, per sempre: {giorno:{livello:punti}}. Riscriverli non li raddoppia
 function registra(p){const v=leggi('viaggio')||{};if(p?.fatta&&p.giorno&&v[p.giorno]?.[p.lv]==null){(v[p.giorno]??={})[p.lv]=totale(p.r);scrivi('viaggio',v)}return v}
 for(const lv in LV)registra(leggi('oggi-'+lv));
+// una volta sola: le risposte con un territorio segnate sbagliate prima della v32 (Curaçao...) si correggono, punti compresi
+if(!leggi('territori')){const v=leggi('viaggio')||{};for(const c of Object.keys(localStorage)){const m=/^fuorirotta-partita-([bra])-(\d+)$/.exec(c),s=m&&leggi(`partita-${m[1]}-${m[2]}`);if(!Array.isArray(s?.r))continue;let n=0;s.r.forEach((x,j)=>{const q=DQ[s.q[j]];if(q&&x.p&&x.l==null&&!x.persa){const l=voto(q,x.p,x.t);if(l!=null){x.l=l;n++}}});if(n){scrivi(`partita-${m[1]}-${m[2]}`,s);if(s.fatta&&v[m[2]]?.[m[1]]!=null){v[m[2]][m[1]]=totale(s.r);scrivi('viaggio',v)}}}scrivi('territori',1)}
 const tutti=v=>Object.values(v).flatMap(Object.values);
 const data=(n,o)=>new Intl.DateTimeFormat('it-IT',{timeZone:'UTC',...o}).format(INIZIO+(n-1)*864e5);
 let foglio='giorni',mostrati=30;
@@ -218,7 +223,7 @@ function continente(k){mioPaese=null;mioCont=k;dipingi();const t=PAESI.filter(p=
  pagina(`<h2>${k}</h2>${INDIETRO}<p class="quanti"><b>${si.length}</b> su ${t.length}</p><div class="riga-k"><i style="width:${si.length/t.length*100}%"></i></div>${si.length?`<h4>Trovati</h4><ul class="elenco">${si.map(p=>`<li><button data-p="${p.id}" style="--c:${LIV[mie[p.id].l][2]}"><span>${p.n}</span></button></li>`).join('')}</ul>`:''}${no.length?`<h4>Da trovare</h4><ul class="elenco spenti">${no.map(p=>`<li><button data-p="${p.id}" style="--c:#74808f"><span>${p.n}</span></button></li>`).join('')}</ul>`:'<p class="giudizio">Continente completo!</p>'}`)}
 function scheda(id){const p=P[id],m=mie[id];mioPaese=id;dipingi();const c=m?LIV[m.l][2]:'#c3ccd8';G.alza(id,c);G.segna(id,c);G.vola(id,900);const punti=m?m.v.reduce((a,x)=>a+LIV[x.l][1],0):0;
  pagina(`${INDIETRO}<div class="chi" style="--c:${c}"><img src="bandiere/${p.f}.svg" alt=""><div><h3>${p.n}</h3><span class="rarita">${m?LIV[m.l][0]:'Da trovare'}</span></div></div>
- ${m?`<p class="quanti"><b>${m.v.length}</b> ${m.v.length==1?'volta':'volte'}<span>${punti} punti in tutto</span></p>${m.v.slice(0,60).map(x=>{const q=DQ[x.q];return`<button class="volta" data-n="${x.n}" data-l="${x.lv}" style="--c:${LIV[x.l][2]}"><em>+${LIV[x.l][1]}</em><b>${data(x.n,{day:'numeric',month:'long',year:'numeric'})}</b><span>${q?riga(q,x.x):'Domanda non salvata'}</span><small>${LIV[x.l][0]}, ${LV[x.lv][0]}</small></button>`}).join('')}`:`<p class="giudizio">Non l'hai ancora trovato in nessuna spedizione.</p>`}<p class="dati">${p.k}. Capitale ${p.c}.</p>`)}
+ ${m?`<p class="quanti"><b>${m.v.length}</b> ${m.v.length==1?'volta':'volte'}<span>${punti} punti in tutto</span></p>${m.v.slice(0,60).map(x=>{const q=DQ[x.q];return`<button class="volta" data-n="${x.n}" data-l="${x.lv}" style="--c:${LIV[x.l][2]}"><em>+${LIV[x.l][1]}</em><b>${data(x.n,{day:'numeric',month:'long',year:'numeric'})}</b><span>${q?(autore(q,x.x)!=P[id]?autore(q,x.x).n+'. ':'')+riga(q,x.x):'Domanda non salvata'}</span><small>${LIV[x.l][0]}, ${LV[x.lv][0]}</small></button>`}).join('')}`:`<p class="giudizio">Non l'hai ancora trovato in nessuna spedizione.</p>`}<p class="dati">${p.k}. Capitale ${p.c}.</p>`)}
 function indietro(){if(mioPaese){const k=mioCont;mioPaese=null;return k?continente(k):elencoPaesi()}if(mioCont)return elencoPaesi();if(daFine)return fine(true);home();apriViaggio()}
 $('raccolta').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.matches('.chiudi'))return indietro();if(b.dataset.k)return continente(b.dataset.k);if(b.dataset.p)return scheda(b.dataset.p);if(b.dataset.n)return inizia(+b.dataset.n,b.dataset.l)});
 // a fine spedizione: i paesi trovati oggi per la prima volta
@@ -269,5 +274,5 @@ function chiediProve(){const d=document.createElement('div');d.id='riparti';d.se
  d.innerHTML=`<div class="scheda"><h2>Azzero le prove?</h2><p>Tolgo da questo dispositivo le spedizioni del 25 e del 26 dicembre, in tutti e tre i livelli, con i loro punti e trofei. Poi le potrai rigiocare.</p><div class="tasti"><button class="btn pieno" data-r="si">Azzera</button><button class="btn vuoto" data-r="no">Lascia tutto</button></div></div>`;
  d.onclick=e=>{const r=e.target.closest('[data-r]')?.dataset.r;if(!r)return;if(r=='si'){togliProve();pannello();avviso('Fatto: le prove sono state tolte')}via()};B.append(d)}
 
-try{const m=await(await fetch('dati/mondo.json?v=31')).json();G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id));$('dritta').hidden=!!leggi('dritta');home();if(new URLSearchParams(location.search).has('riparti'))chiediProve();else if(nuovo())guida();setTimeout(V.preparaPremi,1500)}
+try{const m=await(await fetch('dati/mondo.json?v=32')).json();G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id));$('dritta').hidden=!!leggi('dritta');home();if(new URLSearchParams(location.search).has('riparti'))chiediProve();else if(nuovo())guida();setTimeout(V.preparaPremi,1500)}
 catch(e){console.error(e);B.dataset.vista='home';$('home-nota').textContent=e.message=='webgl'?'Questo browser non riesce a disegnare il mappamondo. Prova con Chrome o Safari aggiornati.':'Il mappamondo non si è caricato. Controlla la connessione e ricarica la pagina.';$('b-oggi').disabled=$('b-allena').disabled=true}
