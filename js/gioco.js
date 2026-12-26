@@ -1,11 +1,11 @@
 // Fuori Rotta: regole, schermate e salvataggi.
-import{PAESI}from'../dati/paesi.js?v=28';
-import{TERRITORI}from'../dati/territori.js?v=28';
-import{perche,ripete}from'./perche.js?v=28';
-import{INIZIO,oggi,delGiorno,aCaso,chiavi,TUTTE}from'./giorni.js?v=28';
-import*as V from'./spazio.js?v=28';
-import*as S from'./suoni.js?v=28';
-import*as G from'./globo.js?v=28';
+import{PAESI}from'../dati/paesi.js?v=29';
+import{TERRITORI}from'../dati/territori.js?v=29';
+import{perche,ripete}from'./perche.js?v=29';
+import{INIZIO,oggi,delGiorno,aCaso,chiavi,TUTTE}from'./giorni.js?v=29';
+import*as V from'./spazio.js?v=29';
+import*as S from'./suoni.js?v=29';
+import*as G from'./globo.js?v=29';
 const $=i=>document.getElementById(i),B=document.body;
 const LIV=[['Comune',40,'#4db4ff','🔵'],['Insolito',55,'#3ddc84','🟢'],['Raro',70,'#ffd23f','🟡'],['Rarissimo',85,'#ff8a3d','🟠'],['Introvabile',100,'#a58bff','🟣']];
 const NO='#74808f',SCELTA='#ff7a29',LARGO=matchMedia('(orientation:landscape),(min-width:1050px)');
@@ -72,7 +72,7 @@ async function apriPaese(id){const t=T[id],p=t||P[id],mio=++turno;if(!B.dataset.
  <dl>${p.c?`<div><dt>${t?'Capoluogo':'Capitale'}</dt><dd>${p.c}</dd></div>`:''}${p.p?`<div><dt>Abitanti</dt><dd>${num(tondo(p.p))}</dd></div>`:''}<div><dt>Superficie</dt><dd>${superficie(p)}</dd></div></dl>${t?`<h4>Che posto è</h4><p>${t.u}</p><p class="dati">Non è uno Stato: nel gioco vale come ${con(P[t.s])}.</p>`:`<h4>La sua storia</h4><p class="storia"></p><h4>Lo sapevi?</h4><p>${p.u}</p>`}`;
  e.scrollTop=0;e.classList.remove('entra');void e.offsetWidth;e.classList.add('entra');centra();G.vola(id,900,{vicino:2500,quieto:true});
  if(t)return;
- try{storie??=(await import('../dati/storie.js?v=28')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
+ try{storie??=(await import('../dati/storie.js?v=29')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
  if(mio==turno)centra()}
 function chiudiPaese(){delete B.dataset.scopri;$('paese').innerHTML=''}
 $('paese').addEventListener('click',e=>{if(e.target.closest('.chiudi'))home(mia_vista)});
@@ -262,5 +262,5 @@ function chiediProve(){const d=document.createElement('div');d.id='riparti';d.se
  d.innerHTML=`<div class="scheda"><h2>Azzero le prove?</h2><p>Tolgo da questo dispositivo le spedizioni del 25 e del 26 dicembre, in tutti e tre i livelli, con i loro punti e trofei. Poi le potrai rigiocare.</p><div class="tasti"><button class="btn pieno" data-r="si">Azzera</button><button class="btn vuoto" data-r="no">Lascia tutto</button></div></div>`;
  d.onclick=e=>{const r=e.target.closest('[data-r]')?.dataset.r;if(!r)return;if(r=='si'){togliProve();pannello();avviso('Fatto: le prove sono state tolte')}via()};B.append(d)}
 
-try{const m=await(await fetch('dati/mondo.json?v=28')).json();G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id));$('dritta').hidden=!!leggi('dritta');home();if(new URLSearchParams(location.search).has('riparti'))chiediProve();setTimeout(V.preparaPremi,1500)}
+try{const m=await(await fetch('dati/mondo.json?v=29')).json();G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id));$('dritta').hidden=!!leggi('dritta');home();if(new URLSearchParams(location.search).has('riparti'))chiediProve();setTimeout(V.preparaPremi,1500)}
 catch(e){console.error(e);B.dataset.vista='home';$('home-nota').textContent=e.message=='webgl'?'Questo browser non riesce a disegnare il mappamondo. Prova con Chrome o Safari aggiornati.':'Il mappamondo non si è caricato. Controlla la connessione e ricarica la pagina.';$('b-oggi').disabled=$('b-allena').disabled=true}

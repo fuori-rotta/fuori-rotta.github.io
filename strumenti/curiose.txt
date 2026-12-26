@@ -24248,19 +24248,19 @@
 @li-mostri|strano|t|dove si racconta di un mostro che vive in un lago o in un fiume||Il più famoso è Nessie, in Scozia. Nessuno ne ha mai trovato uno.|ESP ARG RUS AUS CAN COL SWE COD UGA JPN ISL CHN PRK TUR ITA KEN TZA COG GBR IRL ZMB ZWE THA NOR MYS NZL BLR CRI USA POL|Wikipedia (en): List of lake monsters
 >ESP|Si chiama Anguila peluda.
 >ARG|Si chiama Nguruvilu.
->RUS|Si chiama Labynkyr Devil or Labynkyrsky Chert.
+>RUS|Si chiama Diavolo di Labynkyr.
 >AUS|Si chiama Bunyip.
->CAN|Si chiama Champ.
+>CAN|Per esempio Champ, nel lago Champlain.
 >SWE|Si chiama Gryttie.
 >COD|Si chiama Irizima.
 >UGA|Si chiama Irizima.
 >JPN|Si chiama Issie.
->ISL|Si chiama Lagarfljót Worm.
->ITA|Si chiama Lariosauro, Larry.
+>ISL|È il verme del lago Lagarfljót.
+>ITA|È il Lariosauro, nel lago di Como.
 >KEN|Si chiama Lukwata.
 >TZA|Si chiama Lukwata.
 >COG|Si chiama Mokele-mbembe.
->GBR|Si chiama Morag.
+>GBR|È Nessie, il mostro di Loch Ness, in Scozia.
 >IRL|Si chiama Muckie.
 >ZMB|Si chiama Nsanga.
 >ZWE|Si chiama Nyami Nyami.
@@ -24269,7 +24269,7 @@
 >MYS|Si chiama Seri Gumum.
 >NZL|Si chiama Taniwha.
 >BLR|Si chiama Tsmok.
->USA|Si chiama Wetlash.
+>USA|Per esempio Champ, nel lago Champlain.
 @li-scacchi|giochi|t|che ha avuto almeno un Grande Maestro di scacchi|È il titolo più alto degli scacchi e dura tutta la vita.|Il titolo lo dà la federazione mondiale. Il più giovane l'ha ottenuto a 12 anni.|DNK AZE IRN UZB KAZ FRA CUB HUN GBR IND JOR EGY RUS NOR ARM UKR SWE QAT BLR GRC TUR ESP ARG TKM TJK SRB MNE POL PHL PRT DEU IDN COL ISL BGR USA GEO CAN ISR CZE IRL PRY ROU CHN AUT BRA ITA MNG NLD TUN BIH MKD MDA FIN SVN HRV AUS CHE VNM LTU CHL PER NZL BEL LUX AND ALB SVK LVA MEX VEN SGP CRI DZA MAR BGD EST PAK ECU DOM URY ARE ZMB ZAF TWN MYS KGZ BOL MMR|Wikipedia (en): List of chess grandmasters
 @li-scacchi10|giochi|a|che ha avuto almeno dieci Grandi Maestri di scacchi|È il titolo più alto degli scacchi.|La Russia e l'Ucraina sono da sempre tra i paesi più forti.|DNK AZE IRN UZB KAZ FRA CUB HUN GBR IND RUS NOR ARM UKR SWE BLR GRC TUR ESP ARG SRB MNE POL PHL DEU COL ISL BGR USA GEO CAN ISR CZE ROU CHN AUT BRA ITA NLD MDA SVN HRV AUS VNM LTU PER SVK LVA|Wikipedia (en): List of chess grandmasters
 @li-pilotif1|sport|t|che ha avuto almeno un pilota di Formula 1|Conta chi si è iscritto ad almeno un Gran Premio.|Il campionato è nato nel 1950: il primo a vincerlo fu un italiano, Nino Farina, su Alfa Romeo.|ITA GBR USA BEL DEU NLD THA FRA ESP NZL SWE PRT BRA HUN DNK MCO CAN AUT ARG ZAF FIN AUS CHE IRL URY VEN IND CZE JPN COL MEX IDN POL RUS MAR LIE CHL MYS|Wikipedia (en): List of Formula One drivers
@@ -24323,7 +24323,7 @@
 >MMR|Da qui viene la razza Birman.
 >BRA|Da qui viene la razza Brazilian Shorthair.
 >RUS|Da qui viene la razza Caracat.
->CAN|Da qui viene la razza Cymric, Manx Longhair or Long-haired Manx.
+>CAN|Da qui viene il Cymric, un gatto a pelo lungo quasi sempre senza coda.
 >CHN|Da qui viene la razza Jianzhou cat.
 >EGY|Da qui viene la razza Egyptian Mau.
 >DEU|Da qui viene la razza German Rex.
@@ -24631,8 +24631,8 @@
 >USA|Per esempio: Bizcochito.
 >FRA|Per esempio: Bredela.
 >IDN|Per esempio: Kaasstengels.
->CHL|Per esempio: Cuchuflís or Cubanitos.
->PER|Per esempio: Cuchuflís or Cubanitos.
+>CHL|Per esempio: Cuchuflís o Cubanitos.
+>PER|Per esempio: Cuchuflís o Cubanitos.
 >MEX|Per esempio: Coyotas.
 >IRL|Per esempio: Cream cracker.
 >NLD|Per esempio: Drabbelkoek.
@@ -24785,9 +24785,9 @@
 >CZE|Per esempio: Bramborák.
 >DEU|Per esempio: Bratwurst.
 >FRA|Per esempio: Brochette.
->UKR|Per esempio: Bublik or baranka.
->RUS|Per esempio: Bublik or baranka.
->BLR|Per esempio: Bublik or baranka.
+>UKR|Per esempio: Bublik o baranka.
+>RUS|Per esempio: Bublik o baranka.
+>BLR|Per esempio: Bublik o baranka.
 >PAK|Per esempio: Bun kebab.
 >ZAF|Per esempio: Bunny chow.
 >MEX|Per esempio: Burrito.
@@ -25426,7 +25426,7 @@
 @l2-panini|cibo|t|che ha un panino famoso|Contano quelli dell'elenco di Wikipedia.|"Sandwich" viene dal conte di Sandwich, che voleva mangiare senza alzarsi dal tavolo da gioco.|USA TUR GBR ISR VNM CHL BRA PRT ESP FRA IND ARG AUT DEU IRL NLD ALB PAK PER ITA MEX AUS NZL DOM URY CZE SVK CAN CHN TTO DNK BEL CHE TUN ZAF KOR GRC CYP SGP AFG JPN LAO RUS CUB BGD KHM TWN SWE FIN NOR ISL EST BGR IDN MYS BOL POL|Wikipedia (en): List of sandwiches
 >USA|Per esempio: American sub.
 >TUR|Per esempio: Ayvalık toast.
->GBR|Per esempio: Bacon.
+>GBR|La parola sandwich viene da un nobile inglese, il conte di Sandwich.
 >ISR|Per esempio: Bagel toast.
 >BRA|Per esempio: Mortadella.
 >ESP|Per esempio: Pepito.
@@ -25500,8 +25500,8 @@
 >ZAF|Per esempio: Koeksister.
 >AUT|Per esempio: Krapfen.
 >FIN|Per esempio: Lihapiirakka.
->TUR|Per esempio: Lokma or Loukoumades.
->GRC|Per esempio: Lokma or Loukoumades.
+>TUR|Per esempio: Lokma o Loukoumades.
+>GRC|Per esempio: Lokma o Loukoumades.
 >HND|Per esempio: Macheteada.
 >BGR|Per esempio: Mеkitzi.
 >NLD|Per esempio: Nonnevotte.
