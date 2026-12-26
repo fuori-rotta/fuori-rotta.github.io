@@ -1,11 +1,12 @@
 /* ===== 1. BASE ===== */
 @font-face{font-family:Figtree;src:url(fonts/figtree-ext.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF}
 @font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Punte;src:url(fonts/alegreya-sc.woff2) format("woff2");font-weight:900;font-display:swap}
 :root{
   --notte:#060d1c; --testo:#eef5ff; --tenue:#a6bad4; --scuro:#0a1428;
-  --pannello:rgba(8,17,36,.93); --vetro:rgba(140,190,255,.1); --filo:rgba(160,205,255,.24);
-  --forte:#ff8a3c; --sole:#ffc565; --cielo:#7cc6ff;
-  --titolo:Figtree,sans-serif; --sicuro-su:env(safe-area-inset-top,0px); --sicuro-giu:env(safe-area-inset-bottom,0px);
+  --pannello:rgba(8,17,36,.93); --vetro:rgba(140,190,255,.1); --filo:rgba(120,196,255,.32);
+  --forte:#ffb347; --sole:#ffc565; --cielo:#7cc6ff;
+  --titolo:Figtree,sans-serif; --punte:Punte,Figtree,sans-serif; --sicuro-su:env(safe-area-inset-top,0px); --sicuro-giu:env(safe-area-inset-bottom,0px);
   color-scheme:dark;
 }
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
@@ -28,21 +29,32 @@ h2{font:800 1.6rem/1.15 var(--titolo);letter-spacing:-.01em;text-wrap:balance}
 h4{font:800 1.15rem/1.2 var(--titolo);margin:1rem 0 .25rem}
 .nota{color:var(--tenue);font-size:.95rem;line-height:1.35}
 .scheda{position:relative;background:var(--pannello);border:1px solid var(--filo);border-radius:1.4rem;padding:1.15rem 1.25rem 1.25rem;box-shadow:0 1rem 3rem #02081866}
-/* tasti: uno solo acceso (arancio), gli altri a contorno */
-.btn{min-height:3.2rem;padding:.6rem 1.6rem;border-radius:2rem;border:1px solid transparent;font:800 1.15rem/1.1 var(--titolo);color:#fff;transition:transform .1s,filter .15s,background-color .15s}
-.pieno{background:linear-gradient(180deg,#ff9440,#ee5a1e);box-shadow:0 .5rem 1.8rem #ff6a2852,inset 0 1px 0 #ffffff59;text-shadow:0 1px 2px #7a240066}
-.vuoto{background:var(--vetro);border-color:#a0cdff59;color:var(--testo)}
-.btn:hover{filter:brightness(1.06)}
+/* tasti nello stile del titolo: linee morbide, filo azzurro; oro acceso solo sul tasto principale, uno per schermata */
+.btn,.livelli button{border:var(--spesso) solid transparent;border-radius:1.15rem;background:var(--dentro) padding-box,var(--bordo) border-box;box-shadow:none}
+.btn{font:900 1.32rem/1 var(--punte);letter-spacing:.02em;word-spacing:.1em;padding-block:.5rem .62rem;min-height:3.5rem}
+.vuoto,.livelli button{--spesso:1.5px;--bordo:linear-gradient(170deg,#b9ecff,#3aa2ff 45%,#1b5fc4 70%,#7fd4ff);--dentro:linear-gradient(180deg,#0c2148,#071330)}
+.vuoto{color:#e4f4ff;box-shadow:0 0 1rem #2f9dff4d}
+.pieno{--spesso:2.5px;--bordo:linear-gradient(100deg,#ffb347,#fff6dc 22%,#ffc565 45%,#ff9a3a 62%,#fff1c9 84%,#ffb347);
+  --dentro:radial-gradient(4.5rem 1.1rem at 0 58%,#ffe2a0d9,#ff9a3a59 45%,#ff9a3a00),radial-gradient(4.5rem 1.1rem at 100% 42%,#ffe2a0d9,#ff9a3a59 45%,#ff9a3a00),radial-gradient(75% 95% at 50% 50%,#04050b 45%,#2b1706 82%,#6a3c10);
+  color:#fff4da;text-shadow:0 0 .7rem #04050b,0 0 .25rem #04050b;box-shadow:0 0 1.3rem #ffae4a73}
+.pieno:active{--dentro:radial-gradient(75% 95% at 50% 50%,#1c0f04 20%,#7a4613 75%,#ffc565)}
+.vuoto:active{--dentro:linear-gradient(180deg,#1a4a8f,#0e2c5e)}
+.livelli{padding:0;border:0;border-radius:0;background:none;gap:.35rem}
+.livelli button{--bordo:linear-gradient(#2a4568,#2a4568);--dentro:linear-gradient(#071229,#071229);padding:.5rem .3rem .6rem}
+.livelli b{font:900 1.22rem/1.1 var(--punte);letter-spacing:.02em}
+.livelli button[aria-pressed=true]{--bordo:linear-gradient(170deg,#e2f8ff,#4fb4ff 50%,#a5e4ff);--dentro:radial-gradient(90% 120% at 50% 0,#2b7fd6,#103a78 60%,#0a2350);box-shadow:0 0 1rem #3aa2ff66}
+.livelli button[aria-pressed=true] span{color:#cfe8ff}
+.btn{padding-inline:1.5rem;transition:transform .1s,filter .15s}
+.btn:hover{filter:brightness(1.08)}
 .btn:active{transform:scale(.97)}
-.btn:disabled{background:var(--vetro);box-shadow:none;color:#8096b3;text-shadow:none;cursor:default;filter:none;transform:none}
-.tondo{width:2.75rem;height:2.75rem;border-radius:50%;display:grid;place-items:center;background:#10203ed9;border:1px solid var(--filo);flex:none}
+.btn:disabled{--spesso:1.5px;--bordo:linear-gradient(#2a4568,#2a4568);--dentro:linear-gradient(#0a1830,#0a1830);box-shadow:none;color:#8096b3;text-shadow:none;cursor:default;filter:none;transform:none}
+.livelli{display:grid;grid-template-columns:repeat(3,1fr);margin:0 0 1rem}
+.livelli button{display:flex;flex-direction:column;align-items:center;line-height:1.2;color:var(--tenue)}
+.livelli button[aria-pressed=true]{color:#fff}
+.tondo{width:2.75rem;height:2.75rem;border-radius:50%;display:grid;place-items:center;flex:none}
 .tondo:active{transform:scale(.93)}
 .tondo svg{width:1.25rem;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-.livelli{display:grid;grid-template-columns:repeat(3,1fr);gap:.25rem;margin:0 0 1rem;padding:.25rem;border:1px solid var(--filo);border-radius:1.3rem;background:#0a14284d}
-.livelli button{border-radius:1.05rem;padding:.5rem .2rem .55rem;display:flex;flex-direction:column;align-items:center;line-height:1.2;color:var(--tenue);transition:background-color .15s,color .15s}
-.livelli b{font:700 1.05rem/1.15 var(--titolo)}
 .livelli span{font-size:.82rem}
-.livelli button[aria-pressed=true]{background:linear-gradient(180deg,#7cc6ff40,#7cc6ff1f);box-shadow:inset 0 0 0 1px #9ad4ff80,0 0 1.4rem #4aa8ff2e;color:#fff}
 .motto{font-weight:600;font-size:1.15rem;line-height:1.35;margin-bottom:1.1rem;text-wrap:balance;text-shadow:0 1px .6rem var(--notte)}
 .tasti{display:flex;flex-wrap:wrap;gap:.7rem}
 #home #pannello{background:none;border:0;box-shadow:none;padding:0}
@@ -55,6 +67,12 @@ h4{font:800 1.15rem/1.2 var(--titolo);margin:1rem 0 .25rem}
 #dritta{display:none;z-index:2;position:absolute;background:#0a1428b8;border:1px solid var(--filo);border-radius:2rem;padding:.45rem 1rem;font:600 1rem/1.25 var(--titolo);pointer-events:none;animation:onda2 2.6s ease-in-out infinite}
 @keyframes onda2{50%{transform:translateY(-.35rem)}}
 body[data-vista=home] #dritta{display:block}
+body[data-vista=home] #dritta{border:0;border-radius:0;padding-inline:2.4rem;color:#cfe8ff;background:linear-gradient(90deg,#050b1900,#050b19d9 22% 78%,#050b1900)}
+.tondo{border:1.5px solid #6cc4ffb3;background:#071330e6;color:#cfeeff;box-shadow:0 0 .7rem #2f9dff59}
+#home .coppia{border-top:0;background:linear-gradient(90deg,#5dbcff00,#7fd4ffb3 50%,#5dbcff00) top/100% 1px no-repeat}
+#home .mio-viaggio+.mio-viaggio{border-left:0;background:linear-gradient(#5dbcff00,#7fd4ff80 50%,#5dbcff00) left/1px 100% no-repeat}
+#home .mio-viaggio b{font:900 1.24rem/1.1 var(--punte);letter-spacing:.01em}
+#home .mio-viaggio svg{rotate:none;width:2.1rem;margin:0;filter:drop-shadow(0 0 .3rem #2f9dff80)}
 /* scheda di un paese */
 #paese{display:none;overflow-y:auto;overscroll-behavior:contain}
 [data-scopri] #paese{display:block}
@@ -93,7 +111,7 @@ dd{margin:0;font-weight:800;line-height:1.2}
 .tempo.poco i{background:linear-gradient(#ff5f57,#ff5f57) 0/var(--q,100%) 100% no-repeat var(--vetro)}
 .tempo.poco span{animation:batte .5s infinite}
 @keyframes batte{40%{transform:scale(1.2)}}
-.barra{position:absolute;display:flex;align-items:center;gap:1rem;background:var(--pannello);border:1px solid var(--filo);border-radius:2.2rem;padding:.4rem .4rem .4rem 1.4rem;box-shadow:0 1rem 3rem #02081866}
+.barra{position:absolute;display:flex;align-items:center;gap:1rem;background:var(--pannello);border:1px solid var(--filo);border-radius:1.6rem;padding:.42rem .42rem .42rem 1.4rem;box-shadow:0 1rem 3rem #02081866}
 #scelto{flex:1;font:800 1.35rem/1.1 var(--titolo)}
 #scelto.vuota{color:var(--tenue);font:600 1.05rem/1.2 Figtree,sans-serif}
 .esito{display:none;overflow-y:auto;overscroll-behavior:contain;min-height:0}
@@ -222,10 +240,10 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 .griglia small{font-size:.76rem;font-weight:800;color:var(--sole)}
 .griglia .fatta{background:#2a6fb866;border-color:#7cc6ff66;color:#fff}
 .griglia .fatta small{color:var(--sole);font-size:.95rem}
-.griglia .aperta{background:var(--sole);color:var(--scuro)}
-.griglia .ora{background:linear-gradient(180deg,#ff9440,#ee5a1e);color:#fff}
-.griglia .aperta small{color:var(--scuro)}
-.griglia .ora small{color:#fff}
+.griglia .aperta{border:1.5px solid #6cc4ff;background:#0c2148;color:#fff;box-shadow:0 0 .6rem #2f9dff40}
+.griglia .ora{border:2px solid transparent;background:radial-gradient(75% 85% at 50% 50%,#04050b 40%,#2b1706 82%,#6a3c10) padding-box,linear-gradient(120deg,#ffb347,#fff6dc 30%,#ff9a3a 65%,#ffe2a0) border-box;color:#fff4da;box-shadow:0 0 .9rem #ffae4a73}
+.griglia .aperta small{color:#a5e4ff}
+.griglia .ora small{color:var(--sole)}
 .griglia .oggi{box-shadow:0 0 0 .18rem var(--scuro),0 0 0 .28rem var(--forte)}
 #viaggio,#calendario{position:absolute;inset:0;z-index:4;display:grid;place-items:center;padding:1rem;background:#040a18b3}
 #calendario .scheda{width:min(33rem,100%)}
@@ -254,8 +272,8 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 #viaggio ol li{width:.48rem;height:.48rem;border-radius:50%;background:#ffffff38}
 #viaggio ol li.presa{background:var(--sole)}
 .fogli{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:.9rem 0 .2rem}
-.fogli button,.ancora{min-height:2.8rem;padding:.3rem .5rem;border:1px solid var(--filo);border-radius:1.4rem;background:var(--vetro);font:700 1rem/1.1 var(--titolo)}
-.fogli button[aria-pressed=true]{background:#7cc6ff33;border-color:#9ad4ff99}
+.fogli button,.ancora{min-height:2.8rem;padding:.3rem .5rem;border:1px solid var(--filo);border-radius:1.15rem;background:#071229;font-size:1.08rem;line-height:1.1}
+.fogli button[aria-pressed=true]{border:1.5px solid transparent;background:radial-gradient(90% 120% at 50% 0,#2b7fd6,#103a78 60%,#0a2350) padding-box,linear-gradient(170deg,#e2f8ff,#4fb4ff 50%,#a5e4ff) border-box;box-shadow:0 0 1rem #3aa2ff66}
 .ancora{width:100%;margin-top:.6rem}
 .giorno{width:100%;text-align:left;display:grid;grid-template-columns:2.6rem 2.9rem 1fr auto;align-items:center;gap:.7rem;padding:.4rem .9rem .4rem .7rem;margin-top:.4rem;border-radius:1rem;background:var(--vetro)}
 .giorno time{text-align:center;font-size:.82rem;line-height:1.1;color:var(--tenue)}
@@ -267,6 +285,11 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 .vuoto-viaggio{margin-top:1rem;font-weight:700;text-align:center}
 #viaggio li b{font:800 1.05rem/1.1 var(--titolo)}
 #viaggio li span{font-size:.84rem;color:var(--tenue);line-height:1.2;margin-top:.15rem}
+/* titoletti col carattere del titolo; domande, spiegazioni e numeri che scorrono restano in Figtree */
+h4,.famiglia,.chi h3,.traguardo h3,.mese h3,#viaggio h2,#calendario h2,.perche b,.altre,.tessera b,.rarita,.riepilogo b,.insieme b,.imprese b,.sosta b,.percorso small,.giorno p b,#viaggio li b,.fogli button,.ancora{font-family:var(--punte);font-weight:900;letter-spacing:.015em;word-spacing:.08em;font-variant-numeric:lining-nums}
+.famiglia{font-size:1.08rem}
+.chi h3{font-size:1.7rem}
+#viaggio h2,#calendario h2{font-size:1.85rem}
 /* linguetta che riduce la domanda: serve solo sul telefono e sul tablet dritti */
 .piega{display:none;position:absolute;left:50%;bottom:-1.15rem;translate:-50% 0;z-index:1;width:4.2rem;height:1.9rem;border:1px solid var(--filo);border-radius:1rem;background:#1a3157;place-items:center}
 .piega svg{width:1.3rem;fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
@@ -290,6 +313,8 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
 
 /* ===== 3. TABLET (441 - 1049.98px) ===== */
 @media (max-width:1049.98px) and (orientation:landscape){
+  #home .btn{font-size:1.14rem;padding-inline:.6rem}
+  #home .tasti{gap:.5rem}
   .sosta svg{width:6.4rem}
   .sosta b{font-size:1.1rem}
   #home{left:2rem;top:1rem;bottom:1rem;width:23rem}
@@ -351,7 +376,8 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   .medaglia{width:4rem;height:4rem;padding:.45rem}
   .traguardo h3{font-size:1.25rem}
   #home-nota{font-size:.85rem}
-  #pannello .btn{padding-inline:.4rem;font-size:1.05rem;min-height:2.9rem}
+  #home .btn{padding-inline:.6rem;font-size:1.1rem;min-height:3rem}
+  #home .tasti{gap:.5rem}
   #dritta{top:.7rem;right:4.4rem;font-size:.95rem}
   .famiglia{font-size:.9rem;margin-bottom:.3rem}
   #intro{display:none}
@@ -386,6 +412,8 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
 
 /* ===== 4. MOBILE (fino a 440px) ===== */
 @media (max-width:440px){
+  .fogli button{font-size:.94rem;letter-spacing:0}
+  body[data-vista=home] #dritta{padding-inline:1rem}
   #home{left:1.1rem;right:1.1rem;top:calc(1rem + var(--sicuro-su));bottom:calc(.75rem + var(--sicuro-giu))}
   .motto{font-size:1rem;margin-bottom:.7rem}
   .livelli{margin-bottom:.8rem}
@@ -394,7 +422,10 @@ body[data-vista=fine] #fine{display:flex;align-items:center}
   .mio-viaggio svg{width:2.2rem}
   .mio-viaggio svg.dritto{width:1.6rem}
   .mio-viaggio+.mio-viaggio{padding-left:.8rem}
-  #pannello .btn{padding-inline:.5rem;font-size:1.08rem}
+  #home .btn{padding-inline:.7rem;font-size:clamp(1.06rem,4.75vw,1.3rem);min-height:3.3rem}
+  #home .tasti{gap:.5rem}
+  #home .mio-viaggio b{font-size:1.16rem}
+  #home .mio-viaggio svg{width:1.9rem}
   #pannello .nota{margin-top:.6rem;font-size:.88rem}
   .scheda{padding:.8rem 1rem 1rem}
   h2{font-size:1.4rem}
