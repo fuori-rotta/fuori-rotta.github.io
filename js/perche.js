@@ -1,9 +1,9 @@
 // Il perché di ogni risposta: prende i dati veri del paese scelto e li mette a confronto con la domanda.
 // Ogni pezzo della domanda diventa una "prova" {ok, f}: f comincia con un verbo (il soggetto si aggiunge) oppure con la maiuscola.
-import{PAESI,DOMANDE}from'../dati/paesi.js?v=43';
-import{FATTI,LINGUE}from'../dati/fatti.js?v=43';
-import{TERRITORI}from'../dati/territori.js?v=43';
-import{NOMIL,FT,TE,AG}from'../dati/estero.js?v=43';
+import{PAESI,DOMANDE}from'../dati/paesi.js?v=44';
+import{FATTI,LINGUE}from'../dati/fatti.js?v=44';
+import{TERRITORI}from'../dati/territori.js?v=44';
+import{NOMIL,FT,TE,AG}from'../dati/estero.js?v=44';
 Object.assign(LINGUE,NOMIL);
 const P=Object.fromEntries(PAESI.map(p=>[p.id,{...p,...FATTI[p.id],nk:p.k,id:p.id,cap:FATTI[p.id].c}]));
 const num=n=>n.toLocaleString('it-IT',{useGrouping:'always'}),maiu=s=>s[0].toUpperCase()+s.slice(1);
@@ -113,7 +113,7 @@ function prove(p,q){const i=q.id,m=i.split('-'),x=P[m[1]];
 for(const p of Object.values(P)){p.v2=FATTI[p.id].v;p.v=PAESI.find(x=>x.id==p.id).v}
 
 // --- il testo enciclopedico per le risposte giuste: si carica in sottofondo, senza bloccare il gioco ---
-let S=null;export const pronto=import('../dati/sapere.js?v=43').then(m=>{S=m.SAPERE},()=>{});
+let S=null;export const pronto=import('../dati/sapere.js?v=44').then(m=>{S=m.SAPERE},()=>{});
 const NOME=0,BAND=1,CAP=2,TERRA=3,CHI={GBR:['i britannici','britannica'],FRA:['i francesi','francese'],ESP:['gli spagnoli','spagnola'],PRT:['i portoghesi','portoghese'],BEL:['i belgi','belga'],NLD:['gli olandesi','olandese'],AUS:['gli australiani','australiana'],NZL:['i neozelandesi','neozelandese'],ZAF:['i sudafricani','sudafricana']};
 // l'origine del nome va annunciata: "Viene dal fiume Indo" da solo non si capisce
 const origine=t=>'Origine del nome: '+(/^(Viene|Forse|Dal?|Dalla|Dall'|Dai|Dagli|Significa|Il|La|Lo|Un|Una|È|È|Come|Prende|Porta|Era|Unisce|I|Per|Sta|Secondo|Compare|Inventato|Si|Incerta:?|Incerta,|Nella|Sette|Fu)(?= )|^(Dall'|L'orig)/.test(t)?t[0].toLowerCase()+t.slice(1):t);
@@ -172,10 +172,33 @@ export function perche(q,id){const p=P[id],si=q.ok.includes(id),Con=maiu(con(p))
  // elenchi: mari, monti, organizzazioni, sport... si ripete la domanda in positivo o in negativo
  if(sa&&solo)return{ok:si,t:sa};
  const nota=q.n&&!si?' '+q.n.replace(/ ?(I paesi a cavallo tra due continenti valgono in entrambi|Vale il nome in italiano, senza articolo)\./g,'').trim():'';
- // chi e' appena fuori dalla soglia: si dice il suo numero
- const quasi=!si&&S?.d[q.id]?.['-'+id];
  if(q.c&&!si&&id=='ITA'&&/Italia\b/.test(q.t))return{ok:false,t:"L'Italia era già nella domanda: ne serviva un altro."};
- const no=!si&&/^che non /.test(q.t);
- const t=q.t.replace(/^che /,'').replace(no?/^non (ha mai |ha nessuna |)/:/$^/,(_,m)=>m=='ha mai '?'ha già ':m?'ha almeno una ':'').replace(si?/$^/:/, almeno in parte$/,'');const molti=q.t.replace(/^che (\S+)/,(m,v)=>'che '+(PL[v]||v)),strana=!si&&!no&&/^che ha .*(al massimo|\bsol[oi] )/.test(q.t);return{ok:si,t:(strana?`${Con} non ${tanti(p)?'sono':'è'} tra i paesi ${molti}.`:q.t.startsWith('che ')?`${Con} ${si||no?'':'non '}${accorda(p,t)}.`:`${Con} ${si?'':'non '}${tanti(p)?'sono':'è'} tra i paesi ${q.t}.`)+(quasi?` Ci sei andato vicino: ${quasi[0].toLowerCase()+quasi.slice(1)}`:nota.trim()?` (${nota.trim().replace(/\.$/,'')}.)`:'')+poi}}
+ if(!si)return{ok:false,t:numeri(sbagliata(q,p))};
+ const t=q.t.replace(/^che /,'');return{ok:true,t:(q.t.startsWith('che ')?`${Con} ${accorda(p,t)}.`:`${Con} ${tanti(p)?'sono':'è'} tra i paesi ${q.t}.`)+poi}}
+
+// --- risposta sbagliata (richiesta di Massimo: mai ripetere la domanda con un "non" davanti). Nell'ordine:
+// 1 com'e' davvero in quel paese (dati/sbagliate.js); 2 cosa c'e' invece li' (animali, sport, negozi...); 3 il paese giusto piu' vicino, con la sua storia
+let SB=null;export const pronte=import('../dati/sbagliate.js?v=44').then(m=>{SB=m.SB},()=>{});
+export const nel=p=>/^(Cuba|Cipro|Malta|Haiti|Singapore|San Marino|Taiwan|Palau|Tonga|Nauru|Vanuatu|Tuvalu|Samoa|Gibuti|Barbados|Antigua|Grenada|Dominica|Santa Lucia|Saint |São|Mauritius|Trinidad|Capo Verde|Timor|Hong Kong|Macao|Porto Rico|Curaçao|Aruba|Bermuda)/.test(p.n)?(/^[AH]/.test(p.n)?'ad ':'a ')+p.n:p.n=='Bahrein'?'in Bahrein':/^(Repubblica|Città)/.test(p.n)?'nella '+p.n:p.n=='Regno Unito'||/^Principato/.test(p.n)?'nel '+p.n:p.a=='i'?'nei '+p.n:p.a=='gli'?'negli '+p.n:p.a=='le'?(/^(Seychelles|Maldive|Bahamas|Comore|Figi|Kiribati|Isole)/.test(p.n)?'alle ':'nelle ')+p.n:'in '+p.n;
+const dal=p=>{const s=con(p);return/^il /.test(s)?'dal '+p.n:/^(lo|la|le|gli|i) /.test(s)?s.replace(/^(lo|la|le) /,(_,x)=>'dal'+x+' ').replace(/^gli /,'dagli ').replace(/^i /,'dai '):/^l'/.test(s)?"dall'"+p.n:'da '+s};
+function vero(q,p){const r=SB?.[q.id];if(!r)return'';const x=r[2].split(';').find(x=>x.startsWith(p.id));if(!x)return'';
+ return(r[0]+x.slice(3)+r[1]).replace(/^\{La\} (.*)$/,(_,f)=>maiu(con(p))+' '+accorda(p,f)).replace('{In}',maiu(nel(p))).replace('{in}',nel(p)).replace('{da}',dal(p)).replace('{n}',p.n).replace('{cap}',p.cap[0])}
+// gruppi di domande sorelle: se quel paese manca qui, si dice in quale sorella c'e'
+const GRUPPI=[/^cur-(an2?|uc2?)-|^cur-pinguini$/,/^cur-ol-/,/^cur-(mcdonald$|ikea|starbucks|mo-(kfc|burger|apple|lidl)|po-ne)/,/^cur-po-tv/,/^cur-(po-co(?!l)|mo-taylor|mo-coldplay)/,/^cur-un-/,/^cur-fl-/,/^cur-po-wc/,/^cur-po-(es|or)/,/^cur-(littleitaly|torripendenti|eiffel|metro|veloci|mo-tram|legoland)$/];
+// "circa 1 litri", "circa 0 metri": numeri che da soli si leggono male
+const UNO={tonnellate:'una tonnellata',litri:'un litro',persone:'una persona',metri:'un metro',medici:'un medico',brevetti:'un brevetto',gradi:'un grado',miliardi:'un miliardo',veicoli:'un veicolo',si:'una si'};
+const numeri=t=>t.replace(/(si|lo|se ne) (\p{L}+)no circa 0 (persone|litri)/gu,(_,a,b,c)=>c=='persone'?'lo parla meno di una persona':'non se ne beve quasi').replace(/ci sono circa 0 (medici|veicoli)/g,(_,c)=>"c'è meno di un "+(c=='medici'?'medico':'veicolo')).replace(/circa 0 miliardi/g,'meno di mezzo miliardo').replace(/è a circa 0 metri/g,'è quasi al livello del mare').replace(/(la superficie|i boschi) (è di|coprono) circa 0 km²/,(_,a)=>a=='la superficie'?'la superficie è di appena mezzo km²':'di boschi non ce ne sono').replace(/circa 0 (tonnellate|barili|passeggeri|kg|morti)/g,'quasi zero $1').replace(/è di quasi zero [^.]*/u,'è quasi zero')
+ .replace(/(si|se ne|ci sono(?: in media)?|sono|parlano) ?(\p{L}*) ?circa 1 (tonnellate|litri|persone|metri|medici|brevetti|gradi|miliardi|veicoli|si)(?!\p{L})( ricaricano)?/gu,(m,a,b,c,r)=>r?`${a} ${b} circa una si ricarica`.replace('  ',' '):`${a.startsWith('ci sono')?a.replace('ci sono',"c'è"):a=='parlano'?'parla':a} ${({raccolgono:'raccoglie',producono:'produce',bevono:'beve',arrivano:'arriva'})[b]||b.replace(/ano$/,'a')} circa ${UNO[c]}`.replace('  ',' ')).replace(/circa 1 (tonnellate|litri|persone|metri|medici|brevetti|gradi|miliardi|veicoli)(?!\p{L})/gu,(_,c)=>'circa '+UNO[c]).replace(/auto nuove circa 1 si ricaricano/,'auto nuove se ne ricarica circa una');
+const seme=s=>[...s].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);
+function invece(q,p){const g=GRUPPI.find(r=>r.test(q.id));if(!g)return'';const a=DOMANDE.filter(x=>x!=q&&g.test(x.id)&&x.ok.includes(p.id)).sort((x,y)=>x.ok.length-y.ok.length).slice(0,14);if(!a.length)return'';
+ const t=a[seme(q.id+p.id)%a.length].t;return t.startsWith('dove ')?`${maiu(nel(p))} no. Lì, però, ${t.slice(5)}.`:`${maiu(con(p))} no, però ${accorda(p,t.replace(/^che /,''))}.`}
+const corto=t=>{if(t.length<=150)return t;let o='';for(const f of t.split(/(?<=[.!?]) (?=\p{Lu}|")/u)){if(o&&(o+' '+f).length>150)break;o+=(o?' ':'')+f}return o};
+const minu=t=>/^(È|Il|Lo|La|I|Gli|Le|L'|Un|Una|Uno|Un'|Sono|Nel|Nella|Nelle|Nei|Al|Alla|Alle|A|Ci|C'è|Qui|Per|Dal|Dalla|Ha|Hanno|In|Passa|Vive|Vivono|Era|Fu|Si|Circa|Solo|Due|Tre|Contando|Merito|Finora|Ne|Tra|Con|Festeggia)(?=[ ']|$)|^(L'|Un'|C'|Nell'|All'|Dell'|Dall')/.test(t)?t[0].toLowerCase()+t.slice(1):t;
+function vicinoGiusto(q,p){const D=S?.d[q.id]||{},a=q.ok.filter(c=>c!=p.id&&P[c]).map(c=>[c,KM(P[c].x,p.x)]).sort((x,y)=>x[1]-y[1]);if(!a.length)return['',false];
+ const c=(a.slice(0,4).find(([c])=>D[c]?.length>24)||a[0])[0],x=P[c],primo=c==a[0][0];const s=D[c]&&corto(D[c]),m=s&&minu(s);return[`${primo?`La risposta giusta più vicina ${tanti(x)?'erano':'era'}`:`Tra le risposte giuste più vicine ${tanti(x)?"c'erano":"c'era"}`} ${con(x)}${!s?'.':m==s||m.includes(': ')?'. '+s:': '+m}`,!!s]}
+function sbagliata(q,p){const gen=S?.d[q.id]?.['*']||'',quasi=S?.d[q.id]?.['-'+p.id],v=vero(q,p)||(quasi?`${maiu(con(p))} non ${tanti(p)?'andavano':'andava'} bene: ${minu(quasi)}`:''),piu=t=>gen&&(t+gen).length<250?t+' '+gen:t;
+ if(v)return(/Guyana francese/.test(v)?t=>t:piu)((quasi?'Ci sei andato vicino. ':'')+v);
+ const i=invece(q,p),[z,suo]=vicinoGiusto(q,p);if(i)return(i+' '+z).length<250?i+' '+z:i;
+ const no=/\bnon\b/i.test(q.t)?`${maiu(con(p))} non ${tanti(p)?'erano':'era'} tra le risposte giuste.`:q.t.startsWith('dove ')?maiu(nel(p))+' no.':maiu(con(p))+' no.',t=no+' '+z;return suo?t:piu(t)}
 
 export{TE,AG,TT,prove};

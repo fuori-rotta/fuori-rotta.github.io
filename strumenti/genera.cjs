@@ -188,6 +188,9 @@ const CUR={};{let k;for(const R of fs.readFileSync(path.join(__dirname,'curiose.
 // risposte approfondite (quale, dove, quando): le automatiche riempiono i vuoti, quelle a mano vincono su tutto
 for(const[f,vince]of[['approfondite.txt',false],['approfondite-mano.txt',true]]){let k;const O=Object.fromEntries(Q.filter(q=>q.c).map(q=>[q.id,q]));for(const R of fs.readFileSync(path.join(__dirname,f),'utf8').trim().split(/\r?\n/)){if(!R||R[0]=='#')continue;
  if(R[0]=='@'){k=O['cur-'+R.slice(1)];if(!k)throw Error(f+' '+R);continue}const[c,t]=R.slice(1).split('|');if(R[0]!='>'||!t||!k.ok.includes(c))throw Error(f+' '+k.id+' '+R);if(vince||!CUR[k.id][c])CUR[k.id][c]=t}}
+// risposte sbagliate: com'e' davvero nel paese scelto (sbagliate.txt, GENERATO) -> dati/sbagliate.js {domanda:[inizio,fine,'COD valore;...']}
+{const o={},O=Object.fromEntries(Q.filter(q=>q.c).map(q=>[q.id,q]));let k;for(const R of fs.readFileSync(path.join(__dirname,'sbagliate.txt'),'utf8').trim().split(/\r?\n/)){if(R[0]=='#')continue;if(R[0]=='@'){const[i,a,b]=R.slice(1).split('|');k=O['cur-'+i];if(k)o[k.id]=[a,b,''];continue}if(k)o[k.id][2]=R.split(';').filter(x=>P[x.slice(0,3)]&&!k.ok.includes(x.slice(0,3))).join(';')}
+ fs.writeFileSync(path.join(__dirname,'../dati/sbagliate.js'),'// GENERATO da strumenti/genera.cjs\nexport const SB='+JSON.stringify(o)+';\n')}
 // --- domande da guardare e da indovinare, una per paese ---
 const forme=J('forme.json');
 for(const i of ids){const p=P[i],k=posto[i],d=Math.min(4,Math.floor(k/36)),lv=(b,r,a0=0)=>(k<b?'b':'')+(k<r?'r':'')+(k>=a0?'a':''),uno=(s,id,t,l,x={})=>l&&U.push({id:id+i,s,t,n:'',ok:[i],liv:[d],l,...x});

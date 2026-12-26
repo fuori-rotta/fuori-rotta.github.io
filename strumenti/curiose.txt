@@ -4078,7 +4078,7 @@
 @mo-mosca|luoghi|r|che si incontra andando dritti a sud o a nord da Mosca|Senza contare i territori lontani.|Il meridiano di Mosca scende fino all'Africa orientale.|ETH TZA SYR UKR RUS TUR SDN ERI SAU MOZ JOR *KEN|Natural Earth (mappa del gioco)
 >SAU|Passa vicino al mar Rosso.
 >KEN|Passa vicino al monte Kenya.
-@al-festa1|feste|t|che fa festa nazionale a gennaio|Alcuni paesi hanno due feste nazionali.||AUS CUB HTI IND MMR NRU SDN STP|Wikipedia (en): National day
+@al-festa1|feste|t|che fa festa nazionale a gennaio|Alcuni paesi hanno due feste nazionali.||AUS CUB HTI IND MMR NRU SDN TWN|Wikipedia (en): National day
 >AUS|Il 26 gennaio.
 >CUB|Il 1° gennaio.
 >HTI|Il 1° gennaio.
@@ -4086,7 +4086,7 @@
 >MMR|Il 4 gennaio.
 >NRU|Il 31 gennaio.
 >SDN|Il 1° gennaio.
->STP|Il 1° gennaio.
+>TWN|Il 1° gennaio, dal 1912.
 @al-festa2|feste|t|che fa festa nazionale a febbraio|Alcuni paesi hanno due feste nazionali.||BRN DOM EST GMB GRD GUY IRN JPN KWT LTU NZL LCA SRB LKA VAT|Wikipedia (en): National day
 >BRN|Il 23 febbraio.
 >DOM|Il 27 febbraio.
@@ -4164,7 +4164,7 @@
 >SVN|Il 25 giugno.
 >SWE|Il 6 giugno.
 >TON|Il 4 giugno.
->GBR|Il 17 giugno.
+>GBR|Non ha una vera festa nazionale: vale il compleanno ufficiale del re, a giugno.
 @al-festa8|feste|t|che fa festa nazionale ad agosto|Alcuni paesi hanno due feste nazionali.||AFG BEN BOL TCD COM ECU GAB HUN IND IDN CIV JAM KGZ LIE MYS MDA PRK MKD PAK SGP SVK KOR CHE TTO UKR URY|Wikipedia (en): National day
 >AFG|Il 19 agosto.
 >BEN|Il 1° agosto.
@@ -4222,15 +4222,14 @@
 >TJK|Il 9 settembre.
 >TKM|Il 27 settembre.
 >UZB|Il 1° settembre.
-@al-festa10|feste|t|che fa festa nazionale a ottobre|Alcuni paesi hanno due feste nazionali.||AUT CHL CUB CYP CZE GNQ FJI DEU GRC GIN HUN IRQ LSO NGA PRK VCT KOR VNM ESP STP TUR TUV UGA ZMB|Wikipedia (en): National day
+@al-festa10|feste|t|che fa festa nazionale a ottobre|Alcuni paesi hanno due feste nazionali.||AUT CUB CYP CZE GNQ FJI DEU GRC GIN HUN IRQ LSO NGA PRK VCT KOR ESP TUR TUV UGA ZMB CHN TWN|Wikipedia (en): National day
 >AUT|Il 26 ottobre.
->CHL|Il 1° ottobre.
 >CUB|Il 10 ottobre.
 >CYP|Il 1° ottobre.
 >CZE|Il 28 ottobre.
 >GNQ|Il 12 ottobre.
 >FJI|Il 10 ottobre.
->DEU|Il 7 ottobre.
+>DEU|Il 3 ottobre, per la riunificazione del 1990.
 >GRC|Il 28 ottobre.
 >GIN|Il 2 ottobre.
 >HUN|Il 23 ottobre.
@@ -4240,14 +4239,14 @@
 >PRK|Il 10 ottobre.
 >VCT|Il 27 ottobre.
 >KOR|Il 3 ottobre.
->VNM|Il 26 ottobre.
 >ESP|Il 12 ottobre.
->STP|Il 10 ottobre.
 >TUR|Il 29 ottobre.
 >TUV|Il 1° ottobre.
 >UGA|Il 9 ottobre.
 >ZMB|Il 24 ottobre.
-@al-festa11|feste|t|che fa festa nazionale a novembre|Alcuni paesi hanno due feste nazionali.||ALB DZA AGO ATG BRB KHM DMA LVA LBN MRT FSM MCO MNG MAR OMN PAN POL RUS VNM SUR SYR TON|Wikipedia (en): National day
+>TWN|Il 10 ottobre, il "doppio dieci".
+>CHN|Il 1° ottobre, per la nascita della Repubblica popolare nel 1949.
+@al-festa11|feste|t|che fa festa nazionale a novembre|Alcuni paesi hanno due feste nazionali.||ALB DZA AGO ATG BRB KHM DMA LVA LBN MRT FSM MCO MNG MAR OMN PAN POL RUS SUR TON|Wikipedia (en): National day
 >ALB|Il 28 novembre.
 >DZA|Il 1° novembre.
 >AGO|L'11 novembre.
@@ -4266,11 +4265,9 @@
 >PAN|Il 3 novembre.
 >POL|L'11 novembre.
 >RUS|Il 4 novembre.
->VNM|Il 1° novembre.
 >SUR|Il 25 novembre.
->SYR|Il 1° novembre.
 >TON|Il 4 novembre.
-@al-festa12|feste|t|che fa festa nazionale a dicembre|Alcuni paesi hanno due feste nazionali.||BHR BGD BTN BFA CAF FIN KEN LAO LBY MLT MNG NER QAT ROU TZA THA ARE|Wikipedia (en): National day
+@al-festa12|feste|t|che fa festa nazionale a dicembre|Alcuni paesi hanno due feste nazionali.||BHR BGD BTN BFA CAF FIN KEN LAO LBY MLT MNG NER QAT ROU TZA THA ARE KAZ SYR|Wikipedia (en): National day
 >BHR|Il 16 dicembre.
 >BGD|Il 16 dicembre.
 >BTN|Il 17 dicembre.
@@ -4288,6 +4285,8 @@
 >TZA|Il 9 dicembre.
 >THA|Il 5 dicembre.
 >ARE|Il 2 dicembre.
+>SYR|L'8 dicembre, per la caduta del regime nel 2024.
+>KAZ|Il 16 dicembre, per l'indipendenza del 1991.
 @al-cento|sport|t|che ha vinto almeno 100 medaglie olimpiche|Olimpiadi estive e invernali insieme. Contano i risultati con il nome di oggi: non quelli dell'Unione Sovietica o della Germania Est.|L'Italia ne ha più di 750.|AUS AUT BLR BEL BRA BGR CAN CHN CUB CZE DNK FIN FRA DEU GBR GRC HUN ITA JPN KEN KOR NLD NZL NOR POL ROU RUS ESP SWE CHE TUR UKR USA|Wikipedia (en): All-time Olympic Games medal table
 >AUS|Sono circa 620.
 >AUT|Sono circa 370.
@@ -14698,7 +14697,7 @@
 <HUN|Circa 400 tonnellate l'anno.
 <SWE|Circa 380 tonnellate l'anno.
 <ROU|Circa 330 tonnellate l'anno.
-@fa-mirtilli|cibo|t|che raccoglie almeno 200 tonnellate di mirtilli l'anno||Il blu dei mirtilli sta quasi tutto nella buccia. Al primo posto c'è gli Stati Uniti, con 400.000 tonnellate l'anno.|AUS AUT BEL BGR CAN CHL HRV CZE FIN FRA DEU ITA LVA LTU MEX MAR NLD NZL PER POL PRT ROU RUS SVK SVN ESP CHE UKR USA UZB ZWE|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
+@fa-mirtilli|cibo|t|che raccoglie almeno 200 tonnellate di mirtilli l'anno||Il blu dei mirtilli sta quasi tutto nella buccia. Al primo posto ci sono gli Stati Uniti, con 400.000 tonnellate l'anno.|AUS AUT BEL BGR CAN CHL HRV CZE FIN FRA DEU ITA LVA LTU MEX MAR NLD NZL PER POL PRT ROU RUS SVK SVN ESP CHE UKR USA UZB ZWE|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
 >AUS|Circa 28.000 tonnellate l'anno.
 >AUT|Circa 1.900 tonnellate l'anno.
 >BEL|Circa 580 tonnellate l'anno.
@@ -15909,7 +15908,7 @@
 <NPL|Circa 2 milioni di tonnellate l'anno.
 <ZAF|Circa 1,9 milioni di tonnellate l'anno.
 <SVK|Circa 1,9 milioni di tonnellate l'anno.
-@fa-granturco|cibo|t|che raccoglie almeno 5 milioni di tonnellate di mais l'anno||Il mais viene dal Messico: la pianta selvatica aveva spighe piccolissime. Al primo posto c'è gli Stati Uniti, con 377,6 milioni di tonnellate l'anno.|ARG BRA CAN CHN EGY ETH FRA DEU HUN IND IDN MEX NGA PAK PHL POL ROU RUS SRB ZAF TUR UGA UKR TZA USA|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
+@fa-granturco|cibo|t|che raccoglie almeno 5 milioni di tonnellate di mais l'anno||Il mais viene dal Messico: la pianta selvatica aveva spighe piccolissime. Al primo posto ci sono gli Stati Uniti, con 377,6 milioni di tonnellate l'anno.|ARG BRA CAN CHN EGY ETH FRA DEU HUN IND IDN MEX NGA PAK PHL POL ROU RUS SRB ZAF TUR UGA UKR TZA USA|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
 >ARG|Circa 57,5 milioni di tonnellate l'anno.
 >BRA|Circa 115 milioni di tonnellate l'anno.
 >CAN|Circa 15,3 milioni di tonnellate l'anno.
@@ -15945,7 +15944,7 @@
 <GHA|Circa 3,8 milioni di tonnellate l'anno.
 <ESP|Circa 3,5 milioni di tonnellate l'anno.
 <AGO|Circa 3,4 milioni di tonnellate l'anno.
-@fa-pannocchie|cibo|t|che raccoglie almeno 3.000 tonnellate di pannocchie di mais dolce l'anno||Una pannocchia ha quasi sempre un numero pari di file di chicchi. Al primo posto c'è gli Stati Uniti, con 2,4 milioni di tonnellate l'anno.|AUS BOL CAN CHL CHN CIV HRV DOM SLV FRA GIN IDN ISR JPN JOR LBR MEX NZL NGA PAN PNG PER MDA SRB ZAF THA UKR TZA USA ZWE|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
+@fa-pannocchie|cibo|t|che raccoglie almeno 3.000 tonnellate di pannocchie di mais dolce l'anno||Una pannocchia ha quasi sempre un numero pari di file di chicchi. Al primo posto ci sono gli Stati Uniti, con 2,4 milioni di tonnellate l'anno.|AUS BOL CAN CHL CHN CIV HRV DOM SLV FRA GIN IDN ISR JPN JOR LBR MEX NZL NGA PAN PNG PER MDA SRB ZAF THA UKR TZA USA ZWE|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
 >AUS|Circa 80.000 tonnellate l'anno.
 >BOL|Circa 26.000 tonnellate l'anno.
 >CAN|Circa 200.000 tonnellate l'anno.
@@ -16108,7 +16107,7 @@
 <GMB|Circa 40.000 tonnellate l'anno.
 <AUS|Circa 37.000 tonnellate l'anno.
 <GNB|Circa 34.000 tonnellate l'anno.
-@fa-sorgo|cibo|t|che raccoglie almeno 200.000 tonnellate di sorgo l'anno||Resiste alla siccità meglio di quasi ogni altro cereale. Al primo posto c'è gli Stati Uniti, con 8,7 milioni di tonnellate l'anno.|ARG AUS BEN BOL BRA BFA CMR TCD CHN EGY ETH FRA GHA IND ITA KEN MLI MEX NER NGA SEN SSD SDN TGO UGA TZA USA|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
+@fa-sorgo|cibo|t|che raccoglie almeno 200.000 tonnellate di sorgo l'anno||Resiste alla siccità meglio di quasi ogni altro cereale. Al primo posto ci sono gli Stati Uniti, con 8,7 milioni di tonnellate l'anno.|ARG AUS BEN BOL BRA BFA CMR TCD CHN EGY ETH FRA GHA IND ITA KEN MLI MEX NER NGA SEN SSD SDN TGO UGA TZA USA|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
 >ARG|Circa 2,5 milioni di tonnellate l'anno.
 >AUS|Circa 2,4 milioni di tonnellate l'anno.
 >BEN|Circa 280.000 tonnellate l'anno.
@@ -16473,7 +16472,7 @@
 <COG|Circa 160.000 tonnellate l'anno.
 <PRY|Circa 150.000 tonnellate l'anno.
 <TGO|Circa 140.000 tonnellate l'anno.
-@fa-mandorle|cibo|t|che raccoglie almeno 2.000 tonnellate di mandorle l'anno||La mandorla è il seme di un frutto parente della pesca. Al primo posto c'è gli Stati Uniti, con 2 milioni di tonnellate l'anno.|AFG DZA AUS AZE CHL CHN FRA GRC IND IRN ISR ITA LBN LBY MAR PAK PRT ESP SYR TJK TUN TUR USA UZB YEM|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
+@fa-mandorle|cibo|t|che raccoglie almeno 2.000 tonnellate di mandorle l'anno||La mandorla è il seme di un frutto parente della pesca. Al primo posto ci sono gli Stati Uniti, con 2 milioni di tonnellate l'anno.|AFG DZA AUS AZE CHL CHN FRA GRC IND IRN ISR ITA LBN LBY MAR PAK PRT ESP SYR TJK TUN TUR USA UZB YEM|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
 >AFG|Circa 69.000 tonnellate l'anno.
 >DZA|Circa 69.000 tonnellate l'anno.
 >AUS|Circa 370.000 tonnellate l'anno.
@@ -17076,7 +17075,7 @@
 <MAR|Circa 400.000 tonnellate l'anno.
 <SAU|Circa 380.000 tonnellate l'anno.
 <TZA|Circa 320.000 tonnellate l'anno.
-@fa-burro|cibo|t|che produce almeno 30.000 tonnellate di burro l'anno||Per un chilo di burro servono più di venti litri di latte. Al primo posto c'è gli Stati Uniti, con 960.000 tonnellate l'anno.|AFG ARG AUS AUT BLR BEL BRA CAN CHN DNK EGY FIN FRA DEU IRN IRL ITA JPN KAZ NLD NZL POL PRT KOR RUS ESP SWE CHE TUR UKR GBR TZA USA UZB|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
+@fa-burro|cibo|t|che produce almeno 30.000 tonnellate di burro l'anno||Per un chilo di burro servono più di venti litri di latte. Al primo posto ci sono gli Stati Uniti, con 960.000 tonnellate l'anno.|AFG ARG AUS AUT BLR BEL BRA CAN CHN DNK EGY FIN FRA DEU IRN IRL ITA JPN KAZ NLD NZL POL PRT KOR RUS ESP SWE CHE TUR UKR GBR TZA USA UZB|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
 >AFG|Circa 39.000 tonnellate l'anno.
 >ARG|Circa 35.000 tonnellate l'anno.
 >AUS|Circa 65.000 tonnellate l'anno.
@@ -17142,7 +17141,7 @@
 <JPN|Circa 67.000 tonnellate l'anno.
 <AUS|Circa 65.000 tonnellate l'anno.
 <KOR|Circa 63.000 tonnellate l'anno.
-@fa-formaggio|cibo|t|che produce almeno 200.000 tonnellate di formaggio l'anno||Il formaggio si fa da almeno settemila anni. Al primo posto c'è gli Stati Uniti, con 6,6 milioni di tonnellate l'anno.|ARG AUS AUT BLR CAN CHN CZE DNK EGY FRA DEU GRC IRN IRL ITA NLD NZL POL RUS ESP CHE TUR GBR USA UZB VEN|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
+@fa-formaggio|cibo|t|che produce almeno 200.000 tonnellate di formaggio l'anno||Il formaggio si fa da almeno settemila anni. Al primo posto ci sono gli Stati Uniti, con 6,6 milioni di tonnellate l'anno.|ARG AUS AUT BLR CAN CHN CZE DNK EGY FRA DEU GRC IRN IRL ITA NLD NZL POL RUS ESP CHE TUR GBR USA UZB VEN|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
 >ARG|Circa 480.000 tonnellate l'anno.
 >AUS|Circa 370.000 tonnellate l'anno.
 >AUT|Circa 270.000 tonnellate l'anno.
@@ -17399,7 +17398,7 @@
 <DEU|Circa 1,1 milioni di tonnellate l'anno.
 <KOR|Circa 940.000 tonnellate l'anno.
 <NLD|Circa 840.000 tonnellate l'anno.
-@fa-tacchino|cibo|t|che produce almeno 10.000 tonnellate di carne di tacchino l'anno||Il tacchino viene dall'America: gli inglesi lo chiamano "turkey", Turchia. Al primo posto c'è gli Stati Uniti, con 2,3 milioni di tonnellate l'anno.|DZA ARG AUS AUT BRA CAN CHL EGY FRA DEU HUN IRL ISR ITA MDG MEX MAR PER POL PRT ESP TUN TUR UKR GBR USA|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
+@fa-tacchino|cibo|t|che produce almeno 10.000 tonnellate di carne di tacchino l'anno||Il tacchino viene dall'America: gli inglesi lo chiamano "turkey", Turchia. Al primo posto ci sono gli Stati Uniti, con 2,3 milioni di tonnellate l'anno.|DZA ARG AUS AUT BRA CAN CHL EGY FRA DEU HUN IRL ISR ITA MDG MEX MAR PER POL PRT ESP TUN TUR UKR GBR USA|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
 >DZA|Circa 35.000 tonnellate l'anno.
 >ARG|Circa 30.000 tonnellate l'anno.
 >AUS|Circa 20.000 tonnellate l'anno.
@@ -18208,7 +18207,7 @@
 <DZA|Sono circa 47.000.
 <ECU|Sono circa 46.000.
 <HTI|Sono circa 40.000.
-@al2-tacchini|animali|t|dove ci sono almeno un milione di tacchini|Contano quelli allevati.|Il tacchino viene dall'America. Al primo posto c'è gli Stati Uniti.|DZA ARG AUS AZE BLR BRA CAN CHL EGY FRA DEU HUN IRN ISR KAZ MDG MEX MAR POL PRT ROU RUS TUN TUR UKR GBR USA|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
+@al2-tacchini|animali|t|dove ci sono almeno un milione di tacchini|Contano quelli allevati.|Il tacchino viene dall'America. Al primo posto ci sono gli Stati Uniti.|DZA ARG AUS AZE BLR BRA CAN CHL EGY FRA DEU HUN IRN ISR KAZ MDG MEX MAR POL PRT ROU RUS TUN TUR UKR GBR USA|FAO, FAOSTAT, raccolti e allevamenti 2023-2024
 >DZA|Sono circa 7,3 milioni.
 >ARG|Sono circa 2,9 milioni.
 >AUS|Sono circa 1,1 milioni.
@@ -23816,7 +23815,7 @@
 <AZE|Il paese più alto è Khınalıg, a circa 2.375 metri.
 <GEO|Il paese più alto è Bochorna, a circa 2.345 metri.
 <MAR|Il paese più alto è Tacheddirt, a circa 2.314 metri.
-@po-paesebasso|luoghi|t|dove nessun paese o villaggio sta sopra i 300 metri||In molte isole di corallo il punto più alto è una duna.|IRL MLT BGD LTU GNB BLR LVA BRN NLD TON KWT PLW DNK SEN EST VAT QAT BHR GMB NRU BHS DMA KNA SYC ATG SGP MCO KIR MHL TUV MDV|Wikipedia (en): List of highest towns by country
+@po-paesebasso|luoghi|t|dove nessun paese o villaggio sta sopra i 300 metri||In molte isole di corallo il punto più alto è una duna.|IRL MLT BGD LTU GNB BLR LVA BRN NLD TON KWT PLW DNK SEN EST VAT QAT BHR GMB NRU BHS KNA ATG SGP MCO KIR MHL TUV MDV|Wikipedia (en): List of highest towns by country
 >IRL|Il paese più alto è Glencullen, a circa 300 metri.
 >MLT|Il paese più alto è Dingli, a circa 250 metri.
 >BGD|Il paese più alto è Rulkippara, a circa 237 metri.
@@ -23838,16 +23837,6 @@
 >GMB|Il paese più alto è Bani, a circa 50 metri.
 >NRU|Il paese più alto è Uaboe, a circa 35 metri.
 >BHS|Il paese più alto è Freeport, a circa 10 metri.
->DMA|Il paese più alto è None, a circa 0 metri.
->KNA|Il paese più alto è None, a circa 0 metri.
->SYC|Il paese più alto è None, a circa 0 metri.
->ATG|Il paese più alto è None, a circa 0 metri.
->SGP|Il paese più alto è None, a circa 0 metri.
->MCO|Il paese più alto è None, a circa 0 metri.
->KIR|Il paese più alto è None, a circa 0 metri.
->MHL|Il paese più alto è None, a circa 0 metri.
->TUV|Il paese più alto è None, a circa 0 metri.
->MDV|Il paese più alto è None, a circa 0 metri.
 @po-nobelpace|storia|t|che ha avuto un premio Nobel per la pace||Alfred Nobel aveva fatto fortuna con la dinamite.|USA GBR CHE FRA ZAF SWE BEL DEU RUS ISR IND AUT NOR NLD ARG CAN IRL EGY POL TLS IRN BGD LBR JPN ITA DNK VNM MEX CRI MMR GTM KOR GHA KEN FIN CHN YEM PAK TUN COL COD IRQ ETH PHL BLR UKR ROU VEN|Wikipedia (en): List of Nobel Peace Prize laureates
 >USA|Finora 23.
 >GBR|Finora 12.
