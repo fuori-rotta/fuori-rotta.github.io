@@ -1,0 +1,150 @@
+# Tappe famose del viaggio, scritte a mano. nome|come si dice dopo "arrivare"|distanza|disegno o foto|posizione|curiosita'|voce di Wikipedia inglese per il controllo
+# distanza: km (sistema solare) o al = anni luce, z = spostamento verso il rosso. Foto: F e larghezza in gradi. Posizione: sigla NGC/IC oppure ascensione retta e declinazione in gradi
+Venere|su Venere|3.8e7 km|venere||Un giorno su Venere dura più del suo anno, e fuori ci sono circa 460 gradi.|Venus
+Mercurio|su Mercurio|7.7e7 km|mercurio||È il pianeta più piccolo e più veloce: un anno dura solo 88 giorni.|Mercury (planet)
+Sole|al Sole|1.496e8 km|sole||La sua luce ci mette poco più di otto minuti ad arrivare fino a noi.|Sun
+Vesta|su Vesta|1.7e8 km|vesta||È l'asteroide più luminoso: nelle notti migliori si vede a occhio nudo.|4 Vesta
+Cerere|su Cerere|2.63e8 km|cerere||È il corpo più grande della cintura degli asteroidi, scoperto a Palermo il primo gennaio 1801.|Ceres (dwarf planet)
+Europa|su Europa|5.91e8 km|europa||Sotto la sua crosta di ghiaccio c'è probabilmente un oceano con più acqua di tutta la Terra.|Europa (moon)
+Io|su Io|5.92e8 km|io||È il posto con più vulcani attivi del sistema solare: ne ha circa 400.|Io (moon)
+Encelado|su Encelado|1.201e9 km|encelado||Dalle crepe del polo sud spruzza getti d'acqua nello spazio.|Enceladus
+Titano|su Titano|1.202e9 km|titano||Ha fiumi, laghi e pioggia, ma non d'acqua: sono di metano.|Titan (moon)
+Miranda|su Miranda|2.61e9 km|miranda||Questa piccola luna di Urano ha una delle scogliere più alte che si conoscano, forse 20 km.|Miranda (moon)
+Tritone|su Tritone|4.31e9 km|tritone||Gira intorno a Nettuno al contrario: forse arrivava da fuori ed è stata catturata.|Triton (moon)
+Cometa di Halley|al punto più lontano della cometa di Halley|5.25e9 km|cometa||Arriva fin quaggiù e poi torna indietro: la rivedremo dalla Terra nel 2061.|Halley's Comet
+Quaoar|su Quaoar|6.4e9 km|quaoar||Questo piccolo mondo ha un anello, e sta più lontano di quanto si credeva possibile.|50000 Quaoar
+Arrokoth|su Arrokoth|6.5e9 km|kuiper||Due sassi appoggiati l'uno all'altro: è l'oggetto più lontano mai visitato da una sonda, nel 2019.|486958 Arrokoth
+Haumea|su Haumea|7.5e9 km|haumea||Gira così in fretta, un giro ogni quattro ore, che ha preso la forma di un uovo.|Haumea
+Makemake|su Makemake|7.9e9 km|makemake||È stato scoperto poco dopo la Pasqua del 2005: porta il nome di un dio dell'Isola di Pasqua.|Makemake
+Gonggong|su Gonggong|1.33e10 km|gonggong||Il suo nome è stato scelto con un voto su internet: è un dio cinese dell'acqua.|225088 Gonggong
+Farout|su Farout|1.85e10 km|eris||Il nome vuol dire "lontanissimo": quando fu scoperto, nel 2018, era il più distante mai visto nel sistema solare.|2018 VG18
+Farfarout|su Farfarout|1.98e10 km|sedna||"Ancora più lontano": ha tolto il record a Farout pochi mesi dopo.|2018 AG37
+Pioneer 10|fino a Pioneer 10|2.12e10 km|sonda||Partita nel 1972, porta una targa con il disegno di un uomo e una donna. Non risponde più dal 2003.|Pioneer 10
+Voyager 2|fino a Voyager 2|2.16e10 km|voyager||È l'unica sonda ad aver visitato da vicino Urano e Nettuno.|Voyager 2
+Alfa Centauri A|ad Alfa Centauri A|4.344 al|s-gialla||È quasi una copia del Sole, e con la sua compagna B forma la terza stella più brillante del cielo.|Alpha Centauri
+Stella di Barnard|alla Stella di Barnard|5.96 al|s-rossa||È la stella che si sposta più in fretta nel nostro cielo.|Barnard's Star
+Luhman 16|a Luhman 16|6.5 al|s-bruna||Due nane brune, stelle mancate: troppo piccole per accendersi davvero.|Luhman 16
+Sirio|a Sirio|8.6 al|s-bianca||È la stella più luminosa del cielo notturno. Gli Egizi la usavano per prevedere la piena del Nilo.|Sirius
+Sirio B|a Sirio B|8.61 al|nana||Grande più o meno come la Terra, ma pesante quasi quanto il Sole: è una nana bianca.|Sirius
+Epsilon Eridani|a Epsilon Eridani|10.5 al|s-arancio||Nel 1960 fu una delle prime due stelle ascoltate alla ricerca di segnali extraterrestri.|Epsilon Eridani
+Procione|a Procione|11.5 al|s-bianca||Il nome in greco vuol dire "prima del cane": sorge poco prima di Sirio.|Procyon
+61 Cygni|a 61 Cygni|11.4 al|s-arancio||È la prima stella di cui si è misurata la distanza, nel 1838.|61 Cygni
+Tau Ceti|a Tau Ceti|11.9 al|s-gialla||È una delle stelle più simili al Sole tra quelle vicine: compare in tantissimi romanzi di fantascienza.|Tau Ceti
+WISE 0855-0714|a WISE 0855-0714|7.4 al|s-bruna||È la nana bruna più fredda che si conosca: è fredda più o meno come una giornata d'inverno.|WISE 0855−0714
+Altair|ad Altair|16.7 al|s-bianca||Gira su se stessa in meno di nove ore: per questo è schiacciata ai poli.|Altair
+Vega|a Vega|25 al|s-azzurra||Circa 14.000 anni fa era lei la stella polare, e lo sarà di nuovo tra 12.000 anni.|Vega
+Fomalhaut|a Fomalhaut|25.1 al|s-bianca||Ha intorno grandi anelli di polvere, che la fanno sembrare un occhio.|Fomalhaut
+Polluce|a Polluce|33.8 al|s-arancio||È la stella gigante più vicina al Sole, e ha almeno un pianeta.|Pollux (star)
+Arturo|ad Arturo|36.7 al|s-arancio||Con la sua luce nel 1933 fu inaugurata l'esposizione universale di Chicago.|Arcturus
+TRAPPIST-1|a TRAPPIST-1|40.7 al|s-rossa||Ha sette pianeti grandi più o meno come la Terra. È appena più grande di Giove.|TRAPPIST-1
+Capella|a Capella|42.9 al|s-gialla||Sembra una stella sola ma sono quattro, a due a due.|Capella
+Castore|a Castore|51 al|s-bianca||A occhio nudo è una stella: in realtà sono sei, tutte legate tra loro.|Castor (star)
+51 Pegasi b|a 51 Pegasi b|50.6 al|p-caldo||Il primo pianeta trovato intorno a una stella simile al Sole, nel 1995. La scoperta ha vinto il Nobel.|51 Pegasi b
+55 Cancri e|a 55 Cancri e|41 al|p-lava||È così vicino alla sua stella che un anno dura meno di 18 ore: probabilmente è coperto di lava.|55 Cancri e
+HD 189733 b|a HD 189733 b|64.5 al|p-blu||È di un bel blu, ma non per il mare: lì potrebbe piovere vetro, con venti a migliaia di km all'ora.|HD 189733 b
+Aldebaran|ad Aldebaran|65 al|s-arancio||È l'occhio del Toro: ha un diametro oltre 40 volte quello del Sole.|Aldebaran
+Regolo|a Regolo|79 al|s-azzurra||Il cuore del Leone. Gira così in fretta che è schiacciata come un uovo.|Regulus
+Algol|ad Algol|90 al|s-bianca||La "stella del demonio": ogni tre giorni circa si oscura per qualche ora, perché una compagna le passa davanti.|Algol
+Iadi|alle Iadi|153 al|F6|66.75,15.87|È l'ammasso di stelle più vicino a noi: forma la testa del Toro.|Hyades (star cluster)
+HD 209458 b|a HD 209458 b|157 al|p-caldo||Soprannominato Osiride: è il primo pianeta visto passare davanti alla sua stella, nel 1999.|HD 209458 b
+Spica|a Spica|250 al|s-azzurra||Due stelle così vicine che si deformano a vicenda. È la spiga in mano alla Vergine.|Spica
+Mira|a Mira|300 al|s-gigante||Per mesi sparisce alla vista, poi torna. Il nome vuol dire "meravigliosa".|Mira
+Canopo|a Canopo|310 al|s-bianca||È la seconda stella più luminosa del cielo: le sonde spaziali la usano per orientarsi.|Canopus
+RX J1856.5-3754|a RX J1856.5-3754|400 al|neutroni||È una delle stelle di neutroni più vicine: larga pochi chilometri, pesa quanto il Sole.|RX J1856.5−3754
+Stella Polare|alla Stella Polare|433 al|s-gialla||Indica il nord ai naviganti da secoli. In realtà è un sistema di tre stelle.|Polaris
+Betelgeuse|a Betelgeuse|550 al|s-gigante||Se fosse al posto del Sole ingoierebbe Marte. Un giorno esploderà, e la vedremo anche di giorno.|Betelgeuse
+Antares|ad Antares|550 al|s-gigante||Il nome vuol dire "rivale di Marte", per il suo colore rosso.|Antares
+Presepe|all'ammasso del Presepe|610 al|F1.6|NGC2632|Già Galileo, nel 1609, ci vide decine di stelle dove a occhio nudo c'è solo una nuvoletta.|Beehive Cluster
+Nebulosa Elica|alla Nebulosa Elica|650 al|F.5|NGC7293|La chiamano "occhio di Dio". È quello che resta di una stella simile al Sole.|Helix Nebula
+Kepler-22 b|a Kepler-22 b|635 al|p-oceano||Il primo pianeta trovato dal telescopio Kepler nella zona abitabile di una stella come il Sole.|Kepler-22b
+Rigel|a Rigel|860 al|s-azzurra||È il piede di Orione, e fa circa centomila volte la luce del Sole.|Rigel
+Pulsar della Vela|alla pulsar della Vela|960 al|pulsar||Gira 11 volte al secondo. È nata dall'esplosione di una stella circa 11.000 anni fa.|Vela Pulsar
+PSR B1919+21|alla pulsar PSR B1919+21|1000 al|pulsar||La prima pulsar scoperta, nel 1967, da Jocelyn Bell. Il segnale era così regolare che per gioco lo chiamarono "omini verdi".|PSR B1919+21
+WASP-12b|a WASP-12b|1400 al|p-lava||La sua stella lo sta mangiando: tra qualche milione di anni non ci sarà più.|WASP-12b
+Nebulosa Manubrio|alla Nebulosa Manubrio|1360 al|F.2|NGC6853|È la prima nebulosa planetaria mai scoperta, da Charles Messier nel 1764.|Dumbbell Nebula
+Nebulosa Testa di Cavallo|alla Nebulosa Testa di Cavallo|1375 al|F.5|85.25,-2.458|Una nuvola di polvere scura che ha proprio la forma di una testa di cavallo.|Horsehead Nebula
+Nebulosa Fiamma|alla Nebulosa Fiamma|1350 al|F.6|NGC2024|Brilla per colpa di Alnitak, una delle tre stelle della Cintura di Orione.|Flame Nebula
+Gaia BH1|al buco nero Gaia BH1|1560 al|buco||È il buco nero più vicino che si conosca. Ha una stella simile al Sole che gli gira intorno.|Gaia BH1
+Gaia BH3|al buco nero Gaia BH3|1926 al|buco||Pesa quasi 33 volte il Sole: è il più pesante buco nero nato da una stella nella nostra galassia.|Gaia BH3
+Alnilam|ad Alnilam|1250 al|s-azzurra||È la stella al centro della Cintura di Orione, e fa centinaia di migliaia di volte la luce del Sole.|Alnilam
+Nebulosa Velo|alla Nebulosa Velo|2400 al|F1.1|NGC6960|Resti di una stella esplosa tra 10.000 e 20.000 anni fa.|Veil Nebula
+PSR J0737-3039|alla doppia pulsar PSR J0737-3039|2400 al|pulsar||Due pulsar che si girano intorno in meno di due ore e mezza: un laboratorio perfetto per le idee di Einstein.|PSR J0737−3039
+PSR B1257+12|alla pulsar PSR B1257+12|2300 al|pulsar||Qui nel 1992 furono trovati i primi pianeti fuori dal sistema solare.|PSR B1257+12
+Nebulosa Nord America|alla Nebulosa Nord America|2590 al|F2.6|NGC7000|Ha la forma del Nord America, con tanto di golfo del Messico.|North America Nebula
+Nebulosa Anello|alla Nebulosa Anello|2570 al|F.06|NGC6720|Una stella morente ha soffiato via i suoi strati: noi vediamo una ciambella colorata.|Ring Nebula
+Deneb|a Deneb|2030 al|s-bianca||È una delle stelle più lontane tra quelle che si vedono bene a occhio nudo.|Deneb
+Nebulosa Occhio di Gatto|alla Nebulosa Occhio di Gatto|3300 al|F.03|NGC6543|Nel 1864 fu la prima nebulosa planetaria di cui si capì di cosa è fatta: gas.|Cat's Eye Nebula
+Nebulosa Farfalla|alla Nebulosa Farfalla|3400 al|F.05|NGC6302|Le sue ali sono gas bollente, a più di 20.000 gradi.|NGC 6302
+VY Canis Majoris|a VY Canis Majoris|3840 al|s-gigante||Una delle stelle più grandi che si conoscano: al posto del Sole arriverebbe oltre Giove.|VY Canis Majoris
+Nebulosa Laguna|alla Nebulosa Laguna|4100 al|F1|NGC6523|Si vede anche a occhio nudo come una macchiolina, e dentro ci nascono stelle.|Lagoon Nebula
+V404 Cygni|al buco nero V404 Cygni|7800 al|buco||È stato il primo buco nero della nostra galassia confermato con certezza dal suo peso, nel 1992.|V404 Cygni
+Nebulosa Trifida|alla Nebulosa Trifida|4100 al|F.45|NGC6514|Tre strisce scure di polvere la dividono in lobi, da qui il nome.|Trifid Nebula
+Nebulosa Rosetta|alla Nebulosa Rosetta|5200 al|F1.5|97.98,4.94|Sembra una rosa. Nel buco al centro ci sono le stelle giovani che la illuminano.|Rosette Nebula
+Nebulosa Mezzaluna|alla Nebulosa Mezzaluna|5000 al|F.35|NGC6888|La soffia via il vento fortissimo di una stella che sta per esplodere.|Crescent Nebula
+Pilastri della Creazione|ai Pilastri della Creazione|5700 al|F.35|NGC6611|Colonne di gas alte anni luce, nella Nebulosa Aquila. La foto di Hubble del 1995 ha fatto il giro del mondo.|Pillars of Creation
+Nebulosa Omega|alla Nebulosa Omega|5500 al|F.45|NGC6618|La chiamano anche Cigno: ha abbastanza gas per fare centinaia di stelle.|Omega Nebula
+Nebulosa del Granchio|alla Nebulosa del Granchio|6500 al|F.13|NGC1952|È l'esplosione di una stella vista dagli astronomi cinesi nel 1054: per 23 giorni si vide anche di giorno.|Crab Nebula
+Pulsar del Granchio|alla pulsar del Granchio|6510 al|pulsar||Sta nel cuore della nebulosa e gira 30 volte al secondo.|Crab Pulsar
+Vedova Nera|alla pulsar Vedova Nera|6500 al|pulsar||Sta consumando la sua compagna con le sue radiazioni, come il ragno di cui porta il nome.|Black Widow Pulsar
+Cygnus X-1|al buco nero Cygnus X-1|7200 al|buco||Stephen Hawking aveva scommesso che non fosse un buco nero. Ha perso, e nel 1990 ha pagato.|Cygnus X-1
+Nebulosa Bolla|alla Nebulosa Bolla|7100 al|F.2|NGC7635|Una bolla di gas soffiata da una sola stella, larga più di sette anni luce.|NGC 7635
+Doppio ammasso di Perseo|al doppio ammasso di Perseo|7500 al|F.9|35.0,57.13|Due famiglie di stelle una accanto all'altra: si vedono a occhio nudo.|Double Cluster
+Eta Carinae|a Eta Carinae|7500 al|s-azzurra||Nel 1843 per qualche giorno fu la seconda stella più luminosa del cielo. Potrebbe esplodere.|Eta Carinae
+Nebulosa Carena|alla Nebulosa Carena|8500 al|F1.6|NGC3372|È quattro volte più grande della Nebulosa di Orione, ma si vede solo dall'emisfero sud.|Carina Nebula
+Resto della supernova di Tycho|al resto della supernova di Tycho|8000 al|resto||Quando apparve, nel 1572, era luminosa come Venere: dimostrò che il cielo può cambiare.|SN 1572
+Cassiopea A|a Cassiopea A|11000 al|resto||Una stella esplosa circa 350 anni fa: è uno degli oggetti più forti del cielo per i radiotelescopi.|Cassiopeia A
+Omega Centauri|a Omega Centauri|15800 al|F.5|NGC5139|Circa dieci milioni di stelle in una palla: è il più grande ammasso globulare della nostra galassia.|Omega Centauri
+47 Tucanae|a 47 Tucanae|14500 al|F.45|NGC0104|Una palla di stelle che da lontano si vede a occhio nudo, dall'emisfero sud.|47 Tucanae
+Ammasso di Ercole|all'ammasso di Ercole|24100 al|F.3|NGC6205|Nel 1974 gli abbiamo mandato un messaggio radio. Arriverà tra più di 22.000 anni.|Messier 13
+PSR B1913+16|alla pulsar PSR B1913+16|21000 al|pulsar||Le sue orbite si stringono come aveva previsto Einstein: chi lo ha scoperto ha vinto il Nobel nel 1993.|Hulse–Taylor pulsar
+PSR J1748-2446ad|alla pulsar PSR J1748-2446ad|18000 al|pulsar||È la più veloce che si conosca: gira 716 volte al secondo, più di un frullatore.|PSR J1748−2446ad
+SGR 1806-20|alla magnetar SGR 1806-20|42000 al|magnetar||Il 27 dicembre 2004 un suo lampo, da così lontano, disturbò la parte alta della nostra atmosfera.|SGR 1806−20
+OGLE-2005-BLG-390L b|a OGLE-2005-BLG-390L b|21500 al|p-ghiaccio||Così freddo, circa 220 gradi sotto zero, che lo hanno soprannominato Hoth, come il pianeta di ghiaccio di Guerre Stellari.|OGLE-2005-BLG-390Lb
+Grande Nube di Magellano|alla Grande Nube di Magellano|163000 al|F7|80.894,-69.756|Una piccola galassia che accompagna la nostra. La raccontarono in Europa i marinai di Magellano.|Large Magellanic Cloud
+Nebulosa Tarantola|alla Nebulosa Tarantola|163100 al|F.5|NGC2070|Se fosse vicina come la Nebulosa di Orione, di notte farebbe ombra.|Tarantula Nebula
+Supernova 1987A|alla supernova 1987A|168000 al|resto||Il 23 febbraio 1987 si vide a occhio nudo: era la supernova più vicina da quasi 400 anni.|SN 1987A
+Piccola Nube di Magellano|alla Piccola Nube di Magellano|200000 al|F4|13.187,-72.829|Studiando le sue stelle, nel 1912, Henrietta Leavitt trovò il modo di misurare le distanze nell'universo.|Small Magellanic Cloud
+Galassia di Barnard|alla Galassia di Barnard|1.6e6 al|F.35|NGC6822|Una delle prime galassie riconosciute come fuori dalla nostra, nel 1925, da Edwin Hubble.|NGC 6822
+M32|a M32|2.49e6 al|F.15|NGC0221|Una piccola galassia satellite di Andromeda: forse era più grande, ed è stata spogliata.|Messier 32
+Galassia del Triangolo|alla Galassia del Triangolo|2.73e6 al|F1|NGC0598|È la terza galassia del nostro gruppo, dopo Andromeda e la Via Lattea.|Triangulum Galaxy
+Galassia Scultore|alla Galassia dello Scultore|1.14e7 al|F.5|NGC0253|La scoprì Caroline Herschel nel 1783, mentre cercava comete.|Sculptor Galaxy
+Galassia Sigaro|alla Galassia Sigaro|1.2e7 al|F.2|NGC3034|Nel suo centro le stelle nascono dieci volte più in fretta che in tutta la nostra galassia.|Messier 82
+Galassia di Bode|alla Galassia di Bode|1.18e7 al|F.45|NGC3031|È una delle galassie più lontane mai viste a occhio nudo, da osservatori molto esperti.|Messier 81
+Centaurus A|a Centaurus A|1.2e7 al|F.4|NGC5128|Ha ingoiato un'altra galassia: la striscia scura che la attraversa è quello che ne resta.|Centaurus A
+Girandola del Sud|alla Girandola del Sud|1.5e7 al|F.25|NGC5236|In un secolo ci sono state viste esplodere sei stelle.|Messier 83
+Galassia Girandola|alla Galassia Girandola|2.16e7 al|F.45|NGC5457|È larga quasi il doppio della nostra. Nel 2023 un astronomo dilettante ci ha scoperto una supernova.|Pinwheel Galaxy
+Galassia Occhio Nero|alla Galassia Occhio Nero|1.73e7 al|F.2|NGC4826|La sua parte esterna gira al contrario di quella interna.|Black Eye Galaxy
+Galassia Fuochi d'Artificio|alla Galassia Fuochi d'Artificio|2.52e7 al|F.2|NGC6946|Il nome se lo merita: in cento anni ci sono state viste dieci supernove.|NGC 6946
+Galassia Girasole|alla Galassia Girasole|2.93e7 al|F.2|NGC5055|I suoi bracci sono tanti e a pezzetti, come i petali di un girasole.|Messier 63
+Galassia Vortice|alla Galassia Vortice|2.35e7 al|F.2|NGC5194|È la prima in cui si vide la forma a spirale: la disegnò Lord Rosse nel 1845.|Whirlpool Galaxy
+Galassia Sombrero|alla Galassia Sombrero|3.1e7 al|F.17|NGC4594|Vista di taglio sembra un cappello messicano. Al centro ha un buco nero di un miliardo di Soli.|Sombrero Galaxy
+Galassia Ago|alla Galassia Ago|4.27e7 al|F.28|NGC4565|È una spirale vista perfettamente di taglio: da fuori anche la nostra apparirebbe così.|NGC 4565
+Galassie Antenne|alle Galassie Antenne|4.5e7 al|F.12|NGC4038|Due galassie che si stanno scontrando: è un'anteprima di quello che potrebbe succedere a noi con Andromeda.|Antennae Galaxies
+M87|a M87|5.35e7 al|F.15|NGC4486|Il suo buco nero è il primo mai fotografato: l'immagine è uscita il 10 aprile 2019.|Messier 87
+Ammasso della Vergine|all'ammasso della Vergine|5.38e7 al|F1.4|186.75,12.72|Più di mille galassie insieme. La nostra viene tirata lentamente verso di loro.|Virgo Cluster
+Galassia Fuso|alla Galassia Fuso|5e7 al|F.12|NGC5866|È vista esattamente di taglio, con una riga sottile di polvere scura.|NGC 5866
+Ammasso della Fornace|all'ammasso della Fornace|6.2e7 al|F.7|54.62,-35.45|Una sessantina di galassie grandi e tantissime piccole.|Fornax Cluster
+Ammasso di Perseo|all'ammasso di Perseo|2.4e8 al|F.3|49.95,41.512|Il suo buco nero produce un'onda sonora: un si bemolle, 57 ottave sotto il do centrale del pianoforte.|Perseus Cluster
+Quintetto di Stephan|al Quintetto di Stephan|2.9e8 al|F.1|338.99,33.96|Si vedono in un film di Natale: sono gli angeli che parlano all'inizio di "La vita è meravigliosa".|Stephan's Quintet
+Galassie Topi|alle Galassie Topi|2.9e8 al|F.08|NGC4676|Due galassie che si scontrano, con due lunghe code di stelle.|Mice Galaxies
+Ammasso della Chioma|all'ammasso della Chioma|3.21e8 al|F.4|194.95,27.98|Qui nel 1933 Fritz Zwicky si accorse che manca qualcosa: era il primo indizio della materia oscura.|Coma Cluster
+Galassia Girino|alla Galassia Girino|4.2e8 al|F.08|241.516,55.425|Ha una coda di stelle lunga 280.000 anni luce.|Tadpole Galaxy
+Galassia Ruota di Carro|alla Galassia Ruota di Carro|5e8 al|F.04|9.4208,-33.7164|Un'altra galassia l'ha attraversata nel mezzo, e l'onda ha acceso un anello di stelle.|Cartwheel Galaxy
+Oggetto di Hoag|all'Oggetto di Hoag|6.12e8 al|F.016|229.3104,21.5853|Un anello quasi perfetto di stelle azzurre intorno a una palla gialla. Nessuno sa bene come sia nato.|Hoag's Object
+Cygnus A|a Cygnus A|7.6e8 al|radio||È una delle voci più forti del cielo per i radiotelescopi, e arriva da un buco nero gigantesco.|Cygnus A
+IC 1101|a IC 1101|1.15e9 al|F.06|227.7337,5.7448|È una delle galassie più grandi che si conoscano.|IC 1101
+GW150914|al punto di GW150914|1.4e9 al|fusione||Qui due buchi neri si sono scontrati. Nel 2015 abbiamo sentito per la prima volta lo spazio tremare.|First observation of gravitational waves
+3C 273|al quasar 3C 273|2.443e9 al|quasar||È il primo quasar mai riconosciuto, nel 1963. Brilla come migliaia di miliardi di Soli.|3C 273
+Ammasso Proiettile|all'ammasso Proiettile|3.72e9 al|F.08|104.65,-55.95|Due gruppi di galassie si sono attraversati: è una delle prove più forti della materia oscura.|Bullet Cluster
+Abell 2744|all'ammasso di Pandora|z .308|F.1|3.586,-30.4|Lo chiamano "ammasso di Pandora": è lo scontro di almeno quattro ammassi di galassie.|Abell 2744
+3C 48|al quasar 3C 48|z .367|quasar||Nel 1960 fu il primo quasar visto con un telescopio normale, ma nessuno capiva cosa fosse.|3C 48
+Croce di Einstein|alla Croce di Einstein|z 1.695|croce||È un solo quasar, ma ne vediamo quattro: una galassia davanti piega la sua luce.|Einstein Cross
+TON 618|al quasar TON 618|z 2.219|quasar||Ha uno dei buchi neri più pesanti che si conoscano: decine di miliardi di Soli.|TON 618
+Icaro|alla stella Icaro|z 1.49|s-azzurra||Una stella sola, vista così lontano perché un ammasso di galassie fa da lente d'ingrandimento.|MACS J1149 Lensed Star 1
+APM 08279+5255|al quasar APM 08279+5255|z 3.911|quasar||Intorno a lui c'è una nuvola con migliaia di miliardi di volte l'acqua dei nostri oceani.|APM 08279+5255
+Earendel|alla stella Earendel|z 6.2|s-azzurra||È la stella più lontana mai vista. Il nome vuol dire "stella del mattino" in inglese antico, e piaceva a Tolkien.|WHL0137-LS
+J0313-1806|al quasar J0313-1806|z 7.64|quasar||Quando brillava, l'universo aveva meno di 700 milioni di anni, e lui aveva già un buco nero enorme.|QSO J0313−1806
+GN-z11|a GN-z11|z 10.6|prima||Per anni è stata la galassia più lontana conosciuta: la vide Hubble nel 2016.|GN-z11
+JADES-GS-z13-0|a JADES-GS-z13-0|z 13.2|prima||Il telescopio James Webb l'ha trovata nel suo primo anno di lavoro.|JADES-GS-z13-0
+JADES-GS-z14-0|a JADES-GS-z14-0|z 14.18|prima||La vediamo com'era meno di 300 milioni di anni dopo il Big Bang.|JADES-GS-z14-0
+MoM-z14|a MoM-z14|z 14.44|prima||È la galassia più lontana confermata finora: la sua luce è partita 280 milioni di anni dopo il Big Bang.|MoM-z14

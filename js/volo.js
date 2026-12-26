@@ -1,6 +1,6 @@
 // Il volo del razzo in prospettiva: la telecamera segue il razzo, i mondi si avvicinano e scorrono di lato.
 // Misure: x = posizione sul percorso (5,5 = a meta' tra la quinta e la sesta tappa); le tappe stanno a distanza 1 l'una dall'altra lungo la profondita'.
-import*as S from'./suoni.js?v=36';
+import*as S from'./suoni.js?v=37';
 const Q=new URL(import.meta.url).search;
 // sciame di sassi sempre uguale: [immagine, x, y, z, raggio, rotazione]; al centro resta libera la strada del razzo
 const sciame=(n,seme,imm,rag)=>{let k=seme;const c=()=>(k=(k*16807)%2147483647)/2147483647;return Array.from({length:n},(_,i)=>{const l=i%2?1:-1;return[imm[i%imm.length],l*(.13+c()*.55),-.06+c()*.42,-.5+c()*1.0,rag*(.35+c()*1.1),c()*6.28]})};
@@ -30,6 +30,8 @@ const MONDI={
  centro:{t:'buco',tipo:'foto',alta:1,x:.17,y:.16,r:.21,h:.16,ang:-.3},
  andromeda:{t:'andromeda',tipo:'luce',x:-.12,y:.16,r:.30,h:.20},
  confine:{t:'profondo',tipo:'luce',x:0,y:.10,r:.46,h:.0001}};
+// le tappe aggiunte (dati/tappe.js) non hanno una scena loro: si mostra la loro immagine, un po' a destra e un po' a sinistra
+const luogo=(t,i)=>t.id?MONDI[t.id]??=t.r?{t:t.r,tipo:t.r[0]=='c'?'luce':'foto',alta:1,x:i%2?-.18:.18,y:.16,r:t.r[0]=='c'?.25:.19,h:.14,ang:0}:0:MONDI[t];
 const immagini=o=>o.pezzi?[...new Set(o.pezzi.map(p=>p[0]))]:[o.t,o.anello&&'anelli'].filter(Boolean),FUORI={buco:'img/buco.webp'};
 const DIETRO=.55,RESTO=.28; // quanto sta dietro la telecamera; quanto avanza tra una tappa e la successiva quando e' ferma
 const RUMORE=`float h(vec2 p){uvec2 k=uvec2(ivec2(floor(p)))*uvec2(1597334677u,3812015801u);uint n=(k.x^k.y)*1597334677u;return float(n>>8)/16777216.;}
@@ -95,14 +97,14 @@ sbuffo:[VR,TESTA+`in vec2 p;out vec4 o;uniform float uF,uT;${RUMORE}
 void main(){float n=nube(p*1.7+uT),r=length(p),a=smoothstep(.95,.15,r+(n-.5)*.9)*uF;float l=smoothstep(-.6,.7,dot(p,vec2(-.7,.6))+(n-.5)*1.4);o=vec4(mix(vec3(.20,.27,.40),vec3(.74,.80,.88),l)*a,a);}`]};
 let gl,C,G,tex={},foto={},turno=0,rotto=false;
 // le immagini si scaricano mentre si gioca: al momento del volo sono gia' pronte
-const carica=n=>foto[n]??=new Promise((si,no)=>{const i=new Image;i.onload=()=>i.decode().then(()=>si(i),()=>si(i));i.onerror=()=>{delete foto[n];no(Error('immagine '+n))};i.src=(FUORI[n]||'img/volo/'+n+'.webp')+Q});
+const carica=n=>foto[n]??=new Promise((si,no)=>{const i=new Image;i.onload=()=>i.decode().then(()=>si(i),()=>si(i));i.onerror=()=>{delete foto[n];no(Error('immagine '+n))};i.src=(FUORI[n]||'img/'+(n.includes('/')?n:'volo/'+n)+'.webp')+Q});
 // --- la roulette: cinque oggetti sempre piu' preziosi girano attorno al buco nero; quello uscito diventa il carburante del razzo ---
 const PREMI=[{t:'bennu'},{t:'eris',aria:[.45,.80,1],forza:.95,giro:.25,da:1,asse:.3,rilievo:2.2},{...MONDI.saturno,giro:.25},{c:[1,.60,.20],nucleo:.42},{t:'andromeda'}],GIRA=3000,PRESA=520,VERSA=1250;
 export const preparaPremi=()=>Promise.allSettled(['terra','razzo','buco','anelli',...PREMI.flatMap(o=>o.t||[])].map(carica));
 const esa=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)/255);
 // la fila degli oggetti: accanto a quello giusto c'e' sempre il piu' ambito, un po' di brivido
 function fila(l){const fine=l==null?5:l,n=22,v=[];for(let i=0;i<n+3;i++){let k;do k=Math.floor(Math.random()*6);while(k===v.at(-1)||(i==n-1&&k==fine));v.push(k)}v[n]=fine;v[n+1]=fine==4?3:4;return{v,n}}
-export const prepara=(tappe=['iss','luna','marte'])=>Promise.allSettled(['terra','razzo',...tappe.flatMap(t=>MONDI[t]?immagini(MONDI[t]):[])].map(carica));
+export const prepara=(tappe=['iss','luna','marte'])=>Promise.allSettled(['terra','razzo',...tappe.flatMap((t,i)=>luogo(t,i)?immagini(luogo(t,i)):[])].map(carica));
 async function monta(){
  if(!C){C=document.createElement('canvas');C.addEventListener('webglcontextlost',e=>{e.preventDefault();G=null;tex={}});C.addEventListener('webglcontextrestored',()=>monta().catch(()=>{}));gl=C.getContext('webgl2',{alpha:false,antialias:false,powerPreference:'high-performance'})}
  if(!gl)throw Error('manca WebGL2');
@@ -116,7 +118,7 @@ const RAZZO=`<img src="img/volo/razzo.webp${Q}" alt="">`;
 const liscia=(a,b,v)=>{v=Math.max(0,Math.min(1,(v-a)/(b-a)));return v*v*(3-2*v)},fermata=x=>{const i=Math.floor(x+1e-6);return i+(x-i)*RESTO};
 export function ferma(V){turno++;V.hidden=true;S.motore(0)}
 /* tappe = elenco di {id,n}; da, fine = posizioni; testo(x) = distanza da mostrare; area() = rettangolo libero dalla scheda; arrivato() = il volo e' finito; subito = solo la scena d'arrivo, senza volo */
-export async function vola({V,tappe,da,fine,testo,area,arrivato,subito,durata,ruota}){const mio=++turno;let ok=false;V.hidden=false;V.className='volo3d';
+export async function vola({V,tappe,da,fine,testo,area,arrivato,subito,durata,ruota}){const mio=++turno;let ok=false;tappe.forEach(luogo);V.hidden=false;V.className='volo3d';
  // si aspettano le immagini di questo tratto, ma non piu' di 4 secondi: senza rete il gioco va avanti lo stesso
  const serve=['terra',...(ruota?['buco','anelli',...PREMI.flatMap(o=>o.t||[])]:[]),...tappe.slice(Math.max(1,Math.floor(da)),Math.ceil(fine)+3).flatMap(t=>MONDI[t.id]?immagini(MONDI[t.id]):[])];
  try{if(rotto)throw 0;await monta();const pronte=n=>carica(n).then(i=>appoggia(n,i),()=>{});await Promise.race([Promise.all([carica('razzo').catch(()=>{}),...serve.map(pronte)]),new Promise(si=>setTimeout(si,4000))]);ok=!!G}catch(e){if(e)console.error(e);rotto=true}
