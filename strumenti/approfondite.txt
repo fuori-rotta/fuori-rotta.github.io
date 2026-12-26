@@ -1610,7 +1610,6 @@
 >FRA|Il più grande è lo Stade de France, a Saint-Denis: 81.338 posti.
 >RUS|Il più grande è lo stadio Lužniki, a Mosca: 81.000 posti.
 >PER|Il più grande è lo stadio Monumentale, a Lima: 80.093 posti.
->ITA|Il più grande è lo stadio Giuseppe Meazza, a Milano: 80.018 posti.
 >CHN|Il più grande è lo stadio del Centro olimpico del Guangdong, a Canton: 80.012 posti. Poi c'è lo stadio nazionale di Pechino, con 80.000.
 >COD|Il più grande è lo Stade des Martyrs, a Kinshasa: 80.000 posti.
 @metro

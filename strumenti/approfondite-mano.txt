@@ -291,3 +291,317 @@
 >ITA|A Bologna il Marconi Express collega stazione e aeroporto dal 2020. Un'altra è a Mirabilandia, vicino a Ravenna.
 @li-ottovolanti
 >ITA|È Altair, nel parco Cinecittà World, vicino a Roma: ti mette a testa in giù dieci volte.
+# --- v42: la cosa piu' un fatto da ricordare, due o tre frasi brevi (fonti: ap-voci.json) ---
+@li-aziende
+>ITA|È la Pontificia Fonderia Marinelli di Agnone, in Molise. Fa campane dal 1040, più di quattro secoli prima del viaggio di Colombo, e può usare lo stemma del Papa.
+@li-stadio45
+>ITA|È San Siro, a Milano, "la Scala del calcio": quasi 76.000 posti. Fu inaugurato nel 1926 con un derby, vinto 6-3 dall'Inter sul Milan.
+>FRA|È lo Stade de France, alle porte di Parigi, con circa 80.000 posti. Fu costruito per il Mondiale del 1998, e proprio lì la Francia vinse la finale contro il Brasile.
+>ESP|È il Camp Nou di Barcellona, il più grande d'Europa: più di 99.000 posti. Il Barcellona ci gioca dal 1957.
+>DEU|È lo stadio di Dortmund, con più di 81.000 posti. Una sola curva ne tiene 24.000: è la più grande d'Europa, e per i colori dei tifosi la chiamano "il muro giallo".
+>GBR|È Wembley, a Londra: 90.000 posti. Quello di oggi è del 2007 e ha preso il posto del vecchio Wembley, casa della nazionale inglese per gran parte del Novecento.
+>USA|È il Michigan Stadium, con più di 107.000 posti. Non è di una squadra famosa: dal 1927 ci gioca a football la squadra di un'università.
+>JPN|È lo stadio di Yokohama, vicino a Tokyo: più di 72.000 posti. Lì il Brasile vinse la finale del Mondiale del 2002.
+>CHN|È lo stadio olimpico di Canton, aperto nel 2001: 80.012 posti. Batte per un soffio il famoso "nido d'uccello" di Pechino.
+>BRA|È il Maracanã di Rio de Janeiro. Oggi ha circa 73.000 posti, ma in passato è arrivato a più di 150.000 persone. Il nome, nella lingua degli indigeni, vuol dire "pappagallo".
+>ARG|È il Monumental di Buenos Aires, la casa del River Plate: circa 85.000 posti. È il più grande del Sudamerica.
+>RUS|È il Lužniki di Mosca: 81.000 posti. Nacque nel 1956 con il nome di Lenin e nel 1980 ospitò le Olimpiadi.
+>GRC|È lo stadio olimpico di Atene, circa 72.000 posti. Porta il nome di Spyros Louīs, che nel 1896 vinse la prima maratona olimpica dei tempi moderni.
+>EGY|È lo stadio Misr, nella nuova capitale costruita nel deserto: quasi 94.000 posti. È il secondo più grande dell'Africa.
+>AUS|È il Melbourne Cricket Ground: 100.000 posti, il più grande dell'emisfero sud. È soprattutto per il cricket, ma nel 1956 ospitò le Olimpiadi.
+>CAN|È lo stadio di Edmonton: 56.000 posti. Ci si gioca il football canadese, che ha regole diverse da quello americano.
+>IND|È il più grande del mondo: 132.000 posti, ad Ahmedabad. Non serve per il calcio, ma per il cricket.
+>MEX|È lo stadio Azteca, a Città del Messico: circa 87.000 posti. È l'unico che ha ospitato partite di tre Mondiali: 1970, 1986 e 2026.
+>NLD|È la Johan Cruijff Arena di Amsterdam: circa 55.000 posti. È la casa dell'Ajax e dal 2018 porta il nome del più grande calciatore olandese.
+>PRT|È lo stadio da Luz di Lisbona, casa del Benfica: i tifosi lo chiamano "la Cattedrale". Quello vecchio, demolito, teneva fino a 120.000 persone in piedi.
+>TUR|È lo stadio olimpico di Istanbul: più di 75.000 posti. Fu costruito sperando nelle Olimpiadi, che però la città non ha mai avuto.
+@l2-statue
+>USA|È la statua della Libertà, a New York: 46 metri senza il basamento. Fu un regalo della Francia, e la disegnò lo scultore francese Bartholdi.
+>JPN|È il Buddha di Ushiku: 100 metri di statua più il basamento. Dentro c'è un ascensore che porta a 85 metri d'altezza, e la mano sinistra da sola è lunga 18 metri.
+>CHN|È un Buddha di 128 metri nell'Henan, finito nel 2008. Vicino c'è una sorgente termale a 60 gradi, e per questo lo chiamano "Buddha del Tempio della Sorgente".
+>RUS|È "La Madre Patria chiama!", una donna con la spada alzata: 85 metri. Sta a Volgograd, che un tempo si chiamava Stalingrado.
+>IND|È la più alta del mondo: 182 metri, inaugurata nel 2018. È la statua dell'Unità, e mostra Patel, uno dei padri dell'indipendenza indiana.
+>MEX|È il Guerrero Chimalli, un guerriero indigeno d'acciaio con scudo e mazza, vicino a Città del Messico. Il basamento è un museo.
+>TUR|È il volto di Atatürk, il fondatore della Turchia moderna: 42 metri di cemento su una collina di Smirne, finito nel 2009.
+@l2-hotel
+>USA|È un grattacielo di New York, a due passi da Central Park: 229 metri. Dentro ci sono due alberghi, uno sopra l'altro, con 639 stanze.
+>CHN|È in un grattacielo di Shanghai alto 333 metri e di 60 piani. I primi nove piani sono tutti negozi.
+>RUS|È l'hotel Ucraina, a Mosca: 206 metri, aperto nel 1957. È una delle "Sette Sorelle", i sette grattacieli voluti al tempo di Stalin.
+>MEX|È il Riu Plaza di Guadalajara: 204 metri, 42 piani e 550 stanze. Sul tetto c'è una pista per elicotteri.
+@l2-dighealte
+>ITA|È la diga del Vajont, in Friuli: 261 metri. Nel 1963 una frana cadde nel lago e l'onda distrusse Longarone: morirono circa 2.000 persone. La diga è ancora in piedi.
+>FRA|È la diga di Tignes, sulle Alpi: 180 metri. Fu costruita tra il 1948 e il 1952, nonostante le proteste degli abitanti, e per qualche anno fu la più alta d'Europa.
+>ESP|È la diga di Almendra, vicino a Salamanca: 202 metri. Prende il nome dal paese lì accanto, che vuol dire "mandorla".
+>USA|È la diga di Oroville, in California: 235 metri. Dietro c'è uno dei laghi artificiali più grandi dello Stato.
+>JPN|È la diga di Kurobe, tra le montagne: 186 metri. Costruirla tra il 1956 e il 1963 fu una delle imprese più difficili del Giappone del dopoguerra.
+>CHN|È la diga di Shuangjiangkou, nel Sichuan: 312 metri. I primi lavori sono cominciati nel 2008, e una volta finita è la più alta del mondo.
+>BRA|È la diga di Irapé, nel Minas Gerais: 208 metri, finita nel 2006 dopo quattro anni di lavori.
+>ARG|È la diga di Piedra del Águila, "la pietra dell'aquila", in Patagonia. Il suo lago è quasi grande quanto quello di Garda.
+>RUS|È la diga di Sajano-Šušenskaja, in Siberia, sul fiume Enisej: 242 metri. È anche la centrale elettrica più potente della Russia.
+>GRC|È la diga di Thissavros, nel nord: 172 metri. Il nome vuol dire "tesoro", e la sua acqua serve anche a irrigare i campi.
+>AUS|È la diga Dartmouth, nello Stato di Victoria: 180 metri. Serve per irrigare, per l'acqua da bere e per l'elettricità.
+>CAN|È una diga naturale di lava, "The Barrier": trattiene il lago Garibaldi, a 80 chilometri da Vancouver. La più alta costruita dall'uomo è la diga Mica, 243 metri.
+>IND|È la diga di Tehri, ai piedi dell'Himalaya: 260 metri. Per finirla ci sono voluti 28 anni, dal 1978 al 2006.
+>MEX|È la diga di Chicoasén, nel Chiapas: 261 metri. Dà acqua alla centrale idroelettrica più grande del Messico.
+>CHE|È la Grande Dixence, nel Vallese: 285 metri, la più alta d'Europa. È quasi alta come la Torre Eiffel.
+>TUR|È la diga di Yusufeli, nel nord-est: 270 metri. Per farle posto gli abitanti della valle hanno dovuto trasferirsi.
+@li-minareti
+>EGY|È nella nuova capitale, in un centro islamico che può accogliere 137.000 fedeli: 140 metri. Dentro c'è il lampadario più grande del mondo.
+>IND|È il Qutb Minar di Delhi: 72 metri, il più alto del mondo fatto di mattoni. Alla base è largo 14 metri, in cima meno di tre.
+>TUR|Sono quelli della moschea Selimiye, a Edirne: 71 metri. Il suo architetto, Sinan, la considerava il suo capolavoro. Fu finita nel 1574.
+@li-moschee
+>EGY|È nella nuova capitale, vicino al Cairo: può accogliere 137.000 persone. Ha il lampadario più grande del mondo e un pulpito di legno alto 16 metri.
+>CHN|È la moschea Id Kah, a Kashgar, nell'estremo ovest: esiste dal 1442 e domina la piazza principale della città.
+>IND|È la Taj-ul-Masajid di Bhopal: il nome vuol dire "corona delle moschee". Può accogliere circa 26.000 persone.
+@li-pennoni
+>USA|È davanti alla sede di una compagnia di assicurazioni, in Wisconsin: 120 metri, alzato nel 2014.
+>BRA|È a Brasilia, nella piazza dei Tre Poteri: 100 metri. Intorno ci sono i palazzi del governo, del parlamento e dei giudici.
+>RUS|Sono tre, uno accanto all'altro, a San Pietroburgo: 175 metri. Portano la bandiera di oggi, quella degli zar e quella dell'Unione Sovietica.
+>EGY|È il più alto del mondo: 202 metri, nella nuova capitale. Pesa mille tonnellate e la bandiera è lunga 60 metri.
+@li-fari
+>ITA|È la Lanterna di Genova, simbolo della città: 77 metri, più la roccia su cui è costruita. Quella di oggi è del 1543, ed è ancora accesa.
+>FRA|È quello dell'Île Vierge, un isolotto al largo della Bretagna: 83 metri. È il faro di pietra più alto d'Europa.
+>ESP|È quello di Chipiona, vicino a Cadice: 62 metri. Dal 1867 indica alle navi la strada per Siviglia.
+>USA|È quello di Cape Hatteras, a strisce bianche e nere: 64 metri. Nel 1999 il mare era ormai troppo vicino, così l'hanno spostato tutto intero.
+>CHN|È quello di Mulantou, sull'isola di Hainan: 72 metri. Fa due lampi bianchi ogni 15 secondi.
+>BRA|È quello di Calcanhar, a Touros, nel nord-est: 62 metri di cemento.
+>ARG|È quello di Monte Hermoso: 67 metri, il più alto dell'emisfero sud. È fatto di metallo, a traliccio, un po' come la Torre Eiffel.
+>RUS|È nel porto di San Pietroburgo: 73 metri. Guida le navi dentro il canale.
+>NLD|È quello di Maasvlakte, a Rotterdam: 66 metri. Fu acceso nel 1974 per il porto più grande d'Europa, e oggi è spento.
+>PRT|È quello di Praia da Barra, vicino ad Aveiro: 62 metri. È acceso dal 1893.
+@li-alberi
+>GBR|È un tasso, nel cimitero di Llangernyw, un paesino del Galles. Ha circa 4.000 anni: la parte centrale non c'è più, ma i polloni intorno sono enormi.
+>MEX|È l'albero di Tule, un cipresso vicino a Oaxaca: ha circa 1.500 anni. Il suo tronco è tra i più grossi del mondo.
+>PRT|È l'olivo di Mouchão, nel centro del paese: ha circa 3.350 anni. Nel 2020 e nel 2021 è arrivato secondo al concorso per l'albero dell'anno.
+>TUR|È un tasso sulle montagne vicino al mar Nero. Nel 2019 hanno calcolato 4.115 anni: quando nacque, Roma non esisteva ancora.
+@li-palazzoni
+>ITA|È la Reggia di Caserta, voluta da Carlo di Borbone e disegnata da Vanvitelli. I lavori cominciarono nel 1752 e finirono quasi un secolo dopo, nel 1845.
+>FRA|È il palazzo del Louvre, a Parigi. Prima di diventare un museo era la casa dei re, ed è la residenza reale più grande d'Europa.
+>ESP|È il Palazzo reale di Madrid. È la residenza ufficiale dei re, che però vivono altrove: lo usano solo per le cerimonie.
+>DEU|È il castello di Mannheim, tra il Reno e il Neckar: uno dei palazzi barocchi più grandi d'Europa. Oggi ci studiano gli studenti dell'università.
+>GBR|È Buckingham Palace, a Londra: 77.000 metri quadrati. È la casa del re, e davanti si fa il famoso cambio della guardia.
+>CHN|È la Città Proibita, a Pechino: 980 edifici, finiti nel 1420. Per quasi cinque secoli ci vissero gli imperatori.
+>BRA|È il palazzo di São Cristóvão, a Rio de Janeiro, in mezzo a un grande parco.
+>RUS|È il Palazzo d'Inverno di San Pietroburgo, la casa invernale degli zar. Lo disegnò un architetto italiano, Rastrelli, e oggi ospita il museo Ermitage.
+>EGY|È il palazzo Abdin, al Cairo. Era la casa dei re d'Egitto, oggi è una delle residenze del presidente.
+>IND|È il palazzo di Jai Vilas, a Gwalior, costruito da un maharaja nel 1874. Una parte è museo, nell'altra vivono ancora i suoi discendenti.
+>NLD|È il Binnenhof, all'Aia. Il parlamento olandese si riunisce lì dal 1446.
+>PRT|È il palazzo di Mafra, vicino a Lisbona. Il re promise di costruirlo se la moglie gli avesse dato un figlio, e dopo la nascita di una bambina mantenne la parola.
+>TUR|È il palazzo di Çırağan, a Istanbul, sulla riva del Bosforo. Era dei sultani, oggi è un albergo di lusso.
+@li-museiarte
+>ITA|È la Biennale di Venezia: ogni due anni, dal 1895, porta in città l'arte di tutto il mondo. Organizza anche la Mostra del cinema.
+>FRA|È il Louvre, a Parigi: era il palazzo dei re. La sua opera più famosa è la Gioconda di Leonardo.
+>ESP|È il Prado, a Madrid. Ci sono Velázquez e Goya, ma anche tanti italiani: Raffaello, Tiziano, Caravaggio.
+>DEU|È il Museo nazionale germanico di Norimberga, nato nel 1852: 1.200.000 oggetti, dalla preistoria a oggi.
+>GBR|È il Victoria and Albert Museum, a Londra. È dedicato alle arti decorative, e porta il nome della regina Vittoria e di suo marito Alberto.
+>USA|È il Metropolitan di New York, "The Met", sul bordo di Central Park. Ha anche una seconda sede dedicata solo al Medioevo.
+>JPN|È il Museo nazionale di Tokyo, nel parco di Ueno: nato nel 1872, è il più antico del Giappone. Ha più di 110.000 pezzi.
+>CHN|È il Museo nazionale della Cina, a Pechino, affacciato su piazza Tienanmen. È nato nel 2003 unendo due musei, uno di storia e uno sulla rivoluzione.
+>BRA|È il museo Oscar Niemeyer, a Curitiba. L'architetto lo finì a 95 anni, e per la forma lo chiamano "museo dell'occhio".
+>RUS|È l'Ermitage, a San Pietroburgo. Sta nel palazzo dove gli zar vissero per due secoli, fino alla rivoluzione del 1917.
+>EGY|È il Grande museo egizio, vicino alle piramidi di Giza: più di 100.000 oggetti. C'è tutto il tesoro di Tutankhamon.
+>AUS|È la National Gallery of Victoria, a Melbourne: nata nel 1861, è la più antica della città e ha più di 60.000 opere.
+>CAN|È l'Art Gallery of Ontario, a Toronto. Ci sono Monet, Picasso, Magritte e Andy Warhol.
+>CHE|È la Kunsthaus di Zurigo, "la casa dell'arte". L'ha messa insieme un'associazione di appassionati, che la gestisce ancora oggi.
+@li-museivisti
+>ITA|È la Galleria degli Uffizi, a Firenze: quasi 3 milioni di visitatori l'anno. C'è la Primavera di Botticelli, insieme a Raffaello, Leonardo e Caravaggio.
+>FRA|È il Louvre, il più visitato del mondo tra i musei d'arte: circa 9 milioni di persone l'anno. Quasi tutti vogliono vedere la Gioconda.
+>ESP|È il Prado, a Madrid: quasi 3,5 milioni di visitatori l'anno. Con altri due musei lì vicino forma il "Triangolo d'oro dell'arte".
+>GBR|È il Museo di storia naturale di Londra: 7 milioni di visitatori l'anno. L'ingresso è gratis, e conserva 80 milioni di animali, piante, fossili e minerali.
+>USA|È il Metropolitan di New York: quasi 6 milioni di visitatori l'anno. Sta sul bordo di Central Park, lungo il "Miglio dei musei".
+>JPN|È il Museo della natura e della scienza di Tokyo: 2,6 milioni di visitatori l'anno. Esiste dal 1871.
+>CHN|È la Città Proibita di Pechino: circa 19 milioni di visitatori l'anno. È diventata un museo nel 1925, dopo che l'ultimo imperatore fu mandato via.
+>BRA|È il Centro culturale del Banco do Brasil. Lo gestisce una banca e ha sedi in quattro città.
+>RUS|È il Museo russo di San Pietroburgo: 5 milioni di visitatori l'anno. È dedicato tutto all'arte russa, ma il palazzo è di un italiano, Carlo Rossi.
+>GRC|È il Museo dell'Acropoli, ad Atene: ci sono solo cose trovate sull'Acropoli, anche le statue rovinate dai Persiani nel 480 avanti Cristo.
+>AUS|È l'Art Gallery of New South Wales, a Sydney: 2,4 milioni di visitatori l'anno. Ci sono anche Monet, Van Gogh e Cézanne.
+>MEX|È il Museo di antropologia di Città del Messico: 3,7 milioni di visitatori l'anno. Ha la più grande raccolta di oggetti maya, aztechi e degli altri popoli di prima di Colombo.
+>NLD|È il Rijksmuseum di Amsterdam: 2,5 milioni di visitatori l'anno. La sua stella è "La ronda di notte" di Rembrandt.
+>TUR|È il mausoleo di Rumi, a Konya: 3 milioni di visitatori l'anno. Rumi era un poeta e mistico, e da lui vengono i dervisci che danzano girando.
+@li-biblioteche
+>FRA|È la Biblioteca nazionale, a Parigi: più di 40 milioni di pezzi. Molti si possono leggere gratis su internet, nel suo sito "Gallica".
+>ESP|È la Biblioteca nazionale, a Madrid: più di 35 milioni tra libri, giornali, foto e spartiti. Divide l'edificio con il museo archeologico.
+>DEU|È la Biblioteca nazionale, divisa tra Lipsia e Francoforte. Quando il paese era diviso ce n'erano due, unite dopo il 1990.
+>GBR|È la British Library, a Londra: più di 150 milioni di documenti. I più vecchi hanno circa 2.300 anni.
+>USA|È la Biblioteca del Congresso, a Washington: più di 170 milioni di documenti, in 470 lingue. Ha anche una Bibbia stampata da Gutenberg.
+>JPN|È la Biblioteca della Dieta, a Tokyo: serve prima di tutto al parlamento. Conserva tutto quello che si pubblica in Giappone.
+>CHN|È la Biblioteca di Shanghai: 58 milioni di volumi in un palazzo di 24 piani, alto 106 metri.
+>RUS|È la Biblioteca di Stato, a Mosca. Un tempo portava il nome di Lenin, e i moscoviti la chiamano ancora "Leninka".
+>AUS|È la Biblioteca nazionale, a Canberra. I suoi manoscritti, messi in fila, sono lunghi 15 chilometri.
+>CAN|È a Ottawa: nel 2004 hanno unito la biblioteca nazionale e gli archivi del paese.
+>TUR|È la Biblioteca della Nazione, ad Ankara, aperta nel 2020 dentro il palazzo del presidente. Ha testi in 134 lingue.
+@li-dighe
+>FRA|È quella di Grand'Maison, sulle Alpi: la più potente di Francia. Quando avanza corrente riporta l'acqua in alto, e la fa scendere quando serve.
+>ESP|È quella di Aldeadávila, sul fiume Duero, proprio al confine con il Portogallo.
+>PRT|È quella di Aldeadávila, sul fiume Duero: una riva è spagnola, l'altra portoghese.
+>USA|È la Grand Coulee, sul fiume Columbia: la centrale elettrica ad acqua più potente degli Stati Uniti. È anche la loro costruzione in cemento più grande.
+>CHN|È la diga delle Tre Gole, sul Fiume Azzurro: è la centrale più potente del mondo, ed è larga più di due chilometri.
+>BRA|È Itaipú, sul fiume Paraná, metà del Brasile e metà del Paraguay. In lingua guaraní il nome vuol dire "pietra che canta".
+>ARG|È quella di Yacyretá, sul fiume Paraná, divisa con il Paraguay. È una delle dighe più lunghe del mondo.
+>RUS|È quella di Sajano-Šušenskaja, in Siberia: la più potente della Russia. Sbarra l'Enisej, uno dei fiumi più lunghi del mondo.
+>EGY|È la diga di Assuan, sul Nilo, voluta dal presidente Nasser. Prima ogni anno il fiume allagava i campi, ora la sua acqua si può conservare.
+>CAN|È la Robert-Bourassa, nel nord del Québec: 16 turbine, costruite tra il 1979 e il 1981.
+>IND|Una delle più grandi è l'Indira Sagar, sul fiume Narmada. Per costruirla sono stati spostati una città di 22.000 abitanti e 100 villaggi.
+>MEX|È quella di Chicoasén, nel Chiapas: la più potente del Messico, accesa nel 1980.
+>CHE|È la centrale di Bieudron, nel Vallese. L'acqua arriva dalla Grande Dixence e fa il salto più alto mai usato per produrre elettricità.
+>TUR|È la diga di Atatürk, nel sud-est. Il suo lago ha coperto per sempre i resti dell'antica città di Samosata.
+@l2-pontisosp
+>GBR|È l'Humber Bridge: 1.410 metri tra una torre e l'altra. Per 16 anni fu il più lungo del mondo, e ha accorciato di 80 chilometri la strada tra due città.
+>USA|È il ponte di Verrazzano, a New York: 1.298 metri tra le torri. Porta il nome di un navigatore italiano, Giovanni da Verrazzano.
+>JPN|È il ponte dello stretto di Akashi, vicino a Kobe: 1.991 metri tra le torri. Fu il più lungo del mondo dal 1998 al 2022.
+>PRT|È il ponte 25 Aprile, a Lisbona, sul fiume Tago. Il nome ricorda il giorno del 1974 in cui finì la dittatura.
+>TUR|È il più lungo del mondo: 2.023 metri tra le torri, sui Dardanelli. Il numero non è un caso: nel 2023 la repubblica turca compiva cento anni.
+@l2-cascate
+>FRA|Sono sull'isola della Riunione, nell'oceano Indiano: 725 metri. Cadono in una gola chiamata "Trou de Fer", il buco di ferro.
+>USA|Sono le Oloʻupena, alle Hawaii: 900 metri. Scendono da una scogliera a picco sul mare, e si vedono solo da una barca o dal cielo.
+>JPN|È la cascata di Hannoki, tra le montagne di Tateyama: 500 metri.
+>CAN|Sono le James Bruce, nella Columbia Britannica: 840 metri, le più alte del Nordamerica. D'estate, quando fa molto caldo, si asciugano.
+>MEX|È la Piedra Volada, "la pietra volante", nello Stato di Chihuahua: 453 metri. C'è solo nella stagione delle piogge.
+@l2-laghiprof
+>ITA|È il lago di Como: 425 metri. Ha la forma di una Y rovesciata, e i tre rami si incontrano davanti a Bellagio.
+>USA|È il Crater Lake, in Oregon: 594 metri. Riempie il cratere di un vulcano crollato 7.700 anni fa, e lo alimentano solo pioggia e neve.
+>JPN|È il lago Tazawa: 423 metri. È nato in un vulcano, ed è quasi rotondo.
+>RUS|È il Bajkal, in Siberia: 1.642 metri, il più profondo del mondo. È anche quello che contiene più acqua dolce.
+>TUR|È il lago di Van: 451 metri. Un'eruzione gli ha chiuso lo sbocco, così l'acqua non esce più ed è diventata salata.
+@li-laghigrandi
+>TUR|È il lago di Van, il più grande della Turchia. È salato e non ha un fiume che esce: un'eruzione glielo ha chiuso.
+@l2-isolegrandi
+>ITA|È la Sicilia, la più grande del Mediterraneo: circa 25.500 chilometri quadrati. Per quasi 700 anni, dal 1130 al 1816, fu un regno.
+>USA|È l'isola di Hawaii, e cresce ancora: la lava del vulcano Kilauea, quando arriva in mare, si raffredda e diventa terra nuova.
+>JPN|È Honshū, dove ci sono Tokyo, Osaka, Kyoto e Hiroshima. Il nome vuol dire più o meno "terraferma".
+@l2-isoleabit
+>ITA|È la Sicilia: circa 4,8 milioni di abitanti. Da sola ha più persone di tutta la Croazia.
+>JPN|È Honshū: più di 100 milioni di persone, circa quattro giapponesi su cinque. Ci sono Tokyo, Osaka e Kyoto.
+@li-isolalta
+>ESP|È Tenerife, alle Canarie: il vulcano Teide arriva a 3.715 metri ed è la cima più alta di tutta la Spagna.
+>RUS|Sull'isola Atlasov, nelle Curili, c'è il vulcano Alaid: 2.339 metri. L'isola è tutta il vulcano, e non ci abita nessuno.
+>AUS|È sull'isola Heard, vicino all'Antartide: un vulcano attivo di 2.745 metri. È più alto di qualsiasi montagna dell'Australia vera e propria.
+>CAN|È Ellesmere, l'isola più a nord del Canada: le sue montagne superano i 2.600 metri.
+>PRT|È Pico, alle Azzorre: il suo vulcano, 2.351 metri, è la cima più alta di tutto il Portogallo.
+@l2-centri
+>BRA|È l'Aricanduva, a San Paolo, aperto nel 1991. Il suo motto è "gigante come San Paolo".
+@l2-aeroporti
+>ITA|È Roma Fiumicino, intitolato a Leonardo da Vinci: circa 51 milioni di passeggeri in un anno.
+>FRA|È il Charles de Gaulle, a Parigi: 72 milioni di passeggeri in un anno. Porta il nome del generale che poi diventò presidente.
+>ESP|È Barajas, a Madrid: 68 milioni di passeggeri in un anno. È quello europeo con più voli diretti per l'America Latina.
+>DEU|È Francoforte: 63 milioni di passeggeri in un anno, e voli diretti per più di 330 città.
+>GBR|È Heathrow, a Londra, il più affollato d'Europa: 84 milioni di passeggeri in un anno. Londra ha altri cinque aeroporti.
+>USA|È quello di Atlanta, il più affollato del mondo dal 1998: 106 milioni di passeggeri in un anno.
+>CAN|È quello di Toronto: 47 milioni di passeggeri in un anno. Porta il nome di Lester Pearson, primo ministro e premio Nobel per la pace.
+>IND|È quello di Delhi: 78 milioni di passeggeri in un anno. Porta il nome di Indira Gandhi, che guidò il governo indiano.
+>NLD|È Schiphol, ad Amsterdam: 69 milioni di passeggeri in un anno. Ha sei piste.
+>TUR|È quello nuovo di Istanbul, aperto nel 2018: 84 milioni di passeggeri in un anno. L'altro aeroporto della città è in Asia.
+@l2-legno
+>JPN|È il tempio Tōdai-ji, a Nara: 48 metri. Dentro c'è una statua gigantesca del Buddha.
+>CAN|È la chiesa di Sainte-Marie, in Nuova Scozia: 57 metri. Era ancora più alta, ma nel 1914 un fulmine colpì il campanile.
+>TUR|È un orfanotrofio abbandonato su un'isola davanti a Istanbul: è l'edificio di legno più grande d'Europa. Ci sono cresciuti più di 5.800 bambini.
+@vincif1
+>ITA|Il più vincente è Alberto Ascari: 13 Gran Premi. Vinse il Mondiale nel 1952 e nel 1953 con la Ferrari. Il titolo è tornato a un italiano solo nel 2026, con Kimi Antonelli.
+>FRA|Il più vincente è Alain Prost: 51 Gran Premi e quattro titoli mondiali. La sua rivalità con Ayrton Senna è rimasta nella storia.
+>ESP|Il più vincente è Fernando Alonso: 32 Gran Premi. Vinse il Mondiale nel 2005 e nel 2006, e ha vinto anche la 24 Ore di Le Mans.
+>DEU|Il più vincente è Michael Schumacher: 91 Gran Premi e sette titoli mondiali. Cinque li vinse di fila con la Ferrari, dal 2000 al 2004.
+>GBR|Il più vincente è Lewis Hamilton: 106 Gran Premi, più di chiunque altro. Ha sette titoli mondiali, come Schumacher.
+>USA|Il più vincente è Mario Andretti: 12 Gran Premi e il titolo del 1978. Era nato in Italia, a Montona, che oggi è in Croazia.
+>BRA|Il più vincente è Ayrton Senna: 41 Gran Premi e tre titoli mondiali. Morì nel 1994 in un incidente a Imola, e in Brasile è un eroe nazionale.
+>ARG|Il più vincente è Juan Manuel Fangio: 24 Gran Premi su 52 corsi. Vinse cinque Mondiali negli anni Cinquanta, un record durato 46 anni.
+>AUS|Il più vincente è Jack Brabham: 14 Gran Premi e tre Mondiali. È l'unico ad aver vinto il titolo su un'auto con il proprio nome.
+>CAN|Il più vincente è Jacques Villeneuve: 11 Gran Premi e il Mondiale del 1997. È il figlio di Gilles, che corse con la Ferrari.
+>MEX|Il più vincente è Sergio Pérez, detto Checo: 6 Gran Premi.
+>CHE|Il più vincente è Clay Regazzoni, di Lugano: 5 Gran Premi. Nel 1974, con la Ferrari, arrivò a un passo dal Mondiale.
+>NLD|È Max Verstappen: 76 Gran Premi e quattro Mondiali di fila, dal 2021 al 2024. Debuttò a 17 anni, il più giovane di sempre.
+@mo-motogp
+>ITA|Il più vincente è Giacomo Agostini: 122 vittorie e 15 titoli mondiali, un record che nessuno ha battuto. Dietro c'è Valentino Rossi, con 115 vittorie.
+>FRA|Il più vincente è Johann Zarco: 18 vittorie. È stato campione della Moto2 nel 2015 e nel 2016.
+>ESP|Il più vincente è Marc Márquez: 106 vittorie e dieci titoli mondiali. Gli ultimi due li ha vinti con la Ducati.
+>DEU|Il più vincente è Anton Mang: 42 vittorie e cinque titoli mondiali.
+>GBR|Il più vincente è Mike Hailwood, detto "Mike the Bike": 76 vittorie e nove titoli mondiali. Poi passò alle automobili.
+>USA|Il più vincente è Eddie Lawson: 31 vittorie e quattro titoli mondiali, tutti negli anni Ottanta.
+>JPN|Uno dei più vincenti è Tetsuya Harada: 17 vittorie, e il titolo mondiale della classe 250 nel 1993.
+>AUS|Il più vincente è Mick Doohan: 54 vittorie e cinque titoli mondiali di fila, dal 1994 al 1998.
+>CHE|Il più vincente è Luigi Taveri: 30 vittorie e tre titoli mondiali. Correva con le moto più piccole.
+@li-acquedotto
+>ITA|Uno dei più lunghi è quello del Serino, del tempo di Augusto: circa 140 chilometri. Portava l'acqua a Napoli e alla flotta militare di Miseno.
+>ESP|È quello di Segovia, uno dei meglio conservati al mondo. È così importante che sta anche nello stemma della città.
+>DEU|È quello dell'Eifel: dall'anno 80 portava l'acqua a Colonia, a 95 chilometri di distanza. Correva quasi tutto a terra, spinto solo dalla pendenza.
+>GBR|È in Galles, alle miniere d'oro di Dolaucothi: sono le uniche miniere d'oro romane conosciute in Gran Bretagna.
+>TUR|È quello di Valente, a Istanbul: dissetò la città per secoli, dal tempo dei Romani al Medioevo. In turco lo chiamano "l'acquedotto del falco grigio".
+@eiffel
+>FRA|Quella vera è a Parigi: 330 metri, costruita per l'Expo del 1889. A Lione ce n'è una più piccola, finita nel 1894, che oggi trasmette la televisione.
+>USA|È a Las Vegas, dentro un albergo con casinò: 165 metri, la metà esatta di quella vera. Lì accanto c'è anche un finto Arco di Trionfo.
+>JPN|È la Tokyo Tower, del 1958: 333 metri, un po' più alta dell'originale. È bianca e arancione perché gli aerei la vedano bene.
+>CHN|È la Torre del Drago, ad Harbin: 336 metri, più alta di quella vera. Trasmette radio e televisione.
+@grattacieli
+>USA|È il One World Trade Center di New York, dove c'erano le Torri Gemelle. È alto 1.776 piedi, cioè 541 metri: il 1776 è l'anno dell'indipendenza americana.
+>CHN|È la Torre di Shanghai: 632 metri e 128 piani, la terza più alta del mondo. Ogni giorno ci passano circa 16.000 persone.
+>RUS|È il Lachta-centr di San Pietroburgo: 462 metri, il più alto d'Europa. È la sede di Gazprom, l'azienda del gas.
+@li-circuitifia
+>ITA|Uno è il Mugello, vicino a Firenze: poco più di 5 chilometri e 15 curve. È della Ferrari, ma lo conoscono tutti per le moto.
+>FRA|Uno è Magny-Cours, in Borgogna, in mezzo alla campagna. Ha ospitato la Formula 1 per 18 anni di fila, dal 1991 al 2008.
+>ESP|Uno è quello di Montmeló, vicino a Barcellona. Fu costruito negli anni delle Olimpiadi del 1992.
+>DEU|Uno è Hockenheim: nacque nel 1932 su sentieri in mezzo ai boschi. Oggi può accogliere 120.000 spettatori.
+>GBR|Uno è Silverstone: lì, il 13 maggio 1950, si corse la prima gara della storia del Mondiale di Formula 1.
+>USA|Uno è quello di Austin, in Texas: dal 2012 ospita la Formula 1, e dal 2013 anche le moto.
+>JPN|Uno è quello del Fuji, ai piedi del vulcano. Lì piove spesso, e più di una gara è stata decisa dal maltempo.
+>CHN|Uno è quello di Shanghai, del 2003. Il terreno era una palude, così hanno messo le fondamenta su un materiale leggero, il polistirene.
+>BRA|Uno è Interlagos, a San Paolo, aperto nel 1940. Porta il nome di José Carlos Pace, un pilota brasiliano.
+>ARG|È quello di Buenos Aires: ha ospitato tutti e venti i Gran Premi d'Argentina di Formula 1.
+>RUS|È Igora Drive, a 54 chilometri da San Pietroburgo, aperto nel 2019.
+>AUS|Uno è Albert Park, in centro a Melbourne: per il resto dell'anno è un parco, e la pista si monta solo per la gara.
+>CAN|Uno è quello di Montréal, su un'isola in mezzo al fiume. Porta il nome di Gilles Villeneuve, il pilota della Ferrari.
+>IND|Uno è quello di Madras, aperto nel 1990: fu la prima pista permanente dell'India.
+>MEX|Uno è quello di Città del Messico, dentro un parco. È intitolato ai fratelli Rodríguez, due piloti.
+>NLD|Uno è Zandvoort, tra le dune, a due passi dal mare. La guerra fermò i lavori, e fu finito nel 1948.
+>PRT|Uno è quello dell'Algarve, nel sud. La Formula 1 ci arrivò nel 2020, quando la pandemia fece saltare altre gare.
+>TUR|È quello di Istanbul, sul lato asiatico della città: la Formula 1 ci ha corso nove volte.
+@li-monorotaia
+>JPN|È a Tokyo: dal 1964 porta dal centro all'aeroporto di Haneda, correndo sopra la costa della baia.
+>EGY|È al Cairo, senza autista: una linea di 53 chilometri collega la città alla nuova capitale in circa un'ora.
+>FRA|È al Parc Bagatelle, nel nord, il parco di divertimenti più antico di Francia: è aperto dal 1955.
+>CAN|Una è nello zoo di Granby, in Québec: passa in mezzo a più di 1.800 animali.
+>IND|È a Mumbai, dal 2014: corre in alto, sopra le strade piene di traffico.
+@li-ottovolanti
+>FRA|È la Timber Drop, nei Vosgi. Ha una discesa così ripida che va all'indietro: nel 2011 fu la più ripida del mondo, ma solo per due settimane.
+>ESP|È la Red Force, a Ferrari Land, vicino a Salou: 112 metri d'altezza e 180 chilometri all'ora.
+>DEU|È la Colossos, a Heide Park, tutta di legno. I pezzi furono tagliati con il laser e poi montati come un gioco di costruzioni.
+>GBR|È The Smiler, ad Alton Towers: ti mette a testa in giù 14 volte, un record.
+>USA|È la Top Thrill 2, in Ohio: 128 metri e 193 chilometri all'ora. Nel 2003 fu la prima a superare i 120 metri.
+>JPN|È la Steel Dragon 2000, lunga quasi 2 chilometri e mezzo. Si chiama così perché aprì nel 2000, l'anno del drago.
+>AUS|È la Green Lantern, sulla Gold Coast: la discesa più ripida dell'emisfero sud, oltre la verticale.
+>CAN|È la Leviathan, vicino a Toronto: 93 metri e quasi 150 chilometri all'ora, la più alta e veloce del Canada.
+@li-diamanti
+>USA|È lo Zio Sam, 40 carati, trovato in Arkansas nel 1924: il più grande mai scoperto nel paese. Oggi lì c'è un parco pubblico.
+>BRA|È il Sergio, il più grande mai trovato: più di 3.100 carati. Era nero e brutto, così nel 1895 lo spezzarono per farne punte da trapano.
+>AUS|È l'Argyle Pink Jubilee, rosa: quasi 13 carati, il più grande diamante rosa mai trovato in Australia.
+>IND|È il Koh-i-Noor, "montagna di luce": per molto tempo fu il più grande conosciuto. Oggi è alla Torre di Londra, su una corona inglese.
+@li-stadio60
+>ITA|È San Siro, a Milano, "la Scala del calcio": quasi 76.000 posti. Fu inaugurato nel 1926 con un derby, vinto 6-3 dall'Inter sul Milan.
+>FRA|È lo Stade de France, alle porte di Parigi, con circa 80.000 posti. Fu costruito per il Mondiale del 1998, e proprio lì la Francia vinse la finale contro il Brasile.
+>ESP|È il Camp Nou di Barcellona, il più grande d'Europa: più di 99.000 posti. Il Barcellona ci gioca dal 1957.
+>DEU|È lo stadio di Dortmund, con più di 81.000 posti. Una sola curva ne tiene 24.000: è la più grande d'Europa, e per i colori dei tifosi la chiamano "il muro giallo".
+>GBR|È Wembley, a Londra: 90.000 posti. Quello di oggi è del 2007 e ha preso il posto del vecchio Wembley, casa della nazionale inglese per gran parte del Novecento.
+>USA|È il Michigan Stadium, con più di 107.000 posti. Non è di una squadra famosa: dal 1927 ci gioca a football la squadra di un'università.
+>JPN|È lo stadio di Yokohama, vicino a Tokyo: più di 72.000 posti. Lì il Brasile vinse la finale del Mondiale del 2002.
+>CHN|È lo stadio olimpico di Canton, aperto nel 2001: 80.012 posti. Batte per un soffio il famoso "nido d'uccello" di Pechino.
+>BRA|È il Maracanã di Rio de Janeiro. Oggi ha circa 73.000 posti, ma in passato è arrivato a più di 150.000 persone. Il nome, nella lingua degli indigeni, vuol dire "pappagallo".
+>ARG|È il Monumental di Buenos Aires, la casa del River Plate: circa 85.000 posti. È il più grande del Sudamerica.
+>RUS|È il Lužniki di Mosca: 81.000 posti. Nacque nel 1956 con il nome di Lenin e nel 1980 ospitò le Olimpiadi.
+>GRC|È lo stadio olimpico di Atene, circa 72.000 posti. Porta il nome di Spyros Louīs, che nel 1896 vinse la prima maratona olimpica dei tempi moderni.
+>EGY|È lo stadio Misr, nella nuova capitale costruita nel deserto: quasi 94.000 posti. È il secondo più grande dell'Africa.
+>AUS|È il Melbourne Cricket Ground: 100.000 posti, il più grande dell'emisfero sud. È soprattutto per il cricket, ma nel 1956 ospitò le Olimpiadi.
+>IND|È il più grande del mondo: 132.000 posti, ad Ahmedabad. Non serve per il calcio, ma per il cricket.
+>MEX|È lo stadio Azteca, a Città del Messico: circa 87.000 posti. È l'unico che ha ospitato partite di tre Mondiali: 1970, 1986 e 2026.
+>PRT|È lo stadio da Luz di Lisbona, casa del Benfica: i tifosi lo chiamano "la Cattedrale". Quello vecchio, demolito, teneva fino a 120.000 persone in piedi.
+>TUR|È lo stadio olimpico di Istanbul: più di 75.000 posti. Fu costruito sperando nelle Olimpiadi, che però la città non ha mai avuto.
+@li-stadio80
+>FRA|È lo Stade de France, alle porte di Parigi, con circa 80.000 posti. Fu costruito per il Mondiale del 1998, e proprio lì la Francia vinse la finale contro il Brasile.
+>ESP|È il Camp Nou di Barcellona, il più grande d'Europa: più di 99.000 posti. Il Barcellona ci gioca dal 1957.
+>DEU|È lo stadio di Dortmund, con più di 81.000 posti. Una sola curva ne tiene 24.000: è la più grande d'Europa, e per i colori dei tifosi la chiamano "il muro giallo".
+>GBR|È Wembley, a Londra: 90.000 posti. Quello di oggi è del 2007 e ha preso il posto del vecchio Wembley, casa della nazionale inglese per gran parte del Novecento.
+>USA|È il Michigan Stadium, con più di 107.000 posti. Non è di una squadra famosa: dal 1927 ci gioca a football la squadra di un'università.
+>CHN|È lo stadio olimpico di Canton, aperto nel 2001: 80.012 posti. Batte per un soffio il famoso "nido d'uccello" di Pechino.
+>ARG|È il Monumental di Buenos Aires, la casa del River Plate: circa 85.000 posti. È il più grande del Sudamerica.
+>RUS|È il Lužniki di Mosca: 81.000 posti. Nacque nel 1956 con il nome di Lenin e nel 1980 ospitò le Olimpiadi.
+>EGY|È lo stadio Misr, nella nuova capitale costruita nel deserto: quasi 94.000 posti. È il secondo più grande dell'Africa.
+>AUS|È il Melbourne Cricket Ground: 100.000 posti, il più grande dell'emisfero sud. È soprattutto per il cricket, ma nel 1956 ospitò le Olimpiadi.
+>IND|È il più grande del mondo: 132.000 posti, ad Ahmedabad. Non serve per il calcio, ma per il cricket.
+>MEX|È lo stadio Azteca, a Città del Messico: circa 87.000 posti. È l'unico che ha ospitato partite di tre Mondiali: 1970, 1986 e 2026.
