@@ -3769,149 +3769,149 @@
 >MRT|Una candidatura.
 @mo-unesco0|luoghi|t|che manca del tutto dalla lista del Patrimonio UNESCO|L'Italia è prima, con più di sessanta.|Per entrare serve una domanda lunga e costosa: molti stati piccoli non l'hanno mai fatta.|BDI BHS BRN BTN DJI GNQ GRD GUY KWT LBR LIE MCO MDV NRU SOM SWZ TLS TON TTO TUV VCT WSM|UNESCO World Heritage List
 @mo-unesco15|luoghi|t|che ha almeno 15 luoghi Patrimonio UNESCO|L'Italia è prima, con più di sessanta.||BEL CZE DEU ESP FRA ITA POL IND JPN BRA GBR IRN RUS SWE CAN USA CHN PRT AUS GRC MEX KOR TUR|UNESCO World Heritage List
->BEL|Sono 16.
->CZE|Sono 17.
->DEU|Sono 55.
->ESP|Sono 50.
->FRA|Sono 56.
->ITA|Sono 62.
->POL|Sono 18.
->IND|Sono 45.
->JPN|Sono 27.
->BRA|Sono 26.
->GBR|Sono 35.
->IRN|Sono 30.
->RUS|Sono 33.
->SWE|Sono 15.
->CAN|Sono 22.
->USA|Sono 27.
->CHN|Sono 61.
->PRT|Sono 17.
->AUS|Sono 21.
->GRC|Sono 21.
->MEX|Sono 36.
->KOR|Sono 17.
->TUR|Sono 22.
+>BEL|I luoghi nella lista UNESCO sono 16.
+>CZE|I luoghi nella lista UNESCO sono 17.
+>DEU|I luoghi nella lista UNESCO sono 55.
+>ESP|I luoghi nella lista UNESCO sono 50.
+>FRA|I luoghi nella lista UNESCO sono 56.
+>ITA|I luoghi nella lista UNESCO sono 62.
+>POL|I luoghi nella lista UNESCO sono 18.
+>IND|I luoghi nella lista UNESCO sono 45.
+>JPN|I luoghi nella lista UNESCO sono 27.
+>BRA|I luoghi nella lista UNESCO sono 26.
+>GBR|I luoghi nella lista UNESCO sono 35.
+>IRN|I luoghi nella lista UNESCO sono 30.
+>RUS|I luoghi nella lista UNESCO sono 33.
+>SWE|I luoghi nella lista UNESCO sono 15.
+>CAN|I luoghi nella lista UNESCO sono 22.
+>USA|I luoghi nella lista UNESCO sono 27.
+>CHN|I luoghi nella lista UNESCO sono 61.
+>PRT|I luoghi nella lista UNESCO sono 17.
+>AUS|I luoghi nella lista UNESCO sono 21.
+>GRC|I luoghi nella lista UNESCO sono 21.
+>MEX|I luoghi nella lista UNESCO sono 36.
+>KOR|I luoghi nella lista UNESCO sono 17.
+>TUR|I luoghi nella lista UNESCO sono 22.
 @mo-unesco1|luoghi|r|che ha un solo luogo Patrimonio UNESCO|||MDA TGO GIN LSO ZMB AND AGO ATG BRB BLZ CPV COM DMA DOM SLV ERI FJI GNB HTI KIR LUX MHL FSM PLW PNG PRY QAT KNA LCA SMR STP SLE SGP SLB SSD VUT|UNESCO World Heritage List
 @mo-natura|luoghi|t|che ha una meraviglia della natura Patrimonio UNESCO|Parchi, vulcani, isole, foreste: contano anche i luoghi misti, di natura e cultura.|In Italia sono naturali le Dolomiti, l'Etna, le Eolie e poco altro.|ALB AUT BIH BEL BGR CHE CZE DEU ESP FRA HRV ITA MKD POL ROU SVN SVK UKR AZE IRN BLR BFA BEN NER CAF COG CMR CAN USA CRI PAN CIV GIN DNK NLD FIN SWE HUN KGZ KAZ UZB TKM LAO VNM LSO ZAF MNG RUS MOZ ZMB ZWE DZA ARG AUS BGD BLZ BOL BWA BRA TCD CHN COL CUB PRK COD DMA ECU EGY ETH GAB GEO GRC GTM GNB HND ISL IND IDN IRQ JAM JPN JOR KEN KIR MDG MWI MYS MLI MRT MEX MNE NAM NPL NZL NOR PLW PER PHL PRT KOR RWA LCA SAU SEN SYC SLE SLB SSD LKA SDN SUR TJK THA TUN TUR UGA ARE GBR TZA VEN YEM|UNESCO World Heritage List
->ALB|Sono 2.
+>ALB|I luoghi naturali nella lista UNESCO sono 2.
 >AUT|È uno solo.
->BIH|Sono 2.
+>BIH|I luoghi naturali nella lista UNESCO sono 2.
 >BEL|È uno solo.
->BGR|Sono 3.
->CHE|Sono 4.
+>BGR|I luoghi naturali nella lista UNESCO sono 3.
+>CHE|I luoghi naturali nella lista UNESCO sono 4.
 >CZE|È uno solo.
->DEU|Sono 3.
->ESP|Sono 6.
->FRA|Sono 9.
->HRV|Sono 2.
->MKD|Sono 2.
->POL|Sono 2.
->ROU|Sono 2.
->SVN|Sono 2.
->SVK|Sono 2.
+>DEU|I luoghi naturali nella lista UNESCO sono 3.
+>ESP|I luoghi naturali nella lista UNESCO sono 6.
+>FRA|I luoghi naturali nella lista UNESCO sono 9.
+>HRV|I luoghi naturali nella lista UNESCO sono 2.
+>MKD|I luoghi naturali nella lista UNESCO sono 2.
+>POL|I luoghi naturali nella lista UNESCO sono 2.
+>ROU|I luoghi naturali nella lista UNESCO sono 2.
+>SVN|I luoghi naturali nella lista UNESCO sono 2.
+>SVK|I luoghi naturali nella lista UNESCO sono 2.
 >UKR|È uno solo.
 >AZE|È uno solo.
->IRN|Sono 2.
+>IRN|I luoghi naturali nella lista UNESCO sono 2.
 >BLR|È uno solo.
 >BFA|È uno solo.
 >BEN|È uno solo.
->NER|Sono 2.
->CAF|Sono 2.
->COG|Sono 2.
->CMR|Sono 2.
->CAN|Sono 12.
->USA|Sono 14.
->CRI|Sono 3.
->PAN|Sono 3.
->CIV|Sono 3.
+>NER|I luoghi naturali nella lista UNESCO sono 2.
+>CAF|I luoghi naturali nella lista UNESCO sono 2.
+>COG|I luoghi naturali nella lista UNESCO sono 2.
+>CMR|I luoghi naturali nella lista UNESCO sono 2.
+>CAN|I luoghi naturali nella lista UNESCO sono 12.
+>USA|I luoghi naturali nella lista UNESCO sono 14.
+>CRI|I luoghi naturali nella lista UNESCO sono 3.
+>PAN|I luoghi naturali nella lista UNESCO sono 3.
+>CIV|I luoghi naturali nella lista UNESCO sono 3.
 >GIN|È uno solo.
->DNK|Sono 5.
+>DNK|I luoghi naturali nella lista UNESCO sono 5.
 >NLD|È uno solo.
 >FIN|È uno solo.
->SWE|Sono 2.
+>SWE|I luoghi naturali nella lista UNESCO sono 2.
 >HUN|È uno solo.
 >KGZ|È uno solo.
->KAZ|Sono 3.
->UZB|Sono 2.
+>KAZ|I luoghi naturali nella lista UNESCO sono 3.
+>UZB|I luoghi naturali nella lista UNESCO sono 2.
 >TKM|È uno solo.
 >LAO|È uno solo.
->VNM|Sono 3.
+>VNM|I luoghi naturali nella lista UNESCO sono 3.
 >LSO|È uno solo.
->ZAF|Sono 5.
->MNG|Sono 2.
->RUS|Sono 11.
+>ZAF|I luoghi naturali nella lista UNESCO sono 5.
+>MNG|I luoghi naturali nella lista UNESCO sono 2.
+>RUS|I luoghi naturali nella lista UNESCO sono 11.
 >MOZ|È uno solo.
 >ZMB|È uno solo.
->ZWE|Sono 2.
+>ZWE|I luoghi naturali nella lista UNESCO sono 2.
 >DZA|È uno solo.
->ARG|Sono 5.
->AUS|Sono 16.
+>ARG|I luoghi naturali nella lista UNESCO sono 5.
+>AUS|I luoghi naturali nella lista UNESCO sono 16.
 >BGD|È uno solo.
 >BLZ|È uno solo.
 >BOL|È uno solo.
 >BWA|È uno solo.
->BRA|Sono 10.
->TCD|Sono 2.
->CHN|Sono 19.
->COL|Sono 3.
->CUB|Sono 2.
+>BRA|I luoghi naturali nella lista UNESCO sono 10.
+>TCD|I luoghi naturali nella lista UNESCO sono 2.
+>CHN|I luoghi naturali nella lista UNESCO sono 19.
+>COL|I luoghi naturali nella lista UNESCO sono 3.
+>CUB|I luoghi naturali nella lista UNESCO sono 2.
 >PRK|È uno solo.
->COD|Sono 5.
+>COD|I luoghi naturali nella lista UNESCO sono 5.
 >DMA|È uno solo.
->ECU|Sono 2.
+>ECU|I luoghi naturali nella lista UNESCO sono 2.
 >EGY|È uno solo.
->ETH|Sono 2.
->GAB|Sono 2.
+>ETH|I luoghi naturali nella lista UNESCO sono 2.
+>GAB|I luoghi naturali nella lista UNESCO sono 2.
 >GEO|È uno solo.
->GRC|Sono 3.
+>GRC|I luoghi naturali nella lista UNESCO sono 3.
 >GTM|È uno solo.
 >GNB|È uno solo.
 >HND|È uno solo.
->ISL|Sono 2.
->IND|Sono 8.
->IDN|Sono 4.
+>ISL|I luoghi naturali nella lista UNESCO sono 2.
+>IND|I luoghi naturali nella lista UNESCO sono 8.
+>IDN|I luoghi naturali nella lista UNESCO sono 4.
 >IRQ|È uno solo.
 >JAM|È uno solo.
->JPN|Sono 5.
->JOR|Sono 2.
->KEN|Sono 3.
+>JPN|I luoghi naturali nella lista UNESCO sono 5.
+>JOR|I luoghi naturali nella lista UNESCO sono 2.
+>KEN|I luoghi naturali nella lista UNESCO sono 3.
 >KIR|È uno solo.
->MDG|Sono 2.
+>MDG|I luoghi naturali nella lista UNESCO sono 2.
 >MWI|È uno solo.
->MYS|Sono 2.
+>MYS|I luoghi naturali nella lista UNESCO sono 2.
 >MLI|È uno solo.
 >MRT|È uno solo.
->MEX|Sono 8.
+>MEX|I luoghi naturali nella lista UNESCO sono 8.
 >MNE|È uno solo.
 >NAM|È uno solo.
->NPL|Sono 2.
->NZL|Sono 3.
+>NPL|I luoghi naturali nella lista UNESCO sono 2.
+>NZL|I luoghi naturali nella lista UNESCO sono 3.
 >NOR|È uno solo.
 >PLW|È uno solo.
->PER|Sono 4.
->PHL|Sono 3.
+>PER|I luoghi naturali nella lista UNESCO sono 4.
+>PHL|I luoghi naturali nella lista UNESCO sono 3.
 >PRT|È uno solo.
->KOR|Sono 2.
+>KOR|I luoghi naturali nella lista UNESCO sono 2.
 >RWA|È uno solo.
 >LCA|È uno solo.
 >SAU|È uno solo.
->SEN|Sono 2.
->SYC|Sono 2.
+>SEN|I luoghi naturali nella lista UNESCO sono 2.
+>SYC|I luoghi naturali nella lista UNESCO sono 2.
 >SLE|È uno solo.
 >SLB|È uno solo.
 >SSD|È uno solo.
->LKA|Sono 2.
+>LKA|I luoghi naturali nella lista UNESCO sono 2.
 >SDN|È uno solo.
 >SUR|È uno solo.
->TJK|Sono 2.
->THA|Sono 3.
+>TJK|I luoghi naturali nella lista UNESCO sono 2.
+>THA|I luoghi naturali nella lista UNESCO sono 3.
 >TUN|È uno solo.
->TUR|Sono 2.
->UGA|Sono 2.
+>TUR|I luoghi naturali nella lista UNESCO sono 2.
+>UGA|I luoghi naturali nella lista UNESCO sono 2.
 >ARE|È uno solo.
->GBR|Sono 6.
->TZA|Sono 4.
+>GBR|I luoghi naturali nella lista UNESCO sono 6.
+>TZA|I luoghi naturali nella lista UNESCO sono 4.
 >VEN|È uno solo.
 >YEM|È uno solo.
 @mo-pericolo|luoghi|r|che ha un luogo UNESCO in pericolo|L'UNESCO tiene una lista di luoghi minacciati da guerre, abbandono, incendi o cantieri.||CIV GIN AFG BOL CAF COD IDN IRQ KEN LBN LBY MLI MEX FSM NER PAN PER ROU SRB SLB SSD SUR SYR UKR TZA UZB VEN YEM|UNESCO World Heritage List
@@ -23892,53 +23892,53 @@
 >ZAF|Mark Shuttleworth, turista spaziale nel 2002.
 @po-trattato|genio|r|che ha firmato il Trattato sull'Antartide||Dal 1959 stabilisce che l'Antartide non è di nessuno e si usa solo per la scienza e la pace.|ARG AUS AUT BLR BEL BRA BGR CAN CHL CHN COL CRI CUB CZE DNK ECU EST FIN FRA DEU GRC GTM HUN ISL IND ITA JPN KAZ MYS MCO MNG NLD NZL PRK NOR PAK PNG PER POL PRT ROU RUS SMR SAU SVK SVN ZAF KOR ESP SWE CHE TUR UKR ARE GBR USA URY VEN|Wikipedia (en): Antarctic Treaty System
 @po-geopark|luoghi|t|che ha un geoparco UNESCO, dove si leggono le pietre e la storia della Terra||La Cina ne ha più di tutti. In Italia ce ne sono più di dieci.|AUT BEL BRA CAN CHL CHN HRV CYP CZE DNK ECU FIN FRA DEU GRC HUN ISL IDN IRN IRL ITA JPN LUX MYS MEX MAR NLD NIC PRK NOR PER PHL POL PRT ROU SAU SRB SVK SVN KOR ESP TZA THA TUR GBR URY VNM|Wikipedia (en): UNESCO Global Geoparks
->AUT|Ne ha 3.
+>AUT|I geoparchi UNESCO sono 3.
 >BEL|Ne ha uno.
->BRA|Ne ha 6.
->CAN|Ne ha 5.
+>BRA|I geoparchi UNESCO sono 6.
+>CAN|I geoparchi UNESCO sono 5.
 >CHL|Ne ha uno.
->CHN|Ne ha 36.
->HRV|Ne ha 2.
+>CHN|I geoparchi UNESCO sono 36.
+>HRV|I geoparchi UNESCO sono 2.
 >CYP|Ne ha uno.
 >CZE|Ne ha uno.
 >DNK|Ne ha uno.
->ECU|Ne ha 3.
->FIN|Ne ha 2.
->FRA|Ne ha 7.
->DEU|Ne ha 6.
->GRC|Ne ha 6.
->HUN|Ne ha 2.
->ISL|Ne ha 2.
->IDN|Ne ha 12.
->IRN|Ne ha 2.
->IRL|Ne ha 3.
->ITA|Ne ha 12.
->JPN|Ne ha 9.
+>ECU|I geoparchi UNESCO sono 3.
+>FIN|I geoparchi UNESCO sono 2.
+>FRA|I geoparchi UNESCO sono 7.
+>DEU|I geoparchi UNESCO sono 6.
+>GRC|I geoparchi UNESCO sono 6.
+>HUN|I geoparchi UNESCO sono 2.
+>ISL|I geoparchi UNESCO sono 2.
+>IDN|I geoparchi UNESCO sono 12.
+>IRN|I geoparchi UNESCO sono 2.
+>IRL|I geoparchi UNESCO sono 3.
+>ITA|I geoparchi UNESCO sono 12.
+>JPN|I geoparchi UNESCO sono 9.
 >LUX|Ne ha uno.
->MYS|Ne ha 2.
->MEX|Ne ha 2.
+>MYS|I geoparchi UNESCO sono 2.
+>MEX|I geoparchi UNESCO sono 2.
 >MAR|Ne ha uno.
 >NLD|Ne ha uno.
 >NIC|Ne ha uno.
 >PRK|Ne ha uno.
->NOR|Ne ha 4.
+>NOR|I geoparchi UNESCO sono 4.
 >PER|Ne ha uno.
 >PHL|Ne ha uno.
 >POL|Ne ha uno.
->PRT|Ne ha 5.
+>PRT|I geoparchi UNESCO sono 5.
 >ROU|Ne ha uno.
->SAU|Ne ha 2.
+>SAU|I geoparchi UNESCO sono 2.
 >SRB|Ne ha uno.
 >SVK|Ne ha uno.
->SVN|Ne ha 2.
->KOR|Ne ha 6.
->ESP|Ne ha 16.
+>SVN|I geoparchi UNESCO sono 2.
+>KOR|I geoparchi UNESCO sono 6.
+>ESP|I geoparchi UNESCO sono 16.
 >TZA|Ne ha uno.
->THA|Ne ha 2.
+>THA|I geoparchi UNESCO sono 2.
 >TUR|Ne ha uno.
->GBR|Ne ha 9.
+>GBR|I geoparchi UNESCO sono 9.
 >URY|Ne ha uno.
->VNM|Ne ha 4.
+>VNM|I geoparchi UNESCO sono 4.
 @po-indgbr|storia|t|che festeggia l'indipendenza dal Regno Unito||In media, nel mondo, qualcuno festeggia l'indipendenza dagli inglesi ogni settimana.|AFG ATG BHS BHR BRB BLZ BWA BRN CAN CYP DMA SWZ FJI GMB GHA GRD GUY IND IRQ JAM JOR KEN KIR KWT MMR NRU NGA PAK KNA SYC SLB SOM LKA TZA TON TUV UGA ARE USA VUT YEM ZMB|Wikipedia (en): List of national independence days
 >AFG|Festeggia l'indipendenza ottenuta nel 1919.
 >ATG|Festeggia l'indipendenza ottenuta nel 1981.

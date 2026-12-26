@@ -7514,7 +7514,7 @@
 >AUT|La Rosentalbahn è una linea ferroviaria gestita dalle ferrovie austriache che costituisce il ramo orientale della Ferrovia delle Caravanche.
 >FIN|Per esempio: Jokioinen Museum Railway, a Kanta-Häme. +
 >GRC|La ferrovia del Pelion è una linea a scartamento ridotto da 600 mm della Grecia che collegava la stazione ferroviaria di Volo a Milea nell'entroterra della Tessaglia.
->ITA|Per esempio: Ferrovia Ceva-Ormea, a Piemonte. +
+>ITA|Per esempio: Ferrovia Ceva-Ormea, in Piemonte. +
 >CHE|Per esempio: Pilatusbahn, ad Alpnach. +
 >NOR|La ferrovia della Setesdal era una linea ferroviaria, a scartamento ridotto, che collegava Kristiansand e Byglandsfjord nel Sud della Norvegia con un percorso di 78 km.
 >POL|Per esempio: Bieszczady Forest Railway, a Monti Bieszczady. +
@@ -7912,7 +7912,7 @@
 >FJI|Si chiama Minerva. +
 >TON|Si chiama Minerva. +
 >MYS|Per esempio: parco nazionale di Miri-Sibuti Coral Reef. +
->NOR|Si chiama Røst Reef, a Nordland. +
+>NOR|Si chiama Røst Reef, nel Nordland. +
 @l2-acquari
 >EGY|Per esempio: Hurghada Grand Aquarium. +
 >MAR|Per esempio a Casablanca. +
