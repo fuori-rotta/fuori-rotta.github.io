@@ -1,9 +1,9 @@
 // Il perché di ogni risposta: prende i dati veri del paese scelto e li mette a confronto con la domanda.
 // Ogni pezzo della domanda diventa una "prova" {ok, f}: f comincia con un verbo (il soggetto si aggiunge) oppure con la maiuscola.
-import{PAESI,DOMANDE}from'../dati/paesi.js?v=39';
-import{FATTI,LINGUE}from'../dati/fatti.js?v=39';
-import{TERRITORI}from'../dati/territori.js?v=39';
-import{NOMIL,FT,TE,AG}from'../dati/estero.js?v=39';
+import{PAESI,DOMANDE}from'../dati/paesi.js?v=40';
+import{FATTI,LINGUE}from'../dati/fatti.js?v=40';
+import{TERRITORI}from'../dati/territori.js?v=40';
+import{NOMIL,FT,TE,AG}from'../dati/estero.js?v=40';
 Object.assign(LINGUE,NOMIL);
 const P=Object.fromEntries(PAESI.map(p=>[p.id,{...p,...FATTI[p.id],nk:p.k,id:p.id,cap:FATTI[p.id].c}]));
 const num=n=>n.toLocaleString('it-IT',{useGrouping:'always'}),maiu=s=>s[0].toUpperCase()+s.slice(1);
@@ -113,7 +113,7 @@ function prove(p,q){const i=q.id,m=i.split('-'),x=P[m[1]];
 for(const p of Object.values(P)){p.v2=FATTI[p.id].v;p.v=PAESI.find(x=>x.id==p.id).v}
 
 // --- il testo enciclopedico per le risposte giuste: si carica in sottofondo, senza bloccare il gioco ---
-let S=null;export const pronto=import('../dati/sapere.js?v=39').then(m=>{S=m.SAPERE},()=>{});
+let S=null;export const pronto=import('../dati/sapere.js?v=40').then(m=>{S=m.SAPERE},()=>{});
 const NOME=0,BAND=1,CAP=2,TERRA=3,CHI={GBR:['i britannici','britannica'],FRA:['i francesi','francese'],ESP:['gli spagnoli','spagnola'],PRT:['i portoghesi','portoghese'],BEL:['i belgi','belga'],NLD:['gli olandesi','olandese'],AUS:['gli australiani','australiana'],NZL:['i neozelandesi','neozelandese'],ZAF:['i sudafricani','sudafricana']};
 // l'origine del nome va annunciata: "Viene dal fiume Indo" da solo non si capisce
 const origine=t=>'Origine del nome: '+(/^(Viene|Forse|Dal?|Dalla|Dall'|Dai|Dagli|Significa|Il|La|Lo|Un|Una|È|È|Come|Prende|Porta|Era|Unisce|I|Per|Sta|Secondo|Compare|Inventato|Si|Incerta:?|Incerta,|Nella|Sette|Fu)(?= )|^(Dall'|L'orig)/.test(t)?t[0].toLowerCase()+t.slice(1):t);
