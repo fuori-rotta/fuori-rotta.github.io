@@ -1,13 +1,13 @@
 // Fuori Rotta: regole, schermate e salvataggi.
-import{PAESI}from'../dati/paesi.js?v=56';
-import{TERRITORI}from'../dati/territori.js?v=56';
-import{perche,ripete,giusta,percheTerritorio}from'./perche.js?v=56';
-import{INIZIO,oggi,delGiorno,aCaso,chiavi,TUTTE}from'./giorni.js?v=56';
-import*as V from'./spazio.js?v=56';
-import*as S from'./suoni.js?v=56';
-import*as G from'./globo.js?v=56';
-import*as GU from'./guida.js?v=56';
-import*as SA from'./salva.js?v=56';
+import{PAESI}from'../dati/paesi.js?v=57';
+import{TERRITORI}from'../dati/territori.js?v=57';
+import{perche,ripete,giusta,percheTerritorio}from'./perche.js?v=57';
+import{INIZIO,oggi,delGiorno,aCaso,chiavi,TUTTE}from'./giorni.js?v=57';
+import*as V from'./spazio.js?v=57';
+import*as S from'./suoni.js?v=57';
+import*as G from'./globo.js?v=57';
+import*as GU from'./guida.js?v=57';
+import*as SA from'./salva.js?v=57';
 const $=i=>document.getElementById(i),B=document.body;
 const LIV=[['Comune',40,'#4db4ff','🔵'],['Insolito',55,'#3ddc84','🟢'],['Raro',70,'#ffd23f','🟡'],['Rarissimo',85,'#ff8a3d','🟠'],['Introvabile',100,'#a58bff','🟣']];
 const NO='#74808f',SCELTA='#ff7a29',LARGO=matchMedia('(orientation:landscape),(min-width:1050px)');
@@ -65,11 +65,11 @@ let delGiornoScritto=0;function pannello(){const n=delGiornoScritto=oggi(),s=par
  for(const b of $('livelli').children)b.setAttribute('aria-pressed',b.dataset.l==livello);
  $('b-oggi').innerHTML=!mia?'Spedizione<br> di oggi':s.fatta?'Rivedi oggi':'Continua';
  $('home-nota').textContent=mia&&s.fatta?`Oggi ${racconta(totale(s.r),OGGI)}, con ${totale(s.r)} punti. A mezzanotte parte la prossima spedizione.`:mia?(s.t0?'Attenzione: il tempo della domanda aperta non si è fermato.':`Sei alla domanda ${s.r.length+1} di 5: il razzo ti aspetta.`):`Spedizione n. ${n}: cinque domande, ${LV[livello][2]} secondi per ognuna.${st.serie>1&&st.ultimo>=n-1?` Giochi da ${st.serie} giorni di fila.`:''}`;
- const tot=tutti(registra());$('b-viaggio').innerHTML=`${RAZZETTO}<span><b>Il mio viaggio</b>${tot.some(p=>p)?V.viaggio(tot).distanza:'Distanza e trofei'}</span>`;
+ const tot=tutti(registra(),livello);$('b-viaggio').innerHTML=`${RAZZETTO}<span><b>Il mio viaggio</b>${tot.some(p=>p)?V.viaggio(tot).distanza:'Distanza e trofei'}</span>`;
  const m=mancanti(livello);$('b-calendario').innerHTML=`${CALE}<span><b>Calendario</b>${m?m+' da recuperare':'I giorni passati'}</span>`}
 const OGGI=['sei rimasto','sei arrivato','hai superato'],racconta=(p,v)=>{const[k,x]=V.esito(p);return v[k]+' '+x};
 $('livelli').innerHTML=Object.entries(LV).map(([k,[n,e]])=>`<button data-l="${k}"><b>${n}</b><span>${e}</span></button>`).join('');
-$('livelli').onclick=e=>{const b=e.target.closest('button');if(!b)return;livello=b.dataset.l;scrivi('livello',livello);pannello();centra()};
+$('livelli').onclick=e=>{const b=e.target.closest('button');if(!b)return;scegliLivello(b.dataset.l)};
 
 // --- il mappamondo da esplorare: si tocca un paese e lui si racconta ---
 let storie=null;
@@ -78,7 +78,7 @@ async function apriPaese(id){const t=T[id],p=t||P[id],mio=++turno;if(!B.dataset.
  <dl>${p.c?`<div><dt>${t?'Capoluogo':'Capitale'}</dt><dd>${p.c}</dd></div>`:''}${p.p?`<div><dt>Abitanti</dt><dd>${num(tondo(p.p))}</dd></div>`:''}<div><dt>Superficie</dt><dd>${superficie(p)}</dd></div></dl>${t?`<h4>Che posto è</h4><p>${t.u}</p><p class="dati">Non è uno Stato: in partita conta da solo e anche come ${con(P[t.s])}.</p>`:`<h4>La sua storia</h4><p class="storia"></p><h4>Lo sapevi?</h4><p>${p.u}</p>`}`;
  e.scrollTop=0;e.classList.remove('entra');void e.offsetWidth;e.classList.add('entra');centra();G.vola(id,900,{vicino:2500,quieto:true});
  if(t)return;
- try{storie??=(await import('../dati/storie.js?v=56')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
+ try{storie??=(await import('../dati/storie.js?v=57')).STORIE;if(mio==turno)e.querySelector('.storia').textContent=storie[id]}catch{if(mio==turno)e.querySelector('.storia').textContent='La storia non si è caricata: controlla la connessione.'}
  if(mio==turno)centra()}
 function chiudiPaese(){delete B.dataset.scopri;$('paese').innerHTML=''}
 $('paese').addEventListener('click',e=>{if(e.target.closest('.chiudi'))home(mia_vista)});
@@ -145,13 +145,13 @@ const vinti=s=>imprese(s).map(i=>i.id);
 const voce=(q,o)=>q.r&&q.s!=18&&q.s!=19&&q.s!=21?q.r.find(x=>x[0].includes(o))?.[1]||'':'';
 const riga=(q,x)=>!q.r?maiu(q.t):x.l==null?FAM[q.s][0]:q.s==18?'La sua bandiera':q.s==19?'La sua forma':q.s==20?'Capitale: '+voce(q,x.p):q.s==21?'Trovato sul mappamondo':q.s==22?voce(q,x.p):'Il paese '+voce(q,x.p);
 // quanto ha aggiunto la giornata al viaggio totale, e se ha fatto raggiungere una tappa nuova
-function totaleViaggio(t){const v=registra(),w=V.viaggio(tutti(v)),altri=tutti(v);altri.splice(altri.indexOf(t),1);const nuova=w.i&&V.viaggio(altri).i<w.i;return`<div class="insieme">${V.icona(nuova?w.A.id:'razzo')}<p>${nuova?`<b>Nuova tappa del viaggio: ${w.A.n}</b>`:'<b>Il tuo viaggio</b>'}In tutto sei a ${w.distanza} dalla Terra.</p></div>`}
+function totaleViaggio(t){const v=registra(),w=V.viaggio(tutti(v,g.lv)),altri=tutti(v,g.lv);altri.splice(altri.indexOf(t),1);const nuova=w.i&&V.viaggio(altri).i<w.i;return`<div class="insieme">${V.icona(nuova?w.A.id:'razzo')}<p>${nuova?`<b>Nuova tappa del viaggio: ${w.A.n}</b>`:`<b>Il tuo viaggio, ${LV[g.lv][0]}</b>`}In tutto sei a ${w.distanza} dalla Terra.</p></div>`}
 const quando=()=>g.giorno==oggi()?'Oggi':'Il '+data(g.giorno,{day:'numeric',month:'long'});
 // la risposta che valeva di piu'
 const migliore=q=>{const m=Math.max(...q.liv),v=q.ok.filter((_,i)=>q.liv[i]==m).map(o=>P[o].n);return`${v.slice(0,2).join(', ')}${v.length>3?` e altri ${v.length-2}`:v.length>2?' e un altro':''} (${LIV[m][1]})`};
 // --- il razzo dopo ogni roulette: riparte da dove era e avanza dei punti presi, poi si vede la risposta. Nell'Allenamento vola uguale, ma non conta niente ---
-// tappe superate tra due punteggi, segnando quelle mai raggiunte in nessun'altra spedizione
-function conquiste(da,t,solo){const v=registra();let max=0;for(const n in v)for(const l in v[n])if(n!=g.giorno||l!=g.lv)max=Math.max(max,v[n][l]);
+// tappe superate tra due punteggi, segnando quelle mai raggiunte in nessun'altra spedizione dello stesso livello
+function conquiste(da,t,solo){const v=registra();let max=0;for(const n in v)if(n!=g.giorno)max=Math.max(max,v[n][g.lv]??0);
  if(!g.giorno)max=MASSIMO;
  const c=V.TAPPE.filter(x=>x.p>da&&x.p<=t&&(!solo||x.p>max));return c.length?`<ul class="conquiste">${c.map(x=>`<li class="${x.p>max?'nuovo':''}">${V.icona(x.id)}<span><b>${x.n}</b>${solo?'':x.p>max?'Trofeo nuovo!':x.p==t?'Raggiunta':'Superata'}</span></li>`).join('')}</ul>`:''}
 function tragitto(ruota){turno++;const mio=turno,t=totale(g.r),da=totale(g.r.slice(0,-1)),su=t>da,n=V.tappa(t),T1=V.TAPPE[n],T2=V.TAPPE[n+1],[es,dove]=V.esito(t);
@@ -160,8 +160,8 @@ function tragitto(ruota){turno++;const mio=turno,t=totale(g.r),da=totale(g.r.sli
  <p class="giudizio">${su||g.fatta?'':t?'Con la prossima risposta giusta riparte da qui. ':'Con la prossima risposta giusta si parte. '}${T2&&!g.guida?`${g.fatta?'Mancavano':'Mancano'} <strong>${T2.p-t} punti</strong> per arrivare ${T2.a}.`:''}</p><div class="tasti piede"><button class="btn pieno" id="b-dopo">Vedi la risposta</button></div>`;
  G.pulisci();G.segna(null);vista('fine');$('finale').scrollTop=0;B.dataset.fase='volo';V.parti(t,false,libera,()=>{if(mio==turno){B.dataset.fase='';if(su)navigator.vibrate?.([20,30,40]);if($('finale').querySelector('.conquiste .nuovo'))S.trofeo();GU.succede('arrivo')}},da,ruota&&{...ruota,da,a:t,su:MASSIMO})}
 // tutto il viaggio rivisto dalla Terra fino a oggi
-function rivivi(){const punti=tutti(registra()),w=V.viaggio(punti),giorni=punti.filter(p=>p).length;$('viaggio').hidden=true;turno++;const mio=turno;
- $('finale').innerHTML=`<div class="traguardo"><span class="medaglia">${V.icona(w.A.id)}</span><div><p>${w.f?'Il tuo razzo ha superato':'Il tuo razzo è arrivato'}</p><h3>${w.f?w.A.s||w.A.n:w.A.a}</h3></div></div>
+function rivivi(){const punti=tutti(registra(),livello),w=V.viaggio(punti),giorni=punti.filter(p=>p).length;$('viaggio').hidden=true;turno++;const mio=turno;
+ $('finale').innerHTML=`<p class="dati">Il mio viaggio, ${LV[livello][0]}</p><div class="traguardo"><span class="medaglia">${V.icona(w.A.id)}</span><div><p>${w.f?'Il tuo razzo ha superato':'Il tuo razzo è arrivato'}</p><h3>${w.f?w.A.s||w.A.n:w.A.a}</h3></div></div>
  <p class="strada"><b>${w.i} <small>${w.i==1?'tappa':'tappe'}</small></b><span>${w.distanza} dalla Terra<small>${giorni==1?'con 1 spedizione':`con ${giorni} spedizioni`}</small></span></p><p class="giudizio">${w.A.t}${w.Z?` <strong>Prossima tappa: ${w.Z.n}.</strong>`:''}</p>
  <div class="tasti piede"><button class="btn pieno" id="b-chiudi-volo">Il mio viaggio</button><button class="btn vuoto" id="b-rivivi">Rivedi</button></div>`;
  G.pulisci();G.segna(null);vista('fine');$('finale').scrollTop=0;B.dataset.fase='volo';V.rivivi(punti,libera,()=>{if(mio==turno)B.dataset.fase=''})}
@@ -183,19 +183,23 @@ function fine(parte){turno++;visto=null;fermo();esito=false;scelto=null;B.datase
 // parte di schermo lasciata libera dalla scheda finale
 const libera=()=>{const f=$('fine').getBoundingClientRect(),c=$('finale').getBoundingClientRect(),w=innerWidth,h=innerHeight;return LARGO.matches?{x:f.right,y:0,w:w-f.right,h}:{x:0,y:0,w,h:Math.max(140,c.height?c.top:f.top)}};
 export const testo=()=>{const t=totale(g.r);return`Fuori Rotta, spedizione n. ${g.giorno} (${LV[g.lv][0]})\n${g.r.map(x=>x.l==null?'⚫':LIV[x.l][3]).join('')} ${t}/${MASSIMO}\n🚀 ${g.giorno==oggi()?'Oggi':'Quel giorno'} ${racconta(t,['sono rimasto','sono arrivato','ho superato'])}${V.tappa(t)?': '+V.distanza(t)+' dalla Terra':''}\n${location.origin+location.pathname}`};
-// --- il mio viaggio: distanza totale, giorni e trofei ---
+// --- il mio viaggio: distanza totale, giorni e trofei. Uno per livello ---
 // punti di ogni giorno e livello, per sempre: {giorno:{livello:punti}}. Riscriverli non li raddoppia
 function registra(p){const v=leggi('viaggio')||{};if(p?.fatta&&p.giorno&&v[p.giorno]?.[p.lv]==null){(v[p.giorno]??={})[p.lv]=totale(p.r);scrivi('viaggio',v)}return v}
 for(const lv in LV)registra(leggi('oggi-'+lv));
 // una volta sola: le risposte con un territorio segnate sbagliate prima della v32 (Curaçao...) si correggono, punti compresi
 if(!leggi('territori')){const v=leggi('viaggio')||{};for(const c of Object.keys(localStorage)){const m=/^fuorirotta-partita-([bra])-(\d+)$/.exec(c),s=m&&leggi(`partita-${m[1]}-${m[2]}`);if(!Array.isArray(s?.r))continue;let n=0;s.r.forEach((x,j)=>{const q=DQ[s.q[j]];if(q&&x.p&&x.l==null&&!x.persa){const l=voto(q,x.p,x.t);if(l!=null){x.l=l;n++}}});if(n){scrivi(`partita-${m[1]}-${m[2]}`,s);if(s.fatta&&v[m[2]]?.[m[1]]!=null){v[m[2]][m[1]]=totale(s.r);scrivi('viaggio',v)}}}scrivi('territori',1)}
-const tutti=v=>Object.values(v).flatMap(Object.values);
+// ogni livello ha il suo viaggio: i punti dei suoi giorni, in ordine
+const tutti=(v,lv)=>Object.values(v).map(x=>x[lv]).filter(p=>p!=null);
+const scegliLivello=l=>{livello=l;scrivi('livello',l);pannello();centra()};
+// quante volte e' riuscita ogni impresa in un livello, contate sulle partite salvate
+const contaImprese=lv=>{const t={};for(const n in registra()){const s=partita(n,lv);if(s?.fatta)for(const id of vinti(s))t[id]=(t[id]||0)+1}return t};
 const data=(n,o)=>new Intl.DateTimeFormat('it-IT',{timeZone:'UTC',...o}).format(INIZIO+(n-1)*864e5);
 let foglio='giorni',mostrati=30,premiati=24;
 // la finestra sullo spazio: a sinistra l'ultima tappa raggiunta, in fondo la prossima, il razzo nel punto esatto della strada. Immagini di strumenti/ritratti.cjs
-const RITRATTO=(t,c)=>`<img class="${c} ${t.r[0]=='c'?'luce':t.r.slice(6)}" src="img/${t.r}.webp?v=56" alt="">`,
+const RITRATTO=(t,c)=>`<img class="${c} ${t.r[0]=='c'?'luce':t.r.slice(6)}" src="img/${t.r}.webp?v=57" alt="">`,
  CIELO=(()=>{let k=77;const c=()=>(k=k*16807%2147483647)/2147483647;return Array.from({length:90},()=>{const g=c();return`<circle cx="${(c()*100).toFixed(1)}%" cy="${(c()*100).toFixed(1)}%" r="${(.4+g*g*1.1).toFixed(2)}" fill="${c()>.8?'#ffe3b8':'#d5e6ff'}" opacity="${(.25+g*.6).toFixed(2)}"/>`}).join('')})();
-const tratta=({A,Z,distanza,manca})=>`<div class="tratta"><div class="spazio" aria-hidden="true"><svg class="cielo">${CIELO}</svg>${RITRATTO(A,'da')}<svg class="via"><path class="resto"/><path class="fatta"/></svg>${Z?`${RITRATTO(Z,'a')}<b class="verso">${Z.n}</b>`:''}<i class="navetta"><u></u><img src="img/volo/razzo.webp?v=56" alt=""></i></div>
+const tratta=({A,Z,distanza,manca})=>`<div class="tratta"><div class="spazio" aria-hidden="true"><svg class="cielo">${CIELO}</svg>${RITRATTO(A,'da')}<svg class="via"><path class="resto"/><path class="fatta"/></svg>${Z?`${RITRATTO(Z,'a')}<b class="verso">${Z.n}</b>`:''}<i class="navetta"><u></u><img src="img/volo/razzo.webp?v=57" alt=""></i></div>
  <p class="quanto${distanza.length>16?' lunga':''}">Sei a <b>${distanza}</b> dalla Terra</p>${Z?`<p class="manca-a">${/^1 /.test(manca)?'Manca':'Mancano'} <b>${manca}</b> per arrivare ${Z.a}</p>`:''}</div>`;
 // la curva si calcola sulla misura vera del riquadro
 let viaggioOra=null;
@@ -205,36 +209,37 @@ function rotta(w){viaggioOra=w;const s=$('viaggio').querySelector('.spazio'),W=s
  Q('.resto').setAttribute('d',`M${P(t)}Q${mx+(x1-mx)*t} ${my+(y1-my)*t} ${x1} ${y1}`);Q('.fatta').setAttribute('d',`M${x0} ${y0}Q${x0+(mx-x0)*t} ${y0+(my-y0)*t} ${q}`);
  n.style.left=q[0]+'px';n.style.top=q[1]+'px';n.style.rotate=Math.atan2(v[1]-q[1],v[0]-q[0])*180/Math.PI+90+'deg';if(!w.Z)Q('.resto').removeAttribute('d');}
 addEventListener('resize',()=>{if(!$('viaggio').hidden&&viaggioOra)rotta(viaggioOra)});
-function apriViaggio(){const v=registra(),t=leggi('trofei')||{},punti=tutti(v),w=V.viaggio(punti),giorni=Object.keys(v).map(Number).sort((a,b)=>b-a),{A,Z}=w,luce=w.i>=V.CURVATURA;
+function apriViaggio(){const lv=livello,v=registra(),t=contaImprese(lv),punti=tutti(v,lv),w=V.viaggio(punti),giorni=Object.keys(v).map(Number).filter(n=>v[n][lv]!=null).sort((a,b)=>b-a),{A,Z}=w,luce=w.i>=V.CURVATURA;
  const volte=k=>punti.filter(p=>V.tappa(p)>=k).length,premio=(x,si,no)=>[x,si,no],GR=[['In un giorno',V.TAPPE.slice(1).map((x,i)=>premio(x,volte(i+1),`${x.p} punti in un giorno`))],['Nel viaggio totale',[...Z&&Z.d?[premio({id:'',n:'La prossima'},0,'tutta da scoprire')]:[],...V.LUNGO.slice(1,w.i+1).filter(x=>x.d).reverse().map(x=>premio(x,true))]],['Imprese',V.IMPRESE.map(x=>premio(x,t[x.id]||0,x.t))]],P1=GR.flatMap(x=>x[1]);
  let mese='';const elenco=giorni.slice(0,mostrati).map(n=>{const m=data(n,{month:'long',year:'numeric'}),testa=m==mese?'':`<h4>${maiu(m)}</h4>`;mese=m;
-  return testa+Object.keys(LV).filter(l=>v[n][l]!=null).map(l=>{const p=v[n][l],k=V.tappa(p);return`<button class="giorno" data-n="${n}" data-l="${l}"><time>${data(n,{weekday:'short'})}<b>${data(n,{day:'numeric'})}</b></time>${V.icona(V.TAPPE[k].id)}<p><b>${V.TAPPE[k].n}</b>${k?V.distanza(p)+', ':''}${LV[l][0]}</p><em>${p}</em></button>`}).join('')}).join('');
+  return testa+(()=>{const p=v[n][lv],k=V.tappa(p);return`<button class="giorno" data-n="${n}" data-l="${lv}"><time>${data(n,{weekday:'short'})}<b>${data(n,{day:'numeric'})}</b></time>${V.icona(V.TAPPE[k].id)}<p><b>${V.TAPPE[k].n}</b>${k?V.distanza(p):'Ancora sulla Terra'}</p><em>${p}</em></button>`})()}).join('');
  $('viaggio').innerHTML=`<div class="scheda"><button class="tondo chiudi" aria-label="Chiudi"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><h2>Il mio viaggio</h2>
+ <div class="livelli">${Object.entries(LV).map(([k,[x]])=>`<button data-l="${k}" aria-pressed="${k==lv}"><b>${x}</b></button>`).join('')}</div>
  ${tratta(w)}${w.i?'<button class="btn pieno guarda" data-f="volo">Guarda il viaggio</button>':''}
- <div class="due"><button class="mio-viaggio vai-paesi" data-f="paesi">${MONDINO}<span><b>I miei paesi</b>${Object.keys(raccolta()).length} su ${PAESI.length} trovati</span></button>
+ <div class="due"><button class="mio-viaggio vai-paesi" data-f="paesi">${MONDINO}<span><b>I miei paesi</b>${Object.keys(raccolta(lv)).length} su ${PAESI.length} trovati</span></button>
  <button class="mio-viaggio vai-paesi" data-f="guida"><svg class="dritto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.500"/><path d="M9.300 9.500a2.800 2.800 0 1 1 4.100 2.500c-1 .5-1.400 1.100-1.400 2.100M12 17v.01"/></svg><span><b>Come si gioca</b>Rivedi il giro guidato</span></button></div>
- <div class="due sempre">${w.i||giorni.length?`<button class="mio-viaggio vai-paesi" data-f="salva">${LINEA('<path d="M16 20V4M10 9.500L16 3.500L22 9.500M9 14H5.500V28H26.500V14H23"/>')}<span><b>Salva il viaggio</b>Per un altro dispositivo</span></button>`:''}<button class="mio-viaggio vai-paesi" data-f="riprendi">${LINEA('<path d="M16 4V20M10 14.500L16 20.500L22 14.500M5.500 20V28H26.500V20"/>')}<span><b>Riprendi un viaggio</b>Da un file salvato</span></button>
+ <div class="due sempre">${Object.keys(v).length?`<button class="mio-viaggio vai-paesi" data-f="salva">${LINEA('<path d="M16 20V4M10 9.500L16 3.500L22 9.500M9 14H5.500V28H26.500V14H23"/>')}<span><b>Salva il viaggio</b>Tutti e tre i livelli, in un file</span></button>`:''}<button class="mio-viaggio vai-paesi" data-f="riprendi">${LINEA('<path d="M16 4V20M10 14.500L16 20.500L22 14.500M5.500 20V28H26.500V20"/>')}<span><b>Riprendi un viaggio</b>Da un file salvato</span></button>
  ${SA.siInstalla()?`<button class="mio-viaggio vai-paesi installa" data-f="installa">${LINEA('<rect x="9" y="3" width="14" height="26" rx="3"/><path d="M16 9V18M12.500 15L16 18.500L19.500 15M14.500 25H17.500"/>')}<span><b>Installa il gioco</b>Con la sua icona, anche senza internet</span></button>`:''}</div>
  ${w.i?`<p class="nota"><b>${A.n}.</b> ${A.t}</p>`:''}<p class="nota">${!Z?'Hai attraversato tutto l\'universo osservabile.':luce?'Da Voyager 1 in poi le distanze sono enormi: ogni 300 punti arrivi alla tappa dopo, sempre più lontano.':'La strada di tutti i giorni si somma.'}${A.d>6e9?'':' Un\'ora luce è la strada che la luce fa in un\'ora: circa un miliardo di km.'}</p>
  <div class="fogli"><button data-f="giorni" aria-pressed="${foglio=='giorni'}">Giorno per giorno</button><button data-f="trofei" aria-pressed="${foglio=='trofei'}">Trofei: ${P1.filter(x=>x[1]).length}</button></div>
  ${foglio=='giorni'?(giorni.length?elenco+(giorni.length>mostrati?'<button class="ancora" data-f="ancora">Mostra i giorni prima</button>':''):'<p class="vuoto-viaggio">Il razzo è ancora sulla Terra. Gioca la spedizione di oggi per partire.</p>'):GR.map(([n,l])=>`<h4>${n}</h4><ul>${l.slice(0,l.length>40?premiati:99).map(([x,si,no])=>`<li class="${si?'':'manca'}">${x.id?V.icona(x.id):'<i class="ritratto ignoto">?</i>'}<b>${x.n}</b><span>${si?(si>1?`${si} volte`:si===true?'raggiunta':'vinto'):no}</span></li>`).join('')}</ul>${l.length>Math.max(40,premiati)?'<button class="ancora" data-f="premi">Mostra le tappe prima</button>':''}`).join('')}<p class="autore">Another madness by<svg class="firma" viewBox="-90 -275 1432 326" role="img" aria-label="MaxStar"><use href="#maxstar"/></svg></p></div>`;$('viaggio').hidden=false;rotta(w);V.preparaTutto(punti)}
-$('viaggio').onclick=e=>{if(e.target.id=='viaggio'||e.target.closest('.chiudi'))return $('viaggio').hidden=true;const d=e.target.closest('[data-n]');if(d){$('viaggio').hidden=true;return inizia(+d.dataset.n,d.dataset.l)}const f=e.target.closest('[data-f]')?.dataset.f;if(!f)return;if(f=='volo')return rivivi();if(f=='paesi')return apriPaesi();if(f=='guida'){$('viaggio').hidden=true;return guida()}if(f=='salva')return SA.salva(CS);if(f=='riprendi')return riprendo();if(f=='installa')return SA.installa(CS);const y=$('viaggio').firstChild.scrollTop;if(f=='ancora')mostrati+=30;else if(f=='premi')premiati+=48;else foglio=f;apriViaggio();$('viaggio').firstChild.scrollTop=y};
+$('viaggio').onclick=e=>{if(e.target.id=='viaggio'||e.target.closest('.chiudi'))return $('viaggio').hidden=true;const d=e.target.closest('[data-n]');if(d){$('viaggio').hidden=true;return inizia(+d.dataset.n,d.dataset.l)}const l=e.target.closest('[data-l]')?.dataset.l;if(l){mostrati=30;premiati=24;scegliLivello(l);return apriViaggio()}const f=e.target.closest('[data-f]')?.dataset.f;if(!f)return;if(f=='volo')return rivivi();if(f=='paesi')return apriPaesi();if(f=='guida'){$('viaggio').hidden=true;return guida()}if(f=='salva')return SA.salva(CS);if(f=='riprendi')return riprendo();if(f=='installa')return SA.installa(CS);const y=$('viaggio').firstChild.scrollTop;if(f=='ancora')mostrati+=30;else if(f=='premi')premiati+=48;else foglio=f;apriViaggio();$('viaggio').firstChild.scrollTop=y};
 addEventListener('keydown',e=>{if(e.key=='Escape')if($('riparti')){if(!$('riparti').dataset.fermo)$('riparti').remove()}else if(B.dataset.vista=='paesi')indietro();else $('viaggio').hidden=$('calendario').hidden=true});$('b-viaggio').onclick=()=>{foglio='giorni';mostrati=30;premiati=24;apriViaggio()};
-// --- i miei paesi: tutti quelli indovinati nelle spedizioni (l'Allenamento non conta), presi dalle partite salvate. I tre livelli insieme ---
-// {paese:{l: rarita' migliore, v:[{n: giorno, lv: livello, q: domanda, l, t}]}}
-function raccolta(){const R={};try{for(let i=0;i<localStorage.length;i++){const m=/^fuorirotta-partita-([bra])-(\d+)$/.exec(localStorage.key(i)),s=m&&leggi(`partita-${m[1]}-${m[2]}`);if(!Array.isArray(s?.r))continue;s.r.forEach((x,j)=>{if(!P[x.p]||!LIV[x.l])return;const o=R[x.p]??={l:-1,v:[]};o.l=Math.max(o.l,x.l);o.v.push({n:+m[2],lv:m[1],q:s.q[j],l:x.l,x})})}}catch{}
+// --- i miei paesi: tutti quelli indovinati nelle spedizioni (l'Allenamento non conta), presi dalle partite salvate. Ogni livello ha i suoi ---
+// {paese:{l: rarita' migliore, v:[{n: giorno, lv, q: domanda, l, t}]}}
+function raccolta(lv){const R={};try{for(let i=0;i<localStorage.length;i++){const m=/^fuorirotta-partita-([bra])-(\d+)$/.exec(localStorage.key(i)),s=m?.[1]==lv&&leggi(`partita-${m[1]}-${m[2]}`);if(m?.[1]!=lv||!Array.isArray(s?.r))continue;s.r.forEach((x,j)=>{if(!P[x.p]||!LIV[x.l])return;const o=R[x.p]??={l:-1,v:[]};o.l=Math.max(o.l,x.l);o.v.push({n:+m[2],lv:m[1],q:s.q[j],l:x.l,x})})}}catch{}
  for(const k in R)R[k].v.sort((a,b)=>b.n-a.n);return R}
 const CS={leggi,scrivi,LV,DQ,P,T,totale,oggi,registra,vinti,distanza:p=>V.viaggio(p).distanza};
-let mioPaese=null,mioCont=null,daFine=false,mie={};
+let mioPaese=null,mioCont=null,daFine=false,mie={},lvPaesi='r';
 const CONT={Africa:[18,3,1.5],America:[-84,8,1.15],Asia:[92,30,1.5],Europa:[16,53,2.5],Oceania:[152,-22,1.6]},MONDINO=`<svg class="dritto" viewBox="0 0 32 32" fill="none" stroke="#a5e4ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="12"/><path d="M4 16H28M16 4C8.500 11 8.500 21 16 28C23.500 21 23.500 11 16 4"/><circle cx="21.500" cy="11" r="2.600" fill="#ffc565" stroke="#ffc565"/></svg>`,
  INDIETRO='<button class="tondo chiudi" aria-label="Indietro"><svg viewBox="0 0 24 24"><path d="M14.500 5l-7 7 7 7"/></svg></button>',anello=(k,t)=>`<i class="anello${k>=1?' pieno-a':''}" style="--k:${Math.min(1,k)*360}deg">${k>=1?'<svg viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>':t}</i>`;
 function dipingi(){G.pulisci();G.segna(null);for(const k in mie)G.colora(k,LIV[mie[k].l][2],.35)}
-function apriPaesi(fine=false){turno++;V.ferma();daFine=fine;mie=raccolta();$('viaggio').hidden=true;chiudiPaese();esito=false;scelto=null;B.dataset.fase='';G.spegni(true);elencoPaesi();G.verso(14,18,1,900)}
+function apriPaesi(fine=false){turno++;V.ferma();daFine=fine;lvPaesi=fine?g.lv:livello;mie=raccolta(lvPaesi);$('viaggio').hidden=true;chiudiPaese();esito=false;scelto=null;B.dataset.fase='';G.spegni(true);elencoPaesi();G.verso(14,18,1,900)}
 function pagina(html){const r=$('raccolta');r.innerHTML=html;vista('paesi');r.scrollTop=0}
 function elencoPaesi(){mioPaese=mioCont=null;dipingi();const n=Object.keys(mie).length,tot=PAESI.length,per=Object.keys(CONT).map(k=>{const t=PAESI.filter(p=>p.k==k);return{k,t:t.length,n:t.filter(p=>mie[p.id]).length,i:t.some(p=>mie[p.id]?.l==4)}}),su=per.reduce((a,c)=>c.n/c.t>a.n/a.t?c:a);
  const mete=[...[10,50,100,tot].map(x=>[x==tot?'Tutto il mondo':`Primi ${x} paesi`,n,x]),['Un paese in ogni continente',per.filter(c=>c.n).length,5],['Un continente completo'+(su.n?`: ${su.k}`:''),su.n,su.t],['Un Introvabile in ogni continente',per.filter(c=>c.i).length,5]];
  pagina(`<h2>I miei paesi</h2>${INDIETRO.replace('Indietro','Chiudi').replace('M14.500 5l-7 7 7 7','M6 6l12 12M18 6L6 18')}
- <p class="quanti"><b>${n}</b> su ${tot}<span>${n?'Tocca un paese per vedere quando lo hai trovato':'Ogni risposta giusta delle spedizioni accende un paese'}</span></p><div class="riga-k"><i style="width:${n/tot*100}%"></i></div>
+ <p class="quanti"><b>${n}</b> su ${tot}<span>${LV[lvPaesi][0]}. ${n?'Tocca un paese per vedere quando lo hai trovato':'Ogni risposta giusta delle spedizioni accende un paese'}</span></p><div class="riga-k"><i style="width:${n/tot*100}%"></i></div>
  <ul class="colori">${LIV.map((l,i)=>`<li style="--c:${l[2]}"><b>${Object.values(mie).filter(m=>m.l==i).length}</b>${l[0]}</li>`).join('')}</ul>
  <h4>Continenti</h4>${per.map(c=>`<button class="cont" data-k="${c.k}"><b>${c.k}</b><em>${c.n} su ${c.t}</em><span class="riga-k"><i style="width:${c.n/c.t*100}%"></i></span></button>`).join('')}
  <h4>Obiettivi</h4><ul class="mete">${mete.map(([t,a,b])=>`<li>${anello(a/b,'')}<b>${t}</b><em>${a>=b?'Fatto':`${a} su ${b}`}</em></li>`).join('')}</ul>`)}
@@ -242,11 +247,11 @@ function continente(k){mioPaese=null;mioCont=k;dipingi();const t=PAESI.filter(p=
  pagina(`<h2>${k}</h2>${INDIETRO}<p class="quanti"><b>${si.length}</b> su ${t.length}</p><div class="riga-k"><i style="width:${si.length/t.length*100}%"></i></div>${si.length?`<h4>Trovati</h4><ul class="elenco">${si.map(p=>`<li><button data-p="${p.id}" style="--c:${LIV[mie[p.id].l][2]}"><span>${p.n}</span></button></li>`).join('')}</ul>`:''}${no.length?`<h4>Da trovare</h4><ul class="elenco spenti">${no.map(p=>`<li><button data-p="${p.id}" style="--c:#74808f"><span>${p.n}</span></button></li>`).join('')}</ul>`:'<p class="giudizio">Continente completo!</p>'}`)}
 function scheda(id){const p=P[id],m=mie[id];mioPaese=id;dipingi();const c=m?LIV[m.l][2]:'#c3ccd8';G.alza(id,c);G.segna(id,c);G.vola(id,900);const punti=m?m.v.reduce((a,x)=>a+LIV[x.l][1],0):0;
  pagina(`${INDIETRO}<div class="chi" style="--c:${c}"><img src="bandiere/${p.f}.svg" alt=""><div><h3>${p.n}</h3><span class="rarita">${m?LIV[m.l][0]:'Da trovare'}</span></div></div>
- ${m?`<p class="quanti"><b>${m.v.length}</b> ${m.v.length==1?'volta':'volte'}<span>${punti} punti in tutto</span></p>${m.v.slice(0,60).map(x=>{const q=DQ[x.q];return`<button class="volta" data-n="${x.n}" data-l="${x.lv}" style="--c:${LIV[x.l][2]}"><em>+${LIV[x.l][1]}</em><b>${data(x.n,{day:'numeric',month:'long',year:'numeric'})}</b><span>${q?(autore(q,x.x)!=P[id]?autore(q,x.x).n+'. ':'')+riga(q,x.x):'Domanda non salvata'}</span><small>${LIV[x.l][0]}, ${LV[x.lv][0]}</small></button>`}).join('')}`:`<p class="giudizio">Non l'hai ancora trovato in nessuna spedizione.</p>`}<p class="dati">${p.k}. Capitale ${p.c}.</p>`)}
+ ${m?`<p class="quanti"><b>${m.v.length}</b> ${m.v.length==1?'volta':'volte'}<span>${punti} punti in tutto</span></p>${m.v.slice(0,60).map(x=>{const q=DQ[x.q];return`<button class="volta" data-n="${x.n}" data-l="${x.lv}" style="--c:${LIV[x.l][2]}"><em>+${LIV[x.l][1]}</em><b>${data(x.n,{day:'numeric',month:'long',year:'numeric'})}</b><span>${q?(autore(q,x.x)!=P[id]?autore(q,x.x).n+'. ':'')+riga(q,x.x):'Domanda non salvata'}</span><small>${LIV[x.l][0]}</small></button>`}).join('')}`:`<p class="giudizio">Non l'hai ancora trovato in nessuna spedizione ${LV[lvPaesi][0]}.</p>`}<p class="dati">${p.k}. Capitale ${p.c}.</p>`)}
 function indietro(){if(mioPaese){const k=mioCont;mioPaese=null;return k?continente(k):elencoPaesi()}if(mioCont)return elencoPaesi();if(daFine)return fine(true);home();apriViaggio()}
 $('raccolta').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.matches('.chiudi'))return indietro();if(b.dataset.k)return continente(b.dataset.k);if(b.dataset.p)return scheda(b.dataset.p);if(b.dataset.n)return inizia(+b.dataset.n,b.dataset.l)});
 // a fine spedizione: i paesi trovati oggi per la prima volta
-function paesiNuovi(){const R=raccolta(),v=Object.keys(R).filter(k=>R[k].v.every(x=>x.n==g.giorno&&x.lv==g.lv)),n=Object.keys(R).length;return`<h4>I miei paesi</h4><p class="nota">${v.length?`${v.length==1?'Nuovo':'Nuovi'}: <b>${v.map(k=>P[k].n).join(', ')}</b>. `:'Oggi nessun paese nuovo. '}In tutto ${n} su ${PAESI.length}.</p><button class="ancora" id="b-paesi">Guardali sul mondo</button>`}
+function paesiNuovi(){const R=raccolta(g.lv),v=Object.keys(R).filter(k=>R[k].v.every(x=>x.n==g.giorno)),n=Object.keys(R).length;return`<h4>I miei paesi</h4><p class="nota">${v.length?`${v.length==1?'Nuovo':'Nuovi'}: <b>${v.map(k=>P[k].n).join(', ')}</b>. `:'Oggi nessun paese nuovo. '}In tutto ${n} su ${PAESI.length}.</p><button class="ancora" id="b-paesi">Guardali sul mondo</button>`}
 // --- il calendario: un mese alla volta, ogni giorno si gioca una volta sola ---
 const LINEA=d=>`<svg class="dritto" viewBox="0 0 32 32" fill="none" stroke="#a5e4ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`,
  CALE=LINEA('<path d="M4 7H28L26.5 11V24L28 28H4L5.5 24V11Z"/><path d="M5.5 13H26.500M11 4V9M21 4V9"/><path d="M11 20.500l3.500 3.300L21.500 16.500" stroke="#ffc565" stroke-width="2.200"/>'),
@@ -262,7 +267,7 @@ function disegnaMese(){const lv=livello,v=registra(),h=oggi(),ultimo=meseDi(h),p
  <div class="mese"><button class="tondo" data-m="-1" aria-label="Mese prima" ${mese<=0?'disabled':''}><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><h3>${maiu(new Intl.DateTimeFormat('it-IT',{timeZone:'UTC',month:'long',year:'numeric'}).format(primo))}</h3><button class="tondo" data-m="1" aria-label="Mese dopo" ${mese>=ultimo?'disabled':''}><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
  <div class="griglia">${['L','M','M','G','V','S','D'].map(x=>`<i>${x}</i>`).join('')}${'<span></span>'.repeat(vuoti)}${c}</div>
  <p class="nota">${fatte?`${fatte==1?'Ti manca <b>1 spedizione</b>':`Ti mancano <b>${fatte} spedizioni</b>`}. Quelle passate si giocano una volta sola, con il tempo che scorre, e i punti si sommano al tuo viaggio.`:'Le hai fatte tutte. Tocca un giorno per rivedere le domande e le risposte giuste.'}</p></div>`;$('calendario').hidden=false}
-$('calendario').onclick=e=>{if(e.target.id=='calendario'||e.target.closest('.chiudi'))return $('calendario').hidden=true;const b=e.target.closest('button');if(!b)return;if(b.dataset.m){mese+=+b.dataset.m;return disegnaMese()}if(b.dataset.l){livello=b.dataset.l;scrivi('livello',livello);pannello();centra();return disegnaMese()}g0=+b.dataset.n;$('calendario').hidden=true;inizia(g0,livello,true)};
+$('calendario').onclick=e=>{if(e.target.id=='calendario'||e.target.closest('.chiudi'))return $('calendario').hidden=true;const b=e.target.closest('button');if(!b)return;if(b.dataset.m){mese+=+b.dataset.m;return disegnaMese()}if(b.dataset.l){scegliLivello(b.dataset.l);return disegnaMese()}g0=+b.dataset.n;$('calendario').hidden=true;inizia(g0,livello,true)};
 $('b-calendario').onclick=()=>apriCalendario();
 $('finale').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.i)return rivedi(+b.dataset.i);if(b.id=='b-paesi')return apriPaesi(true);if(b.id=='b-dopo'){V.ferma();vista('gioco');const x=g.r.at(-1);return scopri(DQ[g.q[g.r.length-1]],x.l,x.p&&P[x.p])}if(b.id=='b-rivivi')return rivivi();if(b.id=='b-chiudi-volo'){home();return apriViaggio()}if(b.id=='b-home'){const c=daCal;home();if(c)apriCalendario(g0);return}if(b.id=='b-ancora')return inizia(0,g.lv);
  const t=testo();if(navigator.share&&matchMedia('(pointer:coarse)').matches){try{await navigator.share({text:t})}catch{}return}
@@ -276,7 +281,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&B.dataset.vista=='home'&&!B.dataset.scopri&&oggi()!=delGiornoScritto)pannello()});
 
 // --- il giro guidato (guida.js): parte da solo la prima volta, poi con il punto di domanda ---
-const riprendo=()=>SA.riprendi(CS,m=>{pannello();apriViaggio();avviso(m)});
+const riprendo=()=>SA.riprendi(CS,m=>{const v=registra(),n=l=>tutti(v,l).length;if(!n(livello))scegliLivello(Object.keys(LV).sort((a,b)=>n(b)-n(a))[0]);pannello();apriViaggio();avviso(m)});
 const guida=()=>GU.avvia({app:SA.APP,casaApple:SA.APP&&SA.APPLE,riprendi:riprendo,casa:()=>home(),prova(){chiudiPaese();daCal=false;visto=null;g={giorno:0,guida:true,lv:livello,q:['conf-ITA'],r:[],t0:null};domanda()},avvicina(){riduci(true);G.verso(11,45,innerHeight<520?6:LARGO.matches?3:4,900)},scelto:()=>con(P[scelto]),punti:()=>totale(g.r),rarita:()=>LIV,finita(){scrivi('guida',1);if(g?.guida)home();SA.proponi(CS)}});
 
 const nuovo=()=>{if(leggi('guida')||Object.keys(leggi('viaggio')||{}).length)return false;try{return!Object.keys(localStorage).some(k=>k.startsWith('fuorirotta-partita-'))}catch{return false}};
@@ -303,7 +308,7 @@ addEventListener('popstate',()=>{if(torno)torno=false;else if(dentro())unPasso()
 for(const e of['click','keyup'])document.addEventListener(e,()=>setTimeout(allinea,80));
 
 SA.avviaApp(()=>!dentro());
-try{const m=await(await fetch('dati/mondo.map?v=56')).arrayBuffer();window.PASSO?.('mappa');G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id));$('dritta').hidden=!!leggi('dritta');home();window.PASSO?.('casa');if(new URLSearchParams(location.search).has('riparti'))chiediProve();else SA.accogli(CS,nuovo(),guida);setTimeout(allinea,60)}
+try{const m=await(await fetch('dati/mondo.map?v=57')).arrayBuffer();window.PASSO?.('mappa');G.prepara(m,[...PAESI,...TERRITORI].map(p=>p.id));$('dritta').hidden=!!leggi('dritta');home();window.PASSO?.('casa');if(new URLSearchParams(location.search).has('riparti'))chiediProve();else SA.accogli(CS,nuovo(),guida);setTimeout(allinea,60)}
 catch(e){console.error(e);B.dataset.vista='home';$('home-nota').textContent=e.message=='webgl'?'Questo browser non riesce a disegnare il mappamondo. Prova con Chrome o Safari aggiornati.':'Il mappamondo non si è caricato. Controlla la connessione e ricarica la pagina.';$('b-oggi').disabled=$('b-allena').disabled=true}
 // Versione in piccolo nella pagina iniziale: letta dal file davvero in funzione, non scritta a mano
 document.getElementById('versione').textContent='v'+(new URL(import.meta.url).searchParams.get('v')||'?')+(window.LIEVE?` leggera ${window.LIEVE} (${window.GUAIO})`:'');
