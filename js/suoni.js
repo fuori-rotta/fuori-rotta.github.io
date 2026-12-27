@@ -40,7 +40,7 @@ export function sveglia(){if(!acceso)return;if(!A){const C=window.AudioContext||
 export function cambia(){acceso=!acceso;try{localStorage.setItem(CHIAVE,acceso?'si':'no')}catch{}if(acceso){sveglia();if(A)setTimeout(()=>pronto()&&vetro(f(81),ora(),.10),60)}else if(A){motore(0);spegniFondo();const c=A;setTimeout(()=>{if(!acceso)c.suspend()},350)}return acceso}
 if(typeof document!='undefined'){for(const e of['pointerdown','pointerup','keydown'])addEventListener(e,sveglia,{capture:true,passive:true});document.addEventListener('visibilitychange',()=>{if(!A)return;const g=V.gain,t=A.currentTime;g.cancelScheduledValues(t);g.setValueAtTime(g.value,t);
  // si sfuma in un attimo: fermare il suono di colpo fa uno schiocco
- if(document.hidden){g.linearRampToValueAtTime(0,t+.05);setTimeout(()=>document.hidden&&A.suspend(),120)}else{g.linearRampToValueAtTime(1,t+.4);if(acceso)A.resume().catch(()=>{})}})}
+ if(document.hidden){g.linearRampToValueAtTime(0,t+.05);setTimeout(()=>document.hidden&&A.suspend(),120)}else setTimeout(()=>{if(document.hidden)return;const t=A.currentTime;g.cancelScheduledValues(t);g.setValueAtTime(0,t);g.linearRampToValueAtTime(1,t+.6);if(acceso)A.resume().catch(()=>{})},700)})}
 const se=g=>(...a)=>{if(pronto())g(ora(),...a)};
 
 // --- i suoni del gioco ---

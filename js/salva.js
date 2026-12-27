@@ -57,4 +57,4 @@ export function avviaApp(libero){if(APP)navigator.storage?.persist?.().catch(()=
  const c=navigator.serviceWorker;let prima=!!c.controller,nuova=false,r=null;c.addEventListener('controllerchange',()=>{nuova=prima;prima=true;if(APP)tutto()});
  c.register('sw.js',{updateViaCache:'none'}).then(x=>{r=x;if(APP)tutto()},e=>console.warn(e));
  // versione nuova: si passa a quella tornando sul gioco, e solo se si e' nella pagina iniziale
- document.addEventListener('visibilitychange',()=>{if(document.hidden)return;if(nuova&&libero())location.reload();else r?.update().catch(()=>{})})}
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)return;if(nuova&&libero())location.reload();else setTimeout(()=>{if(!document.hidden)r?.update().catch(()=>{})},4000)})}
