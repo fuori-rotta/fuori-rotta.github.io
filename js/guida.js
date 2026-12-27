@@ -4,7 +4,7 @@ const $=i=>document.getElementById(i),B=document.body,TOCCO=matchMedia('(pointer
 let C=null,n=-1,box=null,fretta=0,ultima='';
 // d: cosa illuminare; ok: cosa si puo' toccare oltre al fumetto; aspetta: si va avanti facendo, non premendo; prima: da fare all'inizio del passo
 const PASSI=[
- {t:'Prima volta qui?',x:()=>'Ti mostro come si gioca: facciamo insieme una domanda di prova, senza tempo e senza punti. Ci vuole un minuto.',si:'Cominciamo',prima:()=>C.casa()},
+ {t:'Prima volta qui?',x:()=>'Ti mostro come si gioca: facciamo insieme una domanda di prova, senza tempo e senza punti. Ci vuole un minuto.'+(C.casaApple?'<button class="gia" data-g="riprendi">Ho già un viaggio</button>':''),si:'Cominciamo',prima:()=>C.casa()},
  {t:'La domanda',d:'scheda',x:()=>'Quasi sempre le risposte giuste sono tante: a te ne basta <b>una</b>.',prima:()=>C.prova()},
  {t:'Tocca un paese',ok:'#globo,#zoom,#scheda',aspetta:'scelto',basso:true,x:()=>TOCCO.matches?'Gira il mondo con un dito e ingrandisci con due. Poi tocca un paese che <b>confina con l\'Italia</b>.':'Trascina il mondo con il mouse e ingrandisci con la rotella. Poi clicca un paese che <b>confina con l\'Italia</b>.',prima:()=>C.avvicina()},
  {t:'Conferma',d:'barra',ok:'#globo,#zoom,#scheda,#b-conferma',aspetta:'conferma',chiaro:true,x:()=>`Hai scelto <b>${C.scelto()}</b>. Se cambi idea tocca un altro paese, altrimenti premi Conferma. Hai un tentativo solo.`},
@@ -20,7 +20,7 @@ const PASSI=[
  {t:'Tutto qui!',d:'b-viaggio',x:()=>'Se vuoi rivedere questo giro, apri <b>Il mio viaggio</b> e premi <b>Come si gioca</b>. Buon viaggio!',si:'Ho capito'}];
 export const attiva=()=>n>=0;
 export function avvia(comandi){C=comandi;if(!box){box=document.createElement('div');box.id='guida';box.innerHTML='<div class="luce"></div><div class="fumetto" role="dialog" aria-live="polite" aria-labelledby="guida-t"></div>';B.append(box);
-  box.addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;b.dataset.g=='salta'?chiudi():vai(n+1)})}
+  box.addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;if(b.dataset.g=='riprendi'){chiudi();return C.riprendi()}b.dataset.g=='salta'?chiudi():vai(n+1)})}
  vai(0)}
 function vai(k){if(k>=PASSI.length)return chiudi();n=k;const p=PASSI[k],f=box.lastElementChild;p.prima?.();box.hidden=!!p.volo;B.dataset.guida=k;if(p.volo)return;
  f.innerHTML=`<h3 id="guida-t">${p.t}</h3><p>${p.x()}</p><div class="riga-g"><button class="salta" data-g="salta">${k==PASSI.length-1?'':k?'Esci dal giro':'Salta'}</button>${p.aspetta?'':`<button class="btn vuoto" data-g="avanti">${p.si||'Avanti'}</button>`}</div><i class="quanto" style="width:${k/(PASSI.length-1)*100}%"></i>`;

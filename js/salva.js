@@ -1,20 +1,21 @@
 // I salvataggi da portare altrove: un file con tutto il viaggio, da mandare o conservare, e il suo ritorno. Anche l'app: installazione e gioco senza internet.
 // gioco.js passa in C quello che serve. Il file arriva da fuori: si ricostruisce pezzo per pezzo e si tiene solo cio' che il gioco riconosce.
 const ha=Object.hasOwn,intero=(x,a,b)=>Number.isInteger(x)&&x>=a&&x<=b;
-const TOCCO=matchMedia('(pointer:coarse)'),APPLE=/iPhone|iPad|iPod/.test(navigator.userAgent)||/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1;
+const TOCCO=matchMedia('(pointer:coarse)');export const APPLE=/iPhone|iPad|iPod/.test(navigator.userAgent)||/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1;
 export const APP=matchMedia('(display-mode:standalone)').matches||navigator.standalone===true;
 
 // --- riquadro con una domanda e uno o due tasti ---
-export function chiedi(titolo,html,tasti){document.getElementById('riparti')?.remove();const d=document.createElement('div');d.id='riparti';d.setAttribute('role','dialog');d.setAttribute('aria-label',titolo);
+// fermo: toccando fuori non si chiude, bisogna scegliere un tasto
+export function chiedi(titolo,html,tasti,fermo){document.getElementById('riparti')?.remove();const d=document.createElement('div');d.id='riparti';d.setAttribute('role','dialog');d.setAttribute('aria-label',titolo);if(fermo)d.dataset.fermo=1;
  d.innerHTML=`<div class="scheda"><h2>${titolo}</h2>${html}<div class="tasti">${tasti.map(([t],i)=>`<button class="btn ${i?'vuoto':'pieno'}" data-r="${i}">${t}</button>`).join('')}</div></div>`;
- d.onclick=e=>{const b=e.target.closest('[data-r]');if(!b&&e.target!=d)return;d.remove();if(b)tasti[b.dataset.r][1]?.()};document.body.append(d);d.querySelector('.btn').focus({preventScroll:true})}
+ d.onclick=e=>{const b=e.target.closest('[data-r]');if(!b&&(fermo||e.target!=d))return;d.remove();if(b)tasti[b.dataset.r][1]?.()};document.body.append(d);const s=d.querySelector(fermo?'.scheda':'.btn');if(fermo)s.tabIndex=-1;s.focus({preventScroll:true})}
 
 // --- salva ---
 export function pacco(C){const partite={},v=C.registra();for(const n in v)for(const lv in v[n]){const s=C.leggi(`partita-${lv}-${n}`);if(s?.fatta)partite[lv+'-'+n]=s}
  return{gioco:'fuori-rotta',formato:1,viaggio:v,partite,serie:Object.fromEntries(Object.keys(C.LV).map(l=>[l,C.leggi('storia-'+l)])),trofei:C.leggi('trofei')||{},visti:C.leggi('visti')||[]}}
 export async function salva(C){const g=new Date,nome=`Fuori-Rotta-viaggio-${g.getDate()}-${g.getMonth()+1}-${g.getFullYear()}.txt`,
  f=new File([`Il mio viaggio di Fuori Rotta. Per riprenderlo su un altro telefono o computer: apri ${location.origin+location.pathname} poi "Il mio viaggio", "Riprendi un viaggio", e scegli questo file.\n\n`+JSON.stringify(pacco(C))],nome,{type:'text/plain'});
- if(TOCCO.matches&&navigator.canShare?.({files:[f]}))try{return await navigator.share({files:[f]})}catch(e){if(e.name=='AbortError')return}
+ if(TOCCO.matches&&navigator.canShare?.({files:[f]}))try{await navigator.share({files:[f]});return true}catch(e){if(e.name=='AbortError')return false}
  const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=nome;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4);
  chiedi('Viaggio salvato',`<p>Il file <b>${nome}</b> è tra i file scaricati. Mandalo dove vuoi, per esempio con WhatsApp o per mail: sull'altro dispositivo apri Il mio viaggio e premi <b>Riprendi un viaggio</b>.</p>`,[['Ho capito']])}
 
@@ -49,7 +50,19 @@ export function riprendi(C,fatto){const i=document.createElement('input');i.type
 let invito=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();invito=e});addEventListener('appinstalled',()=>{invito=null;tutto()});
 export const siInstalla=()=>!APP&&(!!invito||APPLE);
 export function installa(C){if(invito&&!APPLE){const e=invito;invito=null;return e.prompt()}
- chiedi('Metti il gioco sul telefono',`<ol><li>Premi il tasto <b>Condividi</b> del browser, il quadrato con la freccia in su. Se non lo vedi, è dentro i tre puntini.</li><li>Scorri e scegli <b>Aggiungi alla schermata Home</b>.</li><li>Premi <b>Aggiungi</b>.</li></ol>${Object.keys(C.registra()).length?'<p>Prima salva il tuo viaggio: l\'app potrebbe partire da zero. Poi, dentro l\'app, premi <b>Riprendi un viaggio</b>.</p>':''}`,[['Ho capito']])}
+ if(giocato(C))return portaACasa(C);chiedi('Metti il gioco sulla schermata Home',passi(),[['Ho capito']])}
+// iPhone e iPad: nessun sito puo' installarsi da solo, si possono solo mostrare i tasti da premere.
+// L'icona sulla Home puo' avere salvataggi suoi, e Safari cancella quelli dei siti che non si aprono da una settimana: meglio cominciare subito da li'
+const giocato=C=>Object.keys(C.registra()).length>0,SEGNO=p=>`<svg class="segno" viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`,CONDIVIDI=SEGNO('<path d="M8.500 9H6v11.500h12V9h-2.500M12 15V3M8.200 6.600L12 2.800l3.800 3.800"/>'),PUNTINI=SEGNO('<path d="M5.500 12h.01M12 12h.01M18.500 12h.01" stroke-width="3.200"/>'),PIU=SEGNO('<rect x="3.500" y="3.500" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/>');
+// dentro Instagram, Facebook e simili il tasto per la schermata Home non c'e'
+const DENTRO=/FBAN|FBAV|Instagram|Line\/|TikTok|musical_ly|Snapchat|LinkedInApp/i.test(navigator.userAgent);
+const passi=(fine='')=>`<ol class="passi">${DENTRO?`<li><span>Premi i tre puntini ${PUNTINI} e scegli <b>Apri in Safari</b> (o <b>Apri nel browser</b>)</span></li>`:''}<li><span>Premi <b>Condividi</b> ${CONDIVIDI}<small>Non lo vedi? È dentro i tre puntini ${PUNTINI}</small></span></li><li><span>Scorri e premi <b>Aggiungi alla schermata Home</b> ${PIU}</span></li><li><span>Premi <b>Aggiungi</b>, poi apri il gioco dalla sua icona <img src="apple-touch-icon.png" alt="" width="180" height="180"></span></li>${fine}</ol>`;
+// la prima volta, prima del giro guidato
+export function invita(poi){chiedi('Metti il gioco sulla schermata Home',`<p>Così lo ritrovi subito e <b>non perdi i tuoi progressi</b>.</p>${passi()}`,[['Gioca qui lo stesso',poi]],true);document.querySelector('#riparti .btn').className='btn vuoto'}
+// chi ha gia' giocato nel browser: prima salva il viaggio, poi lo riprende dall'icona. Si avvisa una volta sola
+export function portaACasa(C){const visto=()=>C.scrivi('casa',1);chiedi('Non perdere il tuo viaggio',`<p>Metti il gioco sulla schermata Home: nel browser il telefono può cancellare i tuoi progressi.</p><p>Prima salva il viaggio. Si apre un elenco: scegli <b>Salva su File</b>.</p>`,
+ [['Salva il viaggio',async()=>{if(await salva(C)!==true)return;visto();chiedi('Viaggio salvato',`<p>Ora metti il gioco sulla schermata Home.</p>${passi('<li><span>Lì premi <b>Ho già un viaggio</b> e scegli il file salvato</span></li>')}`,[['Ho capito']],true)}],['Più tardi',visto]],true)}
+export const daAvvisare=C=>APPLE&&!APP&&giocato(C)&&!C.leggi('casa');
 // il resto dei file per giocare senza internet: con calma, quando il gioco e' gia' aperto da un po' (su iPhone all'apertura era un peso in piu')
 let attesa=0;const tutto=()=>{if(window.LIEVE)return;clearTimeout(attesa);attesa=setTimeout(()=>navigator.serviceWorker?.ready.then(r=>{window.PASSO?.('scarico');r.active?.postMessage('tutto')}),20000)};
 // si attiva online; in locale solo con ?app, altrimenti durante le prove si vedrebbero i file vecchi
