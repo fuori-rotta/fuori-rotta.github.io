@@ -50,9 +50,10 @@ let invito=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();in
 export const siInstalla=()=>!APP&&(!!invito||APPLE);
 export function installa(C){if(invito&&!APPLE){const e=invito;invito=null;return e.prompt()}
  chiedi('Metti il gioco sul telefono',`<ol><li>Premi il tasto <b>Condividi</b> del browser, il quadrato con la freccia in su. Se non lo vedi, è dentro i tre puntini.</li><li>Scorri e scegli <b>Aggiungi alla schermata Home</b>.</li><li>Premi <b>Aggiungi</b>.</li></ol>${Object.keys(C.registra()).length?'<p>Prima salva il tuo viaggio: l\'app potrebbe partire da zero. Poi, dentro l\'app, premi <b>Riprendi un viaggio</b>.</p>':''}`,[['Ho capito']])}
-const tutto=()=>navigator.serviceWorker?.ready.then(r=>r.active?.postMessage('tutto'));
+// il resto dei file per giocare senza internet: con calma, quando il gioco e' gia' aperto da un po' (su iPhone all'apertura era un peso in piu')
+let attesa=0;const tutto=()=>{if(window.LIEVE)return;clearTimeout(attesa);attesa=setTimeout(()=>navigator.serviceWorker?.ready.then(r=>{window.PASSO?.('scarico');r.active?.postMessage('tutto')}),20000)};
 // si attiva online; in locale solo con ?app, altrimenti durante le prove si vedrebbero i file vecchi
-export function avviaApp(libero){if(APP)navigator.storage?.persist?.().catch(()=>{});if(!('serviceWorker'in navigator)||/^(localhost|127\.)/.test(location.hostname)&&!new URLSearchParams(location.search).has('app'))return;
+export function avviaApp(libero){if(APP)navigator.storage?.persist?.().catch(()=>{});if(window.LIEVE>1||!('serviceWorker'in navigator)||/^(localhost|127\.)/.test(location.hostname)&&!new URLSearchParams(location.search).has('app'))return;
  const c=navigator.serviceWorker;let prima=!!c.controller,nuova=false,r=null;c.addEventListener('controllerchange',()=>{nuova=prima;prima=true;if(APP)tutto()});
  c.register('sw.js',{updateViaCache:'none'}).then(x=>{r=x;if(APP)tutto()},e=>console.warn(e));
  // versione nuova: si passa a quella tornando sul gioco, e solo se si e' nella pagina iniziale

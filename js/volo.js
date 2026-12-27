@@ -1,6 +1,6 @@
 // Il volo del razzo in prospettiva: la telecamera segue il razzo, i mondi si avvicinano e scorrono di lato.
 // Misure: x = posizione sul percorso (5,5 = a meta' tra la quinta e la sesta tappa); le tappe stanno a distanza 1 l'una dall'altra lungo la profondita'.
-import*as S from'./suoni.js?v=47';
+import*as S from'./suoni.js?v=48';
 const Q=new URL(import.meta.url).search;
 // sciame di sassi sempre uguale: [immagine, x, y, z, raggio, rotazione]; al centro resta libera la strada del razzo
 const sciame=(n,seme,imm,rag)=>{let k=seme;const c=()=>(k=(k*16807)%2147483647)/2147483647;return Array.from({length:n},(_,i)=>{const l=i%2?1:-1;return[imm[i%imm.length],l*(.13+c()*.55),-.06+c()*.42,-.5+c()*1.0,rag*(.35+c()*1.1),c()*6.28]})};
@@ -118,7 +118,7 @@ const RAZZO=`<img src="img/volo/razzo.webp${Q}" alt="">`;
 const liscia=(a,b,v)=>{v=Math.max(0,Math.min(1,(v-a)/(b-a)));return v*v*(3-2*v)},fermata=x=>{const i=Math.floor(x+1e-6);return i+(x-i)*RESTO};
 export function ferma(V){turno++;V.hidden=true;S.motore(0)}
 /* tappe = elenco di {id,n}; da, fine = posizioni; testo(x) = distanza da mostrare; area() = rettangolo libero dalla scheda; arrivato() = il volo e' finito; subito = solo la scena d'arrivo, senza volo */
-export async function vola({V,tappe,da,fine,testo,area,arrivato,subito,durata,ruota}){const mio=++turno;let ok=false;tappe.forEach(luogo);V.hidden=false;V.className='volo3d';
+export async function vola({V,tappe,da,fine,testo,area,arrivato,subito,durata,ruota}){const mio=++turno;let ok=false;tappe.forEach(luogo);V.hidden=false;V.className='volo3d';window.PASSO?.('volo');
  // si aspettano le immagini di questo tratto, ma non piu' di 4 secondi: senza rete il gioco va avanti lo stesso
  const serve=['terra',...(ruota?['buco','anelli',...PREMI.flatMap(o=>o.t||[])]:[]),...tappe.slice(Math.max(1,Math.floor(da)),Math.ceil(fine)+3).flatMap(t=>MONDI[t.id]?immagini(MONDI[t.id]):[])];
  try{if(rotto)throw 0;await monta();const pronte=n=>carica(n).then(i=>appoggia(n,i),()=>{});await Promise.race([Promise.all([carica('razzo').catch(()=>{}),...serve.map(pronte)]),new Promise(si=>setTimeout(si,4000))]);ok=!!G}catch(e){if(e)console.error(e);rotto=true}

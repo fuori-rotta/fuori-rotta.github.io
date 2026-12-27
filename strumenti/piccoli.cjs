@@ -1,4 +1,4 @@
-// Confini precisi dei cinque microstati europei (da OpenStreetMap, licenza ODbL) dentro dati/dettaglio.json e dati/mondo.json.
+// Confini precisi dei cinque microstati europei (da OpenStreetMap, licenza ODbL) dentro strumenti/mappa/dettaglio.json e mondo.json. Dopo: node strumenti/mappa.mjs
 // Uso: node strumenti/piccoli.cjs   (legge strumenti/fonti/osm/<codice>.json e costa.json; si puo' rilanciare)
 const fs=require('fs'),path=require('path'),O=path.join(__dirname,'fonti/osm'),leggi=f=>JSON.parse(fs.readFileSync(path.join(O,f)));
 const K=Math.cos(44*Math.PI/180),dist=(a,b)=>Math.hypot((a[0]-b[0])*K,a[1]-b[1]),area=r=>{let s=0;for(let i=0,j=r.length-1;i<r.length;j=i++)s+=r[j][0]*r[i][1]-r[i][0]*r[j][1];return s};
@@ -9,7 +9,7 @@ const giro=(r,a,b)=>{const o=[];for(let i=a;;i=(i+1)%r.length){o.push(r[i]);if(i
 // Monaco: il confine ufficiale comprende il mare, quindi la parte sul mare si prende dalla linea di costa
 function monaco(){const r=anello('MCO'),V=leggi('costa.json').elements.map(w=>w.geometry.map(p=>[p.lon,p.lat]));let c=V.shift();for(let ok=true;ok;){ok=false;for(let i=0;i<V.length;i++){const v=V[i];if(dist(v[0],c.at(-1))<1e-7)c=[...c,...v.slice(1)];else if(dist(v.at(-1),c[0])<1e-7)c=[...v.slice(0,-1),...c];else continue;V.splice(i,1);ok=true;break}}
  let s=-1,e=-1;c.forEach((p,i)=>{if(dentro(p,r)){if(s<0)s=i;e=i}});const mare=c.slice(s,e+1),i=vicino(mare[0],r),j=vicino(mare.at(-1),r),A=giro(r,i,j),B=giro(r,j,i).reverse(),nord=l=>l.reduce((m,p)=>m+p[1],0)/l.length,terra=nord(A)>nord(B)?A:B;console.log('Monaco: costa',c.length,'dentro',mare.length,'terra',terra.length);mare[0]=terra[0];mare[mare.length-1]=terra.at(-1);return{terra,mare}}
-for(const f of['dettaglio','mondo']){const F=path.join(__dirname,'../dati',f+'.json'),t=JSON.parse(fs.readFileSync(F)),{scale:s,translate:T}=t.transform,geo=k=>{let x=0,y=0;return t.arcs[k].map(p=>[(x+=p[0])*s[0]+T[0],(y+=p[1])*s[1]+T[1]])};
+for(const f of['dettaglio','mondo']){const F=path.join(__dirname,'mappa',f+'.json'),t=JSON.parse(fs.readFileSync(F)),{scale:s,translate:T}=t.transform,geo=k=>{let x=0,y=0;return t.arcs[k].map(p=>[(x+=p[0])*s[0]+T[0],(y+=p[1])*s[1]+T[1]])};
  const scrivi=(k,l)=>{let x=0,y=0;t.arcs[k]=l.map(p=>{const u=Math.round((p[0]-T[0])/s[0]*50)/50,v=Math.round((p[1]-T[1])/s[1]*50)/50,d=[+(u-x).toFixed(2),+(v-y).toFixed(2)];x=u;y=v;return d})};
  const e=.00006; // circa 7 metri
  for(const id of['VAT','SMR','MCO','LIE','AND']){const g=t.objects.mondo.geometries.find(g=>(g.id??g.properties.id)==id),L=g.arcs[0].map(i=>i<0?~i:i);

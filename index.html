@@ -19,18 +19,25 @@
 <meta property="og:image:alt" content="Fuori Rotta: il mappamondo e un razzo che parte dall'Italia">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="app.webmanifest">
-<link rel="apple-touch-icon" href="img/app-apple.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Fuori Rotta">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<link rel="icon" type="image/png" href="img/icona.png?v=47">
+<link rel="icon" type="image/png" href="img/icona.png?v=48">
 <link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/alegreya-sc-bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=47">
+<link rel="stylesheet" href="style.css?v=48">
 <script>
 // cookie bloccati: si gioca lo stesso, senza salvare
 try{localStorage.length}catch(e){var M=Object.create({getItem:function(k){return Object.prototype.hasOwnProperty.call(this,k)?this[k]:null},setItem:function(k,v){this[k]=String(v)},removeItem:function(k){delete this[k]},key:function(i){return Object.keys(this)[i]||null},get length(){return Object.keys(this).length}});try{Object.defineProperty(window,'localStorage',{value:M,configurable:true})}catch(e){}}
+// diario: PASSO segna dove siamo arrivati. Se la volta prima la pagina e' caduta (su iPhone succede quando chiede troppo) si riparte piu' leggeri: LIEVE 1 o 2.
+// Resta leggera fino alla versione dopo; GUAIO dice dove era caduta e si legge accanto al numero di versione
+(function(){var K='fuorirotta-diario',S=localStorage,V=document.querySelector('link[rel=stylesheet]').href.split('v=')[1],t0=Date.now(),d;try{d=JSON.parse(S[K]||'{}')}catch(e){d={}}
+if(d.v!=V)d={v:V,l:0};else if(d.su){d.l=Math.min(2,(d.l||0)+1);d.g=d.p+' '+d.s+'s'}
+window.LIEVE=d.l||0;window.GUAIO=d.g||'';function scrivi(){try{S[K]=JSON.stringify(d)}catch(e){}}
+window.PASSO=function(p){d.p=p;d.s=Math.round((Date.now()-t0)/100)/10;scrivi()};d.su=document.hidden?0:1;PASSO('inizio');
+document.addEventListener('visibilitychange',function(){if(window.CADE)return;d.su=document.hidden?0:1;scrivi()});addEventListener('pagehide',function(){if(!window.CADE){d.su=0;scrivi()}});addEventListener('pageshow',function(e){if(e.persisted){d.su=1;scrivi()}})})();
 // se il gioco non parte si dice perche', invece di restare fermi sul caricamento
 (function(){var fatto=0;function dillo(m){var b=document.body;if(fatto||!b||b.dataset.vista!='carico')return;fatto=1;var d=document.createElement('div');d.id='guasto';d.innerHTML='<h2>Il gioco non riesce a partire</h2><p>Aggiorna il telefono o prova con un altro browser. Se non basta, manda una foto di questa schermata a chi ti ha invitato.</p><small></small>';d.lastChild.textContent=(m||'')+' | '+navigator.userAgent;b.appendChild(d)}
 addEventListener('error',function(e){var t=e.target;if(t&&t.tagName&&t.tagName!='SCRIPT')return;dillo(e.message||'file non arrivato')},true);
@@ -42,7 +49,7 @@ addEventListener('unhandledrejection',function(e){dillo(String(e.reason&&e.reaso
 <canvas id="segni" aria-hidden="true"></canvas>
 
 <main id="home" class="vista">
-  <h1 id="logo"><img src="img/titolo.webp?v=47" alt="Fuori Rotta" width="1000" height="468" fetchpriority="high"></h1>
+  <h1 id="logo"><img src="img/titolo.webp?v=48" alt="Fuori Rotta" width="1000" height="468" fetchpriority="high"></h1>
   <div class="scheda" id="pannello">
     <p class="motto">Trova il paese giusto. Meglio ancora, quello a cui non pensa nessuno.</p>
     <div class="livelli" id="livelli" role="group" aria-label="Chi gioca?"></div>
@@ -94,6 +101,6 @@ addEventListener('unhandledrejection',function(e){dillo(String(e.reason&&e.reaso
 <div id="viaggio" role="dialog" aria-label="Il mio viaggio" hidden></div>
 <div id="calendario" role="dialog" aria-label="Calendario delle spedizioni" hidden></div>
 <div id="avviso" role="status"></div>
-<script type="module" src="js/gioco.js?v=47"></script>
+<script type="module" src="js/gioco.js?v=48"></script>
 </body>
 </html>

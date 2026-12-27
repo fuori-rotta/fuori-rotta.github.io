@@ -1,8 +1,10 @@
-// Mappamondo in WebGL2, senza librerie esterne (solo earcut per riempire le forme).
-import{costruisci,pezzi}from'./geometria.js?v=47';
+// Mappamondo in WebGL2, senza librerie esterne.
+import{leggi}from'./geometria.js?v=48';
 const RAD=Math.PI/180,TEX=256,RMAX=900000;// RMAX: raggio massimo del globo in punti (il Vaticano diventa largo circa 150 punti)
+// LIEVE e PASSO: vedi index.html. Su iPhone e iPad si disegna a 2 punti per punto: meta' memoria rispetto a 2,5
+const LIEVE=window.LIEVE||0,PASSO=window.PASSO||(()=>{}),APPLE=/iP(hone|ad|od)/.test(navigator.userAgent)||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1);
 const cv=document.getElementById('globo'),sg=document.getElementById('segni'),cx=sg.getContext('2d');
-const gl=cv.getContext('webgl2',{antialias:true,alpha:false,stencil:true});
+const gl=cv.getContext('webgl2',{antialias:!LIEVE,alpha:false,stencil:true});
 export const vista={lon:12,lat:25,zoom:1};
 let W=1,H=1,dpr=1,area={x:0,y:0,w:1,h:1},R=1,ox=0,oy=0,sporco=true,gira=false,passo=0,prima=0,mano=-1e9,volo=null,inerzia=null;
 const paesi=new Map(),colori=new Uint8Array(TEX*4);let ordine=[];
@@ -44,16 +46,16 @@ c=mix(vec3(.030,.062,.125),vec3(.010,.022,.055),smoothstep(0.,1.,f.y/uS.y));floa
 for(int i=0;i<2;i++){float l=i==0?64.:118.;vec2 s=f/uD+vec2(gi*(i==0?18.:40.),0.),k=floor(s/l);float n=grana0(k+float(i)*37.);if(n>.45){vec2 e=s-(k+.2+.6*vec2(grana0(k+11.),grana0(k+23.)))*l;float t=i==0?.55:.95;c+=mix(vec3(.75,.85,1.),vec3(1.,.93,.80),step(.8,n))*smoothstep(t+.7,t-.3,length(e))*(i==0?.45:.85);}}}
 o=vec4(c,1.);}`],
 terra:[`#version 300 es
-precision highp float;in vec2 g;in float n;uniform sampler2D uT;${PROIEZ}flat out vec4 vc;out vec3 q;out vec2 gg;
+precision highp float;in vec2 g;in float n;uniform sampler2D uT;${PROIEZ}out vec4 vc;out vec3 q;out vec2 gg;
 void main(){gg=g;q=ruota(g);vc=texelFetch(uT,ivec2(int(n),0),0);gl_Position=schermo(q);}`,`#version 300 es
-precision highp float;precision highp int;flat in vec4 vc;in vec3 q;in vec2 gg;out vec4 o;uniform float uR;uniform sampler2D uQ;${ONDA}${LUCE}
+precision highp float;precision highp int;in vec4 vc;in vec3 q;in vec2 gg;out vec4 o;uniform float uR;uniform sampler2D uQ;${ONDA}${LUCE}
 void main(){float m=quota(gg,q.z,uR);if(q.z<0.)discard;vec3 c=textureLod(uQ,vec2(gg.x/6.2831853+.5,.5-gg.y/3.14159265),max(0.,log2(326./uR)-.5*log2(max(q.z,.12)))).rgb;
 c*=1.+grana(gg,uR)*.17;float acc=step(.02,vc.a),neutro=step(.004,vc.a)*(1.-acc);c=mix(c,vec3(dot(c,vec3(.3,.59,.11)))*vec3(.94,.98,1.04),neutro*.8);
 c=spento(c);c=mix(c,vc.rgb*(.94+.10*dot(c,vec3(.33))),acc*.9);c=gradini(c,m*(1.-acc*.35));o=vec4(giorno(c,q)+onda(q),1.);}`],
 lago:[`#version 300 es
-precision highp float;in vec2 g;in float n;${PROIEZ}uniform float uD;out vec3 q;flat out float a;
+precision highp float;in vec2 g;in float n;${PROIEZ}uniform float uD;out vec3 q;out float a;
 void main(){q=ruota(g);float s=330.*pow(1.30,n)*uD;a=smoothstep(s,s*1.5,uR);gl_Position=schermo(q);}`,`#version 300 es
-precision highp float;in vec3 q;flat in float a;uniform float uG;out vec4 o;void main(){if(q.z<0.||a<.01)discard;o=vec4(mix(vec3(.12,.42,.60),vec3(.17,.21,.28),uG),a);}`],
+precision highp float;in vec3 q;in float a;uniform float uG;out vec4 o;void main(){if(q.z<0.||a<.01)discard;o=vec4(mix(vec3(.12,.42,.60),vec3(.17,.21,.28),uG),a);}`],
 // il paese scelto: resta piatto, il colore (e poi la bandiera) e' stampato sul terreno
 alto:[`#version 300 es
 precision highp float;in vec2 g;${PROIEZ}out vec3 q;out vec2 gg;void main(){gg=g;q=ruota(g);gl_Position=schermo(q);}`,`#version 300 es
@@ -61,13 +63,13 @@ precision highp float;precision highp int;in vec3 q;in vec2 gg;out vec4 o;unifor
 void main(){float m=quota(gg,q.z,uR);if(q.z<0.)discard;vec2 u=vec2(.5+(gg.x-uB.x)*uB.z,.5-(gg.y-uB.y)*uB.w);
 vec3 c=mix(uT4.rgb,texture(uI,clamp(u,.004,.996)).rgb,uF);o=vec4(giorno(gradini(c,m*.55),q),mix(uT4.a,1.,uF));}`],
 linea:[`#version 300 es
-precision highp float;in vec2 c;in vec4 s;in float t;uniform float uD,uW1,uY,uG;uniform vec4 uL;${PROIEZ}out float z;flat out vec4 k;
+precision highp float;in vec2 c;in vec4 s;in float t;uniform float uD,uW1,uY,uG;uniform vec4 uL;${PROIEZ}out float z;out vec4 k;
 void main(){vec3 a=ruota(s.xy),b=ruota(s.zw);vec2 d=(b.xy-a.xy)*uR;float l=length(d);d=l>1e-4?d/l:vec2(1.,0.);
 float r=uR/uD,v=smoothstep(300.,3000.,r),w=mix(.95,1.7,v);k=vec4(.035,.060,.105,mix(.70,.88,v));if(t<.5){w=mix(1.,2.,v);k.a=mix(.78,.92,v);}
 else if(t>1.5){bool lago=t>19.5;float n=t-(lago?20.:2.),s0=(lago?330.:620.)*pow(1.30,n),a=smoothstep(s0,s0*1.6,r)*(lago?1.:1.-smoothstep(50000.,110000.,r));w=lago?1.:mix(1.9,1.1,clamp(n/9.,0.,1.))*clamp(r/s0/4.,.7,1.5);k=lago?vec4(.05,.16,.26,a*.6):vec4(mix(vec3(.13,.42,.62),vec3(.17,.21,.28),uG),a*.85);if(a<.01){z=-1.;gl_Position=vec4(9.);return;}}
 if(uL.a>0.){k=uL;w=uW1;if(uY<.5)w*=clamp(.22+t*r/70.,.22,1.);if(uY>.5&&(t<.5||t>1.5)){z=-1.;gl_Position=vec4(9.);return;}}w*=uD*.5;vec3 q=mix(a,b,c.x);z=q.z;vec2 p=uC+q.xy*uR+(vec2(-d.y,d.x)*c.y+d*(c.x*2.-1.)*.6)*w;
 gl_Position=vec4(p/uS*2.-1.,0.,1.);}`,`#version 300 es
-precision highp float;in float z;flat in vec4 k;uniform vec2 uC;uniform float uR;out vec4 o;
+precision highp float;in float z;in vec4 k;uniform vec2 uC;uniform float uR;out vec4 o;
 void main(){if(z<0.||distance(gl_FragCoord.xy,uC)>uR)discard;o=k;}`],
 // l'atmosfera: velo azzurro sul bordo del globo e alone che sfuma nel cielo
 cornice:[`#version 300 es
@@ -75,6 +77,7 @@ in vec2 p;void main(){gl_Position=vec4(p,0.,1.);}`,`#version 300 es
 precision highp float;uniform vec2 uC;uniform float uR,uD;out vec4 o;
 void main(){vec2 q=(gl_FragCoord.xy-uC)/uR;float r=length(q),l=.62+.38*dot(q/max(r,.001),vec2(-.63,.777)),a;if(r<1.)a=pow(1.-sqrt(1.-r*r),3.)*.72;else{float x=(r-1.)*uR/uD;a=.72*exp(-x/min(5.+uR/uD*.022,22.));}
 a*=l;if(a<.004)discard;o=vec4(mix(vec3(.36,.66,.93),vec3(.70,.88,1.),smoothstep(.93,1.,r)*step(r,1.002)),a);}`]};
+// mai 'flat' nei colori: su iPhone (Metal) obbliga a ricopiare gli elenchi dei triangoli a ogni disegno
 const PR={};let tex,texB,texR,texT,texS,vuoto;
 function compila([v,f]){const p=gl.createProgram();gl.bindAttribLocation(p,0,'p');for(const[t,s]of[[gl.VERTEX_SHADER,v],[gl.FRAGMENT_SHADER,f]]){const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);if(!gl.getShaderParameter(h,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(h));gl.attachShader(p,h)}
  gl.linkProgram(p);const u={};for(let i=0;i<gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);i++){const n=gl.getActiveUniform(p,i).name;u[n]=gl.getUniformLocation(p,n)}return{p,u}}
@@ -85,9 +88,9 @@ function carica(g){const q=new Float32Array([0,-1,1,-1,0,1,1,1]);
  g.vL=gl.createVertexArray();gl.bindVertexArray(g.vL);attr(PR.linea,'c',q,2);g.bS=attr(PR.linea,'s',g.seg,4,1);g.bT=attr(PR.linea,'t',g.tipo,1,1);
  gl.bindVertexArray(null);g.pos=g.num=g.idx=g.seg=g.tipo=null;return g}
 const immagine=(t,f)=>{gl.bindTexture(gl.TEXTURE_2D,t);for(const[k,v]of[[gl.TEXTURE_MIN_FILTER,f],[gl.TEXTURE_MAG_FILTER,f==gl.NEAREST?f:gl.LINEAR],[gl.TEXTURE_WRAP_S,f==gl.NEAREST?gl.CLAMP_TO_EDGE:gl.REPEAT],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,k,v)};
-export function prepara(topo,ids){
+export function prepara(dati,ids){
  if(!gl)throw Error('webgl');for(const k in SH)PR[k]=compila(SH[k]);
- ordine=['_',...ids];bassa=costruisci(topo,ordine);
+ ordine=['_',...ids];bassa=leggi(dati);
  for(const g of bassa.gruppi)paesi.set(ordine[g.n],{id:ordine[g.n],n:g.n,...g.centro});
  for(const p of paesi.values()){if(p.id!='_'&&misura(p)>=.95&&!ARCIP.has(p.id)&&(p.id=='ITA'||p.id=='MYS'||!dentro([p.lon,p.lat],bassa,p.n)))interno(p);p.punto=p.id!='_'&&(ARCIP.has(p.id)||misura(p)<.95)}
  const persi=ids.filter(i=>!paesi.has(i));if(persi.length)console.warn('senza forma',persi);
@@ -98,14 +101,14 @@ export function prepara(topo,ids){
  texB=gl.createTexture();immagine(texB,gl.LINEAR);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA8,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array([255,255,255,255]));
  pulisci();misuraSchermo();new ResizeObserver(misuraSchermo).observe(document.body);requestAnimationFrame(ciclo);
  // il dettaglio (coste fini, fiumi, laghi, montagne) arriva dopo, mentre si gioca già
- foto('terra',texT,gl.RGB8,gl.RGB);foto('mare',texS,gl.RGB8,gl.RGB);foto('rilievo',texR,gl.R8,gl.RED).then(l=>{if(l){larga=l;rilievo=1;sporco=true}});
- fine=()=>{fine=null;const w=new Worker(new URL('./dettaglio.js?v=47',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(ordine)}}
+ (async()=>{if(LIEVE>1)return;PASSO('terra');await foto('terra',texT,gl.RGB8,gl.RGB);await foto('mare',texS,gl.RGB8,gl.RGB);if(LIEVE)return;PASSO('rilievo');const l=await foto('rilievo',texR,gl.R8,gl.RED);if(l){larga=l;rilievo=1;sporco=true}PASSO('foto ok')})();
+ fine=()=>{fine=null;PASSO('mappa fine');const w=new Worker(new URL('./dettaglio.js?v=48',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(0)}}
 // mappa fine: si carica la prima volta che si ingrandisce (serve sopra R 560), non all'apertura: su iPhone la pagina chiedeva troppa memoria
 let fine=null;
-async function foto(nome,t,i,f){try{const r=await fetch(`dati/${nome}.webp?v=47`);if(!r.ok)throw Error(r.status);const im=await createImageBitmap(await r.blob());gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,i,f,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const l=im.width;im.close();sporco=true;return l}catch(e){console.warn(nome,e)}}
+async function foto(nome,t,i,f){try{const r=await fetch(`dati/${nome}.webp?v=48`);if(!r.ok)throw Error(r.status);const im=await createImageBitmap(await r.blob());gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,i,f,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const l=im.width;im.close();sporco=true;return l}catch(e){console.warn(nome,e)}}
 // le montagne piu' fini (file grande) si scaricano solo quando si ingrandisce, e solo se il telefono le regge
 let fini=false;function montagne(){if(fini||!rilievo||R*dpr<1500)return;fini=true;if(gl.getParameter(gl.MAX_TEXTURE_SIZE)<8192||(navigator.deviceMemory||(navigator.maxTouchPoints?2:8))<4)return;foto('rilievo-fine',texR,gl.R8,gl.RED).then(l=>{if(l){larga=l;sporco=true}})}
-export const dettaglio=()=>!!(alta&&acque&&rilievo);
+export const dettaglio=()=>!!(alta&&acque&&(rilievo||LIEVE));
 // se il centro cade fuori dal paese (forme strette o a mezzaluna) si cerca il punto più interno
 function interno(p){const[x0,y0,x1,y1]=p.box,k=Math.cos(p.lat*RAD),g=bassa.gruppi.find(g=>g.n==p.n),P=bassa.pts;let m=-1,s=[p.lon,p.lat];
  for(let i=1;i<30;i++)for(let j=1;j<30;j++){const c=[x0+(x1-x0)*i/30,y0+(y1-y0)*j/30];if(!dentro(c,bassa,p.n))continue;let d=1e9;for(let a=bassa.inizi[g.r0];a<bassa.inizi[g.r1];a+=2)d=Math.min(d,((P[a]-c[0])*k)**2+(P[a+1]-c[1])**2);if(d>m){m=d;s=c}}p.lon=s[0];p.lat=s[1]}
@@ -115,7 +118,7 @@ function misura(p){const b=p.box;return Math.max((b[2]-b[0])*Math.cos(p.lat*RAD)
 let su3=null,onda=null,scintille=[],scossa=0;
 export function alza(id,c){const p=paesi.get(id);if(!p)return;if(su3)butta(su3);const g=alta||bassa,gr=g.gruppi.find(x=>x.n==p.n),P=g.pts,s=[],t=[];
  for(let r=gr.r0;r<gr.r1;r++){const a0=g.inizi[r],a1=g.inizi[r+1];let y0=99,y1=-99,x0=999,x1=-999;for(let a=a0;a<a1;a+=2){x0=Math.min(x0,P[a]);x1=Math.max(x1,P[a]);y0=Math.min(y0,P[a+1]);y1=Math.max(y1,P[a+1])}const largo=Math.max(y1-y0,(x1-x0)*Math.cos(y0*RAD))*RAD;// isolette: contorno piu' sottile
-  for(let a=a0,b=a1-2;a<a1;b=a,a+=2){const x=P[b],y=P[b+1],u=P[a],v=P[a+1];if((Math.abs(x)>179.98&&Math.abs(u)>179.98)||(y<-89.5&&v<-89.5))continue;const k=pezzi(x,y,u,v);for(let q=0;q<k;q++)t.push(largo),s.push((x+(u-x)*q/k)*RAD,(y+(v-y)*q/k)*RAD,(x+(u-x)*(q+1)/k)*RAD,(y+(v-y)*(q+1)/k)*RAD)}}
+  for(let a=a0,b=a1-2;a<a1;b=a,a+=2){const x=P[b],y=P[b+1],u=P[a],v=P[a+1];if((Math.abs(x)>179.98&&Math.abs(u)>179.98)||(y<-89.5&&v<-89.5))continue;t.push(largo);s.push(x*RAD,y*RAD,u*RAD,v*RAD)}}
  su3={id,p,g,gr,h:0,meta:1,f:0,fm:0,c:hex(c),nS:s.length/4};
  su3.vA=gl.createVertexArray();gl.bindVertexArray(su3.vA);gl.bindBuffer(gl.ARRAY_BUFFER,g.bP);const l=gl.getAttribLocation(PR.alto.p,'g');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,g.bI);
  su3.vL=gl.createVertexArray();gl.bindVertexArray(su3.vL);su3.bC=attr(PR.linea,'c',new Float32Array([0,-1,1,-1,0,1,1,1]),2);su3.bS=attr(PR.linea,'s',new Float32Array(s),4,1);su3.bT=attr(PR.linea,'t',new Float32Array(t),1,1);gl.bindVertexArray(null);sporco=true}
@@ -142,7 +145,7 @@ export function vola(id,ms=1100,{vicino=120,quieto=false}={}){const p=paesi.get(
  if(quieto&&vista.zoom>1.5){const l=m*RAD*R,q=proietta(p.lon,p.lat);if(l>40){if(q.z>0&&q.x>area.x+20&&q.x<area.x+area.w-20&&q.y>area.y+20&&q.y<area.y+area.h-20)return;if(l<Math.min(area.w,area.h)*1.5)return verso(p.lon,p.lat,vista.zoom,ms)}}
  verso(p.lon,p.lat,Math.min(ARCIP.has(p.id)?40:vicino,zmax(),Math.max(1.15,26/m)),ms)}
 export function verso(lon,lat,zoom,ms=1100){const d=((lon-vista.lon+540)%360+360)%360-180;volo={t:performance.now(),ms,a:{...vista},d,lat,zoom};inerzia=null;sporco=true}
-function misuraSchermo(){dpr=Math.min(devicePixelRatio||1,2.5);W=innerWidth;H=innerHeight;for(const c of[cv,sg]){c.width=Math.round(W*dpr);c.height=Math.round(H*dpr)}aggiornaCentro();sporco=true;dispatchEvent(new Event('globo-misura'))}
+function misuraSchermo(){dpr=Math.min(devicePixelRatio||1,LIEVE>1?1.5:LIEVE||APPLE?2:2.5);W=innerWidth;H=innerHeight;for(const c of[cv,sg]){c.width=Math.round(W*dpr);c.height=Math.round(H*dpr)}aggiornaCentro();sporco=true;dispatchEvent(new Event('globo-misura'))}
 function aggiornaCentro(){ox=area.x+area.w/2;oy=area.y+area.h/2}
 const base=()=>Math.min(area.w,area.h)*.47,zmax=()=>RMAX/base();
 function proietta(lon,lat){const a=(lon-vista.lon)*RAD,b=lat*RAD,c=vista.lat*RAD,k=Math.cos(b)*Math.cos(a);return{x:ox+R*Math.cos(b)*Math.sin(a),y:oy-R*(Math.sin(b)*Math.cos(c)-k*Math.sin(c)),z:Math.sin(b)*Math.sin(c)+k*Math.cos(c)}}
@@ -224,4 +227,4 @@ cv.addEventListener('pointerup',su);cv.addEventListener('pointercancel',su);
 cv.addEventListener('wheel',e=>{e.preventDefault();ingrandisci(Math.exp(-e.deltaY*(e.deltaMode?.07:.0024)),e.clientX,e.clientY)},{passive:false});
 addEventListener('keydown',e=>{const p=9/vista.zoom,m={ArrowLeft:[-p,0],ArrowRight:[p,0],ArrowUp:[0,p],ArrowDown:[0,-p]}[e.key];if(m){mano=performance.now();vista.lon+=m[0];vista.lat=lim(vista.lat+m[1]);sporco=true;e.preventDefault()}if(e.key=='+')ingrandisci(1.4);if(e.key=='-')ingrandisci(1/1.4)});
 // se il telefono libera la memoria grafica, si riparte puliti
-cv.addEventListener('webglcontextlost',()=>location.reload());
+cv.addEventListener('webglcontextlost',()=>{PASSO('scheda grafica');window.CADE=1;location.reload()});
