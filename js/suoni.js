@@ -1,10 +1,10 @@
 // I suoni del gioco: tutti creati qui dal browser, nessun file da scaricare. Si accendono e si spengono con un solo pulsante.
 // Il browser permette i suoni solo dopo il primo tocco: percio' tutto parte da sveglia().
 const CHIAVE='fuorirotta-suono';let acceso=true;try{acceso=localStorage.getItem(CHIAVE)!='no'}catch{}
-let A,U,E,R,fondo,mot;// contesto, uscita, effetti asciutti, eco dello spazio, sottofondo, motore
+let A,U,V,E,R,fondo,mot;// contesto, uscita, rubinetto finale (sfuma quando si esce dal gioco), effetti asciutti, eco dello spazio, sottofondo, motore
 export const attivo=()=>acceso;
 // costruisce la catena; il contesto si puo' passare da fuori per le prove
-export function monta(c){A=c;U=A.createGain();U.gain.value=2.1;const lim=A.createDynamicsCompressor();lim.threshold.value=-14;lim.ratio.value=6;lim.attack.value=.004;lim.release.value=.2;U.connect(lim).connect(A.destination);E=A.createGain();E.connect(U);
+export function monta(c,nudo){A=c;U=A.createGain();if(nudo)U.connect(A.destination);else{U.gain.value=2.1;V=A.createGain();const lim=A.createDynamicsCompressor();lim.threshold.value=-14;lim.ratio.value=6;lim.attack.value=.004;lim.release.value=.2;U.connect(lim).connect(V).connect(A.destination)}E=A.createGain();E.connect(U);
  const n=A.sampleRate*2.6|0,b=A.createBuffer(2,n,A.sampleRate);for(let k=0;k<2;k++){const v=b.getChannelData(k);let y=0;for(let i=0;i<n;i++){const q=i/n;y+=((Math.random()*2-1)-y)*(.55-.42*q);v[i]=y*(1-q)**3.2*Math.min(1,i/400)}}
  R=A.createConvolver();R.buffer=b;const g=A.createGain();g.gain.value=.55;R.connect(g).connect(U);fondo=mot=null}
 let soffio;const rumore=()=>{if(soffio?.sampleRate==A.sampleRate)return soffio;const n=A.sampleRate*3|0,b=A.createBuffer(1,n,A.sampleRate),v=b.getChannelData(0);for(let i=0;i<n;i++)v[i]=Math.random()*2-1;return soffio=b};
@@ -22,16 +22,25 @@ const SCALA=[62,64,66,69,71,74,76,78,81,83,86];// re maggiore senza le note che 
 
 // --- sottofondo: due accordi lunghissimi che si danno il cambio e qualche stella che suona da lontano ---
 const ACCORDI=[[50,57,64,66],[47,54,62,69],[43,55,62,66],[45,57,64,71]];
-function accendiFondo(){if(fondo||!pronto())return;const g=A.createGain();g.gain.value=0;g.gain.setTargetAtTime(1,A.currentTime,2.5);const l=A.createBiquadFilter();l.type='lowpass';l.frequency.value=900;l.connect(g).connect(U);const e=A.createGain();e.gain.value=.5;l.connect(e).connect(R);fondo={g,l,i:0,quando:A.currentTime,stella:A.currentTime+3};giro();fondo.battito=setInterval(giro,1000)}
-function giro(){if(!fondo||!pronto())return;const t=A.currentTime;if(t>fondo.quando-2){const q=Math.max(t,fondo.quando),D=15;for(const[k,n]of ACCORDI[fondo.i++%4].entries())for(const s of[-1,1]){const o=A.createOscillator(),g=A.createGain();o.type=k?'triangle':'sine';o.frequency.value=f(n)*(1+s*.0016);const v=k?.0042:.0062;g.gain.setValueAtTime(0,q);g.gain.linearRampToValueAtTime(v,q+5);g.gain.setValueAtTime(v,q+D-4);g.gain.linearRampToValueAtTime(0,q+D+1.5);o.connect(g).connect(fondo.l);o.start(q);o.stop(q+D+2);o.onended=()=>g.disconnect()}fondo.quando=q+D-3}
- if(t>fondo.stella){fondo.stella=t+3+Math.random()*6;const n=SCALA[4+Math.floor(Math.random()*7)];vetro(f(n),t+.05,.007+Math.random()*.007,2.2,Math.random()*1.4-.7)}}
-function spegniFondo(){if(!fondo)return;clearInterval(fondo.battito);const g=fondo.g;g.gain.cancelScheduledValues(A.currentTime);g.gain.setTargetAtTime(0,A.currentTime,.15);fondo=null}
+// La musica si prepara UNA volta in sottofondo e poi gira come un disco (48 secondi, il finale si fonde con l'inizio).
+// Suonata dal vivo teneva accesi 16 strumenti e l'eco: su Android bastava un attimo di lavoro in piu' e gracchiava.
+const GIRO=48,CODA=7;let disco=null;
+export function incidi(){return disco??=(async()=>{const C=window.OfflineAudioContext||window.webkitOfflineAudioContext;let c;try{c=new C(2,(GIRO+CODA)*24000,24000)}catch{c=new C(2,(GIRO+CODA)*44100,44100)}
+ const prima=[A,U,E,R,fondo,mot];try{monta(c,true);const l=A.createBiquadFilter();l.type='lowpass';l.frequency.value=900;l.connect(U);const e=A.createGain();e.gain.value=.5;l.connect(e).connect(R);
+  ACCORDI.forEach((a,i)=>{const q=i*12,D=15;for(const[k,n]of a.entries())for(const s of[-1,1]){const o=A.createOscillator(),g=A.createGain(),v=k?.0042:.0062;o.type=k?'triangle':'sine';o.frequency.value=f(n)*(1+s*.0016);g.gain.value=0;g.gain.setValueAtTime(0,q);g.gain.linearRampToValueAtTime(v,q+5);g.gain.setValueAtTime(v,q+D-4);g.gain.linearRampToValueAtTime(0,q+D+1.5);o.connect(g).connect(l);o.start(q);o.stop(q+D+2)}});
+  for(let t=3;t<GIRO-1;t+=3+Math.random()*6)vetro(f(SCALA[4+Math.floor(Math.random()*7)]),t,.007+Math.random()*.007,2.2,Math.random()*1.4-.7)}finally{[A,U,E,R,fondo,mot]=prima}
+ const b=await new Promise((si,no)=>{c.oncomplete=e=>si(e.renderedBuffer);const p=c.startRendering();p?.catch?.(no)}),n=GIRO*b.sampleRate,o=new AudioBuffer({length:n,numberOfChannels:2,sampleRate:b.sampleRate});
+ for(let k=0;k<2;k++){const v=b.getChannelData(k),w=v.slice(0,n);for(let i=n;i<v.length;i++)w[i-n]+=v[i];o.copyToChannel(w,k)}return o})().catch(e=>{console.warn('musica',e);return null})}
+function accendiFondo(){if(fondo||!pronto())return;const mio=fondo={};incidi().then(b=>{if(fondo!=mio)return;if(!b||!A)return;const g=A.createGain(),s=A.createBufferSource();g.gain.value=0;g.gain.setTargetAtTime(1,A.currentTime,1.5);s.buffer=b;s.loop=true;s.connect(g).connect(U);s.start();mio.g=g;mio.s=s})}
+function spegniFondo(){if(!fondo)return;const{g,s}=fondo;fondo=null;if(!g)return;g.gain.cancelScheduledValues(A.currentTime);g.gain.setTargetAtTime(0,A.currentTime,.08);s.stop(A.currentTime+.6)}
 
 // --- acceso e spento ---
-export function sveglia(){if(!acceso)return;if(!A){const C=window.AudioContext||window.webkitAudioContext;if(!C)return;try{monta(new C({latencyHint:'interactive'}))}catch{return}}
+export function sveglia(){if(!acceso)return;if(!A){const C=window.AudioContext||window.webkitAudioContext;if(!C)return;try{monta(new C({latencyHint:'balanced'}))}catch{return}}
  if(A.state!='running'&&!document.hidden)A.resume().then(accendiFondo).catch(()=>{});else accendiFondo()}
 export function cambia(){acceso=!acceso;try{localStorage.setItem(CHIAVE,acceso?'si':'no')}catch{}if(acceso){sveglia();if(A)setTimeout(()=>pronto()&&vetro(f(81),ora(),.10),60)}else if(A){motore(0);spegniFondo();const c=A;setTimeout(()=>{if(!acceso)c.suspend()},350)}return acceso}
-if(typeof document!='undefined'){for(const e of['pointerdown','pointerup','keydown'])addEventListener(e,sveglia,{capture:true,passive:true});document.addEventListener('visibilitychange',()=>{if(!A)return;if(document.hidden)A.suspend();else if(acceso)A.resume().catch(()=>{})})}
+if(typeof document!='undefined'){for(const e of['pointerdown','pointerup','keydown'])addEventListener(e,sveglia,{capture:true,passive:true});document.addEventListener('visibilitychange',()=>{if(!A)return;const g=V.gain,t=A.currentTime;g.cancelScheduledValues(t);g.setValueAtTime(g.value,t);
+ // si sfuma in un attimo: fermare il suono di colpo fa uno schiocco
+ if(document.hidden){g.linearRampToValueAtTime(0,t+.05);setTimeout(()=>document.hidden&&A.suspend(),120)}else{g.linearRampToValueAtTime(1,t+.4);if(acceso)A.resume().catch(()=>{})}})}
 const se=g=>(...a)=>{if(pronto())g(ora(),...a)};
 
 // --- i suoni del gioco ---

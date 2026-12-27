@@ -1,8 +1,8 @@
 // Mappamondo in WebGL2, senza librerie esterne.
-import{leggi}from'./geometria.js?v=48';
+import{leggi}from'./geometria.js?v=49';
 const RAD=Math.PI/180,TEX=256,RMAX=900000;// RMAX: raggio massimo del globo in punti (il Vaticano diventa largo circa 150 punti)
-// LIEVE e PASSO: vedi index.html. Su iPhone e iPad si disegna a 2 punti per punto: meta' memoria rispetto a 2,5
-const LIEVE=window.LIEVE||0,PASSO=window.PASSO||(()=>{}),APPLE=/iP(hone|ad|od)/.test(navigator.userAgent)||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1);
+// LIEVE e PASSO: vedi index.html. Si disegna al massimo a 2 punti per punto: un terzo di lavoro in meno rispetto a 2,5
+const LIEVE=window.LIEVE||0,PASSO=window.PASSO||(()=>{});
 const cv=document.getElementById('globo'),sg=document.getElementById('segni'),cx=sg.getContext('2d');
 const gl=cv.getContext('webgl2',{antialias:!LIEVE,alpha:false,stencil:true});
 export const vista={lon:12,lat:25,zoom:1};
@@ -102,10 +102,10 @@ export function prepara(dati,ids){
  pulisci();misuraSchermo();new ResizeObserver(misuraSchermo).observe(document.body);requestAnimationFrame(ciclo);
  // il dettaglio (coste fini, fiumi, laghi, montagne) arriva dopo, mentre si gioca già
  (async()=>{if(LIEVE>1)return;PASSO('terra');await foto('terra',texT,gl.RGB8,gl.RGB);await foto('mare',texS,gl.RGB8,gl.RGB);if(LIEVE)return;PASSO('rilievo');const l=await foto('rilievo',texR,gl.R8,gl.RED);if(l){larga=l;rilievo=1;sporco=true}PASSO('foto ok')})();
- fine=()=>{fine=null;PASSO('mappa fine');const w=new Worker(new URL('./dettaglio.js?v=48',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(0)}}
+ fine=()=>{fine=null;PASSO('mappa fine');const w=new Worker(new URL('./dettaglio.js?v=49',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(0)}}
 // mappa fine: si carica la prima volta che si ingrandisce (serve sopra R 560), non all'apertura: su iPhone la pagina chiedeva troppa memoria
 let fine=null;
-async function foto(nome,t,i,f){try{const r=await fetch(`dati/${nome}.webp?v=48`);if(!r.ok)throw Error(r.status);const im=await createImageBitmap(await r.blob());gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,i,f,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const l=im.width;im.close();sporco=true;return l}catch(e){console.warn(nome,e)}}
+async function foto(nome,t,i,f){try{const r=await fetch(`dati/${nome}.webp?v=49`);if(!r.ok)throw Error(r.status);const im=await createImageBitmap(await r.blob());gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,i,f,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const l=im.width;im.close();sporco=true;return l}catch(e){console.warn(nome,e)}}
 // le montagne piu' fini (file grande) si scaricano solo quando si ingrandisce, e solo se il telefono le regge
 let fini=false;function montagne(){if(fini||!rilievo||R*dpr<1500)return;fini=true;if(gl.getParameter(gl.MAX_TEXTURE_SIZE)<8192||(navigator.deviceMemory||(navigator.maxTouchPoints?2:8))<4)return;foto('rilievo-fine',texR,gl.R8,gl.RED).then(l=>{if(l){larga=l;sporco=true}})}
 export const dettaglio=()=>!!(alta&&acque&&(rilievo||LIEVE));
@@ -145,7 +145,7 @@ export function vola(id,ms=1100,{vicino=120,quieto=false}={}){const p=paesi.get(
  if(quieto&&vista.zoom>1.5){const l=m*RAD*R,q=proietta(p.lon,p.lat);if(l>40){if(q.z>0&&q.x>area.x+20&&q.x<area.x+area.w-20&&q.y>area.y+20&&q.y<area.y+area.h-20)return;if(l<Math.min(area.w,area.h)*1.5)return verso(p.lon,p.lat,vista.zoom,ms)}}
  verso(p.lon,p.lat,Math.min(ARCIP.has(p.id)?40:vicino,zmax(),Math.max(1.15,26/m)),ms)}
 export function verso(lon,lat,zoom,ms=1100){const d=((lon-vista.lon+540)%360+360)%360-180;volo={t:performance.now(),ms,a:{...vista},d,lat,zoom};inerzia=null;sporco=true}
-function misuraSchermo(){dpr=Math.min(devicePixelRatio||1,LIEVE>1?1.5:LIEVE||APPLE?2:2.5);W=innerWidth;H=innerHeight;for(const c of[cv,sg]){c.width=Math.round(W*dpr);c.height=Math.round(H*dpr)}aggiornaCentro();sporco=true;dispatchEvent(new Event('globo-misura'))}
+function misuraSchermo(){dpr=Math.min(devicePixelRatio||1,LIEVE>1?1.5:2);W=innerWidth;H=innerHeight;for(const c of[cv,sg]){c.width=Math.round(W*dpr);c.height=Math.round(H*dpr)}aggiornaCentro();sporco=true;dispatchEvent(new Event('globo-misura'))}
 function aggiornaCentro(){ox=area.x+area.w/2;oy=area.y+area.h/2}
 const base=()=>Math.min(area.w,area.h)*.47,zmax=()=>RMAX/base();
 function proietta(lon,lat){const a=(lon-vista.lon)*RAD,b=lat*RAD,c=vista.lat*RAD,k=Math.cos(b)*Math.cos(a);return{x:ox+R*Math.cos(b)*Math.sin(a),y:oy-R*(Math.sin(b)*Math.cos(c)-k*Math.sin(c)),z:Math.sin(b)*Math.sin(c)+k*Math.cos(c)}}
@@ -162,12 +162,14 @@ function vicino([lo,la],px){const g=alta||bassa,P=g.pts,k=Math.cos(la*RAD),lim=p
 export const centro=id=>paesi.get(id);
 export const posizione=id=>{const p=paesi.get(id);return p&&proietta(p.lon,p.lat)};
 
+let via=false;if(navigator.maxTouchPoints){addEventListener('blur',()=>via=true);for(const e of['focus','pointerdown','pageshow'])addEventListener(e,()=>via=false,true)}document.addEventListener('visibilitychange',()=>via=document.hidden);
 function ciclo(t){requestAnimationFrame(ciclo);
  if(volo){const k=Math.max(0,Math.min(1,(t-volo.t)/volo.ms)),e=k<0?0:k<.5?4*k*k*k:1-(-2*k+2)**3/2,a=volo.a;vista.lon=a.lon+volo.d*e;vista.lat=a.lat+(volo.lat-a.lat)*e;
   const alto=Math.min(1,Math.hypot(volo.d,volo.lat-a.lat)/70)*Math.log(Math.max(1,Math.min(a.zoom,volo.zoom)));vista.zoom=Math.exp(Math.log(a.zoom)+(Math.log(volo.zoom)-Math.log(a.zoom))*e-alto*Math.sin(Math.PI*e)*.8);if(k>=1)volo=null;sporco=true}
  else if(inerzia){vista.lon-=inerzia.x;vista.lat=lim(vista.lat+inerzia.y);inerzia.x*=.94;inerzia.y*=.94;if(Math.hypot(inerzia.x,inerzia.y)*R*RAD<.15)inerzia=null;sporco=true}
  // gira da solo solo a mondo intero, e riparte con calma qualche secondo dopo l'ultimo tocco
- if(gira&&!volo&&!inerzia&&!dita.size&&vista.zoom<1.2&&t-mano>3500){const d=Math.min(60,t-prima);passo=Math.min(1,passo+d/1400);vista.lon+=d*.0026*passo;sporco=true}else passo=0;prima=t;
+ // quando gira da solo bastano 30 disegni al secondo (gli schermi ne chiedono fino a 120), e si ferma mentre si esce dal gioco
+ if(gira&&!volo&&!inerzia&&!dita.size&&vista.zoom<1.2&&t-mano>3500){if(via)return void(prima=t);if(!sporco&&t-prima<30)return;const d=Math.min(60,t-prima);passo=Math.min(1,passo+d/1400);vista.lon+=d*.0026*passo;sporco=true}else passo=0;prima=t;
  const vivo=(puntino&&t-puntino.t<700)||(su3&&(Math.abs(su3.meta-su3.h)>.004||su3.fm-su3.f>.004))||onda||scossa||scintille.length;if(!sporco&&!vivo)return;sporco=false;
  if(grigio!=grigioM){grigio+=Math.sign(grigioM-grigio)*Math.min(.06,Math.abs(grigioM-grigio));sporco=true}
  if(vista.lon>180)vista.lon-=360;if(vista.lon<-180)vista.lon+=360;disegna(t)}
