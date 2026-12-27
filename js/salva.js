@@ -48,10 +48,10 @@ export function riprendi(C,fatto){const i=document.createElement('input');i.type
 
 // --- l'app ---
 let invito=null,aperto=null;const ANDROID=!APPLE&&/Android/i.test(navigator.userAgent),ora=()=>document.querySelector('#riparti[data-invito]');
-// Chrome concede il tasto che installa solo dopo mezzo minuto e un tocco: se arriva mentre si leggono i passi, li sostituisce
-addEventListener('beforeinstallprompt',e=>{e.preventDefault();invito=e;if(ora())invita(aperto)});addEventListener('appinstalled',()=>{invito=null;tutto();if(ora())installato(aperto)});
+// Chrome lascia installare solo dopo mezzo minuto e un tocco: il tasto si mostra subito, e se serve si aspetta (attendi)
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();invito=e;const r=ora();if(!r||r.dataset.invito!='attesa')return;navigator.userActivation?.isActive?premuto(aperto):invita(aperto,true)});addEventListener('appinstalled',()=>{invito=null;tutto();if(ora())installato(aperto)});
 export const siInstalla=()=>!APP&&(!!invito||APPLE||ANDROID);
-export function installa(C){if(invito&&!APPLE){const e=invito;invito=null;return e.prompt()}
+export function installa(C){if(!APPLE&&(invito||TASTO))return premuto();
  if(APPLE&&giocato(C))return portaACasa(C);chiedi('Metti il gioco sulla schermata Home',passi(),[['Ho capito']])}
 // iPhone e iPad: nessun sito puo' installarsi da solo, si possono solo mostrare i tasti da premere.
 // L'icona sulla Home puo' avere salvataggi suoi, e Safari cancella quelli dei siti che non si aprono da una settimana: meglio cominciare subito da li'
@@ -69,8 +69,15 @@ export async function accogli(C,nuovo,guida){if(APP||!APPLE&&!ANDROID||ANDROID&&
 // alla fine del giro guidato il tasto che installa di solito e' pronto: si propone una volta sola
 export function proponi(C){if(!ANDROID||APP||!invito||C.leggi('casa'))return;C.scrivi('casa',1);invita()}
 // la prima volta, prima del giro guidato
-export function invita(poi){aperto=poi;const segna=()=>document.getElementById('riparti').dataset.invito=1;
- if(ANDROID&&invito){chiedi('Installa il gioco','<p>Avrà la sua icona sul telefono, a schermo intero e <b>anche senza internet</b>. È gratis e ci vogliono pochi secondi.</p>',[['Installa',async()=>{const e=invito;if(!e)return poi?.();invito=null;try{await e.prompt();if((await e.userChoice).outcome=='accepted')return installato(poi)}catch{}poi?.()}],['Gioca qui lo stesso',poi]],true);return segna()}
+// i browser che sanno installare con un tasto (dentro Instagram e simili no: li' restano i passi a mano)
+const TASTO=ANDROID&&!DENTRO&&'onbeforeinstallprompt'in window;let pazienza=0;
+async function premuto(poi){aperto=poi;const e=invito;if(!e)return attendi(poi);invito=null;document.getElementById('riparti')?.remove();
+ try{await e.prompt();if((await e.userChoice).outcome=='accepted')return installato(poi)}catch{}poi?.()}
+function attendi(poi){chiedi('Preparo l\'installazione','<p>Ci vuole al massimo mezzo minuto. Resta su questa pagina: appena è pronto, ti basta un tocco.</p><i class="attesa"></i>',[['Gioca qui lo stesso',poi]],true);const r=document.getElementById('riparti');r.dataset.invito='attesa';r.querySelector('.btn').className='btn vuoto';
+ clearTimeout(pazienza);pazienza=setTimeout(()=>{if(r.isConnected)invita(poi,false,true)},40000)}
+// pronto: dopo l'attesa; amano: il tasto non e' arrivato, si mostrano i passi
+export function invita(poi,pronto,amano){aperto=poi;const segna=()=>document.getElementById('riparti').dataset.invito=1;
+ if(ANDROID&&!amano&&(invito||TASTO)){chiedi(pronto?'Tutto pronto!':'Installa il gioco','<p>Avrà la sua icona sul telefono, a schermo intero e <b>anche senza internet</b>. È gratis e ci vogliono pochi secondi.</p>',[['Installa',()=>premuto(poi)],['Gioca qui lo stesso',poi]],true);return segna()}
  chiedi('Metti il gioco sulla schermata Home',ANDROID?`<p>Così lo ritrovi subito, a schermo intero e <b>anche senza internet</b>.</p>${passi()}`:`<p>Così lo ritrovi subito e <b>non perdi i tuoi progressi</b>.</p>${passi()}`,[['Gioca qui lo stesso',poi]],true);document.querySelector('#riparti .btn').className='btn vuoto';segna()}
 // chi ha gia' giocato nel browser: prima salva il viaggio, poi lo riprende dall'icona. Si avvisa una volta sola
 export function portaACasa(C){const visto=()=>C.scrivi('casa',1);chiedi('Non perdere il tuo viaggio',`<p>Metti il gioco sulla schermata Home: nel browser il telefono può cancellare i tuoi progressi.</p><p>Prima salva il viaggio. Si apre un elenco: scegli <b>Salva su File</b>.</p>`,

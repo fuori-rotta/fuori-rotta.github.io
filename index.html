@@ -24,10 +24,10 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Fuori Rotta">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<link rel="icon" type="image/png" href="img/icona.png?v=53">
+<link rel="icon" type="image/png" href="img/icona.png?v=54">
 <link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/alegreya-sc-bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=53">
+<link rel="stylesheet" href="style.css?v=54">
 <script>
 // cookie bloccati: si gioca lo stesso, senza salvare
 try{localStorage.length}catch(e){var M=Object.create({getItem:function(k){return Object.prototype.hasOwnProperty.call(this,k)?this[k]:null},setItem:function(k,v){this[k]=String(v)},removeItem:function(k){delete this[k]},key:function(i){return Object.keys(this)[i]||null},get length(){return Object.keys(this).length}});try{Object.defineProperty(window,'localStorage',{value:M,configurable:true})}catch(e){}}
@@ -49,7 +49,7 @@ addEventListener('unhandledrejection',function(e){dillo(String(e.reason&&e.reaso
 <canvas id="segni" aria-hidden="true"></canvas>
 
 <main id="home" class="vista">
-  <h1 id="logo"><img src="img/titolo.webp?v=53" alt="Fuori Rotta" width="1000" height="468" fetchpriority="high"></h1>
+  <h1 id="logo"><img src="img/titolo.webp?v=54" alt="Fuori Rotta" width="1000" height="468" fetchpriority="high"></h1>
   <div class="scheda" id="pannello">
     <p class="motto">Trova il paese giusto. Meglio ancora, quello a cui non pensa nessuno.</p>
     <div class="livelli" id="livelli" role="group" aria-label="Chi gioca?"></div>
@@ -101,6 +101,6 @@ addEventListener('unhandledrejection',function(e){dillo(String(e.reason&&e.reaso
 <div id="viaggio" role="dialog" aria-label="Il mio viaggio" hidden></div>
 <div id="calendario" role="dialog" aria-label="Calendario delle spedizioni" hidden></div>
 <div id="avviso" role="status"></div>
-<script type="module" src="js/gioco.js?v=53"></script>
+<script type="module" src="js/gioco.js?v=54"></script>
 </body>
 </html>
