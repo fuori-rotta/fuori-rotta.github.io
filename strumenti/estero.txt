@@ -1732,3 +1732,19 @@
 @cs-beatles
 >HKG|I Beatles suonarono a Hong Kong nel giugno 1964, con un batterista di riserva: Ringo era malato.
 +CHN|HKG|
+@vs-omayyadi
+>GIB|Nel 711 il generale Tariq sbarcò proprio qui, per conquistare la Spagna. Gibilterra vuol dire "monte di Tariq".
++GBR|GIB|
+@ft-giovedisanto
+>VIR|Le Isole Vergini americane furono danesi fino al 1917. Il giovedì santo è rimasto festa, come in Danimarca.
++USA|VIR|
+@lg-votosedici
+>IMN|L'Isola di Man fece votare i sedicenni nel 2006: fu la prima dell'Europa occidentale.
+>GGY JEY|Si vota a 16 anni dal 2007. Il voto riguarda solo l'isola, che ha un parlamento suo.
++GBR|IMN|
+@ft-innocenti
+>PRI|A Hatillo, a Porto Rico, il 28 dicembre si gira in maschera su carri pieni di colori, facendo finta di rapire i bambini.
++USA|PRI|
+@ms-navi
+>GRL|Nel 1775, si racconta, trovarono davanti alla Groenlandia una nave ferma da anni nel ghiaccio, con l'equipaggio congelato al suo posto.
++DNK|GRL|

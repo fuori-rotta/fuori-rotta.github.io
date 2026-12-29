@@ -27104,3 +27104,849 @@
 <KHM|In Cambogia si paga quasi tutto in dollari americani, e il resto si riceve in riel. Ma la moneta ufficiale è solo il riel.
 <VEN|In Venezuela molti prezzi sono in dollari americani, perché i bolivar perdono valore ogni giorno. La moneta ufficiale però è il bolivar.
 <WSM|A Samoa c'è il tala: è la parola dollaro, detta alla samoana.
+@vs-mongoli|storia|t|dove arrivarono a cavallo i guerrieri mongoli|Nel Duecento, da Gengis Khan ai nipoti. Valgono anche le incursioni e i paesi di oggi.|In settant'anni i Mongoli misero insieme l'impero di terra più grande di sempre, con cavalli piccoli e archi potentissimi.|MNG CHN RUS UKR KAZ UZB IRN IRQ SYR TUR POL HUN KOR PRK *KGZ *TKM *TJK *AFG *PAK *IND *GEO *ARM *AZE *BLR *LTU *CZE *SVK *AUT *HRV *SRB *BGR *ROU *MDA *MNE *ALB *ISR *VNM *MMR *THA *IDN *JPN|Wikipedia, Mongol Empire
+>CHN|Kublai Khan, nipote di Gengis, conquistò tutta la Cina e mise la capitale a Pechino. È l'imperatore che incontrò Marco Polo.
+>RUS|I Mongoli attaccarono la Russia in inverno: i fiumi ghiacciati per loro erano strade. I principi russi pagarono tributi per più di due secoli.
+>UKR|Nel 1240 i Mongoli distrussero Kiev, una delle città più belle d'Europa. Un viaggiatore, anni dopo, ci contò appena duecento case.
+>KAZ|A Otrar, oggi in Kazakistan, un governatore fece uccidere i mercanti di Gengis Khan. Fu la scintilla che portò i Mongoli verso ovest.
+>UZB|Nel 1220 Gengis Khan prese Bukhara e Samarcanda. A Bukhara risparmiò il grande minareto, che è ancora in piedi.
+>IRN|I nipoti di Gengis Khan regnarono in Persia e diventarono musulmani. A Tabriz costruirono un osservatorio per le stelle.
+>IRQ|Nel 1258 i Mongoli presero Baghdad e distrussero le sue biblioteche. Si racconta che il Tigri diventò nero d'inchiostro.
+>SYR|Nel 1260 i Mongoli presero Aleppo e Damasco. Poi il Gran Khan morì, il grosso dell'esercito tornò indietro, e non riuscirono a tenerle.
+>TUR|Nel 1243 i Mongoli sconfissero i Turchi selgiuchidi a Köse Dağ. Da allora il sultano pagò tributo.
+>POL|A Cracovia ogni ora una tromba suona dalla torre e si ferma a metà. Ricorda il trombettiere colpito da una freccia mongola, dice la leggenda.
+>HUN|Nel 1241 i Mongoli devastarono l'Ungheria. Dopo, il re riempì il paese di castelli di pietra: erano gli unici che avevano resistito.
+>KOR|Il re di Corea scappò su un'isola: i Mongoli, grandi cavalieri, non sapevano combattere sul mare. Resistette quasi trent'anni.
+>PRK|I Mongoli invasero la Corea molte volte, scendendo da nord. La capitale di allora, Kaesong, oggi è in Corea del Nord.
+>KGZ|Anche le montagne del Kirghizistan entrarono nell'impero dei Mongoli. A Bishkek c'è ancora chi vive d'estate nelle yurte come loro.
+>TKM|Merv, sulla Via della Seta, era tra le città più grandi del mondo. I Mongoli la distrussero nel 1221, e non si riprese più.
+>TJK|A Khujand un capo resistette ai Mongoli su un'isola in mezzo al fiume. Quando non poté più, scappò di notte in barca.
+>AFG|A Bamiyan un nipote di Gengis Khan fu ucciso da una freccia. Il nonno, furioso, rase al suolo la città.
+>PAK|Un principe in fuga saltò a cavallo nel fiume Indo da una rupe. Gengis Khan, ammirato, vietò ai suoi arcieri di tirare.
+>IND|I Mongoli attaccarono più volte i sultani di Delhi, senza riuscire a restare. L'imperatore Babur, che discendeva da Gengis Khan, ci riuscì nel 1526.
+>GEO|I Mongoli arrivarono in Georgia quasi per caso, inseguendo un re in fuga. Batterono i cavalieri georgiani e tornarono per restare.
+>ARM|I nobili armeni si arresero ai Mongoli. Più a sud, invece, un re armeno andò fino in Mongolia per farseli amici.
+>AZE|Nelle pianure dell'Azerbaigian i Mongoli portavano i cavalli a passare l'inverno: l'erba era ottima.
+>BLR|I Mongoli mandarono spedizioni anche in Bielorussia. La maggior parte delle sue foreste, però, fu risparmiata.
+>LTU|Boschi e paludi: per i cavalli mongoli la Lituania era un incubo. Fecero incursioni, ma non la conquistarono mai.
+>CZE|I Mongoli attraversarono la Moravia nel 1241, di passaggio dalla Polonia all'Ungheria.
+>SVK|Nel 1241 i Mongoli passarono dalla Slovacchia di oggi, che era Ungheria. Il castello di Bratislava resistette.
+>AUT|Nel 1242 i Mongoli arrivarono vicino a Vienna. Poi il Gran Khan morì, e tornarono a casa per scegliere il nuovo.
+>HRV|I Mongoli inseguirono il re d'Ungheria fino alla costa croata. Lui si salvò su un'isola: loro non avevano navi.
+>SRB|I Mongoli passarono dalla Serbia nel 1242, tornando a est dopo aver devastato l'Ungheria.
+>BGR|Tornando a est, nel 1242, i Mongoli costrinsero anche la Bulgaria a pagare tributo.
+>ROU|Nel 1241 i Mongoli entrarono in Transilvania dai passi dei Carpazi e bruciarono le città.
+>MDA|La Moldavia restò per circa un secolo sotto l'Orda d'Oro, la parte dell'impero mongolo più vicina all'Europa.
+>MNE|Inseguendo il re d'Ungheria, nel 1242 i Mongoli arrivarono fino a Cattaro, sul mare.
+>ALB|I Mongoli arrivarono fino all'Albania del nord nel 1242. È uno dei punti più lontani toccati in Europa.
+>ISR|Nel 1260, ad Ain Jalut, i Mamelucchi d'Egitto batterono i Mongoli. Fu la battaglia che li fermò.
+>VNM|I vietnamiti piantarono pali con la punta di ferro nel fiume. Quando la marea scese, nel 1288, le navi mongole ci restarono infilzate.
+>MMR|I Mongoli di Kublai Khan invasero la Birmania. Marco Polo racconta che i loro cavalli avevano paura degli elefanti da guerra.
+>THA|Attorno al 1300 i Mongoli combatterono contro il regno di Lanna, nel nord della Thailandia, senza riuscire a prenderlo.
+>IDN|Nel 1293 i Mongoli sbarcarono a Giava. Un principe li usò contro il suo nemico, poi cacciò anche loro.
+>JPN|I Mongoli sbarcarono in Giappone due volte, e due volte un tifone distrusse le navi. I giapponesi lo chiamarono kamikaze, vento divino.
+>MNG|Gengis Khan nacque qui, e qui, pare, è sepolto. La tomba la cercano ancora: chi lo sapeva non lo disse mai.
+<EGY|I Mongoli in Egitto non arrivarono. Mandarono una lettera di minacce: il sultano fece tagliare la testa ai messaggeri e li fermò più a nord.
+<ITA|In Italia i Mongoli non arrivarono. Ma un genovese e due veneziani, i Polo, andarono da loro.
+@vs-ottomani|storia|t|che è stato, almeno in parte, dell'Impero ottomano|Anche per poco. Durò dal 1299 al 1922.|L'impero dei sultani di Istanbul durò più di seicento anni e arrivò alle porte di Vienna.|TUR GRC BGR ALB SRB BIH EGY SYR IRQ LBN ISR HUN ROU *MKD *KOS *MNE *HRV *CYP *JOR *SAU *YEM *KWT *QAT *LBY *TUN *DZA *SDN *ERI *SOM *UKR *MDA *GEO *ARM *AZE *RUS *SVK *IRN *ITA|Wikipedia, Ottoman Empire
+>TUR|Nel palazzo Topkapi di Istanbul il sultano poteva spiare i ministri da una finestrella con la grata. Non sapevano mai se c'era.
+>GRC|La Grecia restò ottomana per quasi quattro secoli. Dentro il Partenone c'era una moschea, poi una polveriera, che nel 1687 esplose.
+>BGR|La Bulgaria fu ottomana per quasi cinquecento anni. Tornò libera nel 1878.
+>ALB|Scanderbeg, l'eroe albanese, era stato allevato dal sultano. Poi si ribellò, e gli tenne testa per venticinque anni.
+>SRB|A Niš c'è una torre fatta con i teschi dei ribelli serbi: la costruirono gli Ottomani nel 1809 per spaventare gli altri.
+>BIH|Il ponte di Mostar lo fece costruire Solimano il Magnifico. Distrutto nel 1993, è stato rifatto con la pietra della stessa cava.
+>EGY|Gli Ottomani presero l'Egitto nel 1517. Tre secoli dopo un loro ufficiale, Mehmet Ali, se lo tenne per sé e per i suoi figli.
+>SYR|La Siria fu ottomana per quattro secoli. Da Damasco partiva ogni anno la grande carovana per la Mecca.
+>IRQ|Per l'Iraq gli Ottomani litigarono con la Persia per generazioni. Baghdad cambiò padrone più volte.
+>LBN|Sulle montagne del Libano gli Ottomani lasciavano comandare i signori del posto, basta che pagassero le tasse.
+>ISR|Le mura della città vecchia di Gerusalemme, quelle che si vedono oggi, le fece costruire Solimano il Magnifico.
+>HUN|A Budapest si fa ancora il bagno nelle terme costruite dai Turchi nel Cinquecento, sotto la stessa cupola.
+>ROU|La costa rumena sul Mar Nero fu ottomana per secoli. I principi dell'interno, invece, pagavano un tributo e si governavano da soli.
+>MKD|A Skopje c'è ancora il vecchio bazar ottomano, con le botteghe, i bagni e le moschee.
+>KOS|In Kosovo, nel 1389, gli Ottomani vinsero una battaglia in cui morirono tutti e due i capi: il sultano e il principe serbo.
+>MNE|Gli Ottomani presero le valli del Montenegro. In cima alle montagne, però, non riuscirono mai a comandare davvero.
+>HRV|Una parte della Croatia fu ottomana per circa 150 anni. Dubrovnik, invece, pagava il sultano per restare libera.
+>CYP|Gli Ottomani presero Cipro a Venezia nel 1571. Nel 1878 la passarono agli inglesi.
+>JOR|In Giordania passava la ferrovia ottomana per Medina. Lawrence d'Arabia la faceva saltare in aria: certi vagoni sono ancora nel deserto.
+>SAU|I sultani erano i custodi della Mecca e di Medina, e ne andavano fierissimi. Ogni anno ci mandavano oro e un tappeto prezioso.
+>YEM|Lo Yemen era ottomano, ma sulle montagne le tribù non smisero mai di ribellarsi. I Turchi lo chiamavano il cimitero dei soldati.
+>KWT|Il Kuwait era sotto l'Impero ottomano, almeno sulla carta. Nel 1899 lo sceicco si accordò in segreto con gli inglesi.
+>LBY|L'Italia prese la Libia agli Ottomani nel 1911. In quella guerra, per la prima volta, delle bombe caddero da un aereo.
+>TUN|La Tunisia diventò ottomana nel Cinquecento, strappata agli spagnoli. Poi i governatori fecero sempre più di testa loro.
+>DZA|Algeri, ottomana, era la base dei corsari del Barbarossa. Tra i prigionieri ci fu anche Cervantes, l'autore di Don Chisciotte.
+>SDN|Il Sudan lo conquistò l'Egitto, che era ottomano, a partire dal 1820. Khartum nacque allora.
+>ERI|Il porto di Massaua, in Eritrea, fu ottomano dal Cinquecento. Nella città vecchia si vedono ancora le case con i balconi di legno.
+>SOM|Il porto di Zeila, nel nord della Somalia, fu ottomano. Da lì passavano il caffè e gli schiavi.
+>UKR|La Crimea obbediva al sultano. Rossolana, una ragazza rapita in Ucraina e venduta schiava, diventò la moglie di Solimano il Magnifico.
+>MDA|Le fortezze sul fiume Dniestr, come Bender, erano ottomane. Un re di Svezia ci si rifugiò per anni.
+>GEO|La parte ovest della Georgia fu ottomana. A Batumi, sul mare, lo restò fino al 1878.
+>ARM|L'Armenia di oggi fu contesa tra Ottomani e Persiani, che se la strapparono più volte.
+>AZE|Alla fine del Cinquecento gli Ottomani presero Baku ai Persiani. La tennero solo pochi anni.
+>RUS|La fortezza di Azov, in Russia, era ottomana. Pietro il Grande per prenderla dovette prima costruirsi una flotta.
+>SVK|Il castello di Fiľakovo e altri della Slovacchia del sud furono ottomani. Nel 1663 ne nacque addirittura una provincia.
+>IRN|Gli Ottomani presero più volte Tabriz, la vecchia capitale persiana. Non riuscirono mai a tenerla a lungo.
+>ITA|Nel 1480 gli Ottomani presero Otranto, in Puglia, e ci restarono un anno. I teschi degli 800 martiri sono ancora in cattedrale.
+>QAT|In Qatar gli Ottomani arrivarono nel 1871. Nel 1893 gli uomini degli Al Thani li sconfissero, togliendo l'acqua alla loro fortezza.
+<AUT|L'Austria no. Gli Ottomani assediarono Vienna due volte, nel 1529 e nel 1683, e due volte tornarono indietro.
+<MLT|Malta no: nel 1565 seimila difensori resistettero per mesi a un esercito enorme. La capitale prende il nome dal loro capo, La Valette.
+<MAR|Il Marocco è l'unico paese arabo del Nord Africa che non fu mai ottomano.
+@vs-genova|storia|r|dove i Genovesi avevano una colonia o un quartiere tutto loro|Tra il Medioevo e il Settecento. Valgono i paesi di oggi.|Genova era piccola, ma i suoi mercanti avevano porti e banchi dal Mar Nero all'Atlantico.|ITA FRA GRC TUR ESP *UKR *CYP *ISR *LBN *SYR *TUN *ROU *GEO *RUS *PAN *EGY *MCO *BEL|Wikipedia, Genoese colonies
+>ITA|I Genovesi comandavano anche in Sardegna: Castelsardo la fondarono i Doria. Nell'isola di San Pietro si parla ancora ligure.
+>FRA|La Corsica fu di Genova per quasi cinquecento anni. Nel 1768 la passò alla Francia: un anno dopo, lì, nacque Napoleone.
+>GRC|L'isola di Chio fu genovese per più di due secoli. Ci facevano affari d'oro con il mastice, la resina che si mastica.
+>TUR|La torre di Galata, a Istanbul, la costruirono i Genovesi nel 1348. Quel quartiere, di là dall'acqua, era una città tutta loro.
+>ESP|A Siviglia e Cadice i banchieri genovesi prestavano soldi ai re di Spagna. Anche l'oro d'America finiva spesso nelle loro tasche.
+>UKR|Caffa, in Crimea, era la più grande colonia di Genova. Da lì, nel 1347, le navi portarono in Italia la peste nera.
+>CYP|Nel 1373 i Genovesi presero Famagosta, il porto più ricco di Cipro. La tennero per novant'anni.
+>ISR|Ad Acri i Genovesi e i Veneziani avevano quartieri vicini. Litigarono così tanto che ne venne fuori una guerra.
+>LBN|Biblo, in Libano, fu per quasi due secoli della famiglia Embriaco, di Genova.
+>SYR|I Genovesi aiutarono i crociati a prendere Antiochia e le città della costa. In cambio chiesero case, chiese e niente tasse.
+>TUN|L'isola di Tabarca, in Tunisia, era dei Genovesi, che ci pescavano il corallo. Alcuni si trasferirono in Sardegna, e fondarono Carloforte.
+>ROU|I Genovesi avevano porti alle foci del Danubio, in Romania. Compravano grano, miele e cera.
+>GEO|I Genovesi avevano una base a Sukhumi, sul Mar Nero. C'era perfino un vescovo cattolico.
+>RUS|Alla Tana, vicino alla foce del Don, i Genovesi compravano pellicce, storioni e schiavi. Più a est c'era solo la steppa.
+>PAN|A Panama i Genovesi avevano in mano il commercio degli schiavi, nel Seicento. Era la porta tra i due oceani.
+>EGY|Ad Alessandria d'Egitto i Genovesi avevano un palazzo con magazzini, letti e forno. Di notte, le porte le chiudevano da fuori.
+>MCO|La fortezza di Monaco la costruirono i Genovesi nel 1215. Nel 1297 Francesco Grimaldi ci entrò vestito da frate, e la sua famiglia è ancora lì.
+>BEL|A Bruges c'è ancora la casa dei mercanti genovesi, del 1399. Oggi ci trovi il museo delle patatine fritte.
+<HRV|La Croazia era la costa dei Veneziani, i grandi rivali di Genova. Marco Polo, forse, fu catturato dai Genovesi proprio lì davanti.
+<LBY|A Tripoli i Genovesi arrivarono nel 1355, ma per saccheggiarla. Poi la rivendettero.
+@vs-voc|storia|r|dove aveva una base la Compagnia olandese delle Indie|Quella delle Indie orientali, tra il 1602 e il 1799. Valgono i paesi di oggi.|È stata la prima società al mondo a vendere azioni a tutti. Aveva navi, soldati e perfino il diritto di fare la guerra.|NLD IDN IND LKA ZAF JPN MYS TWN *THA *MUS *IRN *BGD *VNM *KHM *YEM *CHN *MMR *IRQ *OMN *MOZ *MDG|Wikipedia, Dutch East India Company
+>NLD|Ad Amsterdam nacque la prima borsa del mondo, proprio per vendere le azioni della Compagnia. Le comprarono anche delle domestiche.
+>IDN|La capitale della Compagnia era Batavia, oggi Giacarta. Per avere tutta la noce moscata, gli olandesi sterminarono la gente delle isole Banda.
+>IND|In India la Compagnia comprava stoffe di cotone dipinte. In Europa fecero impazzire tutti: erano leggere e non stingevano.
+>LKA|La fortezza di Galle, sul mare, è olandese. Nel 2004 le sue mura fermarono lo tsunami.
+>ZAF|Città del Capo nacque nel 1652 come orto della Compagnia: serviva a dare verdura fresca ai marinai, che morivano di scorbuto.
+>JPN|Per due secoli gli unici europei ammessi in Giappone furono gli olandesi, chiusi su un'isoletta artificiale a Nagasaki.
+>MYS|Nel 1641 gli olandesi presero Malacca ai portoghesi. Il loro palazzo rosso è ancora in piazza.
+>TWN|Gli olandesi tennero un pezzo di Taiwan per quasi quarant'anni. Li cacciò Koxinga, un pirata diventato eroe.
+>THA|Ad Ayutthaya, capitale del Siam, la Compagnia comprava pelli di cervo: ai giapponesi servivano per le armature.
+>MUS|Gli olandesi diedero a Mauritius il nome del loro principe Maurizio. In pochi decenni sparì il dodo, che viveva solo lì.
+>IRN|Dalla Persia la Compagnia portava via la seta. La sua base era Bandar Abbas, sul Golfo.
+>BGD|Dal Bengala la Compagnia portava via seta e mussola, un cotone così sottile che lo chiamavano "aria tessuta".
+>VNM|La Compagnia aveva una base a Hanoi per comprare la seta. A un certo punto si mise anche in mezzo a una guerra, e la perse.
+>KHM|In Cambogia, nel 1643, il re fece uccidere l'inviato della Compagnia. Gli olandesi risposero con le navi, e furono sconfitti.
+>CHN|A Canton la Compagnia comprava tè e porcellane. Le navi affondate ne sono ancora piene, e ogni tanto finiscono all'asta.
+>MMR|In Birmania la Compagnia restò circa quarant'anni. Vendeva stoffe indiane e comprava stagno, avorio e lacca.
+>YEM|A Mokha, nello Yemen, gli olandesi scoprirono il caffè. Poi si misero a coltivarlo a Giava, e gli arabi persero il monopolio.
+>IRQ|A Bassora, in Iraq, la Compagnia vendeva spezie ai mercanti delle carovane. Aprì e chiuse più volte: troppi litigi con i governatori.
+>OMN|A Mascate, in Oman, gli olandesi restarono solo tre anni, dal 1672 al 1675.
+>MOZ|Dove oggi c'è Maputo, la capitale del Mozambico, gli olandesi costruirono un forte nel 1721. Febbri e pirati li cacciarono in nove anni.
+>MDG|In Madagascar la Compagnia aprì una base nel 1642, per comprare riso e schiavi. Durò quattro anni.
+<AUS|In Australia le navi della Compagnia arrivarono per prime, tra gli europei. Ma trovarono deserto, e non aprirono nessuna base.
+<PRT|I portoghesi erano i rivali: la Compagnia nacque per portargli via le spezie.
+@vs-templari|storia|t|dove i Templari avevano un castello o una casa|Tra il 1119 e il 1312. Valgono i paesi di oggi.|Erano monaci e soldati insieme. Inventarono qualcosa di simile agli assegni: versavi i soldi a Londra e li ritiravi a Gerusalemme.|FRA GBR ITA ESP PRT ISR DEU *CYP *SYR *LBN *HRV *HUN *IRL *TUR *POL *CZE *JOR *BEL *GRC|Wikipedia, Knights Templar
+>FRA|Venerdì 13 ottobre 1307 il re di Francia fece arrestare tutti i Templari in una notte. Doveva loro un sacco di soldi.
+>GBR|La chiesa rotonda dei Templari è ancora nel centro di Londra. È finita anche nel Codice da Vinci.
+>ITA|I Templari avevano case in tutta Italia, soprattutto vicino ai porti: da Brindisi e Barletta partivano le navi per la Terra Santa.
+>ESP|Un re d'Aragona lasciò in eredità il suo regno ai Templari e ad altri due ordini. I nobili non ci pensarono nemmeno.
+>PRT|In Portogallo i Templari cambiarono solo nome. La loro croce rossa finì sulle vele delle navi degli esploratori.
+>ISR|I Templari avevano la sede a Gerusalemme, dove una volta sorgeva il tempio di Salomone. Il nome viene da lì.
+>DEU|Il quartiere di Tempelhof, a Berlino, era dei Templari. Il nome gli è rimasto, e per anni l'ha portato anche un aeroporto.
+>CYP|I Templari comprarono l'intera isola di Cipro da Riccardo Cuor di Leone. Dopo un anno la restituirono: troppe rivolte.
+>SYR|Tartus, in Siria, era una fortezza dei Templari. Fu una delle ultime che lasciarono, nel 1291.
+>LBN|A Sidone, in Libano, i Templari resistettero nel castello sul mare fino al 1291. Poi scapparono di notte in nave.
+>HRV|I Templari avevano fortezze anche in Croazia, come quella di Klis, sopra Spalato.
+>HUN|I Templari combatterono con gli ungheresi contro i Mongoli, nel 1241. Morirono quasi tutti.
+>TUR|Nel sud della Turchia i Templari difendevano i passi di montagna. Il castello di Baghras fu il loro per più di un secolo.
+>POL|I Templari ebbero case nella Polonia di oggi, vicino al fiume Oder. Alcune loro cappelle sono ancora in piedi.
+>CZE|I Templari arrivarono anche in Boemia, e a Praga. Attorno alle loro case, ancora oggi, si raccontano storie di fantasmi.
+>IRL|In Irlanda ci sono paesi che si chiamano Templetown o Templetogher. In certi casi il nome ricorda proprio le case dei Templari.
+>BEL|Nelle Fiandre i Templari ebbero terre e case fin dall'inizio: gliele regalavano i conti, che partivano per le crociate.
+>JOR|Nel 1166 un signore crociato entrò nei Templari e portò in dote la città di Amman, oggi capitale della Giordania.
+>GRC|I Templari ebbero per qualche anno il castello di Lamia, in Grecia. Se lo presero dopo la quarta crociata.
+<MLT|Malta è l'isola degli altri cavalieri, gli Ospitalieri. Arrivarono due secoli dopo la fine dei Templari.
+<CHE|In Svizzera una leggenda dice che i Templari in fuga inventarono le banche. Gli storici non ci credono.
+@vs-omayyadi|storia|r|dove comandò il califfo di Damasco|Il primo grande impero arabo, quello degli Omayyadi, tra il 661 e il 750. Valgono i paesi di oggi.|In un secolo gli arabi conquistarono un impero più largo di quello romano. Lo governavano da Damasco.|SYR IRQ SAU EGY ESP PRT TUN MAR IRN *JOR *LBN *ISR *DZA *LBY *YEM *OMN *ARE *KWT *BHR *QAT *PAK *AFG *UZB *TKM *TJK *ARM *AZE *GEO *FRA *TUR|Wikipedia, Umayyad Caliphate
+>SYR|La grande moschea di Damasco la fece costruire un califfo nel 705. Dentro, si dice, c'è la testa di Giovanni Battista.
+>IRQ|L'Iraq era la provincia più ricca e più ribelle del califfo. A Karbala fu ucciso il nipote di Maometto: da lì nacquero gli sciiti.
+>SAU|Maometto era nato qui, ma i califfi si spostarono a Damasco. La Mecca restò il cuore della religione, non del potere.
+>EGY|L'Egitto dava il grano all'impero. Il primo canale tra il Nilo e il Mar Rosso lo riaprirono proprio gli arabi.
+>ESP|Gli arabi sbarcarono in Spagna nel 711. Quando i califfi di Damasco caddero, un principe scappò a Cordova e ricominciò da lì.
+>PRT|Il nome dell'Algarve, la costa del sud del Portogallo, è arabo: vuol dire "l'occidente".
+>TUN|A Kairouan, fondata nel 670, c'è la moschea più antica del Nord Africa. Le colonne vengono da Cartagine.
+>MAR|L'uomo che guidò lo sbarco in Spagna, Tariq, partì dal Marocco. Gibilterra vuol dire "monte di Tariq".
+>IRN|In Iran i persiani diventarono musulmani, ma si tennero la loro lingua. Oggi la scrivono con le lettere arabe.
+>JOR|Nel deserto della Giordania c'è un castello dove i califfi si facevano il bagno caldo, con le pareti dipinte di donne e di stelle.
+>LBN|Ad Anjar, in Libano, restano strade e portici di una città costruita dai califfi omayyadi. Durò poche decine d'anni.
+>ISR|La Cupola della Roccia di Gerusalemme, con il tetto d'oro, la fece costruire un califfo di Damasco nel 691.
+>DZA|In Algeria una regina berbera, la Kahina, fermò gli arabi per anni. La chiamavano la profetessa.
+>LBY|Gli arabi attraversarono la Libia per andare a conquistare il resto del Nord Africa. Tripoli fu tra le prime a cadere.
+>YEM|Molti dei soldati che arrivarono fino in Spagna erano partiti dallo Yemen.
+>OMN|L'Oman stava ai margini dell'impero: monti e deserto da una parte, mare dall'altra. Si ribellò spesso.
+>ARE|Le terre degli Emirati obbedivano al califfo di Damasco. Allora si viveva di perle, pesca e datteri.
+>KWT|Anche la costa del Kuwait era del califfo di Damasco. La città arrivò mille anni dopo.
+>BHR|Il Bahrein si convertì all'islam quando Maometto era ancora vivo. Poi passò sotto i califfi di Damasco.
+>QAT|Il Qatar, sotto i califfi, era famoso per i cavalli e i cammelli.
+>PAK|Nel 711, l'anno dello sbarco in Spagna, gli arabi conquistarono anche la valle dell'Indo. Il generale aveva 17 anni, dicono.
+>AFG|Gli arabi presero Herat e Balkh, ma sulle montagne attorno a Kabul si fermarono. Come tanti altri dopo di loro.
+>TKM|Merv, in Turkmenistan, era la base degli arabi in Oriente. Da lì partì la rivolta che fece cadere i califfi di Damasco.
+>TJK|Anche il Tagikistan finì ai bordi dell'impero arabo. L'ultimo re della zona fu crocifisso nel 722.
+>ARM|L'Armenia fu sottomessa dagli arabi attorno al 700, ma restò cristiana.
+>AZE|Gli arabi arrivarono fino al Mar Caspio e chiamarono la regione Arran. L'islam in Azerbaigian arrivò con loro.
+>GEO|A Tbilisi un emiro arabo comandò per quasi quattrocento anni, ben oltre la fine dei califfi di Damasco.
+>FRA|Narbona, in Francia, fu araba per quarant'anni. Carlo Martello fermò gli arabi a Poitiers, nel 732.
+>TUR|L'ultimo califfo omayyade spostò la capitale a Harran, oggi in Turchia. Costantinopoli, invece, resistette a due assedi.
+>UZB|Gli arabi presero Samarcanda nel 712. Decenni dopo, lì, impararono dai cinesi a fare la carta.
+<ITA|L'Italia no: la Sicilia fu araba, ma un secolo dopo, con altri signori, quelli di Kairouan.
+@vs-guevara|storia|r|dove è stato Che Guevara|In moto da ragazzo, in guerra o in visita. Contano i viaggi raccontati da Wikipedia.|Era un medico argentino. Il suo giro in moto dell'America lo cambiò, e diventò il volto più stampato sulle magliette del mondo.|ARG CUB BOL MEX CHL PER COL *VEN *ECU *PAN *CRI *NIC *HND *SLV *GTM *USA *URY *COD *COG *DZA *GHA *GIN *MLI *BEN *TZA *EGY *MAR *SDN *SYR *PAK *IND *LKA *MMR *THA *IDN *JPN *SRB *GRC *SGP *CHN *PRK *RUS *CZE *HUN *DEU *IRL *BRA *ESP *CHE *FRA *HRV|Wikipedia, Che Guevara
+>ARG|Che Guevara nacque a Rosario. "Che" in Argentina è come il nostro "ehi": lo diceva sempre, e diventò il suo nome.
+>CUB|A Cuba Che Guevara vinse la rivoluzione con Fidel Castro. Poi diresse la banca centrale, e firmava le banconote solo "Che".
+>BOL|In Bolivia Che Guevara fu catturato e ucciso nel 1967, nella scuola di un villaggio. Oggi lì c'è un museo.
+>MEX|In Messico Che Guevara conobbe Fidel Castro, una sera del 1955. Partirono per Cuba in 82, su una barca da dodici posti.
+>CHL|In Cile la moto di Che Guevara, chiamata la Poderosa, si ruppe per sempre. Continuò in autostop.
+>PER|In Perù Che Guevara lavorò in un lebbrosario sul Rio delle Amazzoni. La sera del suo compleanno attraversò il fiume a nuoto.
+>COL|Che Guevara arrivò in Colombia su una zattera, regalo dei malati di un lebbrosario. Si chiamava Mambo-Tango.
+>VEN|In Venezuela finì il viaggio in moto di Che Guevara. L'amico Alberto restò a lavorare, lui tornò a casa a laurearsi.
+>ECU|In Ecuador Che Guevara restò senza soldi. Decise lì di andare in Guatemala, dove c'era una rivoluzione da vedere.
+>PAN|A Panama Che Guevara passò nel 1953 e pubblicò un articolo sulle rovine di Machu Picchu.
+>CRI|In Costa Rica Che Guevara passava le serate in un caffè con esuli di mezza America. Era il 1953.
+>NIC|In Nicaragua Che Guevara passò in autostop nel 1953, sotto la pioggia.
+>HND|Che Guevara attraversò l'Honduras nel 1953, diretto in Guatemala.
+>SLV|Che Guevara passò dal Salvador nel 1953, tra un autostop e l'altro.
+>GTM|In Guatemala, nel 1954, Che Guevara vide cadere il governo con un colpo di stato aiutato dagli americani. Lì decise da che parte stare.
+>USA|Nel 1964 Che Guevara parlò all'ONU, a New York. Da fuori qualcuno sparò un colpo di bazooka contro il palazzo: finì nel fiume.
+>URY|In Uruguay, nel 1961, Che Guevara ringraziò gli americani per lo sbarco fallito alla Baia dei Porci: "ci ha rafforzati".
+>COD|Nel 1965 Che Guevara andò in Congo a guidare una rivolta. Il suo diario comincia così: "Questa è la storia di un fallimento".
+>COG|Che Guevara passò anche dall'altro Congo, a Brazzaville, nel suo giro africano del 1965.
+>DZA|Ad Algeri, nel 1965, Che Guevara fece il suo ultimo discorso in pubblico. Criticò perfino l'Unione Sovietica.
+>GIN|Che Guevara passò dalla Guinea nel suo giro d'Africa, all'inizio del 1965.
+>MLI|Che Guevara visitò il Mali tra la fine del 1964 e il 1965, poco prima di sparire dalla scena.
+>BEN|Che Guevara passò dal Benin nel 1965. Allora si chiamava Dahomey.
+>TZA|Dalla Tanzania Che Guevara attraversò di nascosto il lago Tanganica per andare in Congo. Si era fatto rasare per non farsi riconoscere.
+>EGY|In Egitto Che Guevara andò più volte a trovare il presidente Nasser, che gli sconsigliò l'avventura in Congo.
+>MAR|In Marocco Che Guevara fece una delle tappe del giro del 1959, quando rappresentava la nuova Cuba.
+>SYR|In Siria Che Guevara passò nel 1959: allora era unita all'Egitto, in un solo stato.
+>PAK|Che Guevara andò in Pakistan nel 1959, mandato da Castro a cercare amici per Cuba.
+>IND|In India Che Guevara incontrò il primo ministro Nehru, nel 1959. Voleva vendere zucchero cubano.
+>LKA|In Sri Lanka, nel 1959, Che Guevara piantò un albero di mogano in una piantagione. È ancora lì.
+>MMR|In Birmania Che Guevara passò nel 1959, nel giro che fece per la nuova Cuba.
+>THA|La Thailandia fu una delle tappe asiatiche di Che Guevara nel 1959.
+>IDN|A Giacarta Che Guevara fu ricevuto da Sukarno, il presidente. Avevano in comune una rivoluzione appena vinta.
+>JPN|In Giappone, nel 1959, Che Guevara andò a Hiroshima. Scrisse alla moglie una cartolina commossa.
+>GRC|La Grecia fu una tappa del giro di Che Guevara nel 1959.
+>SGP|Che Guevara passò da Singapore nel 1959, tra una visita e l'altra in Asia.
+>CHN|In Cina, nel 1960, Che Guevara incontrò Mao. Tornò a casa con un contratto: la Cina avrebbe comprato lo zucchero cubano.
+>PRK|Che Guevara andò in Corea del Nord nel 1960. Disse che era un modello da seguire per Cuba.
+>RUS|A Mosca, nel 1960, Che Guevara stette sul palco della Piazza Rossa, vicino a Krusciov.
+>CZE|Dopo il Congo, nel 1966, Che Guevara si nascose per mesi in una villa vicino a Praga.
+>HUN|L'Ungheria fu tra i paesi comunisti visitati da Che Guevara alla fine del 1960.
+>DEU|Nella Germania Est, nel 1960, Che Guevara firmò un accordo commerciale. L'interprete, Tania, anni dopo lo seguì in Bolivia.
+>IRL|Che Guevara aveva antenati irlandesi, i Lynch. Nel 1965 festeggiò san Patrizio in un pub di Limerick.
+>GHA|Che Guevara fu in Ghana nel gennaio del 1965, ai tempi del presidente Nkrumah, che sognava un'Africa unita.
+>BRA|Nel 1961 il presidente del Brasile diede a Che Guevara la medaglia più importante. Scoppiò uno scandalo, e sei giorni dopo si dimise.
+>ESP|Nel 1959 Che Guevara si fermò a Madrid, dove comandava il dittatore Franco. Fece un giro in centro e andò a vedere una plaza de toros.
+>CHE|Nel 1964 Che Guevara parlò a una conferenza dell'ONU a Ginevra. Era arrivato in divisa, come sempre.
+>FRA|Che Guevara passò da Parigi, e andò al Louvre. Parlava bene il francese: gliel'aveva insegnato la madre.
+>HRV|Nel 1959 Che Guevara andò a trovare Tito sulle isole Brioni, davanti a Pola, dove il presidente teneva anche gli animali dello zoo.
+>SRB|Nel 1959 Che Guevara andò in Jugoslavia. A Belgrado lo portarono a vedere fabbriche e cantieri.
+>SDN|Nel 1959 Che Guevara passò anche da Khartum, in un giro di tre mesi per cercare amici alla nuova Cuba.
+@vs-hansa|storia|r|che aveva una città o una base della Lega anseatica|L'alleanza di mercanti del Baltico, tra il Duecento e il Seicento. Valgono i paesi di oggi.|Circa 200 città di mercanti si misero insieme e diventarono più forti dei re. La Lufthansa prende il nome da lì.|DEU NOR POL SWE BEL NLD GBR EST LVA *RUS *LTU *DNK|Wikipedia, Hanseatic League
+>DEU|Lubecca era la regina dell'Hansa. Amburgo e Brema lo scrivono ancora sulle targhe delle auto: HH vuol dire "città anseatica di Amburgo".
+>NOR|Le case di legno colorate di Bergen erano dei mercanti tedeschi. Vivevano solo tra uomini, e gli era vietato sposarsi.
+>POL|Danzica si arricchì con l'Hansa: da lì partiva il grano per tutta Europa. La sua gru medievale sul fiume è ancora in piedi.
+>SWE|Visby, sull'isola di Gotland, era una delle città più ricche del Baltico. Le mura del Duecento girano ancora tutto intorno.
+>BEL|A Bruges i mercanti dell'Hansa compravano stoffe. Si trovavano davanti alla locanda dei Van der Beurse: da lì, forse, la parola "borsa".
+>NLD|Deventer, Zwolle, Kampen: in Olanda molte città dell'Hansa si chiamano ancora così, e ogni anno fanno una festa insieme.
+>GBR|A Londra i mercanti dell'Hansa avevano un quartiere recintato, lo Steelyard. Non pagavano le stesse tasse degli inglesi, che li odiavano.
+>EST|A Tallinn i mercanti tedeschi avevano la loro farmacia: è aperta dal Quattrocento, sempre nello stesso posto.
+>LVA|A Riga c'è la Casa delle Teste Nere, dove i mercanti scapoli dell'Hansa facevano festa. Forse lì ci fu uno dei primi alberi di Natale.
+>RUS|A Novgorod i mercanti dell'Hansa compravano pellicce e cera. Per dormire si chiudevano in una chiesa di pietra, con i cani fuori.
+>LTU|A Kaunas l'Hansa aprì una base nel Quattrocento, per comprare cera e pellicce dalle foreste.
+>DNK|I pescatori delle coste danesi prendevano montagne di aringhe, e l'Hansa ci metteva il sale. Fecero affari e guerre insieme.
+<FIN|La Finlandia commerciava con l'Hansa, soprattutto da Turku, ma non c'era nessuna base.
+<ISL|In Islanda i mercanti di Amburgo andavano a comprare pesce secco. Una base dell'Hansa, però, non ci fu mai.
+@lg-corona|parole|t|dove la moneta si chiama corona o scellino|Oggi, non una volta.|Le corone vanno al nord, gli scellini in Africa: li portarono gli inglesi, che poi li abolirono a casa loro.|SWE NOR DNK KEN *CZE *ISL *TZA *UGA *SOM|Wikipedia, Crown e Shilling
+>SWE|La Svezia stampò le prime banconote d'Europa, nel 1661. Oggi in tanti negozi le corone di carta non le vogliono più: solo carta o telefono.
+>NOR|Sulle corone norvegesi non ci sono facce, ma il mare: una nave vichinga, un faro, un merluzzo.
+>KEN|In Kenya gli scellini si mandano col telefono, anche con quelli vecchi a tasti. Lo fanno quasi tutti dal 2007, prima di noi.
+>CZE|Sulla corona ceca c'è il leone con due code. Una birra al bar, spesso, costa meno dell'acqua.
+>ISL|Sulle monete islandesi ci sono i pesci: merluzzo, delfini, un granchio. È quello che ha dato da mangiare all'isola.
+>TZA|Sulle banconote della Tanzania ci sono gli animali: il leone, il rinoceronte, l'elefante e il bufalo.
+>UGA|In Uganda c'è una banconota da 50.000 scellini, con i gorilla. Vale poco più di dieci euro.
+>SOM|In Somalia gli scellini valgono così poco che si va a fare la spesa con le mazzette. Molti ormai pagano col telefono.
+>DNK|Alcune monete danesi hanno un buco in mezzo, come una ciambella. L'euro non lo vogliono: hanno votato no nel 2000.
+<AUT|In Austria lo scellino c'era: è sparito nel 2002, con l'euro.
+<SVK|In Slovacchia la corona c'era fino al 2008. Poi è arrivato l'euro.
+<EST|In Estonia si pagava in corone fino al 2010. Poi è arrivato l'euro.
+<GBR|In Inghilterra gli scellini sono spariti nel 1971. Prima ce ne volevano venti per una sterlina.
+@lg-sterlina|parole|r|dove la moneta si chiama lira o sterlina|In inglese è sempre la stessa parola: pound, cioè libbra.|La lira nacque con Carlo Magno: era una libbra d'argento, da dividere in 240 denari.|GBR TUR EGY LBN *SYR *SDN *SSD|Wikipedia, Pound
+>GBR|La sterlina è la moneta più vecchia ancora in uso: ha più di 1.200 anni. In origine valeva una libbra d'argento.
+>TUR|La lira turca nel 2005 si è tolta sei zeri. Il giorno prima, un caffè costava più di un milione.
+>EGY|Sulla lira egiziana da un lato si legge in arabo, con le moschee, dall'altro in inglese, con i faraoni.
+>LBN|Dal 2019 la lira libanese ha perso quasi tutto il suo valore. In molti negozi i prezzi sono in dollari.
+>SDN|Il Sudan cambiò la lira col dinaro, e dopo quindici anni tornò alla lira. Questione di politica, non di soldi.
+>SYR|La guerra ha mangiato la lira siriana: per un dollaro ne servivano più di diecimila. Nel 2026 le hanno tolto due zeri.
+>SSD|Il Sudan del Sud è nato nel 2011 e ha fatto subito la sua moneta. Sui biglietti c'è John Garang, l'eroe dell'indipendenza.
+<ITA|In Italia la lira c'era fino al 2002. Un caffè costava circa 1.500 lire.
+<IRL|In Irlanda la sterlina c'era fino al 2002, con un'arpa sopra. Poi è arrivato l'euro.
+<ISR|In Israele la lira c'era fino al 1980. Poi è arrivato lo shekel, il nome che si legge anche nella Bibbia.
+<CYP|A Cipro la lira c'era fino al 2007. Poi è arrivato l'euro.
+<MLT|A Malta la lira c'era fino al 2007. Poi è arrivato l'euro.
+@lg-votosedici|strano|t|dove si vota per il Parlamento prima dei 18 anni|A 16 o 17 anni, tutti, senza condizioni.|Quasi ovunque si vota a 18 anni. In pochi paesi si comincia prima, quando ancora non si può guidare.|AUT BRA ARG CUB GRC *MLT *ECU *NIC *IDN *PRK *TLS|Wikipedia, Voting age
+>AUT|L'Austria nel 2007 è stata la prima dell'Unione Europea a far votare a 16 anni.
+>BRA|In Brasile a 16 anni puoi votare, se vuoi. Dai 18 ai 70 invece devi: chi non va paga una multa.
+>ARG|In Argentina a 16 anni il voto è libero, dai 18 è obbligatorio. Lo hanno deciso nel 2012.
+>CUB|A Cuba si vota a 16 anni. Ma il partito ammesso è uno solo.
+>GRC|In Grecia si vota nell'anno in cui si compiono 17 anni.
+>MLT|A Malta nel 2018 hanno abbassato l'età a 16 anni per tutto. Si può anche fare il sindaco.
+>ECU|In Ecuador a 16 anni si può votare, dai 18 si deve.
+>NIC|In Nicaragua si vota a 16 anni dagli anni Ottanta: tra chi aveva fatto la rivoluzione c'erano tanti ragazzini.
+>IDN|In Indonesia si vota a 17 anni. E se ti sposi prima, voti anche prima.
+>PRK|In Corea del Nord si vota a 17 anni, ma sulla scheda c'è un nome solo.
+>TLS|A Timor Est si vota a 17 anni. Dopo, il dito si bagna nell'inchiostro, così nessuno vota due volte.
+<DEU|In Germania a 16 anni si vota per i comuni, per alcune regioni e per l'Europa. Per il Parlamento tedesco servono i 18.
+<GBR|In Scozia e in Galles a 16 anni si vota per il parlamento locale. Per quello di Londra, a dicembre 2026, serviva ancora averne 18.
+<BEL|In Belgio a 16 anni si vota per l'Europa. Per il parlamento belga servono i 18.
+<EST|In Estonia a 16 anni si vota per il comune. Per il parlamento servono i 18.
+<CYP|A Cipro il voto a 17 anni è già deciso, ma parte da luglio 2027.
+<NPL|In Nepal nel 2025 i ragazzi hanno fatto cadere il governo e gli avevano promesso il voto a 16 anni. Per ora servono i 18.
+@vs-dakar|sport|r|dove è passato il rally Dakar|La gara di auto, moto e camion nel deserto, dal 1979 in poi.|Doveva finire a Dakar, in Senegal. Poi si è spostata in Sud America, e adesso in Arabia. Il nome è rimasto.|FRA SEN MLI NER DZA MRT ARG SAU ESP *CHL *PER *BOL *MAR *LBY *TUN *EGY *ZAF *PRT *BFA *CIV *GIN *SLE *TCD *CAF *CMR *GAB *COG *AGO *NAM *PRY|Wikipedia, Dakar Rally
+>FRA|La prima Dakar partì da Parigi il 26 dicembre 1978. L'aveva inventata un pilota che si era perso nel deserto, in moto.
+>SEN|La Dakar finiva sulla spiaggia del Lago Rosa, vicino a Dakar: un lago salato che certi giorni sembra davvero rosa.
+>MLI|Nel 1986, in Mali, una tempesta di sabbia fece cadere l'elicottero del fondatore della Dakar, Thierry Sabine. Morì con altri quattro.
+>NER|In Niger la Dakar attraversava il Ténéré. In mezzo c'era un albero solo, a centinaia di chilometri dagli altri: un camion lo buttò giù.
+>DZA|Nel 1982 il figlio di Margaret Thatcher, in gara alla Dakar, si perse nel deserto dell'Algeria. Lo ritrovarono dopo sei giorni.
+>MRT|Nel 2008 la Dakar fu annullata il giorno prima della partenza: in Mauritania c'era il rischio di attentati. Da allora non è più tornata lì.
+>ARG|Dal 2009 la Dakar si corse in Sud America. A Buenos Aires, alla partenza, andavano a vederla in centinaia di migliaia.
+>SAU|Dal 2020 la Dakar si corre in Arabia Saudita. Si attraversa anche il Quarto Vuoto, il deserto di sabbia più grande del mondo.
+>ESP|La Dakar partì anche da Granada e da Barcellona. E uno spagnolo, Carlos Sainz, l'ha vinta a 61 anni: è il papà del pilota di Formula 1.
+>CHL|In Cile la Dakar attraversava l'Atacama, il deserto più secco del mondo, e una duna altissima che finisce quasi in città, a Iquique.
+>PER|Nel 2019 la Dakar si corse tutta in Perù: era la prima volta in un paese solo. Quasi tutta sabbia.
+>BOL|In Bolivia la Dakar passò sul Salar de Uyuni, a 3.600 metri: una distesa di sale bianca, dove si perde il senso delle distanze.
+>MAR|In Marocco la Dakar affrontava le pietre dell'Atlante, prima di arrivare alla sabbia.
+>LBY|La Dakar passò dalla Libia per la prima volta nel 1989. Ci tornò più volte, per le sue dune enormi.
+>TUN|Nel 2003 la Dakar partì da Marsiglia, prese la nave e ripartì dalla Tunisia. Il traguardo era in Egitto, sul Mar Rosso.
+>EGY|Nel 2000 la Dakar partì da Dakar e finì al Cairo, sotto le piramidi. Quell'anno il nome era giusto al contrario.
+>ZAF|Nel 1992 il traguardo della Dakar era a Città del Capo: tutta l'Africa, da cima a fondo.
+>PRT|Nel 2006 e nel 2007 la Dakar partì da Lisbona. Pioggia e fango, tre giorni prima del deserto.
+>BFA|La Dakar passò più volte dal Burkina Faso, quando si chiamava ancora Alto Volta.
+>CIV|Nel 1984 la Dakar allungò il giro fino in Costa d'Avorio: dopo la sabbia, la foresta.
+>GIN|La Dakar passò dalla Guinea: strade rosse, guadi e fango invece delle dune.
+>SLE|Nel 1984 la Dakar arrivò fino in Sierra Leone. Fu il giro più a sud, prima di quello del 1992.
+>TCD|La Dakar attraversò il Ciad nel 1992, andando da Parigi a Città del Capo.
+>CAF|La Repubblica Centrafricana vide la Dakar una volta sola, nel 1992. Correvano verso Città del Capo.
+>CMR|Nel 1992 la Dakar attraversò il Camerun, tra piste di terra e foresta.
+>GAB|In Gabon la Dakar passò nel 1992, in mezzo alla foresta. Le auto affondavano nel fango.
+>COG|Nel 1992, a Pointe-Noire, in Congo, la Dakar salì su una nave: così saltava un pezzo di strada fino in Angola.
+>AGO|In Angola la Dakar passò nel 1992, in una pausa della guerra civile.
+>NAM|In Namibia la Dakar passò nel 1992: strade di ghiaia lisce, si correva fortissimo.
+>PRY|Nel 2017 la Dakar partì da Asunción, in Paraguay, con quaranta gradi.
+<BRA|In Brasile la Dakar non è mai passata, anche se ha girato mezzo Sud America.
+<JOR|In Giordania la Dakar doveva passare nel 2021. Poi arrivò il Covid, e restò tutta in Arabia.
+<ITA|In Italia la Dakar non è mai passata. Ma gli italiani l'hanno vinta più volte in moto, con Orioli e Meoni.
+@ft-sangiovanni|feste|t|dove si accendono i falò per san Giovanni o per la notte di mezza estate|Tra il 20 e il 24 giugno, più o meno. Contano i paesi raccontati da Wikipedia.|È la notte più corta dell'anno. I falò ci sono da prima della Chiesa, che ci ha messo sopra san Giovanni.|ITA ESP PRT FRA SWE FIN NOR DNK EST LVA LTU POL UKR BLR RUS DEU AUT IRL GBR *BEL *GRC *BGR *ROU *HUN *SRB *SVN *HRV *CZE *SVK *ALB *MLT *CAN *BRA *PRY *USA|Wikipedia, Midsummer
+>ITA|San Giovanni è il patrono di Firenze, Torino e Genova: fuochi in piazza e in cielo. In quella notte si raccolgono le noci per il nocino.
+>ESP|Ad Alicante, per san Giovanni, bruciano statue di cartapesta alte come palazzi. Poi i pompieri bagnano tutti con gli idranti.
+>PRT|A Porto, la notte di san Giovanni, ci si dà martellate in testa per strada. Il martello è di plastica e fischia.
+>FRA|In Francia i falò di san Giovanni si fanno ancora nei paesi. Sui Pirenei gli uomini scendono dalle montagne con le torce accese.
+>SWE|In Svezia si balla attorno a un palo di fiori facendo le rane. Le ragazze mettono sette fiori sotto il cuscino per sognare il futuro marito.
+>FIN|In Finlandia le città si svuotano: tutti in riva al lago, con sauna e falò sull'acqua. Il sole quasi non tramonta.
+>NOR|Ad Ålesund, in Norvegia, costruiscono una torre di casse di legno alta come un palazzo, e la bruciano in mare.
+>DNK|In Danimarca sul falò si mette una strega di paglia. Si dice che voli via verso una montagna in Germania.
+>EST|In Estonia si salta il fuoco per avere fortuna. Le coppie vanno nel bosco a cercare il fiore della felce, che non esiste.
+>LVA|In Lettonia si passa la notte svegli, con una corona di foglie di quercia, birra e formaggio. E qualcuno, all'alba, corre nudo.
+>LTU|In Lituania chi si chiama Giovanni, quella notte, trova la porta di casa decorata di foglie di quercia.
+>POL|In Polonia le ragazze mettono nel fiume corone di fiori con una candela. Chi la ripesca, dice la tradizione, le sposerà.
+>UKR|In Ucraina le coppie saltano il falò tenendosi per mano. Se le mani non si staccano, l'amore durerà.
+>BLR|In Bielorussia è la notte di Kupala: si cerca nel bosco il fiore della felce, che nessuno ha mai trovato.
+>RUS|In Russia la notte di Ivan Kupala ci si bagna nei fiumi e si salta il fuoco. In certi posti si tirano secchiate d'acqua ai passanti.
+>DEU|In Baviera i falò si accendono in cima alle montagne: di notte si vede tutta la catena illuminata.
+>AUT|In Austria, attorno al solstizio, i fuochi sulle montagne disegnano croci, cuori e animali. In Tirolo è Patrimonio UNESCO.
+>IRL|In Irlanda i falò della vigilia di san Giovanni si fanno soprattutto a ovest. La cenere, una volta, si spargeva nei campi.
+>GBR|In Cornovaglia accendono i falò uno dopo l'altro, da una collina all'altra. A Stonehenge, invece, si aspetta l'alba in migliaia.
+>BEL|In Belgio i fuochi di san Giovanni si accendono ancora in alcuni paesi. Attorno si balla e si beve birra.
+>GRC|In Grecia sul falò di san Giovanni si bruciano le corone di fiori del Primo maggio. Poi lo si salta tre volte.
+>BGR|In Bulgaria, per san Giovanni, si raccolgono le erbe all'alba: ne servono 77 e mezza, per tutte le malattie più una senza nome.
+>ROU|In Romania è la notte delle Sânziene, fate buone. Le ragazze tirano corone di fiori gialli sul tetto: se restano su, ci si sposa.
+>HUN|In Ungheria le ragazze saltavano il fuoco di san Giovanni mentre gli altri guardavano: da come saltavi, capivano chi avresti sposato.
+>SRB|In Serbia san Giovanni si festeggia il 7 luglio. Si dice che il sole, quel giorno, si fermi tre volte per la meraviglia.
+>SVN|In Slovenia è la notte di Kres. Se tieni in tasca i semi della felce, capisci che cosa dicono gli animali.
+>HRV|In Croazia la notte di san Giovanni si saltano i falò. A Karlovac due rive del fiume fanno a gara a chi fa il più grande.
+>CZE|In Cechia le ragazze raccoglievano nove fiori diversi, li mettevano sotto il cuscino e sognavano il futuro marito.
+>SVK|In Slovacchia i falò di san Giovanni si accendono sulle colline. I ragazzi facevano roteare scope in fiamme.
+>ALB|Un frate tedesco raccontò i falò di san Giovanni degli albanesi già nel 1482.
+>MLT|A Malta san Giovanni era una delle feste più grandi dei Cavalieri: era il loro patrono. Si accendevano i fuochi davanti alle case.
+>CAN|In Québec il 24 giugno è festa nazionale: concerti e falò enormi, tutti vestiti di blu e bianco.
+>BRA|In Brasile giugno è un mese di feste: falò, balli di campagna, mais e vestiti a quadri con le toppe. E lì è inverno.
+>PRY|In Paraguay, per san Giovanni, camminano a piedi nudi sulle braci. E si gioca a calcio con una palla infuocata.
+>USA|A Porto Rico, la notte di san Giovanni, si va in spiaggia e a mezzanotte ci si butta in mare all'indietro. Più volte, per scacciare la sfortuna.
+<ISL|In Islanda i falò si fanno a Capodanno. Per san Giovanni, dice la leggenda, le mucche parlano.
+@ft-valpurga|feste|t|dove il 30 aprile è la notte delle streghe|È la notte di Valpurga. Contano i paesi dell'elenco di Wikipedia.|Si diceva che le streghe volassero a ballare su una montagna. Per tenerle lontane si accendevano grandi fuochi.|DEU CZE SWE FIN EST *LVA *LTU *NLD *SVK *SVN *HUN *AUT|Wikipedia, Walpurgis Night
+>DEU|Le streghe tedesche si trovavano sul monte Brocken. Oggi ci salgono migliaia di persone, travestite da streghe e diavoli.
+>CZE|In Cechia il 30 aprile bruciano una strega di paglia in cima a una collina. Se il fumo è nero, dicono: ecco che vola via.
+>SWE|In Svezia accendono falò e cantano alla primavera. A Uppsala gli studenti scendono il fiume su zattere costruite da loro, e affondano.
+>FIN|A Helsinki la sera del 30 aprile gli studenti mettono un berretto bianco a una statua. Poi tutti in strada, con frittelle e spumante.
+>EST|In Estonia il 30 aprile si gira per la città vestiti da strega. A Tartu gli studenti fanno festa fino all'alba.
+>LVA|In Lettonia, quella notte, si proteggevano le stalle con rami di sorbo: le streghe rubavano il latte alle mucche.
+>LTU|In Lituania c'è addirittura una Collina delle Streghe, vicino al mare: un bosco pieno di streghe e diavoli scolpiti nel legno.
+>NLD|Sull'isola olandese di Texel il 30 aprile bruciano mobili vecchi e legna, a decine di falò: scacciano il freddo, più che le streghe.
+>SVK|In Slovacchia le streghe si temevano anche a dicembre. Il 30 aprile però si accendevano fuochi, e si piantava l'albero di maggio.
+>SVN|In Slovenia il 30 aprile si accendono grandi falò sulle colline. Oggi più per il Primo maggio che per le streghe.
+>HUN|In Ungheria appendevano rami di sambuco alle case, perché le streghe non entrassero.
+>AUT|In Austria il 30 aprile è la notte degli scherzi: spariscono cancelli, zerbini e panchine, e si ritrovano in giro per il paese.
+<GBR|Nel Regno Unito la notte delle streghe è Halloween. Il 30 aprile, a Edimburgo, si accendono invece i fuochi di Beltane.
+<ITA|In Italia le streghe si trovavano a Benevento, sotto un noce. Ma il 30 aprile non è la loro festa.
+@ft-lucia|feste|t|dove santa Lucia è una festa sentita|Il 13 dicembre. Contano i paesi raccontati da Wikipedia.|Il vecchio calendario era sbagliato, e il 13 dicembre cadeva proprio nella notte più lunga: per questo Lucia porta la luce.|SWE ITA NOR DNK FIN HRV HUN *MLT *LCA *ESP *VEN *CZE *DEU *AUT|Wikipedia, Saint Lucy's Day
+>SWE|La mattina del 13 dicembre, in Svezia, una ragazza entra al buio con una corona di candele in testa e porta i dolci allo zafferano.
+>ITA|A Verona, Bergamo e Brescia i regali li porta santa Lucia, con l'asinello. Guai a farsi trovare svegli: ti tira la cenere negli occhi.
+>NOR|In Norvegia, la notte di santa Lucia, nessuno doveva lavorare. Se no arrivava Lussi, una strega, giù dal camino.
+>DNK|In Danimarca la prima processione di santa Lucia si fece nel 1944, sotto i nazisti: portare la luce era una protesta silenziosa.
+>FIN|In Finlandia ogni anno votano la Lucia del paese. Con la corona di candele scende la scalinata della cattedrale di Helsinki.
+>HRV|In Croazia il giorno di santa Lucia si semina il grano in un piattino. A Natale è verde, e ci si mette in mezzo una candela.
+>HUN|In Ungheria da santa Lucia a Natale si costruiva uno sgabello, un pezzo al giorno. Salendoci sopra in chiesa, riconoscevi le streghe.
+>MLT|A Malta il 13 dicembre è anche festa della Repubblica. E il paese di Santa Luċija porta il nome della santa.
+>LCA|È l'unico paese del mondo con il nome di una donna vera: santa Lucia. Il 13 dicembre è la festa nazionale, piena di lanterne.
+>ESP|A Mollerussa, in Spagna, per santa Lucia fanno una gara di vestiti di carta. Lucia è la patrona delle sarte.
+>VEN|A Mucuchíes, sulle Ande del Venezuela, santa Lucia è la patrona del paese.
+>CZE|In Cechia, il 13 dicembre, giravano le Lucie: donne in bianco con un becco lungo di legno. Controllavano che nessuno filasse.
+>DEU|In Baviera, a Fürstenfeldbruck, i bambini costruiscono casette di carta, ci mettono una candela e le lasciano andare sul fiume.
+>AUT|In Austria, per santa Lucia, si piantava il grano in una ciotola: se a Natale era alto, il raccolto sarebbe stato buono.
+@ft-patrizio|feste|t|dove san Patrizio si festeggia con una parata o una grande festa|Il 17 marzo. Contano i paesi raccontati da Wikipedia.|Gli irlandesi sono partiti per tutto il mondo e si sono portati dietro il patrono, il verde e la birra.|IRL GBR USA CAN AUS NZL ARG DEU *JPN *KOR *MLT *NOR *RUS *ESP *CHE *MEX *LTU *MYS *ZAF *BIH|Wikipedia, Saint Patrick's Day
+>IRL|San Patrizio non era irlandese: era nato in Gran Bretagna, e in Irlanda ci arrivò come schiavo, rapito dai pirati.
+>GBR|In Irlanda del Nord il 17 marzo è festa. A Londra la parata finisce in Trafalgar Square.
+>USA|A Chicago, per san Patrizio, colorano di verde un fiume intero. La polverina è arancione, e la ricetta è segreta.
+>CAN|A Montreal la parata di san Patrizio si fa ogni anno dal 1824. In mezzo alla neve, spesso.
+>AUS|In Australia san Patrizio si festeggia dai tempi dei galeotti irlandesi. A loro, quel giorno, il governatore dava doppia razione.
+>NZL|La Nuova Zelanda è il paese dove il 17 marzo arriva prima. Ad Auckland la Sky Tower diventa verde.
+>ARG|A Buenos Aires, per san Patrizio, chiudono una strada del centro e si balla fino al mattino. In Argentina vive la quinta comunità irlandese del mondo.
+>DEU|A Monaco di Baviera la parata di san Patrizio si fa dal 1996. Con la birra, lì, erano già pratici.
+>JPN|A Tokyo la prima parata di san Patrizio è del 1992. Sfilano giapponesi con il kilt e i cani lupo irlandesi.
+>KOR|A Seul gli irlandesi festeggiano san Patrizio dal 1976. Si balla per strada, con le cornamuse.
+>MLT|A Malta san Patrizio lo portarono i soldati irlandesi dell'esercito inglese. Oggi si festeggia nei pub di San Giuliano.
+>NOR|A Oslo la parata di san Patrizio si fa dal 2000. Si vedono sfilare vichinghi vestiti di verde.
+>RUS|A Mosca la prima parata di san Patrizio è del 1992, poco dopo la fine dell'Unione Sovietica.
+>ESP|In Galizia, nel nord della Spagna, san Patrizio lo sentono un po' loro: hanno le cornamuse e si dicono celti.
+>CHE|In Svizzera san Patrizio si festeggia nei pub irlandesi. A Zurigo ce n'è uno costruito in Irlanda e portato lì a pezzi.
+>MEX|Il Messico ricorda il battaglione San Patrizio: irlandesi che nel 1846 lasciarono l'esercito americano per combattere con i messicani.
+>LTU|A Vilnius, il 17 marzo, colorano di verde il fiume Vilnia, come a Chicago.
+>MYS|A Kuala Lumpur c'è un club di san Patrizio dal 1925. Ogni anno fanno un gran ballo, elegantissimo.
+>BIH|A Sarajevo c'è una piccola comunità irlandese che organizza ogni anno la festa di san Patrizio.
+>ZAF|In Sudafrica gli irlandesi arrivarono nell'Ottocento, molti come soldati o in cerca d'oro. San Patrizio lo festeggiano ancora.
+@ft-ringraziamento|feste|t|dove si festeggia un Giorno del Ringraziamento|Date diverse, anche senza tacchino. Contano i paesi raccontati da Wikipedia.|Nasce per dire grazie del raccolto. Gli americani ci hanno aggiunto tacchino, football e shopping.|USA CAN JPN NLD DEU *LBR *LCA *GRD *BRA *AUS *GBR|Wikipedia, Thanksgiving
+>USA|Ogni anno il presidente degli Stati Uniti "grazia" un tacchino, che finisce in una fattoria. Gli altri 46 milioni no.
+>CAN|In Canada il Ringraziamento è a ottobre, non a novembre: fa freddo prima, e il raccolto finisce prima.
+>JPN|In Giappone il 23 novembre si ringraziano i lavoratori. I bambini portano disegni ai poliziotti e ai pompieri.
+>NLD|A Leida, in Olanda, i padri pellegrini vissero undici anni prima di partire per l'America. Il giorno del Ringraziamento si trovano in una chiesa.
+>DEU|In Germania si ringrazia per il raccolto in ottobre. In chiesa si portano zucche, pane e una corona fatta di spighe.
+>LBR|La Liberia fu fondata da schiavi liberati tornati dall'America. Il Ringraziamento se lo portarono dietro: pollo e casseruola di fagiolini.
+>LCA|A Saint Lucia il Ringraziamento è il primo lunedì di ottobre. In origine si ringraziava se non era passato un uragano.
+>GRD|A Grenada il 25 ottobre si ringrazia per lo sbarco americano del 1983. I soldati raccontarono del tacchino, e la gente glielo cucinò.
+>BRA|In Brasile il Ringraziamento lo volle un ambasciatore, tornato incantato dagli Stati Uniti. Pochi se ne ricordano.
+>AUS|Sull'isola di Norfolk, in Australia, il Ringraziamento lo portarono i balenieri americani. Si festeggia con torta di zucca e di banane.
+>GBR|In Inghilterra in autunno si ringrazia per il raccolto: a scuola i bambini portano cibo in scatola, da regalare ai poveri.
+@ft-innocenti|feste|t|dove gli scherzi si fanno il 28 dicembre invece del primo aprile|È il giorno dei Santi Innocenti.|Chi ci casca è un "innocente". I giornali, quel giorno, pubblicano una notizia falsa.|ESP MEX ARG COL CHL PER VEN ECU *BOL *PRY *URY *CUB *GTM *HND *SLV *NIC *CRI *PAN *DOM *PHL|Wikipedia, Massacre of the Innocents
+>ESP|A Ibi, in Spagna, il 28 dicembre un gruppo di uomini prende il comando del paese per un giorno, a colpi di uova e farina.
+>MEX|In Messico il 28 dicembre non prestare soldi a nessuno: per tradizione, quel giorno, chi li chiede può non restituirli.
+>ARG|In Argentina il 28 dicembre, a chi ci casca, si dice: "Che l'innocenza ti aiuti!"
+>COL|In Colombia il 28 dicembre i giornali si inventano una notizia. E a fine scherzo si dice: "Passala per innocente".
+>CHL|In Cile, a chi casca in uno scherzo il 28 dicembre, gridano: "È caduto per innocente!"
+>PER|In Perù lo scherzo del 28 dicembre è un classico anche in TV: i telegiornali ci mettono una notizia inventata.
+>VEN|In Venezuela il 28 dicembre girano i Pazzi: gruppi in maschera che ballano, scherzano e chiedono soldi per strada.
+>ECU|In Ecuador gli scherzi cominciano il 28 dicembre e durano fino al 6 gennaio, con sfilate in maschera.
+>PRY|In Paraguay il pesce d'aprile arriva con quattro mesi di anticipo. +
+>GTM|In Guatemala il 28 dicembre meglio non credere a niente. +
+>HND|In Honduras il giorno degli scherzi cade tra Natale e Capodanno. +
+>SLV|Ad Antiguo Cuscatlán, nel Salvador, il 28 dicembre c'è una grande sfilata di carri e pagliacci.
+>CRI|In Costa Rica gli scherzi del 28 dicembre cadono in piena festa: a San José ci sono le giostre e le corride senza sangue.
+>PHL|Le Filippine furono spagnole per tre secoli, e il giorno degli scherzi è rimasto quello. +
+>URY|Anche in Uruguay la data è quella spagnola, il 28 dicembre. +
+>CUB|Anche a Cuba la data degli scherzi è quella spagnola, il 28 dicembre. +
+>PAN|Anche a Panama la data è quella spagnola, il 28 dicembre. +
+>DOM|Anche nella Repubblica Dominicana la data è quella spagnola, il 28 dicembre. +
+>BOL|Anche in Bolivia la data è quella spagnola, il 28 dicembre. +
+>NIC|Anche in Nicaragua la data è quella spagnola, il 28 dicembre. +
+<BRA|In Brasile gli scherzi si fanno il primo aprile, come da noi: è il "giorno della bugia". Lì arrivarono i portoghesi, non gli spagnoli.
+<PRT|In Portogallo gli scherzi si fanno il primo aprile, come da noi: è il "giorno della bugia".
+@ft-morti|feste|t|dove il 2 novembre è festa e non si lavora|È il giorno dei morti.|Da noi si va al cimitero, ma il 2 novembre è un giorno di lavoro. Altrove si sta a casa.|BRA ECU BOL LTU *AGO *SLV *URY *HTI *TLS *VAT|Wikipedia, All Souls' Day e feste nazionali
+>BRA|In Brasile il 2 novembre si va al cimitero con i fiori. Si dice che quel giorno piova sempre: sono le lacrime dei morti.
+>ECU|In Ecuador il 2 novembre si beve la colada morada, viola di mais nero e frutti di bosco, con bamboline di pane.
+>BOL|In Bolivia si prepara la tavola per i morti con i loro piatti preferiti. Una settimana dopo, c'è chi porta in chiesa teschi veri con gli occhiali.
+>LTU|In Lituania il 2 novembre i cimiteri diventano un mare di candele. È festa dal 2020.
+>AGO|In Angola il 2 novembre si puliscono le tombe e si mangia insieme. È rimasto dai portoghesi.
+>SLV|Nel Salvador il 2 novembre si dipingono le croci di colori vivaci, e si mangiano dolci di zucca e di mais.
+>URY|In Uruguay il 2 novembre è festa, ma lo chiamano solo "giorno dei defunti": lo stato è separato dalla Chiesa dal 1919.
+>HTI|A Haiti il 2 novembre comanda Baron Samedi, spirito del cimitero, col cilindro e gli occhiali da sole. Si balla tra le tombe.
+>TLS|A Timor Est il 2 novembre quasi tutti tornano al paese per portare fiori e candele alle tombe di famiglia.
+>VAT|In Vaticano il 2 novembre gli uffici sono chiusi. Il papa, di solito, va a dire messa in un cimitero.
+<MEX|In Messico il giorno dei morti è la festa più famosa, con teschi di zucchero e fiori arancioni. Ma per la legge si lavora.
+<PHL|Nelle Filippine le famiglie dormono al cimitero. Ma il giorno di festa sicuro è il primo novembre.
+<ITA|In Italia il 2 novembre si lavora. Al cimitero si va soprattutto il giorno prima, che è festa.
+@ft-corpus|feste|r|dove il Corpus Domini è ancora festa e non si lavora|Il giovedì, sessanta giorni dopo Pasqua. Vale anche se è festa solo in una parte del paese.|In Italia era festa fino al 1977. Poi è stato spostato alla domenica, per lavorare un giorno in più.|AUT POL PRT DEU ESP BRA HRV *CHE *COL *BOL *DOM *LIE *MCO *SMR *VAT *GRD *HTI *TTO *LCA *SYC *GNQ *TLS *BIH|Wikipedia, Corpus Christi
+>AUT|In Austria, per il Corpus Domini, la processione si fa anche in barca, sui laghi del Salzkammergut.
+>POL|A Łowicz, in Polonia, per il Corpus Domini tutti si mettono i vestiti a righe di tutti i colori. Poi, ponte lungo.
+>PRT|In Portogallo tolsero la festa durante la crisi, nel 2013. Dopo tre anni la gente se l'è ripresa.
+>DEU|In Germania è festa solo dove ci sono molti cattolici. A Colonia la processione si fa in nave, sul Reno.
+>ESP|A Toledo, per il Corpus Domini, portano in giro un ostensorio alto tre metri, fatto anche con l'oro di Colombo.
+>BRA|In Brasile, per il Corpus Domini, le strade si coprono di tappeti di segatura colorata. La processione ci passa sopra.
+>HRV|In Croazia il Corpus Domini è festa dal 2001. Le bambine vestite di bianco lanciano petali.
+>CHE|In Svizzera dipende dal cantone. A Appenzell si sfila in costume e la strada è decorata con betulle.
+>COL|In Colombia il Corpus Domini si sposta sempre al lunedì: così il ponte è assicurato, per legge.
+>DOM|Nella Repubblica Dominicana il Corpus Domini è festa di giovedì, e non si può spostare come le altre.
+>SMR|A San Marino per il Corpus Domini sfilano anche i due Capitani Reggenti, che comandano per sei mesi.
+>VAT|Fu un papa a inventare il Corpus Domini, nel 1264, dopo il miracolo di Bolsena: un'ostia che sanguinava.
+>GRD|A Grenada il Corpus Domini è festa per tutti. I contadini dicevano che era il giorno giusto per piantare.
+>HTI|A Haiti il Corpus Domini, la Fête-Dieu, è festa dai tempi dei francesi.
+>TTO|A Trinidad e Tobago, per il Corpus Domini, si piantano semi nell'orto: dicono che crescano meglio.
+>SYC|Alle Seychelles, isole africane ma cattolicissime, il Corpus Domini è festa per tutti.
+>GNQ|La Guinea Equatoriale è l'unico paese africano dove si parla spagnolo. Dalla Spagna ha preso anche il Corpus Domini.
+>TLS|Timor Est è uno dei pochi paesi cattolici dell'Asia. Il Corpus Domini è festa di stato.
+>BIH|In Bosnia il Corpus Domini lo festeggiano i croati, che sono cattolici, e quel giorno possono stare a casa.
+>LCA|Saint Lucia passò di mano tra francesi e inglesi quattordici volte. Il Corpus Domini è rimasto dai francesi.
+>BOL|In Bolivia, per il Corpus Domini, si mangiano arachidi, canna da zucchero e dolcetti comprati per strada.
+>MCO|A Monaco la processione del Corpus Domini gira per la città vecchia, davanti al palazzo del principe.
+>LIE|In Liechtenstein, per il Corpus Domini, si ferma tutto il paese. Che poi è lungo 25 chilometri.
+<ITA|In Italia era festa fino al 1977. Adesso si celebra la domenica. A Genzano, però, coprono ancora la strada di fiori.
+<FRA|In Francia il Corpus Domini si celebra la domenica. Come festa lo cancellò Napoleone.
+@ft-giovedisanto|feste|r|dove il giovedì santo è già festa|Tre giorni prima di Pasqua.|Un po' ovunque arrivarono gli spagnoli, e un po' ovunque comandarono i danesi.|ESP MEX NOR DNK ARG COL PHL *ISL *CRI *SLV *GTM *HND *NIC *PRY *PER *URY *VEN *VAT|Wikipedia, Maundy Thursday
+>ESP|In Spagna il giovedì santo sfilano gli incappucciati con statue pesantissime. A Malaga, ogni anno, liberano anche un detenuto.
+>MEX|A Iztapalapa, a Città del Messico, la Passione la recitano in migliaia. Chi fa Gesù si allena mesi per portare la croce.
+>NOR|I norvegesi a Pasqua vanno in montagna a leggere gialli. Le case editrici li fanno uscire apposta, e finiscono anche sul cartone del latte.
+>DNK|In Danimarca il giovedì santo è festa, e si beve la birra di Pasqua: esce qualche settimana prima, con l'etichetta gialla.
+>ARG|In Argentina il giovedì santo c'è chi visita sette chiese in una sera. Molti ci vanno a piedi, in gruppo.
+>COL|A Popayán, in Colombia, le processioni si fanno di notte dal Cinquecento. Le portano a spalla, e solo chi eredita il posto.
+>PHL|Nelle Filippine, nella settimana santa, alcuni si fanno crocifiggere davvero, con i chiodi. La Chiesa non è d'accordo.
+>ISL|In Islanda il giovedì santo è festa, e quello stesso mese ce n'è un altro: il Primo giorno d'estate, spesso con la neve.
+>CRI|In Costa Rica, fino a pochi anni fa, il giovedì e il venerdì santo era vietato vendere alcolici.
+>SLV|A Sonsonate, nel Salvador, il giovedì santo gli uomini vestiti di viola tirano una statua di Gesù con le corde, per ore, in silenzio.
+>GTM|Ad Antigua, in Guatemala, le strade si coprono di tappeti di segatura e fiori. La processione li calpesta, e se ne fanno altri.
+>HND|A Comayagua, in Honduras, la notte del giovedì santo nessuno dorme: si fanno i tappeti di segatura per la mattina dopo.
+>NIC|In Nicaragua, nella settimana santa, il rito più seguito è la spiaggia: si svuotano gli uffici per una settimana.
+>PRY|In Paraguay il giovedì santo si prepara la chipa, una ciambella di manioca e formaggio. Il giorno dopo non si cucina.
+>PER|Ad Ayacucho, in Perù, la settimana santa dura dieci giorni. Finisce con i tori lasciati liberi nelle strade.
+>URY|In Uruguay si chiama Settimana del turismo: lo stato non nomina la Pasqua. E ci sono i rodei con i gauchos.
+>VEN|A Caracas, il mercoledì e il giovedì santo, migliaia di persone vestite di viola fanno la fila per un Cristo con la croce.
+>VAT|Il giovedì santo il papa lava i piedi a dodici persone. Papa Francesco andava a farlo nelle carceri.
+<ITA|In Italia il giovedì santo si lavora. Nelle scuole, però, di solito cominciano le vacanze.
+@ft-vigilia|feste|r|dove il 24 dicembre è festa per legge|Almeno da una certa ora in poi.|In mezza Europa il vero Natale è la cena della vigilia.|POL CZE SVK HUN BGR *EST *LVA *LTU *ISL *MNE *VEN *GTM *PHL *SLV|Wikipedia, Christmas Eve
+>POL|In Polonia la vigilia è festa solo dal 2025. A tavola si lascia un posto vuoto, per un ospite che arriva all'improvviso.
+>CZE|In Cechia a Natale si mangia la carpa. La comprano viva, e spesso passa qualche giorno nella vasca da bagno.
+>SVK|In Slovacchia la vigilia si butta un cucchiaio di dolce contro il soffitto. Più ne resta attaccato, più l'anno sarà buono.
+>HUN|In Ungheria la vigilia è festa solo dal 2024. A portare l'albero è Gesù Bambino, insieme agli angeli.
+>BGR|In Bulgaria la sera della vigilia si mangiano piatti senza carne, in numero dispari. Nel pane c'è nascosta una moneta.
+>EST|In Estonia, a mezzogiorno della vigilia, il presidente annuncia la pace di Natale. Si fa da più di 350 anni.
+>LVA|In Lettonia, per Natale, si trascinava un ceppo di casa in casa. Poi si bruciava, con dentro le disgrazie dell'anno.
+>LTU|In Lituania la vigilia si mangiano dodici piatti, uno per apostolo, senza carne né uova né latte. Sotto la tovaglia c'è il fieno.
+>ISL|In Islanda alle sei della vigilia suonano le campane, e comincia Natale. I regali sono libri: poi si va a letto a leggere.
+>MNE|In Montenegro il 24 è festa per i cattolici. Gli ortodossi fanno la vigilia il 6 gennaio, bruciando un ramo di quercia.
+>VEN|A Caracas si va alla messa di Natale con i pattini a rotelle. In certe strade, quella mattina, non passano le auto.
+>GTM|In Guatemala dal mezzogiorno della vigilia non si lavora. A mezzanotte tutto il paese spara i fuochi insieme.
+>PHL|Nelle Filippine il Natale comincia a settembre. La sera della vigilia si cena a mezzanotte, dopo la messa.
+>SLV|Nel Salvador la vigilia ci si veste a nuovo da capo a piedi. A mezzanotte botti, e panini col tacchino.
+<SWE|In Svezia per la legge non è festa, ma nessuno lavora. Alle tre tutti davanti alla TV, per un cartone di Paperino del 1958.
+<DNK|In Danimarca per la legge non è festa, ma è tutto chiuso. Dopo cena si balla in cerchio attorno all'albero.
+<FIN|In Finlandia per la legge non è festa piena, ma tutto chiude. Il pomeriggio si fa la sauna di Natale.
+<DEU|In Germania la mattina della vigilia si lavora. I negozi chiudono alle due.
+<ITA|In Italia la vigilia si lavora, almeno sulla carta. La sera però si mangia pesce.
+@ft-holi|feste|t|dove ci si tira polveri colorate per la festa di Holi|È la festa indù della primavera. Contano i paesi dell'elenco di Wikipedia.|Per un giorno non conta chi è ricco e chi è povero: diventano tutti verdi, rossi e blu.|IND NPL PAK BGD *MUS *FJI *GUY *SUR *TTO *JAM *ZAF *GBR *USA|Wikipedia, Holi
+>IND|In un paese vicino a Mathura, prima di Holi, le donne inseguono gli uomini col bastone. Loro si riparano con uno scudo.
+>NPL|In Nepal Holi dura due giorni: prima le montagne, il giorno dopo la pianura. Volano palloncini pieni d'acqua.
+>PAK|In Pakistan Holi la festeggiano gli indù, che vivono soprattutto nel sud. Si rompe anche una pentola appesa in alto, piena di burro.
+>BGD|In Bangladesh è la festa di primavera. All'università di Dacca gli studenti si dipingono la faccia a vicenda.
+>MUS|A Mauritius metà della gente ha antenati indiani, arrivati per tagliare la canna da zucchero. La sera prima di Holi si brucia una strega di paglia.
+>FJI|Alle Figi si chiama Phagua. La portarono i contadini indiani, e si festeggia cantando per ore, casa per casa.
+>GUY|In Guyana è festa nazionale: si chiama Phagwah. Si comincia con l'acqua, e si finisce con le polveri.
+>SUR|In Suriname Holi è festa nazionale. Nella stessa strada della capitale ci sono una moschea e una sinagoga, una accanto all'altra.
+>TTO|A Trinidad c'è una gara di canzoni fatte apposta per la festa. L'acqua colorata, viola, si spruzza con le bottiglie bucate.
+>JAM|In Giamaica gli indiani arrivarono nel 1845, dopo la fine della schiavitù. Holi è ancora la loro festa.
+>ZAF|A Durban vive una delle comunità indiane più grandi fuori dall'India. Ci ha lavorato da avvocato anche Gandhi.
+>GBR|A Leicester, in Inghilterra, tanti sono di origine indiana: per Holi un parco intero si riempie di colori.
+>USA|Nello Utah, vicino a un tempio Hare Krishna, per Holi arrivano decine di migliaia di ragazzi. Quasi tutti mormoni.
+<LKA|In Sri Lanka gli indù ci sono, ma vengono dal sud dell'India, dove Holi conta poco.
+@ft-ashura|feste|r|dove è festa per l'Ashura|È il decimo giorno dell'anno musulmano.|Per gli sciiti è il lutto più grande: ricordano Husayn, nipote di Maometto, ucciso a Karbala nel 680.|IRN IRQ PAK IND *LBN *BHR *BGD *DZA *SOM *GMB *SEN|Wikipedia, Ashura
+>IRN|In Iran, per l'Ashura, si recita per strada la morte di Husayn, con cavalli e costumi. Chi fa il cattivo a volte piange anche lui.
+>IRQ|A Karbala, dove Husayn fu ucciso, arrivano milioni di persone a piedi. Lungo la strada la gente offre da mangiare a tutti, gratis.
+>PAK|In Pakistan per l'Ashura è festa due giorni. In testa alla processione c'è un cavallo bianco senza cavaliere: è quello di Husayn.
+>IND|In India l'Ashura è festa nazionale. Si portano in processione tombe di carta e bambù, e a volte sfilano anche gli indù.
+>LBN|In Libano le processioni più grandi si fanno a Nabatieh, nel sud. Il paese ha 18 religioni riconosciute, e feste per tutte.
+>BHR|In Bahrein comanda una famiglia sunnita, ma molti abitanti sono sciiti. Per l'Ashura il centro di Manama si veste di nero.
+>BGD|A Dacca, per l'Ashura, la processione parte da un palazzo del Seicento, con lunghe bandiere e tamburi.
+>DZA|In Algeria l'Ashura è una festa allegra: si mangiano pollo e couscous, e si fa l'elemosina.
+>SOM|In Somalia per l'Ashura c'era chi bruciava una capanna: ricorda quando Mosè si salvò dal faraone.
+>GMB|In Gambia l'Ashura è festa. La sera i bambini vanno di casa in casa, travestiti, a chiedere dolci e monete.
+>SEN|In Senegal si chiama Tamkharit: cena abbondante di couscous, poi le bambine si vestono da maschi, i maschi da bambine, e chiedono regali.
+<TUR|In Turchia non è festa, ma si fa l'aşure, un dolce con quindici ingredienti. Dicono sia quello che cucinò Noè con gli avanzi dell'Arca.
+<MAR|In Marocco non è festa per legge, ma i bambini ricevono giocattoli, e ci si bagna a secchiate per strada.
+<AZE|In Azerbaigian quasi tutti sono sciiti, ma l'Ashura non è festa. Quel giorno si va a donare il sangue.
+<AFG|In Afghanistan l'Ashura era festa per tutti. I talebani, che sono sunniti, l'hanno tolta dal calendario.
+@ms-ufo|strano|t|dove hanno avvistato un UFO famoso|Contano gli avvistamenti raccontati da Wikipedia.|UFO vuol dire solo "oggetto volante non identificato". Quasi sempre, poi, si scopre che cos'era.|USA GBR FRA BRA ITA CAN AUS MEX BEL ESP RUS NZL *JPN *SWE *NOR *IRN *PER *ZAF *ZWE *PRT *CHE *IRL *FIN *DNK *LTU *POL *IDN *CHN *NPL *KOR *ALB *EGY *YEM|Wikipedia, List of reported UFO sightings
+>USA|Nel 1947 a Roswell cadde qualcosa: per l'esercito era un pallone. Il paese oggi vive di alieni, e anche i lampioni hanno gli occhi.
+>GBR|Nel 1980 dei soldati americani videro luci strane nel bosco di Rendlesham, in Inghilterra. Per molti era il faro lì vicino.
+>FRA|Nel 1954 un operaio francese disse di aver visto due omini vicino ai binari. Quell'anno gli avvistamenti in Francia furono centinaia.
+>BRA|Nel 1996, a Varginha, tre ragazze videro una creatura con gli occhi rossi. Oggi la città ha una torre dell'acqua a forma di disco volante.
+>ITA|Nel 1954, a Firenze, una partita si fermò: migliaia di tifosi guardavano in cielo degli oggetti che lasciavano cadere fili bianchi.
+>CAN|Nel 1967, a Falcon Lake, un uomo disse che un disco volante gli aveva bruciato il petto, con un disegno a puntini. C'è la foto.
+>AUS|Nel 1966, a Melbourne, più di duecento studenti videro un oggetto scendere in un prato. Oggi lì c'è un parco giochi a forma di UFO.
+>MEX|Nel 1883 un astronomo messicano fotografò centinaia di oggetti davanti al Sole. Forse erano oche in volo.
+>BEL|Tra il 1989 e il 1990 migliaia di belgi videro triangoli luminosi. Partirono anche i caccia. La foto più famosa era polistirolo dipinto.
+>ESP|Nel 1979 un aereo pieno di turisti atterrò d'emergenza a Valencia: due luci rosse lo seguivano. Forse erano le fiamme di una raffineria.
+>RUS|Nel 1977 una medusa di luce apparve sopra Petrozavodsk. Era, quasi di sicuro, il lancio di un satellite segreto.
+>NZL|Nel 1978 una troupe TV filmò luci strane da un aereo, in Nuova Zelanda. Tra le spiegazioni: le lampade delle barche che pescano calamari.
+>JPN|Nel 1803, si racconta, il mare portò in Giappone una barca rotonda con dentro una donna misteriosa. Sembra disegnata come un disco volante.
+>SWE|Nel 1946 gli svedesi videro in cielo migliaia di razzi fantasma. L'esercito cercò anche in fondo ai laghi, senza trovare niente.
+>NOR|Nel 2009 una spirale di luce enorme si aprì nel cielo della Norvegia. Era un missile russo, impazzito.
+>IRN|Nel 1976 due caccia inseguirono una luce sopra Teheran. Ogni volta che si avvicinavano, gli strumenti si spegnevano.
+>PER|Nel 1980 un pilota peruviano sparò a un pallone sospeso vicino alla base. Disse che i colpi non gli facevano niente.
+>ZAF|Una sudafricana, Elizabeth Klarer, raccontò di essersi innamorata di un alieno, e di averci fatto un figlio su un altro pianeta.
+>ZWE|Nel 1994, in Zimbabwe, sessanta bambini di una scuola dissero di aver visto un disco e degli esseri in nero. Lo ripetono anche da grandi.
+>PRT|A Fatima, nel 1917, decine di migliaia di persone dissero di aver visto il Sole ballare. Per la Chiesa fu un miracolo.
+>CHE|Nel 1566 a Basilea videro palle nere combattere davanti al Sole. Un giornale dell'epoca ne fece il disegno.
+>IRL|Le cronache irlandesi del Medioevo parlano di navi in cielo. Una buttò l'ancora, e si impigliò in una chiesa.
+>FIN|Nel 1969 un pilota militare finlandese inseguì sette palle gialle. Sparirono più veloci del suo caccia.
+>DNK|La medusa di luce del 1977, vista in Russia, si vide fino in Danimarca. Era il lancio di un satellite.
+>LTU|La medusa di luce del 1977, vista in Russia, si vide anche dalla Lituania. Era il lancio di un satellite.
+>POL|A Emilcin, in Polonia, nel 1978 un contadino disse di essere salito su un UFO con il carretto fuori ad aspettare. C'è un monumento.
+>IDN|Negli anni Sessanta i militari indonesiani spararono a oggetti sconosciuti sopra Surabaya, durante una crisi con la Malesia.
+>CHN|Sull'Everest, tra Cina e Nepal, un alpinista solo e senza ossigeno vide due oggetti scuri che pulsavano nel cielo. Era il 1933.
+>NPL|Sull'Everest, tra Nepal e Cina, un alpinista solo e senza ossigeno vide due oggetti scuri che pulsavano nel cielo. Era il 1933.
+>KOR|Le cronache coreane del 1609 raccontano un oggetto a forma di catino, che volava con un rumore di tuono.
+>ALB|All'inizio del Novecento dei combattenti albanesi dissero di aver visto di notte una grande luce scendere vicino al loro campo.
+>EGY|Una pietra di 3.400 anni fa racconta di una stella che scese dal cielo e spaventò i nemici del faraone. Forse era un meteorite.
+>YEM|Nel 2024 un drone americano sparò un missile a una palla luminosa davanti allo Yemen. Nel video, il missile sembra rimbalzare.
+@ms-lupomannaro|strano|t|dove si racconta del lupo mannaro|Contano i paesi citati da Wikipedia.|È una delle paure più vecchie d'Europa. Per secoli lo si è processato davvero, come le streghe.|DEU FRA ITA ESP GRC HUN ROU SRB BGR RUS SWE NOR DNK GBR POL *CHE *AUT *IRL *NLD *EST *LVA *LTU *BLR *SVN *CZE *ALB *TUR *ARM *CAN *USA *HTI *MEX *EGY *THA *FIN|Wikipedia, Werewolf
+>DEU|Nel 1589 vicino a Colonia fu ucciso Peter Stumpp: confessò, sotto tortura, di diventare lupo con una cintura regalata dal diavolo.
+>FRA|Tra il 1764 e il 1767 la Bestia del Gévaudan uccise un centinaio di persone. Il re mandò i suoi cacciatori. Era un lupo? Ancora non si sa.
+>ITA|In Italia, si diceva, diventava lupo chi dormiva all'aperto con la luna piena in faccia, in certi venerdì d'estate.
+>ESP|Nel 1853, in Galizia, un venditore ambulante confessò tredici omicidi: disse che era colpa di una maledizione, si trasformava in lupo.
+>GRC|Il re Licaone servì carne umana a Zeus, che lo trasformò in lupo. Da lui viene la parola licantropo.
+>HUN|In Ungheria si diceva che diventasse lupo il bambino maltrattato, che poi scappava di casa. Di notte girava, all'alba tornava.
+>ROU|In Romania il vârcolac è così goloso che si mangia anche la Luna: per questo, si diceva, ci sono le eclissi.
+>SRB|In Serbia i vukodlak si riunivano d'inverno, si toglievano la pelle di lupo e l'appendevano agli alberi. Se gliela bruciavi, erano salvi.
+>BGR|In Bulgaria il vărkolak è mezzo lupo e mezzo vampiro. Quando la Luna diventa rossa, è perché se la sta mangiando lui.
+>RUS|In Russia bastava piantare un coltello in un tronco e saltarci sopra dicendo una formula. Per tornare uomini, si saltava al contrario.
+>SWE|In Svezia si credeva che le vecchie dei boschi, con unghie avvelenate, potessero trasformare la gente in lupi.
+>NOR|I guerrieri vichinghi più feroci si vestivano di pelle di lupo, e in battaglia ululavano. La leggenda, forse, nasce da lì.
+>DNK|In Danimarca si riconosceva il lupo mannaro dalle sopracciglia: se si univano in mezzo, era meglio stare attenti.
+>GBR|In Inghilterra i lupi sparirono presto, e con loro i lupi mannari. Ci ha pensato Harry Potter, con il professor Lupin.
+>POL|In certi villaggi polacchi si diceva che chi moriva in peccato mortale tornasse sotto forma di lupo.
+>CHE|I primi grandi processi ai lupi mannari si fecero in Svizzera, nel Quattrocento, insieme a quelli alle streghe.
+>AUT|In Austria si temevano gli incantatori di lupi: mendicanti accusati di mandarli contro le greggi di chi non dava l'elemosina.
+>IRL|In Irlanda i lupi mannari erano buoni. Un prete medievale raccontò di averne incontrato uno che chiedeva la comunione per la moglie.
+>NLD|In Olanda il weerwolf saltava sulla schiena dei viandanti, di notte. Più camminavi, più pesava.
+>EST|In Estonia nel Seicento ci furono decine di processi ai lupi mannari. Dicevano di aver nascosto la pelle sotto una pietra.
+>LVA|Nel 1691 un vecchio di ottant'anni disse ai giudici: sì, sono un lupo mannaro, ma combatto contro il diavolo. Prese dieci frustate.
+>LTU|Un vescovo svedese scrisse che i lupi mannari, a Natale, si radunavano sul confine lituano, e svuotavano le cantine di birra.
+>BLR|Un principe di Polotsk, in Bielorussia, di giorno governava e di notte correva come un lupo. Così dice un poema antico.
+>SVN|In sloveno si dice volkodlak: vuol dire pelo di lupo. È la stessa parola in quasi tutte le lingue slave.
+>CZE|In ceco il lupo mannaro è vlkodlak: vuol dire pelo di lupo. La stessa parola, altrove, indica un vampiro.
+>ALB|In Albania il lupo mannaro si chiama vurvolak, una parola passata da una lingua all'altra in tutti i Balcani.
+>TUR|In turco si dice kurtadam, uomo lupo. Ma i turchi antichi si dicevano figli di una lupa, e ne andavano fieri.
+>ARM|In Armenia era una punizione per donne: sette anni, ogni notte, dentro una pelle di lupo.
+>CAN|In Québec diventava lupo chi non andava a messa per sette anni. Lo salvava una goccia di sangue.
+>USA|In Louisiana il rougarou gira nelle paludi. Per fermarlo si mettono tredici oggetti sulla porta: sa contare solo fino a dodici.
+>HTI|Ad Haiti il lougawou, che viene dal francese "loup-garou", è una donna che di notte si toglie la pelle.
+>MEX|In Messico c'è il nagual: uno stregone che si trasforma in animale, spesso un cane o un giaguaro.
+>EGY|In Egitto si parla del salawa, una bestia con le orecchie quadrate, come il dio Seth. Ogni tanto finisce sui giornali.
+>THA|In Thailandia non ci sono lupi mannari, ma tigri: uomini che si trasformano per colpa di una magia andata storta.
+>FIN|In Finlandia il lupo mannaro faceva pena: era un poveretto stregato. Se lo chiamavi per nome, tornava uomo.
+<AUS|In Australia i lupi non ci sono mai stati, e nemmeno i lupi mannari.
+@ms-tesori|strano|t|dove cercano ancora un tesoro perduto|O dove è sparito. Contano quelli raccontati da Wikipedia.|Pirati, re in fuga e guerre: l'oro è sparito, le mappe no.|CAN CRI GBR ITA MEX DEU RUS PHL ZAF PER *ECU *COL *FRA *ESP *JPN *CHN *BEL *IRL *ISL *IRN *MMR *POL *ISR *USA *ROU *CIV|Wikipedia, List of missing treasures
+>CAN|A Oak Island, in Canada, scavano un pozzo dal 1795. Hanno speso milioni, e sono morte sei persone. Il tesoro, forse, non c'è.
+>CRI|Sull'isola del Coco i pirati avrebbero sepolto il tesoro di Lima. Un tedesco lo cercò per quasi vent'anni: trovò sei monete.
+>GBR|Nel 1216 re Giovanni d'Inghilterra perse i gioielli della corona nelle paludi: la marea si portò via i carri.
+>ITA|Alarico, il re che saccheggiò Roma, fu sepolto sotto il fiume Busento, a Cosenza, con il suo tesoro. Lo cercarono anche i nazisti.
+>MEX|Gli spagnoli scapparono di notte da Città del Messico carichi dell'oro di Montezuma. Molti annegarono nel lago per il peso.
+>DEU|La Camera d'Ambra, rubata dai nazisti a uno zar, passò dalla Germania e sparì nel 1945. C'è chi la cerca ancora nei bunker.
+>RUS|Una biblioteca d'oro, piena di libri antichi, starebbe murata sotto Mosca. Sarebbe di Ivan il Terribile.
+>PHL|I giapponesi avrebbero nascosto nelle Filippine l'oro rubato in mezza Asia. In tanti hanno scavato per tutta la vita.
+>ZAF|Il presidente Kruger, in fuga dagli inglesi, avrebbe sepolto casse di monete d'oro. Si cercano dal 1900.
+>PER|Paititi, una città inca piena d'oro, starebbe nella foresta del Perù. Decine di spedizioni, e qualcuna non è tornata.
+>ECU|L'oro raccolto per liberare l'imperatore inca Atahualpa arrivò tardi. Lo avrebbero nascosto sui monti Llanganates, in Ecuador.
+>COL|Un re della Colombia si copriva di polvere d'oro e si tuffava nel lago di Guatavita. Per l'oro gli europei hanno provato a svuotarlo.
+>FRA|Un diamante blu dei re di Francia fu rubato durante la Rivoluzione. Lo tagliarono: oggi, più piccolo, è a Washington.
+>ESP|I galeoni spagnoli carichi d'oro e argento sono ancora in fondo al mare, a decine. Ogni volta che ne trovano uno, si litiga per di chi è.
+>JPN|Nel 1185 un imperatore bambino affondò con la spada sacra del Giappone. Oggi si dice che ce ne sia una: nessuno può vederla.
+>CHN|Il sigillo di giada degli imperatori cinesi è sparito più di mille anni fa. Chi l'aveva, comandava.
+>BEL|Nel 1934 rubarono un pannello del grande quadro di Gand. Il ladro, morendo, disse: solo io so dov'è. Lo cercano ancora.
+>IRL|Nel 1907 i gioielli della corona irlandese sparirono dal castello di Dublino, pochi giorni prima della visita del re.
+>ISL|Un vecchio poeta vichingo, cieco, nascose due casse d'argento con l'aiuto di due servi. Poi li uccise. Era Egill.
+>MMR|La campana più grande mai fatta cadde in un fiume di Yangon nel 1608, mentre la rubavano. È ancora nel fango, pare.
+>POL|Nel 2015 due uomini dissero di aver trovato in Polonia un treno nazista pieno d'oro. Scavarono: non c'era niente.
+>ISR|L'Arca dell'Alleanza, con le tavole di Mosè, sparì da Gerusalemme 2.600 anni fa. La cercava anche Indiana Jones.
+>USA|Forrest Fenn nascose un baule d'oro sulle Montagne Rocciose, e scrisse una poesia per trovarlo. Ci sono riusciti nel 2020, dopo dieci anni.
+>ROU|Nel 1916 la Romania mandò il suo oro a Mosca, per salvarlo dalla guerra. Lo aspetta ancora indietro.
+>CIV|Nel 2011, durante la guerra civile, rubarono dal museo di Abidjan circa 80 pezzi: collane d'oro, maschere, statue.
+>IRN|Il re persiano Cosroe aveva otto tesori. Uno si chiamava "portato dal vento": navi cariche d'oro, spinte dal mare fino a lui.
+@ms-navi|strano|t|dove si racconta di una nave fantasma|Vera, trovata senza nessuno a bordo, o di leggenda. Contano quelle raccontate da Wikipedia.|Il mare ogni tanto restituisce una nave intera, con la tavola apparecchiata e nessuno a bordo.|NLD PRT CAN USA GBR CHL AUS JPN ITA ZAF *NZL *IRL *FJI *BRA *IDN *TWN *LBY *PHL *DEU *KIR|Wikipedia, List of ghost ships
+>NLD|L'Olandese Volante non può mai tornare in porto. Il capitano, dice la leggenda, aveva giurato di passare il Capo a costo di metterci l'eternità.
+>PRT|La Mary Celeste fu trovata al largo del Portogallo nel 1872: carico intatto, cibo per mesi, nessuno a bordo.
+>CAN|Nel nord-est del Canada si vede ogni tanto una nave in fiamme, sul mare. In Québec, invece, volano in cielo su una canoa.
+>USA|Nel 1921 una nave a cinque alberi si arenò in North Carolina. Il cibo era sul fuoco, dell'equipaggio era rimasto solo un gatto.
+>GBR|La Lady Lovibond affondò il giorno di san Valentino del 1748. Si dice che riappaia davanti al Kent ogni cinquant'anni.
+>CHL|Il Caleuche naviga di notte vicino all'isola di Chiloé, pieno di luci e di musica. A bordo ci sono i morti in mare, che fanno festa.
+>AUS|Nel 2007 trovarono una barca vuota sulla barriera corallina: il computer acceso, la tavola pronta, e i tre a bordo spariti.
+>JPN|Un peschereccio strappato dallo tsunami del 2011 attraversò da solo il Pacifico. Un anno dopo lo affondarono davanti all'Alaska.
+>ZAF|È al Capo di Buona Speranza che i marinai dicevano di vedere l'Olandese Volante. Lo scrisse anche un futuro re d'Inghilterra.
+>NZL|Nel 1886, in Nuova Zelanda, videro una canoa fantasma su un lago. Undici giorni dopo il vulcano esplose.
+>IRL|Nel 2020 una tempesta portò sulle rocce irlandesi una nave cargo senza nessuno. Vagava da più di un anno.
+>FJI|La Joyita fu trovata vuota vicino alle Figi nel 1955. Era una nave che non poteva affondare: dei 25 a bordo non si seppe più nulla.
+>BRA|Nel 2024 dei pescatori brasiliani trovarono una barca alla deriva: veniva dall'Africa, e i migranti a bordo erano morti tutti.
+>IDN|La Ourang Medan avrebbe mandato un messaggio dal mare vicino all'Indonesia: "Sono morto". Poi esplose. Forse non è mai esistita.
+>TWN|Nel 2003 trovarono un peschereccio di Taiwan vuoto, vicino all'Australia, col pesce marcio a bordo. Nessuno sa cosa successe.
+>PHL|Nel 2016, nelle Filippine, trovarono uno yacht con il capitano mummificato, seduto alla radio. Era un tedesco che girava il mondo da solo.
+>DEU|Un tedesco girò il mondo in barca a vela per vent'anni. Nel 2016 lo trovarono a bordo, solo, mummificato dal sale.
+>ITA|Nel 2006 trovarono un veliero vuoto davanti alla Sardegna: cibo egiziano a metà, cartine francesi, bandiera del Lussemburgo. Il padrone disse che era tornato a casa.
+>LBY|Nel marzo 2026 una nave russa piena di gas, colpita dai droni, fu abbandonata. Andò alla deriva verso la Libia, senza nessuno a bordo.
+>KIR|Nel 2008 trovarono vuoto un peschereccio vicino a Kiribati, con segni d'incendio. Le zattere mancavano, e dell'equipaggio non si seppe più niente.
+@ms-sirene|strano|t|che ha nelle sue leggende una sirena|Metà donna e metà pesce. Contano quelle raccontate da Wikipedia.|I marinai le vedevano dappertutto. Colombo ne vide tre, e disse che non erano poi così belle: erano lamantini.|DNK POL GRC IRL GBR JPN ITA RUS UKR FRA DEU *NLD *NOR *ISL *SWE *BLR *CHN *KOR *IDN *KHM *THA *PHL *IND *TWN *IRQ *SYR *IRN *ISR *CAN *BRA *CUB *HTI *GRD *GUY *SUR *ZWE *CMR *NGA *MDG *NZL *ESP *USA|Wikipedia, Mermaid
+>DNK|La Sirenetta di Copenaghen è alta solo un metro e un quarto. Le hanno tagliato la testa due volte.
+>POL|Varsavia ha una sirena nello stemma, con spada e scudo. Ha giurato di difendere la città, dopo che un pescatore l'aveva liberata.
+>GRC|Le sirene di Ulisse non avevano la coda: erano mezze donne e mezzi uccelli. Quella col pesce arrivò dopo.
+>IRL|La sirena irlandese ha un berretto rosso magico. Se glielo nascondi, resta con te. Se lo ritrova, torna in mare.
+>GBR|A Zennor, in Cornovaglia, una sirena si innamorò di un ragazzo che cantava in chiesa. Lui la seguì. In chiesa c'è ancora la panca scolpita.
+>JPN|In Giappone chi mangia la carne di sirena vive per sempre. Una ragazza lo fece per sbaglio, e campò ottocento anni.
+>ITA|Napoli nacque dove il mare portò il corpo di Partenope, la sirena che non era riuscita a incantare Ulisse.
+>RUS|Le rusalke russe vivono nei fiumi e si pettinano sui rami. Se passi di notte, ti fanno il solletico fino alla morte.
+>UKR|Le rusalke ucraine escono dall'acqua a giugno e ballano nei campi. In quella settimana era vietato fare il bagno.
+>FRA|Melusina sposò un nobile francese a un patto: mai guardarla il sabato. Lui guardò, e lei aveva la coda.
+>DEU|Sul Reno, la Lorelei canta da una roccia. I barcaioli la guardavano, e finivano sugli scogli.
+>NLD|Nel 1403 le donne di Edam trovarono una sirena nel fango. Le insegnarono a filare, ma non parlò mai.
+>NOR|In Norvegia l'uomo del mare è brutto, la moglie bellissima. Se la vedi, arriva la tempesta.
+>ISL|In Islanda un marbendill, uomo del mare, rise tre volte di chi l'aveva pescato: sapeva cose che gli altri non sapevano.
+>SWE|In Svezia la signora del mare aveva mucche bianche, che pascolavano sulle isolette. Qualche pescatore ne prendeva una.
+>BLR|In Bielorussia le rusalke erano le ragazze annegate. In giugno gli si lasciavano nastri sulle betulle.
+>CHN|Le sirene cinesi piangono perle. E tessono una seta che non si bagna mai.
+>KOR|In Corea si racconta di una sirena che avvisava i pescatori della tempesta, tirando sassi contro le barche.
+>IDN|A Giava la regina del Mare del Sud rapisce chi fa il bagno vestito di verde. Certi alberghi le tengono pronta una camera.
+>KHM|In Cambogia la sirena d'oro butta giù il ponte che la scimmia Hanuman sta costruendo. Poi se ne innamora. È anche una danza.
+>THA|In Thailandia la sirena d'oro porta fortuna: la appendono nei negozi. C'è anche una statua sulla spiaggia, a Songkhla.
+>PHL|Nelle Filippine la sirena la conoscono tutti dai fumetti: Dyesebel, uscita nel 1952 e poi in decine di film.
+>IND|In India una sirena d'oro, figlia del re dei demoni, prova a fermare il ponte verso Lanka. Poi si innamora del nemico.
+>TWN|Nel Seicento, a Taiwan, un governatore olandese scrisse che molti avevano visto sirene nel mare, prima della guerra.
+>IRQ|Quattromila anni fa, in Mesopotamia, scolpivano già uomini con la coda di pesce. Servivano a proteggere le case.
+>SYR|La prima sirena fu una dea siriana, Atargatis: si buttò in un lago per la vergogna, ma restò donna a metà.
+>IRN|In persiano la sirena si chiama "fata del mare". Compare anche nelle Mille e una notte.
+>ISR|Nel 2009 un paese vicino a Haifa promise un milione di dollari a chi fotografava una sirena. Sono ancora lì.
+>CAN|Vicino a Vancouver, nel 1967, alcuni turisti dissero di aver visto una sirena bionda che mangiava un salmone.
+>BRA|In Brasile il 2 febbraio si portano regali al mare per Iemanjá: fiori, profumi e specchi, perché è vanitosa.
+>CUB|A Cuba Yemayá è la madre del mare, vestita di blu. Arrivò dall'Africa insieme agli schiavi.
+>HTI|Ad Haiti c'è La Sirène, spirito del mare. Chi porta sott'acqua torna, dopo anni, con dei poteri.
+>GRD|A Grenada la Mamadjo, la madre dell'acqua, è una sirena arrivata con gli schiavi africani.
+>GUY|In Guyana la mamma dell'acqua si pettina con un pettine d'oro. Se lo perde, non toccarlo.
+>SUR|In Suriname la Watramama è una sirena dei fiumi. Agli schiavi era vietato ballare per lei: i padroni ne avevano paura.
+>ZWE|In Zimbabwe le njuzu tirano la gente nei laghi. Se la famiglia non piange, la persona torna, e sa guarire.
+>CMR|In Camerun i jengu, sirene coi capelli lunghi, portano fortuna. Ogni anno, a Douala, c'è una festa sul fiume per loro.
+>NGA|In Nigeria Mami Wata ha un serpente al collo e lo specchio in mano. Chi le piace diventa ricco.
+>MDG|In Madagascar un pescatore sposò una sirena. Gli fece promettere una cosa sola, e lui, naturalmente, non la mantenne.
+>NZL|In Nuova Zelanda Pania, donna del mare, amava un uomo di terra. A Napier c'è la sua statua: nel 2005 la rubarono, e tornò.
+>ESP|In Spagna, a Liérganes, un ragazzo sparì in un fiume. Cinque anni dopo lo pescarono a Cadice, con le squame.
+>USA|In Florida, a Weeki Wachee, le sirene sono un lavoro dal 1947: ragazze con la coda che mangiano e bevono sott'acqua.
+@cs-palma|schermo|r|che ha vinto la Palma d'oro a Cannes|Con un suo film o un suo regista. Vale anche il primo premio di quando la Palma non c'era.|È il premio di cinema più ambito dopo l'Oscar. La palma è d'oro vero, 118 grammi.|FRA USA ITA GBR JPN DEU SWE ESP POL *KOR *DNK *BEL *ROU *TUR *IRN *DZA *BRA *GRC *AUT *NZL *THA *MEX *IND *CHN *SRB *BIH *RUS *CZE *CHE *MAR *AUS *IRL *NOR|Wikipedia, Palme d'Or
+>FRA|In più di settant'anni le registe con la Palma d'oro sono solo tre: due sono francesi, Julia Ducournau e Justine Triet.
+>USA|Nel 1994 vinse Pulp Fiction. Una donna in sala urlò contro Tarantino, e lui le rispose col dito medio.
+>ITA|La dolce vita vinse la Palma nel 1960. L'ultima italiana è La stanza del figlio di Nanni Moretti, nel 2001.
+>GBR|Ken Loach ha vinto due volte, raccontando operai e disoccupati. L'ultima con Io, Daniel Blake, nel 2016.
+>JPN|Nel 2018 vinse Un affare di famiglia: una famiglia di ladruncoli che non è una famiglia, ma si vuole bene.
+>DEU|Nel 1979 vinse Il tamburo di latta: un bambino decide di non crescere più, e suona il tamburo contro i nazisti.
+>SWE|Ruben Östlund ha vinto due volte in cinque anni, prendendo in giro i ricchi. In Triangle of Sadness finiscono tutti a vomitare su uno yacht.
+>ESP|Nel 1961 Viridiana di Buñuel vinse per la Spagna. Appena se ne accorse, il dittatore Franco la vietò.
+>POL|Nel 1981 vinse L'uomo di ferro: raccontava gli scioperi di Danzica mentre erano ancora in corso.
+>KOR|Nel 2019 vinse Parasite. L'anno dopo prese anche l'Oscar, il primo a un film non in inglese.
+>DNK|Nel 2000 vinse Lars von Trier con Dancer in the Dark. La cantante Björk, protagonista, giurò di non recitare più per lui.
+>BEL|I fratelli Dardenne hanno vinto due volte, sempre con storie girate vicino a casa loro, a Seraing.
+>TUR|Yol vinse nel 1982. Il regista era in prigione: diceva agli altri che cosa girare, poi evase per montarlo.
+>IRN|Nel 1997 Kiarostami vinse con Il sapore della ciliegia. In Iran lo criticarono: aveva dato un bacio sulla guancia a Catherine Deneuve.
+>DZA|Nel 1975 vinse Cronaca degli anni di brace. Per cinquant'anni è rimasta l'unica Palma dell'Africa e del mondo arabo.
+>BRA|Nel 1962 vinse La parola data: un contadino porta una croce in spalla fino in città, e il prete non lo fa entrare.
+>GRC|Nel 1998 vinse L'eternità e un giorno di Angelopoulos. Le riprese sono lunghissime: qualcuna dura dieci minuti.
+>AUT|Michael Haneke ha vinto due volte in tre anni. Amour racconta due ottantenni innamorati fino alla fine.
+>NZL|Jane Campion, neozelandese, nel 1993 fu la prima donna a vincere, con Lezioni di piano.
+>THA|Nel 2010 vinse un film thailandese in cui torna a casa un figlio trasformato in scimmia. Si chiama Lo zio Boonmee.
+>MEX|María Candelaria, storia di una fioraia india, vinse nel 1946, alla prima edizione del festival.
+>IND|Un film indiano, La città bassa, vinse alla prima edizione, nel 1946. Da allora l'India non ha più vinto.
+>CHN|Addio mia concubina, sull'opera di Pechino, vinse nel 1993. In Cina prima lo vietarono, poi lo tagliarono.
+>SRB|Emir Kusturica, che vive in Serbia, ha vinto due volte. In Underground la gente resta in cantina vent'anni, convinta che la guerra continui.
+>BIH|Kusturica è nato a Sarajevo. Con Papà è in viaggio d'affari, girato lì, vinse la sua prima Palma nel 1985.
+>RUS|Quando volano le cicogne vinse nel 1958: una storia d'amore spezzata dalla guerra. Commosse anche chi odiava i sovietici.
+>CZE|Uomini senza ali, sulla resistenza ai nazisti, vinse nel 1946 per la Cecoslovacchia.
+>CHE|Nel 1946 vinse L'ultima speranza: racconta profughi che cercano di passare le Alpi ed entrare in Svizzera.
+>MAR|Orson Welles girò l'Otello in Marocco, senza soldi. A Cannes serviva una bandiera, e nel 1952 scelse quella marocchina.
+>AUS|Lezioni di piano, Palma del 1993, è neozelandese nella storia ma australiano nei soldi.
+>NOR|Nel 2026 vinse Fjord: il regista è romeno, Cristian Mungiu, ma la storia è norvegese, come il titolo.
+>ROU|Cristian Mungiu ha vinto due volte: nel 2007 con 4 mesi, 3 settimane, 2 giorni, girato con pochissimi soldi, e nel 2026 con Fjord.
+>IRL|Nel 2006 vinse Il vento che accarezza l'erba: due fratelli irlandesi che la guerra mette uno contro l'altro.
+<ISR|Israele la Palma non l'ha mai vinta. Il Leone d'oro di Venezia sì, nel 2009, con un film girato tutto dentro un carro armato.
+<TWN|Taiwan la Palma non l'ha mai vinta. Il Leone d'oro di Venezia sì, più di una volta.
+@cs-leone|schermo|r|che ha vinto il Leone d'oro a Venezia|Con un suo film o un suo regista.|È il festival del cinema più vecchio del mondo: cominciò nel 1932, sulla terrazza di un albergo del Lido.|ITA FRA USA GBR JPN CHN IND DEU RUS *DNK *MEX *TWN *KOR *IRN *IRL *DZA *PHL *VEN *VNM *ISR *MKD *POL *SWE *ESP *CZE *CAN|Wikipedia, Golden Lion
+>ITA|Nel 2013 vinse Sacro GRA: un documentario sul Grande Raccordo Anulare di Roma e la gente strana che ci vive attorno.
+>FRA|Arrivederci ragazzi di Louis Malle vinse nel 1987. È la storia vera di un suo compagno di scuola ebreo.
+>USA|Joker vinse nel 2019: era la prima volta per un film nato dai fumetti di Batman.
+>GBR|Nel 2023 vinse Povere creature!, con Emma Stone che ha un corpo da donna e il cervello di una bambina.
+>JPN|Rashomon vinse nel 1951. Il regista Kurosawa non sapeva nemmeno che l'avessero mandato a Venezia.
+>CHN|Zhang Yimou ha vinto due volte. In Non uno di meno i bambini recitano loro stessi, e la maestra ha tredici anni.
+>IND|Nel 2001 vinse Monsoon Wedding, un matrimonio indiano di quattro giorni con parenti da tutto il mondo.
+>DEU|Nel 1981 Margarethe von Trotta vinse con Anni di piombo, su due sorelle: una giornalista, l'altra terrorista.
+>RUS|Nel 2003 vinse Il ritorno. Uno dei due ragazzi protagonisti era annegato poco prima, in un lago vicino al set.
+>MEX|Nel 2018 vinse Roma: è la storia della domestica che ha cresciuto il regista. Roma è un quartiere di Città del Messico.
+>TWN|Città dolente vinse nel 1989. Raccontava un massacro di cui a Taiwan, fino a due anni prima, era vietato parlare.
+>KOR|Nel 2012 vinse Pietà, girato in tre settimane. Sul palco il regista ringraziò cantando Arirang, la canzone di tutti i coreani.
+>IRN|Nel 2000 vinse Il cerchio. Racconta donne iraniane che non possono nemmeno fumare per strada: a casa fu vietato.
+>IRL|Michael Collins vinse nel 1996. Per la scena del comizio, migliaia di irlandesi vennero a fare le comparse gratis.
+>DZA|Nel 1966 vinse La battaglia di Algeri. Sembra un documentario, ma è tutto recitato: uno degli attori era un vero capo della rivolta.
+>PHL|Nel 2016 vinse un film filippino di quasi quattro ore. Per quel regista è corto: uno ne dura dieci.
+>VEN|Nel 2015 vinse Ti guardo, il primo film venezuelano in gara a Venezia.
+>VNM|Cyclo vinse nel 1995: un ragazzo di Saigon perde il suo risciò, e finisce nei guai. Girato davvero nelle strade.
+>ISR|Lebanon vinse nel 2009. Si vede la guerra solo dal mirino di un carro armato, dove il regista era stato a vent'anni.
+>MKD|Prima della pioggia vinse nel 1994. La Macedonia era indipendente da soli tre anni.
+>POL|Nel 1984 vinse L'anno del sole quieto di Zanussi, un amore tra una vedova polacca e un soldato americano.
+>SWE|Nel 2014 vinse un film svedese dal titolo lunghissimo: Un piccione seduto su un ramo riflette sull'esistenza.
+>ESP|Nel 2024 Almodóvar vinse con La stanza accanto. Era il suo primo film in inglese, a 74 anni.
+>CZE|Nel 1947 vinse un film cecoslovacco, Siréna: non parla di sirene di mare, ma di quella di una fabbrica in sciopero.
+>CAN|Atlantic City, un film mezzo canadese con Burt Lancaster, divise il Leone nel 1980.
+>DNK|La Danimarca ha vinto nel 1955 con Ordet, dove un matto fa risorgere una morta, e di nuovo nel 2026.
+<BRA|Il Brasile il Leone d'oro non l'ha mai vinto. Il miglior film l'ha preso a Berlino, due volte, e a Cannes una.
+@cs-orso|schermo|r|che ha vinto l'Orso d'oro a Berlino|Con un suo film o un suo regista.|Il festival nacque nel 1951, nella città divisa in quattro: serviva a mostrare l'Occidente a chi stava di là.|DEU ITA USA FRA GBR ESP SWE CHN IRN JPN BRA *ROU *TUR *HUN *BIH *PER *ZAF *IND *RUS *CZE *ISR *CAN *CHE *NOR *IRL *TWN *SRB *SEN *BEL|Wikipedia, Golden Bear
+>ITA|Cesare deve morire vinse nel 2012: Shakespeare recitato dai detenuti veri di Rebibbia. Uno, uscito, ha continuato a fare l'attore.
+>USA|Rain Man vinse nel 1989: Dustin Hoffman e Tom Cruise fratelli in viaggio. Poi arrivarono anche quattro Oscar.
+>FRA|Nel 2023 vinse Sull'Adamant, su un centro per malati psichici che sta dentro un barcone sulla Senna.
+>GBR|Bloody Sunday vinse nel 2002: racconta la domenica del 1972 in cui i soldati spararono sulla folla a Derry.
+>ESP|Nel 2022 vinse Alcarràs, su una famiglia di contadini che coltiva pesche. Recitano contadini veri.
+>SWE|Nel 1958 vinse Il posto delle fragole di Bergman. Il protagonista, un vecchio attore, voleva essere a casa alle cinque per il whisky.
+>CHN|Sorgo rosso vinse nel 1988: fu il primo grande premio europeo del nuovo cinema cinese.
+>IRN|Taxi Teheran vinse nel 2015. Il regista non poteva girare film: così mise le telecamere in un taxi, e lo guidò lui.
+>JPN|Nel 2002 vinse La città incantata. È l'unico cartone animato fatto a mano ad averlo mai vinto.
+>BRA|Central do Brasil vinse nel 1998. Il bambino protagonista faceva il lustrascarpe in aeroporto: chiese al regista i soldi per un panino.
+>ROU|Nel 2021 vinse un film romeno girato durante il Covid: gli attori hanno la mascherina, anche nella storia.
+>TUR|Miele vinse nel 2010: un bambino cerca nel bosco il padre apicoltore. Quasi senza parole e senza musica.
+>HUN|Nel 2017 vinse Corpo e anima: due colleghi di un macello scoprono di fare ogni notte lo stesso sogno, due cervi nella neve.
+>BIH|Nel 2006 vinse Il segreto di Esma: una madre di Sarajevo nasconde alla figlia chi è il padre.
+>PER|Nel 2009 vinse Il canto di Paloma. La protagonista vendeva da mangiare in piazza quando la regista la notò.
+>ZAF|Nel 2005 vinse la Carmen cantata tutta in xhosa, la lingua con gli schiocchi, in una township di Città del Capo.
+>IND|Satyajit Ray vinse nel 1973 con Tuono lontano, sulla carestia del Bengala del 1943.
+>RUS|Nel 1977 vinse L'ascesa di Larisa Shepitko. Lo girarono a quaranta gradi sotto zero, e lei era malata.
+>CZE|Allodole sul filo vinse nel 1990. Era stato girato nel 1969, e tenuto chiuso in un armadio per vent'anni.
+>ISR|Synonymes vinse nel 2019: un giovane israeliano scappa a Parigi e si rifiuta di parlare ebraico.
+>CAN|Nel 1974 vinse un film canadese su un ragazzo ebreo di Montréal che vuole diventare ricco a tutti i costi.
+>CHE|Quattro in una jeep, svizzero, vinse nel 1951, il primo anno: i quattro sono soldati di quattro eserciti, a Vienna.
+>NOR|Nel 2025 vinse un film norvegese su una ragazza innamorata della sua insegnante. Era il primo della Norvegia.
+>IRL|Nel nome del padre vinse nel 1994: la storia vera di irlandesi finiti in prigione per una bomba che non avevano messo.
+>TWN|Nel 1993 vinse Il banchetto di nozze. Lo girò Ang Lee, che per sei anni aveva fatto il casalingo.
+>SRB|Un film jugoslavo di Belgrado, Opere giovanili, vinse nel 1969. A casa finì in tribunale.
+>SEN|Nel 2024 vinse Dahomey: 26 statue rubate dai francesi tornano in Benin, e una racconta il viaggio.
+>DEU|Nel 2004 vinse La sposa turca, dopo diciotto anni senza vittorie tedesche. Nel 2026 ha vinto di nuovo un regista tedesco, İlker Çatak.
+>BEL|Nel 1967 vinse un film belga, Il vergine: un ragazzo sogna di correre in macchina, ma la macchina non ce l'ha.
+<KOR|La Corea del Sud l'Orso d'oro non l'ha mai vinto. La Palma d'oro e il Leone d'oro sì.
+@gm-tekken|giochi|r|da cui viene un lottatore di Tekken|Il videogioco nato in Giappone nel 1994.|Il torneo lo organizza una famiglia in cui padri, figli e nonni si buttano a vicenda giù dai burroni.|JPN USA CHN KOR BRA GBR RUS ESP AUS *IRL *FRA *DEU *ITA *MEX *MCO *PER *PHL *POL *EGY *THA *SAU|Wikipedia, List of Tekken characters
+>JPN|Heihachi, il vecchio con i capelli a corna, a Tekken si butta suo figlio da un burrone. Il figlio torna, e ricambia.
+>USA|Paul Phoenix ha i capelli dritti alti mezzo metro. Il suo sogno è battersi con un orso, e l'orso c'è.
+>CHN|Lei Wulong è un poliziotto di Hong Kong che combatte da ubriaco. È copiato da Jackie Chan.
+>KOR|Hwoarang è un maestro di calci del taekwondo. Un vero campione coreano ha fatto i suoi movimenti per il gioco.
+>BRA|Eddy Gordo combatte con la capoeira. I bambini lo sceglievano sempre: bastava premere tasti a caso.
+>GBR|Steve Fox è un pugile inglese: gli altri hanno i calci, lui solo schivate.
+>RUS|Sergei Dragunov è un soldato russo che non dice mai una parola. Lo chiamano l'Angelo Bianco della Morte.
+>ESP|Miguel è uno spagnolo che non ha mai studiato una mossa: fa a botte come in un bar.
+>AUS|Craig Marduk è un gigante australiano. Combatte a mani nude, ed è appena uscito di prigione.
+>IRL|Nina Williams è un'assassina irlandese. Lei e la sorella Anna si odiano da trent'anni, e non ricordano bene perché.
+>FRA|Victor Chevalier è un agente segreto francese elegantissimo. La voce, nel gioco, è di Vincent Cassel.
+>DEU|Leo viene dalla Germania ed esplora caverne. Per anni nessuno ha saputo se fosse un ragazzo o una ragazza.
+>ITA|Claudio Serafino è un esorcista italiano. Combatte i demoni con una luce blu, e parla in italiano.
+>MEX|King è un lottatore messicano con la testa di giaguaro. Con i premi mantiene un orfanotrofio, come un vero prete lottatore del Messico.
+>MCO|Lili è una ragazza ricchissima di Monaco. Va al torneo con il maggiordomo e i tacchi alti.
+>PER|Azucena, peruviana, coltiva caffè. Combatte in poncho, e parla di caffè anche mentre picchia.
+>PHL|Josie Rizal è filippina e piange per ogni cosa. Porta il nome dell'eroe nazionale, José Rizal.
+>POL|Lidia Sobieska è la prima ministra della Polonia. Tra una riunione e l'altra, fa karate.
+>THA|Fahkumram è un campione di boxe thailandese alto più di due metri, tatuato dalla testa ai piedi.
+>SAU|Shaheen, saudita, combatte con la kefiah in testa. Prima di farlo, chiesero consiglio ai giocatori arabi.
+>EGY|Zafina è una guardiana di tombe, e tutto fa pensare all'Egitto. Combatte strisciando come un ragno.
+<CAN|In Tekken un canadese non c'è. In Street Fighter e in Overwatch sì.
+<SWE|Lars, il ribelle con i capelli dritti, ha un nome svedese ed è cresciuto in Svezia. Ma nel gioco comanda soldati giapponesi.
