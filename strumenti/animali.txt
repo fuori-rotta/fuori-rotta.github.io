@@ -1,0 +1,241 @@
+# codici delle domande (separati da virgola)|voce di Wikipedia inglese da cui viene la foto|nome italiano, mostrato solo dopo la risposta|punto da tenere al centro del tondo (x y in percento) e ingrandimento, facoltativi|file di Commons al posto della foto della voce, facoltativo
+an-leone|Lion|Leone|40 45 1.5
+an-elefante|African bush elephant|Elefante africano|38 45 1
+an-tigre|Tiger|Tigre|35 50 1.3
+an-leopardo|Leopard|Leopardo|35 30 1.3
+an-nevi|Snow leopard|Leopardo delle nevi|40 35 1.3
+an-giaguaro|Jaguar|Giaguaro|75 45 1.1
+an-puma|Cougar|Puma|60 40 1.4
+an-ghepardo|Cheetah|Ghepardo|55 45 1.1
+an-ippopotamo|Hippopotamus|Ippopotamo|28 55 1.2
+an-giraffa|Giraffe|Giraffa|32 45 1.3|Three giraffes 01.jpg
+an-zebra|Plains zebra|Zebra delle pianure|42 45 1.2
+an-rinoceronte|White rhinoceros|Rinoceronte bianco|68 60 1.2
+an-orso,an-orsi|Brown bear|Orso bruno|60 45 1.2
+an-lupo|Wolf|Lupo|65 35 1.5
+an-renna|Reindeer|Renna|45 35 1.1
+an-alce|Moose|Alce|72 45 1.1
+an-lince|Eurasian lynx|Lince eurasiatica|40 45 1.1
+an-castoro|Eurasian beaver|Castoro europeo|45 50 1.2
+an-bradipo|Brown-throated sloth|Bradipo variegato|70 35 1.5
+an-formichiere|Giant anteater|Formichiere gigante|35 55 1
+an-armadillo|Nine-banded armadillo|Armadillo a nove fasce|35 50 1
+an-gorilla|Western gorilla|Gorilla occidentale|60 28 1.1
+an-scimpanze|Chimpanzee|Scimpanzé|50 25 1
+an-iena|Spotted hyena|Iena macchiata|72 40 1.1
+an-pangolino|Ground pangolin|Pangolino di Temminck|62 60 1.1
+an-tapiro|South American tapir|Tapiro sudamericano|45 50 1
+an-capibara|Capybara|Capibara|40 45 1.3
+an-vampiri|Common vampire bat|Vampiro comune
+an-volpivolanti|Grey-headed flying fox|Volpe volante dalla testa grigia|55 75 1
+an-fennec|Fennec fox|Fennec|28 35 1.3
+an-stambecco|Alpine ibex|Stambecco delle Alpi|60 45 1
+an-camoscio|Chamois|Camoscio|45 35 1.3
+an-marmotta|Alpine marmot|Marmotta delle Alpi|40 35 1.2
+an-bisonte|American bison|Bisonte americano|70 45 1.2
+an-facocero|Common warthog|Facocero|40 60 1.2
+an-scoiattolo|Red squirrel|Scoiattolo rosso|60 45 1.2
+an-dugongo|Dugong|Dugongo
+an-ghiottone|Wolverine|Ghiottone|35 45 1.1
+an-oritteropo|Aardvark|Oritteropo|65 60 1.1
+an-gazzella|Thomson's gazelle|Gazzella di Thomson|45 40 1.3
+pinguini|Humboldt penguin|Pinguino di Humboldt|40 25 1
+an-scimmia|Vervet monkey|Cercopiteco verde|55 45 1.1|Cercopiteco verde (Chlorocebus pygerythrus), parque nacional Kruger, Sudáfrica, 2018-07-25, DD 57.jpg
+an-riccio|European hedgehog|Riccio europeo
+an-istrice|Crested porcupine|Istrice|38 55 1
+an-marsupiali|Virginia opossum|Opossum della Virginia|70 35 1.4
+an-macaco|Rhesus macaque|Macaco rhesus|50 40 1.3
+an-babbuino|Olive baboon|Babbuino verde|50 45 1|BABOON-e.JPG
+an-gibbone|Lar gibbon|Gibbone dalle mani bianche|50 40 1.3
+an-puzzola|Striped skunk|Moffetta striata|55 60 1
+an-procione|Raccoon|Procione|60 40 1.3
+an-tasso|European badger|Tasso|32 50 1.2
+an-cinghiale|Wild boar|Cinghiale|30 50 1.2
+an-volpe|Red fox|Volpe rossa|70 45 1.2
+an-dingo|African wild dog|Licaone|35 45 1
+an-caracal|Caracal|Caracal|22 18 1.3
+an-lamantino|West Indian manatee|Lamantino dei Caraibi|75 55 1.1
+an-foca|Harbor seal|Foca comune|35 40 1.4
+an-leonemarino|California sea lion|Leone marino della California|30 40 1
+an-delfinifiume|Amazon river dolphin|Inia, il delfino di fiume rosa|65 40 1
+an-volantesc|Siberian flying squirrel|Scoiattolo volante siberiano|45 50 1.1
+an-orice|Gemsbok|Orice gazzella|45 40 1.2
+an-gnu|Blue wildebeest|Gnu striato|62 60 1.15|040 Blue wildebeest with wattled starlings in the Serengeti National Park Photo by Giles Laurent.jpg
+an-impala|Impala|Impala|45 40 1.3
+an-lorisidi|Slow loris|Lori lento|45 78 1.2
+an-procavia|Rock hyrax|Procavia delle rocce|35 45 1.1
+an-cervo|Red deer|Cervo rosso|45 40 1.2
+an-capriolo|Roe deer|Capriolo|40 35 1.2
+an-mufl|European mouflon|Muflone|68 40 1
+an-criceto|European hamster|Criceto comune|50 40 1.3
+an-ghiro|European edible dormouse|Ghiro|70 35 1.3
+an-talpa|European mole|Talpa europea|70 60 1.1
+an-ermellino|Stoat|Ermellino|35 45 1.4
+an-orsonero|American black bear|Orso nero americano|50 45 1
+an-muschio|Siberian musk deer|Cervo muschiato siberiano|50 40 1
+an-gaur|Gaur|Gaur|30 45 1
+an-topiselef|Black and rufous elephant shrew|Toporagno elefante|25 50 1.1
+an-citello|European ground squirrel|Citello europeo|55 55 1.3
+an-manul|Pallas's cat|Manul|40 40 1.3
+an-leoneber|Sand cat|Gatto delle sabbie|35 40 1.3
+an-nebuloso|Clouded leopard|Leopardo nebuloso|45 40 1.3
+an-orecchioni|Bat-eared fox|Otocione|50 35 1.4
+an-sciacallo|Black-backed jackal|Sciacallo dalla gualdrappa|40 45 1.1
+an-gattosel|European wildcat|Gatto selvatico europeo|65 28 1.2
+an-mangusta|Common dwarf mongoose|Mangusta nana|35 35 1.2
+an-lepre|European hare|Lepre comune|35 35 1.2
+an-civetta|Large Indian civet|Zibetto indiano maggiore|75 55 1.1
+an-martora|Beech marten|Faina|45 40 1.3
+uc-fenicotteri|Greater flamingo|Fenicottero rosa|45 35 1
+uc-pellicani|Great white pelican|Pellicano bianco|65 35 1.2
+uc-aquilareale|Golden eagle|Aquila reale
+uc-guforeale|Eurasian eagle-owl|Gufo reale|48 35 1.4
+uc-gufonevi|Snowy owl|Civetta delle nevi|52 42 1.1|Snowy owl (Bubo scandiacus), Vlieland, Netherlands.jpg
+uc-struzzo|Common ostrich|Struzzo|40 25 1.3
+uc-cicogna|White stork|Cicogna bianca|60 40 1.2
+uc-marabu|Marabou stork|Marabù|60 35 1.3
+uc-condor|Andean condor|Condor delle Ande|30 25 1.2
+uc-gru|Common crane|Gru cenerina|38 35 1.2
+uc-ara|Scarlet macaw|Ara scarlatta|38 45 1.2
+uc-tucani|Toco toucan|Tucano toco|60 35 1.1
+uc-buceri|Great hornbill|Bucero bicorne|60 20 1.1
+uc-colibri|Rufous-tailed hummingbird|Colibrì codarossiccia|55 45 1.2
+uc-pavone|Indian peafowl|Pavone|60 35 1
+uc-faraona|Helmeted guineafowl|Faraona|60 45 1.3
+uc-pulcinella|Atlantic puffin|Pulcinella di mare|55 35 1.4
+uc-cigni|Mute swan|Cigno reale|65 45 1.1
+uc-albatros|Black-browed albatross|Albatro dai sopraccigli neri|38 40 1.2
+uc-fregata|Magnificent frigatebird|Fregata magnifica|50 45 1.1
+uc-martin|Common kingfisher|Martin pescatore|45 40 1.2
+uc-upupa|Eurasian hoopoe|Upupa|75 35 1.2
+uc-gruccioni|European bee-eater|Gruccione|35 30 1
+uc-gallocedrone|Western capercaillie|Gallo cedrone|40 40 1.1
+uc-segretario|Secretarybird|Serpentario|48 35 1.3
+uc-beccoascarpa|Shoebill|Becco a scarpa|60 28 1.1
+uc-quetzal|Resplendent quetzal|Quetzal|72 25 1.5
+uc-piediazzurri|Blue-footed booby|Sula dai piedi azzurri|55 60 1.2|Blue foot John of Gaunt.jpg
+uc-nettarinie|Malachite sunbird|Nettarinia malachite|40 45 1.3
+uc-arpia|Harpy eagle|Arpia|55 30 1.2
+uc-hoatzin|Hoatzin|Hoatzin|55 25 1
+uc-ibisrosso|Scarlet ibis|Ibis scarlatto|50 25 1
+uc-pettirosso|European robin|Pettirosso|40 45 1.2
+uc-gazza|Eurasian magpie|Gazza|33 40 1.2
+uc-usignolo|Common nightingale|Usignolo|50 35 1.3
+uc-corvo|Common raven|Corvo imperiale|60 40 1.1
+uc-nibbio|Bearded vulture|Gipeto
+al2-pecore,ap-pecore,ai-pecore,li-pecore|Sheep|Pecora|45 60 1
+al2-capre,ai-capre,li-capre|Goat|Capra|70 30 1.3
+al2-mucche,ap-mucche|Cattle|Mucca|62 45 1.3
+al2-maiali|Pig|Maiale|58 45 1.3
+al2-galline,ap-galline,li-galline|Chicken|Gallina|45 35 1.1
+al2-cavalli|Horse|Cavallo|22 30 1.3
+al2-asini,li-asini|Donkey|Asino|25 60 1
+al2-cammelli|Dromedary|Dromedario|35 35 1.2
+al2-bufali|Water buffalo|Bufalo d'acqua|60 50 1.2
+al2-anatre|American Pekin|Anatra domestica|60 40 1.1
+al2-oche|Domestic goose|Oca domestica|55 40 1
+al2-tacchini|Domestic turkey|Tacchino|35 45 1
+al2-conigli|European rabbit|Coniglio|40 40 1.1
+al2-muli|Mule|Mulo|68 40 1.1
+al2-api|Western honey bee|Ape|40 45 1.1
+an2-volpepolare|Arctic fox|Volpe artica|50 40 1.1
+an2-donnola|Least weasel|Donnola|65 40 1.2
+an2-puzzolaeu|European polecat|Puzzola europea|55 35 1.1
+an2-ratele|Honey badger|Tasso del miele|62 55 1.2
+an2-gattopescatore|Fishing cat|Gatto pescatore|65 35 1.3
+an2-gattoleopardo|Leopard cat|Gatto leopardo|65 48 1.9|Leopard cat India.jpg
+an2-binturong|Binturong|Binturong|60 45 1.2
+an2-genetta|Common genet|Genetta|50 28 1.1
+an2-bongo|Bongo (antelope)|Bongo|35 55 1
+an2-dikdik|Kirk's dik-dik|Dik-dik di Kirk|30 30 1.3
+an2-eland|Common eland|Antilope alcina|65 40 1.2
+an2-sitatunga|Sitatunga|Sitatunga|40 35 1
+an2-muntjak|Indian muntjac|Muntjak indiano|42 35 1.1
+an2-tragulo|Lesser mouse-deer|Tragulo minore|80 40 1.2
+an2-colobi|Mantled guereza|Guereza|50 30 1
+an2-ragno|Geoffroy's spider monkey|Scimmia ragno di Geoffroy|50 45 1.1
+an2-uistiti|Common marmoset|Uistitì dai pennacchi bianchi|32 40 1.3
+an2-ferro|Greater horseshoe bat|Ferro di cavallo maggiore|48 50 1.2
+an2-gerboa|Lesser Egyptian jerboa|Gerboa minore|35 40 1.3
+an2-rattotalpa|Damaraland mole-rat|Ratto talpa del Damaraland|62 50 1.1
+an2-pika|American pika|Pika americano|35 35 1.2
+an2-colugo|Sunda flying lemur|Colugo della Sonda|55 40 1
+an2-ienastri|Striped hyena|Iena striata|30 35 1.2
+an2-protele|Aardwolf|Protele|75 40 1.1
+an2-sciacdor|Golden jackal|Sciacallo dorato|35 40 1.3
+an2-speoto|Bush dog|Speoto|35 55 1.3
+an2-dhole|Dhole|Cuon|70 35 1.2
+an2-volpegrigia|Gray fox|Volpe grigia|75 40 1.1
+an2-procione2|Common raccoon dog|Cane procione|40 45 1.4
+an2-klip|Klipspringer|Oreotrago|62 50 1.1
+an2-alcelafo|Hartebeest|Alcelafo|35 30 1.3
+an2-roana|Roan antelope|Antilope roana|50 50 1.3
+an2-micromys|Eurasian harvest mouse|Topolino delle risaie|55 50 1
+an2-anomaluri|Beecroft's flying squirrel|Anomaluro di Beecroft|45 40 1.1|Anomalurus beecrofti.jpg
+an2-volpicorsac|Corsac fox|Corsac|50 25 1.1
+an2-visonesib|Siberian weasel|Donnola siberiana|40 40 1.3
+an2-megaloc|Garden dormouse|Quercino|25 25 1.5
+an2-focamon|Mediterranean monk seal|Foca monaca|50 50 1.3
+uc2-poiana|Common buzzard|Poiana|60 25 1.1
+uc2-civetta|Little owl|Civetta|45 40 1.2
+uc2-civettatane|Burrowing owl|Civetta delle tane|52 35 1.3
+uc2-picchionero|Black woodpecker|Picchio nero|55 35 1
+uc2-picchioverde|European green woodpecker|Picchio verde|55 35 1.2
+uc2-picchiorosso|Great spotted woodpecker|Picchio rosso maggiore|52 40 1.3
+uc2-cinciallegra|Great tit|Cinciallegra|42 40 1.2
+uc2-scricciolo|Eurasian wren|Scricciolo|60 40 1.3
+uc2-ghiandaia|Eurasian jay|Ghiandaia|65 35 1.3
+uc2-nocciolaia|Northern nutcracker|Nocciolaia|45 35 1.3
+uc2-gracchio|Alpine chough|Gracchio alpino|45 30 1
+uc2-beccofrusone|Bohemian waxwing|Beccofrusone|65 45 1.1
+uc2-crociere|Red crossbill|Crociere|25 45 1.3
+uc2-ciuffolotto|Eurasian bullfinch|Ciuffolotto|65 45 1.2
+uc2-rigogolo|Eurasian golden oriole|Rigogolo|45 35 1.2
+uc2-ghiandmarina|European roller|Ghiandaia marina|48 35 1.3
+uc2-otarda|Great bustard|Otarda|65 35 1
+uc2-pernicebianca|Rock ptarmigan|Pernice bianca|40 68 1.9|Ptarmigan (winter plumage) 3.jpg
+uc2-gallorosso|Red junglefowl|Gallo selvatico|45 45 1
+uc2-avocetta|Pied avocet|Avocetta|42 35 1.3
+uc2-sternaart|Arctic tern|Sterna artica|65 60 1.4
+uc2-urie|Common murre|Uria|55 30 1
+uc2-sulabassana|Northern gannet|Sula bassana|60 55 1
+uc2-tarabuso|Eurasian bittern|Tarabuso|55 48 1
+uc2-spatolarosa|Roseate spoonbill|Spatola rosata|35 35 1.2
+uc2-ibissacro|African sacred ibis|Ibis sacro|35 45 1.2
+uc2-parrocchetto|Rose-ringed parakeet|Parrocchetto dal collare|55 35 1.1
+uc2-inseparabili|Rosy-faced lovebird|Inseparabile dal collo rosa|48 40 1.2
+uc2-amazzoni|Turquoise-fronted amazon|Amazzone fronte blu|65 35 1.2
+uc2-cacatua|Sulphur-crested cockatoo|Cacatua dalla cresta gialla|50 20 1
+uc2-tessitori|Southern masked weaver|Tessitore mascherato|55 45 1.3
+uc2-jacana|African jacana|Jacana africana|45 45 1.2
+uc2-jabiru|Jabiru|Jabiru|55 40 1.2
+uc2-potoo|Common potoo|Nittibio comune|65 40 1.2
+uc2-guacharo|Oilbird|Guaciaro|65 35 1.2
+uc2-pitta|Indian pitta|Pitta indiana|45 45 1.1
+uc2-maina|Common myna|Maina comune|45 40 1
+uc2-aninga|Anhinga|Aninga|45 35 1
+uc2-fetonti|Red-billed tropicbird|Fetonte beccorosso|60 50 1
+uc2-edredone|Common eider|Edredone|48 35 1.2
+uc2-strolaga|Common loon|Strolaga maggiore|30 40 1.1
+uc2-svasso|Great crested grebe|Svasso maggiore|45 45 1.1
+uc2-pollosultano|Western swamphen|Pollo sultano|45 50 1.1
+uc2-ocaindiana|Bar-headed goose|Oca indiana|40 35 1.1
+uc2-falcoamur|Amur falcon|Falco dell'Amur|60 35 1
+uc2-aquilamare|White-tailed eagle|Aquila di mare
+uc2-capovaccaio|Egyptian vulture|Capovaccaio|55 40 1.2
+uc2-grifone|Griffon vulture|Grifone|60 45 1
+uc2-urubu|Turkey vulture|Avvoltoio collorosso|40 25 1.1
+uc2-rondone|Common swift|Rondone
+uc2-gabbianella|European herring gull|Gabbiano reale nordico|30 35 1.2
+uc2-otardakori|Kori bustard|Otarda di Kori|45 40 1.2
+uc2-indicatore|Greater honeyguide|Indicatore golanera|55 25 1.1
+uc2-pappcenerino|Grey parrot|Pappagallo cenerino|72 40 1.1
+uc2-cincerella|Eurasian blue tit|Cinciarella|35 45 1.2
+uc2-cocorite|Mallard|Germano reale|60 55 1.2
+uc2-passero|House sparrow|Passero domestico|60 35 1.2
+uc2-oche|Greylag goose|Oca selvatica|70 30 1.2
+uc2-lodolaio|Eleonora's falcon|Falco della regina
+uc2-merloacq|White-throated dipper|Merlo acquaiolo|45 45 1.2
+uc2-pigliamosche|Bluethroat|Pettazzurro|50 50 1.4
+uc2-averla|Red-backed shrike|Averla piccola|35 35 1.2
+li-gatti|Cat|Gatto|70 25 1.4

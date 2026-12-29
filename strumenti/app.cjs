@@ -3,7 +3,7 @@
 const fs=require('fs'),path=require('path'),crypto=require('crypto'),R=path.join(__dirname,'..'),v=+process.argv[2];if(!(v>0))throw 'scrivi il numero di versione';
 const l=d=>fs.readdirSync(path.join(R,d)).filter(f=>fs.statSync(path.join(R,d,f)).isFile()).sort().map(f=>d+'/'+f),leggi=f=>fs.readFileSync(path.join(R,f));
 for(const f of['index.html','style.css',...l('js')]){const a=leggi(f)+'',b=a.replace(/\?v=\d+/g,'?v='+v);if(a!=b)fs.writeFileSync(path.join(R,f),b)}
-const img=[...l('img').filter(f=>!/app-|card/.test(f)),...l('img/volo')],tappe=l('img/astri'),cielo=l('img/cielo'),band=l('bandiere'),mappa=l('dati').filter(f=>/\.(map|webp)$/.test(f)),font=l('fonts');
+const img=[...l('img').filter(f=>!/app-|card/.test(f)),...l('img/volo')],tappe=l('img/astri'),cielo=[...l('img/cielo'),...l('img/animali')],band=l('bandiere'),mappa=l('dati').filter(f=>/\.(map|webp)$/.test(f)),font=l('fonts');
 // gli iPhone con iOS prima del 16.4 non capiscono (?<= e (?<! : basta uno e il gioco non parte (successo nella v44)
 for(const f of[...l('js'),'sw.js'])if(/\(\?<[=!]/.test(leggi(f)+''))throw f+': (?<= blocca gli iPhone vecchi';
 const imp=a=>{const h=crypto.createHash('sha1');for(const f of a)h.update(f).update(leggi(f));return h.digest('hex').slice(0,8)};

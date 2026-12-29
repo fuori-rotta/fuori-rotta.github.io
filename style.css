@@ -33,7 +33,7 @@ h4{font:800 1.15rem/1.2 var(--titolo);margin:1rem 0 .25rem}
 /* tasti della stessa materia del titolo: pieni, lisci, senza bordo; il principale (uno per schermata) e' chiaro come le lettere e ha il buco nero in fondo */
 .btn{position:relative;min-height:3.5rem;padding:.5rem 1.5rem;border-radius:1.3rem;font:700 1.24rem/1.02 var(--punte);letter-spacing:.055em;word-spacing:.08em;text-transform:uppercase;text-align:center;transition:transform .1s,filter .15s}
 .pieno{--buco:4.9rem;padding-right:4.1rem;color:#0b2146;background:radial-gradient(circle at calc(100% - 1.95rem) 50%,#ffb84d 1.2rem,#ffd793 2.1rem,#fff1d2b3 3.2rem,#fff1d200 5.4rem),linear-gradient(#fff 8%,#e3f2ff 48%,#8cc1f5);box-shadow:0 .3rem 1.4rem #02081899}
-.pieno::after{content:"";position:absolute;right:calc(1.95rem - var(--buco)/2);top:50%;width:var(--buco);height:var(--buco);translate:0 -50%;background:url(img/buco.webp?v=95) center/100% no-repeat;pointer-events:none}
+.pieno::after{content:"";position:absolute;right:calc(1.95rem - var(--buco)/2);top:50%;width:var(--buco);height:var(--buco);translate:0 -50%;background:url(img/buco.webp?v=96) center/100% no-repeat;pointer-events:none}
 .vuoto{color:#e9f5ff;background:linear-gradient(#3b6295e6,#203f6ce6);box-shadow:0 .3rem 1.2rem #02081880}
 .btn:hover{filter:brightness(1.06)}
 .btn:active{transform:scale(.97)}
@@ -90,6 +90,22 @@ dd{margin:0;font-weight:800;line-height:1.2}
 .intro{font-weight:700;color:var(--tenue)}
 #nota:not(:empty){margin-top:.5rem}
 .figura{margin-top:.6rem}
+/* la foto dell'animale: tonda accanto alla domanda, piu' grande nella risposta, intera quando si tocca */
+.foto{float:right;width:5.4rem;height:5.4rem;margin:-.2rem 0 .3rem .8rem;padding:0;border-radius:50%;overflow:hidden;background:#14294d;box-shadow:0 0 0 1px #9ccbff66}
+.foto img{display:block;width:100%;height:100%;object-fit:cover}
+.foto:active,.bestia:active{opacity:.8}
+[data-fase=esito] .foto{display:none}
+.bestia{position:relative;display:block;width:min(100%,17rem*var(--r));margin:.8rem auto .2rem;padding:0;border-radius:1rem;overflow:hidden;background:#14294d}
+.bestia img{display:block;width:100%;height:auto}
+.bestia span{position:absolute;inset:auto 0 0;padding:1.6rem .9rem .55rem;background:linear-gradient(transparent,#061126d9);text-align:left}
+.bestia b{font:700 1.15rem/1.1 var(--punte);letter-spacing:.03em;color:#fff}
+#lente{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;background:#030814eb;padding:1rem}
+#lente[hidden]{display:none}
+#lente figure{margin:0;width:min(100%,60rem,(100dvh - 7rem)*var(--r))}
+#lente figure img{display:block;width:100%;aspect-ratio:var(--r);border-radius:1rem;background:#14294d center/cover}
+#lente figcaption{margin-top:.6rem;text-align:center;font-size:.85rem;line-height:1.3;color:var(--tenue);overflow-wrap:anywhere}
+#lente figcaption b{display:block;font:700 1.5rem/1.15 var(--punte);letter-spacing:.03em;color:var(--testo)}
+#lente .chiudi{position:absolute;right:1rem;top:max(1rem,env(safe-area-inset-top))}
 .righe{display:grid;gap:.3rem}
 .righe p{background:var(--vetro);border-radius:.7rem;padding:.3rem .75rem;font-weight:800;line-height:1.25}
 .bandierine,.forme{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem}
@@ -261,7 +277,7 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 .traguardo{display:flex;align-items:center;gap:.9rem;margin:.3rem 0 .7rem}
 .medaglia{flex:none;width:5.4rem;height:5.4rem;border-radius:50%;background:radial-gradient(circle,#1b3a68,#0b1a34);box-shadow:inset 0 0 0 1px #ffc56599,0 0 1.6rem #ffc56533;padding:.65rem}
 .medaglia svg,.imprese svg,#viaggio li svg{display:block;width:100%}
-.ritratto{display:block;aspect-ratio:1;width:100%;background:url(img/astri/tutte.webp?v=95) 0 0/600% 400%}
+.ritratto{display:block;aspect-ratio:1;width:100%;background:url(img/astri/tutte.webp?v=96) 0 0/600% 400%}
 .ritratto.luce,.spazio .luce{mix-blend-mode:screen}
 .ignoto{display:grid;place-items:center;background:none;font:700 2.2rem/1 var(--punte);color:#a9c4e6}
 .traguardo p{font-weight:700;color:var(--tenue)}
@@ -475,6 +491,7 @@ body[data-vista=fine] #fine,body[data-vista=paesi] #paesi{display:flex;align-ite
   #scheda.corta{padding:.5rem .9rem .85rem}
   .corta h2{font-size:1.15rem;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;text-wrap:wrap}
   .corta .figura{margin-top:.25rem}
+  .corta .foto{width:3.1rem;height:3.1rem;margin:0 0 0 .7rem}
   .corta .righe:not(.lunghe){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:.92rem;line-height:1.25}
   .corta .righe p{display:inline;padding:0;background:none;font-size:inherit;line-height:inherit}
   .corta .righe p+p::before{content:" / ";color:var(--forte)}
