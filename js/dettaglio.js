@@ -1,3 +1,3 @@
 // Lavoratore in sottofondo: legge la mappa dettagliata senza bloccare il gioco.
-import{leggi}from'./geometria.js?v=83';
-onmessage=async()=>{for(const f of['dettaglio','acque'])try{const r=await fetch(new URL('../dati/'+f+'.map?v=83',import.meta.url));if(!r.ok)throw Error(f+' '+r.status);const g=leggi(await r.arrayBuffer());postMessage(g,['pos','num','idx','pts','inizi','seg','tipo'].map(k=>g[k].buffer))}catch(e){postMessage({errore:String(e)})}};
+import{leggi}from'./geometria.js?v=84';
+onmessage=async()=>{for(const f of['dettaglio','acque'])try{const r=await fetch(new URL('../dati/'+f+'.map?v=84',import.meta.url));if(!r.ok)throw Error(f+' '+r.status);const g=leggi(await r.arrayBuffer());postMessage(g,['pos','num','idx','pts','inizi','seg','tipo'].map(k=>g[k].buffer))}catch(e){postMessage({errore:String(e)})}};

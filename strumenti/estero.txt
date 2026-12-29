@@ -1751,3 +1751,6 @@
 @gm-aquiloni
 >BMU|Alle Bermuda gli aquiloni volano il Venerdì Santo. Sono fatti in casa, a sei lati, coloratissimi.
 +GBR|BMU|
+@vs-gagarin
+>CUW|Dormì una notte in aeroporto, il 27 luglio 1961: il suo aereo si era fermato a fare il pieno fra Cuba e il Brasile. Ci ripassò al ritorno.
++NLD|CUW|

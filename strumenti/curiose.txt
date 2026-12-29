@@ -28895,3 +28895,119 @@
 <MNG|In Mongolia sono passate le versioni olandese, tedesca e francese. Quella italiana no.
 <EGY|Dall'Egitto è partita la versione francese, nel 2011. Quella italiana non ci è mai passata.
 <BOL|In Bolivia sono passate le versioni olandese e francese. Quella italiana si è fermata sulla riva peruviana del lago Titicaca.
+@vs-gagarin|storia|t|dove è stato Gagarin dopo il volo nello spazio|Contano le visite e le soste fuori dall'Unione Sovietica.|Yuri Gagarin fu il primo uomo nello spazio, il 12 aprile 1961. Lo invitarono in ottanta paesi: riuscì a vederne ventinove.|CZE BGR FIN GBR POL CUB BRA HUN IND EGY FRA JPN MEX DEU SWE NOR *CAN *ISL *LKA *AFG *LBY *GHA *LBR *GRC *CYP *AUT *DNK *USA|Wikipedia, Список зарубежных визитов Юрия Гагарина; Yuri Gagarin
+>CZE|Fu il primo paese che visitò. Atterrò a Praga il 28 aprile 1961, appena sedici giorni dopo il volo nello spazio, con un normale aereo di linea.
+>BGR|Arrivò nel maggio del 1961 e girò il paese: Sofia, Plovdiv, il passo di Šipka e il mare di Varna.
+>FIN|Ci andò in treno, nell'estate del 1961. Si fermò di città in città, fino a Kemi, quasi al Circolo polare.
+>GBR|A Manchester pioveva forte, ma rifiutò l'ombrello e restò in piedi sull'auto scoperta: voleva che la gente lo vedesse. Poi fece colazione con la regina Elisabetta.
+>POL|Arrivò nel luglio del 1961. Vide Varsavia, Katowice e Zielona Góra.
+>CUB|Nel luglio del 1961 era con Fidel Castro alla festa della rivoluzione. Tornò nel 1963, e all'aeroporto c'era Valentina Tereškova, la prima donna nello spazio.
+>BRA|Il governo lo invitò all'improvviso, mentre era in viaggio in America. Il presidente gli diede una medaglia, e lui vide anche Rio e San Paolo.
+>HUN|Ci andò nell'agosto del 1961 con la moglie e la figlia, e fecero un giro in barca sul Danubio.
+>IND|Girò cinque grandi città alla fine del 1961, da Delhi a Calcutta. Ad accoglierlo c'era Indira Gandhi.
+>EGY|Al Cairo gli diedero le chiavi d'oro della città. Vide la piramide di Cheope e il cantiere della grande diga di Assuan.
+>FRA|Salì sulla Torre Eiffel e visitò il Louvre. A Parigi incontrò anche i suoi rivali: gli astronauti americani di Gemini 4.
+>JPN|Il Giappone fu il ventiduesimo paese del suo giro, nel maggio del 1962. Andò a Tokyo, Osaka, Kyoto e fino a Sapporo.
+>MEX|Ci andò nell'ottobre del 1963, per un congresso mondiale dell'aviazione. Con lui c'era Valentina Tereškova, la prima donna nello spazio.
+>DEU|Andò nella Germania Est, a Berlino, Jena ed Erfurt. In suo onore organizzarono un "ballo dei cosmonauti".
+>SWE|Nel marzo del 1964 visitò le fabbriche della Ericsson, quella dei telefoni. Lo ricevette anche il re, Gustavo VI Adolfo.
+>NOR|A Oslo festeggiò il suo trentesimo compleanno. Poi andò a Bergen e uscì in mare a pescare con i pescatori.
+>CAN|Dormì una notte a Gander, su un'isola, mentre volava verso Cuba. Poi tornò per una visita, ma ripartì di corsa: stava per volare Titov, il secondo cosmonauta.
+>ISL|Fu solo uno scalo di un'ora, a Keflavík, dove c'era una base americana. Lui la passò a chiacchierare con i soldati.
+>LKA|In un giorno solo fece 500 chilometri in auto e 23 discorsi. Poi prese i comandi dell'aereo e riportò tutti a Colombo.
+>AFG|Lo invitò il re, nel dicembre del 1961. A Kabul visitò il museo e fece lezione all'accademia militare.
+>LBY|Si fermò a Tripoli solo per fare il pieno all'aereo, il 5 febbraio 1962. Era in viaggio dall'Egitto alla Liberia.
+>GHA|Doveva solo dormire ad Accra, durante uno scalo. La sera però andò a un ricevimento dal presidente Nkrumah.
+>LBR|I Kpelle, uno dei popoli della Liberia, lo nominarono capo onorario. Era il febbraio del 1962.
+>GRC|Nel febbraio del 1962 salì sull'Acropoli di Atene, meno di un anno dopo il volo nello spazio.
+>CYP|Nel febbraio del 1962 passò da Limassol e Famagosta, e andò anche a vedere una partita di calcio.
+>AUT|Visitò Vienna, Linz e Graz nel maggio del 1962. Andò anche a Mauthausen, dove c'era stato il campo di concentramento.
+>DNK|Andò al Tivoli, il parco dei divertimenti di Copenaghen, e sulla tomba di Andersen, quello della Sirenetta. Lo ricevette anche il re.
+>USA|Il presidente Kennedy non lo voleva negli Stati Uniti. Ci mise piede solo nell'ottobre del 1963, a New York, invitato dalle Nazioni Unite.
+@ms-streghe|strano|r|dove una volta si facevano i processi alle streghe|Contano quelli raccontati da Wikipedia, dal Medioevo al Settecento.|Bastava la voce di un vicino per finire in tribunale. Le confessioni arrivavano quasi sempre con la tortura.|DEU CHE GBR USA FRA ITA ESP SWE NOR DNK AUT POL HUN NLD BEL CZE *PRT *FIN *ISL *EST *LVA *SVK *SVN *HRV *LUX *IRL *RUS *ROU *LTU *COL|Wikipedia, Witch trials in the early modern period; Witch trials in Poland; Witch trials in Hungary; Alice Kyteler; Paula de Eguiluz
+>DEU|A Würzburg, fra il 1626 e il 1631, ci fu una delle cacce alle streghe più grandi della storia: circa 900 morti, anche bambini.
+>CHE|Anna Göldi, una domestica, fu decapitata a Glarona nel 1782: tra le ultime in Europa. Il cantone ha riconosciuto che era innocente nel 2008.
+>GBR|Re Giacomo VI di Scozia era convinto che le streghe gli avessero mandato una tempesta. Seguì di persona i processi di North Berwick.
+>USA|A Salem, nel 1692, tutto cominciò dalle accuse di alcune ragazzine. Diciannove persone furono impiccate: nessuna fu bruciata.
+>FRA|A Parigi la Voisin leggeva il futuro ai nobili e vendeva anche veleni. Fu bruciata come strega nel 1680, sotto il Re Sole.
+>ITA|Matteuccia da Todi fu bruciata nel 1428. L'accusavano di cavalcare un caprone e di trovarsi con le altre streghe sotto il noce di Benevento.
+>ESP|Nei Paesi Baschi l'Inquisizione esaminò settemila casi. Un giudice, Salazar, girò di villaggio in villaggio e concluse che non c'era nessuna prova.
+>SWE|A Torsåker, nel Seicento, furono uccise 71 persone in un giorno solo. Fu una delle ultime grandi cacce alle streghe in Europa.
+>NOR|A Vardø, nell'estremo nord, le accusavano di affondare le navi trasformandosi in uccelli. Oggi un monumento ricorda le 91 vittime della zona.
+>DNK|Una legge del 1617 mandava al rogo chi aveva fatto un patto col diavolo. Negli otto anni dopo ci fu il maggior numero di condanne.
+>AUT|A Salisburgo, fra il 1675 e il 1690, furono uccise 139 persone. Nel Settecento fu l'imperatrice Maria Teresa a fermare i processi.
+>POL|I processi cominciarono tardi e finirono tardi, nel Settecento inoltrato. Si stima che i morti siano stati fra tremila e quattromila.
+>HUN|A Seghedino, nel 1728, diedero alle streghe la colpa della siccità. Il presunto capo aveva 82 anni: era un ex giudice, l'uomo più ricco della città.
+>NLD|Nel 1593 l'alta corte annullò una condanna a morte per stregoneria. Dopo quella sentenza l'Olanda smise, in pratica, di mettere a morte le streghe.
+>BEL|La zona di Namur fu tra le più colpite. A Malines, nel Seicento, due uomini furono accusati di essere lupi mannari, ma vennero assolti.
+>CZE|In Moravia una donna portò via l'ostia dalla messa: serviva a far fare più latte a una mucca. Partì la caccia, guidata da Boblig, un giudice in pensione.
+>PRT|In tutto il paese si conoscono solo sette condanne a morte per stregoneria. L'Inquisizione portoghese si occupava soprattutto d'altro.
+>FIN|Quasi metà dei condannati a morte erano uomini: 133 su 277. Erano guaritori, che la gente pagava per fare magie.
+>ISL|Su 22 condannati a morte, venti erano uomini. Li accusavano di avere libri di magia e di usare le rune.
+>EST|Qui le "streghe" erano spesso lupi mannari. Hans, diciotto anni, confessò di aver cacciato da lupo per due anni, grazie a un uomo vestito di nero.
+>LVA|Nel 1692 il vecchio Thiess disse ai giudici: sì, sono un lupo mannaro, ma scendo all'inferno a combattere le streghe. Fu frustato e cacciato.
+>SVK|L'ultima condanna fu a Kežmarok, nel 1777. Era illegale: la pena di morte per le streghe era già stata abolita da nove anni.
+>SVN|Allora la governava l'Austria, e i processi furono molto duri. Finirono nel Settecento, con le riforme di Maria Teresa.
+>HRV|Magda Logomer, erborista, fu condannata a morte nel 1758. L'imperatrice Maria Teresa la fece visitare dal suo medico e la rimandò a casa, libera.
+>LUX|Era una delle zone più colpite dei Paesi Bassi spagnoli. La caccia arrivava dalla vicina Treviri, dove ci furono circa 350 condanne a morte.
+>IRL|Nel 1324 accusarono Alice Kyteler, ricca e al quarto marito, di servire un demone di nome Robin. Lei scappò: al rogo finì Petronilla, una donna del suo gruppo.
+>RUS|Il diavolo qui c'entrava poco: si processava chi faceva malefici, uomini e donne. Nel 1653 lo zar ordinò il rogo.
+>ROU|In Transilvania vivevano molti tedeschi, e la caccia alle streghe arrivò con loro. Dal 1614 c'era una legge apposta.
+>LTU|Era unita alla Polonia in un solo stato, dove i processi durarono fino al Settecento. Furono vietati nel 1776.
+>COL|A Cartagena c'era il tribunale dell'Inquisizione. Paula de Eguiluz, una guaritrice nata schiava, fu processata tre volte per stregoneria.
+@ft-valentino|feste|t|dove la festa degli innamorati ha un'usanza particolare|Contano le usanze particolari raccontate da Wikipedia.|San Valentino è il 14 febbraio, ma non dappertutto: c'è chi cambia giorno, chi regala solo cioccolato e chi fa festa agli amici.|USA JPN KOR CHN BRA ESP GBR FRA IRL PRT ROU POL FIN *MEX *CRI *GTM *DOM *SLV *COL *BGD *ISR *PHL *TWN *EST *SWE *GRC|Wikipedia, Valentine's Day
+>USA|I dolcetti di San Valentino sono cuoricini di zucchero con una scritta sopra. E ogni anno si spediscono circa 190 milioni di biglietti.
+>JPN|Il 14 febbraio solo le donne regalano cioccolato, anche ai colleghi: si chiama "cioccolato d'obbligo". Gli uomini ricambiano un mese dopo, il 14 marzo.
+>KOR|Ogni 14 del mese c'è una festa per gli innamorati. Il 14 aprile tocca ai single: vanno a mangiare spaghetti neri e si lamentano insieme.
+>CHN|La festa degli innamorati è il settimo giorno del settimo mese. Due stelle, il pastore e la tessitrice, attraversano la Via Lattea e si ritrovano.
+>BRA|Gli innamorati si festeggiano il 12 giugno, la vigilia di sant'Antonio, che benedice i matrimoni. A febbraio c'è già il Carnevale.
+>ESP|San Valentino lo lanciò nel 1948 la pubblicità di un grande magazzino. In Catalogna però vince san Giorgio, ad aprile.
+>GBR|In Galles gli innamorati hanno una santa tutta loro, Dwynwen, e la festeggiano il 25 gennaio.
+>FRA|Il paesino di Roquemaure conserva le reliquie di san Valentino. Ogni due anni fa una festa in costume dell'Ottocento, con più di 800 persone.
+>IRL|Una chiesa di Dublino dice di avere le reliquie di san Valentino. Chi cerca l'amore ci va il 14 febbraio e scrive la sua richiesta su un libro.
+>PRT|In alcune zone le donne regalano il fazzoletto degli innamorati, ricamato con disegni d'amore.
+>ROU|La festa romena dell'amore è Dragobete, il 24 febbraio. Era quasi dimenticata: l'hanno riscoperta per rispondere a San Valentino.
+>POL|A Chełmno c'è una reliquia di san Valentino dal Medioevo. Dal 2002, ogni anno, la città fa una festa tutta per lui.
+>FIN|Il 14 febbraio è il "giorno dell'amico". Gli auguri si fanno agli amici, più che ai fidanzati.
+>MEX|Il 14 febbraio si chiama "giorno dell'amore e dell'amicizia". Si festeggiano anche gli amici, non solo i fidanzati.
+>CRI|Qui è il "giorno dell'amore e dell'amicizia": un pensiero va anche agli amici, non solo al fidanzato.
+>GTM|Si chiama "giorno dell'affetto". Non riguarda solo le coppie.
+>DOM|Per l'occasione si gioca all'amico segreto: è come il Babbo Natale segreto, ma a febbraio.
+>SLV|A San Valentino si fa il gioco dell'amico segreto: un regalo a sorpresa, come con il Babbo Natale segreto.
+>COL|La festa dell'amore e dell'amicizia è il terzo sabato di settembre. Si gioca anche all'amico segreto.
+>BGD|San Valentino l'ha portato un giornalista, Shafik Rehman, nel 1993: l'aveva conosciuto studiando a Londra. Festeggiano anche genitori, amici e maestri.
+>ISR|C'è una festa dell'amore antichissima, Tu B'Av, in piena estate. Una volta le ragazze ballavano vestite di bianco nelle vigne.
+>PHL|È il giorno dell'anno in cui ci si sposa di più. In certi posti ci sono matrimoni di massa, e sono gratis.
+>TWN|È il contrario del Giappone: il 14 febbraio sono gli uomini a fare i regali. Le donne ricambiano il 14 marzo.
+>EST|Hanno preso l'idea dai finlandesi: il 14 febbraio è il "giorno dell'amico".
+>SWE|Si chiama "il giorno di tutti i cuori", ma non ha molto successo: meno di metà degli svedesi compra un regalo.
+>GRC|Per la Chiesa ortodossa il protettore degli innamorati è un altro: san Giacinto, il 3 luglio. L'hanno riscoperto alla fine degli anni Novanta.
+<PAK|Dal 2017 in Pakistan San Valentino è vietato nei luoghi pubblici.
+<IRN|In Iran gli oggetti di San Valentino sono vietati, ma ai giovani la festa piace lo stesso.
+<SAU|In Arabia Saudita la polizia religiosa sequestrava le rose rosse, e nacque un mercato nero. Dal 2017 lascia fare.
+<IND|In India nel 2023 un ente pubblico propose di abbracciare una mucca, il 14 febbraio. Risero tutti, e l'idea fu ritirata.
+<MYS|In Malaysia le autorità religiose hanno detto ai musulmani di non festeggiare San Valentino.
+@ft-martino|feste|t|dove si festeggia san Martino, l'11 novembre|Contano le usanze raccontate da Wikipedia, di oggi e di una volta.|San Martino tagliò in due il suo mantello per darne metà a un mendicante. A novembre si uccidevano le oche e si assaggiava il vino nuovo.|DEU AUT NLD BEL FRA ITA PRT ESP POL CZE SVN HRV HUN *CHE *GBR *USA *DNK *SWE *IRL *LVA *EST *LUX *MLT|Wikipedia, St. Martin's Day; Márton-nap; Festa di san Martino; Martinstag; Mäertesdag
+>DEU|La sera i bambini sfilano con le lanterne fatte a scuola, dietro un san Martino a cavallo. Alla fine si accende un grande falò.
+>AUT|Si mangia l'oca arrosto e i bambini girano con le lanterne. Nella regione del Burgenland è festa, perché Martino è il patrono.
+>NLD|I bambini vanno di porta in porta a cantare in cambio di dolci. Le lanterne una volta erano barbabietole svuotate.
+>BEL|A Ypres i bambini appendevano le calze piene di fieno, per il cavallo del santo. La mattina dopo ci trovavano i regali.
+>FRA|In Alsazia le famiglie salgono in montagna di notte, in fila, con le lanterne di carta dipinte dai bambini.
+>ITA|A Venezia si mangia un biscotto di pasta frolla a forma di san Martino a cavallo. In Sicilia i biscotti duri si inzuppano nel moscato.
+>PRT|Si arrostiscono le castagne sul falò e si assaggia il vino nuovo. Il bel tempo di quei giorni si chiama "estate di san Martino".
+>ESP|In Galizia era il giorno in cui si uccideva il maiale. Da lì viene il detto "a ogni maiale arriva il suo san Martino": prima o poi si paga.
+>POL|A Poznań si mangiano cornetti ripieni di semi di papavero. Hanno la forma del ferro di cavallo che il santo avrebbe perso in città.
+>CZE|"Martino arriva su un cavallo bianco", dicono i cechi: vuol dire che comincia a nevicare. Il vino nuovo si stappa alle 11 e 11.
+>SVN|A Maribor la piazza si riempie per il battesimo del vino nuovo. Arriva anche la Regina del vino.
+>HRV|Uno si veste da vescovo e battezza il mosto: solo allora diventa vino. C'è anche il padrino.
+>HUN|"Chi non mangia l'oca a san Martino avrà fame tutto l'anno", dicono gli ungheresi. Dall'osso dell'oca si indovinava che inverno sarebbe stato.
+>CHE|I bambini fanno le processioni con le lanterne. In Ticino, dove si segue il rito ambrosiano, dopo san Martino comincia già l'Avvento.
+>GBR|In Scozia era il giorno in cui si pagava l'affitto. In Galles, di notte, si temevano i cani fantasma a caccia di malvagi.
+>USA|A Saint Paul, nel Minnesota, c'è una sfilata di lanterne come in Germania. L'hanno portata gli emigrati tedeschi.
+>DNK|La sera prima si mangia l'oca, almeno dal 1616. Oggi molti scelgono l'anatra.
+>SWE|In Scania, nel sud, si mangia l'oca arrosto. In tavola c'è anche la zuppa nera, fatta con il sangue dell'oca.
+>IRL|Quel giorno non doveva girare nessuna ruota: si diceva che il santo fosse morto sotto quella di un mulino.
+>LVA|La festa si chiama Mārtiņi ed è il 10 novembre. Finiscono le scorte per l'inverno e cominciano le mascherate.
+>EST|I bambini andavano di casa in casa facendo un gran baccano: portava fortuna al raccolto. Oggi ci vanno cantando, vestiti di scuro.
+>LUX|A Vianden c'è il Miertchen, un corteo con le lanterne. Una volta l'11 novembre era festa in tutto il paese.
+>MLT|I bambini ricevono la "borsa di san Martino", piena di noci, castagne, fichi e un panino dolce.
