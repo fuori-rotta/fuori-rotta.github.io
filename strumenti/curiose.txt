@@ -25260,3 +25260,692 @@
 <PRK|La rotta passa a circa 40 km dal suo territorio.
 <IND|La rotta passa a circa 100 km dal suo territorio.
 <TJK|La rotta passa a circa 110 km dal suo territorio.
+@vs-marcopolo|storia|t|dove è passato Marco Polo|Vale il suo racconto, "Il Milione", con i paesi di oggi.|Partì da Venezia nel 1271, a 17 anni, e tornò a casa dopo 24 anni.|ITA *ISR TUR GRC IRN AFG *TJK CHN MMR IND *LKA IDN VNM *SGP|Wikipedia, Marco Polo e The Travels of Marco Polo
+>ITA|Marco Polo partì da Venezia nel 1271, a 17 anni. Al ritorno finì prigioniero dei genovesi, e in cella raccontò i suoi viaggi a un compagno: così nacque Il Milione.
+>ISR|Marco Polo arrivò in nave ad Acri, allora porto dei crociati. Da qui proseguì a dorso di cammello verso il Golfo Persico.
+>TUR|Al ritorno Marco Polo attraversò la Turchia di oggi: da Trebisonda, sul Mar Nero, fino a Costantinopoli. Poi l'ultima nave verso casa.
+>GRC|Nel viaggio di ritorno, tra Costantinopoli e Venezia, Marco Polo fece tappa a Negroponte: è l'isola greca di Eubea.
+>IRN|Marco Polo voleva imbarcarsi a Hormuz per la Cina, ma le navi gli sembrarono troppo fragili. Così proseguì via terra, attraverso mezza Asia.
+>AFG|Marco Polo raccontò di Balkh e delle montagne del Badakhshan, famose per i rubini e per i lapislazzuli blu.
+>TJK|Marco Polo attraversò il Pamir e descrisse delle pecore dalle corna enormi. Oggi si chiamano proprio così: pecore di Marco Polo.
+>CHN|Marco Polo rimase qui 17 anni, al servizio dell'imperatore Kublai Khan. Raccontò all'Europa due cose incredibili: i soldi di carta e le pietre nere che bruciano, il carbone.
+>MMR|Kublai Khan mandò Marco Polo in missione anche da queste parti. Nel Milione si leggono le torri di Pagan, coperte d'oro e d'argento.
+>IND|Sulla via del ritorno Marco Polo costeggiò l'India del sud e raccontò dei pescatori di perle, che si tuffavano trattenendo il respiro.
+>LKA|Marco Polo la definì l'isola più bella del mondo tra quelle della sua grandezza. Raccontò che il re aveva un rubino lungo come un palmo.
+>IDN|Marco Polo restò bloccato cinque mesi a Sumatra, aspettando il vento giusto. Vide un rinoceronte e pensò fosse l'unicorno: lo trovò molto brutto.
+>VNM|Marco Polo visitò il regno di Champa, nel Vietnam di oggi, e raccontò che il re aveva centinaia di figli e moltissimi elefanti.
+>SGP|La nave che riportava Marco Polo verso casa passò da questo porto, prima di raggiungere Sumatra. Scortava una principessa mongola promessa sposa in Persia.
+<MNG|Marco Polo descrisse Karakorum, la vecchia capitale dei Mongoli, ma quasi certamente non la vide mai.
+<JPN|Marco Polo parlò del Giappone e dei suoi tetti d'oro, ma solo per sentito dire: non ci andò mai.
+<HRV|Curzola, isola croata, dice di essere la patria di Marco Polo. Quasi tutti gli storici però lo fanno nascere a Venezia.
+@vs-battuta|storia|r|dove è arrivato Ibn Battuta, il Marco Polo dei musulmani|Viaggiò per quasi trent'anni, nel 1300. Vale il suo racconto, con i paesi di oggi.|Partì a 21 anni dal Marocco per un pellegrinaggio alla Mecca. Tornò a casa dopo 24 anni.|MAR DZA TUN LBY EGY *SDN SYR LBN ISR JOR SAU IRQ IRN TUR YEM SOM KEN TZA OMN UKR RUS *KAZ TKM UZB AFG PAK IND MDV LKA BGD IDN CHN *ESP *ITA MRT MLI NER|Wikipedia, Ibn Battuta
+>MAR|Ibn Battuta nacque a Tangeri e partì a 21 anni, da solo. Oggi l'aeroporto della sua città porta il suo nome.
+>DZA|Ibn Battuta attraversò l'Algeria nel 1325, diretto alla Mecca, passando per Tlemcen e Béjaïa. Era all'inizio di un viaggio che sarebbe durato 24 anni.
+>TUN|Ibn Battuta si fermò due mesi a Tunisi. Poi, a Sfax, prese moglie: litigò con il suocero e la lasciò quasi subito.
+>LBY|Ibn Battuta passò da Tripoli con una carovana. Lungo questa strada si sposò per la seconda volta, con un banchetto per tutta la carovana.
+>EGY|Ad Alessandria un vecchio saggio predisse a Ibn Battuta che sarebbe arrivato fino in India e in Cina. Aveva ragione.
+>SDN|Ibn Battuta arrivò a Suakin, un'isola-porto sul Mar Rosso, e ci trovò un sultano figlio di un nobile della Mecca.
+>SYR|Ibn Battuta visse la peste nera a Damasco, nel 1348: contò più di duemila morti al giorno.
+>LBN|Ibn Battuta passò da Beirut: la descrisse come una città piccola, ma con dei bei mercati.
+>ISR|Ibn Battuta visitò Acri e la trovò in rovina: era stata il grande porto dei crociati, cacciati pochi decenni prima.
+>JOR|Ibn Battuta si fermò a Kerak e la definì una delle fortezze più forti della regione. Il castello dei crociati c'è ancora.
+>SAU|La Mecca era la meta del viaggio di Ibn Battuta. Ci arrivò nel 1326, e ci tornò più volte nella vita.
+>IRQ|Ibn Battuta arrivò a Baghdad e la trovò ancora mezza distrutta: i Mongoli l'avevano rasa al suolo settant'anni prima.
+>IRN|Ibn Battuta visitò Isfahan e Shiraz, una grande città che i Mongoli non avevano distrutto.
+>TUR|In Turchia Ibn Battuta fu ospitato gratis da confraternite di giovani artigiani, in più di 25 città. A Costantinopoli incontrò l'imperatore.
+>YEM|Ibn Battuta conobbe il sultano dello Yemen a Taiz. Poi si imbarcò ad Aden, verso l'Africa.
+>SOM|Ibn Battuta trovò Mogadiscio ricchissima, "una città enorme": vendeva le sue stoffe pregiate fino in Egitto.
+>KEN|Ibn Battuta passò una notte sola a Mombasa. Allora era un'isoletta: sarebbe diventata grande un secolo dopo.
+>TZA|Per Ibn Battuta la città di Kilwa era una delle più belle del mondo. Oggi ne restano le rovine, su un'isola della Tanzania.
+>OMN|Ibn Battuta costeggiò l'Oman in barca, tornando dall'Africa, spinto dal vento dei monsoni.
+>UKR|Ibn Battuta sbarcò in Crimea nel suo viaggio verso nord. Da lì entrò nelle terre dell'Orda d'Oro, i Mongoli d'Europa.
+>RUS|Ibn Battuta arrivò fino al Volga per vedere quanto sono corte le notti d'estate. Gli raccontarono di un paese del buio, dove si viaggia con slitte tirate dai cani.
+>KAZ|A Saraychik, sul fiume Ural, Ibn Battuta vendette i cavalli e comprò dei cammelli: davanti c'era il deserto.
+>TKM|Ibn Battuta attraversò il deserto fino a Kunya-Urgench: la chiamò la più grande e la più bella città dei Turchi.
+>UZB|Ibn Battuta definì Samarcanda una delle città più grandi e belle del mondo, anche se le mura erano ancora rotte per colpa dei Mongoli.
+>AFG|Ibn Battuta superò le montagne dell'Hindu Kush, che secondo lui voleva dire "assassino di indiani", per il gelo che uccideva gli schiavi.
+>PAK|Nel 1333 Ibn Battuta arrivò sul fiume Indo e vide per la prima volta un rinoceronte.
+>IND|A Delhi il sultano nominò Ibn Battuta giudice, con uno stipendio enorme. Era generoso ma terribile: dopo anni di paura, scappò con la scusa di un'ambasciata in Cina.
+>MDV|Alle Maldive cercavano un giudice, e non lasciarono più partire Ibn Battuta. In pochi mesi si sposò quattro volte.
+>LKA|Ibn Battuta salì sul Picco di Adamo, la montagna con un'impronta gigante che più religioni considerano sacra. Ripartendo, la sua nave quasi affondò.
+>BGD|Ibn Battuta camminò un mese tra le montagne per incontrare un santo, Shah Jalal, che viveva in una grotta e beveva il latte della sua capra.
+>IDN|Ibn Battuta fu ospite del sultano di Pasai, nel nord di Sumatra, che gli regalò una nave per andare in Cina.
+>CHN|In Cina Ibn Battuta scoprì i soldi di carta. E trovò il suo ritratto appeso in città: li facevano a tutti gli stranieri, per riconoscerli.
+>ESP|Ibn Battuta era andato a difendere Gibilterra, ma l'assedio era già finito. Così fece il turista fino a Granada.
+>ITA|Prima di tornare a casa, nel 1349, Ibn Battuta fece una deviazione in Sardegna.
+>MRT|Dopo due mesi di deserto Ibn Battuta arrivò all'oasi di Oualata. C'è ancora, con le sue case dipinte.
+>MLI|Ibn Battuta arrivò a Timbuctù quando era ancora una piccola città. Sul fiume Niger vide per la prima volta un ippopotamo.
+>NER|A Takedda, un'oasi del deserto, Ibn Battuta ricevette l'ordine del suo sultano: torna a casa. Fu la fine dei suoi viaggi.
+<PHL|Nel suo libro Ibn Battuta parla di una principessa guerriera, Urduja. Molti filippini la credono loro, ma nessuno sa dove fosse il suo regno.
+@vs-alessandro|storia|t|dove è arrivato l'esercito di Alessandro Magno|Contano i paesi di oggi.|Partì a 21 anni con circa 40.000 uomini e in undici anni non perse nemmeno una battaglia.|GRC *MKD *ALB BGR *ROU TUR SYR LBN ISR EGY IRQ IRN AFG UZB *TJK *TKM PAK IND|Wikipedia, Chronology of the expedition of Alexander the Great into Asia
+>GRC|Alessandro nacque a Pella, nel nord della Grecia, nel 356 a.C. Il suo maestro era Aristotele. Da qui, nel 334 a.C., partì per conquistare l'Asia.
+>MKD|Una parte dell'antica Macedonia era qui. Vicino a Bitola ci sono i resti di Eraclea, la città fondata da Filippo, il padre di Alessandro.
+>ALB|Prima di partire per l'Asia, Alessandro dovette domare gli Illiri: assediò la loro città di Pelio, che molti studiosi cercano in Albania.
+>BGR|Sulle montagne della Bulgaria i Traci gli lanciarono addosso dei carri. Alessandro fece sdraiare i soldati sotto gli scudi, e i carri passarono sopra.
+>ROU|Nel 335 a.C. Alessandro attraversò il Danubio di notte, con canoe e tende di pelle gonfiate di paglia, e sorprese i Geti sull'altra riva.
+>TUR|A Gordio c'era un nodo che nessuno sapeva sciogliere. Alessandro lo tagliò con la spada. Poi, a Isso, sconfisse per la prima volta il re dei Persiani.
+>SYR|Dopo la vittoria di Isso, Alessandro prese Damasco: ci trovò il tesoro da viaggio del re persiano Dario.
+>LBN|Tiro era una città su un'isola. Alessandro costruì una strada nel mare per raggiungerla, dopo sette mesi di assedio. Quella strada c'è ancora: l'isola oggi è attaccata alla terra.
+>ISR|L'esercito di Alessandro scese lungo questa costa nel 332 a.C., dopo aver preso Tiro e prima di entrare in Egitto.
+>EGY|Alessandro fondò qui Alessandria, che ha ancora il suo nome. Poi attraversò il deserto fino a Siwa, dove l'oracolo lo chiamò figlio di un dio.
+>IRQ|A Gaugamela Alessandro sconfisse definitivamente i Persiani. A Babilonia, pochi anni dopo, morì: aveva 32 anni.
+>IRN|Alessandro conquistò Persepoli, la capitale più bella dei Persiani, e la bruciò. Le colonne rimaste in piedi si visitano ancora.
+>AFG|Qui Alessandro fondò diverse città con il suo nome: una è Kandahar. Poi attraversò le montagne dell'Hindu Kush con la neve.
+>UZB|Alessandro conquistò Samarcanda, che si chiamava Maracanda. Qui, a una cena finita male, uccise Clito, l'amico che gli aveva salvato la vita.
+>TJK|Alessandro fondò qui "Alessandria la più lontana". Oggi è la città di Khujand, e nel suo museo c'è la sua storia a mosaico.
+>TKM|Un'Alessandria nacque anche qui, vicino a Merv: la fondò un generale di Alessandro, in un'oasi del deserto.
+>PAK|Sul fiume Idaspe Alessandro affrontò il re Poro e i suoi elefanti da guerra. Vinse, ma perse Bucefalo, il suo cavallo: gli dedicò una città.
+>IND|Sul fiume Beas i soldati si rifiutarono di andare avanti, dopo otto anni di marcia. È il punto più a est raggiunto da Alessandro.
+<CYP|Alessandro non ci andò, ma i re di Cipro gli mandarono 120 navi per conquistare Tiro.
+<KGZ|Alessandro arrivò all'inizio della valle di Fergana, a un passo da qui, e si fermò al fiume.
+<SAU|Alessandro stava preparando una spedizione in Arabia quando morì, a Babilonia.
+@vs-napoleone|storia|t|dove è stato Napoleone in persona|Contano i paesi di oggi.|In vent'anni combatté circa sessanta battaglie, dall'Egitto a Mosca.|FRA ITA EGY *ISR *MLT CHE AUT DEU CZE *SVK HUN *SVN POL ESP RUS BLR *LTU BEL NLD *LUX|Wikipedia, Napoleon e Military career of Napoleon
+>FRA|Napoleone nacque in Corsica nel 1769, un anno dopo che l'isola era passata ai francesi. A 35 anni si mise da solo in testa la corona da imperatore.
+>ITA|Napoleone diventò famoso con le battaglie d'Italia: aveva 26 anni. All'isola d'Elba, dove fu mandato in esilio, restò dieci mesi e poi scappò.
+>EGY|Napoleone arrivò nel 1798 con soldati e 160 scienziati. Un suo ufficiale trovò la Stele di Rosetta: grazie a quella pietra oggi leggiamo i geroglifici.
+>ISR|Napoleone conquistò Giaffa e poi provò per due mesi a prendere Acri. Non ci riuscì, e dovette tornare in Egitto.
+>MLT|Napoleone conquistò Malta in pochi giorni, andando in Egitto. Restò meno di una settimana, e bastò per cambiare tutte le leggi.
+>CHE|Nel 1800 Napoleone attraversò le Alpi al Gran San Bernardo. Nel quadro famoso è su un cavallo bianco: in realtà era su un mulo.
+>AUT|Napoleone occupò Vienna due volte e dormì nel castello di Schönbrunn. Poi sposò Maria Luisa, la figlia dell'imperatore che aveva sconfitto.
+>DEU|A Lipsia, nel 1813, Napoleone fu sconfitto da mezza Europa insieme. Fu la più grande battaglia prima della Prima guerra mondiale.
+>CZE|Ad Austerlitz, il 2 dicembre 1805, Napoleone vinse la sua battaglia più famosa. Il campo è vicino a Brno, e oggi il paese si chiama Slavkov.
+>SVK|Nel 1809 l'esercito di Napoleone bombardò Bratislava, e lui venne a visitarla. Vicino alla città ci sono i resti del castello di Devín, fatto saltare dai suoi soldati.
+>HUN|Nel 1809 Napoleone dormì una notte a Győr: la casa si chiama ancora Casa di Napoleone. I suoi soldati fecero saltare un pezzo delle mura.
+>SVN|Napoleone si fermò a Lubiana nel 1797. In città c'è ancora un monumento dedicato a lui, cosa rara fuori dalla Francia.
+>POL|A Varsavia Napoleone si innamorò di una contessa polacca, Maria Walewska, e ne ebbe un figlio. Il suo nome è ancora nell'inno nazionale polacco.
+>ESP|Nel 1808 Napoleone venne di persona a riprendersi Madrid, dove aveva messo sul trono suo fratello Giuseppe.
+>RUS|Napoleone entrò a Mosca nel 1812, ma la trovò vuota e poi in fiamme. Aspettò un mese che lo zar si arrendesse: non arrivò nessuno.
+>BLR|Nella ritirata dalla Russia Napoleone attraversò il fiume Beresina su due ponti costruiti nell'acqua gelata. In Francia "Beresina" vuol dire ancora disastro.
+>LTU|Si racconta che a Vilnius Napoleone vide la chiesa di Sant'Anna e disse che avrebbe voluto portarsela a Parigi sul palmo della mano.
+>BEL|A Waterloo, il 18 giugno 1815, Napoleone perse la sua ultima battaglia. Oggi c'è una collina artificiale con un leone in cima.
+>NLD|Napoleone venne ad Amsterdam nel 1811 e dormì nel palazzo reale di piazza Dam. L'Olanda allora era un pezzo del suo impero.
+>LUX|Napoleone visitò la fortezza di Lussemburgo nel 1804, pochi mesi dopo essere diventato imperatore. Allora la città era francese.
+<PRT|Napoleone mandò tre volte il suo esercito in Portogallo, ma lui non ci andò mai.
+<GBR|Dopo Waterloo Napoleone arrivò in nave fino a Plymouth, ma gli inglesi non lo fecero scendere. Lo mandarono a Sant'Elena.
+<HRV|Dubrovnik fu conquistata dai soldati di Napoleone, ma lui non ci andò mai.
+@vs-darwin|storia|t|dove ha fatto tappa la nave di Darwin|È il viaggio del Beagle, durato quasi cinque anni.|Charles Darwin salì a bordo a 22 anni e soffrì il mal di mare per tutto il viaggio.|GBR *CPV BRA URY ARG CHL PER ECU NZL AUS *MUS ZAF *PRT|Wikipedia, Second voyage of HMS Beagle
+>GBR|Il Beagle partì da Plymouth il 27 dicembre 1831 con Darwin a bordo. Doveva stare via due anni: tornò dopo quasi cinque.
+>CPV|Fu la prima tappa di Darwin, che qui vide una riga di conchiglie bianche in alto, dentro la roccia. Capì che l'isola si era alzata dal mare.
+>BRA|In Brasile Darwin camminò per la prima volta in una foresta tropicale e scrisse che era felicissimo. Rimase invece sconvolto dalla schiavitù.
+>URY|In Uruguay Darwin comprò per pochi soldi il cranio di un animale sconosciuto: era un toxodonte, un bestione estinto grande come un rinoceronte.
+>ARG|In Argentina Darwin trovò le ossa di bradipi e armadilli giganti. Si chiese perché somigliassero tanto a quelli vivi, ma piccoli.
+>CHL|In Cile Darwin visse un terremoto fortissimo, nel 1835. Vide le cozze rimaste all'asciutto: la terra si era alzata di colpo.
+>PER|Darwin arrivò a Lima in piena rivolta e dovette restare quasi sempre sulla nave.
+>ECU|Alle Galápagos Darwin restò cinque settimane. Notò che gli animali cambiavano da un'isola all'altra: da lì, anni dopo, nacque la teoria dell'evoluzione.
+>NZL|Darwin passò in Nuova Zelanda il Natale del 1835, e non gli piacque molto: fu contento di ripartire.
+>AUS|In Australia Darwin vide un ornitorinco e i canguri. Gli animali erano così strani che pensò a due creatori diversi. La città di Darwin fu chiamata così in suo onore.
+>MUS|A Mauritius Darwin fece un giro sull'unico elefante dell'isola. Notò che, per essere così grande, camminava senza fare rumore.
+>ZAF|A Città del Capo Darwin andò a cena da John Herschel, l'astronomo più famoso del tempo.
+>PRT|Fu l'ultima tappa di Darwin prima di casa: le isole Azzorre, nel settembre del 1836.
+<ESP|La nave di Darwin arrivò a Tenerife, ma non fece scendere nessuno: c'era la quarantena per il colera. Darwin ci rimase malissimo.
+@cs-guerrestellari|schermo|t|dove hanno girato una scena di Star Wars|Contano i film e le serie, e anche i paesaggi filmati e poi aggiunti al computer.|Il primo film, del 1977, costò circa 11 milioni di dollari. Quasi nessuno credeva che avrebbe funzionato.|USA GBR ITA ESP *TUN NOR ISL IRL HRV CHE *GTM *BOL JOR *MDV ARE THA CHN AUS PRT|Wikipedia, List of Star Wars filming locations
+>USA|La foresta degli Ewok, in Star Wars, è quella delle sequoie della California. Il deserto di Jabba è nella Valle della Morte.
+>GBR|Quasi tutti gli interni di Star Wars sono stati costruiti negli studi vicino a Londra, dal bar degli alieni alla Morte Nera.
+>ITA|Il palazzo della regina Amidala è la Reggia di Caserta. Anakin e Padmé, invece, si sposano sul lago di Como, a Villa del Balbianello.
+>ESP|La piazza di Naboo dove camminano Anakin e Padmé è Plaza de España, a Siviglia.
+>TUN|Il pianeta Tatooine di Luke Skywalker è qui. Il nome viene da una città vera, Tataouine, e nel deserto si visitano ancora i set.
+>NOR|Il pianeta di ghiaccio Hoth è un ghiacciaio norvegese vicino a Finse. C'era una tale bufera che alcune scene le girarono dalla porta dell'albergo.
+>ISL|La spiaggia nera di Reynisfjara apre il film Rogue One. In altre scene le montagne islandesi fanno da base nemica.
+>IRL|L'isola dove si nasconde Luke Skywalker è Skellig Michael. Le casette di pietra a cupola sono vere: le fecero i monaci, più di mille anni fa.
+>HRV|La città del casinò, in Star Wars, è la città vecchia di Dubrovnik.
+>CHE|Le montagne di Alderaan, il pianeta della principessa Leila, sono quelle di Grindelwald.
+>GTM|La base dei ribelli del primo Star Wars è Tikal: le piramidi maya che spuntano dalla giungla sono vere.
+>BOL|La battaglia sul pianeta bianco e rosso è ambientata nel Salar de Uyuni, la distesa di sale più grande del mondo.
+>JOR|Il deserto rosso del Wadi Rum è diventato il pianeta Jedha e poi Pasaana. Ci girarono anche Lawrence d'Arabia.
+>MDV|La spiaggia con le palme della battaglia finale di Rogue One è alle Maldive, nell'atollo di Laamu.
+>ARE|Il pianeta Jakku, dove vive Rey all'inizio della storia, è il deserto a sud di Abu Dhabi.
+>THA|Le rocce a picco del pianeta dei Wookiee, il popolo di Chewbecca, sono quelle della baia di Phang Nga.
+>CHN|Una parte del pianeta dei Wookiee sono le colline a punta di Guilin, filmate qui e aggiunte al computer.
+>AUS|Tre film di Star Wars sono stati girati soprattutto negli studi di Sydney.
+>PRT|Le coste ripide di Madera si vedono nella serie The Acolyte.
+@cs-missione|schermo|t|dove passa un film di Mission: Impossible|Conta dove è ambientata una scena, oppure dove è stata girata.|Tom Cruise ha fatto da solo quasi tutte le scene pericolose, dal 1996 al 2025.|USA GBR CZE *UKR AUS ESP DEU ITA VAT CHN HUN RUS ARE IND CAN MAR AUT *MYS *CUB *BLR FRA NOR NZL *MCO NLD *YEM ZAF *MLT|Wikipedia, voci degli otto film
+>USA|Nello Utah Tom Cruise si arrampica a mani nude su una parete a picco: è l'inizio del secondo Mission: Impossible.
+>GBR|Correndo sui tetti di Londra Tom Cruise si ruppe una caviglia, e arrivò zoppicando fino alla fine della scena. Nel film si vede.
+>CZE|Il primo Mission: Impossible, del 1996, comincia a Praga: sul Ponte Carlo la squadra di Ethan Hunt viene eliminata in una notte.
+>UKR|La prima scena del primo Mission: Impossible è a Kiev: una finta, con una parete che cade e una maschera strappata.
+>AUS|Il secondo Mission: Impossible è ambientato quasi tutto a Sydney, con un virus da fermare e un inseguimento in moto.
+>ESP|A Siviglia Ethan Hunt conosce una ladra durante uno spettacolo di flamenco, nel secondo Mission: Impossible.
+>DEU|Il terzo Mission: Impossible comincia con un salvataggio a Berlino, in una fabbrica abbandonata.
+>ITA|A Roma Tom Cruise guida ammanettato una vecchia Fiat 500 gialla. A Venezia, invece, corre di notte tra le calli.
+>VAT|Nel terzo Mission: Impossible Ethan Hunt si traveste da prete per rapire un trafficante. La facciata, però, era quella della Reggia di Caserta.
+>CHN|A Shanghai Tom Cruise salta giù da un grattacielo, dondolando come un pendolo. Il finale è in un villaggio sull'acqua, Xitang.
+>HUN|Il quarto Mission: Impossible si apre a Budapest, con un agente che salta da un tetto della stazione.
+>RUS|In Protocollo Fantasma Ethan Hunt entra al Cremlino travestito da generale. Poi il palazzo esplode, e danno la colpa a lui.
+>ARE|A Dubai Tom Cruise si è arrampicato davvero fuori dal Burj Khalifa, il grattacielo più alto del mondo. Aveva solo dei cavi, tolti poi dal film.
+>IND|Il finale di Protocollo Fantasma è a Mumbai. Il garage a più piani dove si combatte, però, era stato costruito in Canada.
+>CAN|A Vancouver hanno girato quasi tutti gli interni del quarto Mission: Impossible, con un finto garage alto più piani.
+>MAR|In Marocco c'è l'inseguimento in moto di Rogue Nation, senza casco, sulle curve delle montagne dell'Atlante.
+>AUT|All'Opera di Vienna, in Rogue Nation, tre assassini si inseguono dietro le quinte mentre va in scena la Turandot.
+>MYS|In Rogue Nation si vedono le Torri Petronas di Kuala Lumpur, di notte.
+>CUB|In Rogue Nation Ethan Hunt si nasconde all'Avana, mentre la CIA gli dà la caccia.
+>BLR|Tom Cruise appeso fuori da un aereo che decolla: nel film succede a Minsk. In realtà era una base inglese, e lo rifece otto volte.
+>FRA|A Parigi Tom Cruise gira contromano in moto intorno all'Arco di Trionfo. Lo girarono all'alba, in un'ora e mezza.
+>NOR|In Norvegia Tom Cruise si è lanciato con una moto da una montagna, con il paracadute. L'ha fatto sei volte in un giorno.
+>NZL|L'inseguimento in elicottero di Fallout sembra il Kashmir, ma sono le montagne della Nuova Zelanda. Alla guida c'era proprio Tom Cruise.
+>MCO|Una parte di Rogue Nation è stata girata anche a Monaco, il paese dei casinò e delle auto da corsa.
+>NLD|All'inizio di Dead Reckoning Ethan Hunt è nascosto in un covo di Amsterdam.
+>YEM|In Dead Reckoning una tempesta di sabbia copre una sparatoria nel deserto dello Yemen. Il film però fu girato ad Abu Dhabi.
+>ZAF|Il duello su due aerei a elica dell'ultimo film, con Tom Cruise aggrappato all'ala, è stato girato in Sudafrica.
+>MLT|Alcune scene in mare dell'ultimo Mission: Impossible sono state girate a Malta, che ha enormi vasche per il cinema.
+@cs-indiana|schermo|t|dove passa un film di Indiana Jones|Conta dove è ambientata una scena, oppure dove è stata girata.|Indiana era il nome del cane di George Lucas, che ha inventato il personaggio.|USA *PER *NPL EGY CHN IND ITA AUT DEU TUR PRT GBR GRC MAR TUN FRA JOR ESP *LKA BRA ARG|Wikipedia, voci dei cinque film
+>USA|Indiana Jones insegna archeologia in un'università americana. Il suo nome vero è Henry: Indiana era il cane di famiglia.
+>PER|L'inizio più famoso del cinema: Indiana Jones ruba un idolo d'oro in Perù e scappa da una palla di pietra gigante.
+>NPL|In Nepal Indiana Jones ritrova Marion, che gestisce una locanda tra le nevi e batte tutti a chi beve di più.
+>EGY|Al Cairo un uomo fa volteggiare una spada e Indiana Jones gli spara. Era previsto un duello, ma Harrison Ford stava male e voleva fare in fretta.
+>CHN|Il secondo Indiana Jones comincia a Shanghai, in un locale che si chiama Obi Wan: è uno scherzo per chi ama Star Wars.
+>IND|Il Tempio maledetto è in India, ma il governo indiano non diede il permesso di girarci: il film lo trovava offensivo.
+>ITA|A Venezia Indiana Jones trova una tomba sotto una biblioteca. In realtà è la chiesa di San Barnaba. L'ultimo film passa anche dalla Sicilia.
+>AUT|In un castello al confine austriaco i nazisti tengono prigioniero il papà di Indiana Jones, interpretato da Sean Connery.
+>DEU|A Berlino, durante un rogo di libri, Indiana Jones si trova davanti Hitler. Che gli firma un autografo sul diario.
+>TUR|Il Santo Graal è in una valle vicino ad Alessandretta, oggi in Turchia: almeno nel terzo Indiana Jones.
+>PRT|Al largo del Portogallo, su una nave in tempesta, Indiana Jones si riprende la croce d'oro che inseguiva da ragazzo.
+>GBR|Quasi tutti gli interni di Indiana Jones sono stati girati vicino a Londra. Per il pozzo delle anime servivano migliaia di serpenti veri.
+>GRC|Nel finale dei Predatori dell'arca perduta il coperchio si apre su un'isola greca, e chi guarda si scioglie.
+>MAR|A Tangeri, nell'ultimo film, Indiana Jones scappa su un taxi a tre ruote. L'hanno girato a Fès.
+>TUN|Il deserto dei Predatori dell'arca perduta è la Tunisia, non l'Egitto. Il canyon è lo stesso di Star Wars.
+>FRA|Il sottomarino di Indiana Jones fu girato nel porto francese di La Rochelle, in una vera base tedesca della guerra.
+>JOR|Il tempio del Santo Graal esiste davvero: è il Tesoro di Petra, scavato nella roccia duemila anni fa. Dentro però è quasi vuoto.
+>ESP|La battaglia con il carro armato del terzo Indiana Jones è nel deserto di Almería, dove giravano anche i western di Sergio Leone.
+>LKA|Il villaggio e il ponte di corda del Tempio maledetto erano in Sri Lanka. Il ponte lo tagliarono davvero, con un solo tentativo possibile.
+>BRA|Le cascate gigantesche dove precipita Indiana Jones, nel quarto film, sono quelle di Iguazú.
+>ARG|Nel quarto Indiana Jones si vedono le cascate di Iguazú, al confine tra Argentina e Brasile. Gli attori però non ci andarono.
+@cs-ottantagiorni|schermo|t|dove passa Phileas Fogg nel Giro del mondo in 80 giorni|Vale il percorso del libro di Jules Verne.|Il libro uscì a puntate su un giornale nel 1872, e qualche lettore credette che il viaggio fosse vero.|GBR FRA ITA EGY *YEM IND *SGP CHN JPN USA *IRL|Wikipedia, Around the World in Eighty Days
+>GBR|Phileas Fogg scommette al suo club di Londra 20.000 sterline: farò il giro del mondo in 80 giorni. Parte la sera stessa.
+>FRA|Phileas Fogg passa da Parigi in treno, senza fermarsi. Lo scrittore, Jules Verne, era francese, e il suo cameriere Passepartout pure.
+>ITA|Phileas Fogg attraversa l'Italia in treno da Torino a Brindisi, dove prende la nave. La mongolfiera non c'è: l'hanno inventata i film.
+>EGY|A Suez il detective Fix scambia Phileas Fogg per un ladro di banche. Lo seguirà per tutto il mondo. Il canale era aperto da appena tre anni.
+>YEM|La nave di Phileas Fogg si ferma ad Aden per caricare carbone, prima di attraversare l'oceano verso l'India.
+>IND|In India la ferrovia finisce a metà strada, e Phileas Fogg compra un elefante. Poi salva dal rogo la principessa Aouda, che alla fine sposerà.
+>SGP|Phileas Fogg si ferma a Singapore mezza giornata, il tempo di caricare carbone, e fa un giro in carrozza con Aouda.
+>CHN|A Hong Kong, allora inglese, Phileas Fogg perde la nave perché Passepartout è stato drogato. Ne prende una piccola fino a Shanghai, in mezzo a un tifone.
+>JPN|Passepartout arriva in Giappone senza un soldo e finisce a fare l'acrobata in un circo. Phileas Fogg lo ritrova così.
+>USA|Il treno di Phileas Fogg supera bisonti, un ponte che crolla e un attacco dei Sioux. Poi, con la neve, avanti su una slitta a vela.
+>IRL|Phileas Fogg ha finito il carbone e brucia la nave pezzo per pezzo. Sbarca in Irlanda e guadagna mezza giornata.
+<NLD|Phileas Fogg voleva accompagnare Aouda da un parente in Olanda. Non ci andarono mai: si sposarono a Londra.
+@cs-fast|schermo|r|dove passa un film di Fast and Furious|Conta dove è ambientata una scena, oppure dove è stata girata.|Il primo film, del 2001, parlava di corse a Los Angeles. Poi sono arrivati carri armati, sottomarini e perfino lo spazio.|USA *JPN MEX *DOM *PAN BRA MCO ESP GBR RUS *CRI DEU ARE *AZE CUB ISL *GEO THA ITA PRT|Wikipedia, voci dei film
+>USA|Tutto comincia a Los Angeles, con le corse di strada di notte. L'idea del primo Fast and Furious venne da un articolo di giornale.
+>JPN|Tokyo Drift ha fatto scoprire al mondo il drift, la guida di traverso: è nata davvero qui, sulle strade di montagna.
+>MEX|Nel quarto Fast and Furious le auto passano dal Messico agli Stati Uniti a tutta velocità, dentro una galleria nella montagna.
+>DOM|Il quarto Fast and Furious si apre qui, con un assalto a un'autocisterna in corsa carica di benzina.
+>PAN|A Panama Dom riceve la telefonata che fa partire il quarto Fast and Furious: gli dicono che Letty è stata uccisa.
+>BRA|A Rio de Janeiro due auto trascinano per strada una cassaforte enorme. Per girarla usarono casseforti finte, una con dentro un guidatore.
+>MCO|Alla fine di Fast Five la banda si gode i milioni rubati: due di loro li perdono subito al casinò di Monaco.
+>ESP|Alle Canarie un carro armato insegue le auto di Fast and Furious 6 in autostrada. Il carro armato era vero.
+>GBR|A Londra Fast and Furious 6 ha corso di notte a Piccadilly Circus. A Edimburgo, nel nono, le calamite tirano le auto.
+>RUS|In Russia, nell'ottavo film, le auto scappano sul ghiaccio da un sottomarino nucleare. Lo girarono in Islanda.
+>CRI|Alla fine di Fast Five Dom si nasconde su una spiaggia del Costa Rica, dove lo raggiunge il poliziotto che gli dava la caccia.
+>DEU|A Berlino, all'inizio dell'ottavo film, la banda ruba un'arma segreta. In Germania, nel nono, costruiscono un'auto a razzo.
+>ARE|Ad Abu Dhabi un'auto da oltre tre milioni di dollari vola tra tre grattacieli, da una finestra all'altra.
+>AZE|Nel settimo film le auto si lanciano con il paracadute da un aereo, sopra le montagne dell'Azerbaigian. Le auto furono buttate giù davvero, in Colorado.
+>CUB|L'ottavo Fast and Furious si apre con una corsa sul lungomare dell'Avana. Fu il primo grande film americano girato a Cuba dopo decenni.
+>ISL|La corsa sul ghiaccio con il sottomarino, nell'ottavo film, è stata girata in Islanda, sul lago Mývatn.
+>GEO|A Tbilisi, nel nono film, un camion blindato si ribalta nella strada principale. Lo rovesciarono davvero.
+>THA|L'inseguimento nella giungla, con il ponte di corda che crolla, è stato girato in Thailandia, nel nono film.
+>ITA|A Roma, in Fast X, una bomba rotonda rotola giù per la città fino al Tevere. Una parte è stata girata a Torino.
+>PRT|In Fast X il figlio di Dom viene portato in Portogallo. La grande corsa sull'autostrada è vera: l'hanno chiusa per giorni.
+@ft-falco|feste|t|dove l'arte di cacciare con il falco è Patrimonio UNESCO|È il patrimonio condiviso da più paesi: sono 24.|Si pratica da più di quattromila anni. Il falco non è mai davvero domestico: ogni volta che vola potrebbe andarsene.|ARE SAU QAT *SYR MNG KAZ *KGZ PAK *KOR MAR ESP PRT FRA BEL NLD *IRL DEU AUT ITA HUN CZE SVK POL HRV|Wikipedia, Falconry
+>ARE|Qui i falchi hanno il loro passaporto e possono viaggiare in aereo accanto al padrone. Ad Abu Dhabi c'è l'ospedale per falchi più grande del mondo.
+>SAU|A un festival vicino a Riad arrivano migliaia di falchi. I più belli e i più veloci vincono premi da milioni.
+>QAT|Nel mercato di Doha c'è una strada dedicata ai falchi, con un ospedale tutto per loro: ci riparano anche le penne rotte.
+>SYR|La Siria è stata tra i primi undici paesi a chiedere, nel 2010, che la caccia con il falco diventasse patrimonio dell'umanità.
+>MNG|Nell'ovest della Mongolia i kazaki cacciano le volpi con l'aquila reale, a cavallo, nella neve. Dopo qualche anno l'aquila viene liberata.
+>KAZ|Qui si caccia con l'aquila reale, che può pesare sei chili: il cavaliere appoggia il braccio a un bastone legato alla sella.
+>KGZ|Vicino al lago Issyk-Kul gli addestratori insegnano il mestiere ai figli. L'aquila si prende giovane, e poi si rimette in libertà.
+>PAK|Sulle montagne e nel deserto i falchi si addestrano da secoli. Qui passano d'inverno anche gli sceicchi arabi, per cacciare.
+>KOR|I falconieri coreani legano al falco un'etichetta con il nome del padrone. In coreano "togliere l'etichetta" vuol dire fare il finto tonto: lo dicevano i ladri di falchi.
+>MAR|I falconieri della tribù Kouassem, vicino a El Jadida, tengono i falchi in casa come membri della famiglia.
+>ESP|Il falco pellegrino qui diventò una star grazie a Félix Rodríguez de la Fuente, il falconiere che faceva i documentari in TV.
+>PRT|A Salvaterra de Magos c'è ancora la falconiera reale del Settecento, con centinaia di nicchie per i falchi. È riaperta al pubblico.
+>FRA|Luigi XIII amava così tanto i falchi che il suo falconiere, Luynes, diventò l'uomo più potente di Francia.
+>BEL|Ad Arendonk vivevano i falconieri più richiesti d'Europa: catturavano i falchi e li vendevano ai re.
+>NLD|Il villaggio di Valkenswaard ha il falco già nel nome: per secoli ha venduto falchi a tutti i re d'Europa.
+>IRL|Al castello di Ashford c'è la scuola di falconeria più antica d'Irlanda: si passeggia nel bosco con un falco sul braccio.
+>DEU|L'imperatore Federico II scrisse un libro sui falchi nel Duecento. Oggi con i falchi si allontanano gli uccelli dagli aeroporti.
+>AUT|Al castello di Hohenwerfen, sopra Salisburgo, i falchi volano ogni giorno davanti al pubblico. C'è anche un museo tutto per loro.
+>ITA|Federico II di Svevia, in Puglia, scrisse il libro di falconeria più famoso della storia. Castel del Monte forse serviva anche per la caccia.
+>HUN|Secondo la leggenda gli ungheresi discendono da un turul, un falco gigante. È anche nella statua di uccello più grande d'Europa, a Tatabánya.
+>CZE|Il castello di Opočno ospita ogni autunno l'incontro internazionale dei falconieri, con decine di falchi e aquile.
+>SVK|A Štiavnické Bane c'è una scuola superiore dove la falconeria è una materia: ogni alunno può avere il suo rapace.
+>POL|I falconieri polacchi hanno rimesso in natura il falco pellegrino, che era sparito. Oggi alcuni fanno il nido sui grattacieli di Varsavia.
+>HRV|Vicino a Sebenico c'è un centro che cura i falchi feriti e fa vedere come volano.
+<GBR|Anche qui la falconeria è antichissima, e la usavano i re. Ma il Regno Unito non è nella lista UNESCO dei 24 paesi.
+<TKM|Anche qui si caccia con il falco nel deserto, ma il paese non è nella lista dei 24.
+@ft-lunare|feste|t|dove il Capodanno cinese, o lunare, è festa nazionale|È la luna nuova tra fine gennaio e febbraio.|Nel 2027 cade il 6 febbraio, e comincia l'anno della Capra.|CHN TWN KOR PRK VNM SGP MYS IDN PHL *BRN *MUS *SUR|Wikipedia, Chinese New Year e Lunar New Year
+>CHN|Per il Capodanno centinaia di milioni di persone tornano a casa: è il più grande spostamento di gente del mondo, e si ripete ogni anno.
+>TWN|La notte della vigilia si mangia tutti insieme e si danno ai bambini buste rosse con i soldi. Poi a Pingxi si lanciano le lanterne di carta nel cielo.
+>KOR|Il Capodanno si chiama Seollal. Si mangia una zuppa di gnocchi di riso, e per tradizione solo dopo averla finita si è più vecchi di un anno.
+>PRK|Il Capodanno lunare era stato vietato, come una cosa del passato. È tornato festa nel 1989.
+>VNM|Si chiama Tet ed è la festa più grande dell'anno. Nello zodiaco vietnamita, al posto del coniglio, c'è il gatto.
+>SGP|Due giorni di festa e una grande sfilata di carri, la Chingay. A tavola si lancia in aria l'insalata di pesce: più vola, più porta fortuna.
+>MYS|Due giorni di festa per tutti, anche se i cinesi sono circa un quarto della gente. A Penang il tempio Kek Lok Si si riempie di migliaia di luci.
+>IDN|Per trent'anni festeggiarlo in pubblico era vietato. È festa nazionale solo dal 2003.
+>PHL|A Manila c'è la Chinatown più antica del mondo, Binondo, nata nel 1594. A Capodanno ci passano leoni e draghi danzanti.
+>BRN|È festa nazionale anche in questo piccolo sultanato musulmano, dove circa una persona su dieci è di origine cinese.
+>MUS|È l'unico paese africano dove il Capodanno cinese è festa nazionale. I cinesi sono solo tre persone su cento.
+>SUR|In questo paese dell'America del Sud vive una comunità cinese dall'Ottocento, quando arrivò a lavorare nei campi. Il Capodanno cinese è festa per tutti.
+<THA|Qui il Capodanno cinese si festeggia tantissimo, ma è giorno di festa ufficiale solo in alcune province del sud.
+<USA|È festa ufficiale solo in alcuni stati, come la California e New York.
+<MNG|Qui c'è un Capodanno lunare tutto mongolo, il Mese Bianco: spesso cade negli stessi giorni, ma non è quello cinese.
+<JPN|Il Giappone festeggiava il Capodanno lunare fino al 1873. Poi è passato al primo gennaio.
+@ft-nowruz|feste|t|dove si festeggia il Nowruz, il capodanno di primavera|Cade il 20 o il 21 marzo, ed è nato in Persia più di tremila anni fa.|Il nome vuol dire "nuovo giorno". Si salta sul fuoco, si fanno le pulizie e si mettono in tavola i germogli.|IRN AFG AZE *ALB *GEO IND IRQ KAZ KGZ *MNG PAK SYR TJK TKM TUR UZB *KOS|Wikipedia, Nowruz
+>IRN|In tavola si mettono sette cose che iniziano per S, come aglio e aceto. Il tredicesimo giorno tutti fanno un picnic: restare in casa porta sfortuna.
+>AFG|A Mazar-i-Sharif si alza una grande bandiera davanti alla moschea blu, e la pianura si copre di tulipani rossi. Dal 2022 i talebani hanno tolto la festa ufficiale.
+>AZE|Nelle quattro settimane prima si accende ogni martedì un fuoco, e i bambini lasciano un cappello davanti alle porte per farselo riempire di dolci.
+>ALB|Qui il Nowruz è festa nazionale, il 22 marzo, grazie ai bektashi: musulmani che per tradizione bevono anche un bicchierino di raki.
+>GEO|In Georgia lo festeggia la comunità azera, nel sud del paese, con i fuochi in strada e il grano germogliato.
+>IND|In India lo festeggiano i parsi, i discendenti dei persiani arrivati più di mille anni fa. Freddie Mercury veniva da una famiglia parsi.
+>IRQ|Ad Akre centinaia di curdi salgono sulla montagna di notte con le torce accese, e disegnano una scia di fuoco lunghissima.
+>KAZ|Si chiama Nauryz e si mangia una zuppa con sette ingredienti, uno per ogni giorno della settimana. Per strada spuntano le tende dei nomadi.
+>KGZ|In piazza si gioca al kok-boru: due squadre a cavallo si contendono la carcassa di una capra. Nelle case si brucia il ginepro contro la sfortuna.
+>MNG|Lo festeggiano i kazaki della provincia più a ovest, Bayan-Ölgii, con le aquile, i cavalli e una zuppa di carne.
+>PAK|Nelle valli del nord, a Gilgit e Hunza, si gioca a polo e si fanno battaglie di uova colorate: vince chi non rompe la sua.
+>SYR|Per i curdi della Siria era una festa quasi proibita, e molti sono finiti in prigione. Dal 2026 è festa nazionale.
+>TJK|Le donne cucinano il sumanak, una crema dolce di grano germogliato: va mescolata tutta la notte, cantando.
+>TKM|Durano due giorni di festa, con le corse dei cavalli akhal-teke: hanno il pelo che brilla come il metallo.
+>TUR|Lo festeggiano soprattutto i curdi, saltando i fuochi. È stato vietato a lungo: si può fare liberamente solo dagli anni Novanta.
+>UZB|Si cucina il sumalak in pentoloni enormi, per tutto il quartiere. In fondo si mettono dei sassolini: chi ne trova uno esprime un desiderio.
+>KOS|In Kosovo lo festeggia soprattutto la comunità turca, all'inizio della primavera.
+<ARM|L'Armenia non lo festeggia, ma a marzo si riempie di iraniani in vacanza per il Nowruz.
+@ft-natale7|feste|t|dove il 7 gennaio è festa, perché è Natale|È il Natale di molte chiese ortodosse e di quella copta.|Usano ancora il calendario di Giulio Cesare: oggi è indietro di 13 giorni rispetto al nostro.|RUS BLR SRB MNE *MKD GEO EGY ETH ERI *KAZ MDA *KOS *BIH|Wikipedia, voci sulle feste nazionali dei singoli paesi
+>RUS|Il Natale è il 7 gennaio, ma i regali arrivano già a Capodanno. Li portano Nonno Gelo e sua nipote, la Fanciulla di Neve.
+>BLR|Qui il Natale è festa due volte: il 25 dicembre per i cattolici e il 7 gennaio per gli ortodossi.
+>SRB|La vigilia si brucia un ramo di quercia. A pranzo si spezza un pane con una moneta dentro: chi la trova avrà fortuna tutto l'anno.
+>MNE|La vigilia, davanti alle chiese, si accende un falò di rami di quercia. Il Natale vale due giorni di festa.
+>MKD|La vigilia i bambini passano di casa in casa a cantare e ricevono noci, mele e castagne.
+>GEO|Il 7 gennaio migliaia di persone sfilano vestite da angeli e pastori, con le bandiere, raccogliendo doni per i poveri. Si chiama Alilo.
+>EGY|È il Natale dei copti, i cristiani d'Egitto. Arriva dopo 43 giorni senza carne né latte. Dal 2002 è festa per tutti.
+>ETH|Si chiama Genna, come il gioco che si fa quel giorno: una specie di hockey con bastoni ricurvi. Secondo la leggenda ci giocarono i pastori di Betlemme.
+>ERI|Il Natale si chiama Lidet. Dopo una lunga messa notturna, vestiti di bianco, si mangia il pane injera con la carne piccante.
+>KAZ|La maggioranza è musulmana, ma il 7 gennaio è festa per tutti: quasi una persona su cinque è cristiana ortodossa.
+>MDA|Anche qui ci sono due Natali e due feste: il 25 dicembre e il 7 gennaio. Ogni famiglia sceglie il suo, o li fa tutti e due.
+>KOS|Il 7 gennaio è festa ufficiale per il Natale dei serbi ortodossi, in un paese dove quasi tutti sono musulmani.
+>BIH|In Bosnia ci sono due Natali, cattolico e ortodosso, e due grandi feste musulmane. Il 7 gennaio è festa soprattutto per i serbi.
+<UKR|Dal 2023 l'Ucraina ha spostato il Natale al 25 dicembre, per allontanarsi anche in questo dalla Russia.
+<ARM|In Armenia il Natale è il 6 gennaio, un giorno prima: è la data più antica di tutte.
+<GRC|I greci sono ortodossi, ma festeggiano il Natale il 25 dicembre, come noi.
+<ROU|I romeni sono ortodossi, ma festeggiano il Natale il 25 dicembre, come noi.
+@ft-diwali|feste|t|dove è festa per il Diwali, la festa delle luci|È la festa indù più amata. Cade tra ottobre e novembre.|Si accendono migliaia di lumini a olio, per far vincere la luce sul buio. Poi dolci e fuochi d'artificio.|IND NPL LKA SGP MYS *MMR *MUS *FJI PAK *TTO *GUY *SUR|Wikipedia, Diwali
+>IND|Ad Ayodhya si accendono più di due milioni di lumini sulla riva del fiume: è un record mondiale, e lo battono quasi ogni anno.
+>NPL|In Nepal un giorno della festa è tutto per i cani: si mette loro una collana di fiori e si dà da mangiare, per ringraziarli.
+>LKA|Qui festeggiano soprattutto i tamil, nel nord dell'isola: si comincia la giornata con un bagno d'olio, prima dell'alba.
+>SGP|Il quartiere di Little India si riempie di luci per settimane. Anche la metropolitana viene decorata con i colori della festa.
+>MYS|Le famiglie indù aprono la casa a tutti, amici e vicini di ogni religione. Davanti alla porta si fanno disegni con il riso colorato.
+>MMR|La comunità indiana è qui dai tempi degli inglesi. Nei suoi quartieri di Yangon, per la festa, si accendono le lampade.
+>MUS|È l'unico paese africano dove gli indù sono il gruppo più numeroso: circa la metà. Quella sera i lumini sono in ogni villaggio.
+>FJI|Gli inglesi portarono qui gli indiani a tagliare la canna da zucchero. Oggi sono più di un terzo della gente, e il Diwali è festa per tutti.
+>PAK|È festa per gli indù, circa due persone su cento: quel giorno possono restare a casa. Vivono quasi tutti nel sud, nel Sindh.
+>TTO|A Trinidad i lumini si mettono su canne di bambù piegate ad arco. Per giorni c'è un villaggio della festa con danze e cibo.
+>GUY|La sera un corteo di auto e camion pieni di luci attraversa la capitale, con le ragazze vestite da dea Lakshmi.
+>SUR|Il Suriname era olandese, ma più di una persona su quattro discende da indiani. In piazza si accende un lume gigante.
+<USA|È festa ufficiale solo in tre stati: Pennsylvania, Connecticut e California.
+<GBR|Il Diwali di Leicester è uno dei più grandi fuori dall'India, ma non è un giorno di festa.
+<IDN|Bali è un'isola indù, ma ha un capodanno tutto suo: un giorno intero di silenzio, senza luci né aerei.
+@ms-lago|strano|t|che ha il suo mostro del lago o del fiume, come Loch Ness|Contano le leggende, non serve che il mostro esista.|Nessuno ha mai trovato una prova. Spesso sono tronchi, onde, grossi storioni o cervi che nuotano.|GBR IRL SWE NOR ISL *POL *BLR RUS ITA ESP *TUR USA CAN *CRI COL ARG COD COG UGA KEN TZA ZMB ZWE CHN PRK JPN THA MYS AUS NZL|Wikipedia, List of lake monsters
+>GBR|Nessie, a Loch Ness, è il mostro più famoso del mondo. La foto più celebre, del 1934, era un sottomarino giocattolo con una testa finta.
+>IRL|Nei laghi di Killarney vive Muckie, un serpente lungo otto metri. Se ne parla dal 2003, quando un sonar segnò qualcosa di enorme sott'acqua.
+>SWE|Il mostro del lago Storsjön è un serpente con la testa di cane. Dal 1986 al 2005 è stato protetto per legge, insieme alle sue uova.
+>NOR|Selma è il serpente del lago di Seljord. Lo raccontano dal 1750, ed è finita nello stemma del comune.
+>ISL|Nel lago Lagarfljót c'è un verme gigante. Una ragazza aveva messo un vermicello sopra un gioiello d'oro: quello crebbe a dismisura, e finì nel lago.
+>POL|Anche il lago artificiale di Zegrze, vicino a Varsavia, ha un suo mostro. Il lago esiste solo dal 1963.
+>BLR|Nel lago di Lepel vive lo Tsmok, con la testa di cervo o di serpente e il corpo di foca.
+>RUS|Il drago del lago Brosno esce dall'acqua la sera, dice la leggenda. Nella Seconda guerra mondiale avrebbe inghiottito un aereo intero.
+>ITA|Nel lago di Como c'è Larry, il Lariosauro. Il nome è quello di un rettile vero, vissuto qui più di 200 milioni di anni fa.
+>ESP|A Tenerife, in un burrone pieno d'acqua, si racconta di un'anguilla gigante con la testa coperta di peli.
+>TUR|Il mostro del lago di Van fu filmato nel 1997: il video fece il giro del mondo. Sulla riva c'è una sua statua di quattro metri.
+>USA|Champ vive nel lago Champlain. Ogni agosto gli dedicano una festa, ed è la mascotte di una squadra di baseball: i Mostri del Lago.
+>CAN|Ogopogo vive nel lago Okanagan. Per i popoli indigeni era uno spirito: prima di attraversare il lago gli offrivano un animale.
+>CRI|Nella laguna di Arenal si parla di un serpente con la testa di mucca e le corna. Il lago è ai piedi di un vulcano.
+>COL|Nel lago di Tota i conquistatori raccontarono di un pesce nero con la testa di bue, più grande di una balena.
+>ARG|Nahuelito vive nel lago Nahuel Huapi, in Patagonia. Assomiglia a Nessie, ma i popoli indigeni ne parlavano già prima degli europei.
+>COD|Nel lago Edoardo si racconta dell'Irizima: per alcuni un ippopotamo gigante, con le corna da rinoceronte.
+>COG|Mokele-mbembe è un animale con il collo lungo come un dinosauro. Più di una spedizione è venuta a cercarlo nelle paludi del Congo.
+>UGA|Nel lago Vittoria nuota il Lukwata, un serpente enorme dalla testa tonda, che attacca le barche dei pescatori.
+>KEN|Il Lukwata, serpente gigante dalla testa tonda, si nasconde nel lago Vittoria, diviso tra Kenya, Uganda e Tanzania.
+>TZA|Metà del lago Vittoria è della Tanzania, e con il lago anche il suo mostro: il Lukwata, un serpente lungo fino a nove metri.
+>ZMB|Nelle paludi di Bangweulu c'è lo Nsanga: un coccodrillo con la pelle liscia e gli artigli a uncino.
+>ZWE|Nyami Nyami è il dio-serpente dello Zambesi. Quando costruirono la diga di Kariba due piene enormi rovinarono i lavori: per la gente era lui, arrabbiato.
+>CHN|Il mostro del lago Tianchi vive in un cratere a oltre 2.000 metri, dove per mesi l'acqua è coperta di ghiaccio.
+>PRK|Il cratere del monte Paektu è metà nordcoreano e metà cinese. Dentro c'è un lago profondissimo e, si racconta, un mostro.
+>JPN|Issie ha due gobbe e vive nel lago Ikeda. Il nome è copiato apposta da Nessie. In quel lago ci sono davvero anguille lunghe quasi due metri.
+>THA|Una notte d'autunno dal fiume Mekong salgono palle di luce rossa. Per la gente è il respiro del Naga, il serpente gigante del fiume.
+>MYS|Nel lago Chini vive un drago, Seri Gumum. Sul fondo, dice la leggenda, c'è anche una città sommersa.
+>AUS|Il Bunyip abita stagni e fiumi, e gli aborigeni ne avevano molta paura. Nessuno però lo descrive uguale a un altro.
+>NZL|I taniwha dei Maori vivono nei fiumi e nelle grotte. Nel 2002 un'autostrada fu spostata un po' per rispettarne uno.
+@ms-yeti|strano|t|che ha il suo yeti, l'uomo selvaggio coperto di peli|Contano le leggende, non serve che esista davvero.|I peli e le ossa studiati finora erano quasi sempre di orso.|NPL USA CAN AUS IDN CHN MNG RUS *JPN BRA PAK AFG IND *BTN MYS *TJK|Wikipedia, Yeti, Bigfoot e voci dei singoli personaggi
+>NPL|Lo yeti è di casa sull'Everest. Un monastero ne conserva uno "scalpo": gli scienziati scoprirono che era fatto con la pelle di un parente delle capre.
+>USA|Bigfoot vuol dire piede grande. Il filmato più famoso è del 1967: un minuto scarso, girato in California, su cui si discute ancora.
+>CAN|Qui si chiama Sasquatch, da una parola indigena che vuol dire uomo selvaggio. Nella Columbia Britannica gli hanno dedicato un parco.
+>AUS|Si chiama Yowie. A Kilcoy, nel Queensland, c'è una sua statua in piazza. E con il suo nome vendono delle uova di cioccolato.
+>IDN|A Sumatra è piccolo: Orang Pendek vuol dire persona bassa. È alto circa un metro e cammina su due gambe.
+>CHN|Si chiama Yeren e vive nelle foreste di Shennongjia. Nel 1977 lo cercò una grande spedizione di scienziati e soldati: così grande che faceva troppo rumore.
+>MNG|Si chiama Almas e vive sui monti Altai. Più che una scimmia sembra un uomo antico, tutto coperto di peli.
+>RUS|Nel Caucaso si chiama Almasty. Nel 1958 l'Unione Sovietica creò perfino una commissione di scienziati per cercare l'uomo delle nevi.
+>JPN|L'Hibagon apparve nel 1970 sul monte Hiba, vicino a Hiroshima. Ha il pelo nero e i piedi grandi e bianchi.
+>BRA|Il Mapinguari dell'Amazzonia ha un occhio solo e la bocca sulla pancia. Forse è il ricordo dei bradipi giganti, estinti da migliaia di anni.
+>PAK|Si chiama Barmanou, e i pastori lo hanno visto sulle montagne del Chitral. Uno zoologo spagnolo lo cercò per anni.
+>AFG|Il Barmanou vive tra queste montagne e quelle del Pakistan. Dicono che porti sulla schiena la pelle di un altro animale.
+>IND|Nel nord-est si chiama Mande Barung, uomo della foresta. Nel 2008 trovarono dei suoi peli: erano di una specie di capra.
+>BTN|Si chiama Migoi. Il Bhutan ha creato un parco naturale, a Sakteng, anche per proteggere lui.
+>MYS|Nella giungla di Johor c'è Orang Mawas, alto fino a tre metri. Mangia pesce e ruba la frutta dagli alberi.
+>TJK|Nel 1958 l'Accademia delle scienze sovietica mandò una spedizione sul Pamir a cercare l'uomo delle nevi. Tornò a mani vuote.
+@ms-mummie|strano|t|dove sono state trovate delle mummie|Contano anche i corpi conservati da soli, nel ghiaccio, nella torba o nel deserto.|Le mummie fatte apposta più antiche non sono egiziane: vengono dal Cile e hanno circa 7.000 anni.|EGY *LBY ESP ZAF CHN IRN *LBN KOR *PHL RUS DNK GBR IRL DEU NLD SWE ITA HUN CZE MEX USA CAN AUS PNG NZL CHL PER ARG BOL COL JPN|Wikipedia, Mummy e voci delle singole mummie
+>EGY|Gli Egizi facevano le mummie anche ai gatti, ai coccodrilli e agli ibis. Il cervello lo toglievano dal naso con un uncino, e lo buttavano.
+>LBY|In una grotta del Sahara nel 1958 fu trovata la mummia di un bambino, avvolto in una pelle di antilope. Ha più di 5.000 anni.
+>ESP|Gli antichi abitanti delle Canarie, i guanci, mummificavano i loro morti e li mettevano nelle grotte dei vulcani.
+>ZAF|Nel 1999 in una grotta della valle di Kouga fu trovata una mummia di circa duemila anni. Gli archeologi la chiamarono Mosè.
+>CHN|La marchesa Xin Zhui morì più di duemila anni fa. Quando la trovarono aveva ancora la pelle morbida, e nello stomaco i semi di melone.
+>IRN|In una miniera di sale sono stati trovati sei minatori, conservati per secoli dal sale. Uno ha ancora la barba e un piede nello stivale.
+>LBN|In una grotta della valle di Qadisha gli speleologi hanno trovato otto mummie di contadini del 1283, ancora con i loro vestiti.
+>KOR|Qui le mummie si sono fatte da sole, per caso, nelle tombe chiuse con la calce. In una c'era la lettera d'amore di una moglie.
+>PHL|A Kabayan si cominciava prima della morte, con una bevanda salatissima. Poi il corpo veniva asciugato sopra il fuoco, seduto.
+>RUS|Sull'altopiano di Ukok trovarono nel ghiaccio la "principessa dell'Altai", di circa 2.400 anni fa. Ha dei tatuaggi bellissimi.
+>DNK|L'uomo di Tollund sembra che dorma: ha la barba di pochi giorni e un cappello di pelle. È rimasto nella torba per circa 2.400 anni.
+>GBR|Nel 1984 due operai che scavavano la torba trovarono un piede. Era l'uomo di Lindow, morto quasi duemila anni fa.
+>IRL|L'uomo di Clonycavan, trovato nella torba, aveva i capelli pettinati in alto con un gel. Veniva dalla Francia o dalla Spagna.
+>DEU|Il ragazzo di Windeby, trovato nella torba, per cinquant'anni è stato creduto una ragazza. Poi l'esame del DNA.
+>NLD|La ragazza di Yde aveva 16 anni e i capelli lunghi. Quando gli operai la videro spuntare dalla torba pensarono al diavolo e scapparono.
+>SWE|L'uomo di Bocksten è del 1300 e ha ancora tutti i vestiti addosso. Lo trovò nel 1936 un bambino, in un campo di torba.
+>ITA|Ötzi, l'uomo dei ghiacci, ha più di 5.000 anni e 61 tatuaggi. Lo trovarono due turisti nel 1991, e la polizia pensò a un alpinista.
+>HUN|A Vác, nel 1994, in una chiesa trovarono una cripta dimenticata: dentro c'erano 265 mummie, in bare dipinte una diversa dall'altra.
+>CZE|A Brno, sotto un convento, i frati cappuccini si sono mummificati da soli, grazie all'aria che gira nella cripta.
+>MEX|A Guanajuato chi non pagava la tassa del cimitero veniva tolto dalla tomba. Molti corpi erano diventati mummie: oggi stanno in un museo.
+>USA|In una grotta del Nevada c'era una mummia di circa 10.000 anni, con i mocassini ai piedi e una coperta di pelo di coniglio.
+>CAN|Dei cacciatori nel 1999 trovarono sul ghiacciaio un uomo di centinaia di anni fa. Il suo nome vuol dire "persona trovata tanto tempo fa".
+>AUS|Nelle isole dello Stretto di Torres i morti si facevano seccare su una piattaforma, al sole o con il fumo, e poi si dipingevano di rosso.
+>PNG|Il popolo Anga affumicava i suoi capi per mesi e poi li metteva seduti su una roccia, a guardare il villaggio.
+>NZL|I Maori conservavano le teste tatuate dei loro capi. Molte finirono nei musei d'Europa: da anni la Nuova Zelanda le fa tornare a casa.
+>CHL|Sono le mummie fatte apposta più antiche del mondo: circa 7.000 anni, duemila prima di quelle egiziane. E le facevano per tutti, anche per i bambini.
+>PER|Juanita, la ragazza dei ghiacci, fu trovata nel 1995 a oltre 6.000 metri. Era stata offerta agli dei dagli Inca.
+>ARG|Sul vulcano Llullaillaco, a 6.700 metri, c'erano tre bambini inca. Sono così intatti che sembrano addormentati.
+>BOL|Ai piedi del vulcano Tunupa, vicino alla grande distesa di sale, una piccola grotta conserva mummie con i vestiti ancora addosso.
+>COL|A San Bernardo i morti sepolti nel cimitero diventano mummie da soli, e nessuno sa bene perché. Alcune sono in mostra con i loro vestiti.
+>JPN|Alcuni monaci si trasformavano in mummie da vivi: per anni mangiavano solo resina e cortecce. Oggi sono esposti nei templi.
+<AUT|L'uomo dei ghiacci, Ötzi, fu trovato a 92 metri dal confine austriaco, ma dalla parte italiana.
+@ms-piramidi|luoghi|t|dove si può vedere una vecchia piramide|Contano anche quelle a gradoni e quelle di terra.|Popoli che non si sono mai incontrati hanno costruito la stessa forma: è il modo più semplice per salire in alto senza crollare.|EGY SDN MEX GTM *BLZ HND SLV PER *ITA *GRC IRQ IRN *MLI *NGA *POL ESP USA IND IDN CHN KHM *MUS|Wikipedia, Pyramid
+>EGY|La piramide di Cheope è rimasta la costruzione più alta del mondo per quasi 4.000 anni. In tutto l'Egitto ce ne sono più di cento.
+>SDN|Ha più piramidi dell'Egitto: circa duecento, strette e appuntite. Un cercatore di tesori italiano, Ferlini, ne rovinò più di quaranta.
+>MEX|La piramide più grande del mondo per volume è a Cholula. Sembra una collina: gli spagnoli ci costruirono sopra una chiesa.
+>GTM|A Tikal le piramidi maya escono dalla cima degli alberi. La Danta, a El Mirador, è alta 72 metri ed è ancora coperta dalla giungla.
+>BLZ|La piramide maya di Caracol, alta 43 metri, è ancora oggi uno degli edifici più alti di tutto il Belize.
+>HND|A Copán una piramide ha una scala con più di duemila simboli: è il testo maya più lungo che esista.
+>SLV|Il Tazumal è una piramide maya a gradoni, in mezzo a una città di oggi, con le case tutte attorno.
+>PER|Le piramidi di Caral hanno circa 4.600 anni, come quelle d'Egitto. È la città più antica di tutte le Americhe.
+>ITA|A Roma, accanto alla metropolitana, c'è una piramide vera: è la tomba di Caio Cestio, costruita in meno di 330 giorni.
+>GRC|Vicino ad Argo c'è la piccola piramide di Ellinikó. Gli antichi pensavano fosse una tomba, ma a cosa servisse non lo sa nessuno.
+>IRQ|La ziqqurat di Ur ha più di 4.000 anni: una piramide a gradoni con un tempio in cima. La torre di Babele era una costruzione così.
+>IRN|A Chogha Zanbil c'è una delle piramidi a gradoni meglio conservate, di 3.300 anni fa. La riscoprirono dall'aereo, cercando petrolio.
+>MLI|A Gao c'è una piramide di fango alta 17 metri, con i pali di legno che spuntano: è la tomba dell'imperatore Askia.
+>NGA|A Nsude c'erano dieci piramidi rotonde di argilla, a gradoni, dedicate alla dea della terra. Si conoscono dalle foto degli anni Trenta.
+>POL|Le chiamano piramidi polacche: sono tombe di terra e pietre lunghissime, costruite dai primi contadini circa 5.000 anni fa.
+>ESP|A Güímar, a Tenerife, ci sono sei piramidi di pietra nera a gradoni. Sembrano antichissime, ma le fecero i contadini nell'Ottocento.
+>USA|A Cahokia, vicino a Saint Louis, c'è una piramide di terra con la base grande come quella di Cheope. La costruirono gli indigeni mille anni fa.
+>IND|La torre del tempio di Thanjavur è una piramide di granito alta più di 60 metri, costruita mille anni fa.
+>IDN|Il tempio di Sukuh, a Giava, è una piramide con la punta tagliata: ricorda moltissimo quelle dei Maya, dall'altra parte del mondo.
+>CHN|Vicino a Xi'an ci sono decine di piramidi di terra: sono tombe di imperatori. Quella del primo, con l'esercito di terracotta, non è mai stata aperta.
+>KHM|A Koh Ker, nella giungla, c'è una piramide a sette gradoni alta 36 metri. La città fu capitale dell'impero khmer per appena sedici anni.
+>MUS|A Plaine Magnien ci sono sette piccole piramidi di pietra lavica. Quasi certamente sono i sassi tolti dai campi di canna da zucchero.
+@ms-relitti|strano|t|che ha un relitto famoso, nel suo mare o in un museo|Contano le navi affondate, arenate o ritrovate.|Secondo l'UNESCO in fondo ai mari ci sono circa tre milioni di relitti.|GRC TUR SWE GBR AUS IDN DEU CHN DNK NOR ITA CYP EGY *VUT TUN *NAM USA COL CAN *FSM PHL FIN IRL NZL URY *SLB ISR *SDN KOR FRA *MHL|Wikipedia, voci dei singoli relitti
+>GRC|Da un relitto davanti ad Anticitera viene un congegno con decine di ingranaggi di bronzo: è il più antico calcolatore del mondo, di duemila anni fa.
+>TUR|Il relitto di Uluburun affondò più di 3.300 anni fa. A bordo c'erano rame, vetro blu, avorio e un gioiello con il nome di Nefertiti.
+>SWE|Il Vasa affondò nel 1628 dopo un chilometro di viaggio, davanti a tutta Stoccolma. Oggi è intero in un museo, il più visitato della Scandinavia.
+>GBR|La Mary Rose era una delle navi preferite di Enrico VIII. Affondò nel 1545, in battaglia, e l'hanno ripescata nel 1982.
+>AUS|La Batavia naufragò nel 1629 su un'isoletta. Mentre il comandante cercava aiuto, un gruppo di ribelli uccise più di cento superstiti.
+>IDN|Al largo di Belitung c'era una nave araba di 1.200 anni fa, con 60.000 pezzi di ceramica cinese. La trovarono dei pescatori.
+>DEU|Nel 1962, scavando il porto di Brema, spuntò una nave mercantile del 1380. Per conservarla l'hanno tenuta in una vasca per quasi vent'anni.
+>CHN|La nave Nanhai affondò 800 anni fa piena di porcellane. L'hanno tirata su intera, dentro una gigantesca scatola d'acciaio.
+>DNK|A Roskilde i Vichinghi affondarono apposta cinque navi per bloccare il fiordo ai nemici. Oggi sono in un museo sull'acqua.
+>NOR|La nave vichinga di Oseberg era sepolta in una collina con due donne, un carro, delle slitte e perfino un pavone.
+>ITA|Caligola aveva due palazzi galleggianti sul lago di Nemi, con marmi e mosaici. Per recuperarli svuotarono il lago. Bruciarono nel 1944.
+>CYP|Il traghetto Zenobia affondò nel 1980 al suo primo viaggio, con 104 camion a bordo. Oggi i sub vengono a vederli da tutto il mondo.
+>EGY|Il Thistlegorm affondò nel Mar Rosso nel 1941. Nella stiva ci sono ancora le moto e i camion dell'esercito inglese.
+>VUT|La President Coolidge era una nave di lusso: nel 1942 finì su due mine americane. Si visita sott'acqua partendo a piedi dalla spiaggia.
+>TUN|Una nave affondò davanti a Mahdia duemila anni fa, carica di statue greche per i ricchi romani. Le trovarono dei pescatori di spugne.
+>NAM|Nel 2008 dei cercatori di diamanti trovarono sotto la sabbia una nave portoghese del 1533, con più di duemila monete d'oro e d'argento.
+>USA|Mel Fisher cercò il galeone Atocha per 16 anni, ripetendo ogni mattina "oggi è il giorno". Nel 1985 lo trovò: valeva 400 milioni di dollari.
+>COL|Il galeone San José affondò nel 1708 carico d'oro. L'hanno trovato nel 2015, e il tesoro lo vogliono in tanti: Colombia, Spagna e una società americana.
+>CAN|Il Titanic è a 3.800 metri di profondità, a circa 600 km da Terranova. Molte delle vittime sono sepolte ad Halifax.
+>FSM|Nella laguna di Chuuk nel 1944 affondarono decine di navi giapponesi in due giorni. È il cimitero di navi più famoso tra i sub.
+>PHL|Il galeone San Diego affondò nel 1600 combattendo contro gli olandesi. Dentro c'erano spade di samurai e porcellane cinesi.
+>FIN|La Vrouw Maria affondò nel 1771 con dei quadri olandesi comprati dalla zarina Caterina la Grande. È ancora là sotto, quasi intera.
+>IRL|Il Lusitania fu affondato nel 1915 da un sottomarino tedesco, in 18 minuti. Morirono quasi 1.200 persone, tra cui molti americani.
+>NZL|La nave di Greenpeace, la Rainbow Warrior, fu fatta saltare nel 1985 nel porto di Auckland. Erano stati i servizi segreti francesi.
+>URY|La corazzata tedesca Graf Spee fu affondata dal suo stesso comandante davanti a Montevideo, nel 1939, per non consegnarla agli inglesi.
+>SLB|La World Discoverer, una nave da crociera, è rimasta sdraiata su un fianco nella baia di Roderick dal 2000. La giungla se la sta mangiando.
+>ISR|Una barca di circa 2.400 anni fa era sotto la sabbia vicino al kibbutz Ma'agan Michael. A bordo c'erano ancora gli attrezzi del falegname.
+>SDN|L'Umbria era una nave italiana piena di bombe. Nel 1940 il comandante la affondò apposta davanti a Port Sudan: le bombe sono ancora lì.
+>KOR|La nave di Sinan affondò nel 1323: portava dalla Cina al Giappone 20.000 ceramiche e 28 tonnellate di monete.
+>FRA|Nel Rodano, ad Arles, c'era una chiatta romana di 31 metri. L'hanno recuperata e messa in un museo.
+>MHL|A Bikini gli americani fecero esplodere bombe atomiche contro quasi cento navi vuote. Sul fondo c'è una portaerei intera, la Saratoga.
+@lg-alcol|strano|r|dove la legge vieta l'alcol, a tutti o ai musulmani|Conta la legge scritta, anche se non sempre è rispettata.|In molti di questi paesi si vende birra senza alcol: è un mercato enorme.|AFG BGD *BRN IRN IRQ KWT LBY *MYS *MDV MRT MAR OMN PAK QAT SAU SOM SDN ARE YEM|Wikipedia, List of countries with alcohol prohibition
+>AFG|È vietato a tutti, stranieri compresi. Eppure l'uva qui è ottima: ce ne sono decine di varietà, quasi tutte per farne uvetta.
+>BGD|Per bere serve una licenza, e i musulmani la ottengono solo con la ricetta di un medico.
+>BRN|Non si vende da nessuna parte. I turisti non musulmani possono portarne un po' da casa, dichiarandolo all'arrivo.
+>IRN|È vietato dal 1979. Possono farlo in casa solo cristiani, ebrei e zoroastriani. Eppure il vino Shiraz ha il nome di una città iraniana.
+>IRQ|Nel 2023 è entrato in vigore il divieto di venderlo, produrlo e importarlo. In molte zone però i negozi hanno continuato.
+>KWT|Il divieto è totale, anche per i turisti e negli alberghi. Non si beve neanche sugli aerei della compagnia nazionale.
+>LBY|Vietato dal 1969, quando prese il potere Gheddafi. Di nascosto si fa la bokha, un'acquavite di casa, spesso pericolosa.
+>MYS|Il divieto vale solo per i musulmani, più di metà della gente. Per tutti gli altri la birra si trova al supermercato.
+>MDV|Sulle isole dei villaggi turistici si beve quello che si vuole. Sulle isole dove vive la gente, e nella capitale, è vietato.
+>MRT|È vietato a tutti i musulmani, cioè quasi a ogni abitante. La bevanda nazionale è il tè alla menta: se ne bevono tre bicchieri di fila.
+>MAR|La legge vieta di venderlo ai musulmani. Nella pratica si trova, e il paese produce anche milioni di bottiglie di vino.
+>OMN|Si beve solo in certi alberghi e ristoranti, se non si è musulmani. Per averlo in casa serve un permesso.
+>PAK|Vietato ai musulmani dal 1977. Eppure c'è una birreria famosa, la Murree, aperta dagli inglesi nel 1860: vende agli altri.
+>QAT|Ai Mondiali di calcio del 2022 la birra negli stadi fu vietata due giorni prima dell'inizio. Si beveva solo negli alberghi.
+>SAU|Vietato dal 1952, dopo che un principe ubriaco uccise un diplomatico inglese. Dal 2024 c'è un solo negozio, per stranieri scelti.
+>SOM|È vietato a tutti. La bevanda di ogni giorno è il tè, dolcissimo, con cardamomo e cannella.
+>SDN|Nel 1983 il presidente fece buttare nel Nilo migliaia di bottiglie. Dal 2020 i non musulmani possono bere, ma in privato.
+>ARE|A Dubai si trova nei bar e negli alberghi. A Sharjah, attaccata a Dubai, è vietato a chiunque, anche ai turisti.
+>YEM|È vietato a tutti. Per stare in compagnia si mastica il qat, una foglia che tiene svegli: al pomeriggio quasi si ferma il paese.
+<IND|È vietato solo in alcuni stati, come il Gujarat, dove nacque Gandhi, che era contrario all'alcol.
+<ISL|Qui la birra è stata vietata fino al primo marzo 1989. Quel giorno è ancora festa: il giorno della birra.
+<USA|Tra il 1920 e il 1933 era vietato in tutto il paese: fu la fortuna di Al Capone. Oggi resta vietato venderlo in alcune contee.
+<TUN|Si vende, ma non il venerdì e non nel mese di Ramadan.
+<TUR|Si vende, ma non dopo le dieci di sera.
+@lg-nontasse|strano|r|dove sullo stipendio non si paga l'IRPEF, la tassa sul reddito|Conta la tassa sullo stipendio: le altre tasse possono esserci.|Lo stato vive di petrolio, di turismo, di dogane o di tasse su quello che si compra.|ARE BHR KWT QAT SAU OMN BHS *VUT MCO *BRN *KNA *ATG *VAT|Wikipedia, List of countries by tax rates
+>ARE|Chi lavora si tiene tutto lo stipendio. Quasi nove abitanti su dieci sono stranieri, venuti qui anche per questo.
+>BHR|Fu il primo paese del Golfo a trovare il petrolio, nel 1932. Sullo stipendio non c'è tassa sul reddito, ma si paga un contributo contro la disoccupazione.
+>KWT|Niente tassa sullo stipendio: paga il petrolio. Una parte dei guadagni va in un fondo per il futuro, il più vecchio del mondo: è del 1953.
+>QAT|Niente tassa sullo stipendio, e per i cittadini sono quasi gratis anche scuola e ospedale. Paga il gas: il paese ne ha una delle riserve più grandi della Terra.
+>SAU|I cittadini non pagano tasse sullo stipendio, ma i musulmani versano la zakat, un'elemosina obbligatoria sui loro beni.
+>OMN|Lo stipendio è senza tasse, ma ancora per poco: dal 2028 chi guadagna tantissimo pagherà il 5%. È la prima tassa così di tutto il Golfo.
+>BHS|Niente tassa sullo stipendio. Lo stato incassa dai turisti e dalle dogane: qui quasi tutto arriva via nave, e costa caro.
+>VUT|Non c'è tassa sullo stipendio. Lo stato guadagna anche vendendo passaporti: ne ha venduti migliaia, soprattutto a cinesi.
+>MCO|Il principe la abolì nel 1869, grazie ai soldi del casinò. I francesi che vivono qui, però, la pagano lo stesso alla Francia.
+>BRN|Niente tassa sullo stipendio: il petrolio basta per tutti. Il sultano è uno dei re più ricchi del mondo, con un palazzo di 1.788 stanze.
+>KNA|È stata abolita nel 1980. Fu anche il primo paese a vendere la cittadinanza, dal 1984: basta investire abbastanza.
+>ATG|L'ha tolta nel 2016. Lo stato vive soprattutto di turismo: si vanta di avere 365 spiagge, una per ogni giorno dell'anno.
+>VAT|Chi lavora per il Vaticano non paga tasse sullo stipendio. Lo Stato vive di offerte, di affitti e dei biglietti dei suoi musei.
+<EST|La tassa sul reddito c'è, ma si paga in pochi minuti sul telefono: quasi nessuno compila più carta.
+<CHE|Le tasse si pagano, ma ogni cantone decide quanto: basta traslocare di pochi chilometri per risparmiare.
+@lg-monete|strano|t|dove si paga per legge con la moneta di un altro paese|Vale anche l'euro, se il paese non è nell'Unione europea.|Così i prezzi restano più stabili, ma non si possono stampare soldi propri quando servono.|ECU SLV PAN *MHL *FSM *PLW TLS ZWE LBR KIR NRU TUV AND KOS MCO MNE SMR VAT LIE *BTN *LSO NAM *SWZ|Wikipedia, Currency substitution
+>ECU|Usa il dollaro americano dal 2000, dopo una crisi terribile. La vecchia moneta si chiamava sucre: per un dollaro ne servivano 25.000.
+>SLV|Usa il dollaro americano dal 2001. Nel 2021 fu il primo paese del mondo a dichiarare moneta anche il Bitcoin.
+>PAN|Usa il dollaro americano dal 1904, da quando costruivano il canale. Ha solo le sue monetine, i balboa: le banconote sono tutte americane.
+>MHL|Si paga in dollari americani. Una volta, su queste isole, per navigare usavano mappe fatte di bastoncini e conchiglie.
+>FSM|Si paga in dollari americani. Ma sull'isola di Yap valgono ancora anche le monete di pietra: le più grandi pesano come un camion.
+>PLW|Si paga in dollari americani. Nel passaporto dei turisti stampano una promessa da firmare: rispetterò la natura dell'isola.
+>TLS|Usa il dollaro americano dal 2000, poco prima dell'indipendenza. Di suo ha solo le monetine, i centavos.
+>ZWE|L'inflazione fu così folle che stamparono una banconota da centomila miliardi. Nel 2009 passarono al dollaro americano, che vale ancora.
+>LBR|Il dollaro americano vale insieme a quello liberiano. Il paese fu fondato da schiavi americani liberati: anche la bandiera si somiglia.
+>KIR|Usa il dollaro australiano. È l'unico paese che sta in tutti e quattro gli emisferi.
+>NRU|Usa il dollaro australiano. È il terzo paese più piccolo del mondo, e per molti anni non ha avuto neanche una banca.
+>TUV|Usa il dollaro australiano. Lo stato guadagna milioni affittando la sua sigla internet, .tv, alle televisioni di tutto il mondo.
+>AND|Usa l'euro. Prima usava insieme i franchi francesi e le pesetas spagnole: una moneta tutta sua non l'ha mai avuta.
+>KOS|Usa l'euro dal 2002, senza far parte dell'Unione europea. Prima, dalla fine della guerra, usava il marco tedesco.
+>MCO|Usa l'euro, con le sue monete da collezione. Quella da 2 euro con Grace Kelly, del 2007, vale migliaia di euro.
+>MNE|Usa l'euro dal 2002, ma non può stamparlo e non ha un accordo con l'Europa. Prima usava il marco tedesco.
+>SMR|Usa l'euro, come prima usava la lira. Le sue monete, con la torre e il santo, sono molto cercate dai collezionisti.
+>VAT|Usa l'euro, con le sue monete. Il bancomat dello Stato ha anche le istruzioni in latino.
+>LIE|Usa il franco svizzero da circa cento anni. Con la Svizzera non c'è nemmeno la dogana: il confine si attraversa a piedi.
+>BTN|La rupia indiana vale quanto il ngultrum, la moneta locale. La televisione e internet, invece, sono arrivati solo nel 1999.
+>LSO|Il rand sudafricano vale quanto il loti, la moneta locale. Logico: il paese è tutto circondato dal Sudafrica.
+>NAM|Il rand sudafricano vale quanto il dollaro namibiano, uno a uno, ed è accettato in ogni negozio. Al contrario, però, non funziona.
+>SWZ|Il rand sudafricano si usa insieme al lilangeni. Il paese ha anche cambiato nome: fino al 2018 era lo Swaziland.
+<KHM|Il dollaro americano si usa quasi ovunque, ma la moneta ufficiale è il riel: spesso te lo danno solo come resto.
+<BHS|Il dollaro americano è accettato ovunque, ma il paese ha il suo dollaro: vale esattamente uguale.
+<CUB|Per anni ha avuto due monete insieme, una per i cubani e una per i turisti. Dal 2021 è rimasto solo il peso.
+@lg-mezzora|strano|t|dove la differenza d'orario con l'Italia non è di ore intere|In quasi tutto il mondo cambia solo l'ora: qui cambiano anche i minuti.|Ogni paese sceglie il suo orario da solo. Qualcuno ha preferito restare più vicino al sole di casa.|IND *NPL IRN AFG *MMR LKA AUS *CAN *NZL|Wikipedia, List of UTC offsets
+>IND|L'India ha un'ora sola per tutti, con mezz'ora di differenza. Nell'estremo est, d'estate, il sole sorge verso le quattro di notte.
+>NPL|È ancora più strano: la differenza finisce con tre quarti d'ora. Tra India e Nepal si spostano le lancette di 15 minuti.
+>IRN|La differenza finisce con mezz'ora. Anche l'anno è diverso: comincia a marzo, e si contano gli anni dal 622.
+>AFG|È mezz'ora sfasato. Al confine con la Cina si fa il salto più grande del mondo: tre ore e mezza in un passo.
+>MMR|È mezz'ora sfasato. D'inverno, quando da noi è mezzogiorno, qui sono le cinque e mezza del pomeriggio.
+>LKA|Ha la stessa ora dell'India, con la mezz'ora. Nel 1996 la cambiò, ma i ribelli del nord non accettarono: per anni ci furono due orari.
+>AUS|Ad Adelaide e a Darwin c'è la mezz'ora. A Eucla, un paesino nel deserto, addirittura tre quarti d'ora, e lo usano in pochissimi.
+>CAN|A Terranova l'orario è mezz'ora avanti rispetto al resto del Canada orientale. In TV dicono: "alle otto, mezz'ora dopo a Terranova".
+>NZL|Sulle isole Chatham, abitate da circa 600 persone, l'orologio è avanti di 45 minuti rispetto al resto del paese.
+<PRK|Nel 2015 aveva spostato l'ora di 30 minuti. Nel 2018 è tornata indietro, per avere la stessa ora della Corea del Sud.
+<VEN|Dal 2007 al 2016 ha avuto la mezz'ora, voluta dal presidente Chávez. Poi è tornato alle ore intere.
+<CHN|È larga come cinque fusi orari, ma ha un'ora sola: all'estremo ovest, d'inverno, il sole sorge alle dieci.
+@lg-voto|strano|t|dove votare è obbligatorio per legge|Conta la legge, anche dove la multa non la fa nessuno.|Con l'obbligo vota quasi sempre più gente. Chi è contrario dice che votare è anche il diritto di non farlo.|ARG AUS BEL BOL BRA CHL CRI ECU EGY GRC HND *LIE *LUX MEX *NRU PRK PRY PER *WSM *SGP THA TUR URY|Wikipedia, Compulsory voting
+>ARG|L'obbligo c'è dal 1912. Chi non vota paga una multa, e per un anno può avere problemi con gli uffici pubblici.
+>AUS|Chi non vota paga una multa di circa 20 dollari. Fuori dai seggi si griglia la salsiccia della democrazia: ormai è una tradizione.
+>BEL|È uno degli obblighi più vecchi: dal 1893. Le multe però non arrivano quasi più, da più di vent'anni.
+>BOL|Chi vota riceve un foglietto. Senza quello, per tre mesi, non si può ritirare lo stipendio in banca.
+>BRA|Chi non vota e non si giustifica non può fare il passaporto. La multa è minuscola: meno di un euro.
+>CHL|L'obbligo era stato tolto nel 2012, ma votavano in pochi. Nel 2022 è tornato, e le file ai seggi pure.
+>CRI|È scritto nella Costituzione, ma non c'è nessuna multa. Il giorno del voto sembra una festa, con bandiere e clacson.
+>ECU|È obbligatorio tra i 18 e i 65 anni. A 16 e 17 anni si può votare, ma solo se si vuole.
+>EGY|La legge prevede una multa per chi resta a casa. Quasi nessuno la paga: ha votato anche meno di un elettore su tre.
+>GRC|Una volta chi non votava poteva perdere il passaporto o la patente. Le punizioni sono state tolte nel 2000.
+>HND|È scritto nella Costituzione, ma non è prevista nessuna punizione. Vota poco più di metà della gente.
+>LIE|Si vota spesso, anche per i referendum, e per legge è un dovere. Quasi tutti spediscono la scheda per posta.
+>LUX|Dopo i 75 anni si è liberi di non votare. Per gli altri la multa può arrivare a 1.000 euro, ma non la danno dagli anni Sessanta.
+>MEX|È un dovere scritto nella Costituzione, ma senza multa. La tessera per votare la usano tutti come carta d'identità.
+>NRU|È obbligatorio dal 1965. Vota circa il 90% della gente: sono poche migliaia di persone, e si conoscono tutti.
+>PRK|Vota il 99% della gente, ma sulla scheda c'è un nome solo. Serve anche a controllare chi manca.
+>PRY|È obbligatorio dai 18 ai 75 anni, ma le multe si vedono di rado. Vota circa due persone su tre.
+>PER|Chi non vota paga una multa: è più bassa per chi abita nelle zone povere. Dopo i 70 anni si è liberi.
+>WSM|È un obbligo nuovissimo: la legge è del 2018, usata per la prima volta nel 2021.
+>SGP|Chi non vota viene cancellato dalle liste. Per tornarci deve spiegare perché, o pagare 50 dollari.
+>THA|È un dovere, e chi non vota perde per due anni il diritto di candidarsi.
+>TUR|L'obbligo c'è dagli anni Ottanta. Le multe quasi non esistono, ma vota lo stesso più dell'80% della gente.
+>URY|La multa raddoppia per i laureati e per chi lavora nel pubblico. Vota circa il 90% della gente.
+<ITA|In Italia è stato un obbligo fino al 1993: chi non votava finiva in un elenco esposto in Comune.
+<CHE|In un solo cantone, Sciaffusa, chi non vota paga una multa di pochi franchi.
+<BGR|Nel 2016 aveva messo l'obbligo. L'anno dopo i giudici l'hanno cancellato.
+<NLD|Il voto è stato obbligatorio fino al 1967. Poi è diventato una libera scelta.
+@gm-cornamusa|musica|t|che ha una sua cornamusa tradizionale|La Scozia è solo una dei tanti.|La sacca una volta era una pelle di capra o di pecora intera. La suonavano già gli antichi Romani: pare anche Nerone.|GBR IRL FIN *EST *LVA LTU SWE ITA *MLT BGR GRC MKD CZE DEU ARM ROU HUN POL HRV ALB SRB SVK BLR *RUS UKR FRA ESP PRT BEL NLD CHE AUT TUR AZE GEO *IRN *BHR *KWT *EGY *LBY *TUN *DZA *IND|Wikipedia, List of bagpipes
+>GBR|In guerra i suonatori scozzesi marciavano davanti ai soldati, senza armi. Nello sbarco in Normandia uno suonò sulla spiaggia sotto il fuoco.
+>IRL|Le uilleann pipes si suonano da seduti: l'aria la dà un mantice sotto il gomito, non la bocca. Il suono è molto più dolce.
+>FIN|La cornamusa finlandese era sparita del tutto. L'hanno ricostruita verso la fine del Novecento, e qualcuno la suona di nuovo.
+>EST|Si chiama torupill. Sulle isole e sulla costa la sacca la facevano con lo stomaco di una foca.
+>LVA|La cornamusa lettone si chiama dūdas. Ha una canna per la melodia e una che tiene sempre la stessa nota.
+>LTU|Si chiama dūdmaišis, più o meno "sacco che suona". Oggi la suonano di nuovo i gruppi folk.
+>SWE|A metà del Novecento era quasi scomparsa: resisteva solo in Dalarna. L'hanno ricostruita guardando quelle dei musei.
+>ITA|È la zampogna. A Natale gli zampognari scendevano dai monti del Sud e suonavano davanti ai presepi: "Tu scendi dalle stelle" imita la loro musica.
+>MLT|Si chiama żaqq, che in maltese vuol dire pancia, o sacco.
+>BGR|Sui monti Rodopi suonano in cento insieme, con una cornamusa dal suono molto basso. Una canzone di queste montagne viaggia nello spazio sulle Voyager.
+>GRC|Sulle isole si chiama tsampouna, e a Ikaria la suonano ancora alle feste. A Creta c'è una versione tutta sua, l'askomandoura.
+>MKD|La gaida ha la sacca di pelle di capra o di pecora. Accompagna le danze in cerchio, tenendosi per mano.
+>CZE|In Boemia le cornamuse finiscono con una testa di capra scolpita. A Strakonice si trovano ogni due anni suonatori da tutto il mondo.
+>DEU|Si chiama Dudelsack. La disegnò anche Dürer, più di 500 anni fa. Oggi la usano i gruppi di rock medievale.
+>ARM|Si chiama parkapzuk ed è di pelle di capra o di pecora. Ha due canne affiancate, che suonano insieme.
+>ROU|Si chiama cimpoi. La pelle di capra si toglie tutta intera, come un calzino, e la lana resta quasi sempre dentro.
+>HUN|La duda ha spesso una testa di capra intagliata. Una vecchia canzone dice che la pelle migliore per farla è quella dei cani dell'inferno.
+>POL|Nella regione di Poznań la suonano ancora, insieme al violino. Sui monti del sud ce n'è un'altra, dei pastori.
+>HRV|In Istria e in Dalmazia ha due canne in un solo pezzo di legno. Il suo nome, mih, vuol dire otre.
+>ALB|Nel sud e nell'est del paese si suona la gajde, una cornamusa con una canna lunga che tiene sempre la stessa nota.
+>SRB|Si chiama gajde. Ne esistono di tipi diversi da una regione all'altra.
+>SVK|Si chiama gajdy e dal 2015 è nella lista UNESCO del patrimonio immateriale.
+>BLR|Si chiama duda, oppure mutsianka.
+>RUS|La volynka era lo strumento dei buffoni di strada. Nel Seicento lo zar li fece cacciare, e molti strumenti furono bruciati.
+>UKR|Si chiama duda. Sui Carpazi la suonano i montanari, gli hutsuli.
+>FRA|Ne ha più di una dozzina, una per regione. Alla corte di Versailles c'era una versione di lusso, in seta e avorio.
+>ESP|La gaita è lo strumento della Galizia e delle Asturie, terre verdi e piovose: lì si sentono un po' celti.
+>PRT|Nell'angolo di Miranda do Douro la gaita accompagna i pauliteiros, uomini in gonna che ballano battendo dei bastoni.
+>BEL|È nei quadri di Bruegel: nelle sue feste di paese c'è spesso un suonatore di cornamusa.
+>NLD|Si chiama doedelzak. Nei quadri olandesi del Seicento è lo strumento delle taverne e delle feste dei contadini.
+>CHE|Un testo dell'Ottocento racconta che ai soldati svizzeri all'estero fu vietata: a sentirla morivano di nostalgia di casa.
+>AUT|Si chiama Bock, cioè caprone: ha una testa di capra intagliata e dei corni in fondo alle canne.
+>TUR|Il tulum si suona sulle montagne del Mar Nero, dove piove sempre. Ci ballano l'horon, tutti in fila, velocissimi.
+>AZE|Si chiama tulum, come l'otre di pelle con cui è fatta.
+>GEO|Si chiama gudastviri. I suonatori giravano i villaggi cantando storie e prese in giro.
+>IRN|Si chiama ney-anban, cioè flauto con il sacco. Si suona nel sud, vicino al Golfo Persico, con un ritmo che fa ballare.
+>BHR|Si chiama jirba ed è di pelle di capra. La suonano soprattutto le famiglie di origine iraniana.
+>KWT|Si chiama habban ed è fatta con la pelle di una capra. La suonano alle feste, con i tamburi.
+>EGY|C'è una piccola cornamusa a due canne, la zummara.
+>LBY|Si chiama zukra. Le due canne finiscono con due corna di mucca, come in Tunisia.
+>TUN|Si chiama mezoued, e dà il nome a tutta una musica popolare: per anni in TV era vietata, perché parlava di carcere e amori sbagliati.
+>DZA|Anche i berberi d'Algeria hanno una loro cornamusa, la tadghtita.
+>IND|Si chiama mashak e si suona ai matrimoni sull'Himalaya. Nelle parate, invece, l'esercito usa ancora quella scozzese degli inglesi.
+@gm-streetfighter|giochi|r|da cui viene un lottatore di Street Fighter|Contano i personaggi di tutta la serie di videogiochi.|Il primo gioco è del 1987. Il secondo, del 1991, riempì le sale giochi di tutto il mondo.|JPN USA CHN BRA IND RUS *THA ESP GBR MEX *JAM KOR *TUR ITA FRA *KEN EGY DEU|Wikipedia, voci dei giochi di Street Fighter
+>JPN|Ryu gira il mondo con una sacca in spalla e cerca sempre un avversario più forte. L'altro è Honda, un lottatore di sumo.
+>USA|Ken è l'amico-rivale di Ryu, biondo e vestito di rosso. Guile invece è un soldato con i capelli più assurdi dei videogiochi.
+>CHN|Chun-Li, poliziotta dal calcio velocissimo, è stata la prima donna da usare in un gioco di lotta famoso.
+>BRA|Blanka è un uomo verde che dà la scossa. Da bambino cadde con l'aereo in Amazzonia, e imparò dalle anguille elettriche.
+>IND|Dhalsim è un maestro di yoga: allunga braccia e gambe come elastici e sputa fuoco. Lotta per aiutare il suo villaggio.
+>RUS|Zangief è un wrestler gigante che si allena lottando con gli orsi. In un finale balla con il presidente sovietico.
+>THA|Sagat è un colosso con la benda sull'occhio, campione di muay thai. La cicatrice sul petto gliel'ha fatta Ryu.
+>ESP|Vega è un torero mascherato con gli artigli. Porta la maschera per non rovinarsi il viso: è vanitosissimo.
+>GBR|Cammy è un'agente segreta con le trecce. Dudley, invece, è un pugile elegantissimo che beve il tè.
+>MEX|El Fuerte è un wrestler mascherato che sogna di fare il cuoco. T. Hawk è un gigante che lotta per la terra del suo popolo.
+>JAM|Dee Jay è un kickboxer musicista: combatte a ritmo e sorride sempre.
+>KOR|Juri combatte con il taekwondo, tutta calci. Ha un occhio artificiale che le dà più forza.
+>TUR|Hakan è un lottatore rosso cosparso d'olio. È uno sport vero: in Turchia si fa da più di 600 anni.
+>ITA|Rose è un'indovina che combatte con la sciarpa e i tarocchi. Marisa, arrivata nel 2023, è una gigante che sembra un gladiatore.
+>FRA|Manon è una ballerina e campionessa di judo: lancia gli avversari come in un passo di danza.
+>KEN|Elena è la figlia di un capo tribù e combatte con la capoeira, solo con le gambe.
+>EGY|Menat è una giovane indovina che lotta con una sfera di cristallo. La sua maestra è un'altra lottatrice del gioco, Rose.
+>DEU|Hugo è un wrestler alto quasi due metri e mezzo, vestito di rosa e catene. Somiglia ad André the Giant.
+<SAU|Rashid, il lottatore che comanda il vento, viene dal Medio Oriente. Da quale paese, però, il gioco non lo dice.
+@gm-assassin|giochi|r|dove è ambientato un pezzo di Assassin's Creed|Contano i giochi della serie, con i paesi di oggi.|I creatori studiano le città vere con gli storici. Alcuni giochi hanno anche una versione per le scuole, senza combattimenti.|ISR SYR *CYP ITA TUR ESP USA CUB *BHS *JAM HTI FRA GBR EGY GRC NOR IRQ CHN IND RUS JPN *IRL *PRT *LBY MEX|Wikipedia, Assassin's Creed e voci dei singoli giochi
+>ISR|Il primo Assassin's Creed è ambientato nel 1191, ai tempi delle crociate, tra Gerusalemme e Acri. Si scalano le torri vere.
+>SYR|A Masyaf, in Siria, c'è davvero il castello degli Assassini: una setta esistita sul serio, 900 anni fa. È la base del primo gioco.
+>CYP|Nel gioco per PSP l'assassino Altaïr sbarca a Cipro per inseguire gli ultimi Templari.
+>ITA|Ezio Auditore salta sui tetti di Firenze, Venezia e Roma nel Rinascimento. Il suo amico Leonardo gli costruisce le armi segrete.
+>TUR|Nel gioco Revelations un Ezio ormai anziano arriva a Costantinopoli e scivola tra i tetti del Gran Bazar.
+>ESP|Nel 1492 Ezio va in Spagna a liberare gli Assassini presi dall'Inquisizione. E incontra Cristoforo Colombo.
+>USA|Connor, mezzo inglese e mezzo mohawk, combatte nella rivoluzione americana, tra Boston, New York e i boschi pieni di neve.
+>CUB|L'Avana è una delle tre città dei pirati in Black Flag. Si arriva con la propria nave, cantando con la ciurma.
+>BHS|Nassau era davvero la capitale dei pirati, Barbanera compreso. In Black Flag diventa la loro repubblica.
+>JAM|A Kingston, in Black Flag, l'assassino pirata Edward Kenway si infila tra piantagioni e forti inglesi.
+>HTI|In Freedom Cry Adéwalé, un ex schiavo, libera gli altri nelle piantagioni di Port-au-Prince.
+>FRA|Unity è ambientato a Parigi durante la Rivoluzione. Notre-Dame è così precisa che ci vollero quasi due anni di lavoro.
+>GBR|Syndicate è la Londra delle fabbriche e di Jack lo Squartatore. In Valhalla, mille anni prima, si arriva da vichinghi.
+>EGY|In Origins si scalano le piramidi e si conosce Cleopatra. Il protagonista, Bayek, è il poliziotto dell'oasi di Siwa.
+>GRC|In Odyssey si gira la Grecia antica in nave, e si può parlare con Socrate mentre fa mille domande.
+>NOR|Valhalla comincia tra i fiordi della Norvegia, da dove Eivor e il suo clan partono per l'Inghilterra.
+>IRQ|Mirage è ambientato a Baghdad 1.200 anni fa, quando era una delle città più grandi e colte del mondo.
+>CHN|Shao Jun, allieva di Ezio, si nasconde nella Città Proibita e lungo la Grande Muraglia.
+>IND|In un gioco a scorrimento, tutto colorato, un assassino dell'Ottocento cerca un diamante ad Amritsar.
+>RUS|Il capitolo russo comincia nel 1918, dopo la rivoluzione: un vecchio assassino incontra Anastasia, la figlia dello zar.
+>JPN|Shadows ha due protagonisti: una ninja e Yasuke, un samurai africano esistito davvero, nel Cinquecento.
+>IRL|In un'aggiunta di Valhalla si va a Dublino, tra re vichinghi, druidi e lupi mannari.
+>PRT|In Rogue l'assassino Shay fa scoppiare senza volerlo il terremoto di Lisbona del 1755. Quello vero distrusse la città.
+>LBY|In Origins si arriva fino a Cirene, la città greca in Libia. Le sue rovine ci sono ancora.
+>MEX|Aveline, la prima protagonista donna, arriva fino alle grotte e alle piramidi di Chichén Itzá.
+<DEU|Si parla da tempo di un gioco sulla caccia alle streghe, nell'Europa centrale. Ma non è ancora uscito.
+@gm-asterix|schermo|t|dove arrivano Asterix e Obelix nei loro viaggi|Contano gli albi a fumetti, con i paesi di oggi.|Il fumetto è nato nel 1959. In tutto se ne sono venduti circa 400 milioni di copie.|FRA DEU ITA EGY GBR ESP CHE GRC BEL USA IND *ISR *PRT *TUN *IRQ *SYR|Wikipedia, Asterix e voci dei singoli albi
+>FRA|Il villaggio di Asterix è in Bretagna, sulla punta nord-ovest della Francia. Vicino a Parigi c'è anche il suo parco di divertimenti.
+>DEU|Nel terzo albo Asterix e Obelix vanno a riprendersi il druido Panoramix, rapito dai Goti con l'elmo a punta.
+>ITA|A Roma Asterix diventa gladiatore, e fa impazzire Cesare. In un altro albo corre su un carro da Monza a Napoli.
+>EGY|Cleopatra scommette con Cesare: un palazzo in tre mesi. Obelix intanto sale sulla Sfinge e le rompe il naso.
+>GBR|I Britanni si fermano sempre alle cinque per bere acqua calda. Asterix ci mette dentro delle foglie: nasce il tè.
+>ESP|Asterix riporta a casa Pepe, un bambino spagnolo che trattiene il respiro finché non ottiene quello che vuole. E inventa la corrida.
+>CHE|Asterix cerca una stella alpina per una medicina. Trova banche, orologi, pulizia perfetta e una gara di fonduta. Obelix dorme e non vede niente.
+>GRC|Asterix partecipa alle Olimpiadi, ma la pozione magica è vietata. Vince lo stesso, con un trucco.
+>BEL|I Belgi e i Galli gareggiano a chi è più coraggioso, e chiamano Cesare a fare da giudice. Passano anche due poliziotti presi da Tintin.
+>USA|Asterix e Obelix finiscono in America per sbaglio, dopo una tempesta. Scoprono il tacchino, e Asterix fa la Statua della Libertà.
+>IND|Asterix vola in India su un tappeto magico, con il bardo Assurancetourix: quando canta, piove. E lì serve pioggia.
+>ISR|Asterix cerca il petrolio per la pozione e passa da Gerusalemme. Dorme una notte in una stalla, a Betlemme.
+>PRT|È il viaggio più recente, del 2025. Asterix salva un produttore di salsa di pesce, tra baccalà e malinconia.
+>TUN|Asterix e Obelix si arruolano nella legione per salvare un amico, e finiscono in battaglia a Tapso, sulla costa tunisina.
+>IRQ|Asterix arriva in Mesopotamia a cercare il petrolio, che esce dal terreno da solo. Serve per la pozione magica.
+>SYR|Nel deserto siriano Asterix e Obelix sono colpiti per sbaglio da un popolo dopo l'altro: tutti in guerra tra loro, e tutti si scusano.
+<DNK|I Vichinghi portano Asterix nella loro terra, al nord. Il fumetto però non dice quale paese sia.
+<UKR|In un albo Asterix va dai Sarmati, un popolo delle pianure a est. Vivevano anche in Ucraina.
+@gm-mariokart|giochi|t|che ha una pista di Mario Kart in una sua città|Contano i circuiti di Mario Kart Tour e di Mario Kart 8 Deluxe.|Le città vere sono arrivate nel 2019, con il gioco per telefono. Ogni pista cambia percorso da un giro all'altro.|JPN USA FRA GBR *CAN DEU AUS *SGP *NLD *THA GRC ITA ESP|Super Mario Wiki, City course
+>JPN|A Tokyo si corre di notte tra i grattacieli, con il monte Fuji sullo sfondo. Mario è nato in Giappone, nel 1981.
+>USA|Le piste sono due: New York, con Central Park e Times Square, e Los Angeles, con la spiaggia e i pozzi di petrolio.
+>FRA|A Parigi si passa sotto la Torre Eiffel e lungo la Senna, e si gira intorno all'Arco di Trionfo.
+>GBR|A Londra si corre sul Tower Bridge e accanto al Big Ben, tra gli autobus rossi.
+>CAN|A Vancouver si corre tra i boschi e i ponti, e si finisce dentro un palazzetto del ghiaccio.
+>DEU|A Berlino si passa davanti alla Porta di Brandeburgo e in mezzo ai pezzi del Muro.
+>AUS|A Sydney si sale sul grande ponte e si passa accanto al Teatro dell'Opera, quello a forma di vele.
+>SGP|A Singapore si vola sopra Marina Bay, l'albergo con la nave sul tetto, e poi tra i super-alberi luminosi.
+>NLD|Ad Amsterdam si corre lungo i canali, sott'acqua, e tra i campi di tulipani con i mulini.
+>THA|A Bangkok si passa tra i templi dorati, il mercato sull'acqua e i binari della ferrovia.
+>GRC|Ad Atene si corre tra le colonne dell'Acropoli e si saltano le scalinate del teatro antico.
+>ITA|A Roma si gira dentro il Colosseo e intorno alla Fontana di Trevi. La pista si chiama Rome Avanti.
+>ESP|A Madrid si passa dal museo del Prado, dal parco del Retiro e dentro lo stadio di calcio.

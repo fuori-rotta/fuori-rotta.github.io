@@ -1671,3 +1671,26 @@
 >FRO|Da un capo all'altro sono circa 110 km.
 >IOT|Da un capo all'altro sono circa 260 km.
 >WLF FLK|Da un capo all'altro sono circa 250 km.
+@vs-darwin
+>PYF|Darwin si fermò a Tahiti nel novembre del 1835 e salì sulle montagne con due guide del posto. Dall'alto vide la barriera corallina, e cominciò a pensare a come nasce.
++FRA|PYF|
+@vs-napoleone
+>SHN|È l'isola dell'ultimo esilio di Napoleone, in mezzo all'Atlantico. Ci arrivò nel 1815 e ci morì nel 1821.
++GBR|SHN|
+@vs-battuta
+>GIB|Ibn Battuta arrivò a Gibilterra per difenderla da un assedio, ma il re nemico era appena morto di peste.
++GBR|GIB|
+@lg-nontasse
+>CYM BMU VGB TCA AIA|Sullo stipendio non c'è la tassa sul reddito. Anche per questo migliaia di società straniere hanno la sede qui.
+>WLF|Non c'è una tassa sul reddito. Lo Stato francese paga quasi tutto, e ci sono ancora tre re.
++GBR|CYM|
++FRA|WLF|
+@lg-monete
+>VGB TCA|È un territorio britannico, ma si paga in dollari americani, non in sterline.
++GBR|VGB|
+@lg-mezzora
+>PYF|Le isole Marchesi hanno mezz'ora di differenza dal resto della Polinesia francese.
++FRA|PYF|
+@lg-voto
+>PCN|Ci vivono circa quaranta persone, e per legge devono votare tutti gli adulti.
++GBR|PCN|
