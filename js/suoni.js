@@ -48,15 +48,11 @@ export const tasto=se(t=>{nota(520,t,.10,.24,{fino:700,eco:.15});nota(1040,t,.06
 export const chiudi=se(t=>nota(620,t,.12,.22,{fino:420,eco:.15}));
 export const scegli=se(t=>{vetro(f(74),t,.15,.5);vetro(f(81),t+.06,.12,.6)});
 export const conferma=se(t=>{nota(190,t,.45,.26,{tipo:'triangle',fino:74,eco:.2,attacco:.004});vento(t,.7,.09,[300,1800,500],{picco:.6})});
-let ultimo=-1;// i colpetti della roulette, piu' acuti man mano che rallenta
-export const scatto=se((t,k)=>{if(t-ultimo<.032)return;ultimo=t;const h=700+k*620;nota(h,t,.045,.14+.12*k,{tipo:'triangle',eco:.12});nota(h*2.4,t,.018,.018,{eco:0})});
 // la rarita' uscita: piu' e' rara, piu' la scala sale; null = fuori rotta
 const PREMI=[[69,74],[69,74,78],[69,74,78,81],[69,74,78,81,86],[62,69,74,78,81,86,90]];
 export const rarita=se((t,l)=>{if(l==null){nota(f(57),t,.5,.12,{tipo:'triangle',fino:f(54),taglio:900});nota(f(53),t+.22,.9,.13,{tipo:'triangle',fino:f(48),taglio:800,eco:.6});return}
  const v=PREMI[l],p=l==4?.075:.085;v.forEach((n,i)=>vetro(f(n),t+i*p,.115,.9+l*.2,(i/v.length-.5)*.7));const q=t+v.length*p;if(l>=2)for(const n of[62,66,69,...(l>2?[74]:[]),...(l>3?[78,81]:[])])nota(f(n),q,1.4+l*.35,.036,{tipo:'triangle',eco:.8,attacco:.03,taglio:2400});
  if(l>=3)vento(t,1.3,.05,[900,5200,7500],{picco:.7,verso:.5,dove:-.5});if(l==4)for(let i=0;i<14;i++)vetro(f(SCALA[5+Math.floor(Math.random()*6)]+12),q+.15+i*.085,.022,.7,Math.random()*1.6-.8)});
-// il premio che scende nel serbatoio: un soffio e una fila di note che salgono
-export const versa=se((t,d)=>{vento(t,d,.16,[500,2600,900],{picco:.75,q:1.4});for(let i=0;i<11;i++)nota(f(SCALA[i]),t+.12+i*d*.075,.22,.075+.004*i,{tipo:'triangle',eco:.35,dove:(i%3-1)*.3})});
 export const risposta=se((t,giusta)=>giusta?(vetro(f(78),t,.09,.7),vetro(f(86),t+.09,.085,.9)):nota(f(60),t,.35,.12,{tipo:'triangle',eco:.4,taglio:1200}));
 export const secondo=se((t,m)=>nota(m<=3?1180:880,t,.07,m<=3?.36:.24,{tipo:'triangle',eco:.1}));
 export const trofeo=se(t=>[74,78,81,86,90].forEach((n,i)=>vetro(f(n),t+.25+i*.09,.075,1.3,(i-2)*.22)));

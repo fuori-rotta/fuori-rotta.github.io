@@ -1,6 +1,6 @@
 // Il volo del razzo in prospettiva: la telecamera segue il razzo, i mondi si avvicinano e scorrono di lato.
 // Misure: x = posizione sul percorso (5,5 = a meta' tra la quinta e la sesta tappa); le tappe stanno a distanza 1 l'una dall'altra lungo la profondita'.
-import*as S from'./suoni.js?v=91';
+import*as S from'./suoni.js?v=92';
 const Q=new URL(import.meta.url).search;
 // sciame di sassi sempre uguale: [immagine, x, y, z, raggio, rotazione]; al centro resta libera la strada del razzo
 const sciame=(n,seme,imm,rag)=>{let k=seme;const c=()=>(k=(k*16807)%2147483647)/2147483647;return Array.from({length:n},(_,i)=>{const l=i%2?1:-1;return[imm[i%imm.length],l*(.13+c()*.55),-.06+c()*.42,-.5+c()*1.0,rag*(.35+c()*1.1),c()*6.28]})};
@@ -30,7 +30,8 @@ const MONDI={
  centro:{t:'buco',tipo:'foto',alta:1,x:.17,y:.16,r:.21,h:.16,ang:-.3},
  andromeda:{t:'andromeda',tipo:'luce',x:-.12,y:.16,r:.30,h:.20},
  confine:{t:'profondo',tipo:'luce',x:0,y:.10,r:.46,h:.0001},
- // fermate dei decolli, vicino alla Terra (non sono tappe del viaggio)
+ // fermate dei decolli, vicino alla Terra: gli aerei sono anche la prima tappa del giorno, Hubble e satelliti no
+ aerei:{t:'aereo',tipo:'foto',alta:1,x:-.2,y:.15,r:.12,h:.11,ang:-.5},
  hubble:{t:'hubble',tipo:'foto',alta:1,x:-.21,y:.15,r:.16,h:.125,ang:.1},
  satellite:{t:'satellite',tipo:'foto',alta:1,x:.21,y:.15,r:.18,h:.09,ang:-.1}};
 // le tappe aggiunte (dati/tappe.js) non hanno una scena loro: si mostra la loro immagine, un po' a destra e un po' a sinistra
@@ -86,13 +87,8 @@ o=vec4(c*uF,m*uF);}`],
 // il confine del vento solare: una bolla sottile che si attraversa
 bolla:[VR,TESTA+`in vec2 p;out vec4 o;uniform float uT,uF;${RUMORE}
 void main(){float r=length(p),n=nube(p*2.6+vec2(uT*.05,0.)),d=r-.86+(n-.5)*.09;float f=exp(-d*d*420.)*.75+exp(-abs(d)*9.)*.30*step(d,0.)+exp(-abs(d)*16.)*.25*step(0.,d);vec3 c=mix(vec3(.22,.55,1.),vec3(1.,.66,.30),smoothstep(-.5,.7,dot(p,vec2(-.6,.5))+(n-.5)));o=vec4(c*f*(.55+.8*n)*smoothstep(1.,.93,r)*uF,0.);}`],
-// alone colorato della rarita' e onda che parte quando il buco nero cattura l'oggetto (uW = raggio dell'onda, 0 = niente)
+// alone colorato della rarita' e onda che parte quando il razzo arriva (uW = raggio dell'onda, 0 = niente)
 alone:[VR,TESTA+`in vec2 p;out vec4 o;uniform vec3 uC;uniform float uF,uW;void main(){float r=length(p),b=smoothstep(1.,.7,r),a=exp(-r*r*7.)*.75;if(uW>0.){float d=(r-uW)*14.;a+=exp(-d*d)*.8*(1.-uW);}o=vec4(uC*a*uF*b,0.);}`],
-// le scintille: il premio si scioglie e scende nel serbatoio del razzo. uA = centro e raggio, uB = arrivo, uK = 0-1
-scintille:[TESTA+`uniform vec2 uS,uB;uniform vec3 uA;uniform float uK,uD;out vec2 e;out float a;out float n;${RUMORE}
-vec2 via(float t,vec2 da,float l){t=clamp(t,0.,1.);float k=t*t*(3.-2.*t);vec2 v=mix(da,uB,k*k*.55+k*.45);v.x+=sin(t*3.1416)*l;return v;}
-void main(){float i=float(gl_InstanceID);n=h(vec2(i,2.));float r=sqrt(h(vec2(i,4.))),g=h(vec2(i,6.))*6.2832,t=(uK*1.55-h(vec2(i,8.))*.55);vec2 da=uA.xy+vec2(cos(g),sin(g))*r*uA.z;float l=(h(vec2(i,12.))-.5)*uA.z*2.6;
-vec2 A=via(t,da,l),B=via(t-.05,da,l),d=A-B;float L=length(d);d=L>.01?d/L:vec2(0.,1.);float w=(1.1+2.4*n*n)*uD;vec2 k=vec2(gl_VertexID&1,gl_VertexID>>1),s=mix(B-d*w,A+d*w,k.x)+vec2(-d.y,d.x)*(k.y*2.-1.)*w;e=vec2(k.x,k.y*2.-1.);a=smoothstep(0.,.08,t)*smoothstep(1.,.93,t);gl_Position=vec4(s.x/uS.x*2.-1.,1.-s.y/uS.y*2.,0.,1.);}`,TESTA+`in vec2 e;in float a,n;out vec4 o;uniform vec3 uC;void main(){float k=(1.-e.y*e.y)*(.25+.75*e.x)*a;o=vec4(mix(uC,vec3(1.,.97,.88),n*.6)*k*1.25,0.);}`],
 // la fiamma: getto bianco e oro con l'alone; uF = forza
 fiamma:[VR,TESTA+`in vec2 p;out vec4 o;uniform float uF,uT;${RUMORE}
 void main(){float y=(1.-p.y)*.5,al=exp(-dot(p*vec2(1.7,1.)-vec2(0.,.62),p*vec2(1.7,1.)-vec2(0.,.62))*5.)*uF*.36*smoothstep(1.,.6,length(p));vec2 q=vec2(p.x*4.6,(y-.17)/(.10+.62*uF));
@@ -127,19 +123,13 @@ scia:[VR,TESTA+`in vec2 p;out vec4 o;uniform vec2 uI;uniform float uF,uT;${RUMOR
 void main(){vec2 q=vec2(p.x*uI.x-p.y*uI.y,p.x*uI.y+p.y*uI.x);float y=-q.y;if(y<.09||y>1.)discard;float w=.008+.022*y,x=abs(abs(q.x)-.043*(1.-y*.55))/w,a=exp(-x*x*1.6)*smoothstep(.09,.16,y)*smoothstep(1.,.35,y)*(.65+.6*(g(vec2(q.x*30.,(q.y-uT)*22.))-.3))*uF;o=vec4(vec3(1.)*a,a);}`],
 sbuffo:[VR,TESTA+`in vec2 p;out vec4 o;uniform float uF,uT;${RUMORE}
 void main(){float n=nube(p*1.7+uT),r=length(p),a=smoothstep(.95,.15,r+(n-.5)*.9)*uF;float l=smoothstep(-.6,.7,dot(p,vec2(-.7,.6))+(n-.5)*1.4);o=vec4(mix(vec3(.20,.27,.40),vec3(.74,.80,.88),l)*a,a);}`]};
-const TRASPARENTE=/[?&]decollo/.test(location.search); // la prova del decollo si disegna sopra il mappamondo
 let lascia=null,gl,C,G,tex={},foto={},turno=0,rotto=false;
 // le immagini si scaricano mentre si gioca: al momento del volo sono gia' pronte
 const carica=n=>foto[n]??=new Promise((si,no)=>{const i=new Image;i.onload=()=>i.decode().then(()=>si(i),()=>si(i));i.onerror=()=>{delete foto[n];no(Error('immagine '+n))};i.src=(FUORI[n]||'img/'+(n.includes('/')?n:'volo/'+n)+'.webp')+Q});
-// --- la roulette: cinque oggetti sempre piu' preziosi girano attorno al buco nero; quello uscito diventa il carburante del razzo ---
-const PREMI=[{},{t:'eris',aria:[.45,.80,1],forza:.95,giro:.25,da:1,asse:.3,rilievo:2.2},{...MONDI.saturno,giro:.25},{c:[1,.60,.20],nucleo:.42},{t:'andromeda'}],GIRA=3000,PRESA=520,VERSA=1250;
-export const preparaPremi=()=>Promise.allSettled(['terra','razzo','buco','anelli',...PREMI.flatMap(o=>o.t||[])].map(carica));
 const esa=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)/255);
-// la fila degli oggetti: accanto a quello giusto c'e' sempre il piu' ambito, un po' di brivido
-function fila(l){const fine=l==null?5:l,n=22,v=[];for(let i=0;i<n+3;i++){let k;do k=Math.floor(Math.random()*6);while(k===v.at(-1)||(i==n-1&&k==fine));v.push(k)}v[n]=fine;v[n+1]=fine==4?3:4;return{v,n}}
 export const prepara=(tappe=['iss','luna','marte'])=>Promise.allSettled(['terra','razzo',...tappe.flatMap((t,i)=>luogo(t,i)?immagini(luogo(t,i)):[])].map(carica));
 async function monta(){
- if(!C){C=document.createElement('canvas');C.addEventListener('webglcontextlost',e=>{e.preventDefault();G=null;tex={}});C.addEventListener('webglcontextrestored',()=>monta().catch(()=>{}));gl=C.getContext('webgl2',{alpha:TRASPARENTE,antialias:false,powerPreference:'high-performance'})}
+ if(!C){C=document.createElement('canvas');C.addEventListener('webglcontextlost',e=>{e.preventDefault();G=null;tex={}});C.addEventListener('webglcontextrestored',()=>monta().catch(()=>{}));gl=C.getContext('webgl2',{alpha:true,antialias:false,powerPreference:'high-performance'})}
  if(!gl)throw Error('manca WebGL2');
  if(G)return;const P={};
  for(const[n,s]of Object.entries(SH)){const p=gl.createProgram();s.forEach((t,i)=>{const o=gl.createShader(i?gl.FRAGMENT_SHADER:gl.VERTEX_SHADER);gl.shaderSource(o,t);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS)&&!gl.isContextLost())throw Error(n+': '+gl.getShaderInfoLog(o));gl.attachShader(p,o)});gl.linkProgram(p);const u={};for(let i=gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);i--;){const a=gl.getActiveUniform(p,i);u[a.name]=gl.getUniformLocation(p,a.name)}P[n]={p,u}}
@@ -151,16 +141,16 @@ const RAZZO=`<img src="img/volo/razzo.webp${Q}" alt="">`;
 const liscia=(a,b,v)=>{v=Math.max(0,Math.min(1,(v-a)/(b-a)));return v*v*(3-2*v)},fermata=x=>{const i=Math.floor(x+1e-6);return i+(x-i)*RESTO};
 export function ferma(V){turno++;lascia?.();lascia=null;V.hidden=true;S.motore(0)}
 /* tappe = elenco di {id,n}; da, fine = posizioni; testo(x) = distanza da mostrare; area() = rettangolo libero dalla scheda; arrivato() = il volo e' finito; subito = solo la scena d'arrivo, senza volo */
-export async function vola({V,tappe,da,fine,testo,area,arrivato,subito,durata,ruota,lancio}){const mio=++turno;let ok=false;tappe.forEach(luogo);lascia?.();lascia=lancio?()=>lancio.inquadra(null):null;if(lancio)V.replaceChildren();V.hidden=false;V.className='volo3d'+(lancio?' lancio':'');window.PASSO?.('volo');
+export async function vola({V,tappe,da,fine,testo,area,arrivato,subito,durata,lancio}){const mio=++turno;let ok=false;tappe.forEach(luogo);lascia?.();lascia=lancio?()=>lancio.inquadra(null):null;if(lancio)V.replaceChildren();V.hidden=false;V.className='volo3d'+(lancio?' lancio':'');window.PASSO?.('volo');
  // si aspettano le immagini di questo tratto, ma non piu' di 4 secondi: senza rete il gioco va avanti lo stesso
- const serve=['terra',...lancio?['aereo']:[],...(ruota?['buco','anelli',...PREMI.flatMap(o=>o.t||[])]:[]),...tappe.slice(Math.max(1,Math.floor(da)),Math.ceil(fine)+3).flatMap(t=>MONDI[t.id]?immagini(MONDI[t.id]):[])];
+ const serve=['terra',...lancio?['aereo']:[],...tappe.slice(Math.max(1,Math.floor(da)),Math.ceil(fine)+3).flatMap(t=>MONDI[t.id]?immagini(MONDI[t.id]):[])];
  try{if(rotto)throw 0;await monta();const pronte=n=>carica(n).then(i=>appoggia(n,i),()=>{});await Promise.race([Promise.all([carica('razzo').catch(()=>{}),...serve.map(pronte)]),new Promise(si=>setTimeout(si,4000))]);ok=!!G}catch(e){if(e)console.error(e);rotto=true}
  if(mio!=turno)return;if(!ok){lascia?.();lascia=null;V.replaceChildren();V.classList.add('arrivato');S.motore(0);return arrivato?.()}
- const fermo=!subito&&da==fine,lungo=fine-da>4.5,D=subito?1:fermo?2300:lancio?1100+fine*650:durata||Math.min(4600,2500+Math.abs(fine-da)*600),c0=fermata(da),c1=fermata(fine);let t0=performance.now(),chiuso=!!subito,m=subito?1:0,prima=c0,vel=0,tp=t0,avvio=3,passata=Math.floor(da+1e-6),colpi=0,giro=ruota?{...fila(ruota.l),k:0,prima:-1,t:0,fase:0}:null,mostra=giro?0:1,dec=lancio?{t:0,g:-1,m:0}:null,aperto=0,terra=MONDI.terra,visto=0;
- V.classList.toggle('arrivato',chiuso);V.replaceChildren(C);V.insertAdjacentHTML('beforeend',tappe.map((t,i)=>i?`<b class="nome">${t.n}</b>`:'').join('')+`<div class="razzo3d">${RAZZO}</div><p class="contakm"></p>${giro?`<p class="premio"><b></b><i></i></p><div class="serbatoio"><span></span><i><u></u></i></div>`:lancio?'<p class="premio lancio" style="opacity:0"><b></b><i></i></p>':''}<p class="salta-volo">Tocca per saltare</p>`);
- const N=[...V.querySelectorAll('.nome')],Z=V.querySelector('.razzo3d'),K=V.querySelector('.contakm');const Pr=V.querySelector('.premio'),Se=V.querySelector('.serbatoio');
+ const fermo=!subito&&da==fine,lungo=fine-da>4.5,D=subito?1:fermo?2300:lancio?1100+fine*650:durata||Math.min(4600,2500+Math.abs(fine-da)*600),c0=fermata(da),c1=fermata(fine);let t0=performance.now(),chiuso=!!subito,m=subito?1:0,prima=c0,vel=0,tp=t0,avvio=3,passata=Math.floor(da+1e-6),colpi=0,dec=lancio?{t:0,g:-1,m:0}:null,aperto=0,terra=MONDI.terra,visto=0;
+ V.classList.toggle('arrivato',chiuso);V.replaceChildren(C);V.insertAdjacentHTML('beforeend',tappe.map((t,i)=>i?`<b class="nome">${t.n}</b>`:'').join('')+`<div class="razzo3d">${RAZZO}</div><p class="contakm"></p>${lancio?'<p class="premio lancio" style="opacity:0"><b></b><i></i></p>':''}<p class="salta-volo">Tocca per saltare</p>`);
+ const N=[...V.querySelectorAll('.nome')],Z=V.querySelector('.razzo3d'),K=V.querySelector('.contakm');const Pr=V.querySelector('.premio');
  if(dec)K.hidden=true;
- V.onclick=()=>{if(dec){const f=lancio.l==null?2300:lancio.l?FUORI:FERMO+20;if(!chiuso)dec.t=VIA+(dec.t<VIA+f-1?f:f+VISTO+50)}else if(visto){visto=-1e9}else if(giro){if(giro.fase==0)giro.t=Math.max(giro.t,GIRA*.80);else giro.t=1e6}else if(!chiuso)t0=-1e9};
+ V.onclick=()=>{if(dec){const f=lancio.l==null?2300:lancio.l?FUORI:FERMO+20;if(!chiuso)dec.t=VIA+(dec.t<VIA+f-1?f:f+VISTO+50)}else if(visto){visto=-1e9}else if(!chiuso)t0=-1e9};
  const usa=n=>{gl.useProgram(G[n].p);return G[n].u},riq=(u,x,y,w,h,d)=>{gl.uniform4f(u.uP,x*d,y*d,w*d,h*d);gl.uniform2f(u.uS,C.width,C.height);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)};
  // --- il decollo dal paese scelto: sotto c'e' il mappamondo vero, qui si disegnano razzo, fiamma, fumo e aria ---
  const fuoco=(F,x,y,L,ang,d)=>{const u=usa('fiamma');gl.uniform1f(u.uF,F);gl.uniform1f(u.uT,performance.now()/1000%60);const y0=L*.43;riq(u,x-Math.sin(ang)*y0,y+Math.cos(ang)*y0+L*.53,L*.80,L*.8,d)},
@@ -206,17 +196,9 @@ export async function vola({V,tappe,da,fine,testo,area,arrivato,subito,durata,ru
   if(!bene){const n=(tv>60)+(tv>720);if(n>colpi){colpi=n;S.tosse();navigator.vibrate?.(30)}if(tv>1000&&dec.g<0){dec.g=0;const c=voci[5];dillo(c[0],'0',c[2],'gradino');S.rarita(null)}
    if(tv>2300&&!chiuso){chiuso=true;Pr.remove();S.motore(0);V.classList.add('arrivato');arrivato?.()}}
   Z.style.opacity=nasce;Z.style.width=L+'px';Z.style.transform=`translate(${rx-L/2}px,${ry-L/2}px) rotate(${ro}deg)`;return true}
- const quadro=t=>{if(mio!=turno)return;requestAnimationFrame(quadro);if(!G)return;if(giro||dec||avvio&&t0>0){if(avvio)avvio--;t0=t} // i primi fotogrammi servono a preparare la scheda grafica
+ const quadro=t=>{if(mio!=turno)return;requestAnimationFrame(quadro);if(!G)return;if(dec||avvio&&t0>0){if(avvio)avvio--;t0=t} // i primi fotogrammi servono a preparare la scheda grafica
   const d=Math.min(devicePixelRatio||1,2),W=V.clientWidth,H=V.clientHeight;if(C.width!=Math.round(W*d)||C.height!=Math.round(H*d)){C.width=Math.round(W*d);C.height=Math.round(H*d)}gl.viewport(0,0,C.width,C.height);
   const dt=Math.min(.05,Math.max(.001,(t-tp)/1000));tp=t;if(dec&&decollo(t,dt,d,W,H))return;const k=Math.max(0,Math.min(1,(t-t0)/D)),s=t/1000,e=subito?1:fermo?0:lancio?(k<.45?1.3793*k:1-1.2539*(1-k)**2):lungo?(k<.12?k*k/.2112:k>.88?1-(1-k)**2/.2112:(k-.06)/.88):k<.4?.4*(k/.4)**2:1-.6*((1-k)/.6)**2,x=da+(fine-da)*e,cam=c0+(c1-c0)*e;
-  // tempi della roulette: gira, cattura, versa il carburante, e la scena del volo riaffiora
-  let ruo=null;if(giro){if(!avvio)giro.t+=dt*1000;const T=giro.t,k0=Math.min(1,T/GIRA),pos=2+(giro.n-2)*(1-(1-k0)**3.3),i=Math.round(pos),bene=ruota.l!=null;
-   if(i!=giro.prima){giro.prima=i;const c=ruota.voci[giro.v[i]];Pr.style.setProperty('--c',c[2]);Pr.firstChild.textContent=c[0];Pr.lastChild.textContent=c[1]?'+'+c[1]:'0';if(k0<.995)S.scatto(k0);if(k0>.5)navigator.vibrate?.(8)}
-   if(k0==1&&!giro.fase){giro.fase=1;Pr.classList.add('uscito');S.rarita(ruota.l)}
-   const presa=liscia(0,PRESA,T-GIRA),tv=T-GIRA-PRESA-(bene?280:200),versa=bene?Math.max(0,Math.min(1,tv/VERSA)):liscia(0,500,tv);if(bene&&versa>0&&giro.fase==1){giro.fase=2;S.versa(VERSA/1000);Pr.classList.add('versa')}
-   {const q=bene?liscia(.22,1,versa):0;Se.style.setProperty('--q',(ruota.da+(ruota.a-ruota.da)*q)/ruota.su*100+'%');Se.firstChild.textContent=Math.round(ruota.da+(ruota.a-ruota.da)*q)+' punti'}
-   Se.style.opacity=liscia(GIRA*.1,GIRA*.2,T)*(1-liscia(.0,300,tv-(bene?VERSA+120:500)));const via=liscia(0,650,tv-(bene?VERSA+60:350));Pr.style.opacity=liscia(0,250,T)*(1-liscia(0,.45,via));mostra=via;V.style.setProperty('--mostra',liscia(.5,1,via));
-   ruo={pos,presa,versa,via,bene,entra:liscia(0,420,T),k0,tv};if(via>=1){giro=null;mostra=1;Pr.remove();Se.remove();V.style.removeProperty('--mostra')}}
   const v=Math.max(0,(cam-prima)/dt);prima=cam;vel+=((k<1?v:0)-vel)*Math.min(1,dt*9);if(k>=1&&lancio&&!visto){visto=t;scopre();S.motore(.12)}
   if(k>=1&&!chiuso&&(!lancio||t-visto>VISTO)){chiuso=true;if(lancio)Pr.remove();V.classList.add('arrivato');S.motore(0);if(!fermo)S.arrivo();arrivato?.()}
   if(!chiuso&&!fermo&&!visto){S.motore(.25+Math.min(1,vel/1.6)*.75);const f=Math.floor(x+.45);if(f>passata){passata=f;S.passa(tappe[f]&&MONDI[tappe[f].id]?.x||0)}}
@@ -229,33 +211,26 @@ export async function vola({V,tappe,da,fine,testo,area,arrivato,subito,durata,ru
   u=usa('stelle');gl.uniform2f(u.uS,C.width,C.height);gl.uniform2f(u.uV,vx*d,vy*d);gl.uniform1f(u.uD,d);gl.uniform1f(u.uM,M*d);gl.uniform1f(u.uZ,cam*.9+s*.006);gl.uniform1f(u.uK,.002+Math.min(vel,2.4)*.085);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,420);
   const mondo=(o,X,Y,R)=>{const g=Math.max(o.forza?1.45:1.02,o.anello?o.anello[1]+.03:0);if(X+R*g<0||X-R*g>W||Y-R*g>H||Y+R*g<0)return;if(!tex[o.t])return;const u=usa('mondo'),an=o.anello&&tex.anelli?o.anello:[0,0,0,0];gl.uniform4f(u.uN,...an);gl.uniform1i(u.uT,0);gl.uniform1i(u.uI,1);if(an[3]){gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,tex.anelli);gl.activeTexture(gl.TEXTURE0)}gl.bindTexture(gl.TEXTURE_2D,tex[o.t]);gl.uniform1f(u.uB,g);gl.uniform1f(u.uR,R*d);gl.uniform1f(u.uW,tex[o.t].w);gl.uniform1f(u.uL,o.forza);gl.uniform3fv(u.uA,o.aria);gl.uniform4f(u.uG,o.da+s*o.giro,o.rilievo||0,Math.cos(o.asse),Math.sin(o.asse));riq(u,X,Y,R*g,R*g,d)};
   // la Terra resta sotto e affonda; tutto il resto viene incontro, dal piu' lontano al piu' vicino
-  const g=cam,R0=M*(1.25-.30*liscia(0,1.3,g)),yT=vy+ah*(.40+.40*liscia(0,1.6,g)+.75*Math.max(0,g-1.1))+R0;if(mostra>0)mondo(terra,vx+M*(.10-.35*g),yT+(1-mostra)*M*.7,R0);
+  const g=cam,R0=M*(1.25-.30*liscia(0,1.3,g)),yT=vy+ah*(.40+.40*liscia(0,1.6,g)+.75*Math.max(0,g-1.1))+R0;mondo(terra,vx+M*(.10-.35*g),yT,R0);
   const dentro=(X,Y,R)=>X+R>0&&X-R<W&&Y+R>0&&Y-R<H,sprite=(n,X,Y,R,an,al,c)=>{if(!tex[n]||!dentro(X,Y,R*1.2))return;const u=usa('foto');gl.bindTexture(gl.TEXTURE_2D,tex[n]);gl.uniform4f(u.uI,Math.cos(an),Math.sin(an),al,1.2);gl.uniform3fv(u.uC,c);riq(u,X,Y,R*1.2,R*1.2,d)};
   const sasso=(n,X,Y,R,giro,c)=>{if(!dentro(X,Y,R*1.2))return;const u=usa('sasso'),v=SASSI[n];gl.uniform4f(u.uE,...v);gl.uniform1f(u.uK,giro);gl.uniform1f(u.uB,R*d);gl.uniform3fv(u.uC,c);riq(u,X,Y,R*1.12,R*1.12,d)};
   N.forEach(n=>n.style.opacity=0);
-  for(let i=Math.min(tappe.length-1,Math.ceil(cam)+3);i>0&&i>cam-1.6&&mostra>0;i--){const o=MONDI[tappe[i].id],z0=i-cam+DIETRO;if(!o)continue;
-   if(o.pezzi){for(const[n,px,py,pz,pr,pa]of o.ordine??=[...o.pezzi].sort((a,b)=>b[3]-a[3])){const z=z0+pz;if(z<.05||z>2.6)continue;const f=M/z;const A=[vx+px*f*largo,vy+py*f,pr*f*liscia(2.6,1.9,z)*mostra,pa+s*(pa>3?.22:-.17)];SASSI[n]?sasso(n,...A,o.tinta):sprite(n,A[0],A[1],A[2],pa+s*(pa>3?.12:-.09),1,o.tinta)}}
-   const z=z0;if(z<.045||z>2.6)continue;const f=M/z,X=vx+o.x*f*largo,Y=vy+o.y*f,R=o.r*f*liscia(2.6,1.9,z)*mostra,vic=liscia(.05,.22,z); // i mondi lontani spuntano piano
+  for(let i=Math.min(tappe.length-1,Math.ceil(cam)+3);i>0&&i>cam-1.6;i--){const o=MONDI[tappe[i].id],z0=i-cam+DIETRO;if(!o)continue;
+   if(o.pezzi){for(const[n,px,py,pz,pr,pa]of o.ordine??=[...o.pezzi].sort((a,b)=>b[3]-a[3])){const z=z0+pz;if(z<.05||z>2.6)continue;const f=M/z;const A=[vx+px*f*largo,vy+py*f,pr*f*liscia(2.6,1.9,z),pa+s*(pa>3?.22:-.17)];SASSI[n]?sasso(n,...A,o.tinta):sprite(n,A[0],A[1],A[2],pa+s*(pa>3?.12:-.09),1,o.tinta)}}
+   const z=z0;if(z<.045||z>2.6)continue;const f=M/z,X=vx+o.x*f*largo,Y=vy+o.y*f,R=o.r*f*liscia(2.6,1.9,z),vic=liscia(.05,.22,z); // i mondi lontani spuntano piano
    if(o.tipo=='foto')sprite(o.t,X,Y,R,o.ang+Math.sin(s*.25)*.05,o.alta,[1,1,1.02]);
    else if(o.tipo=='luce'){if(tex[o.t]){const u=usa('luce'),an=Math.sin(s*.08)*.06;gl.bindTexture(gl.TEXTURE_2D,tex[o.t]);gl.uniform2f(u.uI,Math.cos(an),Math.sin(an));gl.uniform1f(u.uF,vic*liscia(2.6,1.7,z));riq(u,X,Y,R,R,d)}}
    else if(o.tipo=='stella'){const u=usa('stella');gl.uniform3fv(u.uC,o.c);gl.uniform1f(u.uK,o.nucleo||.26);gl.uniform1f(u.uT,s%1000);gl.uniform1f(u.uE,o.lente||0);gl.uniform1f(u.uF,vic);riq(u,X,Y,R,R,d)}
    else if(o.tipo=='bolla'){const u=usa('bolla');gl.uniform1f(u.uT,s%1000);gl.uniform1f(u.uF,liscia(.05,.3,z)*liscia(2.6,1.7,z));riq(u,X,Y,R,R,d)}
    else if(!o.pezzi)mondo(o,X,Y,R);
-   const n=N[i-1],h=o.h?o.h*f:o.alta?R*.62:R,lw=n.offsetWidth/2+12;n.style.opacity=mostra*(aperto?liscia(420,900,t-aperto):1)*liscia(1.75,1.3,z)*liscia(.24,.36,z)*(1-cor*.35);n.style.transform=`translate(${Math.max(lw,Math.min(W-lw,X))}px,${Y+h+10}px) translate(-50%,0) scale(${Math.max(.72,Math.min(1,.62/z))})`}
-  if(ruo){const{pos,presa,versa,via,bene,entra,k0,tv}=ruo,cx=vx,cy=ah*(W>H?.34:.37)+(vy-a.y),B=M*.205*entra*(1-via)*(bene?1+.10*presa:1+.45*Math.sin(Math.PI*Math.min(1,presa*.5+versa*.5))),col=esa(ruota.voci[giro?giro.v[Math.round(pos)]:0][2]),rx=Math.min(W*.36,M*.62),ry=M*.155,luce=(X,Y,R,c,F,w=0)=>{const u=usa('alone');gl.uniform3fv(u.uC,c);gl.uniform1f(u.uF,F);gl.uniform1f(u.uW,w);riq(u,X,Y,R,R,d)};
-   const ogg=(k,X,Y,R,F)=>{const o=PREMI[k];if(!o||R<1)return;if(k==0)sasso('bennu',X,Y,R,s*.8,[1.25,1.16,1.04]);else if(k==3){const u=usa('stella');gl.uniform3fv(u.uC,o.c);gl.uniform1f(u.uK,o.nucleo);gl.uniform1f(u.uT,s%1000);gl.uniform1f(u.uE,0);gl.uniform1f(u.uF,F);riq(u,X,Y,R*1.95,R*1.95,d)}else if(k==4){if(!tex.andromeda)return;const u=usa('luce'),an=s*.25;gl.bindTexture(gl.TEXTURE_2D,tex.andromeda);gl.uniform2f(u.uI,Math.cos(an),Math.sin(an));gl.uniform1f(u.uF,F*1.25);riq(u,X,Y,R*1.55,R*1.55,d)}else mondo(o,X,Y,k==2?R*.68:R)};
-   luce(cx,cy,M*.62,col,(.30+.25*presa)*entra*(1-via));
-   const E=[];for(let i=Math.max(0,Math.ceil(pos-1.5));i<=pos+1.5&&i<giro?.v.length;i++){const g=(i-pos)*2.0944,vince=i==giro.n&&k0==1,cat=vince?presa:0,altri=!vince?presa:0,z=Math.cos(g),st=1-altri,gi=g+altri*2.2;let X=cx+Math.sin(gi)*rx*st*entra,Y=cy+Math.cos(gi)*ry*st*entra,R=M*(.078+.047*z)*(1-altri)*entra;if(vince){X+=(cx-X)*cat;Y+=(cy-Y)*cat;R+=(M*.185-R)*cat;R*=1-liscia(.05,.92,versa)}E.push([vince?2:z,giro.v[i],X,Y,R,1-via])}
-   E.sort((a,b)=>a[0]-b[0]);const dietro=E.filter(e=>e[0]<0),davanti=E.filter(e=>e[0]>=0);dietro.forEach(e=>ogg(...e.slice(1)));sprite('buco',cx,cy,B,-.2-s*.12-pos*.16,1,[1,1,1]);
-   if(presa>0&&bene)luce(cx,cy,M*.75,col,1.1*(1-presa*.55)*(1-via),presa<1?presa*.95+.02:0);davanti.forEach(e=>ogg(...e.slice(1)));
-   if(bene&&versa>0&&versa<1){const u=usa('scintille');gl.uniform2f(u.uS,C.width,C.height);gl.uniform3f(u.uA,cx*d,cy*d,M*.17*d);gl.uniform2f(u.uB,vx*d,(vy+ah*.485+M*.05)*d);gl.uniform1f(u.uK,versa);gl.uniform1f(u.uD,d);gl.uniform3fv(u.uC,col);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,90+ruota.l*70)}}
+   const n=N[i-1],h=o.h?o.h*f:o.alta?R*.62:R,lw=n.offsetWidth/2+12;n.style.opacity=(aperto?liscia(420,900,t-aperto):1)*liscia(1.75,1.3,z)*liscia(.24,.36,z)*(1-cor*.35);n.style.transform=`translate(${Math.max(lw,Math.min(W-lw,X))}px,${Y+h+10}px) translate(-50%,0) scale(${Math.max(.72,Math.min(1,.62/z))})`}
   if(visto>0&&t-visto<900){const w=(t-visto)/900,l=lancio.l,u=usa('alone');gl.uniform3fv(u.uC,esa(lancio.voci[l][2]));gl.uniform1f(u.uF,(1-w)*(.55+l*.12));gl.uniform1f(u.uW,.02+w*.95);riq(u,vx,vy+ah*.485,M*(.55+l*.07),M*(.55+l*.07),d)}
   const fr=x-Math.floor(x+1e-6),L=Math.max(84,Math.min(400,M*.32))*(1-.10*cor),tosse=fermo&&k<1?[.10,.42].reduce((p,c)=>p+Math.max(0,1-Math.abs(k-c)/.07),0):0,deriva=fermo?liscia(.5,1,k):0;
-  const rx=vx+Math.sin(s*1.1)*M*.008+(fermo?deriva*M*.03:0)+tosse*Math.sin(s*60)*2.5+(ruo?.bene&&ruo.versa<1?ruo.versa*Math.sin(s*70)*1.6:0),ry=vy+ah*(.485-.05*fr*q)-tosse*L*.10+deriva*L*.12+Math.sin(s*1.7)*M*.006-cor*M*.05,ro=Math.sin(s*.9)*1.2+deriva*9+tosse*Math.sin(s*50)*3;
-  const pieno=ruo?.bene?liscia(.35,1,ruo.versa):0;let F=pieno?.16+pieno*.30:fermo?tosse*.55:Math.min(1,.16+cor*.95+(k<.3?liscia(0,.05,k)*.5*(1-k/.3):0))*(1+.06*Math.sin(s*47)),ang=ro*Math.PI/180;
+  const rx=vx+Math.sin(s*1.1)*M*.008+(fermo?deriva*M*.03:0)+tosse*Math.sin(s*60)*2.5,ry=vy+ah*(.485-.05*fr*q)-tosse*L*.10+deriva*L*.12+Math.sin(s*1.7)*M*.006-cor*M*.05,ro=Math.sin(s*.9)*1.2+deriva*9+tosse*Math.sin(s*50)*3;
+  let F=fermo?tosse*.55:Math.min(1,.16+cor*.95+(k<.3?liscia(0,.05,k)*.5*(1-k/.3):0))*(1+.06*Math.sin(s*47)),ang=ro*Math.PI/180;
   if(aperto){const w=.5+(t-aperto)/1140;if(w<1)aria(w,W,H,d);F=Math.max(F,.95*(1-liscia(0,1100,t-aperto)))}
   if(F>.01){u=usa('fiamma');gl.uniform1f(u.uF,F);gl.uniform1f(u.uT,s%60);const y0=L*.43;riq(u,rx-Math.sin(ang)*y0,ry+Math.cos(ang)*y0+L*.53,L*.80,L*.8,d)}
   if(fermo&&!chiuso){const c=(k>.10)+(k>.42);if(c>colpi){colpi=c;S.tosse()}}
   if(fermo)[.10,.42].forEach((c,i)=>{const w=(t-t0)/D-c;if(w>0&&w<.75){u=usa('sbuffo');const z=w/.75;gl.uniform1f(u.uF,.8*(1-z)*liscia(0,.06,w));gl.uniform1f(u.uT,i*9+z*.5);const l=L*(.13+.42*Math.sqrt(z));riq(u,rx+(i?-1:1)*L*.16*z,ry+L*(.56+.5*z),l,l,d)}});
-  Z.style.width=L+'px';Z.style.transform=`translate(${rx-L/2}px,${ry-L/2}px) rotate(${ro}deg)`;K.textContent=testo(x);if(giro){Se.style.transform=`translate(${rx}px,${ry+L*.66}px) translate(-50%,0)`;}};
+  Z.style.width=L+'px';Z.style.transform=`translate(${rx-L/2}px,${ry-L/2}px) rotate(${ro}deg)`;K.textContent=testo(x);};
  requestAnimationFrame(quadro)}

@@ -4,7 +4,7 @@
 const http=require('http'),fs=require('fs'),path=require('path'),R=path.join(__dirname,'..'),pp=require(path.resolve(process.argv[2],'node_modules/puppeteer-core'));
 const src=fs.readFileSync(R+'/js/volo.js','utf8'),pezzo=(a,b)=>src.slice(src.indexOf(a),src.indexOf(b));
 const sciame=src.split('\n').filter(r=>/^const (sciame|caso)/.test(r)).join('\n');
-const codice=`${sciame.includes('sciame')?sciame:''}\n${pezzo('const MONDI={','const luogo=')+pezzo('const SASSI=','const immagini=')}\n${pezzo('const RUMORE=','const TRASPARENTE')}\nreturn{MONDI,SH,SASSI}`;
+const codice=`${sciame.includes('sciame')?sciame:''}\n${pezzo('const MONDI={','const luogo=')+pezzo('const SASSI=','const immagini=')}\n${pezzo('const RUMORE=','let lascia=')}\nreturn{MONDI,SH,SASSI}`;
 const M={html:'text/html',webp:'image/webp'};
 const s=http.createServer((q,r)=>{if(q.url=='/')return r.writeHead(200,{'content-type':'text/html'}),r.end('<!doctype html>');fs.readFile(q.url.startsWith('/nasa/')?path.join(process.argv[3]||'',q.url.slice(6)):R+q.url,(e,d)=>{r.writeHead(e?404:200,{'content-type':M[q.url.split('.').pop()]||''});r.end(d)})}).listen(5056);
 (async()=>{const b=await pp.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,args:['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist']});
