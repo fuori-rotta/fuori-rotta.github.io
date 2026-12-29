@@ -27951,10 +27951,10 @@
 <CAN|In Tekken un canadese non c'è. In Street Fighter e in Overwatch sì.
 <SWE|Lars, il ribelle con i capelli dritti, ha un nome svedese ed è cresciuto in Svezia. Ma nel gioco comanda soldati giapponesi.
 @vs-svezia|storia|r|che è stato, almeno in parte, sotto il re di Svezia|Contano anche le colonie lontane.|Nel Seicento la Svezia era una grande potenza: comandava quasi tutto intorno al mar Baltico.|SWE FIN EST LVA DEU RUS NOR *POL *DNK *USA *GHA *FRA|Wikipedia, Swedish Empire; Swedish overseas colonies
->SWE|Nel Seicento il re Gustavo Adolfo fece della Svezia una potenza. La sua nave più bella, la Vasa, affondò dopo venti minuti: oggi è in un museo.
+>SWE|Nel Seicento il re Gustavo Adolfo fece della Svezia una potenza. La sua nave Vasa affondò pochi minuti dopo la partenza: oggi è in un museo.
 >FIN|La Finlandia è stata svedese per circa seicento anni, fino al 1809. Lo svedese è ancora una delle sue due lingue ufficiali.
 >EST|In Estonia il periodo svedese si ricorda come "i bei tempi". L'università di Tartu la fondò il re Gustavo Adolfo, nel 1632.
->LVA|Nel Seicento Riga era la città più grande di tutto il regno di Svezia: più grande anche di Stoccolma.
+>LVA|Nel Seicento Riga era la seconda città più grande di tutto il regno di Svezia, dopo Stoccolma.
 >DEU|Dopo la guerra dei Trent'anni la Svezia si prese dei porti tedeschi. Wismar festeggia ancora ogni anno la sua epoca svedese.
 >RUS|San Pietroburgo è nata su una terra tolta agli svedesi. Lo zar Pietro la conquistò nel 1703 e ci costruì la capitale.
 >NOR|Nel 1658 la Svezia si prese Trondheim, e per due anni tagliò la Norvegia in due. Poi dovette restituirla.
@@ -27979,7 +27979,7 @@
 >GMB|Nel 1651 il ducato di Curlandia, legato alla Polonia, costruì un forte su un'isoletta del fiume Gambia. Oggi è Patrimonio UNESCO.
 <DEU|Il duca di Prussia, però, si inginocchiò davanti al re di Polonia: era un suo vassallo.
 <ROU|La Moldavia storica, oggi in parte romena, a volte ubbidiva al re di Polonia, ma non fece parte dello stato.
-@vs-bizantini|storia|r|che è stato, almeno in parte, dell'Impero bizantino|Era l'Impero romano d'Oriente, con capitale Costantinopoli.|Roma cadde nel 476, ma a Costantinopoli l'Impero romano andò avanti per altri mille anni, fino al 1453.|TUR GRC ITA EGY CYP SYR BGR ALB MKD ISR LBN JOR *TUN *LBY *DZA *ESP *HRV *SVN *SRB *MNE *KOS *BIH *ARM *GEO *UKR *RUS *ROU *MLT *FRA *SMR *VAT|Wikipedia, Byzantine Empire
+@vs-bizantini|storia|r|che è stato, almeno in parte, dell'Impero bizantino|Era l'Impero romano d'Oriente, con capitale Costantinopoli.|Roma cadde nel 476, ma a Costantinopoli l'Impero romano andò avanti per altri mille anni, fino al 1453.|TUR GRC ITA EGY CYP SYR BGR ALB MKD ISR LBN JOR *TUN *LBY *DZA *ESP *HRV *SVN *SRB *MNE *KOS *BIH *ARM *GEO *UKR *RUS *ROU *MLT *FRA *VAT|Wikipedia, Byzantine Empire
 >TUR|Santa Sofia, a Istanbul, fu costruita in meno di sei anni. Per quasi mille anni è stata la chiesa più grande del mondo.
 >GRC|A Mistrà, in Grecia, c'è ancora una città bizantina intera sulla montagna. L'ultimo imperatore partì da lì.
 >ITA|Ravenna era la capitale dei Bizantini in Italia. L'imperatore Giustiniano è ancora lì, in un mosaico pieno d'oro.
@@ -27995,7 +27995,7 @@
 >TUN|Nel 533 il generale Belisario sbarcò in Africa e, in pochi mesi, riprese Cartagine ai Vandali.
 >LBY|A Sabratha, in Libia, Giustiniano fece costruire una chiesa. I suoi mosaici, con un grande pavone, sono in un museo.
 >DZA|A Timgad, in Algeria, c'è ancora la fortezza dei soldati di Giustiniano, costruita con le pietre della città romana.
->ESP|I Bizantini tennero un pezzo di Spagna per una settantina d'anni. Il centro era Cartagena.
+>ESP|I Bizantini tennero un pezzo di Spagna per una settantina d'anni. Il centro era sulla costa del sud: Malaga, o forse Cartagena.
 >HRV|A Parenzo, in Croazia, c'è una basilica del VI secolo con i mosaici d'oro, bella come quelle di Ravenna.
 >SVN|Capodistria, in Slovenia, un tempo si chiamava Giustinopoli, in onore dell'imperatore.
 >SRB|Diventato imperatore, Giustiniano fece costruire nel sud della Serbia una città tutta nuova, con il suo nome: Giustiniana Prima.
@@ -28005,29 +28005,29 @@
 >ARM|Diversi imperatori bizantini venivano da famiglie armene. L'Armenia, in mezzo tra Bizantini e Persiani, era sempre contesa.
 >GEO|Sulla costa della Georgia i Bizantini combatterono i Persiani per vent'anni. A Gonio c'è ancora la loro fortezza.
 >UKR|In Crimea c'era Chersoneso, una città bizantina. Per la tradizione lì fu battezzato il principe Vladimiro di Kiev.
->RUS|I Bizantini avevano un porto dove oggi c'è la penisola russa di Taman, sul mar Nero. Ci si rifugiò un imperatore cacciato via.
+>RUS|L'imperatore Giustiniano II, cacciato dal trono, si rifugiò a Fanagoria, nella Russia di oggi. Intorno, sul mar Nero, i Bizantini avevano le loro città.
 >ROU|La costa romena del mar Nero era bizantina: serviva a difendere la foce del Danubio.
 >MLT|Malta fu bizantina per più di tre secoli. Nell'870 arrivarono gli Arabi.
 >FRA|Anche la Corsica è stata bizantina, dal VI secolo. Il papa si lamentava per lettera delle tasse troppo alte.
->SMR|I Bizantini tenevano Rimini e le sue montagne, San Marino compresa. Intorno c'erano i Longobardi.
+<SMR|I Bizantini però erano proprio lì sotto: Rimini era la capitale di una loro provincia.
 >VAT|Per due secoli i papi, appena eletti, aspettavano il permesso dell'imperatore di Costantinopoli o del suo uomo a Ravenna.
 <MAR|I Bizantini però erano a Ceuta, sulla stessa costa, che oggi è spagnola.
 <HUN|Gli Ungheresi erano i vicini del nord: un pezzo della loro corona è un regalo di un imperatore bizantino.
 @vs-persia|storia|r|che è stato, almeno in parte, dell'Impero persiano di Ciro e Dario|È l'impero che attaccò la Grecia, 2.500 anni fa.|L'Impero persiano nacque verso il 550 avanti Cristo e finì con Alessandro Magno, dopo circa due secoli.|IRN IRQ TUR EGY SYR LBN ISR AFG PAK CYP ARM *JOR *AZE *GEO *TKM *UZB *TJK *GRC *BGR *MKD *LBY *OMN *ARE|Wikipedia, Achaemenid Empire
 >IRN|A Persepoli, in Iran, sulle scale si vedono ancora scolpiti i popoli dell'impero, in fila con i regali. Alessandro Magno la bruciò.
 >IRQ|Nel 539 avanti Cristo Ciro prese Babilonia, che era la città più grande del mondo. Si racconta che entrò quasi senza combattere.
->TUR|La Strada Reale partiva da Sardi, in Turchia, e faceva più di 2.500 chilometri. I messaggeri a cavallo ci mettevano circa una settimana.
+>TUR|La Strada Reale partiva da Sardi, in Turchia, e faceva più di 2.500 chilometri. I messaggeri a cavallo ci mettevano nove giorni.
 >EGY|Uno storico greco racconta che in Egitto un intero esercito persiano sparì nel deserto, sotto una tempesta di sabbia. Lo cercano ancora.
->SYR|Damasco era una delle città più importanti dell'impero. Quando Alessandro vinse, ci trovò il tesoro del re persiano.
+>SYR|A Damasco il re persiano Dario aveva lasciato il suo tesoro. Dopo la battaglia di Isso un generale di Alessandro corse a prenderlo.
 >LBN|Le navi da guerra persiane erano quasi tutte dei Fenici, le città di Tiro e Sidone, in Libano.
 >ISR|Ciro lasciò tornare gli Ebrei a Gerusalemme, a ricostruire il Tempio. Nella Bibbia ne parlano benissimo.
 >AFG|Balkh, in Afghanistan, era una capitale di provincia dei Persiani. Da lì venivano cammelli e cavalieri.
 >PAK|La valle dell'Indo pagava ai Persiani le tasse in polvere d'oro. Era la provincia che dava di più.
->CYP|I piccoli re di Cipro si allearono con la Persia, e poi si ribellarono. A Pafo si vede ancora la rampa dell'assedio.
+>CYP|I piccoli re di Cipro si allearono con la Persia, e poi si ribellarono. A Pafo gli archeologi hanno trovato la rampa dell'assedio.
 >ARM|Gli Armeni appaiono per la prima volta con questo nome in una scritta di Dario, incisa su una montagna dell'Iran.
 >JOR|A Iraq al-Amir, in Giordania, c'è un palazzo con i leoni scolpiti. Quella terra era stata una provincia persiana.
 >AZE|In Azerbaigian, a Karacamirli, gli archeologi hanno trovato un palazzo persiano, con colonne come quelle di Persepoli.
->GEO|Ogni quattro anni la Colchide, in Georgia, mandava in dono al re persiano cento ragazzi e cento ragazze.
+>GEO|Ogni cinque anni la Colchide, in Georgia, mandava in dono al re persiano cento ragazzi e cento ragazze.
 >TKM|Merv, in Turkmenistan, si ribellò appena Dario diventò re. Lui lo fece scrivere, per tutti, su una montagna.
 >UZB|Samarcanda era già una città persiana. Alessandro ci arrivò due secoli dopo Ciro.
 >TJK|Al confine più lontano Ciro fondò una città con il suo nome. Molti pensano che fosse in Tagikistan, a Khujand o lì vicino.
@@ -28047,30 +28047,30 @@
 >USA|Einstein visse a Princeton per più di vent'anni. La famosa foto con la lingua fuori è del giorno dei suoi 72 anni.
 >GBR|Nel 1933 Einstein si nascose in una capanna, nella campagna inglese. Facevano la guardia due signorine con il fucile.
 >FRA|Nel 1922 Einstein andò a Parigi. Prima di ripartire volle vedere i campi di battaglia della Grande Guerra.
->NLD|A Leida Einstein andava spesso, dal suo amico Ehrenfest. Dormiva da lui e suonavano insieme.
+>NLD|A Leida Einstein andava spesso, dal suo amico Ehrenfest: era ospite a casa sua.
 >BEL|Nel 1933 Einstein visse per qualche mese in un paesino sul mare, in Belgio. Era amico della regina: suonavano il violino insieme.
->ESP|Nel 1923 Einstein girò la Spagna per due settimane. A Saragozza lo pregarono di non cancellare la lavagna con le sue formule.
+>ESP|Nel 1923 Einstein girò la Spagna per due settimane. A Saragozza il rettore gli chiese di non cancellare la lavagna con le sue formule.
 >JPN|A Tokyo, nel 1922, invece della mancia diede a un fattorino un biglietto sulla felicità. Nel 2017 è stato venduto per un milione e mezzo di dollari.
 >CZE|Einstein insegnò a Praga tra il 1911 e il 1912. Andava alle serate di un salotto dove passava anche Kafka.
->AUT|Nel 1909, a Salisburgo, Einstein fece la sua prima grande conferenza. Stava per lasciare l'ufficio brevetti.
+>AUT|Nel 1909, a Salisburgo, Einstein fece la sua prima grande conferenza davanti ai fisici più importanti.
 >ISR|Nel 1923 Einstein diventò cittadino onorario di Tel Aviv. Molti anni dopo gli offrirono di fare il presidente d'Israele: disse di no.
->CHN|Einstein passò da Shanghai nel novembre del 1922, sulla nave per il Giappone. Aveva appena saputo di aver vinto il Nobel.
->SGP|A Singapore, nel 1922, Einstein fu ospite dell'uomo più ricco della comunità ebraica. Cercava soldi per l'università di Gerusalemme.
+>CHN|Nel novembre del 1922 Einstein passò da Shanghai, in viaggio per il Giappone. Lì gli arrivò la notizia del premio Nobel.
+>SGP|A Singapore, nel 1922, Einstein fu accolto da Manasseh Meyer, un ricchissimo commerciante ebreo. Cercava soldi per l'università di Gerusalemme.
 >LKA|A Colombo, nel 1922, lo portarono in giro in risciò. Scrisse che si vergognava, a farsi tirare da un altro uomo.
->MYS|Tornando dal Giappone la nave di Einstein si fermò a Malacca e a Penang, in Malesia. Lui scese a visitare i templi.
->EGY|Einstein passò il canale di Suez in nave e si fermò a Porto Said. Del viaggio teneva un diario, che è stato pubblicato.
+>MYS|Tornando dal Giappone, all'inizio del 1923, la nave di Einstein si fermò a Malacca e a Penang, in Malesia.
+>EGY|Il 1° febbraio 1923 Einstein sbarcò a Porto Said, in Egitto. Da lì proseguì per Gerusalemme.
 >ARG|Nel 1925 Einstein restò in Argentina un mese intero. Fece anche un giro in aereo sopra Buenos Aires.
 >BRA|La relatività fu provata anche in Brasile, a Sobral, con l'eclissi del 1919. Einstein ci andò sei anni dopo, a Rio.
 >URY|A Montevideo c'è una panchina con due statue: Einstein e il filosofo Vaz Ferreira. Nel 1925 si sedettero davvero lì a parlare.
->SWE|Il discorso del Nobel Einstein lo fece a Göteborg, nel 1923, in un luna park: faceva un gran caldo. E parlò di relatività, non del premio.
->NOR|Nel 1920 gli studenti di Oslo invitarono Einstein a parlare. Lui si fece portare in barca nel fiordo.
+>SWE|Il discorso del Nobel Einstein lo fece a Göteborg, nel 1923, in un luna park, davanti al re. E parlò di relatività, non del premio.
+>NOR|Nel 1920 gli studenti di Oslo invitarono Einstein. Lui fece tre conferenze, e loro lo nominarono socio onorario.
 >DNK|A Copenaghen Einstein e Niels Bohr, sul tram, parlavano così tanto che saltarono la fermata. Tornarono indietro, e la saltarono di nuovo.
 >SRB|La prima moglie di Einstein, Mileva, era serba. Lui andò a trovare i suoceri a Novi Sad.
->CUB|Nel 1930 Einstein si fermò a L'Avana per un giorno. Si mise in testa un cappello panama, e chiese di vedere anche i quartieri poveri.
->PAN|Nel 1930 Einstein passò il canale di Panama, sulla nave che lo portava in California.
->PRT|Nel 1925 Einstein passò qualche ora a Lisbona. Nel diario scrisse di una pescivendola con la cesta in testa, bellissima e fiera.
+>CUB|Nel 1930 Einstein si fermò a L'Avana per una trentina di ore. Volle vedere anche i quartieri poveri.
+>PAN|Nel 1930 Einstein passò il canale di Panama, sulla nave che lo portava in California. Gli regalarono un cappello panama.
+>PRT|Nel 1925 Einstein passò qualche ora a Lisbona. Nel diario scrisse di una pescivendola fiera e birichina, con il pesce in testa: la fotografò.
 <IND|Einstein non ci andò mai, ma lui e Gandhi si scrissero. Teneva il suo ritratto nello studio.
-<RUS|Einstein lo invitarono, ma non ci andò mai.
+<RUS|Einstein non ci andò mai.
 @vs-gandhi|storia|t|dove è stato Gandhi|Contano anche le soste delle navi raccontate da lui.|Gandhi viaggiava in terza classe, e girava quasi sempre a piedi.|IND ZAF GBR PAK BGD LKA MMR ITA *FRA *CHE *EGY *YEM *KEN *TZA *MOZ|Wikipedia, Mahatma Gandhi; Gandhi, La mia vita per la libertà
 >IND|Nel 1930 Gandhi camminò per quasi 400 chilometri, fino al mare, per raccogliere un pugno di sale. Era vietato: lo seguirono in migliaia.
 >ZAF|In Sudafrica, nel 1893, Gandhi fu buttato giù da un treno: era in prima classe, ma non era bianco. Lì decise di lottare.
@@ -28079,18 +28079,18 @@
 >BGD|Nel 1946 Gandhi, a 77 anni, girò a piedi nudi i villaggi del Bangladesh, per fermare le violenze tra indù e musulmani.
 >LKA|Nel 1927 Gandhi passò tre settimane nello Sri Lanka. Ogni sera raccoglieva offerte per far lavorare i poveri al telaio.
 >MMR|Gandhi andò più volte in Birmania, dove viveva un suo caro amico. Lì molti negozianti erano indiani.
->ITA|Nel 1931 Gandhi passò da Roma. Vide la Cappella Sistina e si commosse davanti al crocifisso; il papa, però, non lo ricevette.
+>ITA|Nel 1931 Gandhi passò da Roma. Nella Cappella Sistina restò a lungo in silenzio davanti al crocifisso; il papa, però, non lo ricevette.
 >FRA|Da ragazzo Gandhi salì due o tre volte sulla Torre Eiffel, all'Expo del 1889. Pranzò anche al ristorante, solo per poterlo dire.
 >CHE|Nel 1931 Gandhi fu ospite dello scrittore Romain Rolland, sul lago di Ginevra. Rolland, al piano, gli suonò Beethoven.
->EGY|La nave di Gandhi passava dal canale di Suez. A Porto Said, nel 1931, lo aspettavano gli egiziani che volevano l'indipendenza.
->YEM|Nel 1931 Gandhi si fermò ad Aden. Fece un discorso ai mercanti, e accanto a lui sventolava la bandiera dell'India che ancora non c'era.
+>EGY|Nel 1931, a Porto Said, una folla aspettava la nave di Gandhi. Lo salutò anche il capo degli egiziani che volevano l'indipendenza.
+>YEM|Nel 1931 Gandhi si fermò ad Aden. Disse che l'India non cercava l'indipendenza solo per sé, ma per il bene di tutti.
 >KEN|Nel 1893, a Lamu, in Kenya, Gandhi scese a visitare il porto. Per la corrente quasi perse la nave: lo tirarono su con una corda.
 >TZA|Andando in Sudafrica, Gandhi dovette aspettare a Zanzibar più di una settimana, per cambiare nave.
 >MOZ|La prima nave di Gandhi per il Sudafrica fece tappa in Mozambico, alla fine di maggio del 1893.
 <USA|Gandhi non ci andò mai. Ma Martin Luther King diceva di avere imparato da lui.
 <UGA|Gandhi non ci andò mai da vivo, ma un po' delle sue ceneri è finito nel Nilo, a Jinja.
 @vs-livingstone|genio|r|dove è stato l'esploratore Livingstone|È quello di "Il dottor Livingstone, suppongo".|Livingstone fu il primo europeo a raccontare le cascate Vittoria. Girò l'Africa per trent'anni, quasi sempre a piedi.|GBR ZAF BWA ZMB ZWE MOZ MWI TZA *COD *AGO *BDI *NAM *IND *COM|Wikipedia, David Livingstone
->GBR|Livingstone era scozzese. A dieci anni già lavorava in fabbrica, dodici ore al giorno, e studiava con il libro appoggiato alla macchina.
+>GBR|Livingstone era scozzese. A dieci anni già lavorava in fabbrica, quattordici ore al giorno, e studiava con il libro appoggiato alla macchina.
 >ZAF|In Sudafrica, a Mabotsa, un leone gli azzannò il braccio e glielo spezzò. Trent'anni dopo riconobbero il suo corpo da quell'osso.
 >BWA|In Botswana, a Kolobeng, Livingstone ebbe la sua unica vera casa in Africa. Poi il fiume si seccò, e lui ripartì.
 >ZMB|Livingstone morì in Zambia nel 1873. I suoi compagni seppellirono lì il cuore, sotto un albero, e portarono il corpo fino al mare.
@@ -28102,8 +28102,8 @@
 >AGO|Livingstone arrivò a Luanda, in Angola, nel 1854, malato e magrissimo. Poteva tornare a casa in nave: ripartì a piedi.
 >BDI|In Burundi c'è una roccia che ricorda Livingstone e Stanley: ci dormirono nel 1871, esplorando insieme il lago Tanganica.
 >NAM|In Namibia, nella striscia di Caprivi, c'è un piccolo museo su Livingstone: da quei villaggi passò più volte.
->IND|Nel 1864 Livingstone attraversò l'oceano fino a Bombay su un battello da lago, facendo lui il capitano. Voleva venderlo.
->COM|Alle Comore Livingstone fece tappa più volte, e prese dieci uomini. Loro poi scapparono, e raccontarono che era morto.
+>IND|Nel 1864 Livingstone attraversò l'oceano da Zanzibar fino a Bombay, sul suo battello. Voleva venderlo.
+>COM|La nave di Livingstone fece tappa alle Comore. Per l'ultimo viaggio prese con sé dieci uomini di lì: tornarono dicendo che era morto, ma era una bugia.
 <KEN|Livingstone esplorò terre molto più a sud, tra lo Zambesi e il lago Tanganica.
 <UGA|Livingstone cercava le sorgenti del Nilo, ma troppo a sud: il fiume esce dal lago Vittoria, in Uganda.
 @vs-annibale|storia|t|dove è passato Annibale|Conta tutta la sua vita, non solo il viaggio con gli elefanti.|Annibale partì con 37 elefanti. Tenne in scacco Roma per anni, a casa sua.|TUN ESP FRA ITA *TUR *GRC *LBN *ARM|Wikipedia, Hannibal
@@ -28111,7 +28111,7 @@
 >ESP|Annibale partì da Cartagena, in Spagna, nel 218 avanti Cristo. Con lui c'erano decine di migliaia di soldati, e gli elefanti.
 >FRA|Per passare il Rodano, in Francia, Annibale mise gli elefanti su grandi zattere coperte di terra. Alcuni si buttarono in acqua, e nuotarono.
 >ITA|Annibale girò l'Italia per quindici anni. A Canne, in Puglia, distrusse un esercito romano grande quasi il doppio del suo.
->TUR|Annibale morì in Turchia. I Romani lo avevano trovato: lui prese il veleno che teneva in un anello.
+>TUR|Annibale morì in Turchia. I Romani lo avevano trovato: lui prese il veleno, per non farsi catturare.
 >GRC|Si racconta che a Creta Annibale riempì dei vasi di piombo, con un po' d'oro sopra, per ingannare i ladri. Il tesoro vero stava altrove.
 >LBN|Quando Cartagine lo mandò via, Annibale scappò a Tiro, in Libano. Era la città da cui erano partiti i suoi antenati.
 >ARM|Per la leggenda, in fuga dai Romani, Annibale disegnò la nuova capitale dell'Armenia: Artashat.
@@ -28122,7 +28122,7 @@
 >FRA|A Carnac, in Francia, ci sono circa tremila pietre in fila. La leggenda dice che è una legione romana, pietrificata da un santo.
 >IRL|Il dolmen di Poulnabrone, in Irlanda, sembra un tavolo pronto a volare via. Sotto c'erano i resti di più di trenta persone.
 >ITA|In Puglia ci sono dolmen a due passi dal mare, come quello di Bisceglie. E in Sardegna i menhir hanno una faccia.
->ESP|Il dolmen di Menga, in Spagna, ha un tetto con una pietra da 150 tonnellate. Guarda verso una montagna a forma di viso.
+>ESP|Il dolmen di Menga, in Spagna, ha un tetto con una pietra da oltre cento tonnellate. Guarda verso una montagna a forma di viso.
 >PRT|Vicino a Évora, in Portogallo, c'è un cerchio di quasi cento pietre. È più vecchio di Stonehenge di duemila anni.
 >MLT|I templi di Malta sono più vecchi delle piramidi. Si diceva che li avesse costruiti una gigantessa, con un bambino in braccio.
 >DEU|I tedeschi chiamano i dolmen "tombe dei giganti". Sull'isola di Rügen ce ne sono decine.
@@ -28130,49 +28130,49 @@
 >SWE|Ad Ales stenar, in Svezia, 59 massi formano una nave di pietra lunga 67 metri, in cima a una scogliera.
 >NLD|In Olanda ci sono 54 dolmen, quasi tutti vicini. Hanno un numero, come le case, e una strada che li unisce.
 >KOR|In Corea ci sono circa quattro dolmen su dieci di tutto il mondo. Tre zone, piene, sono Patrimonio UNESCO.
->BEL|A Wéris, in Belgio, c'è una fila di dolmen e menhir. Uno, bianco, lo chiamano "la pietra del diavolo".
+>BEL|A Wéris, in Belgio, c'è una fila di dolmen e menhir. Lì vicino c'è una roccia che chiamano "il letto del diavolo".
 >CHE|A Yverdon, in Svizzera, 45 menhir stanno in un prato vicino al lago. Alcuni sembrano persone.
 >BGR|In Bulgaria i dolmen li costruivano i Traci. Vicino al mar Nero c'è anche un cerchio di massi enormi, Beglik Tash.
->TUR|A Göbekli Tepe, in Turchia, ci sono cerchi di pilastri scolpiti di oltre undicimila anni fa. Chi li fece non coltivava ancora la terra.
+>TUR|A Göbekli Tepe, in Turchia, ci sono cerchi di pilastri scolpiti di oltre undicimila anni fa. Chi li fece viveva ancora di caccia.
 >RUS|Nel Caucaso russo ci sono centinaia di dolmen con un buco rotondo davanti, e il suo tappo di pietra. Sembrano casette.
 >GMB|In Gambia, a Wassu, ci sono cerchi di pietre rosse. Chi passa ci lascia sopra un sassolino, ed esprime un desiderio.
 >SEN|A Sine Ngayène, in Senegal, ci sono 52 cerchi di pietre rosse nello stesso posto. Sono Patrimonio UNESCO.
->CAF|A Bouar, nella Repubblica Centrafricana, ci sono gruppi di pietre in piedi, alte anche più di due metri. Le chiamano tajunu.
+>CAF|A Bouar, nella Repubblica Centrafricana, ci sono gruppi di pietre in piedi, alte anche più di due metri. Le chiamano tanzunu.
 >ETH|A Tiya, in Etiopia, ci sono pietre in piedi con delle spade scolpite sopra. Segnano delle tombe.
 >EGY|A Nabta Playa, nel deserto egiziano, c'è un piccolo cerchio di pietre. È più vecchio di Stonehenge, e forse serviva a leggere le stagioni.
 >MAR|A Msoura, in Marocco, più di 160 pietre circondano una tomba. Una è alta più di cinque metri.
->JOR|In Giordania ci sono migliaia di dolmen, molti nella valle del Giordano. A Damiyah ce n'è un campo intero.
+>JOR|In Giordania ci sono migliaia di dolmen. A Damiyah, nella valle del Giordano, ce n'è un campo intero: circa trecento.
 >SYR|Sulle alture del Golan c'è un gigantesco cerchio di pietre, largo 150 metri. Lo chiamano la Ruota dei Fantasmi.
->LBN|Anche nel nord del Libano ci sono dolmen, in mezzo alle colline: in pochi lo sanno.
+>LBN|Nel nord del Libano, a Menjez, ci sono tombe a dolmen di pietra nera vulcanica. Hanno circa cinquemila anni.
 >ISR|Sotto il mare di Atlit, in Israele, c'è un villaggio sommerso con un cerchio di pietre intorno a una sorgente.
 >IND|Nel Kerala, in India, a Marayoor, ci sono dolmen in cima alle rocce. E alcuni popoli del nord-est alzano pietre ancora oggi.
 >IDN|Sull'isola di Sumba, in Indonesia, i dolmen si fanno ancora: servono da tomba, e la pietra la trascinano in centinaia.
 >JPN|A Oyu, in Giappone, ci sono due cerchi di migliaia di sassi, con una pietra dritta al centro, come una meridiana.
->CHN|Nel nord-est della Cina c'è un dolmen così perfetto che per secoli l'hanno usato come tempio.
+>CHN|Nel nord-est della Cina ci sono dei dolmen. In cinese si chiamano "shipeng": vuol dire tende di pietra.
 >PRK|I dolmen della Corea del Nord sono soprattutto vicino alla capitale. Alcuni sono alti più di due metri.
 >POL|In Polonia ci sono tombe a triangolo lunghe anche 150 metri. Le chiamano "le piramidi polacche".
 >ARM|A Karahunj, in Armenia, molte pietre in piedi hanno un buco. Qualcuno pensa che servissero a guardare le stelle.
 >BRA|A Calçoene, in Brasile, c'è un cerchio di 127 blocchi di granito. Lo chiamano la Stonehenge dell'Amazzonia.
 >SAU|A Rajajil, in Arabia Saudita, gruppi di pietre alte tre metri stanno nel deserto da seimila anni. Il nome vuol dire "gli uomini".
->KEN|A Namoratunga, in Kenya, 19 pilastri di pietra stanno vicino al lago Turkana. La leggenda dice che erano ballerini, pietrificati.
+>KEN|A Namoratunga, in Kenya, 19 pilastri di pietra stanno vicino al lago Turkana. Il nome vuol dire "gente di pietra".
 >NGA|A Ikom, in Nigeria, circa trecento pietre hanno la faccia e la barba. Stanno in cerchio in mezzo ai villaggi.
->MLI|A Tondidarou, nel Mali, c'erano file di pietre lavorate, vicino a un lago. Molte sono finite nei musei.
+>MLI|A Tondidarou, nel Mali, c'erano file di pietre lavorate, vicino a un lago. Le alzarono circa 1.300 anni fa.
 >MNG|Le pietre dei cervi, in Mongolia, hanno cervi scolpiti che sembrano volare. Hanno circa tremila anni.
->LUX|In Lussemburgo c'è un solo menhir, a Reckange. Era caduto: l'hanno ritrovato e rimesso in piedi.
+>LUX|In Lussemburgo, vicino al paese di Reckange, c'è un menhir del Neolitico.
 >CZE|A Klobuky, in Boemia, c'è un menhir alto più di tre metri, solo in mezzo ai campi. Lo chiamano "il pastore di pietra".
 <CHL|Le statue dell'Isola di Pasqua sono pietre giganti, ma scolpite: si chiamano moai.
 <LAO|Lì ci sono migliaia di giare di pietra, sparse su una pianura: nessuno sa bene a cosa servissero.
 >DZA|A Roknia, in Algeria, ci sono migliaia di dolmen sullo stesso pianoro. È uno dei posti con più dolmen dell'Africa.
->TUN|A Ellès, in Tunisia, ci sono dolmen in mezzo alle case. Hanno più di duemila anni, e dentro più stanze.
->MDG|In Madagascar si alzavano grandi pietre dritte per ricordare un re, una battaglia o chi non era più tornato a casa.
->YEM|Sulla costa dello Yemen, nella sabbia, c'erano pietre in piedi pesanti fino a venti tonnellate. Hanno circa quattromila anni.
+>TUN|A Ellès, in Tunisia, ci sono circa settanta tombe a dolmen. Hanno più di duemila anni, e dentro più stanze.
+>MDG|In Madagascar si alzavano grandi pietre dritte per ricordare un capo, un fatto importante o un confine.
+>YEM|Sulla costa dello Yemen, nella sabbia, c'erano pietre in piedi pesanti fino a venti tonnellate. Le avevano portate da montagne a circa 50 chilometri.
 >VNM|A Hàng Gòn, in Vietnam, c'è una tomba fatta di lastre di granito enormi. La trovò nel 1927 un francese che costruiva una strada.
->MYS|In Malesia molte pietre dritte hanno la forma di una spada o di un cucchiaio. La gente le chiama "pietre vive", perché dicono che crescano.
->PAK|Ad Asota, in Pakistan, c'è un cerchio di pietre alte più di tre metri. La leggenda dice che era un corteo di nozze, pietrificato.
+>MYS|A Pengkalan Kempas, in Malesia, tre pietre sembrano un timone, un cucchiaio e una spada. La gente le chiama "pietre vive", perché dicono che crescano.
+>PAK|Ad Asota, in Pakistan, c'è un cerchio di grandi pietre in piedi. La leggenda dice che era un corteo di nozze, pietrificato.
 >GEO|In Abcasia, sul mar Nero, ci sono dolmen con un buco tondo davanti. Uno l'hanno spostato intero nel museo di Sukhumi.
 >AUS|A Wurdi Youang, in Australia, gli aborigeni misero un centinaio di pietre a forma di uovo. Forse indicano dove tramonta il Sole nei solstizi.
 >COL|A San Agustín, in Colombia, ci sono tombe a dolmen, con davanti statue di guerrieri dai denti di giaguaro.
->LKA|Anche nello Sri Lanka c'è qualche dolmen: a Padavigampola la lastra di sopra è lunga quasi cinque metri.
+>LKA|Anche nello Sri Lanka c'è qualche dolmen: a Padavigampola tre lastre dritte ne reggono una sola. Dentro è alto circa due metri.
 >TWN|Nell'est di Taiwan ci sono grandi pietre in piedi con delle tacche ai lati. Le lasciò un popolo di circa tremila anni fa.
 @ms-geoglifi|strano|t|dove si vede un disegno gigante tracciato sul terreno|Contano i disegni fatti con pietre, terra o tagli nell'erba.|Si chiamano geoglifi. I più grandi si capiscono solo dall'alto: per questo molti li hanno trovati gli aerei, o i satelliti.|PER GBR CHL USA AUS BOL *BRA *KAZ *RUS *JOR *SAU *SYR *IND|Wikipedia, Geoglyph; Hill figure; Steppe Geoglyphs; Works of the Old Men
 >PER|A Nazca, in Perù, c'è un colibrì lungo quasi cento metri, e poi una scimmia, un ragno, una balena. Hanno circa duemila anni.
@@ -28184,16 +28184,16 @@
 >BRA|In Amazzonia, dove hanno tagliato gli alberi, sono comparsi centinaia di cerchi e quadrati, scavati nella terra molti secoli fa.
 >KAZ|Nel 2007 un signore del Kazakistan cercava piramidi su Google Earth. Trovò invece quadrati e croci giganti, nella steppa.
 >RUS|Negli Urali russi c'è un alce di pietre lungo 275 metri. L'hanno scoperto guardando le foto dal satellite.
->JOR|Nel deserto della Giordania ci sono ruote di pietra con i raggi. I beduini le chiamano "opere degli antichi".
+>JOR|Nel deserto della Giordania ci sono ruote di pietra con i raggi. Due hanno circa 8.500 anni: molto più delle linee di Nazca.
 >SAU|In Arabia Saudita ci sono centinaia di rettangoli di pietra, lunghi anche 600 metri. Hanno circa settemila anni.
->SYR|Anche nel deserto della Siria ci sono ruote di pietra larghe decine di metri. Le videro i primi piloti, negli anni Venti.
+>SYR|Le grandi ruote di pietra del deserto ci sono anche in Siria. Si vedono bene solo dall'alto, e nessuno sa a cosa servissero.
 >IND|Nel deserto del Thar, in India, nel 2021 hanno scoperto delle spirali enormi. Una linea sola è lunga più di dieci chilometri.
 <ARM|Lì ci sono lunghi muretti a forma di aquilone, ma non sono disegni: erano trappole per la caccia.
 <EGY|Le piramidi sono lì, ma di disegni giganti sul terreno non se ne conoscono di famosi.
 <MEX|Lì i giganti sono le piramidi: quella di Cholula è la più grossa del mondo.
 @ms-portafortuna|strano|t|che ha un suo portafortuna famoso|Contano oggetti e usanze tradizionali contro la sfortuna.|Quasi ogni popolo ha un oggetto contro la sfortuna. Occhi, mani, animali: spesso si assomigliano, anche da lontano.|ITA JPN IRL TUR PRT DEU BRA EGY MEX *GRC *POL *SWE *BOL *PER *GTM *CHN *ISR *MAR *THA *ESP *KOR *NOR *HUN *MNG *RUS *PHL *GBR *IND *USA|Wikipedia, List of lucky symbols; Maneki-neko; Nazar
 >ITA|Il corno rosso, per funzionare, te lo devono regalare. A Napoli dicono anche che deve essere storto, e con la punta.
->JPN|Il gatto giapponese con la zampa alzata non saluta: chiama. Se alza la sinistra chiama i clienti, se alza la destra i soldi.
+>JPN|Il gatto giapponese con la zampa alzata non saluta: chiama. Di solito la sinistra chiama i clienti, e la destra i soldi.
 >IRL|Il quadrifoglio porta fortuna perché è raro: uno ogni diverse migliaia. Il simbolo dell'Irlanda, però, ha tre foglie.
 >TUR|L'occhio blu turco protegge dagli sguardi invidiosi. Se si rompe, vuol dire che ha fatto il suo lavoro.
 >PRT|Il gallo di Barcelos, in Portogallo, salvò un innocente: da arrosto che era, si alzò e cantò. Oggi è su ogni calamita.
@@ -28201,7 +28201,7 @@
 >BRA|A Salvador, in Brasile, ti legano al polso un nastrino con tre nodi: tre desideri. Si avverano quando si rompe da solo.
 >EGY|Per gli antichi Egizi lo scarabeo era il Sole che rinasce. Lo mettevano sul cuore delle mummie.
 >MEX|I messicani appendono in chiesa piccoli oggetti di metallo: una gamba, un cuore, una mucca. Servono a chiedere, o a dire grazie.
->GRC|In Grecia, contro il malocchio, fanno finta di sputare tre volte. E portano anche loro l'occhio blu.
+>GRC|In Grecia, contro il malocchio, fanno il verso di sputare tre volte: "ftu, ftu, ftu". E portano anche loro l'occhio blu.
 >POL|In Polonia, se vedi uno spazzacamino, afferra subito un bottone: porta fortuna. Loro girano ancora con la divisa nera.
 >SWE|Il cavallino rosso di legno, in Svezia, lo intagliavano i boscaioli nelle sere d'inverno. Oggi è il simbolo del paese.
 >BOL|In Bolivia c'è l'Ekeko, un omino coi baffi carico di roba. Gli attacchi in miniatura quello che vuoi: una casa, una macchina.
@@ -28213,13 +28213,13 @@
 >THA|In Tailandia gli amuleti di Buddha sono piccole piastrelle. C'è chi li colleziona, e i più rari costano come una casa.
 >ESP|A Capodanno gli spagnoli mangiano dodici chicchi d'uva, uno a ogni rintocco. Se ce la fai, avrai dodici mesi fortunati.
 >KOR|In Corea, prima di un esame, si regalano caramelle appiccicose: così la promozione resta attaccata.
->NOR|I norvegesi mettevano un pezzo d'acciaio sopra la porta, contro i troll. E nel maglione, una spilla d'argento.
+>NOR|I norvegesi mettevano un pezzo di ferro o d'acciaio sopra la porta: teneva lontani i troll.
 >HUN|In Ungheria toccare uno spazzacamino porta fortuna, come il maialino. A Capodanno si mangiano lenticchie, e mai pollo.
 >MNG|In Mongolia chi passa davanti a un mucchio di pietre ci gira intorno tre volte, e aggiunge un sasso.
->RUS|Prima di un viaggio i russi si siedono tutti in silenzio per un minuto. Poi si può partire.
+>RUS|Prima di un viaggio i russi si siedono tutti in silenzio per un momento. Poi si può partire.
 >PHL|Nelle Filippine a Capodanno ci si veste a pallini, e si mettono in tavola dodici frutti rotondi. Rotondo vuol dire soldi.
 >GBR|In Inghilterra il primo del mese qualcuno dice "coniglio, coniglio" appena sveglio. Porterebbe fortuna per tutto il mese.
->USA|Negli Stati Uniti si portava in tasca una zampa di coniglio. Si dice che il presidente Roosevelt ne avesse una.
+>USA|Negli Stati Uniti si portava in tasca una zampa di coniglio. Al presidente Theodore Roosevelt ne regalarono una montata in oro.
 >IND|In India, davanti ai negozi, si appendono un limone e sette peperoncini: tengono lontana la sfortuna. Si cambiano ogni sabato.
 @ms-folletti|strano|t|che ha nelle sue leggende un popolo di folletti|Contano gnomi, elfi, nani e spiriti piccoli e dispettosi.|Quando in casa spariva qualcosa, la colpa era loro. Quasi ovunque bastava lasciargli una ciotola di latte.|IRL ISL NOR SWE DNK GBR ITA DEU FRA NLD FIN *ESP *PRT *POL *LTU *CHE *MEX *GTM *BLZ *COL *BRA *PHL *KOR *JPN *NZL *ZAF *GHA *EST *USA|Wikipedia, Fairy; Elf; Dwarf (folklore); Household deity
 >IRL|Il leprecauno irlandese fa il calzolaio, e nasconde una pentola d'oro in fondo all'arcobaleno. Se lo prendi, non staccare mai gli occhi.
@@ -28230,25 +28230,25 @@
 >GBR|In Scozia i brownie puliscono la casa di notte. Se gli regali un vestito, però, se ne vanno offesi: come gli elfi di Harry Potter.
 >ITA|A Napoli c'è il munaciello, un ometto vestito da frate. Se gli stai simpatico ti lascia i soldi, altrimenti rompe i piatti.
 >DEU|A Colonia, si racconta, gli gnomi facevano tutto il lavoro di notte. Finché una curiosa buttò dei piselli sulle scale, per vederli cadere.
->FRA|I korrigan della Bretagna ballano di notte intorno ai menhir. Se ti invitano, rischi di non smettere più.
+>FRA|I korrigan della Bretagna ballano di notte intorno alle fontane. Il 31 ottobre, si dice, aspettano la gente vicino ai dolmen.
 >NLD|I kabouter olandesi hanno la barba lunga e vivono nei funghi. Un libro su di loro, negli anni Settanta, fece il giro del mondo.
->FIN|In Finlandia anche la sauna ha il suo folletto. L'ultimo turno, il più tardi, bisogna lasciarlo a lui.
+>FIN|In Finlandia anche la sauna ha il suo folletto. Quando tutti hanno finito tocca a lui: gli si lascia il caldo, e un po' d'acqua.
 >ESP|Il duende spagnolo sposta le cose in casa. Per mandarlo via, nel nord, gli chiedono di portare l'acqua con un cesto.
 >PRT|Il trasgo portoghese ha un berretto rosso e rompe le stoviglie. Nel nord del Portogallo ne parlano ancora i nonni.
 >POL|I krasnoludki polacchi hanno il cappuccio rosso. A Breslavia ci sono centinaia di statuette di gnomi: si gira la città cercandole.
->LTU|Il kaukas lituano porta in casa fieno e grano, un po' alla volta. Bisogna ringraziarlo, anche per una pagliuzza sola.
+>LTU|Il kaukas lituano è un omino che porta in casa fieno, grano o cibo. Meglio tenerselo buono.
 >CHE|In Svizzera gli gnomi delle montagne aiutavano i pastori. Oggi "gnomi di Zurigo" è un soprannome dei banchieri.
 >MEX|I chaneque messicani proteggono i boschi. Fanno perdere la strada a chi entra: per salvarsi, bisogna mettersi i vestiti al rovescio.
->GTM|In Guatemala c'è El Sombrerón, piccolo e con un cappello enorme. Fa le trecce ai cavalli, e canta alle ragazze.
+>GTM|In Guatemala c'è El Sombrerón, piccolo e con un cappello enorme. Di notte fa le trecce ai cavalli.
 >BLZ|Il Tata Duende del Belize ha i piedi al contrario e nessun pollice. Se lo incontri, nascondi i tuoi: così ti crede uno di loro.
->COL|In Colombia i duendes intrecciano la coda ai cavalli e nascondono le chiavi. Si mandano via con un violino scordato.
+>COL|In Colombia i duendes intrecciano la criniera ai cavalli. Si mandano via suonando una chitarrina scordata.
 >BRA|Il saci brasiliano ha una gamba sola, la pipa e un berretto rosso. Viaggia nei mulinelli di polvere, e il 31 ottobre è la sua festa.
 >PHL|Nelle Filippine, passando vicino a un monticello di terra, si dice "permesso": sotto ci abita il nuno, un vecchietto permaloso.
 >KOR|Il dokkaebi coreano ha una mazza magica che fa apparire le cose. In realtà le ruba a qualcun altro.
 >JPN|I koropokkuru vivevano in Giappone sotto le foglie del farfaraccio. Portavano cibo di notte, e non volevano essere visti.
 >NZL|I Maori raccontano dei patupaiarehe, spiriti dalla pelle chiara che vivono nella nebbia e suonano il flauto.
 >ZAF|In Sudafrica qualcuno alza il letto sopra dei mattoni: così il tokoloshe, che è basso, non ci arriva.
->GHA|I mmoatia del Ghana sono piccoli, hanno i piedi al contrario e vivono nella foresta. Conoscono tutte le erbe che guariscono.
+>GHA|I mmoatia del Ghana sono piccoli, hanno i piedi al contrario e vivono nella foresta.
 >EST|Il kratt estone si costruisce con attrezzi vecchi, e si anima con un patto col diavolo. Ma deve sempre avere qualcosa da fare.
 >USA|Alle Hawaii i menehune costruivano muri e stagni in una sola notte. Se qualcuno li vedeva, lasciavano il lavoro a metà.
 <GRC|Lì a Natale arrivano i kallikantzaroi, ma sono piuttosto dei demoni: tutto l'anno segano l'albero che regge il mondo.
@@ -28257,14 +28257,14 @@
 >DEU|Waldi, il bassotto di Monaco 1972, esisteva davvero: si chiamava Cherie. Il percorso della maratona aveva la sua forma.
 >FRA|La mascotte di Parigi 2024 era un cappello: il berretto frigio della Rivoluzione. Molti lo trovarono strano, poi andò a ruba.
 >ITA|Tina e Milo, le mascotte del 2026, sono due ermellini. I nomi vengono da Cortina e Milano. A Milo manca una zampa: usa la coda.
->USA|Sam, l'aquila di Los Angeles 1984, l'ha disegnata un artista della Disney. Dodici anni dopo toccò a Izzy, che nessuno capì mai cosa fosse.
+>USA|Sam, l'aquila di Los Angeles 1984, l'ha disegnata un artista della Disney. Dodici anni dopo toccò a Izzy, la prima fatta al computer.
 >RUS|Alla fine di Mosca 1980 l'orso Misha volò via, attaccato ai palloncini. Tutto lo stadio piangeva.
 >CAN|La mascotte di Montréal 1976 era Amik, un castoro. Nella lingua degli Algonchini vuol dire proprio "castoro".
->KOR|Hodori, la tigre di Seul 1988, aveva un cappello tradizionale con un nastro lunghissimo. Trent'anni dopo arrivò Soohorang, bianca.
+>KOR|Hodori, la tigre di Seul 1988, aveva un cappello tradizionale con un nastro a forma di S, come Seul. Trent'anni dopo arrivò Soohorang, bianca.
 >JPN|La mascotte di Tokyo si chiama Miraitowa: "futuro" ed "eternità". L'hanno scelta i bambini delle elementari, votando in classe.
 >CHN|Bing Dwen Dwen, il panda di Pechino 2022, porta una tuta di ghiaccio. Per comprarlo si facevano file di ore, nella neve.
 >GBR|Le mascotte di Londra 2012 avevano un occhio solo: era una telecamera. Erano nate, diceva la storia, da due gocce d'acciaio.
->ESP|Cobi, il cane di Barcellona 1992, era disegnato alla maniera di Picasso. All'inizio non piaceva a nessuno, alla fine lo amavano tutti.
+>ESP|Cobi, il cane di Barcellona 1992, lo disegnò Javier Mariscal. All'inizio fu accolto con freddezza, alla fine lo amavano tutti.
 >BRA|La mascotte di Rio 2016 mescola tutti gli animali del Brasile. Si chiama Vinicius, come il poeta di "La ragazza di Ipanema".
 >AUS|A Sydney 2000 le mascotte erano tre: un ornitorinco, un kookaburra e un'echidna. Quella non ufficiale, un vombato col sederone, piacque di più.
 >GRC|Le mascotte di Atene 2004, Athena e Phevos, erano copiate da una bambola di terracotta di 2.700 anni fa.
@@ -28279,7 +28279,7 @@
 <FIN|Lì le Olimpiadi ci sono state nel 1952, ma le mascotte non si usavano ancora.
 <SWE|Le sue Olimpiadi sono del 1912: per le mascotte bisognava aspettare altri sessant'anni.
 @gm-burattini|giochi|t|che ha un suo teatro di burattini, marionette o ombre|Contano le tradizioni con un nome o un personaggio loro.|Pulcinella ha figliato in mezza Europa: Punch in Inghilterra, Petruška in Russia, Kasperl in Germania.|ITA FRA GBR DEU CZE IDN JPN CHN TUR IND *SVK *AUT *BEL *NLD *DNK *RUS *GRC *PRT *VNM *THA *KHM *MMR *LKA *KOR *EGY *SYR *IRN *MLI *BRA *HUN *ROU *MYS *ESP *TWN|Wikipedia, Puppetry; UNESCO, patrimonio immateriale
->ITA|I pupi siciliani pesano anche dieci chili o più, con le armature di metallo. Raccontano sempre la stessa storia: Orlando e i paladini.
+>ITA|I pupi siciliani possono pesare anche trenta chili, con le armature di metallo. Raccontano le avventure di Orlando e dei paladini.
 >FRA|Guignol, il burattino di Lione, lo inventò un dentista. Faceva lo spettacolo per distrarre i clienti, mentre toglieva i denti.
 >GBR|Punch, il burattino inglese col naso a becco, è nipote di Pulcinella. A Londra lo videro la prima volta nel 1662.
 >DEU|Kasper, il burattino tedesco, picchia il coccodrillo con un bastone. I bambini lo avvisano urlando da più di due secoli.
@@ -28289,46 +28289,46 @@
 >CHN|Le ombre cinesi sono di pelle, sottile e colorata. Si dice che nacquero per consolare un imperatore che aveva perso la donna amata.
 >TUR|Karagöz, l'eroe delle ombre turche, è povero, furbo e affamato. La leggenda dice che era un operaio, troppo spiritoso.
 >IND|Le marionette del Rajasthan hanno la testa di legno e nessuna gamba: sotto c'è solo la gonna, che gira.
->SVK|In Slovacchia le famiglie di burattinai giravano i paesi con il carro. L'eroe era Gašparko, che non aveva paura di nessuno.
+>SVK|In Slovacchia le famiglie di burattinai giravano i paesi con il carro. L'eroe era Gašparko, il buffone.
 >AUT|A Salisburgo, dal 1913, le marionette cantano le opere di Mozart. In "Tutti insieme appassionatamente" c'è una scena ispirata a loro.
 >BEL|A Bruxelles, in un vicolo, c'è il teatro di marionette Toone. Recitano in dialetto da quasi due secoli, e il burattinaio si passa il nome.
 >NLD|Jan Klaassen, il burattino olandese, litiga con la moglie Katrijn. Lo spettacolo si fa ancora in piazza Dam, ad Amsterdam.
->DNK|Mester Jakel, il Pulcinella danese, combatte con il bastone come tutti i suoi parenti. Il nome vuol dire "maestro Jakel".
+>DNK|Mester Jakel, il Pulcinella danese, combatte con il bastone come tutti i suoi parenti. Il nome forse viene dal francese "Maître Jacques".
 >RUS|Petruška, il burattino russo, ha il naso lungo e la voce stridula: chi lo muove tiene un fischietto in bocca. Stravinskij gli dedicò un balletto.
 >GRC|Karagiozis, l'eroe delle ombre greche, ha la gobba e un braccio lunghissimo. Vive in una baracca, davanti al palazzo del pascià.
 >PRT|I burattini portoghesi Dom Roberto si vedono in spiaggia, in una tenda. Hanno anche loro la voce stridula del fischietto.
 >VNM|In Vietnam i burattini recitano sull'acqua. I burattinai stanno dietro una tenda, immersi fino alla vita.
 >THA|In Tailandia le figure del nang yai sono di cuoio, e grandi come una persona. Chi le muove balla insieme a loro.
 >KHM|Le grandi ombre cambogiane, lo sbek thom, sono alte fino a due metri. Sotto i Khmer rossi stavano per sparire.
->MMR|Le marionette birmane possono avere anche venti fili o più. Un tempo dicevano al re cose che nessun uomo osava dirgli.
+>MMR|Le marionette birmane, un tempo, potevano dire a corte cose che a un uomo sarebbero costate la vita.
 >LKA|Nello Sri Lanka le marionette di legno raccontano storie di re e di villaggio. Le fanno poche famiglie, quasi tutte sulla costa del sud.
 >KOR|I burattini coreani li portavano compagnie di vagabondi, insieme ad acrobati e funamboli. Prendevano in giro nobili e monaci.
->EGY|Aragoz, il burattino egiziano, ha il berretto rosso e la voce da papera. Gira ancora nelle feste, ma i maestri sono pochi.
+>EGY|Aragoz, il burattino egiziano, ha un cappello a cono. Chi lo muove parla con uno strumento in bocca: i maestri rimasti sono pochissimi.
 >SYR|A Damasco le ombre si facevano nei caffè, la sera. I due eroi sono Karakoz, ingenuo, e Eiwaz, che si crede furbo.
 >IRN|L'eroe dei burattini iraniani è Mobarak: faccia scura, vestito rosso, e una lingua lunga che non rispetta nessuno.
->MLI|Nel Mali i burattini sono grandi come una capanna: dentro ci ballano gli uomini. Escono leoni, buoi e pesci giganti.
->BRA|Il mamulengo è il teatro di burattini del nord-est del Brasile. Dura ore, e il pubblico risponde alle battute.
->HUN|L'eroe dei burattini ungheresi è Vitéz László, col cappuccio rosso. Le guerre ai diavoli le vince con una padella.
+>MLI|Nel Mali i burattini li portano in giro i giovani dei villaggi. Sono animali: ippopotami, coccodrilli, antilopi.
+>BRA|Il mamulengo è il teatro di burattini del nord-est del Brasile: scenette comiche sulla vita di tutti i giorni. A Olinda ha un museo.
+>HUN|L'eroe dei burattini ungheresi è Vitéz László, vestito di rosso. I diavoli li picchia con una padella.
 >ROU|Vasilache e Mărioara sono i burattini delle fiere romene: marito e moglie, e tante bastonate.
->MYS|In Malesia, nel Kelantan, il maestro delle ombre comincia con un rito per gli spiriti. Suonano oboe, tamburi e gong.
+>MYS|In Malesia, nel Kelantan, il maestro delle ombre apre sempre con una cerimonia. Suonano oboe, tamburi e gong.
 >ESP|In Spagna il burattino prepotente è don Cristóbal, un cugino di Pulcinella. Il poeta García Lorca scrisse una commedia per lui.
 <USA|Lì la tradizione è arrivata dopo, ma ha conquistato la TV: i Muppet.
 >TWN|A Taiwan i burattini a guanto combattono con le spade, tra fumo e raggi laser. Hanno un canale TV tutto loro.
 @gm-aquiloni|giochi|t|dove gli aquiloni sono una tradizione|Contano le feste e gli aquiloni tipici raccontati da Wikipedia.|L'aquilone è nato in Cina più di duemila anni fa. All'inizio serviva all'esercito, per misurare e mandare segnali.|CHN JPN IND AFG PAK THA IDN MYS GRC *KOR *VNM *NPL *BGD *KHM *CYP *GUY *GTM *CHL *PER *COL *BRA *NZL *TWN|Wikipedia, Kite; Kite types
->CHN|A Weifang, in Cina, c'è la festa degli aquiloni più famosa. Ci volano draghi lunghi centinaia di metri.
+>CHN|A Weifang, in Cina, c'è ogni anno il festival internazionale degli aquiloni. La città ha anche un enorme museo, tutto per loro.
 >JPN|A Shirone, in Giappone, due squadre fanno scontrare aquiloni giganti sopra un fiume. Poi si tirano le corde, finché una si spezza.
 >IND|In Gujarat, a gennaio, tutti salgono sui tetti con l'aquilone. Vince chi taglia il filo agli altri, e urla.
 >AFG|Le battaglie di aquiloni afghane sono finite in un romanzo, "Il cacciatore di aquiloni". I talebani le hanno vietate.
->PAK|A Lahore si faceva Basant, la festa degli aquiloni. Per anni è stata vietata: i fili coperti di vetro erano pericolosi.
+>PAK|A Lahore si faceva Basant, la festa degli aquiloni. Per anni fu vietata: i fili coperti di vetro erano pericolosi. Nel 2026 è tornata.
 >THA|In Tailandia combattono aquiloni maschi e femmine: il chula, grande e a stella, contro la piccola pakpao, più furba.
->IDN|A Bali i villaggi fanno volare aquiloni di dieci metri, portati a spalla da decine di persone. Servono a chiedere un buon raccolto.
+>IDN|A Bali squadre di 70-80 persone fanno volare aquiloni di quasi dieci metri. È un modo per ringraziare gli dei del raccolto.
 >MYS|Il wau bulan, l'aquilone-luna della Malesia, è decorato come un tappeto e ronza nel vento. Sta sulle monete, e sulla coda degli aerei.
 >GRC|In Grecia il lunedì dopo il Carnevale si va tutti fuori a far volare gli aquiloni. Comincia la Quaresima, e si mangia senza carne.
 >KOR|In Corea, alla prima luna piena dell'anno, si taglia il filo dell'aquilone. Vola via, e si porta dietro la sfortuna.
->VNM|In Vietnam gli aquiloni suonano: hanno dei flauti di bambù attaccati. Di notte sembra che canti il cielo.
+>VNM|In Vietnam gli aquiloni suonano: hanno dei flauti di bambù attaccati. Con il vento sembra che canti il cielo.
 >NPL|In Nepal gli aquiloni volano in autunno, durante la festa del Dashain. Si dice che avvisino gli dei di fermare la pioggia.
 >BGD|Nella vecchia Dacca, a metà gennaio, è la festa di Shakrain. Aquiloni di giorno, e la sera fuochi d'artificio dai tetti.
->KHM|L'aquilone cambogiano ha in testa un arco che vibra e fa musica. Dal suono i contadini capivano com'era il vento.
+>KHM|L'aquilone cambogiano ha in testa un arco che vibra e fa musica: può suonare fino a sette note.
 >CYP|Anche a Cipro gli aquiloni volano il "Lunedì verde", il primo giorno di Quaresima, con un picnic nei prati.
 >GUY|In Guyana gli aquiloni volano a Pasqua: ricordano Gesù che sale in cielo. Li fanno volare tutti, di ogni religione.
 >GTM|In Guatemala, il primo novembre, gli aquiloni sono dischi di carta larghi anche quindici metri. Servono a parlare con i morti.
@@ -28337,10 +28337,10 @@
 >COL|In Colombia agosto è il mese degli aquiloni. A Villa de Leyva la piazza enorme si riempie, e ci sono le gare.
 >BRA|Nelle favelas di Rio gli aquiloni si chiamano pipas. C'è chi li taglia, e chi corre a prendere quelli caduti.
 >NZL|I Maori facevano aquiloni di foglie a forma di uccello. Volano ancora a giugno, per il loro Capodanno.
->TWN|A Taiwan gli aquiloni volano il nono giorno del nono mese, in autunno. Un tempo servivano a mandare via la sfortuna.
+>TWN|A Taiwan c'è l'usanza di far volare gli aquiloni il nono giorno del nono mese, in autunno: portano via la sfortuna.
 <ITA|Da noi c'è un grande festival, a Cervia, ma è nato solo nel 1981.
-<DNK|Lì, sull'isola di Fanø, c'è un raduno enorme, ma è moderno: è cominciato negli anni Ottanta.
-@gm-tombraider|giochi|r|dove porta un'avventura di Lara Croft|Contano i videogiochi di Tomb Raider e i film.|Lara Croft è nata in uno studio di Derby, in Inghilterra, nel 1996. All'inizio doveva chiamarsi Laura Cruz.|GBR EGY PER GRC CHN ITA IND USA KHM MEX JPN *RUS *FRA *CZE *IDN *BOL *GHA *KAZ *NPL *THA *SYR *IRL *KEN|Wikipedia, Tomb Raider, voci dei singoli giochi
+<DNK|Lì, sull'isola di Fanø, gli aquiloni volano sulla spiaggia, ma è un raduno moderno.
+@gm-tombraider|giochi|r|dove porta un'avventura di Lara Croft|Contano i videogiochi di Tomb Raider e i film.|Lara Croft è nata in uno studio di Derby, in Inghilterra, nel 1996. All'inizio doveva chiamarsi Laura Cruz.|GBR EGY PER GRC CHN ITA IND USA KHM MEX JPN *RUS *FRA *CZE *IDN *BOL *GHA *KAZ *NPL *THA *SYR *IRL *KEN *TZA|Wikipedia, Tomb Raider, voci dei singoli giochi
 >GBR|Lara Croft vive in una grande villa inglese, con un maggiordomo. In Tomb Raider II i giocatori lo chiudevano nella cella frigorifera.
 >EGY|In "The Last Revelation" Lara Croft gira quasi tutto l'Egitto. Alla fine una piramide le crolla addosso, e sembra morta.
 >PER|La prima tomba di Lara Croft è in Perù, sulle Ande. Lì, nel 1996, spuntò un tirannosauro, e tutti saltarono sulla sedia.
@@ -28355,25 +28355,26 @@
 >RUS|In "Rise of the Tomb Raider" Lara Croft cerca in Siberia una città perduta sotto un ghiacciaio.
 >FRA|Un'avventura di Lara Croft si svolge a Parigi, di notte: scappa sui tetti, e poi entra al Louvre.
 >CZE|Dopo Parigi, in "The Angel of Darkness", Lara Croft arriva a Praga, dove c'è un laboratorio segreto.
->IDN|In Tomb Raider III Lara Croft arriva su un'isola dell'Indonesia, tra squali e cannibali.
+>IDN|In Tomb Raider III Lara Croft arriva su un'isola dell'Indonesia. In fondo a un tempio la aspetta un dio, Puna.
 >BOL|"Tomb Raider: Legend" comincia a Tiahuanaco, in Bolivia, con Lara Croft che scala una parete a mani nude.
->GHA|In Ghana Lara Croft trova un tempio nascosto dietro una cascata. Dentro c'è un ricordo di suo padre.
->KAZ|In Kazakistan Lara Croft insegue un treno in moto. Poi entra in un vecchio laboratorio sovietico.
+>GHA|In Ghana Lara Croft trova un tempio nascosto dietro una cascata. Dentro c'è un ciondolo di sua madre.
+>KAZ|In Kazakistan Lara Croft corre in moto. Poi entra in un laboratorio sovietico degli anni Cinquanta, abbandonato.
 >NPL|In Nepal cadde l'aereo di Lara Croft, quando era bambina. In "Legend" ci torna, e ritrova il relitto.
 >THA|In "Underworld" Lara Croft arriva in Tailandia, su un'isola, e scala un tempio coperto dalla giungla.
 >SYR|In "Rise of the Tomb Raider" Lara Croft cerca in Siria la tomba di un profeta. La trova: ma è vuota.
 >IRL|In una vecchia avventura Lara Croft, ancora ragazzina, finisce su un'isola irlandese piena di fantasmi.
->KEN|Nel secondo film Lara Croft si butta col paracadute vicino al Kilimangiaro, e atterra su una jeep in corsa. L'hanno girato in Kenya.
+>KEN|Nel secondo film Lara Croft si butta col paracadute e atterra su una jeep in corsa. Quelle scene africane le girarono in Kenya.
 <TUR|Lara Croft non ci è ancora passata: strano, con tutte le rovine che ci sono.
 <ISL|Lì hanno girato un pezzo del primo film: ma faceva finta di essere la Siberia.
+>TZA|Nel secondo film Lara Croft trova la Culla della vita in Tanzania, vicino al Kilimangiaro. Dentro c'è il vaso di Pandora.
 @cs-corto|schermo|r|dove arriva Corto Maltese nei suoi viaggi|Contano i fumetti di Hugo Pratt e quelli usciti dopo di lui.|Corto Maltese nasce nel 1967, dalla matita di Hugo Pratt. È un marinaio con l'orecchino, che non si fa mai i fatti suoi.|MLT ITA RUS CHN ETH ARG IRL TUR BRA GBR *FRA *CHE *ESP *YEM *SOM *TZA *MNG *GRC *IRN *SUR *DEU *CZE *EGY *MEX *CAN *USA *PNG *ARM|Wikipedia, Corto Maltese
 >MLT|Corto Maltese è nato a La Valletta, il 10 luglio 1887. La mamma era una gitana, il papà un marinaio.
 >ITA|In "Favola di Venezia" Corto Maltese cerca uno smeraldo tra massoni e gatti. Hugo Pratt a Venezia ci era cresciuto.
 >RUS|In "Corte Sconta detta Arcana" Corto Maltese insegue in Siberia un treno carico dell'oro dello zar.
 >CHN|In Cina Corto Maltese conosce Rasputin, durante la guerra del 1905. Amico o nemico, non si capisce mai.
->ETH|Nelle "Etiopiche" Corto Maltese attraversa il deserto con Cush, un guerriero che recita il Corano e non sorride mai.
+>ETH|Nelle "Etiopiche" Corto Maltese attraversa il deserto con Cush, un guerriero dancalo.
 >ARG|In "Tango" Corto Maltese torna a Buenos Aires, a cercare un'amica scomparsa. Sopra la città ci sono due lune.
->IRL|A Dublino, nel 1917, Corto Maltese aiuta i ribelli irlandesi. E si innamora di una di loro, Banshee.
+>IRL|A Dublino, nel 1917, Corto Maltese aiuta i ribelli irlandesi. A una di loro, Banshee, chiede di partire con lui: lei dice di no.
 >TUR|In Turchia Corto Maltese cerca il tesoro di Alessandro Magno, e scopre di avere un sosia. Molto cattivo.
 >BRA|In Brasile Corto Maltese incontra Bocca Dorata, una maga di Bahia che sembra non invecchiare mai.
 >GBR|A Stonehenge Corto Maltese si addormenta. Mago Merlino, le fate e un corvo decidono di usarlo contro i tedeschi.
@@ -28381,17 +28382,17 @@
 >CHE|Nelle "Elvetiche" Corto Maltese beve dal Santo Graal in Svizzera, dentro un sogno. Chiacchiera anche con lo scrittore Hermann Hesse.
 >ESP|A Cordova, da bambino, una zingara gli disse che non aveva la linea della fortuna. Lui prese il rasoio del padre, e se la fece da solo.
 >YEM|Nello Yemen Corto Maltese libera un principe da una fortezza dei turchi. È la prima delle "Etiopiche".
->SOM|In un forte inglese della Somalia un soldato impazzisce. Corto Maltese e Cush guardano, senza poterlo aiutare.
->TZA|In Tanzania Corto Maltese incontra gli uomini leopardo, che fanno giustizia di notte.
+>SOM|In Somalia Corto Maltese e Cush sono in un forte inglese. Fuori ci sono i dervisci ribelli, che attaccano.
+>TZA|In Tanzania Corto Maltese incontra gli uomini leopardo, una società segreta.
 >MNG|In Mongolia Corto Maltese trova il barone von Ungern, un generale pazzo che si crede il nuovo Gengis Khan. È esistito davvero.
 >GRC|A Rodi Corto Maltese trova un libro di lord Byron, con dentro gli indizi di un tesoro. Allora l'isola era italiana.
 >IRN|Corto Maltese attraversa la Persia, in viaggio verso la casa dorata di Samarcanda. Così chiamavano una prigione, e i sogni dell'hashish.
->SUR|A Paramaribo, in Suriname, Corto Maltese vive in una pensione. Lì conosce Tristan, un ragazzo inglese che cerca il padre.
+>SUR|A Paramaribo, in Suriname, Corto Maltese conosce Tristan, un ragazzo inglese. Cerca il regno perduto di Mu, come faceva suo padre.
 >DEU|In "Notturno berlinese" Corto Maltese arriva a Berlino nel 1924. Cerca chi ha ucciso il suo amico, il professor Steiner.
 >CZE|L'amico di Corto Maltese, Steiner, è un professore di Praga. In un'avventura nuova lui ci va, nel 1924.
->EGY|In "Equatoria" Corto Maltese passa da Alessandria d'Egitto. Cerca lo specchio del Prete Gianni.
->MEX|In Messico Corto Maltese arriva verso la fine degli anni Venti, mentre i cattolici combattono contro il governo.
->CAN|In "Sotto il sole di mezzanotte" Corto Maltese attraversa il Canada nel 1915, tra i ghiacci. Gliel'ha chiesto Jack London.
+>EGY|In "Equatoria", nel 1911, Corto Maltese va da Venezia ad Alessandria d'Egitto. Cerca lo specchio del Prete Gianni.
+>MEX|Nel 1928, in Messico, Corto Maltese è costretto a trasportare armi per i cattolici in guerra con il governo.
+>CAN|In "Sotto il sole di mezzanotte", nel 1915, Corto Maltese va dall'Alaska verso il Canada, tra i ghiacci. Porta una lettera di Jack London.
 >USA|A San Francisco Corto Maltese comincia un viaggio verso l'Alaska, con una lettera di Jack London per una donna.
 >PNG|La prima avventura di Corto Maltese è nei mari della Nuova Guinea, nel 1913. Lo trovano legato a una zattera.
 <JPN|Corto Maltese ha visto la guerra tra Russia e Giappone, ma dalla parte della Cina.
@@ -28402,14 +28403,14 @@
 >DMA|A Dominica i passaporti pagano le case nuove. Dopo l'uragano Maria, nel 2017, quei soldi servirono a ricostruire.
 >GRD|Chi compra il passaporto di Grenada ha un vantaggio raro: può chiedere un visto per aprire un'azienda negli Stati Uniti.
 >LCA|Santa Lucia ha cominciato nel 2015: ultima delle cinque isole dei Caraibi che vendono la cittadinanza. Servono almeno 240.000 dollari.
->ATG|Ad Antigua e Barbuda, dopo aver comprato il passaporto, bisogna passare sull'isola almeno cinque giorni. Poi basta.
+>ATG|Ad Antigua e Barbuda, dopo aver comprato il passaporto, per anni è bastato passare sull'isola cinque giorni.
 >VUT|Il passaporto di Vanuatu si può avere in circa un mese, senza mai metterci piede. L'Europa, per questo, gli ha rimesso il visto.
 >TUR|In Turchia basta comprare una casa da almeno 400.000 dollari, e tenerla per tre anni. Ci hanno provato in migliaia.
 >EGY|L'Egitto vende la cittadinanza dal 2020. Si può pagare in dollari allo stato, o comprare una casa.
 >JOR|La Giordania dà la cittadinanza a chi investe molto nelle sue aziende. Ha cominciato nel 2018.
 >NRU|Nauru vende passaporti per salvarsi dal mare: con i soldi vuole spostare le case più in alto. L'ha annunciato nel 2024.
 >STP|São Tomé e Príncipe ha cominciato nel 2025. È uno dei passaporti meno cari: circa 90.000 dollari.
->KHM|In Cambogia la legge permette di diventare cittadini con una grossa donazione. Ne hanno approfittato soprattutto uomini d'affari cinesi.
+>KHM|In Cambogia la legge permette di diventare cittadini con una grossa donazione: circa 3 milioni di dollari.
 >MKD|La Macedonia del Nord può dare la cittadinanza a chi investe nel paese e crea posti di lavoro.
 <MLT|Lo faceva fino al 2025: poi la Corte dell'Unione Europea ha detto che la cittadinanza non si vende.
 <CYP|Lo faceva, ma ha smesso nel 2020, dopo uno scandalo: più di metà dei passaporti erano irregolari.
@@ -28424,9 +28425,9 @@
 >DEU|Federico Barbarossa guida i tedeschi. Quello vero annegò in un fiume, mentre andava alla crociata.
 >GRC|I greci hanno due capi: Pericle, che fece costruire il Partenone, e Gorgo, regina di Sparta.
 >ITA|Traiano guida i Romani, e nel gioco le sue città nascono già con un edificio. Sotto di lui l'impero fu il più grande di sempre.
->JPN|Hojo Tokimune guida i giapponesi. Aveva poco più di vent'anni quando respinse i Mongoli, con l'aiuto di un tifone.
+>JPN|Hojo Tokimune guida i giapponesi. Aveva 23 anni quando arrivarono i Mongoli. Tornarono, più numerosi, e un tifone distrusse la loro flotta.
 >CHN|Qin Shi Huang, il primo imperatore della Cina, si fece seppellire con migliaia di soldati di terracotta. Nel gioco adora costruire meraviglie.
->IND|Gandhi in Civilization è pacifico, ma ama le bombe atomiche. È uno scherzo che va avanti dagli anni Novanta.
+>IND|Per anni i giocatori hanno detto che Gandhi amava le bombe atomiche per un errore del gioco. Era una leggenda: poi l'hanno fatto apposta.
 >BRA|L'imperatore Pietro II del Brasile provò uno dei primi telefoni. Si racconta che disse: "Mio Dio, questa cosa parla!".
 >RUS|Lo zar Pietro il Grande era alto più di due metri. Andò a lavorare in un cantiere olandese, per imparare a fare le navi.
 >ESP|Filippo II, re di Spagna, mandò contro l'Inghilterra l'Invincibile Armata. La fermarono anche le tempeste.
@@ -28440,11 +28441,11 @@
 >AUS|John Curtin guidò l'Australia nella Seconda guerra mondiale. Prima di fare politica era un giornalista.
 >IRN|Ciro il Grande fondò l'Impero persiano. Nel gioco attacca di sorpresa, e non se ne vergogna.
 >KHM|Jayavarman VII, re dei Khmer, fece costruire più di cento ospedali. E il tempio con le grandi facce che sorridono.
->IDN|La regina Gitarja, in Indonesia, comandava centinaia di isole. Nel gioco le sue navi sono dappertutto.
+>IDN|La regina Gitarja, in Indonesia, conquistò Bali. Nel gioco è la signora delle isole e delle coste.
 >NLD|Guglielmina d'Olanda parlava al suo popolo dalla radio, da Londra, durante la guerra. Regnò per quasi 58 anni.
 >KOR|La regina Seondeok fece costruire una torre per guardare le stelle. È ancora in piedi, dopo quasi 1.400 anni.
 >CHL|Lautaro, un ragazzo mapuche, era stato servo degli spagnoli. Imparò come combattevano, scappò, e li sconfisse.
->ZAF|Shaka, re degli Zulu, faceva correre i soldati scalzi per giorni. Nel gioco vuole un esercito enorme.
+>ZAF|Si racconta che Shaka, re degli Zulu, facesse correre i soldati scalzi per ore. Nel gioco vuole un esercito enorme.
 >GEO|La regina Tamara di Georgia in patria la chiamavano "re". Il suo regno fu l'epoca più bella del paese.
 >CAN|Il Canada nel gioco non può essere attaccato di sorpresa. Lo guida Laurier, che per quindici anni ha messo tutti d'accordo.
 >HUN|Mattia Corvino, re d'Ungheria, girava travestito tra la gente. E aveva una delle biblioteche più grandi d'Europa.
