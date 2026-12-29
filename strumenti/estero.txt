@@ -432,27 +432,6 @@
 >MAC|
 @al-testa
 >PRI VIR GUM MNP ASM UMI NCL PYF WLF MAF BLM SXM CUW ABW CYM TCA VGB AIA MSR SHN IOT COK NIU IOA HKG MAC|
-@vo-toronto-nuovadelhi
->GRL|Il volo ci passa sopra per circa 1.350 km.
-+DNK|GRL|Il volo ci passa sopra per circa 1.350 km.
-@vo-dacca-lavana
->GRL|Il volo ci passa sopra per circa 1.300 km.
-+DNK|GRL|Il volo ci passa sopra per circa 1.300 km.
-@vo-vancouver-kiev
->GRL|Il volo ci passa sopra per circa 1.200 km.
-+DNK|GRL|Il volo ci passa sopra per circa 1.200 km.
-@vo-cancun-samarcanda
->GRL|Il volo ci passa sopra per circa 900 km.
-+DNK|GRL|Il volo ci passa sopra per circa 900 km.
-@vo-milano-vancouver
->GRL|Il volo ci passa sopra per circa 850 km.
-+DNK|GRL|Il volo ci passa sopra per circa 850 km.
-@vo-losangeles-bucarest
->GRL|Il volo ci passa sopra per circa 1.050 km.
-+DNK|GRL|Il volo ci passa sopra per circa 1.050 km.
-@vo-zanzibar-sanfrancisc
->GRL|Il volo ci passa sopra per circa 500 km.
-+DNK|GRL|Il volo ci passa sopra per circa 500 km.
 @di-losangeles4000
 >CYM|Il punto più vicino è a circa 4.000 km da Los Angeles.
 +GBR|CYM|Il punto più vicino è a circa 4.000 km da Los Angeles.

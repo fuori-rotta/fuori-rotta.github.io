@@ -1,6 +1,6 @@
 // Quali domande escono in ogni giorno: uguali per tutti, si cambia a mezzanotte ora italiana. Usato dalla pagina e da strumenti/congela.cjs.
-import{DOMANDE}from'../dati/paesi.js?v=57';
-import*as VE from'../dati/passate.js?v=57';
+import{DOMANDE}from'../dati/paesi.js?v=58';
+import*as VE from'../dati/passate.js?v=58';
 export const INIZIO=Date.UTC(2026,11,25);
 export const oggi=()=>{const[a,m,g]=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()).split('-').map(Number);return Math.max(1,Math.round((Date.UTC(a,m-1,g)-INIZIO)/864e5)+1)};
 const caso=s=>()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
@@ -10,7 +10,8 @@ const{PASSATE}=VE;
 export const TUTTE=Object.fromEntries([...DOMANDE,...(VE.VECCHIE||[])].map(q=>[q.id,q]));
 const CINQUE=[18,19,20,21,22,23,25],SCOLASTICHE=/^((come|popo|mena|piup|piua|clett|nord|sud|p5|p510|p1|p20|p40|medio|vuoto|c1|c5|linspa|lineng|linfra|linara|colgiallo|colblu|colnero|colverde|iniS|capB|lin)-|(lat41|lat40e|vuoto|a1k|p1|p02|p005)$)/;
 // vecchie domande che ora hanno la gemella tra le curiose: restano solo nelle spedizioni
-const GEMELLE=/(LEONIINLIBERTA|TIGRIINLIBERTA|GIRAFFEINLIBERTA|RENNEOCARIBU|PINGUINIINLIBERTA|VINTOLEUROVISION|IMPEROROMANO)[A-Z]{3}$/;
+// e il volo del 29/12/2026: la sua rotta vera e' troppo lontana da quella che ci si immagina
+const GEMELLE=/^cur-vo-dubai-vladivostok$|(LEONIINLIBERTA|TIGRIINLIBERTA|GIRAFFEINLIBERTA|RENNEOCARIBU|PINGUINIINLIBERTA|VINTOLEUROVISION|IMPEROROMANO)[A-Z]{3}$/;
 // Le spedizioni (dal 29/12/2026): cinque domande quasi tutte con tante risposte giuste, circa sette curiose ogni tre di geografia.
 // Un giorno su quattro una lascia il posto a una a cinque righe (bandiere, forme, indizi).
 // Il mucchio gira tutto prima di ripetersi; in fondo ci sono le domande piu' scolastiche e quelle gia' uscite nei giorni fissati (PASSATE).

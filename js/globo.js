@@ -1,5 +1,5 @@
 // Mappamondo in WebGL2, senza librerie esterne.
-import{leggi}from'./geometria.js?v=57';
+import{leggi}from'./geometria.js?v=58';
 const RAD=Math.PI/180,TEX=256,RMAX=900000;// RMAX: raggio massimo del globo in punti (il Vaticano diventa largo circa 150 punti)
 // LIEVE e PASSO: vedi index.html. Si disegna al massimo a 2 punti per punto: un terzo di lavoro in meno rispetto a 2,5
 const LIEVE=window.LIEVE||0,PASSO=window.PASSO||(()=>{});
@@ -102,10 +102,10 @@ export function prepara(dati,ids){
  pulisci();misuraSchermo();new ResizeObserver(misuraSchermo).observe(document.body);requestAnimationFrame(ciclo);
  // il dettaglio (coste fini, fiumi, laghi, montagne) arriva dopo, mentre si gioca già
  (async()=>{if(LIEVE>1)return;PASSO('terra');await foto('terra',texT,gl.RGB8,gl.RGB);await foto('mare',texS,gl.RGB8,gl.RGB);if(LIEVE)return;PASSO('rilievo');const l=await foto('rilievo',texR,gl.R8,gl.RED);if(l){larga=l;rilievo=1;sporco=true}PASSO('foto ok')})();
- fine=()=>{fine=null;PASSO('mappa fine');const w=new Worker(new URL('./dettaglio.js?v=57',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(0)}}
+ fine=()=>{fine=null;PASSO('mappa fine');const w=new Worker(new URL('./dettaglio.js?v=58',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(0)}}
 // mappa fine: si carica la prima volta che si ingrandisce (serve sopra R 560), non all'apertura: su iPhone la pagina chiedeva troppa memoria
 let fine=null;
-async function foto(nome,t,i,f){try{const r=await fetch(`dati/${nome}.webp?v=57`);if(!r.ok)throw Error(r.status);const im=await createImageBitmap(await r.blob());gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,i,f,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const l=im.width;im.close();sporco=true;return l}catch(e){console.warn(nome,e)}}
+async function foto(nome,t,i,f){try{const r=await fetch(`dati/${nome}.webp?v=58`);if(!r.ok)throw Error(r.status);const im=await createImageBitmap(await r.blob());gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,i,f,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const l=im.width;im.close();sporco=true;return l}catch(e){console.warn(nome,e)}}
 // le montagne piu' fini (file grande) si scaricano solo quando si ingrandisce, e solo se il telefono le regge
 let fini=false;function montagne(){if(fini||!rilievo||R*dpr<1500)return;fini=true;if(gl.getParameter(gl.MAX_TEXTURE_SIZE)<8192||(navigator.deviceMemory||(navigator.maxTouchPoints?2:8))<4)return;foto('rilievo-fine',texR,gl.R8,gl.RED).then(l=>{if(l){larga=l;sporco=true}})}
 export const dettaglio=()=>!!(alta&&acque&&(rilievo||LIEVE));
@@ -134,8 +134,14 @@ export function scoppia(id,cc,n){const q=posizione(id);if(!q)return;for(let i=0;
 const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
 let grigio=0,grigioM=0;
 export function spegni(b){grigioM=b?1:0;sporco=true}
-export function pulisci(){abbassa();ordine.forEach((id,n)=>colori.set([0,0,0,n?0:3],n*4));evidenze=[];sporco=true}
+export function pulisci(){abbassa();ordine.forEach((id,n)=>colori.set([0,0,0,n?0:3],n*4));evidenze=[];rotta=null;sporco=true}
 export function colora(id,c,luce=1){const p=paesi.get(id);if(!p)return;colori.set([...hex(c),luce*255],p.n*4);evidenze=evidenze.filter(e=>e.id!=id);evidenze.push({id,c,luce});sporco=true}
+// la rotta di un volo: la linea si disegna dietro l'aereo, poi l'aereo la ripercorre. v: [citta', lat, lon, citta', lat, lon]
+let rotta=null,primaS=0,CAR=14;const VOLA=4200,SOSTA=1300;
+export function rottaAerea(v,ms=900){const p=(la,lo)=>[Math.cos(la*RAD)*Math.cos(lo*RAD),Math.cos(la*RAD)*Math.sin(lo*RAD),Math.sin(la*RAD)],a=p(v[1],v[2]),b=p(v[4],v[5]),w=Math.acos(a[0]*b[0]+a[1]*b[1]+a[2]*b[2]),n=Math.max(24,Math.round(w/RAD*1.2)),P=[];
+ for(let i=0;i<=n;i++){const t=i/n,h=Math.sin((1-t)*w)/Math.sin(w),k=Math.sin(t*w)/Math.sin(w),q=a.map((x,j)=>x*h+b[j]*k);P.push([Math.atan2(q[1],q[0])/RAD,Math.asin(Math.max(-1,Math.min(1,q[2])))/RAD])}
+ CAR=Math.max(14,parseFloat(getComputedStyle(document.documentElement).fontSize)*.9);rotta={P,da:v[0],a:v[3],t:performance.now()+ms*.8};const m=P[n>>1];verso(P[Math.floor(n/2)][0],lim(m[1]),Math.max(1,Math.min(7,.8/Math.sin(Math.min(w/2,1.57)))),ms)}
+export const inVolo=()=>rotta&&{punti:rotta.P.length,passo:rotta.k};
 export function segna(id,c){puntino=id?{id,c,t:performance.now()}:null;sporco=true}
 export function ruotaDaSolo(b){gira=b;passo=0;sporco=true}
 export function alTocco(f){suTocco=f}
@@ -172,7 +178,7 @@ function ciclo(t){requestAnimationFrame(ciclo);
  // gira da solo solo a mondo intero, e riparte con calma qualche secondo dopo l'ultimo tocco
  // quando gira da solo bastano 30 disegni al secondo (gli schermi ne chiedono fino a 120), e si ferma mentre si esce dal gioco
  if(gira&&!volo&&!inerzia&&!dita.size&&vista.zoom<1.2&&t-mano>3500){if(via)return void(prima=t);if(!sporco&&t-prima<30)return;const d=Math.min(60,t-prima);passo=Math.min(1,passo+d/1400);vista.lon+=d*.0026*passo;sporco=true}else passo=0;prima=t;
- const vivo=(puntino&&t-puntino.t<700)||(su3&&(Math.abs(su3.meta-su3.h)>.004||su3.fm-su3.f>.004))||onda||scossa||scintille.length;if(!sporco&&!vivo)return;sporco=false;
+ const vivo=(puntino&&t-puntino.t<700)||(su3&&(Math.abs(su3.meta-su3.h)>.004||su3.fm-su3.f>.004))||onda||scossa||scintille.length;if(!sporco&&!vivo){if(rotta&&!via&&t-primaS>30)segni(t);return}sporco=false;
  if(grigio!=grigioM){grigio+=Math.sign(grigioM-grigio)*Math.min(.06,Math.abs(grigioM-grigio));sporco=true}
  if(vista.lon>180)vista.lon-=360;if(vista.lon<-180)vista.lon+=360;disegna(t)}
 const lim=v=>Math.max(-85,Math.min(85,v));
@@ -202,11 +208,21 @@ function disegna(t){R=base()*vista.zoom;gl.viewport(0,0,cv.width,cv.height);cons
  usa('cornice');gl.bindVertexArray(vuoto);gl.drawArrays(gl.TRIANGLES,0,3);segni(t)}
 const CHINA='#0c1428';
 const stella=(x,y,r,n,a,k=.45)=>{cx.beginPath();for(let i=0;i<n*2;i++){const q=i%2?r*k:r,b=a+i*Math.PI/n;cx.lineTo(x+Math.cos(b)*q,y+Math.sin(b)*q)}cx.closePath()};
-function segni(t){cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,H);cx.lineJoin='round';const ev=new Map(evidenze.map(e=>[e.id,e]));
+// la linea e l'aereo del volo, sullo strato sopra il mondo: quando si muove solo l'aereo il mondo non si ridisegna
+function aereo(t){const{P,da,a}=rotta,q=P.map(([lo,la])=>proietta(lo,la)),n=P.length-1,e=t-rotta.t,giro=Math.floor(e/(VOLA+SOSTA)),x=Math.max(0,Math.min(1,(e-Math.max(0,giro)*(VOLA+SOSTA))/VOLA)),k=(x<.5?2*x*x:1-2*(1-x)**2)*n;rotta.k=k/n;
+ const linea=(fine,c,w,tr)=>{cx.beginPath();let su=false;for(let i=0;i<=fine;i++){if(q[i].z<.01){su=false;continue}cx[su?'lineTo':'moveTo'](q[i].x,q[i].y);su=true}cx.setLineDash(tr||[]);cx.strokeStyle=c;cx.lineWidth=w;cx.stroke();cx.setLineDash([])};cx.lineCap='round';
+ const punta=giro>0?n:Math.floor(k);linea(n,'rgba(255,246,224,.5)',1.6,[1,6]);linea(punta,CHINA,5);linea(punta,'#fff3d6',2.4);
+ const testo=(p,s,sopra)=>{if(p.z<.05)return;cx.fillStyle='#fff3d6';cx.strokeStyle=CHINA;cx.lineWidth=2;cx.beginPath();cx.arc(p.x,p.y,4.5,0,7);cx.fill();cx.stroke();cx.font=`700 ${CAR}px Figtree,sans-serif`;cx.textAlign='center';cx.textBaseline='middle';const w=cx.measureText(s).width/2+6,X=Math.max(area.x+w,Math.min(area.x+area.w-w,p.x)),Y=Math.max(area.y+12,Math.min(area.y+area.h-12,p.y+(sopra?-17:17)));cx.lineWidth=4;cx.strokeStyle='rgba(12,20,40,.9)';cx.strokeText(s,X,Y);cx.fillText(s,X,Y)};
+ testo(q[0],da,q[0].y<=q[n].y);testo(q[n],a,q[n].y<q[0].y);
+ const i=Math.min(n-1,Math.floor(k)),f=k-i,u=q[i],v=q[i+1];if(u.z<.02||v.z<.02)return;cx.save();cx.translate(u.x+(v.x-u.x)*f,u.y+(v.y-u.y)*f);cx.rotate(Math.atan2(v.y-u.y,v.x-u.x));cx.scale(1.15,1.15);
+ cx.beginPath();for(const[X,Y]of AEREO)cx.lineTo(X,Y);cx.closePath();cx.strokeStyle=CHINA;cx.lineWidth=4;cx.stroke();cx.fillStyle='#ffffff';cx.fill();cx.restore()}
+// visto dall'alto, con il muso a destra
+const AEREO=(m=>[...m,...m.slice(1,-1).reverse().map(([x,y])=>[x,-y])])([[16,0],[13,-2.2],[5,-2.4],[-3,-14],[-6.500,-14],[-2.500,-2.300],[-9.500,-1.900],[-12.500,-6],[-15,-6],[-13,0]]);
+function segni(t){primaS=t;cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,H);cx.lineJoin='round';const ev=new Map(evidenze.map(e=>[e.id,e]));
  for(const p of paesi.values()){if(!visibile(p))continue;const q=proietta(p.lon,p.lat);if(q.z<.05)continue;const e=ev.get(p.id);
   const r=Math.min(4.6,1.9+vista.zoom*.35)+(e?2.5:0);cx.globalAlpha=Math.min(1,q.z*4);cx.fillStyle=e?e.c:grigio>.5?'#a9b6c4':'#fbf1d8';cx.strokeStyle=CHINA;cx.lineWidth=1.6;cx.beginPath();cx.arc(q.x,q.y,r,0,7);cx.fill();cx.stroke();
   }
- cx.globalAlpha=1;
+ cx.globalAlpha=1;if(rotta)aereo(t);
  if(puntino){const p=paesi.get(puntino.id),q=proietta(p.lon,p.lat);if(q.z>.02&&misura(p)*RAD*R<60){const k=Math.max(0,Math.min(1,(t-puntino.t)/480)),b=k<.7?(k/.7)**2:1-Math.sin((k-.7)/.3*Math.PI)*.09,y=q.y-(1-b)*170,sc=k<.7?1.12:1+Math.sin((k-.7)/.3*Math.PI)*-.16;
   cx.globalAlpha=Math.min(1,Math.max(0,k*4));cx.fillStyle='rgba(12,20,40,.35)';cx.beginPath();cx.ellipse(q.x,q.y+1,9*b,4*b,0,0,7);cx.fill();cx.save();cx.translate(q.x,y);cx.scale(2-sc,sc);const g=()=>{cx.beginPath();cx.moveTo(0,0);cx.bezierCurveTo(-4,-13,-17,-19,-17,-33);cx.arc(0,-33,17,Math.PI,0);cx.bezierCurveTo(17,-19,4,-13,0,0);cx.closePath()};
   g();cx.strokeStyle=CHINA;cx.lineWidth=6;cx.stroke();cx.fillStyle=puntino.c;cx.fill();cx.save();g();cx.clip();cx.fillStyle='rgba(12,20,40,.22)';cx.beginPath();cx.arc(7,-29,22,0,7);cx.arc(-5,-35,20,0,7,true);cx.fill('evenodd');cx.restore();

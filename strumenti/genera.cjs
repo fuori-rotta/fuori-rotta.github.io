@@ -261,5 +261,8 @@ fs.mkdirSync(path.join(R,'dati'),{recursive:true});
 fs.writeFileSync(path.join(R,'dati','paesi.js'),'// File generato da strumenti/genera.cjs: non modificare a mano\nexport const PAESI='+JSON.stringify(paesi)+';\nexport const DOMANDE='+JSON.stringify(Q)+';\n');
 // delle spedizioni gia' uscite si conservano intere solo le domande che non esistono piu' uguali
 {const F=path.join(R,'dati/passate.js'),[testa,v]=fs.readFileSync(F,'utf8').split('export const VECCHIE='),ora=Object.fromEntries(Q.map(q=>[q.id,JSON.stringify(q)])),V=JSON.parse(v.trim().replace(/;$/,'')).filter(q=>ora[q.id]!=JSON.stringify(q));fs.writeFileSync(F,testa+'export const VECCHIE='+JSON.stringify(V)+';\n');console.log('domande vecchie conservate:',V.length)}
+// voli: le due citta' di ogni rotta, per disegnare la linea con l'aereo nella risposta (voli.json -> dati/voli.js). Anche quelli delle spedizioni gia' uscite
+{const V=JSON.parse(fs.readFileSync(path.join(__dirname,'voli.json'),'utf8')),pas=fs.readFileSync(path.join(R,'dati/passate.js'),'utf8'),o={};for(const k in V)if(Q.some(q=>q.id==k)||pas.includes('"'+k+'"'))o[k]=V[k];for(const q of Q)if(q.id.startsWith('cur-vo-')&&!o[q.id])throw 'volo senza citta: '+q.id;
+ fs.writeFileSync(path.join(R,'dati/voli.js'),'// GENERATO da strumenti/genera.cjs: [partenza, lat, lon, arrivo, lat, lon]\nexport const VOLI='+JSON.stringify(o)+';\n')}
 console.log('curiose',Q.filter(q=>q.c).length,'domande',Q.length,'| bambini',Q.filter(q=>q.l.includes('b')).length,'ragazzi',Q.filter(q=>q.l.includes('r')).length,'adulti',Q.filter(q=>q.l.includes('a')).length);
 if(process.argv[3])for(const q of Q)console.log(q.s,q.l,q.id,'|',q.t,'|',q.ok.length,q.ok.map((o,k)=>P[o].nome+q.liv[k]).join(', '));

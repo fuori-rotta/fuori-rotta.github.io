@@ -987,164 +987,34 @@ COLi starebbero circa 3,8 Italie;ETHi starebbero circa 3,7 Italie;BOLi starebber
 AUT220;COL216;GAB215;NLD215;GEO210;ETH209;CHE205;BGR202;KEN200;GRC200;JOR200;LBN195;NZL187;FIN185;ECU184;IRQ180;TKM173;BIH172;PRY172;BLR170;CYP170;MCO170;SRB168;SVK168;UKR168;BOL163;DOM161;NGA160;PRT160;TZA160;URY158;UGA155;CUB154;NOR153;BGD152;ALB150;BEL150;LAO146;DNK145;AGO145;LBY144;HUN143;CRI141;PER140;ROU137;VAT137;HND136;COG135;HRV135;ARM130;MOZ130;MKD130;SDN130;ZMB130;LTU129;SLV125;KOS125;MDG125;SYR125;MUS124;EST124;LVA123;TJK123;MMR122;BRN120;ZWE120;LUX118;TTO114;FJI112;GTM112;MLT112;CZE111;KGZ110;BWA105;TGO102;AFG101;GHA100;GIN100;JAM100;MDV100;NAM100;NPL100;PNG100;SOM100;YEM100;IRL95;BHS93;CMR90;RWA90;SVN89;AND80;MLI80;TUN80;BFA78;ISL78;MDA77;SEN76;TCD75;NER75;BEN64;SLE64;NIC61;GMB60;GNQ58;TLS57;BTN55;MNE55;SUR55;MRT54;OMN53;GNB52;DJI51;BRB50;HTI49;CPV47;SSD46;CAF44;BLZ43;MWI43;VCT43;BDI40;GUY39;ERI39;SWZ39;LSO39;LBR39;LIE39;SMR39;COM36;WSM34;ATG31;LCA30;SYC30;DMA26;KNA26;PLW25;GRD23;TON23;VUT22;STP21;SLB21;NRU17;TUV16;KIR16;MHL15;FSM15
 @po-paesealto|{In} | metri.
 YEMil paese più alto è Kawkaban, a circa 2.931;IDNil paese più alto è Kwiyawag, a circa 2.848;CMRil paese più alto è Ndu, a circa 2.611;ERIil paese più alto è Adi Keyh, a circa 2.500;IRNil paese più alto è Fereydunshahr, a circa 2.490;RUSil paese più alto è Kurush, a circa 2.480;KENil paese più alto è Iten, a circa 2.400;AZEil paese più alto è Khınalıg, a circa 2.375;GEOil paese più alto è Bochorna, a circa 2.345;MARil paese più alto è Tacheddirt, a circa 2.314;ARMil paese più alto è Akhpradzor, a circa 2.293;RWAil paese più alto è Byumba, a circa 2.237;TURil paese più alto è Kapıköy, a circa 2.220;ANDil paese più alto è El Pas de la Casa, a circa 2.219;ITAil paese più alto è Trepalle, a circa 2.209;SAUil paese più alto è Abha, a circa 2.200;PNGil paese più alto è Wabag, a circa 2.182;MNGil paese più alto è Altai City, a circa 2.181;SYRil paese più alto è Rankous, a circa 2.150;CHEil paese più alto è Juf, a circa 2.126;ESPil paese più alto è Pradollano, a circa 2.078;FRAil paese più alto è Saint-Véran, a circa 2.040;ZAFil paese più alto è Dullstroom, a circa 2.019;UGAil paese più alto è Kabale, a circa 2.000;PANil paese più alto è Cerro Punta, a circa 2.000;TLSil paese più alto è Hatu-Builico, a circa 2.000;AUTil paese più alto è Obergurgl, a circa 1.930;BDIil paese più alto è Muramvya, a circa 1.924;LKAil paese più alto è Nuwara Eliya, a circa 1.868;DZAil paese più alto è Tazrouk, a circa 1.827;KAZil paese più alto è Narynkol, a circa 1.819;MDGil paese più alto è Soanindrariny, a circa 1.817;SOMil paese più alto è Erigavo, a circa 1.788;COMil paese più alto è La Convalescence, a circa 1.787;OMNil paese più alto è Saiq, a circa 1.755;LBNil paese più alto è Bekaa Kafra, a circa 1.750;NAMil paese più alto è Windhoek, a circa 1.728;AGOil paese più alto è Huambo and Lubango, a circa 1.721;HNDil paese più alto è La Esperanza, a circa 1.700;TZAil paese più alto è Mbeya, a circa 1.700;SLVil paese più alto è Apaneca, a circa 1.683;DJIil paese più alto è Airolaf, a circa 1.667;CANil paese più alto è Lake Louise, a circa 1.661;CODil paese più alto è Masisi, a circa 1.651;ZWEil paese più alto è Marondera, a circa 1.630;BRAil paese più alto è Campos do Jordão, a circa 1.628;VNMil paese più alto è Sa Pa, a circa 1.600;BGRil paese più alto è Manastir, a circa 1.600;MYSil paese più alto è Brinchang, a circa 1.592;MWIil paese più alto è Dedza, a circa 1.590;EGYil paese più alto è Saint Catherine, a circa 1.586;NERil paese più alto è Inignaouei, a circa 1.556;HTIil paese più alto è Kenscoff, a circa 1.504;SWZil paese più alto è Sandlane, a circa 1.503;PHLil paese più alto è Baguio, a circa 1.500;UZBil paese più alto è Yangiabad, a circa 1.500;CPVil paese più alto è Estância Roque, a circa 1.500;BIHil paese più alto è Lukomir, a circa 1.495;AUSil paese più alto è Cabramurra, a circa 1.475;THAil paese più alto è Ban Na Yang, a circa 1.467;MNEil paese più alto è Žabljak, a circa 1.456;GRCcirca 1.450;GINil paese più alto è Mali, a circa 1.441;MMRil paese più alto è Taunggyi, a circa 1.436;LIEil paese più alto è Rotenboden, a circa 1.416;CYPil paese più alto è Prodromos, a circa 1.380;IRQil paese più alto è Penjwin, a circa 1.368;ROUil paese più alto è Fundata, a circa 1.360;MOZil paese più alto è Lichinga, a circa 1.360;PRKil paese più alto è Samjiyŏn, a circa 1.356;MKDil paese più alto è Kruševo, a circa 1.350;TKMil paese più alto è Hojeýpil, a circa 1.346;LAOil paese più alto è Phongsali, a circa 1.334;JORil paese più alto è Shoubak, a circa 1.330;BWAil paese più alto è Kanye, a circa 1.306;VUTil paese più alto è Nokowoula, a circa 1.291;ZMBil paese più alto è Lusaka, a circa 1.279;DEUil paese più alto è Feldberg, a circa 1.277;NGAil paese più alto è Jos, a circa 1.238;NORil paese più alto è Finse, a circa 1.222;NICil paese più alto è San José de Cusmapa, a circa 1.184;DOMil paese più alto è Constanza, a circa 1.164;ALBil paese più alto è Moscopole, a circa 1.160;SDNil paese più alto è Kutum, a circa 1.127;SVKil paese più alto è Vysoké Tatry, a circa 1.125;SRBil paese più alto è Nova Varoš, a circa 1.111;TCDil paese più alto è Aouzou, a circa 1.074;CAFil paese più alto è Bocaranga, a circa 1.072;HRVil paese più alto è Begovo Razdolje, a circa 1.060;PRTil paese più alto è Guarda, a circa 1.056;CZEil paese più alto è Boží Dar, a circa 1.028;TUNil paese più alto è Thala, a circa 1.017;POLil paese più alto è Ząb, a circa 1.013;GNQil paese più alto è Moka, a circa 1.013;STPil paese più alto è M. Vilela, a circa 991;BLZil paese più alto è Baldy Beacon, a circa 978;SVNil paese più alto è Zgornje Jezersko, a circa 973;ISRil paese più alto è Beit Jann, a circa 940;GABil paese più alto è Ndindi, a circa 932;UKRil paese più alto è Yasinia, a circa 931;SLBil paese più alto è Kamanjikoko, a circa 913;SLEil paese più alto è Dawule, a circa 890;JPNil paese più alto è Fujikawaguchiko, a circa 875;WSMil paese più alto è Afiamalu, a circa 863;KHMil paese più alto è Phumi Popok Vil, a circa 842;SWEil paese più alto è Högvålen, a circa 835;SSDil paese più alto è Torit, a circa 829;NZLil paese più alto è National Park Village, a circa 825;HUNil paese più alto è Mátraszentimre, a circa 810;COGil paese più alto è Edzouanseke, a circa 803;TGOil paese più alto è Sadomé, a circa 798;FJIil paese più alto è Navai, a circa 738;LBYil paese più alto è Gharyan, a circa 700;GHAil paese più alto è Amedzofe, a circa 677;SMRil paese più alto è City of San Marino, a circa 675;TTOil paese più alto è Brasso Seco, a circa 673;LBRil paese più alto è Saniquellie, a circa 671;PRYil paese più alto è Pedro Juan Caballero, a circa 670;BELil paese più alto è Rocherath, a circa 650;KORil paese più alto è Taebaek, a circa 650;JAMil paese più alto è Mandeville, a circa 628;VCTil paese più alto è Fancy, a circa 612;GUYil paese più alto è Ipichau, a circa 611;MLIil paese più alto è Sadegue, a circa 604;CIVil paese più alto è Biankouma, a circa 600;AREil paese più alto è Masafi, a circa 567;FINil paese più alto è Kilpisjärvi, a circa 490;MRTil paese più alto è Zouérat, a circa 488;FSMil paese più alto è Pwoaipwoai, a circa 478;CUBil paese più alto è Yateras, a circa 470;ISLil paese più alto è Möðrudalur, a circa 469;LUXil paese più alto è Troisvierges, a circa 469;GBRil paese più alto è Flash, a circa 463;BFAil paese più alto è Diali, a circa 456;LCAil paese più alto è Migny, a circa 454;BENil paese più alto è Aledjo-Koura, a circa 451;MUSil paese più alto è Curepipe, a circa 446;SURil paese più alto è Anapi, a circa 398;GRDil paese più alto è Constantine, a circa 396;MDAil paese più alto è Bălănești, a circa 324;URYil paese più alto è Santa Clara de Olimar, a circa 320;BRBil paese più alto è White Hill, a circa 304;IRLil paese più alto è Glencullen, a circa 300;MLTil paese più alto è Dingli, a circa 250;BGDil paese più alto è Rulkippara, a circa 237;LTUil paese più alto è Švenčionys, a circa 230;GNBil paese più alto è Bolabá, a circa 226;BLRil paese più alto è Lahojsk, a circa 220;LVAil paese più alto è Alūksne, a circa 217;BRNil paese più alto è Rumah Supon, a circa 203;NLDil paese più alto è Vaals, a circa 198;TONil paese più alto è Pangai, a circa 184;KWTil paese più alto è Wafra, a circa 168;PLWil paese più alto è Ngatpang, a circa 162;DNKil paese più alto è Ejer, a circa 160;SENil paese più alto è Nepen Diakha, a circa 153;ESTil paese più alto è Otepää, a circa 152;VATil paese più alto è Vatican City, a circa 75;QATil paese più alto è Umm Bab, a circa 68;BHRil paese più alto è Awali, a circa 62;GMBil paese più alto è Bani, a circa 50;NRUil paese più alto è Uaboe, a circa 35;BHSil paese più alto è Freeport, a circa 10
-@vo-palermo-bangkok|La rotta passa a circa |0 km {da}.
-BGD3;IRQ7;ALB9;SYR10;AZE13;TKM13;ARM13;NPL21;MKD22;MLT24;BGR25
-@vo-palermo-seul|La rotta passa a circa |0 km {da}.
-HRV7;MKD8;BIH8;GRC19
-@vo-roma-antananariv|La rotta passa a circa |0 km {da}.
-COM2;TZA5;FRA7;UGA18;MLT24
-@vo-venezia-dacca|La rotta passa a circa |0 km {da}.
-BIH6;AUT8;BTN16;GEO18;SVK20;AZE21;DEU21;BGR22;KGZ25
 @vo-venezia-teheran|La rotta passa a circa |0 km {da}.
 SVN1;AZE7;ARM8;HUN9;AUT12;IRQ14;MNE14;KOS15;SMR16;GEO18;UKR20;MDA22;GRC22;SYR22;MKD23;DEU23;ALB23
-@vo-roma-vladivostok|La rotta passa a circa |0 km {da}.
-SRB7;SVN9;ROU11;PRK12;AUT14;SMR14;CZE21;MNG25
-@vo-palermo-buenosaires|La rotta passa a circa |0 km {da}.
-GIN10;MLT23
-@vo-milano-shanghai|La rotta passa a circa |0 km {da}.
-DEU1;SVK2;CHE3;HUN11;SVN11;LIE12;HRV19;LTU22
-@vo-milano-dubai|La rotta passa a circa |0 km {da}.
-MKD1;KWT3;ALB6;SVN9;SMR9;CHE10;OMN13;SAU14;ROU16;AUT17;QAT18;BHR20;DEU21;CYP21;HUN22;LBN23;JOR23
-@vo-venezia-chicago|La rotta passa a circa |0 km {da}.
-LIE1;AUT2;BEL7;LUX9;NLD16
 @vo-palermo-dubai|La rotta passa a circa |0 km {da}.
 ISR2;CYP3;IRN3;TUR10;QAT11;BHR12;MLT21
-@vo-roma-hongkong|La rotta passa a circa |0 km {da}.
-MNE3;BGR5;KOS11;UZB12;ALB14;HUN20;SMR20;MKD23
-@vo-palermo-santiagodel|La rotta passa a circa |0 km {da}.
-MLI7;SEN7;MAR20;MLT23
-@vo-palermo-samarcanda|La rotta passa a circa |0 km {da}.
-AZE2;BGR5;MKD9;ARM9;KOS21;SRB23;MNE24;AFG25
-@vo-venezia-singapore|La rotta passa a circa |0 km {da}.
-ARM1;BIH2;HUN3;THA4;TUR4;UKR5;IDN5;RUS6;BGR7;MDA8;AUT10;SMR16;MMR19;MNE21;DEU22;KOS23
 @vo-roma-johannesbur|La rotta passa a circa |0 km {da}.
 AGO8;NAM9;SDN19;NER25
-@vo-milano-lima|La rotta passa a circa |0 km {da}.
-CHE4;COL5;AND16;MCO16;SUR21;DEU24
 @vo-roma-kinshasa|La rotta passa a circa |0 km {da}.
 GAB6;MLT11;TUN16;DZA19
-@vo-budapest-cancun|La rotta passa a circa |0 km {da}.
-FRA2;LUX6;CUB9;CAN12;SVN15;BHS18;HRV18;POL19;ITA25
 @vo-khartum-stoccolma|La rotta passa a circa |0 km {da}.
 LTU2;LVA5;BLR6;SVK8;HUN9;EST17;MDA19;SRB20
-@vo-bangkok-asuncion|La rotta passa a circa |0 km {da}.
-SWZ2;IND3;MOZ3
-@vo-toronto-nuovadelhi|La rotta passa a circa |0 km {da}.
-USA4;CHN4;NOR8;FIN21
-@vo-newyork-nairobi|La rotta passa a circa |0 km {da}.
-PRT1;CAF2;COD4;TZA13;CAN17
-@vo-baghdad-dakar|La rotta passa a circa |0 km {da}.
-LBN5;SAU10;GMB15
-@vo-budapest-buenosaires|La rotta passa a circa |0 km {da}.
-SMR3;SVK4;AUT5;ESP6;BIH7;SRB14;SEN15;ROU18;CZE18;MCO21;VAT21
-@vo-dublino-bali|La rotta passa a circa |0 km {da}.
-NPL3;UZB3;DEU6;KHM10;VNM11;MYS13;TJK13;POL14;EST17;NLD21;PAK23;AFG23
-@vo-addisabeba-santiagodel|La rotta passa a circa |0 km {da}.
-UGA3;KEN15;COG17
 @vo-timbuctu-nairobi|La rotta passa a circa |0 km {da}.
 BFA7;TZA11;SSD13;BEN22
-@vo-buenosaires-anchorage|La rotta passa a circa |0 km {da}.
-COL2;GTM2;URY4;PAN6;SLV10;BRA11
 @vo-tunisi-luanda|La rotta passa a circa |0 km {da}.
 GNQ14;ITA15;TCD17;CAF23
-@vo-bogota-teheran|La rotta passa a circa |0 km {da}.
-DMA3;AND3;ALB4;MKD5;MCO5;SMR6;GRC6;IRQ10;ATG11;AZE11;ROU12;ARM12;VAT16;NLD16;SYR16;KNA17;LCA19;SVN23;VCT23
-@vo-berlino-dacca|La rotta passa a circa 1|0 km {da}.
-BTN2;LTU4;CZE7
-@vo-ulanbator-lagos|La rotta passa a circa |0 km {da}.
-CYP2;CHN4;IRN7;BEN9;LBN11;TKM18;ISR20;IRQ21
-@vo-manila-istanbul|La rotta passa a circa |0 km {da}.
-AZE7;ARM13;AFG17;IND17;MMR18;VNM21;PAK22
-@vo-vladivostok-cittadelcap|La rotta passa a circa |0 km {da}.
-SYC2;MDG3;LSO3;MMR18;FRA18;NPL19
-@vo-addisabeba-chicago|La rotta passa a circa |0 km {da}.
-DZA1;FRA5;ITA9;AND13;ERI19;MLT23;SSD24
-@vo-hanoi-istanbul|La rotta passa a circa |0 km {da}.
-ARM4;KAZ5;LAO10;KGZ14;BTN17;IRN20
-@vo-luanda-hongkong|La rotta passa a circa |0 km {da}.
-BDI1;THA3;ETH8;BGD15
-@vo-brasilia-samarcanda|La rotta passa a circa |0 km {da}.
-GNB1;SYR1;ARM2;CYP7;IRQ8;GRC10;GMB16;KAZ16;EGY21;LBN23;SLE23;AFG24
 @vo-johannesbur-varsavia|La rotta passa a circa |0 km {da}.
 UKR3;EGY5;KOS6;TCD8;ALB14;BLR15;MNE17;CZE19;HRV21;BIH21;NAM22;TUR24
-@vo-caracas-seul|La rotta passa a circa |0 km {da}.
-NLD9;HTI24
-@vo-roma-giacarta|La rotta passa a circa |0 km {da}.
-BGR2;AFG3;MNE3;KOS5;HRV9;SRB10;BIH10
 @vo-nairobi-dakar|La rotta passa a circa |0 km {da}.
 GMB4;GIN4;TZA7;MRT13;COG13;GNB13;CIV15;TCD18;RWA20;NER22
-@vo-luanda-pechino|La rotta passa a circa |0 km {da}.
-AFG5;SDN9;CAF18;UGA18;DJI21;MNG22;COG23
 @vo-stoccolma-baghdad|La rotta passa a circa |0 km {da}.
 RUS3;EST6;IRN12;FIN13;POL15;GEO17
 @vo-atene-cittadelcap|La rotta passa a circa |0 km {da}.
 SDN1;BWA6;EGY16;ZMB21
-@vo-kiev-newyork|La rotta passa a circa |0 km {da}.
-NOR2;LTU5;LVA17;DEU18
-@vo-dacca-lavana|La rotta passa a circa |0 km {da}.
-NOR3;NPL15;MNG23
-@vo-anchorage-antananariv|La rotta passa a circa |0 km {da}.
-ARE4;SAU4;AFG11;SYC21;SOM23
-@vo-baghdad-reykjavik|La rotta passa a circa |0 km {da}.
-MDA8;DNK8;GBR9;LTU9;IRN12;LVA16;ROU18
-@vo-vancouver-kiev|La rotta passa a circa |0 km {da}.
-RUS4;LTU6;USA12
-@vo-dubai-dublino|La rotta passa a circa |0 km {da}.
-UKR4;MDA5;AUT5;BEL6;POL8;BGR10;OMN12;FRA14;KWT15;LUX18;SRB20;QAT22;SAU25
-@vo-katmandu-luanda|La rotta passa a circa |0 km {da}.
-CHN7;OMN10;YEM11;PAK12;DJI16;RWA24
-@vo-lagos-losangeles|La rotta passa a circa |0 km {da}.
-CAN7;CIV18;MEX20
 @vo-lagos-stoccolma|La rotta passa a circa |0 km {da}.
 BEN2;DNK3;SMR9;MLI9;FRA9;SVN10;CHE12;HRV13;VAT15;LBY15;LIE20;TGO20;BFA20;EST23
-@vo-bangkok-helsinki|La rotta passa a circa |0 km {da}.
-EST5;BGD6;NPL23;LVA23
-@vo-manila-vienna|La rotta passa a circa |0 km {da}.
-CZE3;HUN4;BLR6;ROU17;MDA20;KGZ25
-@vo-helsinki-colombo|La rotta passa a circa |0 km {da}.
-IRN6;LVA18
-@vo-dakar-mumbai|La rotta passa a circa |0 km {da}.
-ARE4;SDN13;GMB15;QAT20
-@vo-khartum-hanoi|La rotta passa a circa |0 km {da}.
-YEM9;PAK15;THA15;ARE21;ETH23
-@vo-lima-ulanbator|La rotta passa a circa |0 km {da}.
-BHS8;JAM11
-@vo-teheran-dublino|La rotta passa a circa |0 km {da}.
-ROU1;CZE4;RUS4;SVK5;HUN14;BEL15;FRA21;BLR22;AUT24
-@vo-bangkok-khartum|La rotta passa a circa 140 km {da}.|
-ETH
 @vo-kinshasa-kiev|La rotta passa a circa |0 km {da}.
 CMR4;EGY14;GAB15
-@vo-brasilia-bangkok|La rotta passa a circa |0 km {da}.
-RWA3;LKA4;UGA9;KIR11;MHL15;MDV16;COG23
-@vo-lima-varsavia|La rotta passa a circa |0 km {da}.
-PRT2;GUY7;GBR7;LUX10;CZE10;TTO12;BRB20;RUS24
-@vo-oslo-santiagodel|La rotta passa a circa |0 km {da}.
-PRT1;SWE9;DNK21
-@vo-manila-teheran|La rotta passa a circa |0 km {da}.
-BTN11;NPL17;LAO24;TJK25
-@vo-addisabeba-hongkong|La rotta passa a circa |0 km {da}.
-DJI5;YEM15;ERI20;THA22
-@vo-khartum-santiagodel|La rotta passa a circa |0 km {da}.
-SSD7;TCD10;STP11;COG11;COD21
-@vo-perth-timbuctu|La rotta passa a circa |0 km {da}.
-BFA2;COM7;UGA9;COG9;FRA10;MUS10;TCD10;BEN13;MOZ15
-@vo-lisbona-teheran|La rotta passa a circa |0 km {da}.
-BGR1;FRA1;MNE5;VAT5;KOS5;IRQ6;SRB10;HRV11;SYR11;BIH12;AZE16;ARM16;AND20
-@vo-asuncion-ilcairo|La rotta passa a circa |0 km {da}.
-GHA7;SLE12;ARG17;DZA19;TGO22
-@vo-karachi-montevideo|La rotta passa a circa |0 km {da}.
-KIR1;SOM4;ERI8;SAU10;BRA10;KEN12
-@vo-riodejaneir-dacca|La rotta passa a circa |0 km {da}.
-GAB5;AGO7;DJI9;UGA11;YEM16;KEN17;CAF19;KIR20;OMN23;ERI24
 @vo-johannesbur-hongkong|La rotta passa a circa |0 km {da}.
 SWZ8;MDV11;MUS19;LKA24;KHM25
-@vo-karachi-cancun|La rotta passa a circa |0 km {da}.
-LTU10;GBR10;UKR12;FIN13;CUB13;UZB17;ISL19;AZE25
-@vo-madrid-tokyo|La rotta passa a circa |0 km {da}.
-LUX5;EST16;POL22;AND24;PRT25
-@vo-istanbul-nuovadelhi|La rotta passa a circa |0 km {da}.
-GEO15;RUS24
 @vo-cancun-montevideo|La rotta passa a circa |0 km {da}.
 PRY17;CRI18;CHL21;CUB21;BLZ25
 @vo-berlino-baghdad|La rotta passa a circa |0 km {da}.
@@ -1153,300 +1023,60 @@ HUN5;CZE6;IRN14;BGR16;AUT24
 FRA4;GRC8;COM10;SAU11;CYP13;SYC16;ISR18;JOR18
 @vo-luanda-marrakech|La rotta passa a circa |0 km {da}.
 COG2;COD5;BFA7;STP7;GNQ9;MRT9;CMR17
-@vo-atene-seul|La rotta passa a circa |0 km {da}.
-UKR7;BGR14;GEO21
-@vo-anchorage-istanbul|La rotta passa a circa |0 km {da}.
-EST3;BGR3;LVA3;LTU12;SWE19;GRC20
-@vo-riodejaneir-teheran|La rotta passa a circa |0 km {da}.
-BFA6;LBR10;SYR12
-@vo-giacarta-marrakech|La rotta passa a circa |0 km {da}.
-ISR1;LKA6;BHR9
-@vo-nairobi-panama|La rotta passa a circa |0 km {da}.
-CAF1;TZA2;GAB4;NGA6;TTO6;SLE8;RWA9;GUY10;GIN14;TGO18;STP20;BEN20;BDI23
-@vo-hanoi-dublino|La rotta passa a circa |0 km {da}.
-LVA8;NOR12;FIN13;LAO13;MMR17;DEU21;IND24;LTU24
-@vo-bucarest-manila|La rotta passa a circa |0 km {da}.
-BGR4;MDA7;TJK24
 @vo-antananariv-tunisi|La rotta passa a circa |0 km {da}.
 TCD1;COM2;ITA8;FRA13;ETH15;MOZ16;DZA22;EGY22;MLT23
 @vo-marrakech-johannesbur|La rotta passa a circa |0 km {da}.
 ZMB4;MRT16;BEN18;ZWE23
-@vo-budapest-asuncion|La rotta passa a circa |0 km {da}.
-CPV2;AUT3;SVK4;FRA5;SMR9;MCO10;BIH11;DZA14;SRB15;CZE18;MRT20;DEU22;CHE22;ARG25
-@vo-dubai-parigi|La rotta passa a circa |0 km {da}.
-CHE1;ITA1;BIH5;LIE5;KWT8;BEL11;LUX12;OMN13;GRC13;KOS17;SAU19;CZE19;SVK20;MNE20;QAT20;MKD21;BHR23
-@vo-brasilia-mumbai|La rotta passa a circa |0 km {da}.
-STP1;GNQ3;KIR7;DJI8;OMN8;GAB10;COD10;COG17;SOM21;TCD23
 @vo-cittadelmes-manaus|La rotta passa a circa |40 km {da}.
 CRI;BLZ1
-@vo-teheran-panama|La rotta passa a circa |0 km {da}.
-SRB1;ITA2;LIE2;HRV3;AZE3;ARM5;UKR7;BGR8;MDA9;HTI9;GEO11;SVK12;BIH15;CZE17;IRQ18;COL19;LUX20;BEL21;RUS24
 @vo-dubai-kinshasa|La rotta passa a circa |0 km {da}.
 YEM2;OMN10;IRN10;QAT15;GAB24
-@vo-mosca-timbuctu|La rotta passa a circa |0 km {da}.
-SVK9;MNE9;POL9;MDA16;ALB20;KOS21;VAT22
-@vo-brasilia-istanbul|La rotta passa a circa |0 km {da}.
-MLT1;ITA6;GMB7;LBY10;BGR12;ALB15;GNB16;MKD21
 @vo-colombo-lagos|La rotta passa a circa |0 km {da}.
 MDV4;SDN7;IND9
-@vo-dubai-losangeles|La rotta passa a circa |0 km {da}.
-OMN9;AZE21
-@vo-hanoi-lisbona|La rotta passa a circa |0 km {da}.
-HRV3;UZB4;AND4;CHE6;SVK6;MCO12;LAO12;SRB13;POL13;DEU13;BIH17;LIE17;CZE18;TJK19;SMR22
-@vo-antananariv-lisbona|La rotta passa a circa |0 km {da}.
-LBY5;KEN15;RWA16;COM17;FRA24;BDI24
-@vo-lagos-panama|La rotta passa a circa |0 km {da}.
-GUY19;GRD20;BFA22;MLI24;GNB24;NLD24
-@vo-seul-dakar|La rotta passa a circa |0 km {da}.
-DEU2;FRA2;MCO2;SVK6;CHE7;LTU7;UKR9;SVN10;HUN13;LIE16;LVA16;HRV17;GMB24;SMR24
-@vo-katmandu-reykjavik|La rotta passa a circa 110 km {da}.|
-IND
-@vo-stoccolma-giacarta|La rotta passa a circa |0 km {da}.
-TJK2;MMR4;FIN8;PAK9;LVA9;AFG11;SGP12
 @vo-lisbona-kiev|La rotta passa a circa |0 km {da}.
 CZE1;LIE5;HUN5;BLR11;AND11;SVN13;ROU16;MDA18;HRV19;MCO22
-@vo-dublino-johannesbur|La rotta passa a circa |0 km {da}.
-CMR1;AND2;ZWE3;NGA5;TUN6
 @vo-cittadelcap-samarcanda|La rotta passa a circa |0 km {da}.
 OMN4;TJK5;PAK20;NAM23
 @vo-addisabeba-johannesbur|La rotta passa a circa 1|0 km {da}.
 BWA;SSD6;UGA7
-@vo-parigi-darwin|La rotta passa a circa |0 km {da}.
-UKR2;TLS2;CZE3;NLD10;KHM17;PHL17;LTU17;BRN19;THA19;GBR25
-@vo-budapest-darwin|La rotta passa a circa |0 km {da}.
-AFG5;SVK6;PAK7;TKM13;POL13;BGD14;SRB15;NPL17;CZE22
-@vo-manaus-istanbul|La rotta passa a circa |0 km {da}.
-MKD4;BGR5;PRT5;SUR6;TUN13;KOS16;GUY17;MNE18;SRB19
-@vo-antananariv-chicago|La rotta passa a circa |0 km {da}.
-TON1;UGA7;MLI17;MWI22;FJI24;MRT24
-@vo-teheran-lapaz|La rotta passa a circa |0 km {da}.
-TUN1;TUR5;CPV7;LBN8;GRC9;SEN19;ISR23;PER23;VUT24;JOR25
-@vo-karachi-berlino|La rotta passa a circa |0 km {da}.
-TKM7;ARM9;MDA10;BLR10;CZE13;ROU15;SVK17;TUR17
-@vo-ulanbator-parigi|La rotta passa a circa |0 km {da}.
-SWE6;LUX7;POL8;LTU9;FIN17;GBR23
-@vo-baghdad-anchorage|La rotta passa a circa |0 km {da}.
-TUR1;SYR23
 @vo-istanbul-dublino|La rotta passa a circa |0 km {da}.
 CZE3;HRV4;SVN6;FRA7;LUX7;GRC7;SVK9;BIH12;ITA19;KOS20;MKD22;CHE23
-@vo-antananariv-bogota|La rotta passa a circa |0 km {da}.
-AGO18;ZMB19;GUY20
-@vo-bogota-pechino|La rotta passa a circa 170 km {da}.|
-VEN
 @vo-lagos-londra|La rotta passa a circa |0 km {da}.
 AND4;BFA8;TGO18;BEL18;NLD24
-@vo-berlino-seul|La rotta passa a circa |0 km {da}.
-DNK14;SWE19;BLR21;FIN22
-@vo-baghdad-vladivostok|La rotta passa a circa |0 km {da}.
-PRK7;AZE22;KGZ23
-@vo-parigi-giacarta|La rotta passa a circa |0 km {da}.
-AUT2;IRN2;HUN3;POL3;LUX4;BEL5;KAZ5;AZE9;GEO13;CHE15;UZB16;NLD18;MYS19;LIE21;ITA24
-@vo-nuovadelhi-timbuctu|La rotta passa a circa |0 km {da}.
-JOR4;TCD7;ISR9
-@vo-ulanbator-kinshasa|La rotta passa a circa |0 km {da}.
-KWT1;AFG9;IRQ12;ERI13;GAB24
-@vo-karachi-tunisi|La rotta passa a circa |0 km {da}.
-TUR1;LBN3;MLT9;JOR12;ISR20;AFG22;KWT23;SAU24
-@vo-zanzibar-asuncion|La rotta passa a circa 30 km {da}.|
-MWI
-@vo-istanbul-buenosaires|La rotta passa a circa |0 km {da}.
-TUN1;SEN13;BGR13;MLT21
-@vo-santiagodel-nairobi|La rotta passa a circa |0 km {da}.
-ZMB7;BRA14;BDI16;UGA21
 @vo-samarcanda-ilcairo|La rotta passa a circa |0 km {da}.
 SAU10;LBN12;TUR20;AZE21;AFG21
-@vo-tokyo-addisabeba|La rotta passa a circa |0 km {da}.
-PRK1;ERI4;SOM7;IRN12;NPL20;ARE23
-@vo-dubai-tokyo|La rotta passa a circa 250 km {da}.|
-MNG
-@vo-dubai-helsinki|La rotta passa a circa |0 km {da}.
-ARM7;BLR8;LVA9;OMN10;TUR20
-@vo-nairobi-lima|La rotta passa a circa |0 km {da}.
-RWA2;UGA11;COG17
-@vo-nairobi-manila|La rotta passa a circa |0 km {da}.
-LAO5;MDV8;TZA19
-@vo-asuncion-bucarest|La rotta passa a circa |0 km {da}.
-TUN3;MKD6;HRV6;BIH7;MAR8;SEN14;MLI17;GRC19;ARG23
 @vo-istanbul-johannesbur|La rotta passa a circa |0 km {da}.
 RWA6;GRC6;BDI7;TZA11;CAF11;UGA13;MOZ22
-@vo-dacca-lagos|La rotta passa a circa |0 km {da}.
-ARE2;ERI11;BEN19;IRN20
-@vo-dubai-vladivostok|La rotta passa a circa |0 km {da}.
-PRK4;IND10;TJK11
 @vo-mosca-zanzibar|La rotta passa a circa |0 km {da}.
 SDN2;IRQ3;GEO15;LBN17;EGY18;SOM21
-@vo-ilcairo-manila|La rotta passa a circa |0 km {da}.
-LAO10;BGD14;SYR15;KWT22
-@vo-timbuctu-ulanbator|La rotta passa a circa |0 km {da}.
-TUN2;ROU7;MKD13;ALB13;MLT15;ITA18;MDA24;SRB25
 @vo-chicago-buenosaires|La rotta passa a circa |0 km {da}.
 URY3;BHS5;VEN6;PRY9
-@vo-vienna-samarcanda|La rotta passa a circa |0 km {da}.
-TKM2;ROU2;CZE4;POL6;HRV20;SRB25
-@vo-khartum-honolulu|La rotta passa a circa |0 km {da}.
-IRQ2;ARM12;ISR20;LBN20;AZE23;IRN23
-@vo-helsinki-manaus|La rotta passa a circa |0 km {da}.
-PRT5;EST6;DNK9;FRA9;LVA23
 @vo-baghdad-luanda|La rotta passa a circa 50 km {da}.|
 COG
-@vo-lima-antananariv|La rotta passa a circa |0 km {da}.
-SWZ8;BWA8;CHL16
-@vo-oslo-teheran|La rotta passa a circa |0 km {da}.
-ARM7;EST12;POL17;TUR19;DNK22
-@vo-bucarest-toronto|La rotta passa a circa |0 km {da}.
-USA3;POL4;AUT7;BGR11;IRL12;UKR13;SRB15;DNK21;HRV23;MDA23;BEL24
-@vo-mosca-madrid|La rotta passa a circa |0 km {da}.
-LTU5;AUT6;LIE8;ITA9;AND10;UKR15;LVA18;SVK21
-@vo-singapore-samarcanda|La rotta passa a circa |0 km {da}.
-MMR2;CHN5;IDN5;BGD12;KGZ12;KAZ16;TKM16
-@vo-toronto-johannesbur|La rotta passa a circa 1|0 km {da}.
-MRT8;CPV9
 @vo-ulanbator-singapore|La rotta passa a circa 150 km {da}.|
 IDN
-@vo-reykjavik-cittadelcap|La rotta passa a circa |0 km {da}.
-GNQ5;MAR6;CMR9;STP10;GBR13;COG14;FRA16;PRT18;COD21;BEN24
-@vo-chicago-luanda|La rotta passa a circa |0 km {da}.
-GNQ5;GMB11;GNB17;COD18;BFA22;SLE22;LBR23;COG23;STP25
-@vo-montevideo-baghdad|La rotta passa a circa |0 km {da}.
-BRA1;BEN5;ISR6;SDN9;TGO11;GHA13;CMR18;SYR24
-@vo-sydney-samarcanda|La rotta passa a circa |0 km {da}.
-BTN8;TLS9;KGZ9;KAZ15;TKM17;LAO21
-@vo-tokyo-lisbona|La rotta passa a circa |0 km {da}.
-DNK5;NLD12;BEL13;DEU18
 @vo-ilcairo-helsinki|La rotta passa a circa |0 km {da}.
 BGR5;RUS9;CYP15;GRC19;POL21
-@vo-cancun-samarcanda|La rotta passa a circa |0 km {da}.
-CUB15;TJK21;TKM22;ISL24
-@vo-madrid-bangkok|La rotta passa a circa |0 km {da}.
-FRA1;SMR5;MNE5;UKR6;AND8;KOS9;KAZ10;MCO10;ARM12;IRN12;CHN13;UZB13;TUR13;TJK15;MDA15;ALB16;VAT17;SVN18;HUN19;MKD20
-@vo-cittadelmes-nuovadelhi|La rotta passa a circa |0 km {da}.
-TJK10;AFG13;UZB23
-@vo-baghdad-bogota|La rotta passa a circa |0 km {da}.
-CYP2;LCA4;DMA8;LBN9;VCT9;TUN13;GRD15;DZA15;JOR16;ALB17;MAR17;BRB19;NLD25
-@vo-colombo-vancouver|La rotta passa a circa 1|0 km {da}.
-BGD7;BTN8
-@vo-vienna-mumbai|La rotta passa a circa |0 km {da}.
-AFG1;GEO3;CZE5;SVN15;RUS15;SRB16;POL16;HRV18;BGR20;IRQ24;TKM24
-@vo-dublino-addisabeba|La rotta passa a circa |0 km {da}.
-VAT4;ERI9;SMR11;DEU12;BEL14;LIE18;AUT19;LUX19;MCO19;GRC21;NLD21
-@vo-auckland-bangkok|La rotta passa a circa 1|0 km {da}.
-BRN8;MMR9
-@vo-perth-varsavia|La rotta passa a circa |0 km {da}.
-AZE3;GEO11;LKA14;KAZ17;MDA23;LTU23
-@vo-honolulu-atene|La rotta passa a circa |0 km {da}.
-POL1;SWE7;MKD7;SRB8;RUS9;HUN10;SVK12;TUR16;KOS18;MDA18;ALB24
-@vo-santiagodel-berlino|La rotta passa a circa |0 km {da}.
-PRT2;NLD7;CZE18
-@vo-johannesbur-anchorage|La rotta passa a circa |0 km {da}.
-MDA8;POL9;LBY11;RUS13;KIR13;RWA17;BDI18;HUN20;TZA21;SVK22;SRB23;MKD24;UGA25
-@vo-tokyo-vienna|La rotta passa a circa |0 km {da}.
-LTU3;HUN6;UKR9;LVA10;PRK16
-@vo-vladivostok-ilcairo|La rotta passa a circa |0 km {da}.
-IRQ5;JOR5;TKM8;PRK8;GEO10;CYP23;SAU24
 @vo-cittadelcap-stoccolma|La rotta passa a circa |0 km {da}.
 MNE2;SRB5;AUT7;ALB9;RUS10;GRC12;SVN13;KOS15;ROU16;BWA16;LVA18;LTU18;MKD19;DNK19;DEU22;EST22;CMR23;NER24
-@vo-vienna-antananariv|La rotta passa a circa |0 km {da}.
-MNE2;SOM3;SVK3;COM4;ALB4;SVN8;BGR9;ROU14;ERI15;LBY19;TUR20;TZA24;SYC25
-@vo-milano-vancouver|La rotta passa a circa |0 km {da}.
-DEU1;LUX1;USA7;LIE11;AUT11
-@vo-lagos-perth|La rotta passa a circa |0 km {da}.
-TZA14;FRA17;AGO20;STP21
-@vo-timbuctu-helsinki|La rotta passa a circa |0 km {da}.
-LVA2;FRA2;CHE4;LTU8;RUS9;SWE11;LIE12;MCO12;SVN17;DNK18;ESP20;HRV22;SMR23
-@vo-mosca-montevideo|La rotta passa a circa |0 km {da}.
-DEU1;MCO2;UKR4;CHE4;SVK5;DZA10;SVN10;HUN12;LIE14;LTU14;HRV18;AND20;LVA25
-@vo-lagos-reykjavik|La rotta passa a circa |0 km {da}.
-IRL6;TGO13;GHA23
 @vo-kiev-zanzibar|La rotta passa a circa |0 km {da}.
 JOR1;LBN8;MDA11;SYR14;ROU17;SSD22
-@vo-sanfrancisc-budapest|La rotta passa a circa |0 km {da}.
-ISL6;AUT7;SWE10;GBR12;SVN21;HRV22
-@vo-lima-stoccolma|La rotta passa a circa |0 km {da}.
-LCA2;VCT4;GRD7;DMA7;IRL9;DNK14;TTO16;BRB19;ATG21
-@vo-kiev-riodejaneir|La rotta passa a circa |0 km {da}.
-VAT2;MAR5;MLI7;GNB7;MDA8;SVK11;FRA11;BLR13;POL13;SVN14;SMR15;MNE20;AUT22;TUN22
-@vo-oslo-darwin|La rotta passa a circa |0 km {da}.
-TLS12;MYS19;EST23
-@vo-panama-bangkok|La rotta passa a circa |0 km {da}.
-BHS2;JAM12;VNM17;COL20;KHM22
-@vo-khartum-oslo|La rotta passa a circa |0 km {da}.
-DNK1;CZE3;MKD4;TUR10;KOS10;DEU12;UKR14;HRV18;BIH19;AUT20;MNE20;ALB22;RUS22;LBY22
-@vo-karachi-riodejaneir|La rotta passa a circa |0 km {da}.
-ETH2;COG6;STP9;COD9;ARE11;IRN17;TCD24
 @vo-singapore-khartum|La rotta passa a circa |0 km {da}.
 ETH2;SOM18;SAU19;DJI21
-@vo-losangeles-bucarest|La rotta passa a circa |0 km {da}.
-DNK1;HUN1;ISL9;DEU12;BGR15;CZE16;RUS18;MDA20;SRB22;BLR23;GBR24
-@vo-manila-berlino|La rotta passa a circa |0 km {da}.
-LVA8;MNG14;CZE18;DNK21
-@vo-ulanbator-nairobi|La rotta passa a circa |0 km {da}.
-AFG2;IND2;SAU6;TJK15
 @vo-khartum-lapaz|La rotta passa a circa |0 km {da}.
 CIV5;LBR15;CAF20
-@vo-marrakech-dacca|La rotta passa a circa |0 km {da}.
-AZE2;ARM4;ALB12;CHN13;IRQ16;SYR17;MLT18;ESP19;BTN21;MKD24;BGR25
-@vo-londra-samarcanda|La rotta passa a circa |0 km {da}.
-BEL6;FRA8;TKM11;LTU16;CZE18;DNK22;LUX22
 @vo-timbuctu-varsavia|La rotta passa a circa |0 km {da}.
 SMR1;HUN3;TUN7;VAT10;FRA10;BIH14;DEU18
-@vo-oslo-dakar|La rotta passa a circa |0 km {da}.
-SWE8;DNK8;BEL11;NLD12;DEU20
-@vo-losangeles-nairobi|La rotta passa a circa |0 km {da}.
-NZL6;AND8;TZA15;AUS19;ETH20;ITA24;MEX25
-@vo-bali-reykjavik|La rotta passa a circa |0 km {da}.
-KAZ7;FIN7;THA9;SWE20
-@vo-bucarest-montevideo|La rotta passa a circa |0 km {da}.
-MNE6;GMB9;GRC11;HRV15;BIH17;MLT18
-@vo-vienna-santiagodel|La rotta passa a circa |0 km {da}.
-CHE3;DEU4;AND4;HUN5;PRT6;CZE7;SVN8;BOL9;MCO10;LIE13;MAR13;HRV17;CPV18
 @vo-santiagodel-newyork|La rotta passa a circa |0 km {da}.
 ARG2;DOM9;CUB13;BOL19
-@vo-ilcairo-lapaz|La rotta passa a circa |0 km {da}.
-GNB9;GIN21;NER22;PER24
 @vo-addisabeba-lima|La rotta passa a circa |0 km {da}.
 COD4;SDN13;STP14;NGA15;COG16;GAB17
-@vo-lima-bucarest|La rotta passa a circa |0 km {da}.
-BGR2;FRA2;SMR2;AND6;MNE8;MCO8;VEN9;COL9;SUR10;KOS12;SVN16;HUN17;ALB18;VAT19;MKD22
-@vo-perth-marrakech|La rotta passa a circa |0 km {da}.
-NER5;SSD12;SYC19
-@vo-perth-lisbona|La rotta passa a circa |0 km {da}.
-SDN4;SOM6;ITA17;MAR25
-@vo-dakar-stoccolma|La rotta passa a circa |0 km {da}.
-LUX7;PRT11;DZA20;NOR24;POL25
-@vo-dakar-colombo|La rotta passa a circa |0 km {da}.
-IND5;ETH7;GMB13;BFA16;SAU16;SOM18;MDV18;DJI23;DZA25
-@vo-dakar-hanoi|La rotta passa a circa |0 km {da}.
-EGY2;ISR3;LAO4;JOR6;TKM15;GMB15;CYP16;BGD16;SAU20;TUR24
 @vo-panama-zanzibar|La rotta passa a circa |0 km {da}.
 GNQ1;BDI5;SUR15;STP16;KEN16;FRA16;AGO21;RWA23;TTO23
-@vo-zanzibar-sanfrancisc|La rotta passa a circa |0 km {da}.
-UGA1;IRL3;ETH4;VAT7;BEL7;DEU13;MCO14;NLD14;MLT15;LUX15;SMR19;LIE20;NZL21;AUT21;ISL24
-@vo-bucarest-nuovadelhi|La rotta passa a circa |0 km {da}.
-IRN1;BGR2;UKR6;ARM7;TUR9;MDA13;KAZ18
-@vo-reykjavik-singapore|La rotta passa a circa |0 km {da}.
-BTN6;IDN9;BGD13;KGZ24
-@vo-karachi-marrakech|La rotta passa a circa |0 km {da}.
-GRC3;ISR3;CYP8;SAU9;ITA11;KWT12;MLT14;LBY14;TUR21
-@vo-lima-atene|La rotta passa a circa |0 km {da}.
-ESP2;PRT10;MLT12;ALB21;COL22
 @vo-helsinki-cittadelcap|La rotta passa a circa |0 km {da}.
 HUN3;SVK6;KOS8;RUS8;BWA9;SDN10;ALB13;COG19;MNE19;MDA25
-@vo-katmandu-khartum|La rotta passa a circa |0 km {da}.
-IRN4;CHN6;YEM22
-@vo-kinshasa-dublino|La rotta passa a circa |0 km {da}.
-AND8;CAF18;LBY24;TCD24;GNQ25;AGO25
 @vo-chicago-asuncion|La rotta passa a circa |0 km {da}.
 ARG1;HTI6;JAM13
-@vo-budapest-singapore|La rotta passa a circa |0 km {da}.
-THA1;IRN5;IDN5;AZE5;SVK6;KAZ7;GEO8;MMR12;SRB14;UZB17;POL19;HRV20;ARM23
-@vo-zanzibar-anchorage|La rotta passa a circa |0 km {da}.
-AZE5;KAZ5;DJI10;SOM10;SYR12;YEM14
-@vo-colombo-tunisi|La rotta passa a circa |0 km {da}.
-ITA1;GRC2;BHR3;MLT3;EGY7;IRQ11;SYR12;LBN15;KWT18;LBY23;CYP23;IRN24
-@vo-ulanbator-dakar|La rotta passa a circa |0 km {da}.
-AUT1;SMR5;ESP7;BIH11;CZE13;KAZ16;ROU17;SRB19;MCO20;DEU22;VAT23;GMB23;MLI24
-@vo-madrid-ulanbator|La rotta passa a circa |0 km {da}.
-BLR4;CZE5;CHE5;EST11;LUX14;AND15;AUT17;BEL17;ITA18;LIE20
 @vo-karachi-ilcairo|La rotta passa a circa |0 km {da}.
 OMN11;ARE15;BHR24;QAT24
 @vo-oslo-timbuctu|La rotta passa a circa |0 km {da}.
@@ -1568,4 +1198,6 @@ YEM2.500 km da Sydney e a 12.45;QAT2.400 km da Sydney e a 12.35;ETH2.650 km da S
 @tr-buenosaires-riodejaneir|{In} la capitale è a circa |0 da Rio de Janeiro.
 PAN5.350 km da Buenos Aires e a 5.30;COL4.650 km da Buenos Aires e a 4.55;SGP15.900 km da Buenos Aires e a 15.70;CUB6.900 km da Buenos Aires e a 6.65;MYS15.950 km da Buenos Aires e a 15.65;JAM6.150 km da Buenos Aires e a 5.85;BHS6.950 km da Buenos Aires e a 6.50;HTI6.100 km da Buenos Aires e a 5.60;TWN18.950 km da Buenos Aires e a 18.45;KHM16.950 km da Buenos Aires e a 16.40;VEN5.100 km da Buenos Aires e a 4.55;DOM6.050 km da Buenos Aires e a 5.45;USA8.400 km da Buenos Aires e a 7.70;MUS10.900 km da Buenos Aires e a 10.15;CAN9.050 km da Buenos Aires e a 8.30;TTO5.050 km da Buenos Aires e a 4.25;THA16.850 km da Buenos Aires e a 16.05;GRD5.200 km da Buenos Aires e a 4.40;KNA5.800 km da Buenos Aires e a 4.95;VCT5.300 km da Buenos Aires e a 4.45;DMA5.550 km da Buenos Aires e a 4.70;ATG5.750 km da Buenos Aires e a 4.90;LCA5.400 km da Buenos Aires e a 4.55;LSO7.850 km da Buenos Aires e a 7.00;GUY4.600 km da Buenos Aires e a 3.70;BRB5.300 km da Buenos Aires e a 4.40;MOZ8.500 km da Buenos Aires e a 7.55;MDG10.200 km da Buenos Aires e a 9.25;SWZ8.350 km da Buenos Aires e a 7.40;LAO17.400 km da Buenos Aires e a 16.40;ZAF8.150 km da Buenos Aires e a 7.15;VNM17.850 km da Buenos Aires e a 16.80;BWA8.000 km da Buenos Aires e a 6.95;SUR4.500 km da Buenos Aires e a 3.45;LKA14.750 km da Buenos Aires e a 13.70;MDV14.000 km da Buenos Aires e a 12.90;COM10.300 km da Buenos Aires e a 9.15;ZWE8.850 km da Buenos Aires e a 7.70;SYC11.850 km da Buenos Aires e a 10.70;NAM7.300 km da Buenos Aires e a 6.15;MMR17.000 km da Buenos Aires e a 15.80;MWI9.300 km da Buenos Aires e a 8.10;ZMB8.750 km da Buenos Aires e a 7.50;KOR19.450 km da Buenos Aires e a 18.15;TZA10.000 km da Buenos Aires e a 8.60;BRA2.350 km da Buenos Aires e a 95;SOM11.400 km da Buenos Aires e a 9.95;PRK19.400 km da Buenos Aires e a 17.95;BGD16.750 km da Buenos Aires e a 15.30;KEN10.400 km da Buenos Aires e a 8.95;BDI9.650 km da Buenos Aires e a 8.15;RWA9.750 km da Buenos Aires e a 8.20;UGA10.100 km da Buenos Aires e a 8.55;AGO7.750 km da Buenos Aires e a 6.20;ISL11.450 km da Buenos Aires e a 9.85;BTN16.900 km da Buenos Aires e a 15.25;SSD10.300 km da Buenos Aires e a 8.65;COD8.250 km da Buenos Aires e a 6.60;COG8.250 km da Buenos Aires e a 6.60;ETH11.200 km da Buenos Aires e a 9.60;DJI11.800 km da Buenos Aires e a 10.15;NPL16.500 km da Buenos Aires e a 14.85;YEM12.100 km da Buenos Aires e a 10.40;IND15.800 km da Buenos Aires e a 14.05;OMN13.850 km da Buenos Aires e a 12.15;ERI11.650 km da Buenos Aires e a 9.90;CAF9.100 km da Buenos Aires e a 7.35;ARE13.550 km da Buenos Aires e a 11.75;GAB8.000 km da Buenos Aires e a 6.25;GNQ8.200 km da Buenos Aires e a 6.45;SDN11.050 km da Buenos Aires e a 9.30;STP7.800 km da Buenos Aires e a 6.00;IRL11.000 km da Buenos Aires e a 9.20;QAT13.300 km da Buenos Aires e a 11.50;CMR8.450 km da Buenos Aires e a 6.65;SAU12.850 km da Buenos Aires e a 11.05;BHR13.300 km da Buenos Aires e a 11.45;NOR12.250 km da Buenos Aires e a 10.40;PAK15.600 km da Buenos Aires e a 13.75;GBR11.150 km da Buenos Aires e a 9.30;SWE12.550 km da Buenos Aires e a 10.70;AFG15.250 km da Buenos Aires e a 13.40;KWT13.200 km da Buenos Aires e a 11.35;TCD9.300 km da Buenos Aires e a 7.45;NLD11.450 km da Buenos Aires e a 9.60;FIN12.950 km da Buenos Aires e a 11.10;DNK12.050 km da Buenos Aires e a 10.20;EST12.900 km da Buenos Aires e a 11.00;BEL11.300 km da Buenos Aires e a 9.45;FRA11.050 km da Buenos Aires e a 9.15;PRT9.600 km da Buenos Aires e a 7.70;NGA8.450 km da Buenos Aires e a 6.55;LUX11.300 km da Buenos Aires e a 9.40;BEN7.850 km da Buenos Aires e a 5.95;LVA12.750 km da Buenos Aires e a 10.85;DEU11.900 km da Buenos Aires e a 10.00;TGO7.700 km da Buenos Aires e a 5.80;ESP10.050 km da Buenos Aires e a 8.15;CPV6.600 km da Buenos Aires e a 4.70;GHA7.550 km da Buenos Aires e a 5.65;TJK15.350 km da Buenos Aires e a 13.45;IRQ13.100 km da Buenos Aires e a 11.15;IRN13.800 km da Buenos Aires e a 11.85;CHE11.200 km da Buenos Aires e a 9.30;AND10.500 km da Buenos Aires e a 8.60;LTU12.700 km da Buenos Aires e a 10.80;CZE11.800 km da Buenos Aires e a 9.90;MNG18.100 km da Buenos Aires e a 16.20;TKM14.450 km da Buenos Aires e a 12.50;LIE11.350 km da Buenos Aires e a 9.40;MAR9.350 km da Buenos Aires e a 7.40;POL12.350 km da Buenos Aires e a 10.40;JOR12.300 km da Buenos Aires e a 10.40;BLR12.800 km da Buenos Aires e a 10.85;ISR12.250 km da Buenos Aires e a 10.30;EGY11.800 km da Buenos Aires e a 9.90;RUS13.450 km da Buenos Aires e a 11.55;MCO10.950 km da Buenos Aires e a 9.05;UZB15.450 km da Buenos Aires e a 13.50;AUT11.800 km da Buenos Aires e a 9.85;SYR12.400 km da Buenos Aires e a 10.50;SVK11.850 km da Buenos Aires e a 9.90;LBN12.350 km da Buenos Aires e a 10.45;CIV7.200 km da Buenos Aires e a 5.30;SVN11.550 km da Buenos Aires e a 9.60;NER8.300 km da Buenos Aires e a 6.40;MRT7.400 km da Buenos Aires e a 5.45;HUN11.950 km da Buenos Aires e a 10.00;SMR11.300 km da Buenos Aires e a 9.35;CHN19.250 km da Buenos Aires e a 17.30;KGZ15.900 km da Buenos Aires e a 13.95;HRV11.650 km da Buenos Aires e a 9.70;SEN7.000 km da Buenos Aires e a 5.05;DZA10.150 km da Buenos Aires e a 8.20;AZE13.850 km da Buenos Aires e a 11.90;CYP12.250 km da Buenos Aires e a 10.30;UKR12.800 km da Buenos Aires e a 10.85;BFA7.950 km da Buenos Aires e a 6.00;VAT11.150 km da Buenos Aires e a 9.20;ITA11.150 km da Buenos Aires e a 9.20;ARM13.400 km da Buenos Aires e a 11.45;GMB6.950 km da Buenos Aires e a 4.95;BIH11.650 km da Buenos Aires e a 9.70;SRB11.850 km da Buenos Aires e a 9.90;LBR6.750 km da Buenos Aires e a 4.80;GEO13.500 km da Buenos Aires e a 11.50;MDA12.550 km da Buenos Aires e a 10.60;MNE11.650 km da Buenos Aires e a 9.70;TUN10.650 km da Buenos Aires e a 8.70;GNB6.850 km da Buenos Aires e a 4.90;KOS11.800 km da Buenos Aires e a 9.80;ROU12.200 km da Buenos Aires e a 10.25;ALB11.600 km da Buenos Aires e a 9.65;MKD11.750 km da Buenos Aires e a 9.80;TUR12.500 km da Buenos Aires e a 10.50;BGR11.950 km da Buenos Aires e a 9.95;KAZ15.650 km da Buenos Aires e a 13.65;MLI7.450 km da Buenos Aires e a 5.50;MLT10.900 km da Buenos Aires e a 8.90;GRC11.700 km da Buenos Aires e a 9.70;SLE6.750 km da Buenos Aires e a 4.75;LBY10.600 km da Buenos Aires e a 8.60;GIN6.800 km da Buenos Aires e a 4.85
 @tr-sydney-pechino|{In} la capitale è a circa |0 da Pechino.
-MUS9.100 km da Sydney e a 9.05;SLV13.550 km da Sydney e a 13.50;GTM13.500 km da Sydney e a 13.35;HND13.750 km da Sydney e a 13.55;IDN5.500 km da Sydney e a 5.20;MDG10.050 km da Sydney e a 9.65;MEX12.950 km da Sydney e a 12.45;ZWE11.450 km da Sydney e a 10.90;BLZ13.800 km da Sydney e a 13.15;PLW4.900 km da Sydney e a 4.05;ZMB11.850 km da Sydney e a 10.95;VEN15.350 km da Sydney e a 14.40;GUY15.750 km da Sydney e a 14.80;SUR15.900 km da Sydney e a 14.85;MWI11.550 km da Sydney e a 10.40;TTO15.800 km da Sydney e a 14.40;COM10.900 km da Sydney e a 9.45;JAM14.950 km da Sydney e a 13.45;GRD15.900 km da Sydney e a 14.25;AGO13.500 km da Sydney e a 11.75;SGP6.300 km da Sydney e a 4.50;BRN5.750 km da Sydney e a 3.90;VCT16.000 km da Sydney e a 14.10;HTI15.400 km da Sydney e a 13.45;CUB14.700 km da Sydney e a 12.75;BRB16.150 km da Sydney e a 14.10;LCA16.100 km da Sydney e a 14.00;DOM15.600 km da Sydney e a 13.50;TZA11.900 km da Sydney e a 9.65;MYS6.600 km da Sydney e a 4.35;DMA16.150 km da Sydney e a 13.85;SYC10.250 km da Sydney e a 7.95;COD13.750 km da Sydney e a 11.25;COG13.750 km da Sydney e a 11.25;KNA16.150 km da Sydney e a 13.65;ATG16.250 km da Sydney e a 13.65;BHS15.250 km da Sydney e a 12.65;BDI12.600 km da Sydney e a 9.95;RWA12.700 km da Sydney e a 9.85;KEN12.150 km da Sydney e a 9.20;STP14.750 km da Sydney e a 11.65;GAB14.550 km da Sydney e a 11.40;UGA12.650 km da Sydney e a 9.45;MDV9.150 km da Sydney e a 5.85;GNQ14.550 km da Sydney e a 11.20;SOM11.600 km da Sydney e a 8.25;PHL6.250 km da Sydney e a 2.85;LKA8.750 km da Sydney e a 5.15;KHM7.050 km da Sydney e a 3.35;CMR14.700 km da Sydney e a 11.00;CAF14.150 km da Sydney e a 10.35;SSD13.000 km da Sydney e a 9.20;LBR16.450 km da Sydney e a 12.55;GHA15.700 km da Sydney e a 11.80;TGO15.650 km da Sydney e a 11.65;CIV16.150 km da Sydney e a 12.10;BEN15.600 km da Sydney e a 11.50;SLE16.750 km da Sydney e a 12.55;THA7.550 km da Sydney e a 3.30;ETH12.650 km da Sydney e a 8.30;GIN16.900 km da Sydney e a 12.50;NGA15.400 km da Sydney e a 10.95;USA15.700 km da Sydney e a 11.15;DJI12.400 km da Sydney e a 7.75;GNB17.250 km da Sydney e a 12.45;TCD14.950 km da Sydney e a 10.10;LAO7.750 km da Sydney e a 2.80;BFA16.350 km da Sydney e a 11.40;MLI16.850 km da Sydney e a 11.85;GMB17.450 km da Sydney e a 12.35;YEM12.500 km da Sydney e a 7.40;ERI13.000 km da Sydney e a 7.85;NER16.150 km da Sydney e a 11.00;CPV17.850 km da Sydney e a 12.65;SDN13.600 km da Sydney e a 8.40;SEN17.600 km da Sydney e a 12.30;MMR8.350 km da Sydney e a 2.95;CAN15.850 km da Sydney e a 10.45;VNM7.750 km da Sydney e a 2.30;TWN7.250 km da Sydney e a 1.70;JPN7.850 km da Sydney e a 2.10;MRT17.850 km da Sydney e a 11.90;OMN11.650 km da Sydney e a 5.65;BGD9.050 km da Sydney e a 3.05;ARE12.100 km da Sydney e a 5.95;SAU12.750 km da Sydney e a 6.60;QAT12.400 km da Sydney e a 6.15;BHR12.500 km da Sydney e a 6.20;BTN9.400 km da Sydney e a 2.80;NPL9.750 km da Sydney e a 3.15;IND10.450 km da Sydney e a 3.80;KWT12.900 km da Sydney e a 6.20;EGY14.400 km da Sydney e a 7.55;ISR14.150 km da Sydney e a 7.10;JOR14.050 km da Sydney e a 7.05;IRQ13.400 km da Sydney e a 6.30;SYR14.100 km da Sydney e a 6.95;PAK11.050 km da Sydney e a 3.85;LBN14.200 km da Sydney e a 6.95;AFG11.450 km da Sydney e a 4.20;IRN12.900 km da Sydney e a 5.60;CYP14.400 km da Sydney e a 7.05;KOR8.350 km da Sydney e a 95;LBY16.150 km da Sydney e a 8.70;TKM12.450 km da Sydney e a 4.95;TJK11.700 km da Sydney e a 4.05;MLT16.100 km da Sydney e a 8.40;PRK8.500 km da Sydney e a 80;GRC15.350 km da Sydney e a 7.60;ARM13.650 km da Sydney e a 5.95;AZE13.250 km da Sydney e a 5.50;TUR14.600 km da Sydney e a 6.85;GEO13.700 km da Sydney e a 5.85;TUN16.500 km da Sydney e a 8.65;UZB11.800 km da Sydney e a 3.95;DZA17.100 km da Sydney e a 9.10;ALB15.700 km da Sydney e a 7.70;MAR18.000 km da Sydney e a 9.95;MKD15.600 km da Sydney e a 7.55;KGZ11.550 km da Sydney e a 3.45;BGR15.450 km da Sydney e a 7.35;KOS15.600 km da Sydney e a 7.50;MNE15.750 km da Sydney e a 7.65;ROU15.250 km da Sydney e a 7.05;ITA16.300 km da Sydney e a 8.15;VAT16.300 km da Sydney e a 8.15;BIH15.850 km da Sydney e a 7.60;SRB15.700 km da Sydney e a 7.40;MDA15.050 km da Sydney e a 6.75;SMR16.300 km da Sydney e a 8.00;HRV16.050 km da Sydney e a 7.65;MCO16.700 km da Sydney e a 8.30;SVN16.150 km da Sydney e a 7.70;HUN15.800 km da Sydney e a 7.35;ESP17.700 km da Sydney e a 9.20;AND17.200 km da Sydney e a 8.75;UKR14.950 km da Sydney e a 6.45;SVK15.900 km da Sydney e a 7.40;PRT18.200 km da Sydney e a 9.65;AUT16.000 km da Sydney e a 7.45;LIE16.500 km da Sydney e a 7.95;KAZ12.250 km da Sydney e a 3.65;CHE16.650 km da Sydney e a 8.10;CZE16.100 km da Sydney e a 7.45;POL15.600 km da Sydney e a 6.95;BLR15.150 km da Sydney e a 6.45;RUS14.500 km da Sydney e a 5.80;LUX16.650 km da Sydney e a 7.95;LTU15.300 km da Sydney e a 6.55;ISL16.600 km da Sydney e a 7.90;DEU16.100 km da Sydney e a 7.35;FRA16.950 km da Sydney e a 8.20;BEL16.750 km da Sydney e a 7.95;LVA15.300 km da Sydney e a 6.50;NLD16.650 km da Sydney e a 7.80;DNK16.050 km da Sydney e a 7.20;GBR17.000 km da Sydney e a 8.15;EST15.250 km da Sydney e a 6.35;FIN15.200 km da Sydney e a 6.30;SWE15.600 km da Sydney e a 6.70;NOR15.950 km da Sydney e a 7.00;IRL17.200 km da Sydney e a 8.30;MNG10.100 km da Sydney e a 1.15;CHN8.950 km da Sydney e a 
+MUS9.100 km da Sydney e a 9.05;SLV13.550 km da Sydney e a 13.50;GTM13.500 km da Sydney e a 13.35;HND13.750 km da Sydney e a 13.55;IDN5.500 km da Sydney e a 5.20;MDG10.050 km da Sydney e a 9.65;MEX12.950 km da Sydney e a 12.45;ZWE11.450 km da Sydney e a 10.90;BLZ13.800 km da Sydney e a 13.15;PLW4.900 km da Sydney e a 4.05;ZMB11.850 km da Sydney e a 10.95;VEN15.350 km da Sydney e a 14.40;GUY15.750 km da Sydney e a 14.80;SUR15.900 km da Sydney e a 14.85;MWI11.550 km da Sydney e a 10.40;TTO15.800 km da Sydney e a 14.40;COM10.900 km da Sydney e a 9.45;JAM14.950 km da Sydney e a 13.45;GRD15.900 km da Sydney e a 14.25;AGO13.500 km da Sydney e a 11.75;SGP6.300 km da Sydney e a 4.50;BRN5.750 km da Sydney e a 3.90;VCT16.000 km da Sydney e a 14.10;HTI15.400 km da Sydney e a 13.45;CUB14.700 km da Sydney e a 12.75;BRB16.150 km da Sydney e a 14.10;LCA16.100 km da Sydney e a 14.00;DOM15.600 km da Sydney e a 13.50;TZA11.900 km da Sydney e a 9.65;MYS6.600 km da Sydney e a 4.35;DMA16.150 km da Sydney e a 13.85;SYC10.250 km da Sydney e a 7.95;COD13.750 km da Sydney e a 11.25;COG13.750 km da Sydney e a 11.25;KNA16.150 km da Sydney e a 13.65;ATG16.250 km da Sydney e a 13.65;BHS15.250 km da Sydney e a 12.65;BDI12.600 km da Sydney e a 9.95;RWA12.700 km da Sydney e a 9.85;KEN12.150 km da Sydney e a 9.20;STP14.750 km da Sydney e a 11.65;GAB14.550 km da Sydney e a 11.40;UGA12.650 km da Sydney e a 9.45;MDV9.150 km da Sydney e a 5.85;GNQ14.550 km da Sydney e a 11.20;SOM11.600 km da Sydney e a 8.25;PHL6.250 km da Sydney e a 2.85;LKA8.750 km da Sydney e a 5.15;KHM7.050 km da Sydney e a 3.35;CMR14.700 km da Sydney e a 11.00;CAF14.150 km da Sydney e a 10.35;SSD13.000 km da Sydney e a 9.20;LBR16.450 km da Sydney e a 12.55;GHA15.700 km da Sydney e a 11.80;TGO15.650 km da Sydney e a 11.65;CIV16.150 km da Sydney e a 12.10;BEN15.600 km da Sydney e a 11.50;SLE16.750 km da Sydney e a 12.55;THA7.550 km da Sydney e a 3.30;ETH12.650 km da Sydney e a 8.30;GIN16.900 km da Sydney e a 12.50;NGA15.400 km da Sydney e a 10.95;USA15.700 km da Sydney e a 11.15;DJI12.400 km da Sydney e a 7.75;GNB17.250 km da Sydney e a 12.45;TCD14.950 km da Sydney e a 10.10;LAO7.750 km da Sydney e a 2.80;BFA16.350 km da Sydney e a 11.40;MLI16.850 km da Sydney e a 11.85;GMB17.450 km da Sydney e a 12.35;YEM12.500 km da Sydney e a 7.40;ERI13.000 km da Sydney e a 7.85;NER16.150 km da Sydney e a 11.00;CPV17.850 km da Sydney e a 12.65;SDN13.600 km da Sydney e a 8.40;SEN17.600 km da Sydney e a 12.30;MMR8.350 km da Sydney e a 2.95;CAN15.850 km da Sydney e a 10.45;VNM7.750 km da Sydney e a 2.30;TWN7.250 km da Sydney e a 1.70;JPN7.850 km da Sydney e a 2.10;MRT17.850 km da Sydney e a 11.90;OMN11.650 km da Sydney e a 5.65;BGD9.050 km da Sydney e a 3.05;ARE12.100 km da Sydney e a 5.95;SAU12.750 km da Sydney e a 6.60;QAT12.400 km da Sydney e a 6.15;BHR12.500 km da Sydney e a 6.20;BTN9.400 km da Sydney e a 2.80;NPL9.750 km da Sydney e a 3.15;IND10.450 km da Sydney e a 3.80;KWT12.900 km da Sydney e a 6.20;EGY14.400 km da Sydney e a 7.55;ISR14.150 km da Sydney e a 7.10;JOR14.050 km da Sydney e a 7.05;IRQ13.400 km da Sydney e a 6.30;SYR14.100 km da Sydney e a 6.95;PAK11.050 km da Sydney e a 3.85;LBN14.200 km da Sydney e a 6.95;AFG11.450 km da Sydney e a 4.20;IRN12.900 km da Sydney e a 5.60;CYP14.400 km da Sydney e a 7.05;KOR8.350 km da Sydney e a 95;LBY16.150 km da Sydney e a 8.70;TKM12.450 km da Sydney e a 4.95;TJK11.700 km da Sydney e a 4.05;MLT16.100 km da Sydney e a 8.40;PRK8.500 km da Sydney e a 80;GRC15.350 km da Sydney e a 7.60;ARM13.650 km da Sydney e a 5.95;AZE13.250 km da Sydney e a 5.50;TUR14.600 km da Sydney e a 6.85;GEO13.700 km da Sydney e a 5.85;TUN16.500 km da Sydney e a 8.65;UZB11.800 km da Sydney e a 3.95;DZA17.100 km da Sydney e a 9.10;ALB15.700 km da Sydney e a 7.70;MAR18.000 km da Sydney e a 9.95;MKD15.600 km da Sydney e a 7.55;KGZ11.550 km da Sydney e a 3.45;BGR15.450 km da Sydney e a 7.35;KOS15.600 km da Sydney e a 7.50;MNE15.750 km da Sydney e a 7.65;ROU15.250 km da Sydney e a 7.05;ITA16.300 km da Sydney e a 8.15;VAT16.300 km da Sydney e a 8.15;BIH15.850 km da Sydney e a 7.60;SRB15.700 km da Sydney e a 7.40;MDA15.050 km da Sydney e a 6.75;SMR16.300 km da Sydney e a 8.00;HRV16.050 km da Sydney e a 7.65;MCO16.700 km da Sydney e a 8.30;SVN16.150 km da Sydney e a 7.70;HUN15.800 km da Sydney e a 7.35;ESP17.700 km da Sydney e a 9.20;AND17.200 km da Sydney e a 8.75;UKR14.950 km da Sydney e a 6.45;SVK15.900 km da Sydney e a 7.40;PRT18.200 km da Sydney e a 9.65;AUT16.000 km da Sydney e a 7.45;LIE16.500 km da Sydney e a 7.95;KAZ12.250 km da Sydney e a 3.65;CHE16.650 km da Sydney e a 8.10;CZE16.100 km da Sydney e a 7.45;POL15.600 km da Sydney e a 6.95;BLR15.150 km da Sydney e a 6.45;RUS14.500 km da Sydney e a 5.80;LUX16.650 km da Sydney e a 7.95;LTU15.300 km da Sydney e a 6.55;ISL16.600 km da Sydney e a 7.90;DEU16.100 km da Sydney e a 7.35;FRA16.950 km da Sydney e a 8.20;BEL16.750 km da Sydney e a 7.95;LVA15.300 km da Sydney e a 6.50;NLD16.650 km da Sydney e a 7.80;DNK16.050 km da Sydney e a 7.20;GBR17.000 km da Sydney e a 8.15;EST15.250 km da Sydney e a 6.35;FIN15.200 km da Sydney e a 6.30;SWE15.600 km da Sydney e a 6.70;NOR15.950 km da Sydney e a 7.00;IRL17.200 km da Sydney e a 8.30;MNG10.100 km da Sydney e a 1.15;CHN8.950 km da Sydney e a
+@vo-dubai-vladivostok|La rotta passa a circa |0 km {da}.
+PRK4;IND10;TJK11
