@@ -26175,110 +26175,113 @@
 >CZE|Dopo la Prima guerra mondiale un ramo dell'Orient Express andava da Parigi a Praga, e per un po' anche più in là, fino a Varsavia.
 >POL|Dal 1947 una carrozza letto dell'Arlberg Orient Express, il treno gemello che passava dalle Alpi, arrivava fino a Varsavia.
 @cs-tintin|schermo|t|dove arriva Tintin nei suoi viaggi|Il giornalista col ciuffo e il cane Milù. I paesi inventati non valgono.|Tintin è un giornalista belga con il ciuffo. Con il cane Milù ha girato mezzo mondo, e anche la Luna.|BEL RUS DEU COD USA EGY IND *SAU CHN GBR MAR *ISL PER CHE *NPL IDN FRA|Wikipedia, The Adventures of Tintin
->BEL|Tintin vive a Bruxelles, dove nacque nel 1929 dalla matita di Hergé. In città c'è un muro intero con lui che scende le scale.
->RUS|La primissima avventura di Tintin, nel 1929, fu nel paese dei Soviet. Hergé non ci era mai stato, e poi se ne vergognò un po'.
->DEU|Nella sua prima avventura Tintin passa da Berlino, andando verso la Russia.
->COD|Tintin andò in Congo nel 1930, quando era una colonia del Belgio. Oggi l'album fa discutere, per come disegna gli africani.
->USA|Tintin arriva in America e se la vede con Al Capone. È uno dei pochi personaggi veri di tutti i suoi albi.
->EGY|Nei Sigari del faraone Tintin si addormenta in una tomba egizia. Lì incontra per la prima volta i due poliziotti con i baffi, quasi gemelli.
->IND|Alla fine dei Sigari del faraone Tintin arriva in India, e impara a parlare con gli elefanti suonando una tromba.
->SAU|Tintin finisce nel deserto d'Arabia, mentre insegue i trafficanti dei Sigari del faraone.
->CHN|Nel Loto blu Tintin salva dal fiume Chang, un ragazzo cinese. Esisteva davvero: era un amico di Hergé, che lo ritrovò dopo quasi cinquant'anni.
->GBR|In Scozia Tintin si mette il kilt e sbarca su un'isola nera, dove tutti hanno paura di un gorilla.
->MAR|In Marocco Tintin arriva con un nuovo amico, conosciuto poche pagine prima: il capitano Haddock.
->ISL|Tintin fa rifornimento in un porto islandese, mentre corre in nave verso una stella caduta in mare.
->PER|In Perù Tintin finisce prigioniero degli Inca, che vogliono bruciarlo. Si salva grazie a un'eclissi letta sul giornale.
->CHE|In Svizzera Tintin cerca il professor Girasole, rapito. L'albergo di Ginevra dell'albo esiste davvero.
->NPL|Da Katmandu Tintin parte a piedi per l'Himalaya, a cercare l'amico Chang. Lo ha salvato lo yeti.
->IDN|In Indonesia l'aereo di Tintin viene dirottato su un'isola con un vulcano e degli strani visitatori dal cielo.
->FRA|A Saint-Nazaire Tintin arriva tardi: la nave con il professor Girasole, rapito, è già partita per il Perù.
-@cs-trono|schermo|r|dove hanno girato Il trono di spade|Valgono le otto stagioni della serie.|Le otto stagioni del Trono di spade sono state girate in mezzo mondo, tra ghiacciai, deserti e città medievali.|GBR *MLT HRV ISL *MAR ESP *CAN USA|Wikipedia, Game of Thrones
->GBR|Il quartier generale del Trono di spade era a Belfast, in Irlanda del Nord. Lì vicino c'è il viale di faggi storti da cui scappa Arya.
->MLT|La prima Approdo del Re del Trono di spade era a Malta. La grande finestra di roccia sul mare, dove si sposa Daenerys, è crollata nel 2017.
->HRV|Dubrovnik è diventata Approdo del Re, la capitale del Trono di spade. Sulla sua scalinata Cersei fa la camminata della vergogna.
->ISL|Oltre la Barriera del Trono di spade c'è l'Islanda. Le scene si giravano d'inverno, con quattro o cinque ore di luce al giorno.
->MAR|A Essaouira, sull'oceano, Daenerys trova il suo esercito nel Trono di spade. Una scena è girata nella città di fango di Aït Ben Haddou.
->ESP|A Siviglia i giardini dell'Alcázar sono diventati Dorne, nel Trono di spade. A Osuna si presentarono in 86.000 per fare le comparse.
->CAN|I lupi giganti del Trono di spade erano veri lupi canadesi, ripresi qui e poi ingranditi al computer.
->USA|L'orso contro cui combatte Brienne nel Trono di spade era vero, e viveva negli Stati Uniti. Hanno portato gli attori da lui.
-<IRL|Il trono di spade è stato girato poco più a nord, a Belfast e dintorni. Ma quella è Irlanda del Nord, Regno Unito.
+>BEL|Tintin nacque a Bruxelles nel 1929, dalla matita di Hergé. In centro c'è un muro dipinto con lui e il capitano Haddock che scappano giù da una scala.
+>RUS|La prima avventura di Tintin, nel 1929, fu nel paese dei Soviet. Hergé non ci era mai stato, e più tardi se ne vergognò.
+>DEU|Nella sua prima avventura Tintin passa da Berlino. La polizia lo accusa di una bomba sul treno, ma l'ha messa una spia sovietica.
+>COD|Tintin andò in Congo nel 1930, quando era una colonia del Belgio. Oggi l'album è molto criticato per come disegna gli africani.
+>USA|Tintin arriva in America e se la vede con Al Capone. È uno dei pochissimi personaggi veri di tutti i suoi albi.
+>EGY|Vicino al Cairo Tintin trova una tomba piena di sigari misteriosi. In quell'album appaiono per la prima volta i poliziotti Dupond e Dupont.
+>IND|Nei Sigari del faraone Tintin precipita con l'aereo nella giungla dell'India. Lì cura un elefante malato.
+>SAU|Nei Sigari del faraone un trafficante d'armi salva Tintin dal mare e lo porta in Arabia. Lui scappa attraverso il deserto.
+>CHN|Nel Loto blu Tintin salva dal fiume Chang, un ragazzo cinese. Era ispirato a un vero amico di Hergé, che lo ritrovò dopo più di quarant'anni.
+>GBR|In Scozia Tintin sbarca su un'isola che fa paura a tutti: dicono che ci viva una belva. È un gorilla ammaestrato.
+>MAR|In Marocco Tintin insegue dei trafficanti di oppio, nascosto nelle scatole di granchio. Con lui c'è un nuovo amico: il capitano Haddock.
+>ISL|Tintin fa rifornimento ad Akureyri, in Islanda, mentre corre in nave verso un meteorite caduto nell'Artico.
+>PER|In Perù gli Inca vogliono bruciare Tintin. Lui sceglie l'ora di un'eclissi, e fa credere di comandare il Sole.
+>CHE|In Svizzera Tintin cerca il professor Girasole, che è in pericolo. L'albergo di Ginevra dell'albo, il Cornavin, esiste davvero.
+>NPL|Da Katmandu Tintin parte a piedi per l'Himalaya, a cercare l'amico Chang dopo un incidente aereo. Lo ha salvato lo yeti.
+>IDN|Dopo uno scalo a Giacarta l'aereo di Tintin viene dirottato su un'isola con un vulcano. Lì c'entrano anche gli extraterrestri.
+>FRA|Tintin e Haddock corrono a Saint-Nazaire e a La Rochelle, sulle tracce dei rapitori del professor Girasole. Troppo tardi: è già in viaggio per il Perù.
+<ITA|In Italia, a Ischia, Tintin arriva solo nell'ultima avventura, Tintin e l'Alph-Art. Hergé morì prima di finirla.
+@cs-trono|schermo|r|dove hanno girato Il trono di spade|Valgono le otto stagioni della serie.|Le otto stagioni del Trono di spade sono state girate in mezzo mondo, tra ghiacciai, deserti e città medievali.|GBR *MLT HRV ISL *MAR ESP *CAN USA IRL|Wikipedia, Game of Thrones
+>GBR|Il quartier generale del Trono di spade era a Belfast, in Irlanda del Nord. Lì vicino un viale di faggi storti è diventato la Strada del Re.
+>MLT|La prima Approdo del Re del Trono di spade era a Malta, nella città di Mdina. L'arco di roccia delle nozze di Daenerys è crollato in mare nel 2017.
+>HRV|Dubrovnik è diventata Approdo del Re, la capitale del Trono di spade. Sulla scalinata dei Gesuiti Cersei fa la camminata della vergogna.
+>ISL|Oltre la Barriera del Trono di spade c'è l'Islanda. Le scene sono girate in novembre sui ghiacciai, compreso il Vatnajökull.
+>MAR|A Essaouira, sull'oceano, è girata Astapor, una delle città di Daenerys nel Trono di spade. Altre scene sono nella città di fango di Aït Ben Haddou.
+>ESP|A Siviglia i giardini dell'Alcázar sono diventati Dorne, nel Trono di spade. Per circa 600 posti da comparsa arrivarono 86.000 domande.
+>CAN|Nel Trono di spade le scene dei metalupi, i lupi giganti degli Stark, sono state girate anche in Canada, nell'Alberta.
+>USA|L'orso contro cui combatte Brienne nel Trono di spade era vero e si chiamava Bart. Portarlo in Europa era troppo difficile: girarono a Los Angeles.
+>IRL|Il trono di spade ha la base a Belfast, ma le prime stagioni sono state girate anche appena di là dal confine, in Irlanda.
 @cs-beatles|musica|t|dove i Beatles hanno fatto un concerto|Contano i concerti del gruppo, tra il 1960 e il 1966.|I Beatles fecero centinaia di concerti, poi nel 1966 smisero: il pubblico urlava così forte che non si sentivano suonare.|GBR DEU SWE *IRL FRA USA CAN DNK NLD AUS NZL ITA ESP JPN *PHL|Wikipedia, List of the Beatles' live performances
->GBR|Al Cavern di Liverpool, una cantina, i Beatles suonarono quasi 300 volte. L'ultimo concerto fu a sorpresa, su un tetto di Londra.
->DEU|Ad Amburgo i Beatles suonavano anche otto ore a notte, in locali per marinai. George fu rimandato a casa: aveva solo 17 anni.
->SWE|La prima tournée all'estero dei Beatles già famosi fu in Svezia, nell'ottobre 1963. Al ritorno trovarono l'aeroporto di Londra pieno di ragazze urlanti.
->IRL|I Beatles suonarono a Dublino nel novembre 1963. Fuori dal teatro ci furono disordini, con auto rovesciate.
->FRA|A Parigi, nel gennaio 1964, i Beatles seppero di essere primi in classifica in America. Suonavano all'Olympia, due o tre volte al giorno.
->USA|Nel 1965 i Beatles suonarono allo Shea Stadium di New York per 55.000 persone. Nessuno sentì una nota, per le urla.
->CAN|A Vancouver, nel 1964, il concerto dei Beatles durò meno di mezz'ora: la folla stava schiacciando le ragazze delle prime file.
->DNK|A Copenaghen, nel 1964, Ringo era malato. Alla batteria c'era Jimmie Nicol, che fu un Beatle per tredici giorni.
->NLD|In Olanda, nel 1964, i Beatles girarono i canali di Amsterdam in barca. Molti ragazzi si tuffarono per raggiungerli.
+>GBR|Al Cavern di Liverpool, una cantina, i Beatles suonarono quasi 300 volte. L'ultimo concerto fu a sorpresa, nel 1969, su un tetto di Londra.
+>DEU|Ad Amburgo i Beatles suonavano anche otto ore a notte. George fu rimandato a casa: aveva solo 17 anni.
+>SWE|La prima tournée all'estero dei Beatles già famosi fu in Svezia, nell'ottobre 1963. Al ritorno trovarono all'aeroporto di Londra 10.000 fan sotto la pioggia.
+>IRL|I Beatles suonarono a Dublino nel novembre 1963. Fuori dal cinema scoppiarono disordini: auto rovesciate e una cinquantina di feriti.
+>FRA|A Parigi, nel gennaio 1964, i Beatles suonarono all'Olympia per diciotto giorni. Facevano due o tre spettacoli al giorno.
+>USA|Nel 1965 i Beatles suonarono allo Shea Stadium di New York per 55.600 persone, un record. Per le urla non si sentiva quasi niente.
+>CAN|A Vancouver, nel 1964, migliaia di fan si buttarono contro le barriere del palco dei Beatles. Furono soccorse 160 ragazze.
+>DNK|A Copenaghen, nel 1964, Ringo era malato. Alla batteria c'era Jimmie Nicol, che fu un Beatle per otto concerti.
+>NLD|In Olanda, nel 1964, i Beatles girarono i canali di Amsterdam in barca. Decine di ragazzi si tuffarono per raggiungerli.
 >AUS|Ad Adelaide, nel 1964, circa 300.000 persone scesero in strada per i Beatles. Era quasi mezza città.
->NZL|In Nuova Zelanda, nel 1964, i Beatles impararono il saluto maori, naso contro naso.
->ITA|I Beatles suonarono in Italia nel giugno 1965: Milano, Genova e Roma. A Roma restarono molti posti vuoti.
+>NZL|A Wellington, nel 1964, i Beatles furono accolti con una danza haka e con il saluto maori, naso contro naso.
+>ITA|I Beatles suonarono in Italia una volta sola, nel giugno 1965: Milano, Genova e Roma, con due spettacoli al giorno.
 >ESP|In Spagna, nel 1965, i Beatles suonarono in due arene per le corride, a Madrid e a Barcellona.
->JPN|A Tokyo, nel 1966, i Beatles suonarono nel tempio delle arti marziali. Per molti era un sacrilegio, e c'erano migliaia di poliziotti.
->PHL|A Manila, nel 1966, i Beatles non andarono al pranzo della first lady. Persero la scorta e li inseguirono fino all'aereo.
-<IND|In India i Beatles andarono nel 1968, a imparare la meditazione. Scrissero decine di canzoni, ma non fecero concerti.
+>JPN|A Tokyo, nel 1966, i Beatles suonarono nel tempio delle arti marziali. Per molti era un'offesa: a proteggerli c'erano 35.000 tra agenti e pompieri.
+>PHL|A Manila, nel 1966, i Beatles non andarono a un ricevimento della first lady Imelda Marcos. Alla partenza furono spinti e strattonati.
+<IND|In India i Beatles andarono nel 1968, a imparare la meditazione. Scrissero molte canzoni, ma non fecero concerti.
 @gm-hitman|giochi|r|dove va in missione l'Agente 47 di Hitman|Vale la trilogia World of Assassination, dal 2016 al 2021.|L'Agente 47 è il sicario calvo di Hitman, con un codice a barre tatuato sulla testa.|FRA ITA *MAR THA USA JPN *NZL COL IND GBR *MDV ARE DEU CHN ARG *ROU|Wikipedia, Hitman, Hitman 2 e Hitman 3
->FRA|La prima missione di Hitman, nel 2016, è a una sfilata di moda in un palazzo di Parigi. L'Agente 47 può sfilare in passerella.
->ITA|Sapienza, il paese sul mare di Hitman, non esiste, ma sembra la Costiera Amalfitana. Sotto la villa c'è un laboratorio segreto.
->MAR|In Hitman l'Agente 47 si muove nel mercato di Marrakech, tra spezie e proteste in piazza.
->THA|In Hitman l'Agente 47 entra in un albergo di lusso di Bangkok, dove una rockstar sta registrando un disco.
->USA|In Hitman l'Agente 47 va in Colorado, a New York e nel Vermont. A Miami si infiltra in una gara automobilistica.
->JPN|In Hitman c'è un ospedale di lusso in cima a una montagna di Hokkaido. Le porte si aprono solo con i vestiti giusti.
->NZL|Hitman 2 comincia di notte, in una casa sulla spiaggia di Hawke's Bay. Dentro non c'è nessuno, all'inizio.
->COL|In Hitman 2 l'Agente 47 va nella giungla colombiana, in un villaggio comandato da tre trafficanti.
->IND|In Hitman 2 l'Agente 47 cerca nelle strade di Mumbai un uomo di cui nessuno conosce la faccia.
->GBR|In Hitman 3, in una vecchia villa del Dartmoor, l'Agente 47 può fingersi un investigatore e risolvere un delitto. Proprio lui.
->MDV|In Hitman 2 l'Agente 47 arriva in un'isola per milionari alle Maldive, che fa sparire chi vuole cambiare faccia.
->ARE|Hitman 3 comincia nel grattacielo più alto del mondo, a Dubai. Ma è inventato: non è il Burj Khalifa.
->DEU|In Hitman 3 l'Agente 47 è in una discoteca di Berlino, dentro una vecchia centrale. Stavolta danno la caccia a lui.
->CHN|In Hitman 3 l'Agente 47 cammina sotto la pioggia e i neon di Chongqing.
->ARG|In Hitman 3 l'Agente 47 va a una festa in un vigneto di Mendoza. Se vuole, può ballare il tango.
->ROU|Hitman 3 finisce su un treno in mezzo alla neve dei Carpazi. L'Agente 47 è nato qui vicino, in un laboratorio.
-@gm-uncharted|giochi|r|dove porta un videogioco di Uncharted|Valgono i luoghi veri di tutta la serie.|In Uncharted Nathan Drake, lontano parente (dice lui) del pirata Francis Drake, cerca tesori in tutto il mondo.|*PAN TUR *NPL CHN IDN MYS GBR FRA COL *SYR *YEM ITA *MDG IND|Wikipedia, Uncharted
+>FRA|A Parigi c'è la prima vera missione di Hitman, nel 2016. L'Agente 47 può travestirsi da modello e sfilare in passerella.
+>ITA|Sapienza, il paese italiano di Hitman, non esiste. Lì l'Agente 47 deve distruggere un virus nascosto in un laboratorio privato.
+>MAR|In Hitman l'Agente 47 va a Marrakech, per fermare un generale che prepara un colpo di stato.
+>THA|In Hitman l'Agente 47 entra in un albergo di lusso di Bangkok, sulle tracce di un cantante rock.
+>USA|In Hitman l'Agente 47 va in Colorado, a New York e nel Vermont. A Miami si infiltra in un autodromo.
+>JPN|In Hitman l'ultima missione del 2016 è in un ospedale di Hokkaido, nel nord del Giappone.
+>NZL|Hitman 2 comincia in Nuova Zelanda, a Hawke's Bay, nella casa di una complice del nemico.
+>COL|In Hitman 2 l'Agente 47 va in un villaggio della Colombia, contro i tre capi di un cartello della droga.
+>IND|In Hitman 2 l'Agente 47 va a Mumbai. Prima di tutto deve scoprire chi è il suo bersaglio, detto il Maelstrom.
+>GBR|In Hitman 3, in una vecchia villa del Dartmoor, c'è un delitto da risolvere come in un giallo. E l'Agente 47 ne approfitta.
+>MDV|In Hitman 2 l'Agente 47 arriva in un'isola di lusso alle Maldive, dove i criminali ricchi comprano una nuova identità.
+>ARE|Hitman 3 comincia a Dubai, nel grattacielo più alto del mondo. Ma è inventato: è solo ispirato al Burj Khalifa.
+>DEU|In Hitman 3 l'Agente 47 è in una discoteca di Berlino. Stavolta i sicari danno la caccia a lui.
+>CHN|In Hitman 3 l'Agente 47 cammina sotto la pioggia di Chongqing. Sotto le strade buie c'è un laboratorio modernissimo.
+>ARG|In Hitman 3 l'Agente 47 va a un ricevimento in un vigneto di Mendoza. Gli autori all'inizio pensavano a una serata di tango a Buenos Aires.
+>ROU|Hitman 3 finisce su un treno in mezzo ai Carpazi. In Romania c'è anche il sanatorio da cui l'Agente 47 scappò nel primo gioco.
+@gm-uncharted|giochi|r|dove porta un videogioco di Uncharted|Valgono i luoghi veri di tutta la serie.|In Uncharted Nathan Drake, lontano parente (dice lui) del pirata Francis Drake, cerca tesori in tutto il mondo.|*PAN TUR *NPL CHN IDN MYS GBR FRA COL *SYR *YEM ITA *MDG IND *BRN USA|Wikipedia, Uncharted
 >PAN|Il primo Uncharted comincia al largo di Panama, con una bara in fondo al mare. Dentro non c'è nessuno: solo un diario.
->TUR|In Uncharted 2 Nathan Drake ruba una lampada in un museo di Istanbul. Lo tradisce l'amico, e lui finisce in prigione.
->NPL|In Uncharted 2 Nathan Drake cerca un tempio tra le case di una città del Nepal in guerra.
->CHN|In Uncharted 2 Nathan Drake si arrampica su un treno che pende da un burrone, sulle montagne del Tibet.
->IDN|In Uncharted 2 Nathan Drake esplora la giungla del Borneo, l'isola che l'Indonesia divide con altri due paesi.
->MYS|In Uncharted 2 Nathan Drake esplora la giungla del Borneo. Un pezzo dell'isola è malese.
->GBR|In Uncharted 4 Nathan Drake cerca la tomba di un pirata in un cimitero scozzese, sotto la neve.
->FRA|In Uncharted 3 c'è un castello abbandonato in un bosco francese. Va a fuoco, e bisogna scappare dal tetto.
->COL|In Uncharted 3 si scopre che Nathan Drake da ragazzino rubava per le strade di Cartagena. Lì conobbe Sully, il suo maestro.
->SYR|In Uncharted 3 Nathan Drake esplora una fortezza dei crociati in Siria.
->YEM|In Uncharted 3 Nathan Drake arriva in una città dello Yemen e scende nei suoi sotterranei. Poi si perde nel deserto.
->ITA|In Uncharted 4 Nathan Drake si mette lo smoking per rubare una croce a un'asta, in una villa italiana sul mare.
->MDG|In Uncharted 4 Nathan Drake guida la jeep in Madagascar, cercando Libertalia, la città dei pirati. È una leggenda vera.
+>TUR|In Uncharted 2 Nathan Drake ruba una lampada in un museo di Istanbul. Dentro c'è una mappa della flotta di Marco Polo, e un complice lo tradisce.
+>NPL|In Uncharted 2 Nathan Drake si arrampica su un albergo del Nepal, in piena guerra civile, per trovare un tempio.
+>CHN|In Uncharted 2 Nathan Drake arriva tra le montagne innevate del Tibet, cercando la città leggendaria di Shambhala.
+>IDN|In Uncharted 2 Nathan Drake cerca nel Borneo la flotta perduta di Marco Polo. L'Indonesia divide l'isola con altri due paesi.
+>MYS|In Uncharted 2 Nathan Drake cerca nel Borneo la flotta perduta di Marco Polo. Un pezzo dell'isola è malese.
+>GBR|In Uncharted 4 Nathan Drake cerca il tesoro di un pirata in una cattedrale abbandonata, tra le montagne della Scozia.
+>FRA|In Uncharted 3 Nathan Drake cerca una cripta dei crociati sotto un castello francese. I nemici gli danno fuoco, e bisogna scappare.
+>COL|In Uncharted 3 Nathan Drake, ancora ragazzino, è in un museo di Cartagena. Lì conobbe Sully, che lo prese con sé.
+>SYR|In Uncharted 3 Nathan Drake esplora una fortezza dei crociati in Siria. Il modello è un castello vero, il Krak dei Cavalieri.
+>YEM|In Uncharted 3 Nathan Drake arriva in una città dello Yemen, disegnata guardando la vera Sana'a. Poi si perde nel deserto.
+>ITA|In Uncharted 4 Nathan Drake va a un'asta clandestina in Italia, per rubare la statuetta di un santo.
+>MDG|In Uncharted 4 Nathan Drake gira il Madagascar in jeep, cercando Libertalia, la città dei pirati. La leggenda esiste davvero.
 >IND|In L'eredità perduta, un Uncharted senza Nathan, Chloe e Nadine cercano la zanna di Ganesh tra i monti dell'India.
+>BRN|In Uncharted 2 Nathan Drake cerca nel Borneo la flotta perduta di Marco Polo. Il Brunei sta proprio su quell'isola.
+>USA|All'inizio di Uncharted 4 Nathan Drake si è ritirato a New Orleans, e lavora per una ditta che recupera relitti.
 @gm-overwatch|giochi|r|da cui viene un eroe di Overwatch|Vale la nazionalità scritta nella storia di ogni personaggio.|In Overwatch si gioca a squadre con eroi di tutto il mondo, ognuno con la sua storia.|KOR GBR USA RUS CHN DEU NLD *DNK JPN AUS EGY CAN IND SWE ITA FRA *HTI *PER THA BRA CHE MEX *WSM *NGA *NPL *IRL *TUR *ZWE|Wikipedia, Characters of Overwatch
->KOR|D.Va, di Busan, era una campionessa di videogiochi. In Overwatch l'esercito l'ha messa a guidare un robot da combattimento.
+>KOR|D.Va, di Busan, era una campionessa di videogiochi. In Overwatch guida un robot da combattimento.
 >GBR|Tracer, la ragazza col ciuffo che salta nel tempo, è la mascotte di Overwatch. È di Londra.
->USA|In Overwatch Cassidy è un cowboy del New Mexico, con cappello e pistola. Fino al 2021 si chiamava McCree.
->RUS|In Overwatch Zarya è una campionessa russa di sollevamento pesi, con i capelli rosa.
->CHN|In Overwatch Mei è una scienziata cinese del clima. Restò congelata per anni in Antartide, e adesso congela gli altri.
->DEU|In Overwatch Reinhardt è un cavaliere tedesco con armatura e martello. Ha più di sessant'anni.
->NLD|In Overwatch Sigma è uno scienziato olandese che controlla la gravità e gira scalzo. Sente sempre una musica in testa.
+>USA|In Overwatch Cassidy è un cacciatore di taglie da vecchio West, con la pistola a sei colpi. Fino al 2021 si chiamava McCree.
+>RUS|In Overwatch Zarya è una campionessa russa di sollevamento pesi. Più colpi parano i suoi scudi, più diventa forte.
+>CHN|In Overwatch Mei è una scienziata cinese del clima. Restò ibernata in Antartide, e adesso congela gli altri.
+>DEU|In Overwatch Reinhardt è un vecchio soldato tedesco di Stoccarda, con un martello a razzo. Era in pensione, ma è tornato.
+>NLD|In Overwatch Sigma è uno scienziato olandese che controlla la gravità. Un esperimento su un buco nero gli ha sconvolto la mente.
 >DNK|In Overwatch Freja è una cacciatrice di taglie danese, armata di balestra.
 >JPN|In Overwatch Genji e Hanzo sono due fratelli giapponesi. Il primo è un ninja mezzo robot, perché il secondo lo ha quasi ucciso.
->AUS|In Overwatch Junkrat e Roadhog sono due banditi australiani, in un'Australia diventata radioattiva.
+>AUS|In Overwatch Junkrat e Roadhog sono due fuorilegge australiani. Il loro mondo di rottami è ispirato ai film di Mad Max.
 >EGY|In Overwatch Ana, cecchina egiziana, è la mamma di Pharah, che vola con i razzi. Combattono tutte e due.
->CAN|In Overwatch Sojourn è una capitana canadese, con le braccia bioniche.
+>CAN|In Overwatch Sojourn è una capitana canadese. Un suo braccio è bionico, e si trasforma in un cannone.
 >IND|In Overwatch Symmetra è un'architetta indiana che costruisce con la luce.
 >SWE|In Overwatch Torbjörn è un ingegnere svedese basso e barbuto. Brigitte, con scudo e mazza, è sua figlia.
->ITA|In Overwatch Vendetta è una spadaccina italiana, figlia di un boss del crimine.
->FRA|In Overwatch Widowmaker è una cecchina francese dalla pelle viola. Prima era una ballerina.
+>ITA|In Overwatch Vendetta è una spadaccina italiana. Combatteva nelle arene con il nome di La Lupa, preparando la sua vendetta.
+>FRA|In Overwatch Widowmaker è una cecchina francese. Prima era una ballerina, poi un'organizzazione criminale la trasformò in un'assassina.
 >HTI|In Overwatch Baptiste è un medico militare haitiano, rimasto orfano da bambino.
 >PER|In Overwatch Illari è una guerriera peruviana che usa la forza del sole, come gli antichi Inca.
->THA|In Overwatch Lifeweaver è uno scienziato thailandese che cura con fiori fatti di luce.
->BRA|In Overwatch Lúcio è un DJ brasiliano delle favelas: cura gli amici con la musica, e va sui pattini.
+>THA|In Overwatch Lifeweaver è uno scienziato thailandese che cura con la luce. Crea anche petali che sollevano i compagni.
+>BRA|In Overwatch Lúcio è un DJ brasiliano di Rio de Janeiro: cura gli amici con la musica, e va sui pattini perfino sui muri.
 >CHE|In Overwatch la dottoressa Mercy è svizzera: vola con ali d'angelo e fa rivivere i compagni.
->MEX|In Overwatch Sombra è una hacker messicana che diventa invisibile e sa i segreti di tutti.
->WSM|In Overwatch Mauga è un gigante samoano con due mitragliatrici, una per mano.
->NGA|In Overwatch Doomfist è un cattivo nigeriano con un guanto capace di buttare giù un palazzo.
->NPL|In Overwatch Zenyatta è un robot monaco, che ha studiato in un tempio del Nepal.
+>MEX|In Overwatch Sombra è una hacker messicana: entra nei sistemi degli avversari e li indebolisce.
+>WSM|In Overwatch Mauga è un mercenario samoano con due mitragliatrici, che può usare insieme.
+>NGA|In Overwatch Doomfist è un nigeriano, campione di arti marziali, con un potentissimo guanto meccanico.
+>NPL|In Overwatch Zenyatta è un robot monaco. Viene da un monastero di robot in Nepal, e cerca la pace tra macchine e uomini.
 >IRL|In Overwatch Moira è una scienziata irlandese senza scrupoli: con una mano cura e con l'altra ruba la vita.
->TUR|In Overwatch Emre è un soldato turco che faceva parte della squadra d'assalto. Sparì in missione, e tornò mezzo robot.
+>TUR|In Overwatch Emre è un soldato turco di Istanbul che faceva parte della squadra d'assalto. Adesso il suo corpo è pieno di innesti meccanici.
 >ZWE|In Overwatch Doctrine è uno scienziato dello Zimbabwe con poteri da vampiro: comanda uno sciame di droni a forma di pipistrello.
 @gm-mascotte|sport|t|che ha avuto una mascotte dei Mondiali di calcio|Dalla prima, nel 1966, a quelle del 2026. Mondiali maschili.|La prima mascotte dei Mondiali di calcio fu un leone inglese, nel 1966. Da allora ogni edizione ha la sua.|GBR MEX DEU ARG ESP ITA USA FRA *KOR *JPN *ZAF BRA RUS *QAT CAN|Wikipedia, FIFA World Cup official mascots
 >GBR|La prima mascotte dei Mondiali di calcio fu Willie, nel 1966: un leone con la maglietta della bandiera britannica.
@@ -26609,32 +26612,33 @@
 >NIC|Nella primavera del 1579 Drake assalì El Realejo, un porto del Nicaragua. Ci trovò ben poco.
 >SLV|Drake assalì Sonsonate, nel Salvador, nella primavera del 1579. Bottino: quasi niente.
 @vs-fenici|storia|t|dove i Fenici avevano una città o un porto|Vale anche Cartagine, che era una loro colonia. Paesi di oggi.|I Fenici erano i migliori marinai dell'antichità. L'alfabeto che usiamo viene dal loro.|LBN SYR ISR *CYP TUN *LBY *DZA *MAR *MLT ITA ESP PRT|Wikipedia, Phoenicia
->LBN|Tiro, Sidone e Biblo erano le città dei Fenici. Con i loro cedri facevano navi, e con una lumaca di mare il viola più caro del mondo.
->SYR|Sull'isola di Arwad c'era una città fenicia così affollata che le case avevano molti piani. L'isola è abitata ancora oggi.
->ISR|Acri fu per secoli un porto dei Fenici. Sulla stessa costa si raccoglievano le lumache per fare la porpora.
->CYP|A Kition, sotto l'odierna Larnaca, i Fenici costruirono un grande tempio e i bacini per le navi da guerra.
+>LBN|Tiro, Sidone e Biblo erano città dei Fenici. L'Egitto comprava i loro cedri, e il viola ricavato dalle lumache di mare si chiama ancora porpora di Tiro.
+>SYR|La piccola isola di Arwad era una città fenicia coperta di case a più piani, chiusa da un muro enorme. È l'unica isola abitata della Siria.
+>ISR|Acri era una città fenicia: la chiamavano così già gli Assiri. Ha un porto naturale, ed è abitata ancora oggi.
+>CYP|A Kition, sotto l'odierna Larnaca, i Fenici avevano un santuario di Astarte. Nel porto c'erano tettoie per tenere all'asciutto le navi da guerra.
 >TUN|Cartagine la fondarono i Fenici di Tiro. La leggenda dice che la regina Didone chiese solo la terra coperta da una pelle di bue: poi la tagliò a strisce sottili.
->LBY|Leptis Magna, prima di essere una splendida città romana, era un porto fondato dai Fenici. Anche Tripoli nacque così.
->DZA|I Fenici avevano porti lungo tutta la costa. Anche Algeri sta sopra uno di loro: si chiamava Ikosim.
->MAR|A Lixus, sull'Atlantico, i Fenici arrivarono quasi tremila anni fa. Per gli antichi lì c'era il giardino con le mele d'oro.
->MLT|I Fenici usavano Malta come porto sicuro. Un'iscrizione in due lingue trovata qui è servita a decifrare la loro scrittura.
->ITA|Palermo la fondarono i Fenici. In Sardegna, a Tharros e a Nora, si cammina ancora tra le loro strade in riva al mare.
->ESP|Cadice la fondarono i Fenici, quasi tremila anni fa: è forse la città più antica dell'Europa occidentale.
->PRT|I Fenici risalivano il Tago per comprare stagno e oro. Sotto Lisbona si trovano ancora i loro vasi.
-<GRC|In Grecia i Fenici venivano a commerciare, ma le città erano dei Greci. Che da loro copiarono l'alfabeto.
-<EGY|In Egitto i Fenici erano mercanti e ospiti. Un faraone, si racconta, li pagò per fare il giro dell'Africa.
+>LBY|Tripoli la fondarono i Fenici quasi 2.700 anni fa. Anche Leptis Magna, prima di diventare una splendida città romana, nacque così.
+>DZA|Algeri nacque come scalo dei Fenici. Il piccolo porto si chiamava Ikosim.
+>MAR|A Lixus, sull'Atlantico, i Fenici fondarono una città circa 2.700 anni fa. Per gli antichi lì c'era il giardino con le mele d'oro.
+>MLT|Due colonnine di marmo trovate a Malta portano lo stesso testo in fenicio e in greco. Sono servite a decifrare la scrittura dei Fenici.
+>ITA|Palermo la fondarono i Fenici, che la chiamavano Ziz, "fiore". In Sardegna si visita ancora Nora, una loro città in riva al mare.
+>ESP|Cadice la fondarono i Fenici quasi tremila anni fa. È una delle città più antiche dell'Europa occidentale.
+>PRT|A Lisbona, alla foce del Tago, c'era un insediamento dei Fenici. Tra le capitali d'Europa solo Atene è più antica.
+<GRC|In Grecia le città erano dei Greci. Dai Fenici, però, copiarono l'alfabeto.
+<EGY|A Menfi i Fenici avevano un quartiere, ma la città era egizia. Un faraone, racconta Erodoto, li mandò a fare il giro dell'Africa: ci misero tre anni.
+<GBR|A Gibilterra, che è britannica, i Fenici usavano una grotta come santuario. La loro città però era poco lontano, in Spagna.
 @vs-venezia|storia|r|che è stato, almeno in parte, della Repubblica di Venezia|Valgono i paesi di oggi.|Venezia comandò su isole e porti per quasi 800 anni, fino a Napoleone.|ITA HRV SVN *MNE ALB GRC *CYP TUR *RUS|Wikipedia, Stato da Màr
->ITA|Anche Bergamo e Brescia erano di Venezia. Sulle porte delle città c'è ancora il leone con le ali.
->HRV|Dalla Croazia veniva il legno per le navi di Venezia, e anche per i pali su cui è costruita la città.
->SVN|Pirano fu di Venezia per 500 anni. In piazza c'è la statua del violinista Tartini, e in paese si parla anche italiano.
->MNE|Cattaro fu di Venezia per quasi 400 anni. Le sue mura salgono su per la montagna, con 1.350 scalini.
->ALB|A Butrinto e a Scutari ci sono ancora fortezze di Venezia. Per difendere Scutari dai turchi si combatté per anni.
->GRC|Creta fu di Venezia per più di 400 anni, Corfù ancora di più. Corfù non fu mai presa dai turchi, e si vede dalle case.
->CYP|Cipro arrivò a Venezia nel 1489, in eredità da una regina veneziana, Caterina Cornaro. La torre di Otello è a Famagosta.
->TUR|A Costantinopoli Venezia aveva un quartiere tutto suo. E per qualche anno anche Gallipoli, sullo stretto dei Dardanelli.
->RUS|Sul Mar d'Azov, vicino a Rostov, Venezia aveva una colonia: Tana. Ci compravano pelli, pesce e schiavi.
-<MLT|Malta era dei Cavalieri, non di Venezia. Però combatterono insieme contro i turchi, a Lepanto.
-<LBN|A Tiro Venezia aveva un terzo della città, ai tempi delle crociate. Comandava però il re di Gerusalemme.
+>ITA|Anche Bergamo e Brescia erano di Venezia. Le grandi mura di Bergamo le costruirono i veneziani nel Cinquecento.
+>HRV|Dall'Istria e dalla Dalmazia arrivava a Venezia il legno per i pali su cui è costruita. Veniva dall'Istria anche la pietra appoggiata sopra.
+>SVN|Pirano fu di Venezia per 500 anni, dal 1283 al 1797. La piazza porta il nome del violinista Tartini, e in città si parla anche italiano.
+>MNE|Cattaro fu di Venezia per quasi 400 anni. Le sue mura salgono su per la montagna: per arrivare in cima ci sono circa 1.350 scalini.
+>ALB|Scutari era di Venezia, e resistette a un primo assedio dei turchi nel 1474. Cadde cinque anni dopo. A Butrinto c'è ancora una fortezza veneziana.
+>GRC|Creta fu di Venezia per più di 400 anni, Corfù ancora di più. I turchi assediarono Corfù più volte, ma i veneziani li respinsero.
+>CYP|Nel 1489 Venezia convinse la regina di Cipro, la veneziana Caterina Cornaro, a lasciarle l'isola. In cambio le diede la cittadina di Asolo.
+>TUR|Nel 1204 Venezia ebbe Gallipoli, sui Dardanelli, e la tenne una trentina d'anni. Aveva anche un quartiere di Costantinopoli.
+>RUS|Vicino al Mar d'Azov, dove oggi c'è la città di Azov, nel Medioevo i mercanti di Venezia avevano una colonia: Tana.
+<MLT|Malta era dei Cavalieri, non di Venezia. Però combatterono insieme contro i turchi, a Lepanto: Malta mandò tre galee.
+<LBN|Al tempo delle crociate a Venezia fu promesso un terzo della città di Tiro. Ma il regno era quello di Gerusalemme.
 @ms-meraviglie|luoghi|t|che ha, o aveva, una delle sette meraviglie del mondo|Valgono le sette antiche e le sette moderne, scelte nel 2007.|Le sette meraviglie antiche le scelsero i Greci. Quelle moderne le hanno votate milioni di persone, nel 2007.|EGY *IRQ GRC TUR CHN *JOR PER MEX BRA ITA IND|Wikipedia, New 7 Wonders of the World e Seven Wonders of the Ancient World
 >EGY|La Grande Piramide è l'unica delle sette meraviglie antiche ancora in piedi. C'era anche il Faro di Alessandria, che crollò per i terremoti.
 >IRQ|I Giardini pensili di Babilonia erano una delle sette meraviglie. Nessuno ne ha mai trovato i resti: forse non sono mai esistiti.
