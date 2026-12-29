@@ -27357,12 +27357,12 @@
 <ISL|In Islanda i mercanti di Amburgo andavano a comprare pesce secco. Una base dell'Hansa, però, non ci fu mai.
 @lg-corona|parole|t|dove la moneta si chiama corona o scellino|Oggi, non una volta.|Le corone vanno al nord, gli scellini in Africa: li portarono gli inglesi, che poi li abolirono a casa loro.|SWE NOR DNK KEN *CZE *ISL *TZA *UGA *SOM|Wikipedia, Crown e Shilling
 >SWE|La Svezia stampò le prime banconote d'Europa, nel 1661. Oggi in tanti negozi le corone di carta non le vogliono più: solo carta o telefono.
->NOR|Sulle corone norvegesi non ci sono facce, ma il mare: una nave vichinga, un faro, un merluzzo.
+>NOR|Sulle monete norvegesi da venti corone c'è una nave vichinga. Sulle banconote non c'è nessuna faccia, ma il mare: un faro, un merluzzo.
 >KEN|In Kenya gli scellini si mandano col telefono, anche con quelli vecchi a tasti. Lo fanno quasi tutti dal 2007, prima di noi.
->CZE|Sulla corona ceca c'è il leone con due code. Una birra al bar, spesso, costa meno dell'acqua.
+>CZE|La corona ceca è nata nel 1993, quando la Cecoslovacchia si divise in due paesi. Sulle monete c'è un leone con due code.
 >ISL|Sulle monete islandesi ci sono i pesci: merluzzo, delfini, un granchio. È quello che ha dato da mangiare all'isola.
->TZA|Sulle banconote della Tanzania ci sono gli animali: il leone, il rinoceronte, l'elefante e il bufalo.
->UGA|In Uganda c'è una banconota da 50.000 scellini, con i gorilla. Vale poco più di dieci euro.
+>TZA|Sulle banconote della Tanzania ci sono gli animali: bufalo, leone, elefante, rinoceronte. E spesso c'è anche la giraffa.
+>UGA|Sulla banconota ugandese da 50.000 scellini c'è un gorilla di montagna. Nel 2010 i collezionisti l'hanno votata la più bella del mondo.
 >SOM|In Somalia gli scellini valgono così poco che si va a fare la spesa con le mazzette. Molti ormai pagano col telefono.
 >DNK|Alcune monete danesi hanno un buco in mezzo, come una ciambella. L'euro non lo vogliono: hanno votato no nel 2000.
 <AUT|In Austria lo scellino c'era: è sparito nel 2002, con l'euro.
@@ -27371,8 +27371,8 @@
 <GBR|In Inghilterra gli scellini sono spariti nel 1971. Prima ce ne volevano venti per una sterlina.
 @lg-sterlina|parole|r|dove la moneta si chiama lira o sterlina|In inglese è sempre la stessa parola: pound, cioè libbra.|La lira nacque con Carlo Magno: era una libbra d'argento, da dividere in 240 denari.|GBR TUR EGY LBN *SYR *SDN *SSD|Wikipedia, Pound
 >GBR|La sterlina è la moneta più vecchia ancora in uso: ha più di 1.200 anni. In origine valeva una libbra d'argento.
->TUR|La lira turca nel 2005 si è tolta sei zeri. Il giorno prima, un caffè costava più di un milione.
->EGY|Sulla lira egiziana da un lato si legge in arabo, con le moschee, dall'altro in inglese, con i faraoni.
+>TUR|La lira turca nel 2005 si è tolta sei zeri. Un milione di lire vecchie, da un giorno all'altro, diventò una lira sola.
+>EGY|Sulla lira egiziana da un lato ci sono le moschee, dall'altro i faraoni e gli dei antichi. Sulla moneta da una lira c'è la maschera di Tutankhamon.
 >LBN|Dal 2019 la lira libanese ha perso quasi tutto il suo valore. In molti negozi i prezzi sono in dollari.
 >SDN|Il Sudan cambiò la lira col dinaro, e dopo quindici anni tornò alla lira. Questione di politica, non di soldi.
 >SYR|La guerra ha mangiato la lira siriana: per un dollaro ne servivano più di diecimila. Nel 2026 le hanno tolto due zeri.
@@ -27390,10 +27390,10 @@
 >GRC|In Grecia si vota nell'anno in cui si compiono 17 anni.
 >MLT|A Malta nel 2018 hanno abbassato l'età a 16 anni per tutto. Si può anche fare il sindaco.
 >ECU|In Ecuador a 16 anni si può votare, dai 18 si deve.
->NIC|In Nicaragua si vota a 16 anni dagli anni Ottanta: tra chi aveva fatto la rivoluzione c'erano tanti ragazzini.
+>NIC|In Nicaragua si vota a 16 anni, come a Cuba, in Brasile e in Argentina. +
 >IDN|In Indonesia si vota a 17 anni. E se ti sposi prima, voti anche prima.
->PRK|In Corea del Nord si vota a 17 anni, ma sulla scheda c'è un nome solo.
->TLS|A Timor Est si vota a 17 anni. Dopo, il dito si bagna nell'inchiostro, così nessuno vota due volte.
+>PRK|In Corea del Nord si vota a 17 anni, ma sulla scheda c'è un nome solo. I votanti, dicono loro, sono il 99,97 per cento.
+>TLS|Timor Est è un paese giovanissimo: è indipendente dal 2002, e si vota già a 17 anni.
 <DEU|In Germania a 16 anni si vota per i comuni, per alcune regioni e per l'Europa. Per il Parlamento tedesco servono i 18.
 <GBR|In Scozia e in Galles a 16 anni si vota per il parlamento locale. Per quello di Londra, a dicembre 2026, serviva ancora averne 18.
 <BEL|In Belgio a 16 anni si vota per l'Europa. Per il parlamento belga servono i 18.
@@ -27404,93 +27404,93 @@
 >FRA|La prima Dakar partì da Parigi il 26 dicembre 1978. L'aveva inventata un pilota che si era perso nel deserto, in moto.
 >SEN|La Dakar finiva sulla spiaggia del Lago Rosa, vicino a Dakar: un lago salato che certi giorni sembra davvero rosa.
 >MLI|Nel 1986, in Mali, una tempesta di sabbia fece cadere l'elicottero del fondatore della Dakar, Thierry Sabine. Morì con altri quattro.
->NER|In Niger la Dakar attraversava il Ténéré. In mezzo c'era un albero solo, a centinaia di chilometri dagli altri: un camion lo buttò giù.
+>NER|In Niger la Dakar attraversava il Ténéré. Lì c'era l'albero più solo del mondo, a centinaia di chilometri dagli altri: un camion lo buttò giù nel 1973.
 >DZA|Nel 1982 il figlio di Margaret Thatcher, in gara alla Dakar, si perse nel deserto dell'Algeria. Lo ritrovarono dopo sei giorni.
 >MRT|Nel 2008 la Dakar fu annullata il giorno prima della partenza: in Mauritania c'era il rischio di attentati. Da allora non è più tornata lì.
->ARG|Dal 2009 la Dakar si corse in Sud America. A Buenos Aires, alla partenza, andavano a vederla in centinaia di migliaia.
+>ARG|Dal 2009 la Dakar si corse in Sud America, e la prima volta partì e arrivò a Buenos Aires. In Africa era diventato troppo pericoloso.
 >SAU|Dal 2020 la Dakar si corre in Arabia Saudita. Si attraversa anche il Quarto Vuoto, il deserto di sabbia più grande del mondo.
 >ESP|La Dakar partì anche da Granada e da Barcellona. E uno spagnolo, Carlos Sainz, l'ha vinta a 61 anni: è il papà del pilota di Formula 1.
->CHL|In Cile la Dakar attraversava l'Atacama, il deserto più secco del mondo, e una duna altissima che finisce quasi in città, a Iquique.
+>CHL|In Cile la Dakar finiva la tappa buttandosi giù da una duna gigante, sopra la città di Iquique: più di due chilometri in discesa, verso il mare.
 >PER|Nel 2019 la Dakar si corse tutta in Perù: era la prima volta in un paese solo. Quasi tutta sabbia.
 >BOL|In Bolivia la Dakar passò sul Salar de Uyuni, a 3.600 metri: una distesa di sale bianca, dove si perde il senso delle distanze.
->MAR|In Marocco la Dakar affrontava le pietre dell'Atlante, prima di arrivare alla sabbia.
->LBY|La Dakar passò dalla Libia per la prima volta nel 1989. Ci tornò più volte, per le sue dune enormi.
+>MAR|Nel 2006 e nel 2007 la Dakar partiva da Lisbona, attraversava il mare e sbarcava in Marocco. Da lì cominciava l'Africa.
+>LBY|La Dakar passò dalla Libia per la prima volta nel 1989. Ci tornò altre volte.
 >TUN|Nel 2003 la Dakar partì da Marsiglia, prese la nave e ripartì dalla Tunisia. Il traguardo era in Egitto, sul Mar Rosso.
 >EGY|Nel 2000 la Dakar partì da Dakar e finì al Cairo, sotto le piramidi. Quell'anno il nome era giusto al contrario.
 >ZAF|Nel 1992 il traguardo della Dakar era a Città del Capo: tutta l'Africa, da cima a fondo.
->PRT|Nel 2006 e nel 2007 la Dakar partì da Lisbona. Pioggia e fango, tre giorni prima del deserto.
+>PRT|Nel 2006 e nel 2007 la Dakar partì da Lisbona. Doveva farlo anche nel 2008, ma la annullarono il giorno prima.
 >BFA|La Dakar passò più volte dal Burkina Faso, quando si chiamava ancora Alto Volta.
->CIV|Nel 1984 la Dakar allungò il giro fino in Costa d'Avorio: dopo la sabbia, la foresta.
->GIN|La Dakar passò dalla Guinea: strade rosse, guadi e fango invece delle dune.
->SLE|Nel 1984 la Dakar arrivò fino in Sierra Leone. Fu il giro più a sud, prima di quello del 1992.
+>CIV|Nel 1984 la Dakar allungò il giro fino in Costa d'Avorio. Poi risalì verso il Senegal passando da Guinea e Sierra Leone.
+>GIN|La Dakar passò dalla Guinea nel 1984, l'anno in cui allungò il giro anche in Costa d'Avorio e Sierra Leone.
+>SLE|Nel 1984 la Dakar arrivò fino in Sierra Leone, lontano dal deserto. Poi tornò su, verso il Senegal.
 >TCD|La Dakar attraversò il Ciad nel 1992, andando da Parigi a Città del Capo.
 >CAF|La Repubblica Centrafricana vide la Dakar una volta sola, nel 1992. Correvano verso Città del Capo.
->CMR|Nel 1992 la Dakar attraversò il Camerun, tra piste di terra e foresta.
->GAB|In Gabon la Dakar passò nel 1992, in mezzo alla foresta. Le auto affondavano nel fango.
+>CMR|Il Camerun vide passare la Dakar nel 1992, quando il traguardo non era in Senegal ma a Città del Capo.
+>GAB|In Gabon la Dakar passò nel 1992, attraversando l'equatore. Il traguardo era a Città del Capo.
 >COG|Nel 1992, a Pointe-Noire, in Congo, la Dakar salì su una nave: così saltava un pezzo di strada fino in Angola.
->AGO|In Angola la Dakar passò nel 1992, in una pausa della guerra civile.
->NAM|In Namibia la Dakar passò nel 1992: strade di ghiaia lisce, si correva fortissimo.
->PRY|Nel 2017 la Dakar partì da Asunción, in Paraguay, con quaranta gradi.
+>AGO|In Angola la Dakar arrivò in nave, nel 1992: sbarcò a Lobito, e poi via verso Città del Capo.
+>NAM|La Namibia, nel 1992, fu l'ultimo paese prima del traguardo: quell'anno la Dakar finiva in Sudafrica.
+>PRY|Nel 2017 la Dakar partì da Asunción, in Paraguay. Passò dalla Bolivia e finì a Buenos Aires.
 <BRA|In Brasile la Dakar non è mai passata, anche se ha girato mezzo Sud America.
 <JOR|In Giordania la Dakar doveva passare nel 2021. Poi arrivò il Covid, e restò tutta in Arabia.
 <ITA|In Italia la Dakar non è mai passata. Ma gli italiani l'hanno vinta più volte in moto, con Orioli e Meoni.
 @ft-sangiovanni|feste|t|dove si accendono i falò per san Giovanni o per la notte di mezza estate|Tra il 20 e il 24 giugno, più o meno. Contano i paesi raccontati da Wikipedia.|È la notte più corta dell'anno. I falò ci sono da prima della Chiesa, che ci ha messo sopra san Giovanni.|ITA ESP PRT FRA SWE FIN NOR DNK EST LVA LTU POL UKR BLR RUS DEU AUT IRL GBR *BEL *GRC *BGR *ROU *HUN *SRB *SVN *HRV *CZE *SVK *ALB *MLT *CAN *BRA *PRY *USA|Wikipedia, Midsummer
 >ITA|San Giovanni è il patrono di Firenze, Torino e Genova: fuochi in piazza e in cielo. In quella notte si raccolgono le noci per il nocino.
->ESP|Ad Alicante, per san Giovanni, bruciano statue di cartapesta alte come palazzi. Poi i pompieri bagnano tutti con gli idranti.
+>ESP|Ad Alicante, per san Giovanni, costruiscono per le strade grandi statue colorate. Cinque giorni dopo le bruciano tutte, dopo una cascata di fuochi d'artificio.
 >PRT|A Porto, la notte di san Giovanni, ci si dà martellate in testa per strada. Il martello è di plastica e fischia.
 >FRA|In Francia i falò di san Giovanni si fanno ancora nei paesi. Sui Pirenei gli uomini scendono dalle montagne con le torce accese.
->SWE|In Svezia si balla attorno a un palo di fiori facendo le rane. Le ragazze mettono sette fiori sotto il cuscino per sognare il futuro marito.
->FIN|In Finlandia le città si svuotano: tutti in riva al lago, con sauna e falò sull'acqua. Il sole quasi non tramonta.
->NOR|Ad Ålesund, in Norvegia, costruiscono una torre di casse di legno alta come un palazzo, e la bruciano in mare.
+>SWE|In Svezia, a fine giugno, si balla e si canta attorno a un palo coperto di foglie e fiori. È la festa più importante dopo Natale.
+>FIN|In Finlandia le città si svuotano: tutti in campagna, con sauna e falò. Le ragazze mettono sette fiori sotto il cuscino, per sognare il futuro marito.
+>NOR|Ad Ålesund i ragazzi costruiscono senza gru una torre di bancali di legno, su un isolotto, e la bruciano. Nel 2016 era alta 47 metri: un record.
 >DNK|In Danimarca sul falò si mette una strega di paglia. Si dice che voli via verso una montagna in Germania.
->EST|In Estonia si salta il fuoco per avere fortuna. Le coppie vanno nel bosco a cercare il fiore della felce, che non esiste.
->LVA|In Lettonia si passa la notte svegli, con una corona di foglie di quercia, birra e formaggio. E qualcuno, all'alba, corre nudo.
->LTU|In Lituania chi si chiama Giovanni, quella notte, trova la porta di casa decorata di foglie di quercia.
->POL|In Polonia le ragazze mettono nel fiume corone di fiori con una candela. Chi la ripesca, dice la tradizione, le sposerà.
->UKR|In Ucraina le coppie saltano il falò tenendosi per mano. Se le mani non si staccano, l'amore durerà.
+>EST|In Estonia san Giovanni è una delle feste più grandi. Già nel 1578 un cronista si lamentava: la gente preferiva i falò alla chiesa.
+>LVA|In Lettonia si passa la notte svegli, con corone di foglie di quercia, birra e formaggio. A Kuldīga c'è chi attraversa il ponte correndo nudo.
+>LTU|In Lituania, a mezzanotte, si cerca nel bosco il fiore della felce, che non esiste. All'alba ci si lava la faccia con la rugiada.
+>POL|In Polonia le ragazze mettono nel fiume corone di fiori con una candela. A Cracovia ne hanno fatto una festa enorme, che si chiama Wianki: corone.
+>UKR|In Ucraina le coppie saltano insieme il falò. Le ragazze lasciano una corona di fiori sul fiume: se resta a galla, porta fortuna.
 >BLR|In Bielorussia è la notte di Kupala: si cerca nel bosco il fiore della felce, che nessuno ha mai trovato.
->RUS|In Russia la notte di Ivan Kupala ci si bagna nei fiumi e si salta il fuoco. In certi posti si tirano secchiate d'acqua ai passanti.
->DEU|In Baviera i falò si accendono in cima alle montagne: di notte si vede tutta la catena illuminata.
->AUT|In Austria, attorno al solstizio, i fuochi sulle montagne disegnano croci, cuori e animali. In Tirolo è Patrimonio UNESCO.
->IRL|In Irlanda i falò della vigilia di san Giovanni si fanno soprattutto a ovest. La cenere, una volta, si spargeva nei campi.
+>RUS|In Russia la notte di Ivan Kupala ci si bagna nei fiumi e si salta il fuoco. Le ragazze leggono il futuro in una corona di fiori che va via sull'acqua.
+>DEU|Nel 1653 a Norimberga il comune vietò i falò di san Giovanni: troppo vino, troppi salti sul fuoco. La gente li fa ancora oggi.
+>AUT|In Austria, per il solstizio, trenta navi scendono il Danubio in fila, tra falò, vigne illuminate e fuochi d'artificio.
+>IRL|In Irlanda i falò di san Giovanni si fanno soprattutto a ovest. Un tizzone spento si portava a casa e si gettava nel campo: portava fortuna.
 >GBR|In Cornovaglia accendono i falò uno dopo l'altro, da una collina all'altra. A Stonehenge, invece, si aspetta l'alba in migliaia.
->BEL|In Belgio i fuochi di san Giovanni si accendono ancora in alcuni paesi. Attorno si balla e si beve birra.
->GRC|In Grecia sul falò di san Giovanni si bruciano le corone di fiori del Primo maggio. Poi lo si salta tre volte.
+>BEL|In Belgio la notte di mezza estate si festeggia nelle Fiandre. +
+>GRC|In Grecia sul falò di san Giovanni si bruciano le corone di fiori del Primo maggio. Poi ci si salta sopra, con musica e balli.
 >BGR|In Bulgaria, per san Giovanni, si raccolgono le erbe all'alba: ne servono 77 e mezza, per tutte le malattie più una senza nome.
->ROU|In Romania è la notte delle Sânziene, fate buone. Le ragazze tirano corone di fiori gialli sul tetto: se restano su, ci si sposa.
->HUN|In Ungheria le ragazze saltavano il fuoco di san Giovanni mentre gli altri guardavano: da come saltavi, capivano chi avresti sposato.
+>ROU|In Romania è la notte delle Sânziene, fate buone. Le ragazze tirano corone di fiori gialli sul tetto: se restano su, sarà un anno ricco.
+>HUN|In Ungheria le ragazze saltavano il fuoco di san Giovanni, e i ragazzi stavano a guardare. Una volta tutto giugno si chiamava "mese di san Giovanni".
 >SRB|In Serbia san Giovanni si festeggia il 7 luglio. Si dice che il sole, quel giorno, si fermi tre volte per la meraviglia.
 >SVN|In Slovenia è la notte di Kres. Se tieni in tasca i semi della felce, capisci che cosa dicono gli animali.
->HRV|In Croazia la notte di san Giovanni si saltano i falò. A Karlovac due rive del fiume fanno a gara a chi fa il più grande.
->CZE|In Cechia le ragazze raccoglievano nove fiori diversi, li mettevano sotto il cuscino e sognavano il futuro marito.
->SVK|In Slovacchia i falò di san Giovanni si accendono sulle colline. I ragazzi facevano roteare scope in fiamme.
+>HRV|In Croazia la notte di san Giovanni si saltano i falò. A Karlovac due quartieri, sulle due rive del fiume, fanno a gara a chi fa il più grande.
+>CZE|In Cechia le ragazze raccoglievano nove fiori diversi, in silenzio, e li mettevano sotto il cuscino: così sognavano il futuro marito.
+>SVK|In Slovacchia i falò si accendono sulle colline sopra i paesi. I ragazzi ci saltano sopra, cantando.
 >ALB|Un frate tedesco raccontò i falò di san Giovanni degli albanesi già nel 1482.
->MLT|A Malta san Giovanni era una delle feste più grandi dei Cavalieri: era il loro patrono. Si accendevano i fuochi davanti alle case.
+>MLT|San Giovanni era il patrono dei Cavalieri di Malta. A lui è dedicata la cattedrale della capitale, La Valletta. +
 >CAN|In Québec il 24 giugno è festa nazionale: concerti e falò enormi, tutti vestiti di blu e bianco.
 >BRA|In Brasile giugno è un mese di feste: falò, balli di campagna, mais e vestiti a quadri con le toppe. E lì è inverno.
 >PRY|In Paraguay, per san Giovanni, camminano a piedi nudi sulle braci. E si gioca a calcio con una palla infuocata.
 >USA|A Porto Rico, la notte di san Giovanni, si va in spiaggia e a mezzanotte ci si butta in mare all'indietro. Più volte, per scacciare la sfortuna.
-<ISL|In Islanda i falò si fanno a Capodanno. Per san Giovanni, dice la leggenda, le mucche parlano.
+<ISL|In Islanda i falò si fanno a Capodanno. Per san Giovanni, dice la leggenda, le mucche parlano e le foche diventano persone.
 @ft-valpurga|feste|t|dove il 30 aprile è la notte delle streghe|È la notte di Valpurga. Contano i paesi dell'elenco di Wikipedia.|Si diceva che le streghe volassero a ballare su una montagna. Per tenerle lontane si accendevano grandi fuochi.|DEU CZE SWE FIN EST *LVA *LTU *NLD *SVK *SVN *HUN *AUT|Wikipedia, Walpurgis Night
->DEU|Le streghe tedesche si trovavano sul monte Brocken. Oggi ci salgono migliaia di persone, travestite da streghe e diavoli.
+>DEU|Le streghe tedesche si trovavano sul monte Brocken, a ballare col diavolo. Goethe ci ha messo una scena del suo Faust.
 >CZE|In Cechia il 30 aprile bruciano una strega di paglia in cima a una collina. Se il fumo è nero, dicono: ecco che vola via.
->SWE|In Svezia accendono falò e cantano alla primavera. A Uppsala gli studenti scendono il fiume su zattere costruite da loro, e affondano.
->FIN|A Helsinki la sera del 30 aprile gli studenti mettono un berretto bianco a una statua. Poi tutti in strada, con frittelle e spumante.
+>SWE|In Svezia accendono falò e cantano alla primavera. A Uppsala gli studenti scendono il fiume, cascate comprese, su zattere costruite da loro.
+>FIN|A Helsinki la sera del 30 aprile gli studenti mettono un berretto bianco a una statua. Poi tutti in strada, con ciambelle e spumante.
 >EST|In Estonia il 30 aprile si gira per la città vestiti da strega. A Tartu gli studenti fanno festa fino all'alba.
->LVA|In Lettonia, quella notte, si proteggevano le stalle con rami di sorbo: le streghe rubavano il latte alle mucche.
+>LVA|In Lettonia si credeva nelle streghe della notte. Non erano donne vere, ma spiriti: vivevano nei cimiteri e nei laghi.
 >LTU|In Lituania c'è addirittura una Collina delle Streghe, vicino al mare: un bosco pieno di streghe e diavoli scolpiti nel legno.
->NLD|Sull'isola olandese di Texel il 30 aprile bruciano mobili vecchi e legna, a decine di falò: scacciano il freddo, più che le streghe.
->SVK|In Slovacchia le streghe si temevano anche a dicembre. Il 30 aprile però si accendevano fuochi, e si piantava l'albero di maggio.
+>NLD|Sull'isola olandese di Texel ogni paese accende il suo falò, e c'è chi ci cuoce le patate. Serve a scacciare il freddo, più che le streghe.
+>SVK|Anche in Slovacchia la notte del 30 aprile è quella delle streghe. +
 >SVN|In Slovenia il 30 aprile si accendono grandi falò sulle colline. Oggi più per il Primo maggio che per le streghe.
 >HUN|In Ungheria appendevano rami di sambuco alle case, perché le streghe non entrassero.
->AUT|In Austria il 30 aprile è la notte degli scherzi: spariscono cancelli, zerbini e panchine, e si ritrovano in giro per il paese.
+>AUT|In certi paesi dell'Austria è la "notte inquieta": si fanno scherzi ai vicini, e si svelano gli amori segreti.
 <GBR|Nel Regno Unito la notte delle streghe è Halloween. Il 30 aprile, a Edimburgo, si accendono invece i fuochi di Beltane.
 <ITA|In Italia le streghe si trovavano a Benevento, sotto un noce. Ma il 30 aprile non è la loro festa.
 @ft-lucia|feste|t|dove santa Lucia è una festa sentita|Il 13 dicembre. Contano i paesi raccontati da Wikipedia.|Il vecchio calendario era sbagliato, e il 13 dicembre cadeva proprio nella notte più lunga: per questo Lucia porta la luce.|SWE ITA NOR DNK FIN HRV HUN *MLT *LCA *ESP *VEN *CZE *DEU *AUT|Wikipedia, Saint Lucy's Day
 >SWE|La mattina del 13 dicembre, in Svezia, una ragazza entra al buio con una corona di candele in testa e porta i dolci allo zafferano.
 >ITA|A Verona, Bergamo e Brescia i regali li porta santa Lucia, con l'asinello. Guai a farsi trovare svegli: ti tira la cenere negli occhi.
->NOR|In Norvegia, la notte di santa Lucia, nessuno doveva lavorare. Se no arrivava Lussi, una strega, giù dal camino.
->DNK|In Danimarca la prima processione di santa Lucia si fece nel 1944, sotto i nazisti: portare la luce era una protesta silenziosa.
+>NOR|In Norvegia, la notte di santa Lucia, guai a lavorare: arrivava Lussi, una strega, a punirti. E nelle stalle, si diceva, gli animali parlavano.
+>DNK|In Danimarca la prima processione di santa Lucia si fece nel 1944, sotto i nazisti. L'idea veniva dalla Svezia: portare luce in anni bui.
 >FIN|In Finlandia ogni anno votano la Lucia del paese. Con la corona di candele scende la scalinata della cattedrale di Helsinki.
 >HRV|In Croazia il giorno di santa Lucia si semina il grano in un piattino. A Natale è verde, e ci si mette in mezzo una candela.
 >HUN|In Ungheria da santa Lucia a Natale si costruiva uno sgabello, un pezzo al giorno. Salendoci sopra in chiesa, riconoscevi le streghe.
@@ -27498,56 +27498,56 @@
 >LCA|È l'unico paese del mondo con il nome di una donna vera: santa Lucia. Il 13 dicembre è la festa nazionale, piena di lanterne.
 >ESP|A Mollerussa, in Spagna, per santa Lucia fanno una gara di vestiti di carta. Lucia è la patrona delle sarte.
 >VEN|A Mucuchíes, sulle Ande del Venezuela, santa Lucia è la patrona del paese.
->CZE|In Cechia, il 13 dicembre, giravano le Lucie: donne in bianco con un becco lungo di legno. Controllavano che nessuno filasse.
->DEU|In Baviera, a Fürstenfeldbruck, i bambini costruiscono casette di carta, ci mettono una candela e le lasciano andare sul fiume.
->AUT|In Austria, per santa Lucia, si piantava il grano in una ciotola: se a Natale era alto, il raccolto sarebbe stato buono.
+>CZE|In Cechia, il 13 dicembre, giravano le Lucie: donne in bianco con un becco lungo. Controllavano che nessuna filasse.
+>DEU|A Fürstenfeldbruck, in Baviera, i bambini costruiscono casette di carta, ci mettono una candela e le lasciano al fiume. Così ringraziano per un'alluvione evitata nel Settecento.
+>AUT|Nel Burgenland, in Austria, gira la Lutzelfrau: una figura mascherata che apre la porta e lancia i dolci ai bambini.
 @ft-patrizio|feste|t|dove san Patrizio si festeggia con una parata o una grande festa|Il 17 marzo. Contano i paesi raccontati da Wikipedia.|Gli irlandesi sono partiti per tutto il mondo e si sono portati dietro il patrono, il verde e la birra.|IRL GBR USA CAN AUS NZL ARG DEU *JPN *KOR *MLT *NOR *RUS *ESP *CHE *MEX *LTU *MYS *ZAF *BIH|Wikipedia, Saint Patrick's Day
 >IRL|San Patrizio non era irlandese: era nato in Gran Bretagna, e in Irlanda ci arrivò come schiavo, rapito dai pirati.
->GBR|In Irlanda del Nord il 17 marzo è festa. A Londra la parata finisce in Trafalgar Square.
+>GBR|In Irlanda del Nord il 17 marzo è festa. A Londra si fa festa in Trafalgar Square.
 >USA|A Chicago, per san Patrizio, colorano di verde un fiume intero. La polverina è arancione, e la ricetta è segreta.
->CAN|A Montreal la parata di san Patrizio si fa ogni anno dal 1824. In mezzo alla neve, spesso.
->AUS|In Australia san Patrizio si festeggia dai tempi dei galeotti irlandesi. A loro, quel giorno, il governatore dava doppia razione.
->NZL|La Nuova Zelanda è il paese dove il 17 marzo arriva prima. Ad Auckland la Sky Tower diventa verde.
+>CAN|A Montreal la parata di san Patrizio si fa ogni anno dal 1824. C'è un trifoglio perfino sulla bandiera della città.
+>AUS|In Australia nel 1795 festeggiarono san Patrizio insieme i galeotti irlandesi e chi comandava la colonia, cattolici e protestanti.
+>NZL|Ad Auckland, per san Patrizio, la Sky Tower diventa verde. Dal 1878 al 1955 in Nuova Zelanda quel giorno era proprio festa.
 >ARG|A Buenos Aires, per san Patrizio, chiudono una strada del centro e si balla fino al mattino. In Argentina vive la quinta comunità irlandese del mondo.
 >DEU|A Monaco di Baviera la parata di san Patrizio si fa dal 1996. Con la birra, lì, erano già pratici.
->JPN|A Tokyo la prima parata di san Patrizio è del 1992. Sfilano giapponesi con il kilt e i cani lupo irlandesi.
->KOR|A Seul gli irlandesi festeggiano san Patrizio dal 1976. Si balla per strada, con le cornamuse.
+>JPN|A Tokyo la prima parata di san Patrizio è del 1992: sfilarono in sessanta. Oggi arrivano migliaia di persone.
+>KOR|A Seul gli irlandesi festeggiano san Patrizio dal 1976. Oggi la festa è in strada, aperta a tutti.
 >MLT|A Malta san Patrizio lo portarono i soldati irlandesi dell'esercito inglese. Oggi si festeggia nei pub di San Giuliano.
->NOR|A Oslo la parata di san Patrizio si fa dal 2000. Si vedono sfilare vichinghi vestiti di verde.
+>NOR|A Oslo la parata di san Patrizio si fa dal 2000. L'hanno voluta gli irlandesi che vivono lì.
 >RUS|A Mosca la prima parata di san Patrizio è del 1992, poco dopo la fine dell'Unione Sovietica.
->ESP|In Galizia, nel nord della Spagna, san Patrizio lo sentono un po' loro: hanno le cornamuse e si dicono celti.
->CHE|In Svizzera san Patrizio si festeggia nei pub irlandesi. A Zurigo ce n'è uno costruito in Irlanda e portato lì a pezzi.
+>ESP|In Spagna le feste più grandi per san Patrizio sono a Madrid, Barcellona, La Coruña e Benidorm. Ma ormai lo festeggiano anche nei paesi piccoli.
+>CHE|In Svizzera gli studenti cominciano la sera prima, con feste in casa: si porta da bere e ci si veste di verde. Le più famose sono a Zurigo.
 >MEX|Il Messico ricorda il battaglione San Patrizio: irlandesi che nel 1846 lasciarono l'esercito americano per combattere con i messicani.
 >LTU|A Vilnius, il 17 marzo, colorano di verde il fiume Vilnia, come a Chicago.
->MYS|A Kuala Lumpur c'è un club di san Patrizio dal 1925. Ogni anno fanno un gran ballo, elegantissimo.
+>MYS|A Kuala Lumpur c'è un club di san Patrizio dal 1925. Ogni anno fa un gran ballo, uno dei più grandi fuori dall'Irlanda.
 >BIH|A Sarajevo c'è una piccola comunità irlandese che organizza ogni anno la festa di san Patrizio.
->ZAF|In Sudafrica gli irlandesi arrivarono nell'Ottocento, molti come soldati o in cerca d'oro. San Patrizio lo festeggiano ancora.
+>ZAF|In Sudafrica vivono tanti discendenti di irlandesi. +
 @ft-ringraziamento|feste|t|dove si festeggia un Giorno del Ringraziamento|Date diverse, anche senza tacchino. Contano i paesi raccontati da Wikipedia.|Nasce per dire grazie del raccolto. Gli americani ci hanno aggiunto tacchino, football e shopping.|USA CAN JPN NLD DEU *LBR *LCA *GRD *BRA *AUS *GBR|Wikipedia, Thanksgiving
->USA|Ogni anno il presidente degli Stati Uniti "grazia" un tacchino, che finisce in una fattoria. Gli altri 46 milioni no.
+>USA|Ogni anno il presidente degli Stati Uniti "grazia" un tacchino, che finisce in una fattoria. Agli altri, e sono milioni, va peggio.
 >CAN|In Canada il Ringraziamento è a ottobre, non a novembre: fa freddo prima, e il raccolto finisce prima.
->JPN|In Giappone il 23 novembre si ringraziano i lavoratori. I bambini portano disegni ai poliziotti e ai pompieri.
+>JPN|In Giappone il 23 novembre si ringraziano i lavoratori. I bambini preparano biglietti e regalini per poliziotti, pompieri e infermieri.
 >NLD|A Leida, in Olanda, i padri pellegrini vissero undici anni prima di partire per l'America. Il giorno del Ringraziamento si trovano in una chiesa.
->DEU|In Germania si ringrazia per il raccolto in ottobre. In chiesa si portano zucche, pane e una corona fatta di spighe.
->LBR|La Liberia fu fondata da schiavi liberati tornati dall'America. Il Ringraziamento se lo portarono dietro: pollo e casseruola di fagiolini.
->LCA|A Saint Lucia il Ringraziamento è il primo lunedì di ottobre. In origine si ringraziava se non era passato un uragano.
+>DEU|In Germania si ringrazia per il raccolto la prima domenica di ottobre. Le chiese si riempiono di zucche, frutta e spighe.
+>LBR|La Liberia fu fondata da schiavi liberati, arrivati dall'America. Il Ringraziamento se lo portarono dietro: pollo piccante e manioca, al posto del tacchino.
+>LCA|A Saint Lucia il Ringraziamento è il primo lunedì di ottobre: una settimana prima dei canadesi, quasi due mesi prima degli americani.
 >GRD|A Grenada il 25 ottobre si ringrazia per lo sbarco americano del 1983. I soldati raccontarono del tacchino, e la gente glielo cucinò.
 >BRA|In Brasile il Ringraziamento lo volle un ambasciatore, tornato incantato dagli Stati Uniti. Pochi se ne ricordano.
->AUS|Sull'isola di Norfolk, in Australia, il Ringraziamento lo portarono i balenieri americani. Si festeggia con torta di zucca e di banane.
->GBR|In Inghilterra in autunno si ringrazia per il raccolto: a scuola i bambini portano cibo in scatola, da regalare ai poveri.
+>AUS|Sull'isola di Norfolk, in Australia, un commerciante addobbò la chiesa per il Ringraziamento: voleva attirare i balenieri americani. La festa è rimasta.
+>GBR|In Inghilterra in autunno si ringrazia per il raccolto. A scuola e in chiesa si porta da mangiare, e poi si regala ai poveri.
 @ft-innocenti|feste|t|dove gli scherzi si fanno il 28 dicembre invece del primo aprile|È il giorno dei Santi Innocenti.|Chi ci casca è un "innocente". I giornali, quel giorno, pubblicano una notizia falsa.|ESP MEX ARG COL CHL PER VEN ECU *BOL *PRY *URY *CUB *GTM *HND *SLV *NIC *CRI *PAN *DOM *PHL|Wikipedia, Massacre of the Innocents
 >ESP|A Ibi, in Spagna, il 28 dicembre un gruppo di uomini prende il comando del paese per un giorno, a colpi di uova e farina.
 >MEX|In Messico il 28 dicembre non prestare soldi a nessuno: per tradizione, quel giorno, chi li chiede può non restituirli.
 >ARG|In Argentina il 28 dicembre, a chi ci casca, si dice: "Che l'innocenza ti aiuti!"
->COL|In Colombia il 28 dicembre i giornali si inventano una notizia. E a fine scherzo si dice: "Passala per innocente".
->CHL|In Cile, a chi casca in uno scherzo il 28 dicembre, gridano: "È caduto per innocente!"
->PER|In Perù lo scherzo del 28 dicembre è un classico anche in TV: i telegiornali ci mettono una notizia inventata.
->VEN|In Venezuela il 28 dicembre girano i Pazzi: gruppi in maschera che ballano, scherzano e chiedono soldi per strada.
+>COL|In Colombia il 28 dicembre giornali, radio e TV si inventano una notizia. La smentita arriva il giorno dopo.
+>CHL|In Cile il 28 dicembre a chi ci casca si dice: "Caíste por inocente", ci sei caduto da innocente. +
+>PER|Anche in Perù la data degli scherzi è quella spagnola, il 28 dicembre. +
+>VEN|A Sanare, in Venezuela, il 28 dicembre girano gli Zaragozas: in maschera, con vestiti di tutti i colori, ballano dall'alba.
 >ECU|In Ecuador gli scherzi cominciano il 28 dicembre e durano fino al 6 gennaio, con sfilate in maschera.
 >PRY|In Paraguay il pesce d'aprile arriva con quattro mesi di anticipo. +
 >GTM|In Guatemala il 28 dicembre meglio non credere a niente. +
 >HND|In Honduras il giorno degli scherzi cade tra Natale e Capodanno. +
->SLV|Ad Antiguo Cuscatlán, nel Salvador, il 28 dicembre c'è una grande sfilata di carri e pagliacci.
->CRI|In Costa Rica gli scherzi del 28 dicembre cadono in piena festa: a San José ci sono le giostre e le corride senza sangue.
+>SLV|Ad Antiguo Cuscatlán, nel Salvador, il 28 dicembre è la festa del patrono: arrivano da tutto il paese con carri e ceste piene di statuine di bambini.
+>CRI|Anche in Costa Rica la data degli scherzi è quella spagnola, il 28 dicembre. +
 >PHL|Le Filippine furono spagnole per tre secoli, e il giorno degli scherzi è rimasto quello. +
 >URY|Anche in Uruguay la data è quella spagnola, il 28 dicembre. +
 >CUB|Anche a Cuba la data degli scherzi è quella spagnola, il 28 dicembre. +
@@ -27558,113 +27558,112 @@
 <BRA|In Brasile gli scherzi si fanno il primo aprile, come da noi: è il "giorno della bugia". Lì arrivarono i portoghesi, non gli spagnoli.
 <PRT|In Portogallo gli scherzi si fanno il primo aprile, come da noi: è il "giorno della bugia".
 @ft-morti|feste|t|dove il 2 novembre è festa e non si lavora|È il giorno dei morti.|Da noi si va al cimitero, ma il 2 novembre è un giorno di lavoro. Altrove si sta a casa.|BRA ECU BOL LTU *AGO *SLV *URY *HTI *TLS *VAT|Wikipedia, All Souls' Day e feste nazionali
->BRA|In Brasile il 2 novembre si va al cimitero con i fiori. Si dice che quel giorno piova sempre: sono le lacrime dei morti.
+>BRA|In Brasile il 2 novembre si va al cimitero e in chiesa, con fiori e candele. E si sta a casa dal lavoro.
 >ECU|In Ecuador il 2 novembre si beve la colada morada, viola di mais nero e frutti di bosco, con bamboline di pane.
->BOL|In Bolivia si prepara la tavola per i morti con i loro piatti preferiti. Una settimana dopo, c'è chi porta in chiesa teschi veri con gli occhiali.
+>BOL|In Bolivia si prepara un altare per i morti, con pani a forma di bambino. Una settimana dopo c'è chi mette corone di fiori su teschi veri.
 >LTU|In Lituania il 2 novembre i cimiteri diventano un mare di candele. È festa dal 2020.
->AGO|In Angola il 2 novembre si puliscono le tombe e si mangia insieme. È rimasto dai portoghesi.
->SLV|Nel Salvador il 2 novembre si dipingono le croci di colori vivaci, e si mangiano dolci di zucca e di mais.
->URY|In Uruguay il 2 novembre è festa, ma lo chiamano solo "giorno dei defunti": lo stato è separato dalla Chiesa dal 1919.
->HTI|A Haiti il 2 novembre comanda Baron Samedi, spirito del cimitero, col cilindro e gli occhiali da sole. Si balla tra le tombe.
->TLS|A Timor Est il 2 novembre quasi tutti tornano al paese per portare fiori e candele alle tombe di famiglia.
->VAT|In Vaticano il 2 novembre gli uffici sono chiusi. Il papa, di solito, va a dire messa in un cimitero.
+>AGO|In Angola il 2 novembre è festa: è un'abitudine rimasta dai portoghesi, che se ne andarono nel 1975.
+>SLV|Nel Salvador il 2 novembre si puliscono e si dipingono le tombe. Fuori dal cimitero si comprano sfoglie fritte e zucca al miele.
+>URY|In Uruguay lo stato ha tolto i nomi religiosi alle feste: il Natale si chiama "giorno della famiglia". Il 2 novembre, però, è rimasto.
+>HTI|A Haiti il 2 novembre comanda Baron Samedi, spirito del cimitero, col cilindro e gli occhiali scuri. È la festa degli spiriti dei morti.
+>TLS|A Timor Est, paese cattolicissimo, si sta a casa due giorni di fila: per i santi e per i morti.
+>VAT|In Vaticano il 2 novembre gli uffici sono chiusi. Il papa, quel giorno, dice messa per tutti i morti.
 <MEX|In Messico il giorno dei morti è la festa più famosa, con teschi di zucchero e fiori arancioni. Ma per la legge si lavora.
-<PHL|Nelle Filippine le famiglie dormono al cimitero. Ma il giorno di festa sicuro è il primo novembre.
+<PHL|Nelle Filippine le famiglie passano la giornata al cimitero. Ma il giorno di festa sicuro è il primo novembre.
 <ITA|In Italia il 2 novembre si lavora. Al cimitero si va soprattutto il giorno prima, che è festa.
 @ft-corpus|feste|r|dove il Corpus Domini è ancora festa e non si lavora|Il giovedì, sessanta giorni dopo Pasqua. Vale anche se è festa solo in una parte del paese.|In Italia era festa fino al 1977. Poi è stato spostato alla domenica, per lavorare un giorno in più.|AUT POL PRT DEU ESP BRA HRV *CHE *COL *BOL *DOM *LIE *MCO *SMR *VAT *GRD *HTI *TTO *LCA *SYC *GNQ *TLS *BIH|Wikipedia, Corpus Christi
->AUT|In Austria, per il Corpus Domini, la processione si fa anche in barca, sui laghi del Salzkammergut.
->POL|A Łowicz, in Polonia, per il Corpus Domini tutti si mettono i vestiti a righe di tutti i colori. Poi, ponte lungo.
+>AUT|A Hallstatt, in Austria, la processione del Corpus Domini si fa in barca, sul lago. Succede dal 1623.
+>POL|A Łowicz, in Polonia, alla processione del Corpus Domini si sfila con i vestiti tradizionali a righe colorate. Poi, ponte lungo.
 >PRT|In Portogallo tolsero la festa durante la crisi, nel 2013. Dopo tre anni la gente se l'è ripresa.
 >DEU|In Germania è festa solo dove ci sono molti cattolici. A Colonia la processione si fa in nave, sul Reno.
->ESP|A Toledo, per il Corpus Domini, portano in giro un ostensorio alto tre metri, fatto anche con l'oro di Colombo.
+>ESP|A Toledo portano in giro un ostensorio d'oro e d'argento alto quasi tre metri. Dentro, si racconta, c'è il primo oro portato da Colombo.
 >BRA|In Brasile, per il Corpus Domini, le strade si coprono di tappeti di segatura colorata. La processione ci passa sopra.
->HRV|In Croazia il Corpus Domini è festa dal 2001. Le bambine vestite di bianco lanciano petali.
->CHE|In Svizzera dipende dal cantone. A Appenzell si sfila in costume e la strada è decorata con betulle.
+>HRV|In Croazia il Corpus Domini ha tanti nomi. In certi paesi si chiama Brašančevo, da una parola che vuol dire farina: quella dell'ostia.
+>CHE|In Svizzera dipende da dove vivi: a Lucerna e in Ticino il Corpus Domini è festa, a Zurigo si lavora.
 >COL|In Colombia il Corpus Domini si sposta sempre al lunedì: così il ponte è assicurato, per legge.
->DOM|Nella Repubblica Dominicana il Corpus Domini è festa di giovedì, e non si può spostare come le altre.
->SMR|A San Marino per il Corpus Domini sfilano anche i due Capitani Reggenti, che comandano per sei mesi.
->VAT|Fu un papa a inventare il Corpus Domini, nel 1264, dopo il miracolo di Bolsena: un'ostia che sanguinava.
->GRD|A Grenada il Corpus Domini è festa per tutti. I contadini dicevano che era il giorno giusto per piantare.
->HTI|A Haiti il Corpus Domini, la Fête-Dieu, è festa dai tempi dei francesi.
+>DOM|Nella Repubblica Dominicana il Corpus Domini è festa nazionale. +
+>SMR|A San Marino il Corpus Domini è festa. L'Italia, che gli sta tutta intorno, quel giorno lavora: da noi non è più festa dal 1977.
+>VAT|Fu un papa a volere la festa del Corpus Domini, nel 1264, dopo il miracolo di Bolsena: un'ostia che sanguinava.
+>GRD|A Grenada il Corpus Domini è festa: scuole e uffici chiusi. +
+>HTI|A Haiti il Corpus Domini si chiama Fête-Dieu, "festa di Dio", come in Francia. Solo che in Francia si lavora.
 >TTO|A Trinidad e Tobago, per il Corpus Domini, si piantano semi nell'orto: dicono che crescano meglio.
 >SYC|Alle Seychelles, isole africane ma cattolicissime, il Corpus Domini è festa per tutti.
 >GNQ|La Guinea Equatoriale è l'unico paese africano dove si parla spagnolo. Dalla Spagna ha preso anche il Corpus Domini.
 >TLS|Timor Est è uno dei pochi paesi cattolici dell'Asia. Il Corpus Domini è festa di stato.
 >BIH|In Bosnia il Corpus Domini lo festeggiano i croati, che sono cattolici, e quel giorno possono stare a casa.
->LCA|Saint Lucia passò di mano tra francesi e inglesi quattordici volte. Il Corpus Domini è rimasto dai francesi.
->BOL|In Bolivia, per il Corpus Domini, si mangiano arachidi, canna da zucchero e dolcetti comprati per strada.
->MCO|A Monaco la processione del Corpus Domini gira per la città vecchia, davanti al palazzo del principe.
+>LCA|A Saint Lucia il Corpus Domini è rimasto dai francesi, che si contesero l'isola con gli inglesi per un secolo e mezzo.
+>BOL|A Cochabamba, in Bolivia, per il Corpus Domini coprono le strade con mosaici giganti di fiori.
+>MCO|A Monaco la processione del Corpus Domini passa sotto il palazzo. Il principe la guarda dal balcone, con la famiglia.
 >LIE|In Liechtenstein, per il Corpus Domini, si ferma tutto il paese. Che poi è lungo 25 chilometri.
 <ITA|In Italia era festa fino al 1977. Adesso si celebra la domenica. A Genzano, però, coprono ancora la strada di fiori.
 <FRA|In Francia il Corpus Domini si celebra la domenica. Come festa lo cancellò Napoleone.
-@ft-giovedisanto|feste|r|dove il giovedì santo è già festa|Tre giorni prima di Pasqua.|Un po' ovunque arrivarono gli spagnoli, e un po' ovunque comandarono i danesi.|ESP MEX NOR DNK ARG COL PHL *ISL *CRI *SLV *GTM *HND *NIC *PRY *PER *URY *VEN *VAT|Wikipedia, Maundy Thursday
+@ft-giovedisanto|feste|r|dove il giovedì santo è già festa|Tre giorni prima di Pasqua.|Un po' ovunque arrivarono gli spagnoli, e un po' ovunque comandarono i danesi.|ESP MEX NOR DNK ARG COL PHL *ISL *CRI *SLV *GTM *HND *NIC *PRY *PER *URY *VEN|Wikipedia, Maundy Thursday
 >ESP|In Spagna il giovedì santo sfilano gli incappucciati con statue pesantissime. A Malaga, ogni anno, liberano anche un detenuto.
->MEX|A Iztapalapa, a Città del Messico, la Passione la recitano in migliaia. Chi fa Gesù si allena mesi per portare la croce.
+>MEX|A Iztapalapa, a Città del Messico, la Passione la recitano in centinaia, dopo mesi di prove. Dietro a Gesù camminano migliaia di uomini, ognuno con la sua croce.
 >NOR|I norvegesi a Pasqua vanno in montagna a leggere gialli. Le case editrici li fanno uscire apposta, e finiscono anche sul cartone del latte.
->DNK|In Danimarca il giovedì santo è festa, e si beve la birra di Pasqua: esce qualche settimana prima, con l'etichetta gialla.
+>DNK|In Danimarca il giovedì santo è festa, e si beve la birra di Pasqua: sulla lattina ci sono i pulcini.
 >ARG|In Argentina il giovedì santo c'è chi visita sette chiese in una sera. Molti ci vanno a piedi, in gruppo.
->COL|A Popayán, in Colombia, le processioni si fanno di notte dal Cinquecento. Le portano a spalla, e solo chi eredita il posto.
+>COL|A Popayán, in Colombia, le processioni della settimana santa si fanno di notte, nella città bianca. Succede dal 1556.
 >PHL|Nelle Filippine, nella settimana santa, alcuni si fanno crocifiggere davvero, con i chiodi. La Chiesa non è d'accordo.
->ISL|In Islanda il giovedì santo è festa, e quello stesso mese ce n'è un altro: il Primo giorno d'estate, spesso con la neve.
->CRI|In Costa Rica, fino a pochi anni fa, il giovedì e il venerdì santo era vietato vendere alcolici.
->SLV|A Sonsonate, nel Salvador, il giovedì santo gli uomini vestiti di viola tirano una statua di Gesù con le corde, per ore, in silenzio.
+>ISL|In Islanda il giovedì santo è festa. E in aprile c'è un altro giovedì di festa: il Primo giorno d'estate. Sì, ad aprile.
+>CRI|In Costa Rica nel 2015 un comune su tre vietava ancora di vendere alcolici nella settimana santa. Oggi sono rimasti in due.
+>SLV|A Izalco, nel Salvador, il giovedì santo dodici crocifissi coperti di palme e fiori escono dalle chiese. Tornano solo il giorno dopo.
 >GTM|Ad Antigua, in Guatemala, le strade si coprono di tappeti di segatura e fiori. La processione li calpesta, e se ne fanno altri.
->HND|A Comayagua, in Honduras, la notte del giovedì santo nessuno dorme: si fanno i tappeti di segatura per la mattina dopo.
->NIC|In Nicaragua, nella settimana santa, il rito più seguito è la spiaggia: si svuotano gli uffici per una settimana.
->PRY|In Paraguay il giovedì santo si prepara la chipa, una ciambella di manioca e formaggio. Il giorno dopo non si cucina.
->PER|Ad Ayacucho, in Perù, la settimana santa dura dieci giorni. Finisce con i tori lasciati liberi nelle strade.
+>HND|A Comayagua, in Honduras, nella settimana santa si disegnano per strada tappeti di segatura colorata, con le scene della vita di Gesù.
+>NIC|In Nicaragua le processioni più famose della settimana santa sono a Granada e a León. +
+>PRY|In Paraguay nella settimana santa si prepara la chipa, un pane di manioca e formaggio. Il venerdì, per tradizione, non si accendeva nemmeno il fuoco.
+>PER|Ad Ayacucho, in Perù, la settimana santa dura dieci giorni. E alla fine corrono i tori per le strade.
 >URY|In Uruguay si chiama Settimana del turismo: lo stato non nomina la Pasqua. E ci sono i rodei con i gauchos.
->VEN|A Caracas, il mercoledì e il giovedì santo, migliaia di persone vestite di viola fanno la fila per un Cristo con la croce.
->VAT|Il giovedì santo il papa lava i piedi a dodici persone. Papa Francesco andava a farlo nelle carceri.
+>VEN|A Caracas il giorno prima, il mercoledì, migliaia di persone vestite di viola vanno a trovare un Cristo con la croce, coperto da cinquemila orchidee.
 <ITA|In Italia il giovedì santo si lavora. Nelle scuole, però, di solito cominciano le vacanze.
 @ft-vigilia|feste|r|dove il 24 dicembre è festa per legge|Almeno da una certa ora in poi.|In mezza Europa il vero Natale è la cena della vigilia.|POL CZE SVK HUN BGR *EST *LVA *LTU *ISL *MNE *VEN *GTM *PHL *SLV|Wikipedia, Christmas Eve
 >POL|In Polonia la vigilia è festa solo dal 2025. A tavola si lascia un posto vuoto, per un ospite che arriva all'improvviso.
 >CZE|In Cechia a Natale si mangia la carpa. La comprano viva, e spesso passa qualche giorno nella vasca da bagno.
->SVK|In Slovacchia la vigilia si butta un cucchiaio di dolce contro il soffitto. Più ne resta attaccato, più l'anno sarà buono.
->HUN|In Ungheria la vigilia è festa solo dal 2024. A portare l'albero è Gesù Bambino, insieme agli angeli.
->BGR|In Bulgaria la sera della vigilia si mangiano piatti senza carne, in numero dispari. Nel pane c'è nascosta una moneta.
->EST|In Estonia, a mezzogiorno della vigilia, il presidente annuncia la pace di Natale. Si fa da più di 350 anni.
+>SVK|In certe famiglie slovacche, la vigilia, si tira contro il soffitto una cucchiaiata di dolce ai semi di papavero. Più ne resta attaccato, più l'anno sarà fortunato.
+>HUN|In Ungheria la vigilia è festa solo dal 2026. A portare l'albero e i regali, dicono ai bambini, è Gesù Bambino.
+>BGR|In Bulgaria la sera della vigilia si mangiano piatti di magro, in numero dispari. La tavola non si sparecchia fino al mattino.
+>EST|In Estonia, alla vigilia, si proclama in piazza la pace di Natale. Si fa dal Seicento.
 >LVA|In Lettonia, per Natale, si trascinava un ceppo di casa in casa. Poi si bruciava, con dentro le disgrazie dell'anno.
 >LTU|In Lituania la vigilia si mangiano dodici piatti, uno per apostolo, senza carne né uova né latte. Sotto la tovaglia c'è il fieno.
->ISL|In Islanda alle sei della vigilia suonano le campane, e comincia Natale. I regali sono libri: poi si va a letto a leggere.
+>ISL|In Islanda alle sei della vigilia suonano le campane, e comincia Natale. Prima delle feste esce una valanga di libri nuovi: sono il regalo classico.
 >MNE|In Montenegro il 24 è festa per i cattolici. Gli ortodossi fanno la vigilia il 6 gennaio, bruciando un ramo di quercia.
->VEN|A Caracas si va alla messa di Natale con i pattini a rotelle. In certe strade, quella mattina, non passano le auto.
->GTM|In Guatemala dal mezzogiorno della vigilia non si lavora. A mezzanotte tutto il paese spara i fuochi insieme.
+>VEN|A Caracas, prima di Natale, si va alla messa dell'alba con i pattini a rotelle. Era così normale che a volte chiudevano le strade alle auto.
+>GTM|In Guatemala dal mezzogiorno della vigilia non si lavora. La sera si mangiano i tamales, e si beve un punch caldo pieno di frutta.
 >PHL|Nelle Filippine il Natale comincia a settembre. La sera della vigilia si cena a mezzanotte, dopo la messa.
->SLV|Nel Salvador la vigilia ci si veste a nuovo da capo a piedi. A mezzanotte botti, e panini col tacchino.
+>SLV|Nel Salvador per la cena della vigilia ci si mette un vestito nuovo. A tavola ci sono panini ripieni di pollo o tacchino, e fuori i botti.
 <SWE|In Svezia per la legge non è festa, ma nessuno lavora. Alle tre tutti davanti alla TV, per un cartone di Paperino del 1958.
 <DNK|In Danimarca per la legge non è festa, ma è tutto chiuso. Dopo cena si balla in cerchio attorno all'albero.
 <FIN|In Finlandia per la legge non è festa piena, ma tutto chiude. Il pomeriggio si fa la sauna di Natale.
 <DEU|In Germania la mattina della vigilia si lavora. I negozi chiudono alle due.
 <ITA|In Italia la vigilia si lavora, almeno sulla carta. La sera però si mangia pesce.
 @ft-holi|feste|t|dove ci si tira polveri colorate per la festa di Holi|È la festa indù della primavera. Contano i paesi dell'elenco di Wikipedia.|Per un giorno non conta chi è ricco e chi è povero: diventano tutti verdi, rossi e blu.|IND NPL PAK BGD *MUS *FJI *GUY *SUR *TTO *JAM *ZAF *GBR *USA|Wikipedia, Holi
->IND|In un paese vicino a Mathura, prima di Holi, le donne inseguono gli uomini col bastone. Loro si riparano con uno scudo.
+>IND|A Barsana, in India, prima di Holi le donne inseguono gli uomini col bastone. Dicono che lì vivesse Radha, l'amata del dio Krishna.
 >NPL|In Nepal Holi dura due giorni: prima le montagne, il giorno dopo la pianura. Volano palloncini pieni d'acqua.
 >PAK|In Pakistan Holi la festeggiano gli indù, che vivono soprattutto nel sud. Si rompe anche una pentola appesa in alto, piena di burro.
->BGD|In Bangladesh è la festa di primavera. All'università di Dacca gli studenti si dipingono la faccia a vicenda.
->MUS|A Mauritius metà della gente ha antenati indiani, arrivati per tagliare la canna da zucchero. La sera prima di Holi si brucia una strega di paglia.
->FJI|Alle Figi si chiama Phagua. La portarono i contadini indiani, e si festeggia cantando per ore, casa per casa.
+>BGD|In Bangladesh si chiama anche Dol Jatra, festa dell'altalena: le statue di Krishna e Radha si fanno dondolare.
+>MUS|A Mauritius tanti hanno antenati indiani, arrivati per tagliare la canna da zucchero. La sera prima di Holi si accende un grande falò.
+>FJI|Alle Figi si chiama Phagua. La portarono i contadini indiani, arrivati per lavorare la canna da zucchero.
 >GUY|In Guyana è festa nazionale: si chiama Phagwah. Si comincia con l'acqua, e si finisce con le polveri.
 >SUR|In Suriname Holi è festa nazionale. Nella stessa strada della capitale ci sono una moschea e una sinagoga, una accanto all'altra.
->TTO|A Trinidad c'è una gara di canzoni fatte apposta per la festa. L'acqua colorata, viola, si spruzza con le bottiglie bucate.
+>TTO|A Trinidad e Tobago si chiama Phagwa. La portarono gli indiani che lavoravano nelle piantagioni, dopo la fine della schiavitù.
 >JAM|In Giamaica gli indiani arrivarono nel 1845, dopo la fine della schiavitù. Holi è ancora la loro festa.
 >ZAF|A Durban vive una delle comunità indiane più grandi fuori dall'India. Ci ha lavorato da avvocato anche Gandhi.
->GBR|A Leicester, in Inghilterra, tanti sono di origine indiana: per Holi un parco intero si riempie di colori.
->USA|Nello Utah, vicino a un tempio Hare Krishna, per Holi arrivano decine di migliaia di ragazzi. Quasi tutti mormoni.
+>GBR|A Leicester, in Inghilterra, tantissime famiglie vengono dall'India. +
+>USA|Nello Utah, terra dei mormoni, c'è un tempio Hare Krishna. Per Holi ci arrivano decine di migliaia di persone.
 <LKA|In Sri Lanka gli indù ci sono, ma vengono dal sud dell'India, dove Holi conta poco.
 @ft-ashura|feste|r|dove è festa per l'Ashura|È il decimo giorno dell'anno musulmano.|Per gli sciiti è il lutto più grande: ricordano Husayn, nipote di Maometto, ucciso a Karbala nel 680.|IRN IRQ PAK IND *LBN *BHR *BGD *DZA *SOM *GMB *SEN|Wikipedia, Ashura
 >IRN|In Iran, per l'Ashura, si recita per strada la morte di Husayn, con cavalli e costumi. Chi fa il cattivo a volte piange anche lui.
 >IRQ|A Karbala, dove Husayn fu ucciso, arrivano milioni di persone a piedi. Lungo la strada la gente offre da mangiare a tutti, gratis.
->PAK|In Pakistan per l'Ashura è festa due giorni. In testa alla processione c'è un cavallo bianco senza cavaliere: è quello di Husayn.
+>PAK|In Pakistan per l'Ashura è festa due giorni. In processione c'è un cavallo senza cavaliere: ricorda Zuljanah, quello di Husayn.
 >IND|In India l'Ashura è festa nazionale. Si portano in processione tombe di carta e bambù, e a volte sfilano anche gli indù.
 >LBN|In Libano le processioni più grandi si fanno a Nabatieh, nel sud. Il paese ha 18 religioni riconosciute, e feste per tutte.
 >BHR|In Bahrein comanda una famiglia sunnita, ma molti abitanti sono sciiti. Per l'Ashura il centro di Manama si veste di nero.
 >BGD|A Dacca, per l'Ashura, la processione parte da un palazzo del Seicento, con lunghe bandiere e tamburi.
->DZA|In Algeria l'Ashura è una festa allegra: si mangiano pollo e couscous, e si fa l'elemosina.
->SOM|In Somalia per l'Ashura c'era chi bruciava una capanna: ricorda quando Mosè si salvò dal faraone.
->GMB|In Gambia l'Ashura è festa. La sera i bambini vanno di casa in casa, travestiti, a chiedere dolci e monete.
->SEN|In Senegal si chiama Tamkharit: cena abbondante di couscous, poi le bambine si vestono da maschi, i maschi da bambine, e chiedono regali.
-<TUR|In Turchia non è festa, ma si fa l'aşure, un dolce con quindici ingredienti. Dicono sia quello che cucinò Noè con gli avanzi dell'Arca.
+>DZA|In Algeria l'Ashura non è un lutto: quasi tutti sono sunniti, e ricordano il giorno in cui Mosè si salvò dal faraone.
+>SOM|In Somalia quasi tutti sono sunniti: per loro l'Ashura ricorda Mosè, che attraversò il mare e si salvò dal faraone.
+>GMB|In Gambia l'Ashura è festa, ma non di lutto: si ricorda Mosè che vince sul faraone.
+>SEN|In Senegal si chiama Tamkharit: cena abbondante di couscous, poi le ragazze si vestono da maschi, i ragazzi da femmine, e chiedono regali di casa in casa.
+<TUR|In Turchia non è festa, ma si fa l'aşure, un dolce di grano e frutta secca. Dicono sia quello che cucinò Noè con gli avanzi dell'Arca.
 <MAR|In Marocco non è festa per legge, ma i bambini ricevono giocattoli, e ci si bagna a secchiate per strada.
 <AZE|In Azerbaigian quasi tutti sono sciiti, ma l'Ashura non è festa. Quel giorno si va a donare il sangue.
 <AFG|In Afghanistan l'Ashura era festa per tutti. I talebani, che sono sunniti, l'hanno tolta dal calendario.
