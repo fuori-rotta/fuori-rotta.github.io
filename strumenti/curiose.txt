@@ -25951,33 +25951,33 @@
 >ESP|A Madrid si passa dal museo del Prado, dal parco del Retiro e dentro lo stadio di calcio.
 @vs-earhart|storia|t|dove fece tappa l'aviatrice Amelia Earhart nel suo giro del mondo|Era il 1937. Valgono i paesi di oggi.|Nel 1937 Amelia Earhart provò a fare il giro del mondo in aereo lungo l'equatore. Sparì nel Pacifico quando mancavano tre voli alla fine.|USA *VEN *SUR BRA SEN *MLI *TCD *SDN *ERI PAK IND *MMR THA SGP IDN AUS *PNG|Wikipedia, Amelia Earhart
 >USA|Amelia Earhart partì dalla California e lasciò gli Stati Uniti da Miami, il 1° giugno 1937. Con lei c'era solo il navigatore, Fred Noonan.
->VEN|Amelia Earhart atterrò a Caripito, tra la giungla e i pozzi di petrolio. Era la sua prima sosta in Sud America.
->SUR|Il 3 giugno 1937 Amelia Earhart arrivò a Paramaribo. Il giorno dopo ripartì per il Brasile, con quasi duemila chilometri da fare in un colpo solo.
+>VEN|Amelia Earhart atterrò a Caripito, un posto nato attorno al petrolio. La pista la gestiva proprio una compagnia petrolifera.
+>SUR|Il 3 giugno 1937 Amelia Earhart arrivò a Paramaribo. Il giorno dopo ripartì per il Brasile, con più di duemila chilometri da fare in un colpo solo.
 >BRA|Da Natal, il punto del Brasile più vicino all'Africa, Amelia Earhart partì per attraversare l'Atlantico. Era il 7 giugno 1937.
->SEN|Dopo l'Atlantico Amelia Earhart toccò terra a Saint-Louis, non a Dakar come previsto. Ci andò il giorno dopo: era a soli 160 chilometri.
+>SEN|Dopo l'Atlantico Amelia Earhart toccò terra a Saint-Louis. Il giorno dopo si spostò a Dakar, a meno di 200 chilometri.
 >MLI|Amelia Earhart si fermò a Gao, sul fiume Niger, ai bordi del Sahara. Era il 10 giugno 1937.
 >TCD|Amelia Earhart fece tappa a Fort-Lamy, che oggi si chiama N'Djamena ed è la capitale. Attraversò tutta l'Africa in otto giorni.
 >SDN|Amelia Earhart si fermò a El Fasher e poi a Khartum, dove il Nilo Bianco incontra il Nilo Azzurro. Poi via, verso il Mar Rosso.
 >ERI|Amelia Earhart si fermò a Massaua e ad Assab. Da qui volò fino a Karachi senza scalo: nessuno era mai andato dal Mar Rosso all'India in un volo solo.
->PAK|Amelia Earhart atterrò a Karachi il 15 giugno 1937, dopo più di 2.600 chilometri senza scalo dal Mar Rosso. Era un primato.
->IND|Amelia Earhart arrivò a Calcutta nella stagione dei monsoni. Il giorno dopo ripartì subito, prima che la pioggia bloccasse la pista.
->MMR|Sopra la Birmania Amelia Earhart trovò un monsone così forte che la pioggia staccava la vernice dalle ali. Volò quasi alla cieca fino a Rangoon.
+>PAK|Amelia Earhart atterrò a Karachi il 15 giugno 1937, dopo quasi tremila chilometri senza scalo dal Mar Rosso. Non ci era mai riuscito nessuno.
+>IND|Amelia Earhart arrivò a Calcutta il 17 giugno 1937, nella stagione dei monsoni. Il giorno dopo era già in volo verso la Birmania.
+>MMR|In Birmania Amelia Earhart trovò il monsone: la pioggia era così forte che dovette tornare indietro ad Akyab. Riprovò il giorno dopo e arrivò solo fino a Rangoon.
 >THA|Amelia Earhart passò da Bangkok il 20 giugno 1937. Lo stesso giorno era già a Singapore.
 >SGP|Amelia Earhart atterrò a Singapore il 20 giugno 1937. Il giorno dopo ripartì verso l'isola di Giava.
->IDN|A Bandung Amelia Earhart restò ferma per giorni, tra il monsone, un guasto e una brutta dissenteria. Mancava poco alla fine.
->AUS|A Darwin Amelia Earhart fece riparare la radio e spedì a casa i paracadute. Sopra il Pacifico, pensava, non sarebbero serviti.
+>IDN|A Bandung Amelia Earhart restò ferma per giorni, tra il monsone, le riparazioni all'aereo e una brutta dissenteria.
+>AUS|A Darwin Amelia Earhart fece riparare lo strumento che serviva a trovare la rotta con la radio, e spedì a casa i paracadute. Quattro giorni dopo sparì.
 >PNG|Da Lae, il 2 luglio 1937, Amelia Earhart decollò verso un'isoletta in mezzo al Pacifico. Non arrivò mai, e nessuno sa ancora che fine abbia fatto.
 <GBR|Amelia Earhart atterrò da queste parti nel 1932, quando attraversò l'Atlantico da sola. Nel giro del mondo del 1937, invece, non passò dall'Europa.
 @vs-solare|genio|t|dove è atterrato l'aereo solare che ha fatto il giro del mondo|Solar Impulse 2, tra il 2015 e il 2016.|Solar Impulse 2 ha fatto il giro del mondo tra il 2015 e il 2016 senza una goccia di carburante, solo con l'energia del sole.|ARE *OMN IND *MMR CHN JPN USA ESP EGY|Wikipedia, Solar Impulse
 >ARE|Da Abu Dhabi il 9 marzo 2015 partì Solar Impulse 2, l'aereo senza una goccia di carburante. Ci tornò dopo più di 16 mesi: giro del mondo finito.
 >OMN|A Mascate ci fu la prima tappa di Solar Impulse 2, l'aereo solare. Da Abu Dhabi sono 772 chilometri: ci mise 13 ore, andando piano come un motorino.
 >IND|L'aereo solare Solar Impulse 2 si fermò ad Ahmedabad e a Varanasi, la città sacra sul Gange.
->MMR|Solar Impulse 2, l'aereo che vola solo con il sole, atterrò a Mandalay. Poi puntò sulla Cina, passando sopra le montagne.
+>MMR|Solar Impulse 2, l'aereo che vola solo con il sole, atterrò a Mandalay. Doveva restarci tre o quattro giorni: il brutto tempo lo tenne lì quasi dieci.
 >CHN|Solar Impulse 2 doveva restare poco a Chongqing, invece aspettò il bel tempo per tre settimane. Un aereo solare teme le nuvole più di tutto.
 >JPN|Il brutto tempo costrinse Solar Impulse 2 a fermarsi a Nagoya. Da lì volò alle Hawaii in quasi cinque giorni e cinque notti, con un solo pilota a bordo.
 >USA|Alle Hawaii le batterie di Solar Impulse 2 si erano surriscaldate: ripartì solo dopo più di nove mesi. Poi California, Arizona e su fino a New York.
 >ESP|A Siviglia Solar Impulse 2 arrivò dopo aver attraversato l'Atlantico in circa tre giorni, senza bruciare niente.
->EGY|Solar Impulse 2 passò accanto alle piramidi e atterrò al Cairo. Era l'ultima sosta prima di chiudere il giro del mondo.
+>EGY|Solar Impulse 2 girò attorno alle piramidi e alla Sfinge e atterrò al Cairo. Era l'ultima sosta prima di chiudere il giro del mondo.
 <CHE|I due piloti dell'aereo solare, Piccard e Borschberg, sono svizzeri, e l'aereo è nato qui. Nel giro del mondo però non ci passò.
 @vs-fiaccola|sport|t|dove è passata la fiaccola olimpica di Atene 2004|Fu la prima a girare tutti i continenti abitati.|Nel 2004 la fiamma olimpica viaggiò su un aereo tutto suo, chiuso in lampade da minatore. Per la prima volta toccò Africa e Sud America.|GRC AUS JPN KOR CHN IND EGY ZAF BRA MEX USA CAN BEL NLD CHE FRA GBR ESP ITA DEU SWE FIN RUS UKR TUR BGR *CYP *ALB|Wikipedia, 2004 Summer Olympics torch relay
 >GRC|La fiamma di Atene 2004 fu accesa a Olimpia, con uno specchio e i raggi del sole. Dopo il giro del mondo visitò decine di isole greche.
@@ -25987,7 +25987,7 @@
 >CHN|La fiaccola di Atene 2004 passò da Pechino: quattro anni dopo i Giochi sarebbero stati lì.
 >IND|La fiaccola di Atene 2004 passò da Delhi, che i Giochi olimpici non li ha mai avuti.
 >EGY|L'11 giugno 2004, al Cairo, la fiamma olimpica toccò l'Africa per la prima volta nella storia.
->ZAF|La fiaccola di Atene 2004 passò da Città del Capo. L'Africa aspettava la fiamma olimpica da sempre.
+>ZAF|La fiaccola di Atene 2004 passò da Città del Capo. Anche lei aveva chiesto quei Giochi, e aveva perso proprio contro Atene.
 >BRA|A Rio de Janeiro, nel giugno 2004, la fiamma olimpica arrivò in Sud America per la prima volta. Dodici anni dopo Rio ebbe i suoi Giochi.
 >MEX|La fiaccola di Atene 2004 passò da Città del Messico, dove si erano tenuti i Giochi del 1968.
 >USA|La fiaccola di Atene 2004 passò da Los Angeles, St. Louis, Atlanta e New York. Le prime tre hanno ospitato i Giochi.
@@ -26008,35 +26008,35 @@
 >BGR|La fiaccola di Atene 2004 passò da Sofia, il 7 luglio, quasi alla fine del giro del mondo.
 >CYP|Nicosia fu l'ultima tappa del giro del mondo della fiaccola di Atene 2004. Il giorno dopo la fiamma era di nuovo in Grecia, a Creta.
 >ALB|La fiaccola di Atene 2004 ci entrò solo per poco, in barca: attraversò un lago diviso tra Grecia e Albania.
-@vs-fiaccolapechino|sport|r|dove è passata la fiaccola olimpica di Pechino 2008|Fu il viaggio più lungo e più contestato della fiamma.|Nel 2008 la fiaccola di Pechino fece 137.000 chilometri in 129 giorni, tra feste e proteste per il Tibet.|GRC CHN *KAZ TUR RUS GBR FRA USA ARG *TZA *OMN PAK IND THA MYS IDN AUS JPN KOR *PRK VNM|Wikipedia, 2008 Summer Olympics torch relay
+@vs-fiaccolapechino|sport|r|dove è passata la fiaccola olimpica di Pechino 2008|Fu il viaggio più lungo e più contestato della fiamma.|Nel 2008 la fiaccola di Pechino fece 137.000 chilometri in circa 130 giorni, tra feste e proteste per il Tibet.|GRC CHN *KAZ TUR RUS GBR FRA USA ARG *TZA *OMN PAK IND THA MYS IDN AUS JPN KOR *PRK VNM|Wikipedia, 2008 Summer Olympics torch relay
 >GRC|Ad accendere la fiamma di Pechino 2008 a Olimpia fu un'attrice vestita da sacerdotessa. La cerimonia fu disturbata da chi protestava per il Tibet.
->CHN|Una fiamma gemella di quella di Pechino 2008 salì fino in cima all'Everest. La torcia era fatta apposta per bruciare con pochissima aria.
+>CHN|L'8 maggio 2008 una seconda fiamma di Pechino salì fino in cima all'Everest, dal lato cinese. La montagna fu chiusa apposta.
 >KAZ|Ad Almaty, la prima tappa all'estero della fiaccola di Pechino 2008, il primo a portarla fu il presidente del Kazakistan.
 >TUR|La fiaccola di Pechino 2008 corse a Istanbul, dalla piazza della Moschea Blu fino a piazza Taksim.
 >RUS|La fiaccola di Pechino 2008 corse per 20 chilometri a San Pietroburgo.
 >GBR|A Londra un manifestante cercò di strappare la fiaccola di Pechino 2008 dalle mani di una presentatrice della TV.
 >FRA|A Parigi la fiaccola di Pechino 2008 partì dalla Torre Eiffel. Le proteste furono così forti che dovettero spegnerla più volte e caricarla su un autobus.
 >USA|A San Francisco tutti aspettavano la fiaccola di Pechino 2008 da una parte. Lei sparì in un magazzino e ricomparve da tutt'altra, per evitare le proteste.
->ARG|Buenos Aires fu l'unica tappa in Sud America della fiaccola di Pechino 2008.
+>ARG|Buenos Aires fu l'unica tappa in Sud America della fiaccola di Pechino 2008. A consegnarla fu il sindaco Mauricio Macri, che poi è diventato presidente.
 >TZA|A Dar es Salaam la fiaccola di Pechino 2008 partì dalla stazione di una ferrovia costruita dai cinesi negli anni Settanta. Fu l'unica tappa in Africa.
->OMN|La fiaccola di Pechino 2008 percorse 20 chilometri a Mascate, senza nessuna protesta. Fu l'unica tappa nel mondo arabo.
->PAK|A Islamabad la fiaccola di Pechino 2008 corse dentro uno stadio, a porte chiuse, per paura di attentati.
+>OMN|La fiaccola di Pechino 2008 percorse 20 chilometri a Mascate, senza nessuna protesta. Fu l'unica tappa in Medio Oriente.
+>PAK|A Islamabad la fiaccola di Pechino 2008 fece soltanto il giro dello stadio, per motivi di sicurezza. Ad accoglierla c'erano il presidente e il primo ministro.
 >IND|A Nuova Delhi il percorso della fiaccola di Pechino 2008 fu tagliato a 2,3 chilometri: 70 persone fecero poche decine di metri a testa.
 >THA|A Bangkok la fiaccola di Pechino 2008 passò per Chinatown e accanto al palazzo del re. Era la prima volta della fiamma olimpica in Thailandia.
 >MYS|A Kuala Lumpur la fiaccola di Pechino 2008 partì da piazza dell'Indipendenza e arrivò alle Torri Petronas.
->IDN|A Giacarta la fiaccola di Pechino 2008 girò solo attorno allo stadio, davanti a pochi invitati.
->AUS|A Canberra la fiaccola di Pechino 2008 arrivò anche in barca, sul lago in mezzo alla città.
+>IDN|A Giacarta la fiaccola di Pechino 2008 doveva fare 20 chilometri per la città. Per sicurezza girò solo attorno allo stadio.
+>AUS|A Canberra la fiaccola di Pechino 2008 fu presentata prima di tutto agli anziani aborigeni. Poi fece circa 16 chilometri per la città.
 >JPN|A Nagano un antico tempio buddista rifiutò di far partire la fiaccola di Pechino 2008. Si cominciò da un parcheggio.
 >KOR|A Seul la fiaccola di Pechino 2008 partì dal parco costruito per le Olimpiadi del 1988.
->PRK|Nel 2008 la fiamma olimpica entrò per la prima volta in Corea del Nord. Ad aspettarla c'erano migliaia di persone con fiori di carta rosa.
+>PRK|Nel 2008 la fiamma olimpica entrò per la prima volta in Corea del Nord. Il primo a portarla fu Pak Doo-ik, il calciatore che nel 1966 aveva eliminato l'Italia dai Mondiali.
 >VNM|A Ho Chi Minh la fiaccola di Pechino 2008 partì dal teatro dell'Opera. Fu l'ultima tappa prima di tornare in Cina.
 @vs-bly|storia|t|dove passò Nellie Bly, la giornalista del giro del mondo in 72 giorni|Era il 1889. Valgono i paesi di oggi.|Nel 1889 la giornalista Nellie Bly sfidò Phileas Fogg: fece il giro del mondo in 72 giorni, da sola e con una borsa a mano.|USA GBR FRA ITA EGY *YEM *LKA *MYS SGP CHN JPN|Wikipedia, Around the World in Seventy-Two Days
 >USA|La giornalista Nellie Bly partì da New York nel 1889, con un vestito solo e una borsetta. Tornò dopo 72 giorni, 6 ore e 11 minuti: primato mondiale.
 >GBR|Nellie Bly sbarcò a Southampton alle due e mezza di notte. Corse a Londra e ripartì subito per la Francia: aveva un giro del mondo da vincere.
 >FRA|Durante la sua corsa intorno al mondo Nellie Bly fece una deviazione ad Amiens, per conoscere Jules Verne. Era l'uomo che aveva inventato Phileas Fogg.
->ITA|Nellie Bly attraversò l'Italia in treno, da Torino a Brindisi. Lì prese la nave per l'Egitto: era la strada più veloce per le Indie.
->EGY|Nellie Bly passò dal canale di Suez, aperto da soli vent'anni. Senza quel canale il suo giro del mondo in 72 giorni era impossibile.
->YEM|La nave di Nellie Bly si fermò ad Aden, il porto dove tutti i piroscafi per l'India facevano scorta di carbone.
+>ITA|Nellie Bly attraversò l'Italia in treno, da Torino a Brindisi. Era la strada della posta tra Londra e l'India: a Brindisi si saliva sulla nave.
+>EGY|Nellie Bly attraversò il canale di Suez, aperto da soli vent'anni. Senza quella scorciatoia le navi dovevano fare il giro di tutta l'Africa.
+>YEM|La nave di Nellie Bly si fermò ad Aden, un porto dove i piroscafi facevano scorta di carbone. Lei ne approfittò per scendere a terra.
 >LKA|A Colombo Nellie Bly restò bloccata per giorni, ad aspettare una nave. Ne approfittò per andare in treno a Kandy.
 >MYS|Nellie Bly fece una sosta di poche ore sull'isola di Penang, durante la sua corsa contro Phileas Fogg.
 >SGP|A Singapore Nellie Bly non resistette e comprò una scimmietta. Se la portò fino a New York.
@@ -26046,46 +26046,52 @@
 >ISR|San Paolo studiò a Gerusalemme e fu tenuto in prigione due anni a Cesarea. Da lì partì in nave per Roma, per farsi giudicare dall'imperatore.
 >SYR|Sulla strada di Damasco Paolo cadde a terra, accecato da una luce, e cambiò vita. In città c'è ancora la Via Diritta di cui parla la Bibbia.
 >LBN|San Paolo si fermò sette giorni a Tiro. Al momento di partire tutti lo accompagnarono alla nave, con mogli e bambini.
->TUR|San Paolo nacque a Tarso, nel sud della Turchia. A Efeso gli orafi fecero una rivolta contro di lui: non vendevano più le statuette della dea Artemide.
+>TUR|San Paolo nacque a Tarso, nel sud della Turchia. A Efeso gli orafi fecero una rivolta contro di lui: temevano di non vendere più gli oggetti della dea Artemide.
 >CYP|Cipro fu la prima tappa del primo viaggio di san Paolo. A Pafo convinse perfino il governatore romano.
 >GRC|Ad Atene san Paolo parlò sulla collina dell'Areopago, sotto il Partenone. A Corinto restò un anno e mezzo e lavorò fabbricando tende.
 >MLT|La nave che portava Paolo prigioniero a Roma naufragò qui. Un serpente lo morse alla mano, ma lui non si fece niente.
->ITA|San Paolo sbarcò a Siracusa, poi a Reggio e a Pozzuoli, e arrivò a Roma a piedi. È sepolto nella basilica che porta il suo nome.
+>ITA|San Paolo sbarcò a Siracusa, poi a Reggio e a Pozzuoli. A Roma arrivò da prigioniero, con gli amici che gli andavano incontro lungo la strada.
 <ESP|San Paolo scrisse che voleva andare fino in Spagna. Se ci sia riuscito davvero, non lo sa nessuno.
 <JOR|San Paolo scrive di essere stato in Arabia, forse nella Giordania di oggi. Non dice dove, né che cosa fece.
-@vs-mozart|musica|r|dove è stato Mozart|Valgono i paesi di oggi.|Mozart passò in viaggio quasi un terzo della sua vita. La prima tournée la fece a sei anni.|AUT DEU BEL NLD FRA GBR CHE ITA CZE *SVK *VAT|Wikipedia, Mozart family grand tour
->AUT|Mozart nacque a Salisburgo e morì a Vienna. A sei anni suonò a corte per l'imperatrice Maria Teresa, e poi le saltò in braccio.
+<ALB|Paolo scrive di essere arrivato fino all'Illirico, una regione che toccava l'Albania di oggi. Gli Atti degli apostoli però non ne parlano.
+@vs-mozart|musica|r|dove è stato Mozart|Valgono i paesi di oggi.|Mozart passò in viaggio quasi un terzo della sua vita. La grande tournée da bambino, in giro per l'Europa, durò tre anni e mezzo.|AUT DEU BEL NLD FRA GBR CHE ITA CZE *SVK *VAT|Wikipedia, Mozart family grand tour
+>AUT|A sei anni Mozart suonò a Vienna per l'imperatrice. Si racconta che scivolò sul pavimento lucido, una bambina lo aiutò e lui le chiese di sposarlo: era la futura regina Maria Antonietta.
 >DEU|A sette anni Mozart suonava nelle città tedesche con i tasti coperti da un panno. Lo ascoltò anche Goethe, che era un ragazzo.
->BEL|Durante la grande tournée d'infanzia Mozart si fermò a Bruxelles per settimane, in attesa del permesso di suonare a corte.
->NLD|All'Aia Mozart, a nove anni, si ammalò così gravemente da rischiare di morire. Guarì, e suonò per il principe d'Orange.
+>BEL|A Bruxelles Mozart aspettò settimane prima di suonare per il governatore. Suo padre scrisse, furioso, che quel principe pensava solo a cacciare, mangiare e bere.
+>NLD|All'Aia si ammalarono gravemente prima la sorella di Mozart e poi lui, che aveva nove anni. Guarirono, e a gennaio del 1766 suonarono insieme in concerto.
 >FRA|A Parigi Mozart pubblicò le sue prime musiche: aveva otto anni. Ci tornò da grande, e lì perse la mamma.
 >GBR|A Londra Mozart abitò sopra un barbiere. A otto anni suonò per il re Giorgio III e scrisse la sua prima sinfonia.
 >CHE|Tornando a casa dalla grande tournée, Mozart suonò a Losanna e a Zurigo. Aveva dieci anni.
->ITA|A Bologna, a 14 anni, Mozart superò l'esame dell'Accademia Filarmonica, che di solito si dava dopo i vent'anni. A Milano scrisse tre opere per il teatro ducale.
->CZE|Praga amava Mozart più di Vienna. Per lei scrisse il Don Giovanni, che debuttò lì nel 1787.
->SVK|Nel dicembre 1762 Mozart, a sei anni, suonò a Bratislava per i nobili ungheresi. Allora si chiamava Presburgo.
->VAT|A 14 anni Mozart ascoltò il Miserere nella Cappella Sistina, un canto segreto che era vietato copiare. Tornò in albergo e lo scrisse a memoria.
-<HUN|Mozart suonò per i nobili ungheresi, ma a Bratislava, che oggi è in Slovacchia. A Budapest non andò mai.
-@vs-garibaldi|storia|r|dove è stato Garibaldi|Valgono i paesi di oggi.|Garibaldi era un marinaio: prima di fare l'Italia girò mezzo mondo.|ITA FRA RUS TUR *TUN *MAR BRA URY ARG USA *NIC PER *CHN *PHL AUS GBR *SMR *CHL *MLT|Wikipedia, Giuseppe Garibaldi
->ITA|Garibaldi sbarcò a Marsala con mille volontari, nel 1860, e in pochi mesi conquistò il sud. Poi tornò a Caprera a coltivare fagioli.
+>ITA|A Bologna, a 14 anni, Mozart superò l'esame dell'Accademia Filarmonica, con qualche correzione del suo maestro. Per Milano scrisse tre opere.
+>CZE|Le nozze di Figaro a Vienna erano piaciute così così, a Praga fu un trionfo. Così il Don Giovanni debuttò proprio lì, nel 1787.
+>SVK|Nel dicembre 1762 Mozart, a sei anni, andò a Bratislava, che allora si chiamava Presburgo. Lo avevano invitato i nobili ungheresi.
+>VAT|Si racconta che a 14 anni Mozart ascoltò il Miserere nella Cappella Sistina, un canto tenuto segreto, e lo scrisse tutto a memoria. Il papa lo fece cavaliere.
+<HUN|Mozart andò dai nobili ungheresi, ma a Bratislava, che oggi è in Slovacchia. È l'unico viaggio che si conosca in quello che allora era il Regno d'Ungheria.
+@vs-garibaldi|storia|r|dove è stato Garibaldi|Valgono i paesi di oggi.|Garibaldi era un marinaio: prima di fare l'Italia girò mezzo mondo.|ITA FRA RUS TUR *TUN *MAR BRA URY ARG USA *NIC PER *CHN *PHL AUS GBR *SMR *CHL *MLT CHE *UKR *ESP *PAN *SLV|Wikipedia, Giuseppe Garibaldi
+>ITA|Garibaldi sbarcò a Marsala con mille volontari, nel 1860, e in pochi mesi conquistò il sud. Poi rifiutò ogni ricompensa e tornò sulla sua isola, Caprera.
 >FRA|Garibaldi nacque a Nizza, nel 1807. Quando la sua città diventò francese, nel 1860, non lo perdonò mai a Cavour.
 >RUS|A Taganrog, sul Mar d'Azov, Garibaldi arrivò con un carico di arance. In una locanda sentì parlare di un'Italia unita, e decise di combattere per quella.
 >TUR|A 21 anni Garibaldi si ammalò a Costantinopoli e una guerra gli impedì di ripartire. Restò qualche anno e si mantenne facendo il maestro.
 >TUN|Garibaldi, condannato a morte nel suo paese, navigò anche per Tunisi. Poi si imbarcò per il Brasile.
->MAR|Cacciato da tutti, Garibaldi trovò ospitalità a Tangeri per mesi, tra il 1849 e il 1850. Passava il tempo a pescare e a scrivere le sue memorie.
+>MAR|Nel 1849 nessuno voleva Garibaldi: Tunisi lo respinse e da Gibilterra ripartì dopo cinque giorni. Trovò ospitalità a Tangeri.
 >BRA|In Brasile Garibaldi combatté per i ribelli del Rio Grande e a Laguna conobbe Anita, la donna della sua vita.
 >URY|A Montevideo Garibaldi difese la città con una legione di italiani. È lì che nacquero le camicie rosse: erano destinate ai macelli argentini.
->ARG|Garibaldi combatté in nave sul fiume Paraná. Rimasto senza munizioni, incendiò le sue barche e scappò a terra.
->USA|A New York Garibaldi lavorò in una fabbrica di candele. Il padrone era Antonio Meucci, l'inventore del telefono.
->NIC|Garibaldi ci passò nel 1851, durante un viaggio d'affari dagli Stati Uniti al Perù.
+>ARG|Nel 1842 Garibaldi fu sconfitto in una battaglia di navi sul fiume Paraná. L'ammiraglio nemico fermò i suoi: «Lasciatelo scappare, è un coraggioso».
+>USA|A New York Garibaldi lavorò in una fabbrica di candele. Il padrone era Antonio Meucci, uno dei padri del telefono.
+>NIC|Garibaldi restò in Nicaragua 110 giorni, nel 1851, per seguire gli affari di un amico. Viaggiava con un nome finto: Giuseppe Pane.
 >PER|A Lima Garibaldi prese la cittadinanza peruviana e diventò capitano di una nave, la Carmen. Con quella andò fino in Cina.
->CHN|Garibaldi arrivò a Canton nel 1852, al comando di una nave partita dal Perù.
+>CHN|Garibaldi arrivò a Canton nell'aprile del 1852, al comando di una nave partita dal Perù.
 >PHL|Garibaldi fece tappa a Manila nel 1852, durante il suo viaggio in Cina.
->AUS|Tornando dalla Cina Garibaldi passò a sud dell'Australia e si fermò su un'isoletta deserta, Three Hummock. La ricordò per sempre come un paradiso.
->GBR|Garibaldi restò più di un mese vicino a Newcastle. Quando tornò, nel 1864, a Londra lo accolsero in mezzo milione. Gli dedicarono pure un biscotto.
+>AUS|Tornando dalla Cina Garibaldi passò a sud dell'Australia e si fermò su un'isoletta vicino alla Tasmania, Three Hummock.
+>GBR|Nel 1854 Garibaldi restò più di un mese vicino a Newcastle, e gli regalarono una spada. Gli inglesi gli hanno dedicato pure un biscotto.
 >SMR|Nel 1849 Garibaldi, inseguito da quattro eserciti, si rifugiò a San Marino. Lì sciolse i suoi uomini e scappò di notte.
 >CHL|Con la nave Carmen Garibaldi caricò rame in Cile e lo portò fino a Boston, passando da Capo Horn.
 >MLT|Nel 1864 Garibaldi si fermò a Malta, andando a Londra. In albergo c'era la fila per vederlo, ma anche chi protestava.
+>CHE|Nell'agosto del 1848, sconfitto dagli austriaci, Garibaldi scappò in Svizzera travestito da contadino. Ci tornò nel 1867, a Ginevra, per un congresso sulla pace.
+>UKR|Nel suo primo viaggio da marinaio Garibaldi arrivò fino a Odessa, sul Mar Nero.
+>ESP|A vent'anni, nel 1827, il marinaio Garibaldi arrivò fino alle isole Canarie.
+>PAN|Dopo i mesi passati in Nicaragua Garibaldi passò anche da Panama, prima di arrivare in Perù. Era il 1851.
+>SLV|Nel 1851 Garibaldi era in Nicaragua per affari e fece una puntata a San Miguel, in El Salvador, dove il suo amico voleva portare merci da Genova.
 @vs-cook|storia|t|dove ha fatto tappa il capitano Cook|Nei suoi tre viaggi, tra il 1768 e il 1779. Valgono i paesi di oggi.|Il capitano Cook fece tre viaggi intorno al mondo e disegnò la mappa del Pacifico.|GBR PRT ESP *CPV BRA ARG CHL ZAF AUS NZL IDN *TON *VUT *FJI *KIR USA CAN RUS|Wikipedia, First, Second e Third voyage of James Cook
 >GBR|Tutti e tre i viaggi del capitano Cook partirono da Plymouth. Le sue navi erano carboniere: lente, ma robustissime.
 >PRT|A Madera il capitano Cook caricò vino in abbondanza. Sulle navi si conservava meglio dell'acqua.
