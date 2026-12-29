@@ -25734,7 +25734,7 @@
 >RUS|Il sottomarino nucleare Kursk affondò nel 2000 nel mare di Barents, con 118 uomini. L'anno dopo riuscirono a riportarlo su dal fondo.
 >HTI|La Santa Maria di Colombo si arenò qui la notte di Natale del 1492. Con il suo legno costruirono un forte. Il relitto non l'ha ancora trovato nessuno.
 @lg-alcol|strano|r|dove la legge vieta l'alcol, a tutti o ai musulmani|Conta la legge scritta, anche se non sempre è rispettata.|In molti di questi paesi si vende birra senza alcol: è un mercato enorme.|AFG BGD *BRN IRN IRQ KWT LBY *MYS *MDV MRT MAR OMN PAK QAT SAU SOM SDN ARE YEM|Wikipedia, List of countries with alcohol prohibition
->AFG|È vietato a tutti, stranieri compresi. Eppure l'uva qui è ottima: ce ne sono decine di varietà, quasi tutte per farne uvetta.
+>AFG|È vietato a tutti, stranieri compresi. Eppure qui si raccoglie quasi un milione di tonnellate d'uva l'anno: si mangia fresca, oppure diventa uvetta.
 >BGD|Per bere serve una licenza, e i musulmani la ottengono solo con la ricetta di un medico.
 >BRN|Non si vende da nessuna parte. I turisti non musulmani possono portarne un po' da casa, dichiarandolo all'arrivo.
 >IRN|È vietato dal 1979. Possono farlo in casa solo cristiani, ebrei e zoroastriani. Eppure il vino Shiraz ha il nome di una città iraniana.
@@ -25743,13 +25743,13 @@
 >LBY|Vietato dal 1969, quando prese il potere Gheddafi. Di nascosto si fa la bokha, un'acquavite di casa, spesso pericolosa.
 >MYS|Il divieto vale solo per i musulmani, più di metà della gente. Per tutti gli altri la birra si trova al supermercato.
 >MDV|Sulle isole dei villaggi turistici si beve quello che si vuole. Sulle isole dove vive la gente, e nella capitale, è vietato.
->MRT|È vietato a tutti i musulmani, cioè quasi a ogni abitante. La bevanda nazionale è il tè alla menta: se ne bevono tre bicchieri di fila.
+>MRT|È vietato a tutti i musulmani, cioè quasi a ogni abitante. Si beve tè alla menta, versato dall'alto per fare la schiuma.
 >MAR|La legge vieta di venderlo ai musulmani. Nella pratica si trova, e il paese produce anche milioni di bottiglie di vino.
 >OMN|Si beve solo in certi alberghi e ristoranti, se non si è musulmani. Per averlo in casa serve un permesso.
 >PAK|Vietato ai musulmani dal 1977. Eppure c'è una birreria famosa, la Murree, aperta dagli inglesi nel 1860: vende agli altri.
 >QAT|Ai Mondiali di calcio del 2022 la birra negli stadi fu vietata due giorni prima dell'inizio. Si beveva solo negli alberghi.
 >SAU|Vietato dal 1952, dopo che un principe ubriaco uccise un diplomatico inglese. Dal 2024 c'è un solo negozio, per stranieri scelti.
->SOM|È vietato a tutti. La bevanda di ogni giorno è il tè, dolcissimo, con cardamomo e cannella.
+>SOM|È vietato a tutti: chi lo vende o lo beve rischia una lunga pena in carcere.
 >SDN|Nel 1983 il presidente fece buttare nel Nilo migliaia di bottiglie. Dal 2020 i non musulmani possono bere, ma in privato.
 >ARE|A Dubai si trova nei bar e negli alberghi. A Sharjah, attaccata a Dubai, è vietato a chiunque, anche ai turisti.
 >YEM|È vietato a tutti. Per stare in compagnia si mastica il qat, una foglia che tiene svegli: al pomeriggio quasi si ferma il paese.
@@ -25758,12 +25758,12 @@
 <USA|Tra il 1920 e il 1933 era vietato in tutto il paese: fu la fortuna di Al Capone. Oggi resta vietato venderlo in alcune contee.
 <TUN|Si vende, ma non il venerdì e non nel mese di Ramadan.
 <TUR|Si vende, ma non dopo le dieci di sera.
-@lg-nontasse|strano|r|dove sullo stipendio non si paga l'IRPEF, la tassa sul reddito|Conta la tassa sullo stipendio: le altre tasse possono esserci.|Lo stato vive di petrolio, di turismo, di dogane o di tasse su quello che si compra.|ARE BHR KWT QAT SAU OMN BHS *VUT MCO *BRN *KNA *ATG *VAT|Wikipedia, List of countries by tax rates
+@lg-nontasse|strano|r|dove sullo stipendio non si paga l'IRPEF, la tassa sul reddito|Conta la tassa sullo stipendio: le altre tasse possono esserci.|Lo stato vive di petrolio, di turismo, di dogane o di tasse su quello che si compra.|ARE BHR KWT QAT SAU OMN BHS *VUT MCO *BRN *KNA *ATG *VAT *PRK|Wikipedia, List of countries by tax rates
 >ARE|Chi lavora si tiene tutto lo stipendio. Quasi nove abitanti su dieci sono stranieri, venuti qui anche per questo.
->BHR|Fu il primo paese del Golfo a trovare il petrolio, nel 1932. Sullo stipendio non c'è tassa sul reddito, ma si paga un contributo contro la disoccupazione.
+>BHR|Fu il primo paese arabo del Golfo a trovare il petrolio, nel 1932. Sullo stipendio non c'è tassa sul reddito, ma si pagano i contributi per la pensione.
 >KWT|Niente tassa sullo stipendio: paga il petrolio. Una parte dei guadagni va in un fondo per il futuro, il più vecchio del mondo: è del 1953.
 >QAT|Niente tassa sullo stipendio, e per i cittadini sono quasi gratis anche scuola e ospedale. Paga il gas: il paese ne ha una delle riserve più grandi della Terra.
->SAU|I cittadini non pagano tasse sullo stipendio, ma i musulmani versano la zakat, un'elemosina obbligatoria sui loro beni.
+>SAU|Niente tassa sullo stipendio, e l'università pubblica è gratis: paga il petrolio. Chi lavora qui viene spesso da fuori.
 >OMN|Lo stipendio è senza tasse, ma ancora per poco: dal 2028 chi guadagna tantissimo pagherà il 5%. È la prima tassa così di tutto il Golfo.
 >BHS|Niente tassa sullo stipendio. Lo stato incassa dai turisti e dalle dogane: qui quasi tutto arriva via nave, e costa caro.
 >VUT|Non c'è tassa sullo stipendio. Lo stato guadagna anche vendendo passaporti: ne ha venduti migliaia, soprattutto a cinesi.
@@ -25774,25 +25774,26 @@
 >VAT|Chi lavora per il Vaticano non paga tasse sullo stipendio. Lo Stato vive di offerte, di affitti e dei biglietti dei suoi musei.
 <EST|La tassa sul reddito c'è, ma si paga in pochi minuti sul telefono: quasi nessuno compila più carta.
 <CHE|Le tasse si pagano, ma ogni cantone decide quanto: basta traslocare di pochi chilometri per risparmiare.
+>PRK|L'ha abolita nel 1974, chiamandola un resto della vecchia società. In cambio, a periodi, i cittadini devono lavorare gratis per lo Stato.
 @lg-monete|strano|t|dove si paga per legge con la moneta di un altro paese|Vale anche l'euro, se il paese non è nell'Unione europea.|Così i prezzi restano più stabili, ma non si possono stampare soldi propri quando servono.|ECU SLV PAN *MHL *FSM *PLW TLS ZWE LBR KIR NRU TUV AND KOS MCO MNE SMR VAT LIE *BTN *LSO NAM *SWZ|Wikipedia, Currency substitution
 >ECU|Usa il dollaro americano dal 2000, dopo una crisi terribile. La vecchia moneta si chiamava sucre: per un dollaro ne servivano 25.000.
 >SLV|Usa il dollaro americano dal 2001. Nel 2021 fu il primo paese del mondo a dichiarare moneta anche il Bitcoin.
 >PAN|Usa il dollaro americano dal 1904, da quando costruivano il canale. Ha solo le sue monetine, i balboa: le banconote sono tutte americane.
 >MHL|Si paga in dollari americani. Una volta, su queste isole, per navigare usavano mappe fatte di bastoncini e conchiglie.
->FSM|Si paga in dollari americani. Ma sull'isola di Yap valgono ancora anche le monete di pietra: le più grandi pesano come un camion.
+>FSM|Si paga in dollari americani. Ma sull'isola di Yap ci sono ancora le monete di pietra: la più grande è alta più di tre metri e pesa 4.000 chili.
 >PLW|Si paga in dollari americani. Nel passaporto dei turisti stampano una promessa da firmare: rispetterò la natura dell'isola.
 >TLS|Usa il dollaro americano dal 2000, poco prima dell'indipendenza. Di suo ha solo le monetine, i centavos.
->ZWE|L'inflazione fu così folle che stamparono una banconota da centomila miliardi. Nel 2009 passarono al dollaro americano, che vale ancora.
+>ZWE|L'inflazione fu così folle che stamparono una banconota da centomila miliardi. Nel 2009 passarono al dollaro americano, che si usa ancora insieme alla moneta nuova.
 >LBR|Il dollaro americano vale insieme a quello liberiano. Il paese fu fondato da schiavi americani liberati: anche la bandiera si somiglia.
 >KIR|Usa il dollaro australiano. È l'unico paese che sta in tutti e quattro gli emisferi.
->NRU|Usa il dollaro australiano. È il terzo paese più piccolo del mondo, e per molti anni non ha avuto neanche una banca.
+>NRU|Usa il dollaro australiano. È il terzo paese più piccolo del mondo, e ha una sola banca: arriva dall'Australia anche quella.
 >TUV|Usa il dollaro australiano. Lo stato guadagna milioni affittando la sua sigla internet, .tv, alle televisioni di tutto il mondo.
 >AND|Usa l'euro. Prima usava insieme i franchi francesi e le pesetas spagnole: una moneta tutta sua non l'ha mai avuta.
 >KOS|Usa l'euro dal 2002, senza far parte dell'Unione europea. Prima, dalla fine della guerra, usava il marco tedesco.
->MCO|Usa l'euro, con le sue monete da collezione. Quella da 2 euro con Grace Kelly, del 2007, vale migliaia di euro.
+>MCO|Usa l'euro, con le sue monete da collezione. Quella da 2 euro con Grace Kelly, del 2007, può valere più di duemila euro: ne fecero solo 20.000.
 >MNE|Usa l'euro dal 2002, ma non può stamparlo e non ha un accordo con l'Europa. Prima usava il marco tedesco.
 >SMR|Usa l'euro, come prima usava la lira. Le sue monete, con la torre e il santo, sono molto cercate dai collezionisti.
->VAT|Usa l'euro, con le sue monete. Il bancomat dello Stato ha anche le istruzioni in latino.
+>VAT|Usa l'euro, con monete tutte sue: sopra ci sono il ritratto o lo stemma del papa. Ne fanno poche, e i collezionisti le cercano.
 >LIE|Usa il franco svizzero da circa cento anni. Con la Svizzera non c'è nemmeno la dogana: il confine si attraversa a piedi.
 >BTN|La rupia indiana vale quanto il ngultrum, la moneta locale. La televisione e internet, invece, sono arrivati solo nel 1999.
 >LSO|Il rand sudafricano vale quanto il loti, la moneta locale. Logico: il paese è tutto circondato dal Sudafrica.
@@ -25802,7 +25803,7 @@
 <BHS|Il dollaro americano è accettato ovunque, ma il paese ha il suo dollaro: vale esattamente uguale.
 <CUB|Per anni ha avuto due monete insieme, una per i cubani e una per i turisti. Dal 2021 è rimasto solo il peso.
 @lg-mezzora|strano|t|dove la differenza d'orario con l'Italia non è di ore intere|In quasi tutto il mondo cambia solo l'ora: qui cambiano anche i minuti.|Ogni paese sceglie il suo orario da solo. Qualcuno ha preferito restare più vicino al sole di casa.|IND *NPL IRN AFG *MMR LKA AUS *CAN *NZL|Wikipedia, List of UTC offsets
->IND|L'India ha un'ora sola per tutti, con mezz'ora di differenza. Nell'estremo est, d'estate, il sole sorge verso le quattro di notte.
+>IND|L'India ha un'ora sola per tutti, con mezz'ora di differenza. È così larga che nell'estremo est, d'estate, il sole sorge prima delle cinque.
 >NPL|È ancora più strano: la differenza finisce con tre quarti d'ora. Tra India e Nepal si spostano le lancette di 15 minuti.
 >IRN|La differenza finisce con mezz'ora. Anche l'anno è diverso: comincia a marzo, e si contano gli anni dal 622.
 >AFG|È mezz'ora sfasato. Al confine con la Cina si fa il salto più grande del mondo: tre ore e mezza in un passo.
@@ -25817,7 +25818,7 @@
 @lg-voto|strano|t|dove votare è obbligatorio per legge|Conta la legge, anche dove la multa non la fa nessuno.|Con l'obbligo vota quasi sempre più gente. Chi è contrario dice che votare è anche il diritto di non farlo.|ARG AUS BEL BOL BRA CHL CRI ECU EGY GRC HND *LIE *LUX MEX *NRU PRK PRY PER *WSM *SGP THA TUR URY|Wikipedia, Compulsory voting
 >ARG|L'obbligo c'è dal 1912. Chi non vota paga una multa, e per un anno può avere problemi con gli uffici pubblici.
 >AUS|Chi non vota paga una multa di circa 20 dollari. Fuori dai seggi si griglia la salsiccia della democrazia: ormai è una tradizione.
->BEL|È uno degli obblighi più vecchi: dal 1893. Le multe però non arrivano quasi più, da più di vent'anni.
+>BEL|È uno degli obblighi più vecchi: c'è da più di 130 anni. Le multe però non arrivano quasi più, da più di vent'anni.
 >BOL|Chi vota riceve un foglietto. Senza quello, per tre mesi, non si può ritirare lo stipendio in banca.
 >BRA|Chi non vota e non si giustifica non può fare il passaporto. La multa è minuscola: meno di un euro.
 >CHL|L'obbligo era stato tolto nel 2012, ma votavano in pochi. Nel 2022 è tornato, e le file ai seggi pure.
@@ -25842,7 +25843,7 @@
 <CHE|In un solo cantone, Sciaffusa, chi non vota paga una multa di pochi franchi.
 <BGR|Nel 2016 aveva messo l'obbligo. L'anno dopo i giudici l'hanno cancellato.
 <NLD|Il voto è stato obbligatorio fino al 1967. Poi è diventato una libera scelta.
-@gm-cornamusa|musica|t|che ha una sua cornamusa tradizionale|La Scozia è solo una dei tanti.|La sacca una volta era una pelle di capra o di pecora intera. La suonavano già gli antichi Romani: pare anche Nerone.|GBR IRL FIN *EST *LVA LTU SWE ITA *MLT BGR GRC MKD CZE DEU ARM ROU HUN POL HRV ALB SRB SVK BLR *RUS UKR FRA ESP PRT BEL NLD CHE AUT TUR AZE GEO *IRN *BHR *KWT *EGY *LBY *TUN *DZA *IND|Wikipedia, List of bagpipes
+@gm-cornamusa|musica|t|che ha una sua cornamusa tradizionale|La Scozia è solo una dei tanti.|La sacca una volta era una pelle di capra o di pecora intera. La suonavano già gli antichi Romani: pare anche Nerone.|GBR IRL FIN *EST *LVA LTU SWE ITA *MLT BGR GRC MKD CZE DEU ARM ROU HUN POL HRV ALB SRB SVK BLR *RUS UKR FRA ESP PRT BEL NLD CHE AUT TUR AZE GEO *IRN *BHR *KWT *EGY *LBY *TUN *DZA *IND *BIH *MNE *SVN *MDA|Wikipedia, List of bagpipes
 >GBR|In guerra i suonatori scozzesi marciavano davanti ai soldati, senza armi. Nello sbarco in Normandia uno suonò sulla spiaggia sotto il fuoco.
 >IRL|Le uilleann pipes si suonano da seduti: l'aria la dà un mantice sotto il gomito, non la bocca. Il suono è molto più dolce.
 >FIN|La cornamusa finlandese era sparita del tutto. L'hanno ricostruita verso la fine del Novecento, e qualcuno la suona di nuovo.
@@ -25857,7 +25858,7 @@
 >MKD|La gaida ha la sacca di pelle di capra o di pecora. Accompagna le danze in cerchio, tenendosi per mano.
 >CZE|In Boemia le cornamuse finiscono con una testa di capra scolpita. A Strakonice si trovano ogni due anni suonatori da tutto il mondo.
 >DEU|Si chiama Dudelsack. La disegnò anche Dürer, più di 500 anni fa. Oggi la usano i gruppi di rock medievale.
->ARM|Si chiama parkapzuk ed è di pelle di capra o di pecora. Ha due canne affiancate, che suonano insieme.
+>ARM|Si chiama parkapzuk ed è di pelle di pecora o di agnello. Le canne migliori sono di legno di albicocco, come il flauto armeno.
 >ROU|Si chiama cimpoi. La pelle di capra si toglie tutta intera, come un calzino, e la lana resta quasi sempre dentro.
 >HUN|La duda ha spesso una testa di capra intagliata. Una vecchia canzone dice che la pelle migliore per farla è quella dei cani dell'inferno.
 >POL|Nella regione di Poznań la suonano ancora, insieme al violino. Sui monti del sud ce n'è un'altra, dei pastori.
@@ -25873,20 +25874,24 @@
 >PRT|Nell'angolo di Miranda do Douro la gaita accompagna i pauliteiros, uomini in gonna che ballano battendo dei bastoni.
 >BEL|È nei quadri di Bruegel: nelle sue feste di paese c'è spesso un suonatore di cornamusa.
 >NLD|Si chiama doedelzak. Nei quadri olandesi del Seicento è lo strumento delle taverne e delle feste dei contadini.
->CHE|Un testo dell'Ottocento racconta che ai soldati svizzeri all'estero fu vietata: a sentirla morivano di nostalgia di casa.
+>CHE|Si racconta che ai soldati svizzeri all'estero fosse vietata: a sentirla, la nostalgia di casa diventava troppo forte.
 >AUT|Si chiama Bock, cioè caprone: ha una testa di capra intagliata e dei corni in fondo alle canne.
 >TUR|Il tulum si suona sulle montagne del Mar Nero, dove piove sempre. Ci ballano l'horon, tutti in fila, velocissimi.
 >AZE|Si chiama tulum, come l'otre di pelle con cui è fatta.
 >GEO|Si chiama gudastviri. I suonatori giravano i villaggi cantando storie e prese in giro.
 >IRN|Si chiama ney-anban, cioè flauto con il sacco. Si suona nel sud, vicino al Golfo Persico, con un ritmo che fa ballare.
 >BHR|Si chiama jirba ed è di pelle di capra. La suonano soprattutto le famiglie di origine iraniana.
->KWT|Si chiama habban ed è fatta con la pelle di una capra. La suonano alle feste, con i tamburi.
+>KWT|Si chiama habban ed è fatta con la pelle di una capra. La suonano anche sull'isola di Failaka, davanti alla capitale.
 >EGY|C'è una piccola cornamusa a due canne, la zummara.
 >LBY|Si chiama zukra. Le due canne finiscono con due corna di mucca, come in Tunisia.
 >TUN|Si chiama mezoued, e dà il nome a tutta una musica popolare: per anni in TV era vietata, perché parlava di carcere e amori sbagliati.
 >DZA|Anche i berberi d'Algeria hanno una loro cornamusa, la tadghtita.
 >IND|Si chiama mashak e si suona ai matrimoni sull'Himalaya. Nelle parate, invece, l'esercito usa ancora quella scozzese degli inglesi.
-@gm-streetfighter|giochi|r|da cui viene un lottatore di Street Fighter|Contano i personaggi di tutta la serie di videogiochi.|Il primo gioco è del 1987. Il secondo, del 1991, riempì le sale giochi di tutto il mondo.|JPN USA CHN BRA IND RUS *THA ESP GBR MEX *JAM KOR *TUR ITA FRA *KEN EGY DEU|Wikipedia, voci dei giochi di Street Fighter
+>BIH|Si chiama diple: due canne scavate nello stesso pezzo di legno, attaccate a un sacco di pelle. Suonano due note insieme.
+>MNE|È la diple, lo strumento dei paesi sull'Adriatico: due canne in un solo pezzo di legno e un sacco di pelle, il mijeh.
+>SVN|È la diple, la cornamusa dei paesi affacciati sull'Adriatico: ha due canne in un solo pezzo di legno, che suonano insieme.
+>MDA|Si chiama cimpoi, come in Romania: una volta si suonava quasi dappertutto. Il sacco è di solito di pelle di capra.
+@gm-streetfighter|giochi|r|da cui viene un lottatore di Street Fighter|Contano i personaggi di tutta la serie di videogiochi.|Il primo gioco è del 1987. Il secondo, del 1991, riempì le sale giochi di tutto il mondo.|JPN USA CHN BRA IND RUS *THA ESP GBR MEX *JAM KOR *TUR ITA FRA *KEN EGY DEU *CAN|Wikipedia, voci dei giochi di Street Fighter
 >JPN|Ryu gira il mondo con una sacca in spalla e cerca sempre un avversario più forte. L'altro è Honda, un lottatore di sumo.
 >USA|Ken è l'amico-rivale di Ryu, biondo e vestito di rosso. Guile invece è un soldato con i capelli più assurdi dei videogiochi.
 >CHN|Chun-Li, poliziotta dal calcio velocissimo, è stata la prima donna da usare in un gioco di lotta famoso.
@@ -25902,16 +25907,17 @@
 >TUR|Hakan è un lottatore rosso cosparso d'olio. È uno sport vero: in Turchia si fa da più di 600 anni.
 >ITA|Rose è un'indovina che combatte con la sciarpa e i tarocchi. Marisa, arrivata nel 2023, è una gigante che sembra un gladiatore.
 >FRA|Manon è una ballerina e campionessa di judo: lancia gli avversari come in un passo di danza.
->KEN|Elena è la figlia di un capo tribù e combatte con la capoeira, solo con le gambe.
+>KEN|Elena è la principessa di una tribù di combattenti. Lotta con la capoeira, solo con le gambe, come se ballasse.
 >EGY|Menat è una giovane indovina che lotta con una sfera di cristallo. La sua maestra è un'altra lottatrice del gioco, Rose.
 >DEU|Hugo è un wrestler alto quasi due metri e mezzo, vestito di rosa e catene. Somiglia ad André the Giant.
 <SAU|Rashid, il lottatore che comanda il vento, viene dal Medio Oriente. Da quale paese, però, il gioco non lo dice.
-@gm-assassin|giochi|r|dove è ambientato un pezzo di Assassin's Creed|Contano i giochi della serie, con i paesi di oggi.|I creatori studiano le città vere con gli storici. Alcuni giochi hanno anche una versione per le scuole, senza combattimenti.|ISR SYR *CYP ITA TUR ESP USA CUB *BHS *JAM HTI FRA GBR EGY GRC NOR IRQ CHN IND RUS JPN *IRL *PRT *LBY MEX|Wikipedia, Assassin's Creed e voci dei singoli giochi
+>CAN|Abigail è un gigante alto quasi due metri e mezzo, fissato con le automobili. I suoi capelli, visti dall'alto, formano una foglia d'acero.
+@gm-assassin|giochi|r|dove è ambientato un pezzo di Assassin's Creed|Contano i giochi della serie, con i paesi di oggi.|I creatori studiano le città vere con gli storici. Alcuni giochi hanno anche una versione per le scuole, senza combattimenti.|ISR SYR *CYP ITA TUR ESP USA CUB *BHS *JAM HTI FRA GBR EGY GRC NOR IRQ CHN IND RUS JPN *IRL *PRT *LBY MEX *SAU *STP *LBN *CAN *PAK|Wikipedia, Assassin's Creed e voci dei singoli giochi
 >ISR|Il primo Assassin's Creed è ambientato nel 1191, ai tempi delle crociate, tra Gerusalemme e Acri. Si scalano le torri vere.
 >SYR|A Masyaf, in Siria, c'è davvero il castello degli Assassini: una setta esistita sul serio, 900 anni fa. È la base del primo gioco.
 >CYP|Nel gioco per PSP l'assassino Altaïr sbarca a Cipro per inseguire gli ultimi Templari.
 >ITA|Ezio Auditore salta sui tetti di Firenze, Venezia e Roma nel Rinascimento. Il suo amico Leonardo gli costruisce le armi segrete.
->TUR|Nel gioco Revelations un Ezio ormai anziano arriva a Costantinopoli e scivola tra i tetti del Gran Bazar.
+>TUR|Nel gioco Revelations un Ezio ormai anziano arriva a Costantinopoli, tra Santa Sofia e la torre di Galata.
 >ESP|Nel 1492 Ezio va in Spagna a liberare gli Assassini presi dall'Inquisizione. E incontra Cristoforo Colombo.
 >USA|Connor, mezzo inglese e mezzo mohawk, combatte nella rivoluzione americana, tra Boston, New York e i boschi pieni di neve.
 >CUB|L'Avana è una delle tre città dei pirati in Black Flag. Si arriva con la propria nave, cantando con la ciurma.
@@ -25928,11 +25934,16 @@
 >IND|In un gioco a scorrimento, tutto colorato, un assassino dell'Ottocento cerca un diamante ad Amritsar.
 >RUS|Il capitolo russo comincia nel 1918, dopo la rivoluzione: un vecchio assassino incontra Anastasia, la figlia dello zar.
 >JPN|Shadows ha due protagonisti: una ninja e Yasuke, un samurai africano esistito davvero, nel Cinquecento.
->IRL|In un'aggiunta di Valhalla si va a Dublino, tra re vichinghi, druidi e lupi mannari.
+>IRL|In un'aggiunta di Valhalla si va a Dublino, tra re vichinghi e una setta segreta di druidi.
 >PRT|In Rogue l'assassino Shay fa scoppiare senza volerlo il terremoto di Lisbona del 1755. Quello vero distrusse la città.
 >LBY|In Origins si arriva fino a Cirene, la città greca in Libia. Le sue rovine ci sono ancora.
 >MEX|Aveline, la prima protagonista donna, arriva fino alle grotte e alle piramidi di Chichén Itzá.
 <DEU|Si parla da tempo di un gioco sulla caccia alle streghe, nell'Europa centrale. Ma non è ancora uscito.
+>SAU|Un'aggiunta gratuita di Mirage, uscita nel 2025, porta ad AlUla: una valle antica nel deserto, tra rocce e tombe scolpite.
+>STP|In Black Flag il pirata Edward insegue un rivale fino a Príncipe, un'isoletta verde davanti all'Africa.
+>LBN|Nel gioco per Nintendo DS del 2008 Altaïr passa da Tiro, l'antica città dei Fenici sulla costa del Libano.
+>CAN|In Rogue si naviga nel golfo di San Lorenzo. L'acqua è così gelida che, se si cade dalla nave, in pochi istanti si perde la vita.
+>PAK|Nel gioco Chronicles l'assassino Arbaaz viene portato prigioniero nel tempio di Katasraj, nel Punjab. Ovviamente scappa.
 @gm-asterix|schermo|t|dove arrivano Asterix e Obelix nei loro viaggi|Contano gli albi a fumetti, con i paesi di oggi.|Il fumetto è nato nel 1959. In tutto se ne sono venduti circa 400 milioni di copie.|FRA DEU ITA EGY GBR ESP CHE GRC BEL USA IND *ISR *PRT *TUN *IRQ *SYR|Wikipedia, Asterix e voci dei singoli albi
 >FRA|Il villaggio di Asterix è in Bretagna, sulla punta nord-ovest della Francia. Vicino a Parigi c'è anche il suo parco di divertimenti.
 >DEU|Nel terzo albo Asterix e Obelix vanno a riprendersi il druido Panoramix, rapito dai Goti con l'elmo a punta.
