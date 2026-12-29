@@ -33,7 +33,7 @@ h4{font:800 1.15rem/1.2 var(--titolo);margin:1rem 0 .25rem}
 /* tasti della stessa materia del titolo: pieni, lisci, senza bordo; il principale (uno per schermata) e' chiaro come le lettere e ha il buco nero in fondo */
 .btn{position:relative;min-height:3.5rem;padding:.5rem 1.5rem;border-radius:1.3rem;font:700 1.24rem/1.02 var(--punte);letter-spacing:.055em;word-spacing:.08em;text-transform:uppercase;text-align:center;transition:transform .1s,filter .15s}
 .pieno{--buco:4.9rem;padding-right:4.1rem;color:#0b2146;background:radial-gradient(circle at calc(100% - 1.95rem) 50%,#ffb84d 1.2rem,#ffd793 2.1rem,#fff1d2b3 3.2rem,#fff1d200 5.4rem),linear-gradient(#fff 8%,#e3f2ff 48%,#8cc1f5);box-shadow:0 .3rem 1.4rem #02081899}
-.pieno::after{content:"";position:absolute;right:calc(1.95rem - var(--buco)/2);top:50%;width:var(--buco);height:var(--buco);translate:0 -50%;background:url(img/buco.webp?v=93) center/100% no-repeat;pointer-events:none}
+.pieno::after{content:"";position:absolute;right:calc(1.95rem - var(--buco)/2);top:50%;width:var(--buco);height:var(--buco);translate:0 -50%;background:url(img/buco.webp?v=94) center/100% no-repeat;pointer-events:none}
 .vuoto{color:#e9f5ff;background:linear-gradient(#3b6295e6,#203f6ce6);box-shadow:0 .3rem 1.2rem #02081880}
 .btn:hover{filter:brightness(1.06)}
 .btn:active{transform:scale(.97)}
@@ -261,7 +261,7 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 .traguardo{display:flex;align-items:center;gap:.9rem;margin:.3rem 0 .7rem}
 .medaglia{flex:none;width:5.4rem;height:5.4rem;border-radius:50%;background:radial-gradient(circle,#1b3a68,#0b1a34);box-shadow:inset 0 0 0 1px #ffc56599,0 0 1.6rem #ffc56533;padding:.65rem}
 .medaglia svg,.imprese svg,#viaggio li svg{display:block;width:100%}
-.ritratto{display:block;aspect-ratio:1;width:100%;background:url(img/tappe/tutte.webp?v=93) 0 0/600% 400%}
+.ritratto{display:block;aspect-ratio:1;width:100%;background:url(img/tappe/tutte.webp?v=94) 0 0/600% 400%}
 .ritratto.luce,.spazio .luce{mix-blend-mode:screen}
 .ignoto{display:grid;place-items:center;background:none;font:700 2.2rem/1 var(--punte);color:#a9c4e6}
 .traguardo p{font-weight:700;color:var(--tenue)}
@@ -322,8 +322,10 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 #viaggio .nota+.nota{margin-top:.4rem}
 #viaggio ul{list-style:none;padding:0;margin-top:.5rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(7.6rem,1fr));gap:1rem .6rem}
 #viaggio li{text-align:center;display:flex;flex-direction:column;align-items:center}
-#viaggio li .ritratto{width:4.8rem;margin:.4rem 0 .7rem;border-radius:50%}
-#viaggio li .ignoto{box-shadow:0 0 0 1px #9fabbb;opacity:.6}
+/* --g = larghezza dell'immagine quando il disco del Sole vale 1 (taglia in volo.js): le grandezze sono giuste tra loro */
+#viaggio li .ritratto{width:5.6rem;margin:.5rem 0 .8rem}
+#viaggio li .ritratto:not(.ignoto){scale:calc(var(--g,1.11)*.9)}
+#viaggio li .ignoto{width:4.4rem;border-radius:50%;box-shadow:0 0 0 1px #9fabbb;opacity:.6}
 #viaggio li.manca .ritratto:not(.ignoto){filter:grayscale(1) brightness(.6);opacity:.5}
 .tocca-tappa{margin-top:.3rem;font-size:.95rem;color:var(--tenue)}
 #viaggio li button{display:flex;flex-direction:column;align-items:center;width:100%;padding:.1rem .2rem .45rem;border-radius:1rem;color:inherit;text-align:center}
@@ -362,9 +364,8 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 #viaggio h2,#viaggio .livelli{position:relative;z-index:1}
 .spazio .cielo{position:absolute;left:0;top:-5rem;width:100%;height:calc(100% + 6.5rem);background:radial-gradient(60% 55% at 62% 62%,#2456a066,transparent),radial-gradient(40% 40% at 90% 20%,#7a5a2e33,transparent);-webkit-mask:linear-gradient(#000 72%,transparent);mask:linear-gradient(#000 72%,transparent)}
 .spazio>img{position:absolute;display:block;aspect-ratio:1}
-.spazio .da{width:17rem;left:-5rem;top:-.8rem}
-.spazio .voyager.da,.spazio .sonda.da{width:13rem;left:-3.4rem;top:.6rem}
-.spazio .a{width:7.4rem;right:1.6rem;top:.2rem}
+.spazio .da{--w:calc(15rem*var(--g,1.13));width:var(--w);left:calc(3.5rem - var(--w)/2);top:calc(7.7rem - var(--w)/2)}
+.spazio .a{--w:calc(7.4rem*var(--g,1));width:var(--w);right:calc(5.3rem - var(--w)/2);top:calc(3.9rem - var(--w)/2)}
 .verso{position:absolute;right:5.3rem;top:7.7rem;translate:50% 0;width:9rem;font:700 1.08rem/1.05 var(--punte);letter-spacing:.03em;color:#d9e9ff}
 .spazio .via{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke-linecap:round}
 .via .resto{stroke:#a9d2ff;stroke-width:2.5;stroke-dasharray:.1 9;opacity:.8}
@@ -388,12 +389,12 @@ body[data-vista=fine]:not([data-fase=volo]) #finale{animation:sali .45s}
 .fogli button,.ancora{min-height:2.8rem;padding:.3rem .5rem;border-radius:1.15rem;background:#1a305499;color:#cfe0f5;font-size:1.05rem;line-height:1.1}
 .fogli button[aria-pressed=true]{color:#0b2146;background:linear-gradient(#fff 8%,#e3f2ff 48%,#a5d0f8)}
 .ancora{width:100%;margin-top:.6rem}
-.giorno{width:100%;text-align:left;display:grid;grid-template-columns:2.6rem 2.9rem 1fr auto;align-items:center;gap:.7rem;padding:.4rem .9rem .4rem .7rem;margin-top:.4rem;border-radius:1rem;background:var(--vetro)}
+.giorno{width:100%;text-align:left;display:grid;grid-template-columns:2.6rem 3.1rem 1fr auto;align-items:center;gap:.7rem;padding:.4rem .9rem .4rem .7rem;margin-top:.4rem;border-radius:1rem;background:var(--vetro)}
 .giorno time{text-align:center;font-size:.82rem;line-height:1.1;color:var(--tenue)}
 .giorno time b{display:block;font:800 1.35rem/1.05 var(--titolo);color:var(--testo)}
-.giorno .ritratto{width:2.9rem;border-radius:50%}
+.giorno .ritratto{width:3.1rem;scale:calc(var(--g,.87)*1.15)}
 .giorno svg{width:2.9rem;height:2.9rem;padding:.35rem;border-radius:50%;background:#14294d}
-.giorno p{font-size:.88rem;line-height:1.25;color:var(--tenue);min-width:0}
+.giorno p{padding-left:.35rem;font-size:.88rem;line-height:1.25;color:var(--tenue);min-width:0}
 .giorno p b{display:block;font:800 1.1rem/1.15 var(--titolo);color:var(--testo)}
 .giorno em{font:800 1.5rem/1 var(--titolo);color:var(--sole)}
 .vuoto-viaggio{margin-top:1rem;font-weight:700;text-align:center}
@@ -521,8 +522,8 @@ body[data-vista=fine] #fine,body[data-vista=paesi] #paesi{display:flex;align-ite
     .scheda{padding:.7rem .9rem}
     .tratta{--lato:.9rem}
     .spazio{height:9rem}
-    .spazio .da{width:13rem;left:-3.5rem;top:-1.6rem}
-    .spazio .a{width:5.8rem;right:5rem;top:-.6rem}
+    .spazio .da{--w:calc(11.5rem*var(--g,1.13));left:calc(3rem - var(--w)/2);top:calc(4.9rem - var(--w)/2)}
+    .spazio .a{--w:calc(5.8rem*var(--g,1));right:calc(7.9rem - var(--w)/2);top:calc(2.3rem - var(--w)/2)}
     .verso{right:7.9rem;top:5.4rem}
   h2{font-size:1.25rem}
   .chi{gap:.6rem}
@@ -571,9 +572,8 @@ body[data-vista=fine] #fine,body[data-vista=paesi] #paesi{display:flex;align-ite
   .quanto b{font-size:2.55rem}
   .quanto.lunga b{font-size:2.1rem}
   .spazio{height:10.6rem}
-  .spazio .da{width:14rem;left:-6.4rem;top:-.6rem}
-  .spazio .voyager.da,.spazio .sonda.da{width:11rem;left:-2.7rem;top:.2rem}
-  .spazio .a{width:5.8rem;right:.9rem;top:.1rem}
+  .spazio .da{--w:calc(12.5rem*var(--g,1.12));left:calc(1.6rem - var(--w)/2);top:calc(6.4rem - var(--w)/2)}
+  .spazio .a{--w:calc(5.8rem*var(--g,1));right:calc(3.8rem - var(--w)/2);top:calc(3rem - var(--w)/2)}
   .verso{right:3.8rem;top:6.1rem;width:6rem}
   .navetta{width:3.3rem;height:3.3rem}
   .navetta u{width:.75rem;height:1.5rem}

@@ -1,30 +1,30 @@
 // Il volo del razzo in prospettiva: la telecamera segue il razzo, i mondi si avvicinano e scorrono di lato.
 // Misure: x = posizione sul percorso (5,5 = a meta' tra la quinta e la sesta tappa); le tappe stanno a distanza 1 l'una dall'altra lungo la profondita'.
-import*as S from'./suoni.js?v=93';
+import*as S from'./suoni.js?v=94';
 const Q=new URL(import.meta.url).search;
 // sciame di sassi sempre uguale: [immagine, x, y, z, raggio, rotazione]; al centro resta libera la strada del razzo
 const sciame=(n,seme,imm,rag)=>{let k=seme;const c=()=>(k=(k*16807)%2147483647)/2147483647;return Array.from({length:n},(_,i)=>{const l=i%2?1:-1;return[imm[i%imm.length],l*(.13+c()*.55),-.06+c()*.42,-.5+c()*1.0,rag*(.35+c()*1.1),c()*6.28]})};
 // x, y: quanto sta di lato e sotto il punto di fuga; r: raggio; aria: colore dell'atmosfera; asse: inclinazione; anello: [interno, esterno, apertura, forza]
 const MONDI={
  terra:{t:'terra',aria:[.36,.66,1],forza:1,giro:.018,da:1.1,asse:.2},
- iss:{t:'iss',tipo:'foto',alta:.569,x:.235,y:.15,r:.17,ang:-.16},
- luna:{t:'luna',x:-.19,y:.165,r:.135,aria:[.8,.85,1],forza:0,giro:.05,da:.15,asse:.05,rilievo:2.6},
- marte:{t:'marte',x:.2,y:.165,r:.15,aria:[1,.60,.36],forza:.55,giro:.06,da:-1.4,asse:.4,rilievo:1.8},
+ iss:{t:'iss',tipo:'foto',alta:.569,x:.22,y:.15,r:.12,vicino:.17,ang:-.16},
+ luna:{t:'luna',x:-.17,y:.165,r:.103,vicino:.135,aria:[.8,.85,1],forza:0,giro:.05,da:.15,asse:.05,rilievo:2.6},
+ marte:{t:'marte',x:.18,y:.165,r:.117,aria:[1,.60,.36],forza:.55,giro:.06,da:-1.4,asse:.4,rilievo:1.8},
  asteroidi:{tipo:'sciame',x:-.17,y:.16,r:.085,pezzi:[['bennu',-.17,.16,0,.085,.4],['eros',.21,.05,.16,.06,2],...sciame(18,77,['ida','eros','bennu'],.03)],tinta:[1,.96,.9]},
- giove:{t:'giove',x:.235,y:.175,r:.19,aria:[1,.84,.62],forza:.3,giro:.07,da:-1.1,asse:.06},
- saturno:{t:'saturno',x:-.215,y:.165,r:.108,aria:[1,.90,.68],forza:.22,giro:.06,da:0,asse:-.38,anello:[1.24,2.27,.30,1]},
- urano:{t:'urano',x:.2,y:.165,r:.13,aria:[.66,.95,1],forza:.5,giro:.03,da:0,asse:1.35,anello:[1.62,1.94,.26,.30]},
- nettuno:{t:'nettuno',x:-.19,y:.165,r:.13,aria:[.36,.58,1],forza:.65,giro:.07,da:.9,asse:.45},
- plutone:{t:'plutone',x:.18,y:.16,r:.115,aria:[.55,.72,1],forza:.28,giro:.04,da:.15,asse:.25,rilievo:1.6},
+ giove:{t:'giove',x:.25,y:.18,r:.215,aria:[1,.84,.62],forza:.3,giro:.07,da:-1.1,asse:.06},
+ saturno:{t:'saturno',x:-.27,y:.17,r:.17,aria:[1,.90,.68],forza:.22,giro:.06,da:0,asse:-.38,anello:[1.24,2.27,.30,1]},
+ urano:{t:'urano',x:.22,y:.17,r:.175,aria:[.66,.95,1],forza:.5,giro:.03,da:0,asse:1.35,anello:[1.62,1.94,.26,.30]},
+ nettuno:{t:'nettuno',x:-.215,y:.17,r:.173,aria:[.36,.58,1],forza:.65,giro:.07,da:.9,asse:.45},
+ plutone:{t:'plutone',x:.17,y:.16,r:.095,aria:[.55,.72,1],forza:.28,giro:.04,da:.15,asse:.25,rilievo:1.6},
  kuiper:{tipo:'sciame',x:-.17,y:.16,r:.10,pezzi:[['arrokoth',-.17,.16,0,.10,.7],...sciame(18,313,['arrokoth','ida','bennu'],.026)],tinta:[.92,.95,1.06]},
- eris:{t:'eris',x:.18,y:.16,r:.11,aria:[.8,.88,1],forza:.12,giro:.04,da:1,asse:.3,rilievo:2},
+ eris:{t:'eris',x:.17,y:.16,r:.095,aria:[.8,.88,1],forza:.12,giro:.04,da:1,asse:.3,rilievo:2},
  eliopausa:{tipo:'bolla',x:0,y:.10,r:.52,h:.0001},
- voyager:{t:'voyager',tipo:'foto',alta:1,x:.2,y:.16,r:.20,h:.12,ang:.1},
- lente:{tipo:'stella',x:-.16,y:.15,r:.19,h:.15,c:[1,.80,.46],lente:1},
- sedna:{t:'sedna',x:.18,y:.16,r:.10,aria:[1,.5,.34],forza:.16,giro:.04,da:2,asse:.2,rilievo:2},
+ voyager:{t:'voyager',tipo:'foto',alta:1,x:.18,y:.16,r:.13,h:.09,ang:.1},
+ lente:{tipo:'stella',x:-.2,y:.15,r:.42,h:.31,c:[1,.80,.46],lente:1,nucleo:.52},
+ sedna:{t:'sedna',x:.16,y:.16,r:.08,aria:[1,.5,.34],forza:.16,giro:.04,da:2,asse:.2,rilievo:2},
  oort:{tipo:'sciame',x:-.18,y:.16,r:.05,pezzi:[['bennu',-.18,.16,0,.05,1],...sciame(30,911,['bennu','ida','arrokoth'],.018)],tinta:[.74,.94,1.25]},
  fuori:{tipo:'stella',x:.15,y:.15,r:.12,h:.05,c:[1,.90,.66],nucleo:.10},
- proxima:{tipo:'stella',x:-.18,y:.16,r:.25,h:.12,c:[1,.36,.14],nucleo:.40},
+ proxima:{tipo:'stella',x:-.2,y:.16,r:.33,h:.25,c:[1,.36,.14],nucleo:.72},
  pleiadi:{t:'pleiadi',tipo:'luce',x:.17,y:.15,r:.30,h:.17},
  orione:{t:'orione',tipo:'luce',x:-.15,y:.15,r:.33,h:.20},
  centro:{t:'buco',tipo:'foto',alta:1,x:.17,y:.16,r:.21,h:.16,ang:-.3},
@@ -34,8 +34,16 @@ const MONDI={
  aerei:{t:'aereo',tipo:'foto',alta:1,x:-.2,y:.15,r:.12,h:.11,ang:-.5},
  hubble:{t:'hubble',tipo:'foto',alta:1,x:-.21,y:.15,r:.16,h:.125,ang:.1},
  satellite:{t:'satellite',tipo:'foto',alta:1,x:.21,y:.15,r:.18,h:.09,ang:-.1}};
+// Le grandezze (richiesta di Massimo: giuste tra loro). Il Sole e' 109 volte la Terra: a misura vera non si vedrebbe altro.
+// Una legge sola per tutti, (raggio / raggio del Sole) alla 0,2: chi e' piu' grande si vede sempre piu' grande, solo con meno distacco. Il disco del Sole vale 1
+const KM={terra:6371,luna:1737,marte:3390,giove:69911,saturno:38000,urano:25362,nettuno:24622,plutone:1188,eris:1163,sedna:500,mercurio:2440,venere:6052,sole:696e3,io:1822,europa:1561,titano:2575,encelado:252,tritone:1353,miranda:236,cerere:473,vesta:262,haumea:800,makemake:715,quaoar:555,gonggong:615,
+ 'p-lava':8500,'p-oceano':12000,'p-roccia':7500,'p-ghiaccio':8000,'p-freddo':25e3,'p-caldo':9e4,'p-blu':25e3,'p-nettuno':27e3,'p-fasce':75e3,
+ 's-azzurra':12e5,'s-bianca':11e5,'s-gialla':7e5,'s-arancio':52e4,'s-rossa':16e4,proxima:107e3,'s-bruna':68e3,'s-gigante':21e5,nana:7e3}, // saturno: palla un po' ridotta, per far stare gli anelli
+ DISCO={saturno:.435,urano:.508,nana:.34},OGGETTI=['iss','voyager','sonda'];
+// larghezza dell'immagine img/tappe/<nome>.webp quando il disco del Sole e' largo 1; niente per cinture, nebulose e galassie
+export const taglia=r=>{const n=r.replace('tappe/','');return OGGETTI.includes(n)?.36:KM[n]?(KM[n]/696e3)**.2/(DISCO[n]||(/^(s-|sole|prox)/.test(n)?.72:.77)):0};
 // le tappe aggiunte (dati/tappe.js) non hanno una scena loro: si mostra la loro immagine, un po' a destra e un po' a sinistra
-const luogo=(t,i)=>t.id?MONDI[t.id]??=t.r?{t:t.r,tipo:t.r[0]=='c'?'luce':'foto',alta:1,x:i%2?-.18:.18,y:.16,r:t.r[0]=='c'?.25:.19,h:.14,ang:0}:0:MONDI[t];
+const luogo=(t,i)=>{if(!t.id)return MONDI[t];if(MONDI[t.id]||!t.r)return MONDI[t.id];const g=taglia(t.r)*.34,r=g||(t.r[0]=='c'?.25:.19),h=g?g*.74:.14;return MONDI[t.id]={t:t.r,tipo:t.r[0]=='c'?'luce':'foto',alta:1,x:(i%2?-1:1)*Math.max(.16,h*.78),y:.16,r,h,ang:0}};
 // gli asteroidi sono disegnati dalla scheda grafica (shader sasso): proporzioni e seme di ognuno
 const SASSI={bennu:[1,.92,.96,3],eros:[1.5,.72,.76,11],ida:[1.42,.70,.62,23]};
 const immagini=o=>o.pezzi?[...new Set(o.pezzi.map(p=>p[0]))].filter(n=>!SASSI[n]):[o.t,o.anello&&'anelli'].filter(Boolean),FUORI={buco:'img/buco.webp'};
@@ -211,13 +219,17 @@ export async function vola({V,tappe,da,fine,testo,area,arrivato,subito,durata,la
   u=usa('stelle');gl.uniform2f(u.uS,C.width,C.height);gl.uniform2f(u.uV,vx*d,vy*d);gl.uniform1f(u.uD,d);gl.uniform1f(u.uM,M*d);gl.uniform1f(u.uZ,cam*.9+s*.006);gl.uniform1f(u.uK,.002+Math.min(vel,2.4)*.085);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,420);
   const mondo=(o,X,Y,R)=>{const g=Math.max(o.forza?1.45:1.02,o.anello?o.anello[1]+.03:0);if(X+R*g<0||X-R*g>W||Y-R*g>H||Y+R*g<0)return;if(!tex[o.t])return;const u=usa('mondo'),an=o.anello&&tex.anelli?o.anello:[0,0,0,0];gl.uniform4f(u.uN,...an);gl.uniform1i(u.uT,0);gl.uniform1i(u.uI,1);if(an[3]){gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,tex.anelli);gl.activeTexture(gl.TEXTURE0)}gl.bindTexture(gl.TEXTURE_2D,tex[o.t]);gl.uniform1f(u.uB,g);gl.uniform1f(u.uR,R*d);gl.uniform1f(u.uW,tex[o.t].w);gl.uniform1f(u.uL,o.forza);gl.uniform3fv(u.uA,o.aria);gl.uniform4f(u.uG,o.da+s*o.giro,o.rilievo||0,Math.cos(o.asse),Math.sin(o.asse));riq(u,X,Y,R*g,R*g,d)};
   // la Terra resta sotto e affonda; tutto il resto viene incontro, dal piu' lontano al piu' vicino
-  const g=cam,R0=M*(1.25-.30*liscia(0,1.3,g)),yT=vy+ah*(.40+.40*liscia(0,1.6,g)+.75*Math.max(0,g-1.1))+R0;mondo(terra,vx+M*(.10-.35*g),yT,R0);
+  const AE=tappe[1]?.id=='aerei',g=!AE?cam:cam<=1.667?.3*cam*cam:cam-.833,R0=M*(1.25-.30*liscia(0,1.3,g)),yT=vy+ah*(.40+.40*liscia(0,1.6,g)+.75*Math.max(0,g-1.1))+R0,xT=vx+M*(.10-.35*g);mondo(terra,xT,yT,R0);
   const dentro=(X,Y,R)=>X+R>0&&X-R<W&&Y+R>0&&Y-R<H,sprite=(n,X,Y,R,an,al,c)=>{if(!tex[n]||!dentro(X,Y,R*1.2))return;const u=usa('foto');gl.bindTexture(gl.TEXTURE_2D,tex[n]);gl.uniform4f(u.uI,Math.cos(an),Math.sin(an),al,1.2);gl.uniform3fv(u.uC,c);riq(u,X,Y,R*1.2,R*1.2,d)};
   const sasso=(n,X,Y,R,giro,c)=>{if(!dentro(X,Y,R*1.2))return;const u=usa('sasso'),v=SASSI[n];gl.uniform4f(u.uE,...v);gl.uniform1f(u.uK,giro);gl.uniform1f(u.uB,R*d);gl.uniform3fv(u.uC,c);riq(u,X,Y,R*1.12,R*1.12,d)};
   N.forEach(n=>n.style.opacity=0);
-  for(let i=Math.min(tappe.length-1,Math.ceil(cam)+3);i>0&&i>cam-1.6;i--){const o=MONDI[tappe[i].id],z0=i-cam+DIETRO;if(!o)continue;
+  // gli aeroplani volano sopra la Terra, visti dall'alto e piccoli, e affondano con lei: mai nello spazio
+  if(AE&&cam<2.6){for(const[w0,v,ro,an,r]of[[.36,.020,.91,.05,.046],[.80,.015,.87,-.10,.034],[.12,.017,.82,.10,.028]]){const w=(w0+s*v)%1,al=(w-.5)*.95,F=liscia(0,.14,w)*liscia(1,.86,w),X=xT+Math.sin(al)*R0*ro,Y=yT-Math.cos(al)*R0*ro,q=Math.PI/2+al+an,r1=M*r*(.4+.6*F);if(F<.02||!dentro(X,Y,r1*8))continue;
+   const u=usa('scia');gl.uniform2f(u.uI,Math.cos(q),Math.sin(q));gl.uniform1f(u.uF,.75*F);gl.uniform1f(u.uT,s*v*6);riq(u,X,Y,r1*8,r1*8,d);if(F>.3)sprite('aereo',X,Y,r1,q,1,[1,1,1])}
+   const n=N[0],lw=n.offsetWidth/2+12;n.style.opacity=liscia(.15,.6,cam)*liscia(1.75,1.3,cam);n.style.transform=`translate(${Math.max(lw,xT-M*.36)}px,${yT-R0*.90}px) translate(-50%,0)`}
+  for(let i=Math.min(tappe.length-1,Math.ceil(cam)+3);i>0&&i>cam-1.6;i--){if(AE&&i==1)continue;const o=MONDI[tappe[i].id],z0=i-cam+DIETRO;if(!o)continue;
    if(o.pezzi){for(const[n,px,py,pz,pr,pa]of o.ordine??=[...o.pezzi].sort((a,b)=>b[3]-a[3])){const z=z0+pz;if(z<.05||z>2.6)continue;const f=M/z;const A=[vx+px*f*largo,vy+py*f,pr*f*liscia(2.6,1.9,z),pa+s*(pa>3?.22:-.17)];SASSI[n]?sasso(n,...A,o.tinta):sprite(n,A[0],A[1],A[2],pa+s*(pa>3?.12:-.09),1,o.tinta)}}
-   const z=z0;if(z<.045||z>2.6)continue;const f=M/z,X=vx+o.x*f*largo,Y=vy+o.y*f,R=o.r*f*liscia(2.6,1.9,z),vic=liscia(.05,.22,z); // i mondi lontani spuntano piano
+   const z=z0;if(z<.045||z>2.6)continue;const f=M/z,X=vx+o.x*f*largo,Y=vy+o.y*f,R=(lancio&&o.vicino||o.r)*f*liscia(2.6,1.9,z),vic=liscia(.05,.22,z); // i mondi lontani spuntano piano
    if(o.tipo=='foto')sprite(o.t,X,Y,R,o.ang+Math.sin(s*.25)*.05,o.alta,[1,1,1.02]);
    else if(o.tipo=='luce'){if(tex[o.t]){const u=usa('luce'),an=Math.sin(s*.08)*.06;gl.bindTexture(gl.TEXTURE_2D,tex[o.t]);gl.uniform2f(u.uI,Math.cos(an),Math.sin(an));gl.uniform1f(u.uF,vic*liscia(2.6,1.7,z));riq(u,X,Y,R,R,d)}}
    else if(o.tipo=='stella'){const u=usa('stella');gl.uniform3fv(u.uC,o.c);gl.uniform1f(u.uK,o.nucleo||.26);gl.uniform1f(u.uT,s%1000);gl.uniform1f(u.uE,o.lente||0);gl.uniform1f(u.uF,vic);riq(u,X,Y,R,R,d)}
