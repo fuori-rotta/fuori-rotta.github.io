@@ -26637,23 +26637,29 @@
 >RUS|Vicino al Mar d'Azov, dove oggi c'è la città di Azov, nel Medioevo i mercanti di Venezia avevano una colonia: Tana.
 <MLT|Malta era dei Cavalieri, non di Venezia. Però combatterono insieme contro i turchi, a Lepanto: Malta mandò tre galee.
 <LBN|Al tempo delle crociate a Venezia fu promesso un terzo della città di Tiro. Ma il regno era quello di Gerusalemme.
-@ms-meraviglie|luoghi|t|che ha, o aveva, una delle sette meraviglie del mondo|Valgono le sette antiche e le sette moderne, scelte nel 2007.|Le sette meraviglie antiche le scelsero i Greci. Quelle moderne le hanno votate milioni di persone, nel 2007.|EGY *IRQ GRC TUR CHN *JOR PER MEX BRA ITA IND|Wikipedia, New 7 Wonders of the World e Seven Wonders of the Ancient World
+@ms-meraviglie|luoghi|t|che ha, o aveva, una delle sette meraviglie del mondo|Valgono le sette antiche e le sette moderne, scelte nel 2007.|Le sette meraviglie antiche le scelsero i Greci. Quelle moderne sono uscite da un voto mondiale, nel 2007.|EGY *IRQ GRC TUR CHN *JOR PER MEX BRA ITA IND|Wikipedia, New 7 Wonders of the World e Seven Wonders of the Ancient World
 >EGY|La Grande Piramide è l'unica delle sette meraviglie antiche ancora in piedi. C'era anche il Faro di Alessandria, che crollò per i terremoti.
 >IRQ|I Giardini pensili di Babilonia erano una delle sette meraviglie. Nessuno ne ha mai trovato i resti: forse non sono mai esistiti.
->GRC|Qui c'erano due meraviglie: la statua di Zeus a Olimpia e il Colosso di Rodi, che restò in piedi solo una cinquantina d'anni.
+>GRC|Qui c'erano due meraviglie: la statua di Zeus a Olimpia e il Colosso di Rodi. Il Colosso restò in piedi solo 54 anni, poi lo buttò giù un terremoto.
 >TUR|Qui c'erano due meraviglie: il tempio di Artemide a Efeso e la tomba del re Mausolo. Da lui viene la parola mausoleo.
 >CHN|La Grande Muraglia è una delle meraviglie moderne. Con tutti i suoi rami è lunga più di 21.000 chilometri, ma dalla Luna non si vede.
->JOR|Petra, una delle meraviglie moderne, è scavata nella roccia rosa. Per secoli la conoscevano solo i beduini: uno svizzero la ritrovò nel 1812.
->PER|Machu Picchu è una delle meraviglie moderne. Gli Inca la costruirono sulle Ande senza ruote né ferro, e gli spagnoli non la trovarono mai.
->MEX|La piramide di Chichén Itzá è una delle meraviglie moderne. Due volte l'anno un'ombra a forma di serpente scende la scalinata.
->BRA|Il Cristo di Rio è una delle meraviglie moderne. È alto 30 metri e i fulmini lo colpiscono più volte l'anno: una volta perse la punta di un dito.
->ITA|Il Colosseo è una delle meraviglie moderne. Aveva ascensori per far salire i leoni, e un tendone enorme contro il sole.
->IND|Il Taj Mahal è una delle meraviglie moderne. Un imperatore lo fece costruire per la moglie morta: ci vollero 20.000 operai e vent'anni.
+>JOR|Petra, una delle meraviglie moderne, è scavata nella roccia rosa. Per secoli l'Europa non ne seppe niente, finché ci arrivò uno svizzero, nel 1812.
+>PER|Machu Picchu è una delle meraviglie moderne. Gli Inca la costruirono sulle Ande senza ruote né ferro. Il resto del mondo la scoprì solo nel 1911.
+>MEX|La piramide di Chichén Itzá è una delle meraviglie moderne. Agli equinozi il sole disegna un'ombra che sembra un serpente lungo la scalinata.
+>BRA|Il Cristo di Rio è una delle meraviglie moderne. È alto 30 metri e i fulmini lo colpiscono più volte l'anno: nel 2014 perse la punta di un dito.
+>ITA|Il Colosseo è una delle meraviglie moderne. Aveva montacarichi per far salire gli animali nell'arena, e un tendone enorme contro il sole.
+>IND|Il Taj Mahal è una delle meraviglie moderne. Un imperatore lo fece costruire per la moglie morta: ci lavorarono più di 20.000 persone.
 <KHM|Angkor Wat era tra le finaliste delle sette meraviglie moderne. Non entrò tra le prime sette.
 <CHL|Le statue dell'Isola di Pasqua arrivarono in finale tra le meraviglie moderne, ma non tra le prime sette.
 <FRA|La Torre Eiffel era in finale tra le meraviglie moderne. Restò fuori.
 <AUS|Il teatro dell'Opera di Sydney era in finale tra le meraviglie moderne. Restò fuori.
 <GBR|Stonehenge era in finale tra le meraviglie moderne. Restò fuori.
+<ESP|L'Alhambra di Granada era in finale tra le meraviglie moderne. Restò fuori.
+<RUS|Il Cremlino e la Piazza Rossa erano in finale tra le meraviglie moderne. Restarono fuori.
+<DEU|Il castello di Neuschwanstein era in finale tra le meraviglie moderne. Restò fuori.
+<JPN|Il tempio Kiyomizu di Kyoto era in finale tra le meraviglie moderne. Restò fuori.
+<MLI|Timbuctù era in finale tra le meraviglie moderne. Restò fuori.
+<USA|La Statua della Libertà era in finale tra le meraviglie moderne. Restò fuori.
 @ms-uomonero|strano|t|dove i bambini si spaventano con un mostro come l'uomo nero|Contano quelli raccontati nell'elenco di Wikipedia.|Quasi ovunque c'è un mostro inventato dai grandi per mandare i bambini a letto.|ITA FRA ESP PRT DEU GBR IRL NLD LUX CHE CZE POL HUN GRC CYP MLT FIN ISL LVA LTU *BIH HRV SRB *MKD *ALB BGR RUS UKR TUR AZE EGY DZA IRQ IRN SAU *SYR *LBN *ARE *AFG PAK IND *NPL LKA CHN TWN KOR VNM IDN *NER TZA ZAF USA CAN MEX BRA ARG CHL URY *PRY *PAN *BLZ *HTI *TTO *BHR *BOL COL *DOM *SLV *GTM *HND PER VEN|Wikipedia, Bogeyman
 >ITA|L'uomo nero ha un cappotto lungo e un cappello che gli copre la faccia. Nella ninna nanna si tiene il bambino per un anno intero.
 >FRA|Il croque-mitaine morde le mani dei bambini disubbidienti: mitaine vuol dire guanto.
@@ -26858,25 +26864,28 @@
 >SLB|Hatuibwari è un serpente con le ali e la testa umana. Ha creato lui, raccontano, tutto ciò che vive.
 >PRT|A Monção ogni anno san Giorgio combatte contro la Coca, una draghessa con le ruote. Se vince lui, il raccolto sarà buono.
 >GNB|È parente del Ninki Nanka del Gambia: qui il drago delle paludi lo chiamano Ninimini.
-@ms-atlantide|strano|r|dove qualcuno ha cercato Atlantide|Contano le teorie raccontate da Wikipedia. Gli scienziati non ne credono nessuna.|Di Atlantide parlò solo Platone: un'isola ricchissima inghiottita dal mare in un giorno e una notte.|GRC *CYP ITA *MLT TUR ESP PRT *CPV *MAR *MRT GBR IRL DNK SWE *BOL *IDN *BHS|Wikipedia, Location hypotheses of Atlantis
->GRC|L'isola di Santorini esplose circa 3.600 anni fa, e il mare si portò via tutto. Per molti il ricordo di Atlantide nasce lì.
->CYP|Nel 2004 un americano disse di aver visto le mura di Atlantide sul fondo, vicino a Cipro. Erano colline di fango.
->ITA|Un giornalista italiano ha scritto che Atlantide era la Sardegna, con le sue torri di pietra coperte dal fango.
->MLT|I templi di Malta sono più vecchi delle piramidi. Così già nell'Ottocento qualcuno disse: è quel che resta di Atlantide.
->TUR|C'è chi dice che Atlantide fosse Troia, raccontata male da un greco all'altro. Platone avrebbe solo aggiunto i dettagli.
->ESP|Per alcuni Atlantide è sotto le paludi di Doñana, vicino a Cadice. Dal satellite si vedevano strane forme rettangolari.
->PRT|Le Azzorre spuntano in mezzo all'Atlantico: per tanti sono le cime delle montagne di Atlantide. Sotto, però, è solo vulcano.
+@ms-atlantide|strano|r|dove qualcuno ha cercato Atlantide|Contano le teorie più famose. Gli scienziati non ne credono nessuna.|Di Atlantide parlò solo Platone: un'isola ricchissima inghiottita dal mare in un giorno e una notte.|GRC *CYP ITA *MLT TUR ESP PRT *CPV *MAR *MRT GBR IRL DNK SWE *BOL *IDN *BHS DEU *CUB *UKR|Wikipedia, Location hypotheses of Atlantis
+>GRC|L'isola di Santorini esplose circa 3.600 anni fa, e un'intera città finì sotto la cenere. Per molti il ricordo di Atlantide nasce lì.
+>CYP|Un architetto americano disse di aver visto le mura di Atlantide sul fondo del mare, vicino a Cipro. Per i geologi sono pieghe naturali della roccia.
+>ITA|Un giornalista italiano, Sergio Frau, ha proposto la Sardegna: l'isola di Atlante sarebbe quella dei nuraghi, le torri di pietra.
+>MLT|Nell'Ottocento un architetto maltese sosteneva che Malta fosse quel che resta di Atlantide. Poi si scoprì che alcune sue prove erano false.
+>TUR|Uno studioso ha sostenuto che Atlantide fosse Troia, ricordata male dopo tanti secoli. Quasi nessun esperto gli ha creduto.
+>ESP|Per alcuni Atlantide è sotto le paludi di Doñana, in Andalusia. Nelle foto dal satellite un tedesco vide due rettangoli: per lui, due templi.
+>PRT|Le Azzorre spuntano in mezzo all'Atlantico: per qualcuno sono le cime delle montagne di Atlantide. I geologi dicono di no: sono vulcani.
 >CPV|Canarie, Madera e Capo Verde: per alcuni sono i pezzi rimasti di Atlantide, sprofondata nel mezzo.
->MAR|Davanti allo stretto di Gibilterra c'è Spartel, un'isola che il mare coprì circa 12.000 anni fa. Proprio la data di Platone.
->MRT|Nel deserto c'è un occhio di roccia largo 40 chilometri, a cerchi: come la città descritta da Platone. Lo ha fatto la natura, da sola.
->GBR|Tra l'Inghilterra e la Danimarca c'era una terra, Doggerland, finita sotto il mare. Per qualcuno è lei Atlantide.
->IRL|Uno studioso svedese ha misurato Atlantide e ha concluso: è l'Irlanda. L'isola, in effetti, è ancora al suo posto.
->DNK|Per qualcuno Atlantide era nel Mare del Nord, dove 8.000 anni fa un'onda gigantesca coprì le terre basse.
->SWE|Nel Seicento uno scienziato svedese scrisse un libro enorme per dimostrare che Atlantide era la Svezia. E che Adamo parlava svedese.
->BOL|Sull'altopiano boliviano c'è una grande pianura rettangolare, con dei canali. Un inglese è convinto che sia quella di Platone.
->IDN|Un ingegnere brasiliano sosteneva che Atlantide fosse qui: quando finì l'era glaciale, il mare coprì una pianura enorme.
->BHS|A Bimini, nel 1968, trovarono una fila di grandi pietre sott'acqua: per molti è una strada di Atlantide. Per i geologi le ha tagliate il mare.
-<EGY|Secondo Platone la storia di Atlantide veniva dai sacerdoti egizi. Loro, però, la mettevano molto più a ovest.
+>MAR|Davanti allo stretto di Gibilterra c'era un'isola, Spartel, che il mare coprì più di 11.000 anni fa. Più o meno la data di Platone.
+>MRT|Nel deserto c'è un occhio di roccia largo 40 chilometri, fatto a cerchi come la città di Platone. Ma è opera della natura.
+>GBR|Nel 1997 degli scienziati russi dissero di averla trovata in mare, a 160 chilometri dalla Cornovaglia. Non se ne fece niente.
+>IRL|Un geografo svedese ha messo a confronto le misure ed è sicuro: Atlantide è l'Irlanda. Che però è ancora al suo posto.
+>DNK|Uno scrittore tedesco la collegava alle coste della Danimarca, finite sott'acqua quando si sciolsero i ghiacci.
+>SWE|Nel Seicento lo studioso Olof Rudbeck scrisse un'opera enorme per dimostrare che Atlantide era la Svezia. E che Adamo parlava svedese.
+>BOL|Un cartografo inglese è convinto che la pianura rettangolare descritta da Platone sia l'altopiano della Bolivia, canali compresi.
+>IDN|Un ingegnere brasiliano sosteneva che Atlantide fosse qui: alla fine dell'era glaciale il mare coprì una pianura enorme.
+>BHS|A Bimini, nel 1968, trovarono una fila di grandi pietre sott'acqua: per molti è una strada di Atlantide. Per i geologi è roccia naturale.
+<EGY|Secondo Platone la storia di Atlantide veniva dall'Egitto. L'isola, però, la metteva oltre lo stretto di Gibilterra.
+>DEU|Un autore tedesco la metteva nel Mare del Nord, vicino all'isola di Helgoland. Secondo lui sprofondò circa 3.200 anni fa.
+>CUB|C'è chi l'ha immaginata qui: al largo della punta ovest dell'isola, sul fondo del mare, qualcuno credette di vedere delle costruzioni.
+>UKR|Due ricercatori tedeschi la mettono nel Mar Nero, dove più di 7.000 anni fa il mare coprì una pianura. La capitale? Forse l'Isola dei Serpenti.
 @ft-gelo|feste|t|dove i regali li porta, o li portava, Nonno Gelo|Arriva a Capodanno, con la nipotina di neve.|Nonno Gelo ha un cappotto lungo, un bastone magico e porta i regali a Capodanno. In russo si chiama Ded Moroz.|RUS BLR UKR *MDA *ARM *AZE *GEO KAZ KGZ UZB *TJK *TKM MNG BGR SRB *MNE *MKD *BIH HRV SVN ROU *LTU *LVA *EST *CZE *SVK *HUN|Wikipedia, Ded Moroz
 >RUS|Ded Moroz abita a Velikij Ustjug, nel nord, e ha perfino il suo ufficio postale. Viaggia su una slitta con tre cavalli, insieme a Snegurochka.
 >BLR|Dzied Maroz vive nella foresta di Białowieża, tra i bisonti. La sua casa si può visitare tutto l'anno.
@@ -26938,57 +26947,60 @@
 <KOR|In Corea si lanciava il dente sul tetto, e si sperava che lo trovasse una gazza: porta fortuna.
 <EGY|In Egitto il dente si lancia verso il Sole. Si faceva già nel Duecento.
 <MLI|In Mali il dente si butta nel pollaio. Il giorno dopo, in cambio, arriva una gallina.
-@ft-nicola|feste|t|dove i bambini ricevono i regali da san Nicola|Arriva di solito il 6 dicembre. In alcuni paesi succede solo in qualche regione.|San Nicola era un vescovo che regalava monete di nascosto. In Olanda si chiama Sinterklaas: da lì viene Santa Claus.|NLD BEL *LUX DEU AUT CHE *LIE CZE SVK HUN POL *SVN HRV UKR *LTU ROU FRA ITA SRB|Wikipedia, Saint Nicholas Day e Sinterklaas
->NLD|Sinterklaas arriva a metà novembre in nave a vapore, e la TV lo mostra in diretta. La sera del 5 dicembre c'è un regalo per tutti, con una poesia.
->BEL|I bambini mettono fuori una scarpa, con una carota per il cavallo di san Nicola. La mattina del 6 dicembre è piena di mandarini e cioccolato.
->LUX|Il 6 dicembre i bambini delle elementari stanno a casa da scuola: devono avere il tempo di giocare coi regali di san Nicola.
->DEU|La sera del 5 dicembre i bambini lucidano uno stivale e lo mettono fuori dalla porta. San Nicola lo riempie, se è pulito.
+@ft-nicola|feste|t|dove i bambini ricevono i regali da san Nicola|Arriva di solito il 6 dicembre. In alcuni paesi succede solo in qualche regione.|San Nicola era un vescovo che regalava monete di nascosto. In Olanda si chiama Sinterklaas: da lì viene Santa Claus.|NLD BEL *LUX DEU AUT CHE *LIE CZE SVK HUN POL *SVN HRV UKR ROU FRA ITA SRB *BIH *USA|Wikipedia, Saint Nicholas Day e Sinterklaas
+>NLD|Sinterklaas arriva a metà novembre in nave a vapore, ogni anno in un porto diverso. I regali sono accompagnati da una poesia che prende in giro chi li riceve.
+>BEL|I bambini mettono fuori una scarpa, con una carota per il cavallo di san Nicola. Nelle Fiandre il cavallo si chiama "Brutto tempo oggi".
+>LUX|Si chiama Kleeschen. Il 6 dicembre i bambini delle elementari non vanno a scuola: è il loro giorno di festa.
+>DEU|La sera del 5 dicembre i bambini mettono uno stivale fuori dalla porta. Se sono stati bravi, san Nicola lo riempie di dolci. Se no, ci lascia un bastone.
 >AUT|San Nicola arriva con il Krampus, un diavolo peloso con corna e catene. Uno porta i regali, l'altro fa scappare tutti.
->CHE|Si chiama Samichlaus e arriva dal bosco con un asinello. Nel sacco ci sono noccioline, mandarini e pan di zenzero.
->LIE|San Nicola passa di casa in casa il 6 dicembre, con un libro dove è scritto chi ha fatto il bravo.
->CZE|La sera del 5 dicembre girano a gruppi di tre: san Nicola, un angelo e un diavolo. I bambini devono recitare una poesia.
->SVK|I bambini mettono gli stivali puliti sulla finestra, e la mattina del 6 dicembre li trovano pieni. O con un pezzo di carbone.
->HUN|Mikulás mette i dolci negli stivali sul davanzale. A chi è stato così così, anche un rametto dorato.
->POL|Il 6 dicembre san Nicola lascia i regali sotto il cuscino o nelle scarpe. Per Natale, in certe regioni, ne passa un altro.
->SVN|Miklavž gira per le strade con angeli e diavoli, la sera del 5 dicembre. I bambini gli scrivono una lettera.
->HRV|Il 6 dicembre lo stivale sulla finestra è pieno. Chi ha fatto i capricci ci trova un rametto lasciato da Krampus.
+>CHE|Si chiama Samichlaus e ha un asinello che porta i regali. Nel sacco ci sono soprattutto mandarini, noci e cioccolato.
+>LIE|San Nicola passa di casa in casa il 6 dicembre. Spesso è un amico di famiglia travestito, e parla con ogni bambino.
+>CZE|San Nicola va in giro con un angelo e un diavolo. Il santo porta dolci ai bravi, il diavolo patate o carbone a tutti gli altri.
+>SVK|I bambini mettono gli stivali puliti sulla finestra, e la mattina del 6 dicembre li trovano pieni. A chi non è stato bravo toccano patate o carbone.
+>HUN|Mikulás mette i dolci negli stivali sul davanzale. A volte arriva con il Krampusz, che fa paura a chi ha combinato guai.
+>POL|Il 6 dicembre san Nicola lascia i regali sotto il cuscino o nelle scarpe. A volte lo accompagnano un angelo e un diavolo.
+>SVN|Si chiama Miklavž, e arriva con un angelo e un diavolo. Il diavolo lascia un bastone a chi non è stato bravo.
+>HRV|I bambini mettono lo stivale pulito sulla finestra, e il 6 dicembre lo trovano pieno. Krampus lascia un bastone a chi ha fatto i capricci.
 >UKR|San Nicola mette i regali sotto il cuscino. Dal 2023 arriva il 6 dicembre: prima, col vecchio calendario, arrivava il 19.
->LTU|San Nicola passa il 6 dicembre e lascia qualche dolcetto. È l'antipasto di Natale.
->ROU|Moș Nicolae riempie gli stivaletti la notte tra il 5 e il 6 dicembre. Ma vanno puliti bene, uno per uno.
->FRA|Succede in Alsazia e in Lorena. A Nancy la leggenda dice che san Nicola salvò tre bambini finiti in mano a un macellaio.
->ITA|A Trieste, in Alto Adige, in Friuli e a Bari i regali arrivano il 6 dicembre. A Bari ci sono le ossa di san Nicola, portate dai marinai nel 1087.
->SRB|San Nicola è il protettore di moltissime famiglie. Gli ortodossi lo festeggiano il 19 dicembre, e in certe zone i bambini trovano un regalo.
+<LTU|In Lituania san Nicola è il patrono di Kaunas. I regali però li porta il Nonno di Natale.
+>ROU|Moș Nicolae riempie gli stivaletti nella notte tra il 5 e il 6 dicembre. Ma prima vanno puliti bene.
+>FRA|Succede in Alsazia, in Lorena e in poche altre zone. La leggenda dice che san Nicola salvò tre bambini finiti in mano a un macellaio.
+>ITA|A Trieste, in Alto Adige e vicino a Bari i bambini aspettano i regali il 6 dicembre. A Bari ci sono le ossa di san Nicola, portate dai marinai nel 1087.
+>SRB|San Nicola è il protettore di tante famiglie serbe, che lo festeggiano il 19 dicembre. Nel nord, in Vojvodina, porta anche i regali ai bambini.
 <TUR|San Nicola era di qui, vescovo di Myra. Ma oggi il paese è musulmano, e i bambini aspettano i regali di Capodanno.
 <GRC|In Grecia san Nicola protegge i marinai. I regali li porta san Basilio, il primo dell'anno.
 <ESP|In Spagna i regali li portano i Re Magi, il 6 gennaio. San Nicola invece in Olanda dice sempre di arrivare dalla Spagna.
+>BIH|San Nicola porta i regali, e con lui c'è il Krampus, un diavolo con le catene al collo e un sacco legato in vita.
+>USA|Succede nelle città fondate da tanti tedeschi, come Milwaukee. I bambini lasciano fuori le scarpe lucidate, e il 6 dicembre le trovano piene.
 @ft-acqua|feste|t|dove ad aprile si festeggia un altro Capodanno|Quello del Sole, a metà aprile. In alcuni paesi solo in qualche regione.|A metà aprile, in mezza Asia, comincia un anno nuovo. In molti posti ci si tira addosso l'acqua.|THA *LAO *KHM MMR *LKA *BGD *NPL IND CHN|Wikipedia, Songkran e Water festival
->THA|Si chiama Songkran: per tre giorni il paese intero si fa la guerra con le pistole ad acqua. Una volta si versava solo qualche goccia sulle mani dei nonni.
->LAO|Si chiama Pi Mai: ci si tira acqua per tre giorni. Sulle rive del fiume si costruiscono piccole torri di sabbia, per fortuna.
+>THA|Si chiama Songkran: per tre giorni ci si bagna per strada con secchi e pistole ad acqua. Il gesto più antico è versare qualche goccia sulle mani dei nonni.
+>LAO|Si chiama Pi Mai: per tre giorni ci si tira l'acqua. Nei templi si costruiscono piccole torri di sabbia, decorate con fiori e bandierine.
 >KHM|È il Capodanno khmer: tre giorni di festa ad aprile. Si lavano le statue di Buddha, i genitori e i nonni, con acqua profumata.
->MMR|Si chiama Thingyan: ai lati delle strade montano palchi con i tubi dell'acqua, e nessuno torna a casa asciutto.
->LKA|L'ora esatta la decidono gli astrologi. Tutti accendono il fuoco nello stesso momento, e fanno bollire il latte finché trabocca.
->BGD|Si chiama Pohela Boishakh ed è il 14 aprile. A Dacca sfilano maschere e animali giganti di carta, tutti vestiti di bianco e rosso.
->NPL|Il calendario del Nepal è avanti di quasi 57 anni: ad aprile 2026 è cominciato il 2083. A Bhaktapur tirano un carro altissimo da due parti opposte.
+>MMR|Si chiama Thingyan: lungo le strade montano dei palchi, e da lì bagnano con l'acqua chiunque passi.
+>LKA|L'ora esatta la decidono gli astrologi. In tutto il paese si accende il fuoco nello stesso momento, e si mangia riso cotto nel latte.
+>BGD|Si chiama Pohela Boishakh ed è il 14 aprile. A Dacca gli studenti d'arte sfilano con grandi maschere, e tanti si vestono di bianco e rosso.
+>NPL|Il calendario del Nepal è avanti di quasi 57 anni: ad aprile 2026 è cominciato il 2083. A Bhaktapur due quartieri si contendono un carro, tirandolo da due parti.
 >IND|In molte regioni l'anno comincia ad aprile. In Punjab si balla per il raccolto, in Kerala la prima cosa da vedere al risveglio è un vassoio di frutta e oro.
 >CHN|Nello Yunnan, a sud, il popolo Dai si tira l'acqua per giorni, come in Thailandia. Il grande Capodanno cinese, invece, è d'inverno.
 <VNM|In Vietnam il Capodanno si chiama Tết, ed è tra gennaio e febbraio.
 <IRN|In Iran il Capodanno arriva prima, il giorno di primavera, verso il 20 marzo.
-@ft-luna|feste|t|dove si fa festa alla luna piena d'autunno|Tra settembre e ottobre. Contano i paesi raccontati da Wikipedia.|Nella notte della luna più bella dell'anno, in mezza Asia si esce a guardarla e si mangiano dolci tondi.|CHN TWN *KOR JPN VNM SGP *KHM *LAO *MMR IND *LKA *MYS *PRK *ISR|Wikipedia, Mid-Autumn Festival
+@ft-luna|feste|t|dove si fa festa alla luna piena d'autunno|Di solito tra settembre e novembre. Contano i paesi raccontati da Wikipedia.|Nella notte della luna più bella dell'anno, in mezza Asia si esce a guardarla e si accendono lanterne e candele.|CHN TWN *KOR JPN VNM SGP *KHM *LAO *MMR IND *LKA *MYS *PRK *ISR *THA|Wikipedia, Mid-Autumn Festival
 >CHN|È la festa di metà autunno: tutta la famiglia guarda la luna e mangia le torte della luna. Lassù, dicono, vive Chang'e, con un coniglio.
->TWN|È la festa della luna, e da qualche decina d'anni tutti fanno la grigliata per strada. Colpa, pare, della pubblicità di una salsa.
->KOR|Si chiama Chuseok, e dura tre giorni. Milioni di persone tornano al paese dei nonni, e il traffico è da record.
->JPN|Si chiama Tsukimi: guardare la luna. Si preparano palline di riso bianche, e sulla luna i bambini vedono un coniglio che impasta.
+>TWN|È la festa della luna, e dagli anni Ottanta tutti fanno la grigliata all'aperto. Merito, pare, della pubblicità di una salsa di soia.
+>KOR|Si chiama Chuseok, e dura tre giorni. Milioni di persone tornano al paese di famiglia tutte insieme, e le autostrade si bloccano.
+>JPN|Si chiama Tsukimi: guardare la luna. Si preparano palline di riso bianche, e sulla luna, si racconta, c'è un coniglio che impasta dolci di riso.
 >VNM|È soprattutto la festa dei bambini: sfilano la sera con le lanterne a forma di stella, tra tamburi e leoni.
->SGP|Il quartiere cinese si riempie di lanterne giganti, e i negozi fanno a gara con le torte della luna più strane. Anche al durian.
->KHM|Si saluta la luna offrendole riso schiacciato e banane. Poi i nonni ne riempiono la bocca ai bambini, che devono esprimere un desiderio.
->LAO|Alla fine delle piogge si mandano sul fiume barchette di foglie con le candele accese, sotto la luna piena.
->MMR|Per la luna piena d'ottobre si accendono candele su ogni balcone: illuminano la strada a Buddha che scende dal cielo.
->IND|È la notte in cui la luna, dicono, fa piovere nettare. Si lascia fuori una ciotola di riso e latte, e si mangia al mattino.
+>SGP|Il quartiere cinese si riempie di lanterne giganti, e nei negozi ci sono torte della luna di ogni gusto. Anche al durian, il frutto che puzza.
+>KHM|È la luna piena di novembre: davanti a casa le si offrono frutta e riso schiacciato. Di giorno, sul fiume, si corre con lunghe barche a remi.
+>LAO|Alla fine delle piogge si mandano sul fiume piccole zattere di bambù con le candele accese. E si fanno grandi gare di barche.
+>MMR|Si chiama Thadingyut, la festa delle luci: con la luna piena si accendono candele per Buddha che, si racconta, quella notte scese dal cielo.
+>IND|È la notte in cui i raggi della luna, si racconta, portano il nettare. Si lascia fuori una ciotola di riso e latte, e si mangia il giorno dopo.
 >LKA|Ogni luna piena, tutto l'anno, qui è un giorno di festa: si chiama Poya, e non si lavora.
->MYS|I cinesi di Malesia accendono le lanterne e mangiano torte della luna. Si racconta che dentro, una volta, si nascondessero messaggi segreti.
->PRK|È festa anche in Corea del Nord: quel giorno si va a trovare le tombe dei nonni, con cibo appena cucinato.
+>MYS|I cinesi di Malesia accendono le lanterne e mangiano torte della luna. Si racconta che dentro, secoli fa, si nascondessero i messaggi di una rivolta.
+>PRK|È festa anche in Corea del Nord, ma dura un giorno solo. In Corea del Sud, invece, i giorni sono tre.
 >ISR|Con la luna piena d'autunno comincia Sukkot: per sette giorni si mangia in una capanna di rami, da cui si devono vedere le stelle.
-<THA|In Thailandia si festeggia un'altra luna piena, quella di novembre: si mandano sul fiume barchette con una candela.
+>THA|Si chiama Loy Krathong, ed è la luna piena di novembre: si mandano sull'acqua piccole zattere con una candela accesa.
+<USA|Negli Stati Uniti la si festeggia solo nei quartieri cinesi, come quello di San Francisco.
 @gm-lotta|sport|t|che ha un suo tipo di lotta tradizionale|Contano quelle dell'elenco di Wikipedia, come il sumo.|La lotta è forse lo sport più antico del mondo: quasi ogni popolo ha inventato la sua.|JPN MNG TUR *SEN CHE ISL GBR IRL FRA AUT ESP PRT ITA *ALB *ROU *MDA SRB BGR POL *LTU SWE KGZ KAZ UZB TKM TJK RUS CHN KOR TWN AZE IRN GEO *ARM *BGD IND PAK MMR *KHM IDN VNM PHL BRA USA CHL MEX BOL *ETH *TUN *GMB *NER *NGA *SDN AUS *BFA *TGO *FJI *KIR *NRU NZL *PNG *WSM *TON|Wikipedia, Folk wrestling
 >JPN|Nel sumo perde chi tocca terra con qualcosa che non sia la pianta dei piedi. Prima dell'incontro i lottatori buttano il sale, per purificare il ring.
 >MNG|Si lotta con una giacca aperta sul petto. Si racconta che una donna travestita avesse battuto tutti: da allora il petto si deve vedere. Per rito si fa la danza dell'aquila.
