@@ -26094,26 +26094,26 @@
 >SLV|Nel 1851 Garibaldi era in Nicaragua per affari e fece una puntata a San Miguel, in El Salvador, dove il suo amico voleva portare merci da Genova.
 @vs-cook|storia|t|dove ha fatto tappa il capitano Cook|Nei suoi tre viaggi, tra il 1768 e il 1779. Valgono i paesi di oggi.|Il capitano Cook fece tre viaggi intorno al mondo e disegnò la mappa del Pacifico.|GBR PRT ESP *CPV BRA ARG CHL ZAF AUS NZL IDN *TON *VUT *FJI *KIR USA CAN RUS|Wikipedia, First, Second e Third voyage of James Cook
 >GBR|Tutti e tre i viaggi del capitano Cook partirono da Plymouth. Le sue navi erano carboniere: lente, ma robustissime.
->PRT|A Madera il capitano Cook caricò vino in abbondanza. Sulle navi si conservava meglio dell'acqua.
+>PRT|Madera fu la prima tappa del capitano Cook in due viaggi su tre. Nel 1768 ci caricò acqua, carne e verdura fresca per l'equipaggio.
 >ESP|A Tenerife il capitano Cook si fermò per comprare fieno per gli animali. Il vino, scrisse, non era un granché.
 >CPV|Il capitano Cook ci fece rifornimento d'acqua nell'agosto del 1772, a Praia, prima di scendere verso l'Antartide.
->BRA|A Rio de Janeiro il viceré non credette alla storia del viaggio scientifico. Pensava che Cook fosse una spia, e non lo lasciò scendere.
->ARG|Nella Terra del Fuoco gli scienziati di Cook salirono in montagna e li sorprese la neve. Due servitori morirono di freddo.
->CHL|Il capitano Cook arrivò all'Isola di Pasqua nel 1774. Molte delle grandi statue erano già a terra.
+>BRA|A Rio de Janeiro il viceré non credette alla storia del viaggio scientifico, e tenne Cook sotto controllo. Lui si offese, e annotò quante navi servivano per prendere la città.
+>ARG|Nel gennaio del 1769 la nave di Cook si fermò nella Terra del Fuoco. Gli scienziati scesero a terra a cercare piante mai viste.
+>CHL|Il capitano Cook arrivò all'Isola di Pasqua nel 1774. Un marinaio polinesiano che era con lui riuscì a parlare con gli abitanti: le lingue si somigliavano.
 >ZAF|A Città del Capo il capitano Cook si fermò in tutti e tre i viaggi, per riposare e riparare le navi.
 >AUS|Nel 1770 Cook arrivò sulla costa est dell'Australia. La nave si squarciò sulla Grande barriera corallina: la salvarono tappando il buco con una vela.
 >NZL|Il capitano Cook fece tutto il giro della Nuova Zelanda e dimostrò che erano due isole. La sua mappa era quasi perfetta.
->IDN|Cook portò a riparare la nave a Batavia, oggi Giacarta. L'equipaggio, fin lì sano, fu decimato dalle malattie.
+>IDN|Cook portò a riparare la nave a Batavia, oggi Giacarta. La città era famosa per la malaria, e molti dell'equipaggio ne morirono.
 >TON|Qui il capitano Cook fu accolto così bene che chiamò Tonga "le isole degli amici". Una leggenda dice che i capi volevano ucciderlo.
 >VUT|Il capitano Cook chiamò queste isole Nuove Ebridi, come quelle scozzesi. Il nome rimase fino al 1980.
 >FJI|Il capitano Cook toccò solo Vatoa, un'isoletta. La chiamò Isola delle Tartarughe.
 >KIR|Cook sbarcò su un atollo la vigilia di Natale del 1777, e lo chiamò Christmas. Oggi si scrive Kiritimati, ma si legge quasi uguale.
 >USA|Il capitano Cook fu il primo europeo a descrivere le Hawaii. Ci morì nel 1779, sulla spiaggia, in una lite per una barca rubata.
->CAN|A Nootka, sull'isola di Vancouver, il capitano Cook restò un mese. I suoi marinai scambiarono chiodi con pellicce di lontra che valevano una fortuna.
->RUS|Il capitano Cook sbarcò in Ciukotka, all'estremo est della Russia, cercando un passaggio a nord. Lo fermò un muro di ghiaccio.
+>CAN|A Nootka, sull'isola di Vancouver, il capitano Cook restò un mese. Le pellicce prese in quel viaggio i suoi marinai le rivendettero in Cina, a caro prezzo.
+>RUS|Il capitano Cook sbarcò in Ciukotka, all'estremo est della Russia, e fece scambi con gli abitanti. Cercava un passaggio a nord, ma il ghiaccio lo fermò.
 <CHN|A Macao arrivarono le navi di Cook, ma senza di lui: era morto da mesi alle Hawaii.
-@vs-vichinghi|storia|t|dove sono arrivate le navi dei Vichinghi|Tra l'800 e il 1050 circa. Valgono i paesi di oggi.|Le navi dei Vichinghi erano così leggere che risalivano i fiumi, e si potevano portare a spalla.|NOR SWE DNK GBR IRL FRA ISL *CAN RUS UKR FIN EST LVA *TUR ESP PRT DEU NLD BEL *MAR *ITA POL *AZE *BLR *GEO|Wikipedia, Viking expansion
->NOR|Dalla Norvegia i Vichinghi partirono per l'Islanda e la Scozia. A Oslo si vedono ancora le loro navi, sepolte insieme ai capi.
+@vs-vichinghi|storia|t|dove sono arrivate le navi dei Vichinghi|Tra l'800 e il 1050 circa. Valgono i paesi di oggi.|Le navi dei Vichinghi erano così leggere che risalivano i fiumi, e si potevano portare a spalla.|NOR SWE DNK GBR IRL FRA ISL *CAN RUS UKR FIN EST LVA *TUR ESP PRT DEU NLD BEL *MAR *ITA POL *AZE *BLR *GEO *IRN|Wikipedia, Viking expansion
+>NOR|Dalla Norvegia i Vichinghi partirono per l'Islanda e la Scozia. Le navi più belle le hanno trovate sottoterra: ci seppellivano le persone importanti.
 >SWE|Dalla Svezia i Vichinghi andavano a est, verso i fiumi russi e Costantinopoli. A Birka, su un'isola, c'era il loro mercato.
 >DNK|I Vichinghi danesi arrivarono a comandare su mezza Inghilterra. Un loro re si chiamava Harald Dente Azzurro: in inglese, Bluetooth.
 >GBR|Nel 793 i Vichinghi assalirono il monastero di Lindisfarne: fu lo spavento che aprì la loro epoca. York per loro era Jorvik.
@@ -26128,38 +26128,39 @@
 >LVA|A Grobiņa vivevano dei Vichinghi venuti dalla Svezia, già prima dell'800. Ci sono ancora migliaia di loro tombe.
 >TUR|L'imperatore di Costantinopoli aveva come guardie del corpo i Vichinghi. Uno di loro scrisse il suo nome, Halvdan, dentro Santa Sofia: si legge ancora.
 >ESP|Nell'844 i Vichinghi risalirono il fiume e saccheggiarono Siviglia. L'emiro li sconfisse, ma ci mise settimane.
->PRT|I Vichinghi attaccarono Lisbona nell'844, e la tennero sotto assedio per tredici giorni.
->DEU|A Hedeby, vicino al confine danese, c'era una delle più grandi città dei Vichinghi. Nell'845 un'altra flotta bruciò Amburgo.
->NLD|I Vichinghi saccheggiarono tante volte Dorestad, un ricco porto sul Reno. Alla fine il re la affidò a uno di loro, perché la difendesse.
->BEL|I Vichinghi risalivano i fiumi fino al cuore del Belgio. A Lovanio, nell'891, furono sconfitti, e in Europa cominciarono a perdere.
+>PRT|Nell'844 i Vichinghi presero Lisbona e la tennero per tredici giorni. Poi puntarono su Siviglia.
+>DEU|A Hedeby, vicino al confine danese, c'era una delle più grandi città dei Vichinghi. Nell'845 risalirono l'Elba e distrussero Amburgo, che aveva 500 abitanti.
+>NLD|I Vichinghi assalivano di continuo le coste olandesi. Verso l'850 il re provò un'altra strada: affidò il paese a uno di loro, Rorik.
+>BEL|I Vichinghi risalivano i fiumi fino al cuore del Belgio: attaccarono Anversa, Gand e Tournai. A Lovanio, nell'891, furono sconfitti.
 >MAR|I Vichinghi arrivarono fino in Marocco: verso l'859 presero la cittadina di Nekor, e la tennero per otto giorni.
 >ITA|Verso l'860 i Vichinghi saccheggiarono Luni, in Liguria. La leggenda dice che pensavano di aver preso Roma.
 >POL|A Wolin, su un'isola, mercanti slavi e Vichinghi vivevano insieme. Ogni estate un grande festival li fa tornare.
->AZE|I Vichinghi della Russia arrivarono fino al Mar Caspio e nel 943 occuparono Barda, una ricca città.
+>AZE|I Vichinghi della Russia arrivarono fino al Mar Caspio e nel 943 occuparono Barda, una ricca città. A mandarli via, dopo mesi, fu la dissenteria.
 >BLR|I Vichinghi svedesi attraversavano la Bielorussia lungo i fiumi, trascinando le barche a terra da uno all'altro. Andavano a Costantinopoli.
->GEO|Uno degli ultimi grandi viaggi vichinghi, quello di Ingvar, arrivò dalle parti della Georgia. Partirono in tanti dalla Svezia, tornarono in pochissimi.
+>GEO|Verso il 1040 arrivarono in Georgia, dalla Svezia, i Vichinghi di Ingvar. In Svezia una ventina di pietre scritte ricorda chi non tornò da quel viaggio.
 <GRC|Il leone di pietra del porto di Atene fu coperto di rune da soldati del nord. Oggi però è a Venezia, davanti all'Arsenale.
+>IRN|I Vichinghi della Russia scesero lungo il Volga fino al Mar Caspio, e più volte assalirono la costa dell'Iran.
 @vs-concorde|genio|r|dove andava il Concorde con i voli di linea|Il Concorde ha volato tra il 1976 e il 2003.|Il Concorde volava al doppio della velocità del suono, a 18 chilometri di altezza. Ha trasportato passeggeri dal 1976 al 2003.|FRA GBR USA *BHR *BRB *SEN BRA *VEN *PRT MEX SGP|Wikipedia, Concorde
 >FRA|Il Concorde di Air France partiva da Parigi. Da lì arrivava a New York in tre ore e mezza: per l'orologio, si atterrava prima di essere partiti.
 >GBR|Il Concorde di British Airways partiva da Londra. Lo costruirono insieme inglesi e francesi, e litigarono perfino sulla "e" finale del nome.
 >USA|New York all'inizio vietò il Concorde, perché faceva troppo rumore. Poi diventò la sua rotta più famosa: da Londra in tre ore e mezza.
->BHR|Il primo volo di linea del Concorde da Londra, nel 1976, andò in Bahrein. Lì poteva fare il bang del suono sopra il deserto.
->BRB|D'inverno il Concorde portava i ricchi inglesi al sole di Barbados in quattro ore. Uno è ancora lì, in un museo.
->SEN|Dakar era lo scalo del Concorde tra Parigi e Rio. Senza una sosta non ce la faceva: consumava troppo.
->BRA|Il primo volo di linea francese del Concorde, nel 1976, fu da Parigi a Rio de Janeiro. Durò fino al 1982.
+>BHR|Il primo volo di linea del Concorde da Londra andò in Bahrein, il 21 gennaio 1976. Lo stesso giorno un altro Concorde partiva da Parigi per il Brasile.
+>BRB|In estate e d'inverno, ogni sabato mattina, il Concorde portava gli inglesi al sole di Barbados. Uno è rimasto lì.
+>SEN|Dakar era lo scalo del Concorde tra Parigi e Rio de Janeiro. Tutta la strada in un volo solo non riusciva a farla.
+>BRA|Il primo volo di linea del Concorde da Parigi, il 21 gennaio 1976, andò a Rio de Janeiro, con una sosta in Senegal.
 >VEN|Il Concorde volava da Parigi a Caracas, con una sosta per il carburante alle Azzorre.
->PRT|Il Concorde per Caracas faceva il pieno a Santa Maria, una piccola isola delle Azzorre.
->MEX|Il Concorde andava da Parigi a Città del Messico passando da Washington. Sopra la Florida doveva rallentare, per non rompere i timpani a nessuno.
+>PRT|Il Concorde da Parigi a Caracas si fermava a fare il pieno alle Azzorre, le isole portoghesi in mezzo all'Atlantico.
+>MEX|Il Concorde andava da Parigi a Città del Messico passando dagli Stati Uniti. Sopra la Florida doveva rallentare, per non far sentire il suo boato.
 >SGP|Il Concorde volava da Londra a Singapore con una sosta in Bahrein. Da un lato era dipinto con i colori della compagnia di Singapore.
-<ITA|Il Concorde in Italia è venuto solo per occasioni speciali. I voli di linea erano pochissimi, quasi tutti oltre l'oceano.
-<RUS|I russi avevano il loro Concorde, il Tupolev 144. Volò per primo, ma durò pochi mesi.
-@vs-orient|storia|r|dove passava l'Orient Express|Valgono anche le sue linee gemelle, come il Simplon. Paesi di oggi.|L'Orient Express partì nel 1883 da Parigi verso Costantinopoli, con letti, argenteria e cuochi a bordo.|FRA DEU AUT HUN ROU BGR *SRB TUR CHE ITA SVN *HRV *MKD GRC *BEL *SVK|Wikipedia, Orient Express
+<ITA|Il Concorde in Italia è venuto solo per occasioni speciali. I voli di linea erano pochi, quasi tutti oltre l'oceano.
+<RUS|I russi avevano il loro Concorde, il Tupolev 144. Volò due mesi prima dell'altro, ma portò passeggeri solo tra il 1977 e il 1978.
+@vs-orient|storia|r|dove passava l'Orient Express|Valgono anche le sue linee gemelle, come il Simplon. Paesi di oggi.|L'Orient Express partì nel 1883 da Parigi verso Costantinopoli, con letti, argenteria e cuochi a bordo.|FRA DEU AUT HUN ROU BGR *SRB TUR CHE ITA SVN *HRV *MKD GRC *BEL *SVK *CZE *POL|Wikipedia, Orient Express
 >FRA|L'Orient Express partiva da Parigi, dalla Gare de l'Est. L'ultimo treno con quel nome lasciò la città nel 2007.
 >DEU|Il primo Orient Express, nel 1883, passò da Strasburgo, Stoccarda e Monaco.
 >AUT|Vienna fu il capolinea dei primi viaggi dell'Orient Express. Nel 2001 tornò a esserlo: il treno non andava più oltre.
->HUN|Budapest era una tappa fissa dell'Orient Express. Nel primo viaggio, in Ungheria, salì a bordo una banda di musicisti che suonò per i passeggeri.
+>HUN|Budapest era una tappa fissa dell'Orient Express. Dal 1991 al 2001 fu anche l'ultima: il treno non andava più fino in Romania.
 >ROU|All'inizio l'Orient Express finiva in Romania, sul Danubio. Da lì bisognava prendere un traghetto, un altro treno e poi una nave.
->BGR|Al re Boris di Bulgaria piaceva guidare la locomotiva dell'Orient Express, quando passava nel suo paese. Lo faceva davvero.
+>BGR|A re Boris di Bulgaria piaceva guidare la locomotiva dell'Orient Express, quando passava nel suo paese. Lo faceva davvero.
 >TUR|L'Orient Express arrivava a Istanbul. All'hotel Pera Palace, costruito per i suoi passeggeri, si visita la stanza di Agatha Christie.
 >CHE|Dal 1919 una linea dell'Orient Express passava sotto le Alpi, nel tunnel del Sempione: era allora il più lungo del mondo.
 >ITA|Il Simplon Orient Express passava da Milano, Venezia e Trieste. È il treno di Assassinio sull'Orient Express.
@@ -26167,10 +26168,12 @@
 >HRV|È vicino a Vinkovci che il treno di Assassinio sull'Orient Express resta bloccato nella neve. E la polizia non arriva: ci pensa Poirot.
 >MKD|Le carrozze dell'Orient Express dirette ad Atene passavano da Skopje.
 >GRC|Un ramo dell'Orient Express arrivava fino ad Atene. Dopo la guerra restò fermo per anni, perché il confine era chiuso.
->BEL|Da Bruxelles e da Ostenda partivano carrozze dirette dell'Orient Express. E la compagnia che lo inventò era belga.
->SVK|Prima della Grande guerra l'Orient Express passava da Bratislava, tra Vienna e Budapest.
+>BEL|Da Ostenda partiva un treno di lusso che a Vienna si univa all'Orient Express. E la compagnia che lo inventò era belga.
+>SVK|Tra il 1921 e il 1938 l'Orient Express passava da Bratislava, tra Vienna e Budapest.
 >SRB|Belgrado era uno snodo dell'Orient Express: lì si univano le carrozze da Atene e da Istanbul. Agatha Christie ci fa fermare anche Poirot.
 <GBR|I passeggeri inglesi dell'Orient Express attraversavano la Manica in nave. Il treno li aspettava dall'altra parte.
+>CZE|Dopo la Prima guerra mondiale un ramo dell'Orient Express andava da Parigi a Praga, e per un po' anche più in là, fino a Varsavia.
+>POL|Dal 1947 una carrozza letto dell'Arlberg Orient Express, il treno gemello che passava dalle Alpi, arrivava fino a Varsavia.
 @cs-tintin|schermo|t|dove arriva Tintin nei suoi viaggi|Il giornalista col ciuffo e il cane Milù. I paesi inventati non valgono.|Tintin è un giornalista belga con il ciuffo. Con il cane Milù ha girato mezzo mondo, e anche la Luna.|BEL RUS DEU COD USA EGY IND *SAU CHN GBR MAR *ISL PER CHE *NPL IDN FRA|Wikipedia, The Adventures of Tintin
 >BEL|Tintin vive a Bruxelles, dove nacque nel 1929 dalla matita di Hergé. In città c'è un muro intero con lui che scende le scale.
 >RUS|La primissima avventura di Tintin, nel 1929, fu nel paese dei Soviet. Hergé non ci era mai stato, e poi se ne vergognò un po'.
@@ -26530,78 +26533,81 @@
 <TWN|A Taiwan il compleanno di Buddha si festeggia di domenica: è un giorno importante, ma non di riposo.
 <VNM|In Vietnam milioni di persone vanno nei templi, ma il compleanno di Buddha non è più festa dal 1975.
 @vs-luna|storia|t|dove andarono gli astronauti della Luna, nel giro del mondo dopo lo sbarco|Armstrong, Aldrin e Collins, autunno 1969. Valgono i paesi di oggi.|Due mesi dopo la Luna, Armstrong, Aldrin e Collins fecero il giro della Terra in 38 giorni, per salutare tutti.|USA MEX COL ARG BRA ESP FRA NLD BEL *NOR DEU GBR ITA VAT *SRB TUR *COD IRN IND *BGD THA AUS KOR JPN|Wikipedia, Apollo 11
->USA|Gli astronauti della Luna, appena tornati, restarono chiusi 21 giorni in quarantena: si temevano microbi lunari. Poi quattro milioni di persone li applaudirono a New York.
->MEX|Il giro del mondo degli astronauti della Luna cominciò a Città del Messico. Si misero in testa dei sombreri, e la folla impazzì.
->COL|A Bogotá gli astronauti della Luna fecero la seconda tappa del loro giro del mondo, nell'autunno 1969.
->ARG|A Buenos Aires gli astronauti della Luna sfilarono tra la folla, nell'autunno 1969. Era il loro giro del mondo in 38 giorni.
->BRA|Gli astronauti della Luna passarono da Rio de Janeiro, durante il loro giro del mondo del 1969.
->ESP|Gli astronauti della Luna passarono da Madrid e dalle Canarie. Lì vicino c'era una delle antenne che li avevano seguiti nello spazio.
->FRA|A Parigi, nel 1969, gli astronauti della Luna ricevettero una medaglia. Jules Verne li aveva immaginati cent'anni prima, partiti dalla Florida.
->NLD|Ad Amsterdam gli astronauti della Luna incontrarono la regina. Portarono in regalo ai Paesi Bassi un sassolino lunare.
->BEL|A Bruxelles gli astronauti della Luna furono ricevuti dal re. Tintin c'era arrivato quindici anni prima di loro, ma in un fumetto.
->NOR|A Oslo gli astronauti della Luna furono ricevuti dal re Olav. Aldrin aveva i nonni svedesi, lì accanto.
->DEU|Gli astronauti della Luna passarono da Berlino Ovest, a pochi passi dal Muro. Il razzo che li aveva portati lo aveva progettato un tedesco.
->GBR|A Londra gli astronauti della Luna furono invitati a Buckingham Palace. Armstrong era raffreddato, e aveva paura di attaccarlo alla regina.
->ITA|A Roma migliaia di persone aspettavano gli astronauti della Luna. Collins, tra l'altro, era proprio nato a Roma.
->VAT|Il papa Paolo VI ricevette gli astronauti della Luna e regalò loro tre statuine dei Re Magi. Anche loro, disse, avevano seguito una stella.
->SRB|A Belgrado gli astronauti della Luna incontrarono Tito. Fu l'unico paese comunista del loro giro del mondo.
->TUR|Ad Ankara gli astronauti della Luna resero omaggio alla tomba di Atatürk, durante il giro del mondo del 1969.
->COD|A Kinshasa, nel 1969, danzatori e tamburi accolsero gli astronauti della Luna. Aldrin si mise a ballare con loro.
->IRN|A Teheran gli astronauti della Luna furono ricevuti dallo scià. Dieci anni dopo sarebbe stato cacciato dalla rivoluzione.
->IND|A Bombay più di un milione di persone scese in strada per vedere gli astronauti della Luna.
->BGD|Gli astronauti della Luna si fermarono a Dacca, nel 1969. Il Bangladesh non esisteva ancora: si chiamava Pakistan orientale.
->THA|A Bangkok gli astronauti della Luna furono ricevuti dal re, nell'autunno 1969.
->AUS|Gli astronauti della Luna passarono da Sydney. Era stata un'antenna australiana a mandare al mondo gran parte delle immagini dello sbarco.
+>USA|Gli astronauti della Luna, appena tornati, restarono chiusi 21 giorni in quarantena: si temevano microbi lunari. Poi milioni di persone li applaudirono a New York e a Chicago.
+>MEX|Il giro del mondo degli astronauti della Luna cominciò a Città del Messico. La folla regalò loro dei sombreri, e loro se li misero in testa.
+>COL|A Bogotá gli astronauti della Luna incontrarono il governo, nell'autunno 1969. In tutto il viaggio strinsero la mano a circa 25.000 persone.
+>ARG|A Buenos Aires gli astronauti della Luna sfilarono in corteo per le strade, nell'autunno 1969. Era il loro giro del mondo in 38 giorni.
+>BRA|Gli astronauti della Luna incontrarono il presidente a Rio de Janeiro. E fecero il pieno a Brasilia, la capitale nuova, ancora in costruzione.
+>ESP|A Madrid gli astronauti della Luna furono ricevuti da Juan Carlos, che allora era principe. Sei anni dopo diventò re.
+>FRA|A Parigi, nel 1969, una folla enorme accolse gli astronauti della Luna. Jules Verne li aveva immaginati cent'anni prima, partiti dalla Florida.
+>NLD|Ad Amsterdam gli astronauti della Luna fecero un giro in barca sui canali, insieme al sindaco.
+>BEL|A Bruxelles gli astronauti della Luna furono ricevuti dal re e dalla regina. Tintin sulla Luna c'era arrivato quindici anni prima di loro, ma in un fumetto.
+>NOR|A Oslo gli astronauti della Luna sfilarono in corteo. Poi si riposarono nella casetta di campagna del ministro della Difesa.
+>DEU|A Bonn i bambini aspettavano gli astronauti della Luna vestiti da astronauti. A Berlino Ovest il sindaco li portò a vedere il Muro.
+>GBR|A Londra gli astronauti della Luna furono ricevuti a Buckingham Palace dalla regina Elisabetta. Un suo messaggio era rimasto sulla Luna.
+>ITA|A Roma gli astronauti della Luna incontrarono il sindaco. Per Collins era un ritorno: a Roma ci era nato.
+>VAT|Gli astronauti della Luna regalarono a papa Paolo VI un po' di polvere lunare e una bandierina del Vaticano, che era stata sulla Luna con loro.
+>SRB|A Belgrado quasi mezzo milione di persone accolse gli astronauti della Luna. Poi pranzarono con Tito, il capo della Jugoslavia comunista.
+>TUR|Ad Ankara gli astronauti della Luna sfilarono in corteo per le strade, durante il giro del mondo del 1969.
+>COD|A Kinshasa gli astronauti della Luna ricevettero la medaglia del Leopardo dal presidente Mobutu. I ballerini si misero in posa con un modellino del modulo lunare.
+>IRN|A Teheran gli astronauti della Luna andarono alla festa di compleanno dello scià. Dieci anni dopo la rivoluzione lo cacciò.
+>IND|A Bombay un milione e mezzo di persone scese in strada per gli astronauti della Luna. Fu la folla più grande di tutto il viaggio.
+>BGD|Una folla enorme accolse gli astronauti della Luna all'aeroporto di Dacca, nel 1969. Il Bangladesh non esisteva ancora: si chiamava Pakistan orientale.
+>THA|A Bangkok gli astronauti della Luna ricevettero i regali dei piccoli scout, e poi uno spettacolo di danze.
+>AUS|A Perth la folla cantò buon compleanno a Collins, che compiva 39 anni. Furono le antenne australiane a ricevere le immagini in TV della passeggiata sulla Luna.
 >KOR|A Seul gli astronauti della Luna sfilarono tra la folla, quasi alla fine del loro giro del mondo.
->JPN|Il giro del mondo degli astronauti della Luna finì a Tokyo, con una medaglia data di solito solo ai giapponesi.
-<RUS|In Unione Sovietica gli astronauti della Luna non andarono, nel 1969. Armstrong ci passò l'anno dopo, e conobbe la vedova di Gagarin.
+>JPN|Il giro del mondo degli astronauti della Luna finì a Tokyo, con un corteo per Ginza, la via dei negozi eleganti.
+<RUS|In Unione Sovietica gli astronauti della Luna non andarono, nel 1969. Ma lassù avevano lasciato un ricordo di Gagarin, il primo uomo nello spazio.
 <PRT|Il giro degli astronauti della Luna passò accanto al Portogallo, ma si fermò in Spagna.
-@vs-gama|storia|r|dove fece tappa Vasco da Gama andando in India|Valgono andata e ritorno del primo viaggio, tra il 1497 e il 1499, e i paesi di oggi.|Vasco da Gama trovò la via per l'India girando intorno all'Africa. Partì con quattro navi e ne riportò due.|PRT ESP *CPV ZAF *MOZ KEN IND *SOM *TZA|Wikipedia, Vasco da Gama
->PRT|Vasco da Gama partì da Lisbona nel 1497, con quattro navi. Riportò a casa un terzo degli uomini e abbastanza spezie da pagare tutto il viaggio.
->ESP|Vasco da Gama passò dalle Canarie nel luglio 1497. Poi lasciò la costa e restò tre mesi senza vedere terra.
->CPV|Vasco da Gama si fermò a Capo Verde per acqua e provviste, prima di puntare in mezzo all'Atlantico, dove il vento era migliore.
+<CAN|In Canada gli astronauti della Luna andarono un mese dopo, con un viaggio a parte: nel giro del mondo non c'era stato tempo.
+@vs-gama|storia|r|dove fece tappa Vasco da Gama andando in India|Valgono andata e ritorno del primo viaggio, tra il 1497 e il 1499, e i paesi di oggi.|Vasco da Gama trovò la via per l'India girando intorno all'Africa. Partì con quattro navi e ne riportò due.|PRT ESP *CPV ZAF *MOZ KEN IND *TZA|Wikipedia, Vasco da Gama
+>PRT|Vasco da Gama partì da Lisbona nel 1497 con quattro navi e 170 uomini. Al ritorno si fermò alle Azzorre, per seppellire suo fratello.
+>ESP|Vasco da Gama passò dalle Canarie, davanti a Tenerife. Era la strada già aperta dai marinai di prima: il mare sconosciuto cominciava molto più a sud.
+>CPV|Vasco da Gama ci passò all'andata e al ritorno. La seconda volta mandò avanti le navi e restò qui con il fratello, malato gravemente.
 >ZAF|Vasco da Gama passò davanti a una costa il giorno di Natale del 1497, e la chiamò Natal. La regione si chiama ancora così.
 >MOZ|In Mozambico Vasco da Gama si finse musulmano per parlare con il sultano. Lo scoprirono, e scappò sparando cannonate.
->KEN|A Malindi Vasco da Gama trovò finalmente un re amico, che gli prestò una guida per l'India. Il suo pilastro di pietra è ancora lì.
->IND|Vasco da Gama arrivò in India il 20 maggio 1498. Al re offrì cappelli, miele e catini: i mercanti si misero a ridere.
->SOM|Al ritorno Vasco da Gama passò davanti a Mogadiscio, grande e ricca, con case a più piani. Non si fermò: le sparò contro.
->TZA|Vasco da Gama, tornando, passò da Zanzibar. Aveva già perso così tanti marinai che in quei giorni bruciò una nave: non c'era più chi la guidasse.
+>KEN|A Malindi Vasco da Gama trovò finalmente un re amico. Il pilastro di pietra che lasciò è ancora lì: degli altri che piantò non resta quasi niente.
+>IND|Vasco da Gama arrivò in India il 20 maggio 1498. Al re offrì cappelli, zucchero e miele. I mercanti dissero che era solo un pirata.
+<SOM|Al ritorno Vasco da Gama passò davanti a Mogadiscio e ne ammirò i palazzi e le case di quattro o cinque piani. Ma non si fermò.
+>TZA|Vasco da Gama passò anche da Zanzibar. Da queste parti dovette affondare una delle sue navi: metà dei marinai era morta, e non bastavano più per guidarla.
 <BRA|In Brasile Vasco da Gama non andò mai. Ma una squadra di calcio di Rio porta il suo nome, ed è tra le più famose.
 <MDG|Vasco da Gama passò vicino al Madagascar, senza vederlo. I portoghesi ci arrivarono due anni dopo.
 @vs-zhenghe|storia|r|dove è arrivata la flotta cinese dell'ammiraglio Zheng He|Tra il 1405 e il 1433. Valgono i paesi di oggi.|Quasi un secolo prima di Colombo, la Cina mandò in giro centinaia di navi. Poi, di colpo, smise.|CHN VNM THA MYS IDN LKA IND *MDV IRN *OMN *YEM SAU *SOM *KEN *BGD|Wikipedia, Ming treasure voyages
->CHN|La flotta di Zheng He partiva da Nanchino, con decine di migliaia di uomini. Le navi più grandi, dicono, erano quattro volte quella di Colombo.
->THA|La flotta di Zheng He si fermò anche nel Siam, la Thailandia di oggi. Ci sono templi dove lo venerano come un santo.
->MYS|A Malacca Zheng He costruì i magazzini della flotta, protetti da mura. Il re andò in Cina a ringraziare, con la famiglia e 540 persone.
+>CHN|La flotta di Zheng He partiva da Nanchino, con 27.000 uomini. Le navi più grandi, dicono i racconti, erano lunghe più di cento metri.
+>THA|La flotta di Zheng He si fermò anche nel Siam, la Thailandia di oggi. In questa parte del mondo ci sono templi che portano il suo soprannome, San Bao.
+>MYS|A Malacca Zheng He aveva un deposito fortificato per la flotta. Nel 1411 il re andò con lui in Cina, con la famiglia e 540 persone.
 >IDN|A Sumatra Zheng He catturò un pirata temutissimo e lo riportò in Cina in catene.
->LKA|Zheng He lasciò una pietra scritta in tre lingue, con doni per tre religioni. Qualche anno dopo ci fu battaglia, e portò via il re.
->MDV|La flotta di Zheng He passò anche dalle Maldive. I cinesi ci compravano ambra grigia e conchiglie, che servivano da moneta.
->IRN|Hormuz, all'ingresso del Golfo Persico, era il posto più ricco raggiunto da Zheng He. Ci comprava perle, rubini e perfino leoni.
->OMN|La flotta di Zheng He si fermò nel Dhofar. In cambio di seta e porcellana la gente del posto portava incenso.
->YEM|Il sultano di Aden accolse la flotta di Zheng He e le regalò animali mai visti in Cina, come le zebre.
->SAU|Alcuni marinai di Zheng He, musulmani, arrivarono fino alla Mecca. Tornarono a casa con un disegno della città.
->SOM|La flotta di Zheng He arrivò a Mogadiscio. I cinesi notarono le case di pietra a quattro piani, e che non pioveva mai.
->KEN|Da Malindi, nel 1415, partì per la Cina una giraffa. L'imperatore la scambiò per un unicorno, l'animale che porta fortuna.
->BGD|Il re del Bengala regalò alla flotta cinese una giraffa, che a sua volta gli era stata regalata dall'Africa. A Pechino impazzirono tutti.
->IND|Calicut era la meta dei primi viaggi di Zheng He: il mercato del pepe. La flotta ci passò in tutti e sette i viaggi, e lui forse morì lì.
->VNM|Il porto di Quy Nhon era sempre la prima tappa all'estero della flotta di Zheng He. Ci arrivava in un paio di settimane.
+>LKA|Zheng He lasciò una pietra scritta in tre lingue: cinese, tamil e persiano. Poi ci fu battaglia, e portò via il re.
+>MDV|La flotta di Zheng He passò anche dalle Maldive, sulla strada per l'Arabia e per l'Africa.
+>IRN|Hormuz, all'ingresso del Golfo Persico, fu la meta del quarto viaggio di Zheng He. La Persia mandava in Cina il blu per dipingere le porcellane.
+>OMN|Alcune navi di Zheng He si fermarono nel Dhofar, sulla costa dell'Oman.
+>YEM|Ad Aden gli uomini di Zheng He comprarono una giraffa da regalare all'imperatore. Veniva dall'Africa: in Yemen le giraffe non ci sono.
+>SAU|Alcuni uomini di Zheng He risalirono il Mar Rosso fino a Gedda e da lì andarono alla Mecca. Anche la famiglia dell'ammiraglio era musulmana.
+>SOM|La flotta di Zheng He arrivò a Mogadiscio e a Brava. Riportava a casa gli ambasciatori, che erano andati fino in Cina a salutare l'imperatore.
+>KEN|Malindi mandò i suoi ambasciatori fino in Cina. Nel 1417 partì la flotta di Zheng He per riaccompagnarli a casa.
+>BGD|Il re del Bengala regalò all'imperatore della Cina una giraffa. A corte la presero per il qilin, l'unicorno dei cinesi, che porta fortuna.
+>IND|Calicut era la meta dei primi viaggi di Zheng He. Forse l'ammiraglio morì proprio qui, durante il settimo.
+>VNM|Il porto di Quy Nhon era sempre la prima tappa all'estero della flotta di Zheng He.
 <PHL|A Manila c'è un monumento a Zheng He, ma quasi certamente la sua flotta non passò mai da queste parti.
 <AUS|Un libro famoso dice che Zheng He scoprì l'Australia. Per gli storici non c'è nemmeno una prova.
-@vs-drake|storia|r|dove passò il pirata Francis Drake nel suo giro del mondo|Tra il 1577 e il 1580. Valgono i paesi di oggi.|Francis Drake fece il giro del mondo rubando agli spagnoli. Per gli inglesi era un eroe, per gli altri un pirata.|GBR *MAR *CPV BRA ARG CHL PER *CRI MEX USA IDN *SLE|Wikipedia, Francis Drake's circumnavigation
->GBR|Drake tornò a Plymouth nel 1580, con la nave piena d'oro. La regina salì a bordo e lo fece cavaliere: la sua parte valeva più di un anno di tasse.
->MAR|Il primo porto toccato da Drake fu Mogador, oggi Essaouira. Per nascondere la meta, ai marinai aveva detto che andavano in Egitto.
->CPV|Vicino a Capo Verde Drake catturò una nave portoghese e si tenne il pilota, che conosceva la strada per il Brasile.
->BRA|Drake costeggiò il Brasile nella primavera del 1578, cercando la strada per il sud.
+@vs-drake|storia|r|dove passò il pirata Francis Drake nel suo giro del mondo|Tra il 1577 e il 1580. Valgono i paesi di oggi.|Francis Drake fece il giro del mondo rubando agli spagnoli. Per gli inglesi era un eroe, per gli altri un pirata.|GBR *MAR *CPV BRA ARG CHL PER *CRI MEX USA IDN *SLE *NIC *SLV|Wikipedia, Francis Drake's circumnavigation
+>GBR|Drake tornò a Plymouth nel 1580, con la nave piena di tesori. La parte della regina valeva più di tutte le altre entrate dell'anno. Lei lo fece cavaliere a bordo.
+>MAR|Il primo porto toccato da Drake fu Mogador, in Marocco. Ci costruì una barca, e uno dei suoi fu catturato dalla gente del posto.
+>CPV|Vicino a Capo Verde Drake catturò una nave portoghese carica di vino. Si tenne anche il capitano, che conosceva le acque del Sud America.
+>BRA|Drake costeggiò il Brasile nella primavera del 1578. Poi due tempeste gli sparpagliarono le navi.
 >ARG|In Patagonia Drake fece processare e decapitare un amico, accusato di ribellione. La sera prima avevano cenato insieme.
->CHL|A Valparaíso gli spagnoli scambiarono la nave di Drake per una delle loro e lo salutarono coi tamburi. Lui rubò il vino e l'oro.
->PER|Nel porto di Lima Drake tagliò di notte le corde di tutte le navi, così nessuno poté inseguirlo. Poi prese un galeone carico d'argento.
+>CHL|A Valparaíso Drake saccheggiò il paese e trovò una nave piena di vino e di 25.000 monete d'oro. E delle carte della costa, che gli servivano ancora di più.
+>PER|Drake entrò nel porto di Lima il 13 febbraio 1579. Gli spagnoli non credevano che un inglese potesse arrivare fin lì.
 >CRI|Drake si fermò all'isola del Caño per riparare la nave. Una baia lì davanti si chiama ancora Drake.
->MEX|A Huatulco Drake saccheggiò il paese, chiesa compresa. Fu il suo ultimo colpo sulla costa americana.
+>MEX|A Huatulco Drake prese 7.000 monete d'argento e una pesante catena d'oro. Fu l'ultimo saccheggio sulla costa americana.
 >USA|Drake sbarcò vicino a San Francisco, in California, e la chiamò Nuova Albione. Poi attraversò il Pacifico.
->IDN|Alle Molucche Drake caricò sei tonnellate di chiodi di garofano. Quando la nave si incagliò, ne buttò a mare metà.
->SLE|In Sierra Leone Drake fece l'ultima sosta, due mesi prima di casa. I marinai videro elefanti e ostriche che crescevano sugli alberi.
+>IDN|Alle Molucche Drake caricò i chiodi di garofano: ne portò a casa sei tonnellate. Allora valevano il loro peso in oro.
+>SLE|In Sierra Leone Drake fece l'ultima sosta, due mesi prima di casa. I marinai videro i primi elefanti, e un albero coperto di ostriche.
 <ESP|Drake con gli spagnoli aveva un conto aperto. Nel giro del mondo non si fermò da loro, ma anni dopo bruciò la flotta a Cadice.
 <PAN|A Panama Drake c'era stato prima, e da un albero vide il Pacifico per la prima volta. Ci morì anni dopo, in mare.
 <PLW|Drake si fermò due giorni su un'isola del Pacifico: forse una di Palau, forse Yap. Nessuno lo sa con certezza.
+>NIC|Nella primavera del 1579 Drake assalì El Realejo, un porto del Nicaragua. Ci trovò ben poco.
+>SLV|Drake assalì Sonsonate, nel Salvador, nella primavera del 1579. Bottino: quasi niente.
 @vs-fenici|storia|t|dove i Fenici avevano una città o un porto|Vale anche Cartagine, che era una loro colonia. Paesi di oggi.|I Fenici erano i migliori marinai dell'antichità. L'alfabeto che usiamo viene dal loro.|LBN SYR ISR *CYP TUN *LBY *DZA *MAR *MLT ITA ESP PRT|Wikipedia, Phoenicia
 >LBN|Tiro, Sidone e Biblo erano le città dei Fenici. Con i loro cedri facevano navi, e con una lumaca di mare il viola più caro del mondo.
 >SYR|Sull'isola di Arwad c'era una città fenicia così affollata che le case avevano molti piani. L'isola è abitata ancora oggi.
