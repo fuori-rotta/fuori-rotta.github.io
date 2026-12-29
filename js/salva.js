@@ -39,11 +39,23 @@ export function unisci(C,d){const l=nuovi(C,d),v=C.registra(),t=C.leggi('trofei'
   const veri=new Set(gg.filter(n=>{const s=C.leggi(`partita-${lv}-${n}`);return s?.fatta&&!s.recupero})),u=Math.max(0,...veri);let k=0;while(veri.has(u-k))k++;
   const m=[C.leggi('storia-'+lv),d.serie[lv],k&&{serie:k,ultimo:u}].filter(Boolean).sort((a,b)=>b.ultimo-a.ultimo||b.serie-a.serie)[0];if(m)C.scrivi('storia-'+lv,{serie:m.serie,ultimo:m.ultimo,record:Math.max(...gg.map(n=>v[n][lv]))})}
  const qui=C.leggi('visti')||[],s=new Set(qui);C.scrivi('visti',[...d.visti.filter(x=>!s.has(x)),...qui]);C.scrivi('guida',1);return l.length}
+// il viaggio del file prende il posto di quello che c'e' qui (richiesta di Massimo, v62). Le partite lasciate a meta' restano, se quel giorno nel file non c'e'. Se qualcosa va storto si rimette tutto com'era
+const MIEI=/^fuorirotta-((partita|oggi|storia)-.+|viaggio|trofei|visti)$/;
+export function sostituisci(C,d){const mie=()=>Object.keys(localStorage).filter(k=>MIEI.test(k)),prima=mie().map(k=>[k,localStorage.getItem(k)]),v=C.registra();
+ const via=k=>{const m=/partita-(\w)-(\d+)$/.exec(k);return!m||v[m[2]]?.[m[1]]!=null||d.v[m[2]]?.[m[1]]!=null||C.leggi(k.slice(11))?.fatta};
+ try{for(const[k]of prima)if(via(k))localStorage.removeItem(k);return unisci(C,d)}catch(e){for(const k of mie())localStorage.removeItem(k);for(const[k,x]of prima)localStorage.setItem(k,x);throw e}}
 export function riprendi(C,fatto){const i=document.createElement('input');i.type='file';if(APPLE)i.accept='.txt,text/plain';i.hidden=true;document.body.append(i);
  i.onchange=async()=>{const f=i.files[0];i.remove();if(!f)return;let d;try{if(f.size>3e7)throw 0;d=leggiPacco(C,await f.text())}catch{return chiedi('Non è un viaggio',`<p>Questo file non è un viaggio di Fuori Rotta. Cerca quello che si chiama <b>Fuori-Rotta-viaggio</b>, con la data in fondo.</p>`,[['Scegli un altro file',()=>riprendi(C,fatto)],['Annulla']])}
-  const n=Object.values(d.v).flatMap(Object.values),k=nuovi(C,d).length,qui=Object.values(C.registra()).flatMap(Object.values).length,sp=x=>x==1?'1 spedizione':x+' spedizioni';
-  if(!k)return chiedi(n.length?'Hai già tutto':'Viaggio vuoto',`<p>${n.length?'Le spedizioni di questo file ci sono già tutte su questo dispositivo.':'In questo file non c\'è ancora nessuna spedizione.'}</p>`,[['Va bene']]);
-  chiedi('Riprendo questo viaggio?',`<p>Nel file ci sono <b>${sp(n.length)}</b>: ${Object.keys(C.LV).map(l=>[l,Object.values(d.v).map(x=>x[l]).filter(p=>p!=null)]).filter(x=>x[1].length).map(([l,p])=>`${C.LV[l][0]} a <b>${C.distanza(p)}</b> dalla Terra`).join(', ')}.${qui?` Su questo dispositivo ne hai già ${qui}: ${qui==1?'resta com\'è':'restano come sono'} e aggiungo ${k==1?'quella che manca':`le ${k} che mancano`}.`:''}</p>`,[['Riprendi',()=>{try{const m=unisci(C,d);fatto(m==1?'Fatto: 1 spedizione aggiunta':`Fatto: ${m} spedizioni aggiunte`)}catch{chiedi('Memoria piena','<p>Il browser non ha più spazio per salvare. Libera un po\' di memoria e riprova: non hai perso niente.</p>',[['Ho capito']])}}],['Annulla']])};
+  const v=C.registra(),n=Object.values(d.v).flatMap(Object.values),k=nuovi(C,d).length,mie=Object.keys(v).flatMap(g=>Object.keys(v[g]).map(lv=>[g,lv])),qui=mie.length,persi=mie.filter(([g,lv])=>d.v[g]?.[lv]==null).length,sp=x=>x==1?'1 spedizione':x+' spedizioni';
+  if(!n.length)return chiedi('Viaggio vuoto','<p>In questo file non c\'è ancora nessuna spedizione.</p>',[['Va bene']]);
+  if(!k&&!persi&&mie.every(([g,lv])=>d.v[g][lv]===v[g][lv]))return chiedi('Hai già tutto','<p>Il viaggio di questo file è uguale a quello che c\'è su questo dispositivo.</p>',[['Va bene']]);
+  const prova=(f,dico)=>()=>{try{fatto(dico(f(C,d)))}catch{chiedi('Memoria piena','<p>Il browser non ha più spazio per salvare. Libera un po\' di memoria e riprova: non hai perso niente.</p>',[['Ho capito']])}},
+   cambia=prova(sostituisci,m=>`Fatto: ora qui c'è il viaggio del file, ${sp(m)}`),aggiungi=prova(unisci,m=>m==1?'Fatto: 1 spedizione aggiunta':`Fatto: ${m} spedizioni aggiunte`),
+   file=`<p>Nel file ${n.length==1?'c\'è':'ci sono'} <b>${sp(n.length)}</b>: ${Object.keys(C.LV).map(l=>[l,Object.values(d.v).map(x=>x[l]).filter(p=>p!=null)]).filter(x=>x[1].length).map(([l,p])=>`${C.LV[l][0]} a <b>${C.distanza(p)}</b> dalla Terra`).join(', ')}.</p>`;
+  if(!qui)return chiedi('Riprendo questo viaggio?',file,[['Riprendi',aggiungi],['Annulla']]);
+  // qui c'e' gia' un viaggio: si sceglie. Se si perde qualcosa si chiede una seconda volta
+  const sicuro=()=>persi?chiedi('Sicuro?',`<p><b>${sp(persi)}</b> di questo dispositivo non ${persi==1?'è':'sono'} nel file: ${persi==1?'sparirà':'spariranno'} per sempre.</p>`,[['Sì, sostituisci',cambia],['Annulla']]):cambia();
+  chiedi('Quale viaggio tengo?',file+`<p>Su questo dispositivo ${qui==1?'c\'è':'ci sono'} già <b>${sp(qui)}</b>.</p><p><b>Sostituisci</b>: ${qui==1?'la cancello':'le cancello'} e metto il viaggio del file.${k?`<br><b>Unisci</b>: ${qui==1?'la tengo':'le tengo'} e aggiungo ${k==1?'quella che manca':`le ${k} che mancano`}.`:''}</p>`,[['Sostituisci',sicuro],...(k?[['Unisci',aggiungi]]:[]),['Annulla']])};
  i.oncancel=()=>i.remove();i.click()}
 
 // --- l'app ---

@@ -1729,3 +1729,6 @@
 >HKG|Il dollaro di Hong Kong vale sempre quasi uguale rispetto a quello americano. Le banconote le stampano tre banche diverse, con disegni diversi.
 +GBR|CYM|
 +CHN|HKG|
+@cs-beatles
+>HKG|I Beatles suonarono a Hong Kong nel giugno 1964, con un batterista di riserva: Ringo era malato.
++CHN|HKG|

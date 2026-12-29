@@ -26066,7 +26066,7 @@
 >SVK|Nel dicembre 1762 Mozart, a sei anni, suonò a Bratislava per i nobili ungheresi. Allora si chiamava Presburgo.
 >VAT|A 14 anni Mozart ascoltò il Miserere nella Cappella Sistina, un canto segreto che era vietato copiare. Tornò in albergo e lo scrisse a memoria.
 <HUN|Mozart suonò per i nobili ungheresi, ma a Bratislava, che oggi è in Slovacchia. A Budapest non andò mai.
-@vs-garibaldi|storia|r|dove è stato Garibaldi|Valgono i paesi di oggi.|Garibaldi era un marinaio: prima di fare l'Italia girò mezzo mondo.|ITA FRA RUS TUR *TUN *MAR BRA URY ARG USA *NIC PER *CHN *PHL AUS GBR *SMR *CHL|Wikipedia, Giuseppe Garibaldi
+@vs-garibaldi|storia|r|dove è stato Garibaldi|Valgono i paesi di oggi.|Garibaldi era un marinaio: prima di fare l'Italia girò mezzo mondo.|ITA FRA RUS TUR *TUN *MAR BRA URY ARG USA *NIC PER *CHN *PHL AUS GBR *SMR *CHL *MLT|Wikipedia, Giuseppe Garibaldi
 >ITA|Garibaldi sbarcò a Marsala con mille volontari, nel 1860, e in pochi mesi conquistò il sud. Poi tornò a Caprera a coltivare fagioli.
 >FRA|Garibaldi nacque a Nizza, nel 1807. Quando la sua città diventò francese, nel 1860, non lo perdonò mai a Cavour.
 >RUS|A Taganrog, sul Mar d'Azov, Garibaldi arrivò con un carico di arance. In una locanda sentì parlare di un'Italia unita, e decise di combattere per quella.
@@ -26085,6 +26085,7 @@
 >GBR|Garibaldi restò più di un mese vicino a Newcastle. Quando tornò, nel 1864, a Londra lo accolsero in mezzo milione. Gli dedicarono pure un biscotto.
 >SMR|Nel 1849 Garibaldi, inseguito da quattro eserciti, si rifugiò a San Marino. Lì sciolse i suoi uomini e scappò di notte.
 >CHL|Con la nave Carmen Garibaldi caricò rame in Cile e lo portò fino a Boston, passando da Capo Horn.
+>MLT|Nel 1864 Garibaldi si fermò a Malta, andando a Londra. In albergo c'era la fila per vederlo, ma anche chi protestava.
 @vs-cook|storia|t|dove ha fatto tappa il capitano Cook|Nei suoi tre viaggi, tra il 1768 e il 1779. Valgono i paesi di oggi.|Il capitano Cook fece tre viaggi intorno al mondo e disegnò la mappa del Pacifico.|GBR PRT ESP *CPV BRA ARG CHL ZAF AUS NZL IDN *TON *VUT *FJI *KIR USA CAN RUS|Wikipedia, First, Second e Third voyage of James Cook
 >GBR|Tutti e tre i viaggi del capitano Cook partirono da Plymouth. Le sue navi erano carboniere: lente, ma robustissime.
 >PRT|A Madera il capitano Cook caricò vino in abbondanza. Sulle navi si conservava meglio dell'acqua.
@@ -26105,7 +26106,7 @@
 >CAN|A Nootka, sull'isola di Vancouver, il capitano Cook restò un mese. I suoi marinai scambiarono chiodi con pellicce di lontra che valevano una fortuna.
 >RUS|Il capitano Cook sbarcò in Ciukotka, all'estremo est della Russia, cercando un passaggio a nord. Lo fermò un muro di ghiaccio.
 <CHN|A Macao arrivarono le navi di Cook, ma senza di lui: era morto da mesi alle Hawaii.
-@vs-vichinghi|storia|t|dove sono arrivate le navi dei Vichinghi|Tra l'800 e il 1000 circa. Valgono i paesi di oggi.|Le navi dei Vichinghi erano così leggere che risalivano i fiumi, e si potevano portare a spalla.|NOR SWE DNK GBR IRL FRA ISL *CAN RUS UKR FIN EST LVA *TUR ESP PRT DEU NLD BEL *MAR *ITA POL *AZE|Wikipedia, Viking expansion
+@vs-vichinghi|storia|t|dove sono arrivate le navi dei Vichinghi|Tra l'800 e il 1050 circa. Valgono i paesi di oggi.|Le navi dei Vichinghi erano così leggere che risalivano i fiumi, e si potevano portare a spalla.|NOR SWE DNK GBR IRL FRA ISL *CAN RUS UKR FIN EST LVA *TUR ESP PRT DEU NLD BEL *MAR *ITA POL *AZE *BLR *GEO|Wikipedia, Viking expansion
 >NOR|Dalla Norvegia i Vichinghi partirono per l'Islanda e la Scozia. A Oslo si vedono ancora le loro navi, sepolte insieme ai capi.
 >SWE|Dalla Svezia i Vichinghi andavano a est, verso i fiumi russi e Costantinopoli. A Birka, su un'isola, c'era il loro mercato.
 >DNK|I Vichinghi danesi arrivarono a comandare su mezza Inghilterra. Un loro re si chiamava Harald Dente Azzurro: in inglese, Bluetooth.
@@ -26129,6 +26130,8 @@
 >ITA|Verso l'860 i Vichinghi saccheggiarono Luni, in Liguria. La leggenda dice che pensavano di aver preso Roma.
 >POL|A Wolin, su un'isola, mercanti slavi e Vichinghi vivevano insieme. Ogni estate un grande festival li fa tornare.
 >AZE|I Vichinghi della Russia arrivarono fino al Mar Caspio e nel 943 occuparono Barda, una ricca città.
+>BLR|I Vichinghi svedesi attraversavano la Bielorussia lungo i fiumi, trascinando le barche a terra da uno all'altro. Andavano a Costantinopoli.
+>GEO|Uno degli ultimi grandi viaggi vichinghi, quello di Ingvar, arrivò dalle parti della Georgia. Partirono in tanti dalla Svezia, tornarono in pochissimi.
 <GRC|Il leone di pietra del porto di Atene fu coperto di rune da soldati del nord. Oggi però è a Venezia, davanti all'Arsenale.
 @vs-concorde|genio|r|dove andava il Concorde con i voli di linea|Il Concorde ha volato tra il 1976 e il 2003.|Il Concorde volava al doppio della velocità del suono, a 18 chilometri di altezza. Ha trasportato passeggeri dal 1976 al 2003.|FRA GBR USA *BHR *BRB *SEN BRA *VEN *PRT MEX SGP|Wikipedia, Concorde
 >FRA|Il Concorde di Air France partiva da Parigi. Da lì arrivava a New York in tre ore e mezza: per l'orologio, si atterrava prima di essere partiti.
@@ -26151,7 +26154,6 @@
 >HUN|Budapest era una tappa fissa dell'Orient Express. Nel primo viaggio, in Ungheria, salì a bordo una banda di musicisti che suonò per i passeggeri.
 >ROU|All'inizio l'Orient Express finiva in Romania, sul Danubio. Da lì bisognava prendere un traghetto, un altro treno e poi una nave.
 >BGR|Al re Boris di Bulgaria piaceva guidare la locomotiva dell'Orient Express, quando passava nel suo paese. Lo faceva davvero.
->SRB|Belgrado era uno snodo dell'Orient Express. Vicino alla Croazia, nella neve, Agatha Christie fece fermare il treno del suo delitto.
 >TUR|L'Orient Express arrivava a Istanbul. All'hotel Pera Palace, costruito per i suoi passeggeri, si visita la stanza di Agatha Christie.
 >CHE|Dal 1919 una linea dell'Orient Express passava sotto le Alpi, nel tunnel del Sempione: era allora il più lungo del mondo.
 >ITA|Il Simplon Orient Express passava da Milano, Venezia e Trieste. È il treno di Assassinio sull'Orient Express.
@@ -26161,6 +26163,7 @@
 >GRC|Un ramo dell'Orient Express arrivava fino ad Atene. Dopo la guerra restò fermo per anni, perché il confine era chiuso.
 >BEL|Da Bruxelles e da Ostenda partivano carrozze dirette dell'Orient Express. E la compagnia che lo inventò era belga.
 >SVK|Prima della Grande guerra l'Orient Express passava da Bratislava, tra Vienna e Budapest.
+>SRB|Belgrado era uno snodo dell'Orient Express: lì si univano le carrozze da Atene e da Istanbul. Agatha Christie ci fa fermare anche Poirot.
 <GBR|I passeggeri inglesi dell'Orient Express attraversavano la Manica in nave. Il treno li aspettava dall'altra parte.
 @cs-tintin|schermo|t|dove arriva Tintin nei suoi viaggi|Il giornalista col ciuffo e il cane Milù. I paesi inventati non valgono.|Tintin è un giornalista belga con il ciuffo. Con il cane Milù ha girato mezzo mondo, e anche la Luna.|BEL RUS DEU COD USA EGY IND *SAU CHN GBR MAR *ISL PER CHE *NPL IDN FRA|Wikipedia, The Adventures of Tintin
 >BEL|Tintin vive a Bruxelles, dove nacque nel 1929 dalla matita di Hergé. In città c'è un muro intero con lui che scende le scale.
@@ -26239,7 +26242,7 @@
 >ITA|In Uncharted 4 Nathan Drake si mette lo smoking per rubare una croce a un'asta, in una villa italiana sul mare.
 >MDG|In Uncharted 4 Nathan Drake guida la jeep in Madagascar, cercando Libertalia, la città dei pirati. È una leggenda vera.
 >IND|In L'eredità perduta, un Uncharted senza Nathan, Chloe e Nadine cercano la zanna di Ganesh tra i monti dell'India.
-@gm-overwatch|giochi|r|da cui viene un eroe di Overwatch|Vale la nazionalità scritta nella storia di ogni personaggio.|In Overwatch si gioca a squadre con eroi di tutto il mondo, ognuno con la sua storia.|KOR GBR USA RUS CHN DEU NLD *DNK JPN AUS EGY CAN IND SWE ITA FRA *HTI *PER THA BRA CHE MEX *WSM *NGA *NPL|Wikipedia, Characters of Overwatch
+@gm-overwatch|giochi|r|da cui viene un eroe di Overwatch|Vale la nazionalità scritta nella storia di ogni personaggio.|In Overwatch si gioca a squadre con eroi di tutto il mondo, ognuno con la sua storia.|KOR GBR USA RUS CHN DEU NLD *DNK JPN AUS EGY CAN IND SWE ITA FRA *HTI *PER THA BRA CHE MEX *WSM *NGA *NPL *IRL *TUR *ZWE|Wikipedia, Characters of Overwatch
 >KOR|D.Va, di Busan, era una campionessa di videogiochi. In Overwatch l'esercito l'ha messa a guidare un robot da combattimento.
 >GBR|Tracer, la ragazza col ciuffo che salta nel tempo, è la mascotte di Overwatch. È di Londra.
 >USA|In Overwatch Cassidy è un cowboy del New Mexico, con cappello e pistola. Fino al 2021 si chiamava McCree.
@@ -26265,6 +26268,9 @@
 >WSM|In Overwatch Mauga è un gigante samoano con due mitragliatrici, una per mano.
 >NGA|In Overwatch Doomfist è un cattivo nigeriano con un guanto capace di buttare giù un palazzo.
 >NPL|In Overwatch Zenyatta è un robot monaco, che ha studiato in un tempio del Nepal.
+>IRL|In Overwatch Moira è una scienziata irlandese senza scrupoli: con una mano cura e con l'altra ruba la vita.
+>TUR|In Overwatch Emre è un soldato turco che faceva parte della squadra d'assalto. Sparì in missione, e tornò mezzo robot.
+>ZWE|In Overwatch Doctrine è uno scienziato dello Zimbabwe con poteri da vampiro: comanda uno sciame di droni a forma di pipistrello.
 @gm-mascotte|sport|t|che ha avuto una mascotte dei Mondiali di calcio|Dalla prima, nel 1966, a quelle del 2026. Mondiali maschili.|La prima mascotte dei Mondiali di calcio fu un leone inglese, nel 1966. Da allora ogni edizione ha la sua.|GBR MEX DEU ARG ESP ITA USA FRA *KOR *JPN *ZAF BRA RUS *QAT CAN|Wikipedia, FIFA World Cup official mascots
 >GBR|La prima mascotte dei Mondiali di calcio fu Willie, nel 1966: un leone con la maglietta della bandiera britannica.
 >MEX|Il Messico ha avuto tre mascotte dei Mondiali: il bambino Juanito nel 1970, il peperoncino baffuto Pique nel 1986 e il giaguaro Zayu nel 2026.
@@ -26307,7 +26313,7 @@
 >SRB|Sul biglietto da 100 dinari serbi c'è Nikola Tesla. Nel 1993 ne stamparono uno da 500 miliardi: i prezzi raddoppiavano ogni giorno e mezzo.
 >MKD|Si chiama denar, dal denario dei Romani. Le banconote mostrano mosaici antichi e pavoni.
 <SDN|Il Sudan ha avuto il dinaro fino al 2007. Poi è tornato alla sterlina.
-<ARE|Negli Emirati c'è il dirham. Prima del 1973, in alcune città, si usavano i dinari del Bahrein.
+<ARE|Negli Emirati c'è il dirham. Prima del 1973, ad Abu Dhabi, si usavano i dinari del Bahrein.
 @lg-peso|parole|t|dove la moneta si chiama peso|È un nome spagnolo.|Peso in spagnolo vuol dire proprio peso: una volta contava quanto argento c'era nella moneta.|MEX ARG *CHL COL CUB *DOM *PHL *URY|Wikipedia, Peso
 >MEX|Il simbolo del dollaro, la S con la sbarra, nacque per il peso. Le monete d'argento messicane girarono per secoli fino in Cina.
 >ARG|In Argentina i prezzi salgono così in fretta che al peso, più volte, hanno dovuto togliere degli zeri. Molti risparmiano in dollari.
@@ -26347,7 +26353,7 @@
 <LUX|Il franco lussemburghese è sparito nel 2002, con l'euro.
 <MDG|Il Madagascar aveva il franco fino al 2005. Oggi c'è l'ariary, che si divide in cinque, non in cento.
 <MRT|La Mauritania lasciò il franco nel 1973. Oggi ha l'ouguiya, diviso in cinque parti.
-@ft-nonatale|feste|t|dove il 25 dicembre è un giorno come gli altri|Natale non è festa, o cade in un'altra data.|In una quarantina di paesi il 25 dicembre si va a scuola e al lavoro: o Natale non c'è, o si festeggia a gennaio.|AFG DZA AZE BHR *BTN *KHM CHN COM IRN *ISR JPN KWT LAO LBY MDV MRT *MNG MAR PRK OMN QAT SAU SOM TJK THA TUN TUR TKM ARE UZB *VNM YEM *EGY *ETH RUS *SRB *GEO *ARM KAZ KGZ|Wikipedia, Christmas e Public holidays dei singoli paesi
+@ft-nonatale|feste|t|dove il 25 dicembre è un giorno come gli altri|Natale non è festa, o cade in un'altra data.|In una quarantina di paesi il 25 dicembre si va a scuola e al lavoro: o Natale non c'è, o si festeggia a gennaio.|AFG DZA AZE BHR *BTN *KHM CHN COM IRN *ISR JPN KWT LAO LBY MDV MRT *MNG MAR PRK OMN QAT SAU SOM TJK THA TUN TUR TKM ARE UZB *VNM YEM *EGY *ETH RUS *SRB *GEO *ARM KAZ KGZ *MKD *MNE|Wikipedia, Christmas e Public holidays dei singoli paesi
 >AFG|Il 25 dicembre qui non è festa: quasi tutti sono musulmani. La festa più attesa è quella che chiude il Ramadan.
 >DZA|Il 25 dicembre qui si lavora: quasi tutti sono musulmani. Il primo dell'anno, invece, è festa.
 >AZE|Il 25 dicembre si lavora, ma pochi giorni dopo arriva Nonno Gelo con i regali: qui li porta a Capodanno.
@@ -26388,6 +26394,8 @@
 >ARM|Qui Natale è il 6 gennaio, insieme all'Epifania. Una volta era così per tutti i cristiani, e gli armeni non hanno mai cambiato.
 >KAZ|Il Natale che vale come festa è quello ortodosso, il 7 gennaio. Il 25 dicembre si lavora.
 >KGZ|Il Natale che vale come festa è quello ortodosso, il 7 gennaio. Il 25 dicembre si lavora.
+>MKD|La festa per tutti è il Natale ortodosso, il 7 gennaio. Il 25 dicembre riposano solo i cattolici.
+>MNE|Gli ortodossi, che sono la maggioranza, fanno Natale il 7 gennaio. Il 25 dicembre riposano solo i cattolici.
 <TWN|Il 25 dicembre qui è festa davvero, ma non per Natale: è il giorno della Costituzione. L'hanno rimesso nel 2025.
 <PAK|Il 25 dicembre qui è festa, ma non solo per i cristiani: è il compleanno di Jinnah, il fondatore del paese.
 <CUB|A Cuba il 25 dicembre non è stato festa dal 1969 al 1997. Lo rimise Fidel Castro per la visita del Papa.
@@ -26455,7 +26463,6 @@
 >TTO|Fu il primo paese a farne una festa nazionale, nel 1985. Il 1° agosto si sfila con abiti africani e tamburi.
 >BHS|È il primo lunedì d'agosto. Nel villaggio di Fox Hill, dove la notizia arrivò in ritardo, si festeggia una settimana dopo.
 >ATG|Ad agosto, per ricordare la fine della schiavitù, qui c'è il Carnevale. Si comincia a ballare prima dell'alba.
->GRD|Il primo lunedì d'agosto si ricorda la fine della schiavitù. La sera del Carnevale si sfila con le catene e il corpo dipinto di nero.
 >GUY|Il 1° agosto si ricorda la fine della schiavitù. Gli ex schiavi unirono i risparmi e comprarono intere piantagioni, per farne i loro villaggi.
 >VCT|Il 1° agosto si ricorda la fine della schiavitù. Qui vivevano anche i Garifuna, neri che non furono mai schiavi di nessuno.
 >DMA|Il primo lunedì d'agosto si ricorda la fine della schiavitù. Molti schiavi erano già scappati sulle montagne, dove nessuno li trovava.
@@ -26463,7 +26470,8 @@
 >KNA|Il primo lunedì d'agosto si ricorda la fine della schiavitù. A Nevis, negli stessi giorni, c'è la grande festa Culturama.
 >BLZ|È la festa più giovane: il 1° agosto non si lavora solo dal 2021. Prima la fine della schiavitù non aveva un giorno suo.
 >SUR|Si chiama Keti Koti, "catene spezzate", ed è il 1° luglio. Le donne portano il koto, un vestito enorme nato al tempo della schiavitù.
->MUS|Il 1° febbraio si ricorda il 1835. Sul monte Le Morne si nascondevano gli schiavi fuggiti: videro arrivare i soldati con la notizia, e si buttarono.
+>GRD|La festa è il 1° agosto, dal 2025: prima era il primo lunedì del mese. A Carnevale si sfila con le catene e il corpo dipinto di nero.
+>MUS|Il 1° febbraio si ricorda il 1835. Si racconta che gli schiavi nascosti sul monte Le Morne videro arrivare i soldati con la notizia, non capirono e si buttarono.
 <BRA|Il Brasile fu l'ultimo paese d'America ad abolire la schiavitù, il 13 maggio 1888. Quel giorno però si lavora: la festa è a novembre, per l'eroe Zumbi.
 <HTI|Ad Haiti gli schiavi si liberarono da soli, con una rivolta, e fondarono il paese. La festa è quella dell'indipendenza, il 1° gennaio.
 <CAN|In Canada il 1° agosto ricorda la fine della schiavitù dal 2021. Però non è un giorno di riposo.
@@ -26556,12 +26564,10 @@
 <MDG|Vasco da Gama passò vicino al Madagascar, senza vederlo. I portoghesi ci arrivarono due anni dopo.
 @vs-zhenghe|storia|r|dove è arrivata la flotta cinese dell'ammiraglio Zheng He|Tra il 1405 e il 1433. Valgono i paesi di oggi.|Quasi un secolo prima di Colombo, la Cina mandò in giro centinaia di navi. Poi, di colpo, smise.|CHN VNM THA MYS IDN LKA IND *MDV IRN *OMN *YEM SAU *SOM *KEN *BGD|Wikipedia, Ming treasure voyages
 >CHN|La flotta di Zheng He partiva da Nanchino, con decine di migliaia di uomini. Le navi più grandi, dicono, erano quattro volte quella di Colombo.
->VNM|Il porto di Quy Nhon era sempre la prima tappa all'estero della flotta di Zheng He. Ci arrivava in una decina di giorni.
 >THA|La flotta di Zheng He si fermò anche nel Siam, la Thailandia di oggi. Ci sono templi dove lo venerano come un santo.
 >MYS|A Malacca Zheng He costruì i magazzini della flotta, protetti da mura. Il re andò in Cina a ringraziare, con la famiglia e 540 persone.
 >IDN|A Sumatra Zheng He catturò un pirata temutissimo e lo riportò in Cina in catene.
 >LKA|Zheng He lasciò una pietra scritta in tre lingue, con doni per tre religioni. Qualche anno dopo ci fu battaglia, e portò via il re.
->IND|Calicut era la meta dei primi viaggi di Zheng He: il mercato del pepe. Ci tornò sette volte, e forse ci morì.
 >MDV|La flotta di Zheng He passò anche dalle Maldive. I cinesi ci compravano ambra grigia e conchiglie, che servivano da moneta.
 >IRN|Hormuz, all'ingresso del Golfo Persico, era il posto più ricco raggiunto da Zheng He. Ci comprava perle, rubini e perfino leoni.
 >OMN|La flotta di Zheng He si fermò nel Dhofar. In cambio di seta e porcellana la gente del posto portava incenso.
@@ -26570,6 +26576,8 @@
 >SOM|La flotta di Zheng He arrivò a Mogadiscio. I cinesi notarono le case di pietra a quattro piani, e che non pioveva mai.
 >KEN|Da Malindi, nel 1415, partì per la Cina una giraffa. L'imperatore la scambiò per un unicorno, l'animale che porta fortuna.
 >BGD|Il re del Bengala regalò alla flotta cinese una giraffa, che a sua volta gli era stata regalata dall'Africa. A Pechino impazzirono tutti.
+>IND|Calicut era la meta dei primi viaggi di Zheng He: il mercato del pepe. La flotta ci passò in tutti e sette i viaggi, e lui forse morì lì.
+>VNM|Il porto di Quy Nhon era sempre la prima tappa all'estero della flotta di Zheng He. Ci arrivava in un paio di settimane.
 <PHL|A Manila c'è un monumento a Zheng He, ma quasi certamente la sua flotta non passò mai da queste parti.
 <AUS|Un libro famoso dice che Zheng He scoprì l'Australia. Per gli storici non c'è nemmeno una prova.
 @vs-drake|storia|r|dove passò il pirata Francis Drake nel suo giro del mondo|Tra il 1577 e il 1580. Valgono i paesi di oggi.|Francis Drake fece il giro del mondo rubando agli spagnoli. Per gli inglesi era un eroe, per gli altri un pirata.|GBR *MAR *CPV BRA ARG CHL PER *CRI MEX USA IDN *SLE|Wikipedia, Francis Drake's circumnavigation
@@ -26603,7 +26611,7 @@
 >PRT|I Fenici risalivano il Tago per comprare stagno e oro. Sotto Lisbona si trovano ancora i loro vasi.
 <GRC|In Grecia i Fenici venivano a commerciare, ma le città erano dei Greci. Che da loro copiarono l'alfabeto.
 <EGY|In Egitto i Fenici erano mercanti e ospiti. Un faraone, si racconta, li pagò per fare il giro dell'Africa.
-@vs-venezia|storia|r|che è stato, almeno in parte, della Repubblica di Venezia|Valgono i paesi di oggi.|Venezia comandò su isole e porti per quasi 800 anni, fino a Napoleone.|ITA HRV SVN *MNE ALB GRC *CYP TUR|Wikipedia, Stato da Màr
+@vs-venezia|storia|r|che è stato, almeno in parte, della Repubblica di Venezia|Valgono i paesi di oggi.|Venezia comandò su isole e porti per quasi 800 anni, fino a Napoleone.|ITA HRV SVN *MNE ALB GRC *CYP TUR *RUS|Wikipedia, Stato da Màr
 >ITA|Anche Bergamo e Brescia erano di Venezia. Sulle porte delle città c'è ancora il leone con le ali.
 >HRV|Dalla Croazia veniva il legno per le navi di Venezia, e anche per i pali su cui è costruita la città.
 >SVN|Pirano fu di Venezia per 500 anni. In piazza c'è la statua del violinista Tartini, e in paese si parla anche italiano.
@@ -26612,6 +26620,7 @@
 >GRC|Creta fu di Venezia per più di 400 anni, Corfù ancora di più. Corfù non fu mai presa dai turchi, e si vede dalle case.
 >CYP|Cipro arrivò a Venezia nel 1489, in eredità da una regina veneziana, Caterina Cornaro. La torre di Otello è a Famagosta.
 >TUR|A Costantinopoli Venezia aveva un quartiere tutto suo. E per qualche anno anche Gallipoli, sullo stretto dei Dardanelli.
+>RUS|Sul Mar d'Azov, vicino a Rostov, Venezia aveva una colonia: Tana. Ci compravano pelli, pesce e schiavi.
 <MLT|Malta era dei Cavalieri, non di Venezia. Però combatterono insieme contro i turchi, a Lepanto.
 <LBN|A Tiro Venezia aveva un terzo della città, ai tempi delle crociate. Comandava però il re di Gerusalemme.
 @ms-meraviglie|luoghi|t|che ha, o aveva, una delle sette meraviglie del mondo|Valgono le sette antiche e le sette moderne, scelte nel 2007.|Le sette meraviglie antiche le scelsero i Greci. Quelle moderne le hanno votate milioni di persone, nel 2007.|EGY *IRQ GRC TUR CHN *JOR PER MEX BRA ITA IND|Wikipedia, New 7 Wonders of the World e Seven Wonders of the Ancient World
@@ -26631,7 +26640,7 @@
 <FRA|La Torre Eiffel era in finale tra le meraviglie moderne. Restò fuori.
 <AUS|Il teatro dell'Opera di Sydney era in finale tra le meraviglie moderne. Restò fuori.
 <GBR|Stonehenge era in finale tra le meraviglie moderne. Restò fuori.
-@ms-uomonero|strano|t|dove i bambini si spaventano con un mostro come l'uomo nero|Contano quelli raccontati nell'elenco di Wikipedia.|Quasi ovunque c'è un mostro inventato dai grandi per mandare i bambini a letto.|ITA FRA ESP PRT DEU GBR IRL NLD LUX CHE CZE POL HUN GRC CYP MLT FIN ISL LVA LTU *BIH HRV SRB *MKD *ALB BGR RUS UKR TUR AZE EGY DZA IRQ IRN SAU *SYR *LBN *ARE *AFG PAK IND *NPL LKA CHN TWN KOR VNM IDN *NER TZA ZAF USA CAN MEX BRA ARG CHL URY *PRY *PAN *BLZ *HTI *TTO|Wikipedia, Bogeyman
+@ms-uomonero|strano|t|dove i bambini si spaventano con un mostro come l'uomo nero|Contano quelli raccontati nell'elenco di Wikipedia.|Quasi ovunque c'è un mostro inventato dai grandi per mandare i bambini a letto.|ITA FRA ESP PRT DEU GBR IRL NLD LUX CHE CZE POL HUN GRC CYP MLT FIN ISL LVA LTU *BIH HRV SRB *MKD *ALB BGR RUS UKR TUR AZE EGY DZA IRQ IRN SAU *SYR *LBN *ARE *AFG PAK IND *NPL LKA CHN TWN KOR VNM IDN *NER TZA ZAF USA CAN MEX BRA ARG CHL URY *PRY *PAN *BLZ *HTI *TTO *BHR *BOL COL *DOM *SLV *GTM *HND PER VEN|Wikipedia, Bogeyman
 >ITA|L'uomo nero ha un cappotto lungo e un cappello che gli copre la faccia. Nella ninna nanna si tiene il bambino per un anno intero.
 >FRA|Il croque-mitaine morde le mani dei bambini disubbidienti: mitaine vuol dire guanto.
 >ESP|El Coco si mangia i bambini che non dormono. La ninna nanna su di lui è del Seicento, e Goya lo ha perfino dipinto.
@@ -26695,7 +26704,16 @@
 >BLZ|Tata Duende ha i piedi girati al contrario e non ha i pollici. Se lo incontri nella giungla, nascondi i tuoi.
 >HTI|Il Signore di Mezzanotte è magrissimo e alto come una casa. Cammina per le strade e mangia chi trova in giro.
 >TTO|Fanno paura i Jumbie. La Diablesse, per esempio, è bellissima, ma sotto la gonna ha uno zoccolo di mucca.
-@ms-vampiri|strano|t|che ha nelle sue leggende un vampiro|Contano quelli dell'elenco di Wikipedia, anche se succhiano sangue a modo loro.|Dracula è solo il più famoso. Storie di mostri che succhiano il sangue si raccontano in mezzo mondo.|ROU SRB BGR HRV SVN *BIH GRC ALB HUN POL UKR RUS *BLR SVK CZE DEU GBR IRL NOR ITA PRT TUR *AZE *ARM IRQ EGY IND NPL *LKA CHN *MNG JPN KOR PHL MYS IDN THA KHM LAO MMR VNM *PNG AUS *GHA ZAF COD *ETH *MDG USA MEX BRA PER COL CHL BOL *HTI *JAM *TTO *SUR *GUY|Wikipedia, List of vampires in folklore and mythology
+>BHR|Anche qui, come negli Emirati, si racconta di Om al-Khadar wa al-Lif, la donna che vive tra le palme e cerca i bambini in giro da soli.
+>BOL|È il Cuco, arrivato con gli spagnoli insieme alla sua ninna nanna: "Dormi, bambino, che se no viene il Cuco e ti mangia".
+>COL|È il Coco: si nasconde sotto il letto e porta via chi non dorme. Arrivò dalla Spagna, dove fa paura da secoli.
+>DOM|È il Cuco, e per i nonni aveva il corpo di uomo e la testa di zucca di cocco. Il nome, forse, viene proprio dal cocco.
+>SLV|È il Cuco: i genitori lo chiamano quando un bambino non vuole dormire. Nessuno sa dire che faccia abbia.
+>GTM|È il Coco, che arriva da chi non mangia o non dorme. È lo stesso che in Spagna dipinse Goya.
+>HND|È il Cuco, il mostro delle ninne nanne spagnole. Attraversò l'oceano con le mamme.
+>PER|È il Cuco: "Dormi, che viene il Cuco e ti mangia". La stessa ninna nanna si canta in quasi tutta l'America che parla spagnolo.
+>VEN|È il Coco, che si porta via i bambini disubbidienti. In spagnolo si dice anche di chi ha una faccia che fa spavento.
+@ms-vampiri|strano|t|che ha nelle sue leggende un vampiro|Contano quelli dell'elenco di Wikipedia, anche se succhiano sangue a modo loro.|Dracula è solo il più famoso. Storie di mostri che succhiano il sangue si raccontano in mezzo mondo.|ROU SRB BGR HRV SVN *BIH GRC ALB HUN POL UKR RUS *BLR SVK CZE DEU GBR IRL NOR ITA PRT TUR *AZE *ARM IRQ EGY IND NPL *LKA CHN *MNG JPN KOR PHL MYS IDN THA KHM LAO MMR VNM *PNG AUS *GHA ZAF COD *ETH *MDG USA MEX BRA PER COL CHL BOL *HTI *JAM *TTO *SUR *GUY *DZA FRA *IRN *LBY *MUS *NZL|Wikipedia, List of vampires in folklore and mythology
 >ROU|Gli strigoi escono dalle tombe di notte. Dracula invece viene da un principe vero, Vlad, che infilava i nemici sui pali. Vampiro, però, no.
 >SRB|"Vampiro" è forse l'unica parola serba che usa tutto il mondo. Nel 2012 un comune avvisò i cittadini: il vampiro Sava aveva perso la casa.
 >BGR|L'Ustrel è un bambino vampiro che dà la caccia alle mucche. Qui hanno trovato scheletri antichi con un ferro piantato nel petto.
@@ -26756,7 +26774,13 @@
 >TTO|La soucouyant è una vecchia che di notte vola come una palla di fuoco. Se spargi riso per terra, deve contare ogni chicco.
 >SUR|L'azeman è una donna che di notte diventa pipistrello. Una scopa contro la porta la ferma.
 >GUY|La Ol' Higue vola di notte come una palla di fuoco. La fermano con un mucchio di riso: non resiste, deve contarlo.
-@ms-draghi|strano|t|che ha nelle sue leggende un drago|Contano quelli raccontati da Wikipedia, anche se sono serpenti giganti.|I draghi europei sputano fuoco e fanno la guardia ai tesori. Quelli d'Oriente portano pioggia e fortuna.|CHN JPN KOR VNM PHL *TWN IND IRN IRQ TUR *ARM GRC *ALB HUN ITA *LTU POL RUS CHE AUT FRA DEU GBR IRL *NOR EGY *TUN MAR *ETH *GHA NGA *GMB *BEN COD ZAF *LSO *ZMB *NAM NZL AUS USA MEX BRA *PRY PER CHL *SVN *ESP *BTN|Wikipedia, List of dragons in mythology and folklore
+>DZA|È il ghul dei racconti arabi, che vive nei cimiteri e mangia i morti. Può sembrare una bella donna, ma i piedi restano zoccoli d'asino.
+>FRA|Nell'elenco c'è Melusina, bella fata sposata a un conte. Il sabato non si faceva mai vedere: dalla vita in giù diventava un serpente.
+>IRN|Il palis attacca chi dorme nel deserto e gli lecca i piedi finché non resta più sangue. Due viaggiatori lo beffarono dormendo piedi contro piedi.
+>LBY|Lamia era una bellissima regina della Libia. Era, gelosa, le tolse i figli, e lei cominciò a mangiare quelli degli altri.
+>MUS|Come ai Caraibi c'è il loogaroo: il nome viene dal francese loup-garou, lupo mannaro. Di notte si trasforma e cerca sangue.
+>NZL|Nell'elenco c'è un certo Zorfabio, ma dei suoi racconti non si trova quasi niente. È il vampiro più misterioso di tutti.
+@ms-draghi|strano|t|che ha nelle sue leggende un drago|Contano quelli raccontati da Wikipedia, anche se sono serpenti giganti.|I draghi europei sputano fuoco e fanno la guardia ai tesori. Quelli d'Oriente portano pioggia e fortuna.|CHN JPN KOR VNM PHL *TWN IND IRN IRQ TUR *ARM GRC *ALB HUN ITA *LTU POL RUS CHE AUT FRA DEU GBR IRL *NOR EGY *TUN MAR *ETH *GHA NGA *GMB *BEN COD ZAF *LSO *ZMB *NAM NZL AUS USA MEX BRA *PRY PER CHL *SVN *ESP *BTN *BGR SRB *CZE *KHM IDN *MYS ROU *EST *LVA SWE *ISL *SLB *PRT *GNB|Wikipedia, List of dragons in mythology and folklore
 >CHN|Il drago cinese non sputa fuoco: porta la pioggia. Quello con cinque artigli era solo dell'imperatore. Chi lo usava senza permesso rischiava la testa.
 >JPN|Yamata no Orochi aveva otto teste e otto code. Un dio lo fece ubriacare con otto barili di sakè, e nella coda trovò una spada.
 >KOR|Un drago coreano nasce imugi, un serpente. Deve aspettare mille anni e afferrare una perla che cade dal cielo: allora vola.
@@ -26786,7 +26810,6 @@
 >TUN|I soldati romani raccontarono di un serpente lungo 35 metri, vicino a un fiume. Lo uccisero con le catapulte.
 >MAR|Si racconta di draghi enormi, coperti d'erba come colline, che dormono nel sud del paese.
 >ETH|Arwe era un re serpente che pretendeva una ragazza in dono. Lo avvelenò un uomo, che diventò re: sua figlia era la regina di Saba.
->GHA|Il serpente Bida aveva sette teste e faceva piovere oro. In cambio voleva una ragazza ogni anno, finché un fidanzato gliele tagliò.
 >NGA|Oshunmare è il serpente arcobaleno: dopo la pioggia riporta l'acqua in cielo. Lo raccontano gli Yoruba.
 >GMB|Il Ninki Nanka vive nelle paludi, e chi lo vede muore presto. Nel 2006 arrivò perfino una spedizione inglese a cercarlo.
 >BEN|Ayida Wedo è il serpente arcobaleno, e tiene su il cielo insieme al marito Damballa. Con gli schiavi arrivarono fino ad Haiti.
@@ -26806,7 +26829,22 @@
 >SVN|Quattro draghi verdi fanno la guardia a un ponte di Lubiana. La leggenda dice che il drago della città lo uccise Giasone, quello del vello d'oro.
 >ESP|Nelle Asturie il cuélebre fa la guardia ai tesori e alle fate. Più invecchia, più le sue scaglie diventano dure.
 >BTN|Nella sua lingua il paese si chiama Terra del Drago del Tuono, e un drago bianco è al centro della bandiera. I tuoni sono la sua voce.
-@ms-atlantide|strano|r|dove qualcuno ha cercato Atlantide|Contano le teorie raccontate da Wikipedia. Gli scienziati non ne credono nessuna.|Di Atlantide parlò solo Platone: un'isola ricchissima inghiottita dal mare in un giorno e una notte.|GRC *CYP ITA *MLT TUR ESP PRT *CPV *MAR *MRT GBR IRL DNK SWE *BOL *IDN|Wikipedia, Location hypotheses of Atlantis
+>GHA|Il serpente Bida faceva piovere oro, ma voleva una ragazza in cambio. Un fidanzato lo uccise: la testa, dicono, volò fino alla costa del Ghana.
+>BGR|Il zmey è un drago buono, che difende i campi dalla grandine. A volte si innamora di una ragazza del villaggio.
+>SRB|Lo zmaj è un drago che protegge i raccolti e porta fortuna. Tanti eroi, nei canti, sono figli suoi.
+>CZE|Il drago di Brno mangiò una pelle piena di calce viva, bevve al fiume e scoppiò. In municipio lo si vede ancora: è un coccodrillo imbalsamato.
+>KHM|I cambogiani dicono di discendere da una principessa serpente, figlia del re dei naga. I naga di pietra fanno da ringhiera ai ponti di Angkor.
+>IDN|Il naga è un serpente con la corona, arrivato dalle leggende indiane. Custodisce le porte dei templi, a Giava e a Bali.
+>MYS|Nel lago Chini, si racconta, vive un drago: Seri Gumum. In fondo ci sarebbe anche una città sommersa.
+>ROU|Il balaur ha tre, sette o dodici teste, e la sua saliva diventa pietre preziose. Lo batte sempre il bel giovane delle fiabe.
+>EST|Il puuk è un draghetto domestico: vola come una scia di fuoco e ruba soldi e latte per il suo padrone.
+>LVA|Il pūķis è un drago di casa: ruba ai vicini e porta tutto al padrone. In cambio vuole mangiare per primo.
+>SWE|Il flogdrake è un drago senza zampe che attraversa il cielo di notte. Probabilmente erano stelle cadenti.
+>ISL|Nel lago Lagarfljót una ragazza mise un vermiciattolo su un anello d'oro, per farlo crescere. Crebbe il verme: oggi, dicono, è lungo quanto il lago.
+>SLB|Hatuibwari è un serpente con le ali e la testa umana. Ha creato lui, raccontano, tutto ciò che vive.
+>PRT|A Monção ogni anno san Giorgio combatte contro la Coca, una draghessa con le ruote. Se vince lui, il raccolto sarà buono.
+>GNB|È parente del Ninki Nanka del Gambia: qui il drago delle paludi lo chiamano Ninimini.
+@ms-atlantide|strano|r|dove qualcuno ha cercato Atlantide|Contano le teorie raccontate da Wikipedia. Gli scienziati non ne credono nessuna.|Di Atlantide parlò solo Platone: un'isola ricchissima inghiottita dal mare in un giorno e una notte.|GRC *CYP ITA *MLT TUR ESP PRT *CPV *MAR *MRT GBR IRL DNK SWE *BOL *IDN *BHS|Wikipedia, Location hypotheses of Atlantis
 >GRC|L'isola di Santorini esplose circa 3.600 anni fa, e il mare si portò via tutto. Per molti il ricordo di Atlantide nasce lì.
 >CYP|Nel 2004 un americano disse di aver visto le mura di Atlantide sul fondo, vicino a Cipro. Erano colline di fango.
 >ITA|Un giornalista italiano ha scritto che Atlantide era la Sardegna, con le sue torri di pietra coperte dal fango.
@@ -26823,8 +26861,8 @@
 >SWE|Nel Seicento uno scienziato svedese scrisse un libro enorme per dimostrare che Atlantide era la Svezia. E che Adamo parlava svedese.
 >BOL|Sull'altopiano boliviano c'è una grande pianura rettangolare, con dei canali. Un inglese è convinto che sia quella di Platone.
 >IDN|Un ingegnere brasiliano sosteneva che Atlantide fosse qui: quando finì l'era glaciale, il mare coprì una pianura enorme.
+>BHS|A Bimini, nel 1968, trovarono una fila di grandi pietre sott'acqua: per molti è una strada di Atlantide. Per i geologi le ha tagliate il mare.
 <EGY|Secondo Platone la storia di Atlantide veniva dai sacerdoti egizi. Loro, però, la mettevano molto più a ovest.
-<BHS|Alle Bahamas c'è una strada di pietre sott'acqua, e chi ci crede dice che porta ad Atlantide. Le pietre le ha tagliate il mare.
 @ft-gelo|feste|t|dove i regali li porta, o li portava, Nonno Gelo|Arriva a Capodanno, con la nipotina di neve.|Nonno Gelo ha un cappotto lungo, un bastone magico e porta i regali a Capodanno. In russo si chiama Ded Moroz.|RUS BLR UKR *MDA *ARM *AZE *GEO KAZ KGZ UZB *TJK *TKM MNG BGR SRB *MNE *MKD *BIH HRV SVN ROU *LTU *LVA *EST *CZE *SVK *HUN|Wikipedia, Ded Moroz
 >RUS|Ded Moroz abita a Velikij Ustjug, nel nord, e ha perfino il suo ufficio postale. Viaggia su una slitta con tre cavalli, insieme a Snegurochka.
 >BLR|Dzied Maroz vive nella foresta di Białowieża, tra i bisonti. La sua casa si può visitare tutto l'anno.
@@ -26886,6 +26924,7 @@
 <KOR|In Corea si lanciava il dente sul tetto, e a prenderlo era una gazza.
 <EGY|In Egitto il dente si lancia verso il Sole, chiedendogliene uno nuovo. Si faceva già centinaia di anni fa.
 <PRT|In Portogallo di solito passa la fatina. Una volta il dente si tirava sul tetto.
+<MLI|In Mali il dente si butta nel pollaio. Il giorno dopo, in cambio, arriva una gallina.
 @ft-nicola|feste|t|dove i bambini ricevono i regali da san Nicola|Arriva di solito il 6 dicembre. In alcuni paesi succede solo in qualche regione.|San Nicola era un vescovo che regalava monete di nascosto. In Olanda si chiama Sinterklaas: da lì viene Santa Claus.|NLD BEL *LUX DEU AUT CHE *LIE CZE SVK HUN POL *SVN HRV UKR *LTU ROU FRA ITA SRB|Wikipedia, Saint Nicholas Day e Sinterklaas
 >NLD|Sinterklaas arriva a metà novembre in nave a vapore, e la TV lo mostra in diretta. La sera del 5 dicembre c'è un regalo per tutti, con una poesia.
 >BEL|I bambini mettono fuori una scarpa, con una carota per il cavallo di san Nicola. La mattina del 6 dicembre è piena di mandarini e cioccolato.
@@ -26921,7 +26960,7 @@
 >CHN|Nello Yunnan, a sud, il popolo Dai si tira l'acqua per giorni, come in Thailandia. Il grande Capodanno cinese, invece, è d'inverno.
 <VNM|In Vietnam il Capodanno si chiama Tết, ed è tra gennaio e febbraio.
 <IRN|In Iran il Capodanno arriva prima, il giorno di primavera, verso il 20 marzo.
-@ft-luna|feste|t|dove si fa festa alla luna piena d'autunno|Tra settembre e ottobre. Contano i paesi raccontati da Wikipedia.|Nella notte della luna più bella dell'anno, in mezza Asia si esce a guardarla e si mangiano dolci tondi.|CHN TWN *KOR JPN VNM SGP *KHM *LAO *MMR IND *LKA *MYS *PRK|Wikipedia, Mid-Autumn Festival
+@ft-luna|feste|t|dove si fa festa alla luna piena d'autunno|Tra settembre e ottobre. Contano i paesi raccontati da Wikipedia.|Nella notte della luna più bella dell'anno, in mezza Asia si esce a guardarla e si mangiano dolci tondi.|CHN TWN *KOR JPN VNM SGP *KHM *LAO *MMR IND *LKA *MYS *PRK *ISR|Wikipedia, Mid-Autumn Festival
 >CHN|È la festa di metà autunno: tutta la famiglia guarda la luna e mangia le torte della luna. Lassù, dicono, vive Chang'e, con un coniglio.
 >TWN|È la festa della luna, e da qualche decina d'anni tutti fanno la grigliata per strada. Colpa, pare, della pubblicità di una salsa.
 >KOR|Si chiama Chuseok, e dura tre giorni. Milioni di persone tornano al paese dei nonni, e il traffico è da record.
@@ -26935,11 +26974,11 @@
 >LKA|Ogni luna piena, tutto l'anno, qui è un giorno di festa: si chiama Poya, e non si lavora.
 >MYS|I cinesi di Malesia accendono le lanterne e mangiano torte della luna. Si racconta che dentro, una volta, si nascondessero messaggi segreti.
 >PRK|È festa anche in Corea del Nord: quel giorno si va a trovare le tombe dei nonni, con cibo appena cucinato.
+>ISR|Con la luna piena d'autunno comincia Sukkot: per sette giorni si mangia in una capanna di rami, da cui si devono vedere le stelle.
 <THA|In Thailandia si festeggia un'altra luna piena, quella di novembre: si mandano sul fiume barchette con una candela.
-@gm-lotta|sport|t|che ha un suo tipo di lotta tradizionale|Contano quelle dell'elenco di Wikipedia, come il sumo.|La lotta è forse lo sport più antico del mondo: quasi ogni popolo ha inventato la sua.|JPN MNG TUR *SEN CHE ISL GBR IRL FRA AUT ESP PRT ITA *ALB *ROU *MDA SRB BGR POL *LTU SWE KGZ KAZ UZB TKM TJK RUS CHN KOR TWN AZE IRN GEO *ARM *BGD IND PAK MMR *KHM IDN VNM PHL BRA USA CHL MEX BOL *ETH *TUN *GMB *NER *NGA *SDN|Wikipedia, Folk wrestling
+@gm-lotta|sport|t|che ha un suo tipo di lotta tradizionale|Contano quelle dell'elenco di Wikipedia, come il sumo.|La lotta è forse lo sport più antico del mondo: quasi ogni popolo ha inventato la sua.|JPN MNG TUR *SEN CHE ISL GBR IRL FRA AUT ESP PRT ITA *ALB *ROU *MDA SRB BGR POL *LTU SWE KGZ KAZ UZB TKM TJK RUS CHN KOR TWN AZE IRN GEO *ARM *BGD IND PAK MMR *KHM IDN VNM PHL BRA USA CHL MEX BOL *ETH *TUN *GMB *NER *NGA *SDN AUS *BFA *TGO *FJI *KIR *NRU NZL *PNG *WSM *TON|Wikipedia, Folk wrestling
 >JPN|Nel sumo perde chi tocca terra con qualcosa che non sia la pianta dei piedi. I lottatori pesano anche 150 chili, e prima buttano il sale per purificare il ring.
 >MNG|Si lotta con una giacca aperta sul petto. Si racconta che una donna travestita avesse battuto tutti: da allora il petto si deve vedere. Chi vince fa la danza dell'aquila.
->TUR|I lottatori si cospargono d'olio d'oliva, e afferrarsi diventa quasi impossibile. A Edirne lo fanno ogni estate dal 1300.
 >SEN|La lotta, il laamb, riempie gli stadi più del calcio. I campioni si versano addosso pozioni magiche, preparate dal loro stregone.
 >CHE|Nello Schwingen si lotta nella segatura, afferrandosi per i pantaloncini di tela. Alla fine chi vince spolvera la schiena a chi ha perso. In palio c'è un toro.
 >ISL|La glíma è la lotta dei Vichinghi. Bisogna stare dritti e guardare oltre la spalla dell'altro: abbassare gli occhi è da maleducati.
@@ -26965,13 +27004,11 @@
 >TJK|La gushtigiri si fa con una giacca imbottita, a ogni grande festa. Per il Capodanno di primavera, in palio c'è un ariete.
 >RUS|I Tatari si passano un asciugamano dietro la schiena dell'altro e tirano. Chi vince la grande festa d'estate porta via un montone vivo.
 >CHN|Lo shuai jiao, dicono, ha 4.000 anni: i soldati si affrontavano con in testa un elmo con le corna.
->KOR|Nel ssireum si comincia inginocchiati nella sabbia, tenendosi per una fascia alla coscia. È uno dei primi patrimoni UNESCO chiesti insieme dalle due Coree.
 >TWN|I popoli indigeni dell'isola hanno la loro lotta, il mariwariwosu. Si fa alla festa del raccolto.
 >AZE|Il gulesh si fa a suon di tamburo e zurna. Prima i lottatori ballano, battendosi le mani sulle cosce.
 >IRN|Ci si allena in una sala rotonda, la casa della forza, con clave di legno e un tamburo che dà il ritmo. È Patrimonio UNESCO.
 >GEO|La chidaoba si fa con una giacca corta e la musica. Ha così tante mosse che molti georgiani hanno vinto l'oro olimpico nel judo.
 >ARM|Nella kokh, prima di lottare, si balla uno davanti all'altro con gli abiti tradizionali.
->BGD|A Chittagong ogni aprile lottano migliaia di persone su un palco di sabbia. Cominciò un mercante nel 1909, per allenare i giovani contro gli inglesi.
 >IND|Nel kushti ci si affronta in una buca di terra mescolata a olio e latte. I lottatori vivono insieme e bevono litri di latte al giorno.
 >PAK|Il Grande Gama non perse mai in cinquant'anni di lotta. Bruce Lee studiava i suoi esercizi.
 >MMR|La lotta si chiama naban. La praticano soprattutto i popoli delle montagne, al confine con l'India.
@@ -26990,6 +27027,19 @@
 >NER|È lo sport nazionale. Il campione dell'anno riceve una sciabola d'onore, e lo conoscono tutti.
 >NGA|Il romanzo nigeriano più famoso, Il crollo, comincia con un incontro di lotta: il protagonista batte un campione che chiamano il Gatto.
 >SDN|I Nuba lottano da migliaia di anni: sono dipinti anche nelle tombe egizie. A Khartum si sfidavano ogni venerdì.
+>AUS|Si chiama coreeda e mescola lotta e danza: all'inizio si imitano i salti del canguro. Riprende giochi antichi degli aborigeni.
+>BFA|Si lotta sulla sabbia, al ritmo dei tamburi, dopo il raccolto. È sport nazionale anche nei vicini Niger e Togo.
+>TGO|Per diventare uomini i ragazzi del popolo Kabyé lottano ogni luglio nell'Evala. Dura una settimana, e viene a guardarla anche il presidente.
+>FJI|La lotta serviva ad allenare i guerrieri. Poi arrivarono gli operai indiani con la loro, e le due si sono mescolate.
+>KIR|Si chiama boumwane: si vince facendo cadere l'altro. Si fa per la festa nazionale.
+>NRU|Si lotta come nelle vicine isole Kiribati: basta far cadere l'avversario.
+>NZL|Tra i Maori c'è il rongomamau, la lotta a mani nude dei guerrieri. Le mosse imitano gli dei della natura.
+>PNG|Sull'isola di Kiwai uno difende un mucchietto di sabbia e l'altro cerca di distruggerlo. È una lotta tra amici.
+>WSM|Prima di lottare ci si cospargeva d'olio di cocco, come i lottatori turchi con quello d'oliva.
+>TON|Quando il capitano Cook arrivò qui, nel 1777, lo accolsero con incontri di pugni e lotta. Combattevano anche le donne.
+>TUR|I lottatori si cospargono d'olio d'oliva, e afferrarsi diventa quasi impossibile. A Edirne lo fanno ogni estate da più di 650 anni.
+>KOR|Nel ssireum si comincia inginocchiati nella sabbia, tenendosi per una fascia alla coscia. È il primo patrimonio UNESCO chiesto insieme dalle due Coree.
+>BGD|A Chittagong ogni aprile si lotta su un palco di sabbia, davanti a migliaia di persone. Cominciò un mercante nel 1909, per allenare i giovani contro gli inglesi.
 <GRC|La lotta greco-romana non è greca né romana: l'hanno inventata i francesi nell'Ottocento.
 @lg-weekend|parole|t|dove il fine settimana è venerdì e sabato|La domenica si torna a scuola e al lavoro.|Per i musulmani il giorno della preghiera è il venerdì, per gli ebrei il sabato. La domenica si ricomincia.|EGY *DZA *LBY *SDN SAU YEM OMN QAT *BHR KWT IRQ JOR *SYR *ISR *BGD *MDV AFG *MYS|Wikipedia, Workweek and weekend
 >EGY|La settimana comincia di domenica: è il giorno della sveglia presto. Il venerdì a mezzogiorno Il Cairo, per un attimo, è quasi silenziosa.
@@ -27012,10 +27062,10 @@
 >MYS|Succede in tre regioni: Kedah, Kelantan e Terengganu. Nel resto del paese si riposa sabato e domenica, come da noi.
 <IRN|In Iran si riposava solo il venerdì, con il giovedì a metà. Per anni hanno discusso se aggiungere il sabato.
 <ARE|Negli Emirati era così fino al 2022. Poi sono passati a sabato e domenica, con il venerdì a mezza giornata.
-<TUR|In Turchia, che è musulmana, il fine settimana è sabato e domenica dal 1935.
 <BRN|In Brunei si riposa il venerdì e la domenica. Il sabato in mezzo si lavora.
 <PAK|In Pakistan il riposo era il venerdì, dal 1977 al 1997. Poi sono tornati alla domenica.
-@lg-dollaro|parole|b|dove si paga in dollari|Quelli americani, o altri che si chiamano dollari.|Il nome dollaro viene dal tallero, una moneta d'argento di una valle della Boemia.|USA CAN AUS NZL SGP TWN *BRN JAM BHS *BRB *TTO *BLZ GUY *ATG *DMA *GRD *KNA *LCA *VCT ECU *SLV PAN *TLS *ZWE *LBR NAM *FJI *SLB *TUV *KIR *NRU *MHL *FSM *PLW *SUR|Wikipedia, Dollar
+<TUR|In Turchia, che è musulmana, si riposa la domenica dal 1935. Prima il giorno libero era il venerdì.
+@lg-dollaro|parole|b|dove la moneta ufficiale è un dollaro|Quello americano, o un altro che si chiama dollaro.|Il nome dollaro viene dal tallero, una moneta d'argento di una valle della Boemia.|USA CAN AUS NZL SGP TWN *BRN JAM BHS *BRB *TTO *BLZ GUY *ATG *DMA *GRD *KNA *LCA *VCT ECU *SLV PAN *TLS *ZWE *LBR NAM *FJI *SLB *TUV *KIR *NRU *MHL *FSM *PLW *SUR|Wikipedia, Dollar
 >USA|Il dollaro ha solo banconote della stessa misura e quasi dello stesso colore. Quella da un dollaro ha una piramide con un occhio.
 >CAN|Sulla moneta da un dollaro c'è un uccello, la strolaga: per questo tutti la chiamano loonie. Quella da due, per scherzo, è toonie.
 >AUS|I primi soldi di plastica del mondo sono australiani, del 1988. Si possono lavare, e resistono anche al mare.
@@ -27040,7 +27090,6 @@
 >PAN|La moneta si chiamerebbe balboa, ma di carta non esiste: le banconote sono dollari americani, dal 1904.
 >TLS|Si paga in dollari americani, ma le monetine sono sue, con un coccodrillo: l'isola, dicono, è un coccodrillo pietrificato.
 >ZWE|Nel 2009 i prezzi salivano così in fretta che stamparono un biglietto da 100 mila miliardi. Oggi si paga soprattutto in dollari americani.
->LBR|Il paese fu fondato da ex schiavi americani, e il dollaro ce l'ha dall'Ottocento. Vale, però, mezzo centesimo di euro.
 >NAM|Il dollaro namibiano vale quanto il rand sudafricano. Sulle banconote ci sono antilopi e Hendrik Witbooi, che combatté i tedeschi.
 >FJI|Esiste una banconota da sette dollari: la stamparono nel 2017, per l'oro olimpico nel rugby a sette.
 >SLB|C'è il dollaro, ma per un matrimonio in certe isole si paga ancora con collane di conchiglie, o denti di delfino.
@@ -27051,3 +27100,7 @@
 >FSM|Si usa il dollaro americano. Ma sull'isola di Yap ci sono ancora le monete di pietra, più alte di un uomo.
 >PLW|Si usa il dollaro americano. In certe cerimonie, invece, ci si scambia ancora perline antiche, portate al collo dalle donne.
 >SUR|C'è il dollaro del Suriname dal 2004: tolsero tre zeri al vecchio fiorino. Le monetine da un centesimo, però, le tennero.
+>LBR|Il paese fu fondato da ex schiavi americani, e il suo primo dollaro è del 1847. Vale mezzo centesimo di euro.
+<KHM|In Cambogia si paga quasi tutto in dollari americani, e il resto si riceve in riel. Ma la moneta ufficiale è solo il riel.
+<VEN|In Venezuela molti prezzi sono in dollari americani, perché i bolivar perdono valore ogni giorno. La moneta ufficiale però è il bolivar.
+<WSM|A Samoa c'è il tala: è la parola dollaro, detta alla samoana.
