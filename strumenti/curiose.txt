@@ -29422,3 +29422,119 @@
 >GHA|Si chiama "tumatu".
 >ZWE|Si chiama "pada", e ci giocano soprattutto le bambine.
 >MAR|Si chiama "sharita".
+@ms-liberta|luoghi|t|dove c'è una copia della Statua della Libertà|O c'è stata. Contano quelle raccontate da Wikipedia.|Nel mondo ce ne sono centinaia: sopra gli alberghi, nei parchi, davanti ai casinò. La scolpì un francese, Bartholdi, e i francesi la regalarono a New York.|USA FRA ESP AUT DNK DEU IRL NLD NOR ROU UKR GBR CAN MEX ARG BRA PER IND CHN JPN PHL AUS ISR *KOS *PAN *ECU *ARE *MYS *SGP *PAK *THA *TWN *VNM|Wikipedia
+>USA|Ce n'è una anche a Las Vegas. Nel 2011 le Poste stamparono per sbaglio quella sui francobolli, tre miliardi, al posto dell'originale.
+>FRA|A Parigi ce n'è una su un'isola della Senna. Nel 1937 l'hanno girata verso ovest, così guarda la sorella di New York.
+>ESP|A Cadaqués, il paese di Salvador Dalí, la statua ha due fiaccole: alza tutte e due le braccia.
+>AUT|A Graz ce n'è una fatta solo di travi d'acciaio, come uno scheletro. Al posto della fiaccola ha una spada.
+>DNK|A Legoland, a Billund, è fatta di 400.000 mattoncini.
+>DEU|È in un parco dei divertimenti, a Soltau, ed è alta 35 metri. Sembra di metallo, ma è di plastica.
+>IRL|Ce n'è una verde nel Donegal, in mezzo alla campagna.
+>NLD|Ad Assen ne hanno fatta una alta dieci metri per una mostra. Al posto della fiaccola teneva un barattolo di fagioli.
+>NOR|È a Visnes, un villaggio con una vecchia miniera. Il rame della statua vera veniva da lì.
+>ROU|È in una cittadina, Boldești-Scăeni, ed è alta due metri e mezzo.
+>UKR|A Leopoli la Statua della Libertà è seduta. Sta sulla cupola di un palazzo, in viale della Libertà.
+>GBR|A Leicester stava sul tetto di una fabbrica di scarpe, la Liberty. Buttata giù la fabbrica, l'hanno messa in mezzo a una rotonda.
+>CAN|A Coquitlam ce n'era una davanti a un albergo. L'hanno tolta nel 2019, quando hanno demolito l'albergo.
+>MEX|A Durango è in un parco, insieme a una piccola Torre Eiffel e a un piccolo Taj Mahal.
+>ARG|A Buenos Aires ne inaugurarono una nel 1886, 25 giorni prima di quella di New York. È dello stesso scultore, ma alta tre metri.
+>BRA|Una catena di negozi, Havan, la mette davanti ai suoi grandi magazzini. La più alta arriva a 57 metri, più dell'originale senza basamento.
+>PER|Ad Arequipa sta in piedi su un mappamondo e indica l'America. A Lima, invece, è all'ingresso di un casinò.
+>IND|È nei parchi con le meraviglie del mondo in miniatura, a Calcutta, a Mumbai e a Kota.
+>CHN|A Canton sta sopra la tomba di 72 ribelli, morti in una rivolta contro l'imperatore.
+>JPN|Parigi prestò la sua a Tokyo per un anno, nel 1998. Piacque così tanto che i giapponesi se ne fecero una copia, sulla baia.
+>PHL|A Manila la regalarono gli scout americani nel 1950. Poi finì chiusa in un magazzino per una ventina d'anni.
+>AUS|Ad Adelaide era in un centro commerciale, alta nove metri. L'hanno demolita nel 2019.
+>ISR|A Gerusalemme, in piazza New York, c'è solo il suo scheletro di metallo. Ad Arraba, invece, è accanto a un ristorante.
+>KOS|A Pristina sta sul tetto di un albergo, l'Hotel Victory. L'albergo ha chiuso, ma lei è ancora lì.
+>PAN|Tra il 1949 e il 1951 gli scout americani ne regalarono circa 200, alte due metri e mezzo. Una arrivò a Panama.
+>ECU|A Guayaquil la copia è piccola, ma ha dato il nome a un quartiere: si chiama New York.
+>ARE|È grande, e si trova a Dubai nel parco del Global Village.
+>MYS|È grande e sta in alto: si trova a Genting, sui monti dello stato di Pahang.
+>SGP|È piccola, e sta in un parco a tema: Haw Par Villa.
+>PAK|A Lahore e vicino a Islamabad ce ne sono due, in quartieri nuovi che si chiamano tutti e due Bahria Town.
+>THA|È a Pattaya, in un parco con i monumenti del mondo in miniatura.
+>TWN|Ce ne sono due alte più di nove metri, a Taipei e a Keelung.
+>VNM|I francesi ne misero una ad Hanoi. La gente la chiamava "la signora con il vestito largo". La buttarono giù nel 1945.
+@cs-sesamo|schermo|t|che ha avuto la sua versione di Sesame Street|È il programma per bambini con i pupazzi, quello di Elmo e del mostro dei biscotti. Contano le versioni raccontate da Wikipedia.|Nacque negli Stati Uniti nel 1969. In ogni paese cambiano i pupazzi: al posto dell'uccellone giallo c'è un cammello, un drago o una tartaruga.|USA CAN MEX BRA DEU NLD FRA ESP PRT GBR SWE NOR DNK POL RUS TUR ISR EGY CHN JPN IND IDN *COL *BEL *AUS *PHL *KWT *JOR *SYR *ZAF *NGA *AFG *PAK *BGD *KHM *KOS|Wikipedia
+>USA|Cominciò tutto qui, nel 1969. Gli autori pensavano di aver fatto un programma tutto americano, e invece lo volle mezzo mondo.
+>CAN|I pupazzi canadesi erano un orso polare, una lontra che parla francese e un castoro. Nel programma si imparava il francese.
+>MEX|Il protagonista è Abelardo, un pappagallo gigante rosso e verde. C'è anche un pilota da ridere, il Barone Viola.
+>BRA|Negli anni Settanta l'uccellone era azzurro e molto timido. Si chiama Garibaldo.
+>DEU|Va avanti dal 1973. Al posto dell'uccellone c'è un orso, Samson.
+>NLD|Si chiama "Sesamstraat" e cominciò nel 1976. L'uccellone è azzurro: è Pino, il cugino di quello americano.
+>FRA|I primi pupazzi francesi erano un albatro ingenuo, Toccata, e una lumaca rosa. La strada era il cortile di un paesino.
+>ESP|Il più famoso era Espinete, un enorme riccio rosa. Prima di lui c'era una gallina alta due metri, Caponata.
+>PRT|L'uccellone è arancione e si chiama Poupas. Il programma lo vedevano anche in Angola, in Mozambico e a Capo Verde.
+>GBR|Le televisioni inglesi non volevano farne una versione: era troppo discusso. Poi, nel 2008, l'Irlanda del Nord fece la sua, dentro un albero.
+>SWE|Durò poco, dal 1981 al 1983. E non aveva nemmeno i pupazzi.
+>NOR|Non è una strada ma una stazione dei treni: "Sesam Stasjon". Il padrone è un grosso mostro blu.
+>DNK|Si chiama "Sesamgade" ed è arrivata nel 2009. Molte scene le fa Elmo.
+>POL|Al posto dell'uccellone c'era Bazyli, un drago di tanti colori. La strada si chiamava "Ulica Sezamkowa".
+>RUS|Il protagonista era Zeliboba, uno spirito dei boschi blu, alto quasi tre metri, che amava ballare.
+>TUR|L'uccellone era rosso ed enorme. Però si chiamava Minik Kuş, cioè "uccellino".
+>ISR|Il protagonista è un riccio gigante, Kippi. Il brontolone, invece, vive in un'automobile rotta.
+>EGY|Al posto dell'uccellone c'è Nimnim, verde e peloso. Un mostro viola va matto per i dolcetti al sesamo.
+>CHN|Nel 1998 il capo degli autori era un meccanico: quasi nessuno sapeva scrivere per i bambini. C'era un maiale blu peloso.
+>JPN|La versione giapponese piacque poco, e chiuse presto. Il suo uccellino giallo, Arthur, finì a fare la comparsa in quella americana.
+>IND|Il protagonista è Boombah, un leone rosa. La bambina più amata è Chamki, sempre in divisa da scuola.
+>IDN|A mettere pace è Tantan, una femmina di orango molto saggia. Quello che si lamenta sempre è un piccolo rinoceronte.
+>COL|Guardavano "Plaza Sésamo", fatta insieme al Messico. Il protagonista era Abelardo, un grande pappagallo.
+>BEL|All'inizio faceva il programma insieme all'Olanda, in due varietà della stessa lingua: olandese e fiammingo.
+>AUS|Qui c'era Ollie, un mostro giallo e arancione. È il cugino di Elmo.
+>PHL|C'era una tartaruga rosa con il berretto da baseball. E una scimmia che viveva in una jeepney abbandonata, il taxi collettivo di qui.
+>KWT|Il protagonista era No'man, un cammello. Nel 1979 fu la prima versione araba, e la guardavano in 22 paesi.
+>JOR|Al posto dell'uccellone c'è un nonno in carne e ossa. Tonton, un mostro giallo, gioca a calcio.
+>SYR|I protagonisti sono due mostri, Basma e Jad, con una capretta. Parlano ai bambini di una regione segnata dalla guerra.
+>ZAF|Nel 2003 arrivò Kami, il primo pupazzo sieropositivo. Serviva a spiegare l'AIDS ai bambini, e a farli stare insieme senza paura.
+>NGA|Il mostro dei biscotti qui si chiama Zobi. Il programma parla di zanzariere contro la malaria, e di igname, una radice che somiglia alla patata.
+>AFG|La protagonista è Zari, una bambina di sei anni. Uno degli scopi del programma è dare più possibilità alle bambine.
+>PAK|C'erano un asino musicista e un coccodrillo vanitoso che viveva in un pozzo. Rani, sei anni, era capitana della squadra di cricket.
+>BGD|Il protagonista è Halum, una tigre del Bengala. Il brontolone, invece, vive in un vaso di terracotta.
+>KHM|Nel 2008 arrivò in lingua khmer. I pupazzi erano quelli americani, doppiati.
+>KOS|Il programma aveva due nomi, uno in albanese e uno in serbo. Doveva far capire ai bambini dei due popoli che si somigliano.
+@ms-bottiglia|strano|t|dove è arrivato, o da dove è partito, un messaggio in bottiglia|Contano le storie raccontate da Wikipedia.|Ne ritrovano pochissimi, forse tre su cento. Il più lento ha viaggiato 131 anni.|GBR IRL DEU ITA SWE NOR ISL FRA USA CAN AUS NZL ESP JPN RUS POL *HRV *GRC *THA *ARG *VEN *SOM *BHS *PHL *MEX *ECU *CUB|Wikipedia
+>GBR|Nel 1914 un soldato scrisse alla moglie e buttò la bottiglia nella Manica. La ripescarono nel 1999, e la lettera andò alla figlia, che aveva 86 anni.
+>IRL|Nel 1946 una lattaia trovò la bottiglia di un soldato americano. Si scrissero per anni, lui venne a trovarla, ma sposarono altre persone.
+>DEU|Nel 2014 un pescatore trovò una bottiglia del 1913. L'aveva lanciata il figlio di un fornaio: la consegnarono a sua nipote.
+>ITA|Un marinaio svedese scrisse "a una bella e lontana". La bottiglia arrivò a una ragazza siciliana: si sposarono nel 1958.
+>SWE|Nel 1916 un dirigibile tedesco cadde in mare. Sei mesi dopo, sulla costa svedese arrivarono le ultime lettere dell'equipaggio.
+>NOR|Nel 1994 una scolaretta scozzese di 12 anni lanciò la sua bottiglia. È arrivata su un'isola norvegese 31 anni dopo.
+>ISL|Nel 1969 dei canadesi infilarono una bottiglia in un buco nel ghiaccio, al Polo Nord. Tre anni dopo era in Islanda.
+>FRA|Una madre affidò al mare una lettera per il figlio morto. Finì su una spiaggia inglese, e una scrittrice ne fece un libro.
+>USA|Nel 2019 tre escursionisti bloccati sopra una cascata mandarono giù una bottiglia con scritto SOS. Il giorno dopo arrivò l'elicottero.
+>CAN|Nel 1959 la birra Guinness gettò in mare 150.000 bottiglie per pubblicità. Cacciatori inuit ne trovarono 80 su un'isola del Nord.
+>AUS|Nel 2018 una coppia a passeggio sulla spiaggia trovò una bottiglia del 1886. L'aveva lanciata una nave tedesca per studiare le correnti.
+>NZL|Nel 1955 arrivò una bottiglia di una spedizione al Polo Sud del 1903. Forse aveva fatto il giro del mondo più volte.
+>ESP|Una bottiglia partita dalla Nuova Zelanda è arrivata in Spagna. È quasi il punto opposto della Terra.
+>JPN|Si racconta di un marinaio naufragato nel 1784 su un'isola del Pacifico. Il suo messaggio arrivò in Giappone 151 anni dopo.
+>RUS|Nel 1978, su un'isola artica, un ricercatore trovò il messaggio di una spedizione austriaca al Polo Nord. Era lì da 104 anni.
+>POL|Nel 1929 qualcuno lanciò una bottiglia nella baia di Danzica. L'hanno ritrovata 90 anni dopo, poco lontano.
+>HRV|Nel 2013 un ragazzo con il kitesurf trovò la bottiglia di un certo Jonathon, dal Canada. Aveva promesso a Mary di scriverle.
+>GRC|Si dice che il primo a usare le bottiglie sia stato Teofrasto, 2.300 anni fa. Voleva sapere da dove arriva l'acqua del Mediterraneo.
+>THA|Una coppia americana lanciò una bottiglia nel 1979. La trovò una famiglia in fuga dal Vietnam, e i due la aiutarono ad andare in America.
+>ARG|Una madre e due figli scrissero quattro pagine al papà morto da un anno. La bottiglia arrivò in Australia nel 2019.
+>VEN|Nel 2013 una bibita norvegese mandò in mare una bottiglia di 8 metri, con telecamera e GPS. I pirati la derubarono, ma arrivò qui.
+>SOM|Nel 2011 i pirati presero una nave. L'equipaggio, chiuso in una stanza blindata, lanciò una bottiglia con una luce e fu salvato.
+>BHS|Nel 1971 un ragazzo che lavorava su una barca, in America, lanciò una bottiglia. È arrivata alle Bahamas dopo 54 anni.
+>PHL|Alcune bottiglie sono arrivate fin qui dal Messico, attraversando tutto il Pacifico.
+>MEX|Alcune bottiglie partite dal Messico hanno attraversato tutto il Pacifico, fino alle Filippine.
+>ECU|Una bottiglia partita dalle Galápagos è arrivata fino in Australia.
+>CUB|Nel 2016 dei migranti cubani, fermi da 42 giorni su una nave americana, lanciarono in mare una bottiglia con scritto SOS.
+@vs-agatha|genio|t|dove è stata Agatha Christie, la regina dei gialli|Contano i suoi viaggi più raccontati.|Girò il mondo con il primo marito, e scavò città antiche con il secondo. Molti dei suoi delitti succedono in posti che conosceva bene.|GBR FRA ITA ESP GRC EGY USA CAN AUS TUR *ZAF *NZL *IRQ *SYR *IRN *BRB|Wikipedia; agathachristie.com
+>GBR|Nacque a Torquay, sul mare. Nel 1926 sparì per undici giorni, e la cercarono in tutto il paese: era in un albergo, sotto un altro nome.
+>FRA|La madre la mandò a Parigi nel 1905, in collegio. Studiava canto e pianoforte.
+>ITA|Nel 1930 ci passò in viaggio di nozze con il secondo marito, l'archeologo Max Mallowan. Girarono anche la Jugoslavia e la Grecia.
+>ESP|Nel 1927, dopo che il marito l'aveva lasciata, si rifugiò alle Canarie. Lì finì a fatica un romanzo, Il mistero del Treno Azzurro.
+>GRC|Era in viaggio di nozze, nel 1930. Ad Atene il marito dovette ripartire per il lavoro, e la lasciò lì.
+>EGY|Da ragazza passò un inverno al Cairo, e i monumenti antichi non le interessavano molto. Anni dopo ci ambientò Poirot sul Nilo.
+>USA|Nel 1922, alle Hawaii, imparò il surf. Fu tra i primi inglesi a stare in piedi sulla tavola, e si fermò tre mesi in più per allenarsi.
+>CAN|Nel 1922 fu l'ultima tappa del suo giro del mondo. A Banff fece i bagni nelle sorgenti calde di zolfo.
+>AUS|Ci passò nel 1922, durante un giro del mondo di dieci mesi. Il marito doveva far pubblicità a una grande fiera di Londra.
+>TUR|Arrivava a Istanbul con l'Orient Express e scendeva al Pera Palace. L'albergo dice che ci scrisse il suo giallo sul treno.
+>ZAF|Qui, nel 1922, provò il surf per la prima volta, sdraiata sulla tavola. Le piacque tantissimo.
+>NZL|Ci passò nel 1922, durante un giro del mondo di dieci mesi. Scriveva alla madre, e quelle lettere oggi sono un libro.
+>IRQ|Nel 1930 visitò gli scavi di Ur e conobbe un giovane archeologo, Max Mallowan. Si sposarono lo stesso anno.
+>SYR|Negli anni Trenta seguì il marito archeologo negli scavi di Chagar Bazar. Ci scrisse un libro allegro: Viaggiare è il mio peccato.
+>IRN|Nel 1931 tornò a casa passando dalla Persia. A Shiraz vide una casa che la colpì, e ci ambientò un racconto.
+>BRB|Ci andò in vacanza. Da quei ricordi nacque un'indagine di Miss Marple ai Caraibi.
