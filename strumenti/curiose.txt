@@ -25269,39 +25269,39 @@
 >AFG|Marco Polo raccontò di Balkh e delle montagne del Badakhshan, famose per i rubini e per i lapislazzuli blu.
 >TJK|Marco Polo attraversò il Pamir e descrisse delle pecore dalle corna enormi. Oggi si chiamano proprio così: pecore di Marco Polo.
 >CHN|Marco Polo rimase qui 17 anni, al servizio dell'imperatore Kublai Khan. Raccontò all'Europa due cose incredibili: i soldi di carta e le pietre nere che bruciano, il carbone.
->MMR|Kublai Khan mandò Marco Polo in missione anche da queste parti. Nel Milione si leggono le torri di Pagan, coperte d'oro e d'argento.
->IND|Sulla via del ritorno Marco Polo costeggiò l'India del sud e raccontò dei pescatori di perle, che si tuffavano trattenendo il respiro.
->LKA|Marco Polo la definì l'isola più bella del mondo tra quelle della sua grandezza. Raccontò che il re aveva un rubino lungo come un palmo.
->IDN|Marco Polo restò bloccato cinque mesi a Sumatra, aspettando il vento giusto. Vide un rinoceronte e pensò fosse l'unicorno: lo trovò molto brutto.
->VNM|Marco Polo visitò il regno di Champa, nel Vietnam di oggi, e raccontò che il re aveva centinaia di figli e moltissimi elefanti.
+>MMR|Marco Polo raccontò di due torri accanto alla tomba di un re: una coperta d'oro, l'altra d'argento. In cima avevano dei campanelli che suonavano con il vento.
+>IND|Marco Polo raccontò dei pescatori di perle dell'India del sud: si tuffavano fino a venti metri, risalivano a prendere fiato e ricominciavano, per tutto il giorno.
+>LKA|Marco Polo raccontò che il re dell'isola aveva il rubino più bello del mondo, lungo un palmo. Kublai Khan offrì in cambio il valore di una città: il re disse di no.
+>IDN|Marco Polo restò bloccato cinque mesi a Sumatra, aspettando il vento giusto. Descrisse un "unicorno" bruttissimo, che ama stare nel fango: era un rinoceronte.
+>VNM|Marco Polo visitò il regno di Champa, nel Vietnam di oggi. Raccontò che il re aveva 326 figli e pagava le tasse a Kublai Khan in elefanti.
 >SGP|La nave che riportava Marco Polo verso casa passò da questo porto, prima di raggiungere Sumatra. Scortava una principessa mongola promessa sposa in Persia.
-<MNG|Marco Polo descrisse Karakorum, la vecchia capitale dei Mongoli, ma quasi certamente non la vide mai.
+<MNG|Marco Polo descrisse Karakorum, la vecchia capitale dei Mongoli, ma non si sa se la vide davvero.
 <JPN|Marco Polo parlò del Giappone e dei suoi tetti d'oro, ma solo per sentito dire: non ci andò mai.
 <HRV|Curzola, isola croata, dice di essere la patria di Marco Polo. Quasi tutti gli storici però lo fanno nascere a Venezia.
 @vs-battuta|storia|r|dove è arrivato Ibn Battuta, il Marco Polo dei musulmani|Viaggiò per quasi trent'anni, nel 1300. Vale il suo racconto, con i paesi di oggi.|Partì a 21 anni dal Marocco per un pellegrinaggio alla Mecca. Tornò a casa dopo 24 anni.|MAR DZA TUN LBY EGY *SDN SYR LBN ISR JOR SAU IRQ IRN TUR YEM SOM KEN TZA OMN UKR RUS *KAZ TKM UZB AFG PAK IND MDV LKA BGD IDN CHN *ESP *ITA MRT MLI NER|Wikipedia, Ibn Battuta
 >MAR|Ibn Battuta nacque a Tangeri e partì a 21 anni, da solo. Oggi l'aeroporto della sua città porta il suo nome.
 >DZA|Ibn Battuta attraversò l'Algeria nel 1325, diretto alla Mecca, passando per Tlemcen e Béjaïa. Era all'inizio di un viaggio che sarebbe durato 24 anni.
 >TUN|Ibn Battuta si fermò due mesi a Tunisi. Poi, a Sfax, prese moglie: litigò con il suocero e la lasciò quasi subito.
->LBY|Ibn Battuta passò da Tripoli con una carovana. Lungo questa strada si sposò per la seconda volta, con un banchetto per tutta la carovana.
+>LBY|Ibn Battuta passò da Tripoli con una carovana. Lungo questa strada si sposò per la seconda volta, e fermò tutti per un giorno intero per il banchetto.
 >EGY|Ad Alessandria un vecchio saggio predisse a Ibn Battuta che sarebbe arrivato fino in India e in Cina. Aveva ragione.
 >SDN|Ibn Battuta arrivò a Suakin, un'isola-porto sul Mar Rosso, e ci trovò un sultano figlio di un nobile della Mecca.
 >SYR|Ibn Battuta visse la peste nera a Damasco, nel 1348: contò più di duemila morti al giorno.
 >LBN|Ibn Battuta passò da Beirut: la descrisse come una città piccola, ma con dei bei mercati.
 >ISR|Ibn Battuta visitò Acri e la trovò in rovina: era stata il grande porto dei crociati, cacciati pochi decenni prima.
->JOR|Ibn Battuta si fermò a Kerak e la definì una delle fortezze più forti della regione. Il castello dei crociati c'è ancora.
+>JOR|Ibn Battuta si fermò vicino a Kerak e definì il suo castello una delle fortezze più meravigliose e inespugnabili. C'è ancora: l'avevano costruito i crociati.
 >SAU|La Mecca era la meta del viaggio di Ibn Battuta. Ci arrivò nel 1326, e ci tornò più volte nella vita.
 >IRQ|Ibn Battuta arrivò a Baghdad e la trovò ancora mezza distrutta: i Mongoli l'avevano rasa al suolo settant'anni prima.
 >IRN|Ibn Battuta visitò Isfahan e Shiraz, una grande città che i Mongoli non avevano distrutto.
 >TUR|In Turchia Ibn Battuta fu ospitato gratis da confraternite di giovani artigiani, in più di 25 città. A Costantinopoli incontrò l'imperatore.
 >YEM|Ibn Battuta conobbe il sultano dello Yemen a Taiz. Poi si imbarcò ad Aden, verso l'Africa.
 >SOM|Ibn Battuta trovò Mogadiscio ricchissima, "una città enorme": vendeva le sue stoffe pregiate fino in Egitto.
->KEN|Ibn Battuta passò una notte sola a Mombasa. Allora era un'isoletta: sarebbe diventata grande un secolo dopo.
+>KEN|Ibn Battuta passò una notte sola a Mombasa, che descrisse come una grande isola. Poi ripartì subito verso sud, per Kilwa.
 >TZA|Per Ibn Battuta la città di Kilwa era una delle più belle del mondo. Oggi ne restano le rovine, su un'isola della Tanzania.
 >OMN|Ibn Battuta costeggiò l'Oman in barca, tornando dall'Africa, spinto dal vento dei monsoni.
 >UKR|Ibn Battuta sbarcò in Crimea nel suo viaggio verso nord. Da lì entrò nelle terre dell'Orda d'Oro, i Mongoli d'Europa.
->RUS|Ibn Battuta arrivò fino al Volga per vedere quanto sono corte le notti d'estate. Gli raccontarono di un paese del buio, dove si viaggia con slitte tirate dai cani.
+>RUS|Ibn Battuta raccontò di un viaggio sul Volga per vedere le notti cortissime d'estate, e di un paese del buio con le slitte tirate dai cani. Gli storici dubitano che ci sia andato davvero.
 >KAZ|A Saraychik, sul fiume Ural, Ibn Battuta vendette i cavalli e comprò dei cammelli: davanti c'era il deserto.
->TKM|Ibn Battuta attraversò il deserto fino a Kunya-Urgench: la chiamò la più grande e la più bella città dei Turchi.
+>TKM|Ibn Battuta attraversò il deserto fino a Kunya-Urgench: la chiamò la più grande, la più bella e la più importante città dei Turchi.
 >UZB|Ibn Battuta definì Samarcanda una delle città più grandi e belle del mondo, anche se le mura erano ancora rotte per colpa dei Mongoli.
 >AFG|Ibn Battuta superò le montagne dell'Hindu Kush, che secondo lui voleva dire "assassino di indiani", per il gelo che uccideva gli schiavi.
 >PAK|Nel 1333 Ibn Battuta arrivò sul fiume Indo e vide per la prima volta un rinoceronte.
@@ -25313,7 +25313,7 @@
 >CHN|In Cina Ibn Battuta scoprì i soldi di carta. E trovò il suo ritratto appeso in città: li facevano a tutti gli stranieri, per riconoscerli.
 >ESP|Ibn Battuta era andato a difendere Gibilterra, ma l'assedio era già finito. Così fece il turista fino a Granada.
 >ITA|Prima di tornare a casa, nel 1349, Ibn Battuta fece una deviazione in Sardegna.
->MRT|Dopo due mesi di deserto Ibn Battuta arrivò all'oasi di Oualata. C'è ancora, con le sue case dipinte.
+>MRT|Dopo due mesi di deserto Ibn Battuta arrivò all'oasi di Oualata. C'è ancora, con i suoi muri decorati a disegni geometrici.
 >MLI|Ibn Battuta arrivò a Timbuctù quando era ancora una piccola città. Sul fiume Niger vide per la prima volta un ippopotamo.
 >NER|A Takedda, un'oasi del deserto, Ibn Battuta ricevette l'ordine del suo sultano: torna a casa. Fu la fine dei suoi viaggi.
 <PHL|Nel suo libro Ibn Battuta parla di una principessa guerriera, Urduja. Molti filippini la credono loro, ma nessuno sa dove fosse il suo regno.
@@ -25325,7 +25325,7 @@
 >ROU|Nel 335 a.C. Alessandro attraversò il Danubio di notte, con canoe e tende di pelle gonfiate di paglia, e sorprese i Geti sull'altra riva.
 >TUR|A Gordio c'era un nodo che nessuno sapeva sciogliere. Alessandro lo tagliò con la spada. Poi, a Isso, sconfisse per la prima volta il re dei Persiani.
 >SYR|Dopo la vittoria di Isso, Alessandro prese Damasco: ci trovò il tesoro da viaggio del re persiano Dario.
->LBN|Tiro era una città su un'isola. Alessandro costruì una strada nel mare per raggiungerla, dopo sette mesi di assedio. Quella strada c'è ancora: l'isola oggi è attaccata alla terra.
+>LBN|Tiro era una città su un'isola. Alessandro costruì una strada nel mare per raggiungerla, e la prese dopo sette mesi. Quella strada c'è ancora: l'isola oggi è attaccata alla terra.
 >ISR|L'esercito di Alessandro scese lungo questa costa nel 332 a.C., dopo aver preso Tiro e prima di entrare in Egitto.
 >EGY|Alessandro fondò qui Alessandria, che ha ancora il suo nome. Poi attraversò il deserto fino a Siwa, dove l'oracolo lo chiamò figlio di un dio.
 >IRQ|A Gaugamela Alessandro sconfisse definitivamente i Persiani. A Babilonia, pochi anni dopo, morì: aveva 32 anni.
@@ -25339,29 +25339,29 @@
 <CYP|Alessandro non ci andò, ma i re di Cipro gli mandarono 120 navi per conquistare Tiro.
 <KGZ|Alessandro arrivò all'inizio della valle di Fergana, a un passo da qui, e si fermò al fiume.
 <SAU|Alessandro stava preparando una spedizione in Arabia quando morì, a Babilonia.
-@vs-napoleone|storia|t|dove è stato Napoleone in persona|Contano i paesi di oggi.|In vent'anni combatté circa sessanta battaglie, dall'Egitto a Mosca.|FRA ITA EGY *ISR *MLT CHE AUT DEU CZE *SVK HUN *SVN POL ESP RUS BLR *LTU BEL NLD *LUX|Wikipedia, Napoleon e Military career of Napoleon
+@vs-napoleone|storia|t|dove è stato Napoleone in persona|Contano i paesi di oggi.|Comandò più di ottanta battaglie, dall'Egitto alla Russia, e ne perse soltanto undici.|FRA ITA EGY *ISR *MLT CHE AUT DEU CZE *SVK HUN *SVN POL ESP RUS BLR *LTU BEL NLD *LUX|Wikipedia, Napoleon e Military career of Napoleon
 >FRA|Napoleone nacque in Corsica nel 1769, un anno dopo che l'isola era passata ai francesi. A 35 anni si mise da solo in testa la corona da imperatore.
 >ITA|Napoleone diventò famoso con le battaglie d'Italia: aveva 26 anni. All'isola d'Elba, dove fu mandato in esilio, restò dieci mesi e poi scappò.
->EGY|Napoleone arrivò nel 1798 con soldati e 160 scienziati. Un suo ufficiale trovò la Stele di Rosetta: grazie a quella pietra oggi leggiamo i geroglifici.
+>EGY|Napoleone arrivò nel 1798 con i soldati e 167 scienziati. Un suo ufficiale trovò la Stele di Rosetta: grazie a quella pietra oggi leggiamo i geroglifici.
 >ISR|Napoleone conquistò Giaffa e poi provò per due mesi a prendere Acri. Non ci riuscì, e dovette tornare in Egitto.
->MLT|Napoleone conquistò Malta in pochi giorni, andando in Egitto. Restò meno di una settimana, e bastò per cambiare tutte le leggi.
+>MLT|Napoleone conquistò Malta in pochi giorni, andando in Egitto, e perse solo tre uomini. Si fermò poco, ma gli bastò per cambiare le leggi dell'isola.
 >CHE|Nel 1800 Napoleone attraversò le Alpi al Gran San Bernardo. Nel quadro famoso è su un cavallo bianco: in realtà era su un mulo.
 >AUT|Napoleone occupò Vienna due volte e dormì nel castello di Schönbrunn. Poi sposò Maria Luisa, la figlia dell'imperatore che aveva sconfitto.
->DEU|A Lipsia, nel 1813, Napoleone fu sconfitto da mezza Europa insieme. Fu la più grande battaglia prima della Prima guerra mondiale.
+>DEU|A Lipsia, nel 1813, Napoleone fu sconfitto da mezza Europa insieme. Fu la più grande battaglia di tutte le sue guerre: più di 500.000 soldati.
 >CZE|Ad Austerlitz, il 2 dicembre 1805, Napoleone vinse la sua battaglia più famosa. Il campo è vicino a Brno, e oggi il paese si chiama Slavkov.
->SVK|Nel 1809 l'esercito di Napoleone bombardò Bratislava, e lui venne a visitarla. Vicino alla città ci sono i resti del castello di Devín, fatto saltare dai suoi soldati.
+>SVK|Il 31 agosto 1809 Napoleone arrivò a sorpresa a Bratislava, che i suoi soldati avevano bombardato: vide il castello e le strade bruciate. Quell'anno i francesi fecero saltare anche il castello di Devín.
 >HUN|Nel 1809 Napoleone dormì una notte a Győr: la casa si chiama ancora Casa di Napoleone. I suoi soldati fecero saltare un pezzo delle mura.
->SVN|Napoleone si fermò a Lubiana nel 1797. In città c'è ancora un monumento dedicato a lui, cosa rara fuori dalla Francia.
+>SVN|Napoleone si fermò a Lubiana il 28 aprile 1797, e ripartì lo stesso giorno. In città c'è un monumento in ricordo delle sue Province Illiriche, del 1929.
 >POL|A Varsavia Napoleone si innamorò di una contessa polacca, Maria Walewska, e ne ebbe un figlio. Il suo nome è ancora nell'inno nazionale polacco.
 >ESP|Nel 1808 Napoleone venne di persona a riprendersi Madrid, dove aveva messo sul trono suo fratello Giuseppe.
 >RUS|Napoleone entrò a Mosca nel 1812, ma la trovò vuota e poi in fiamme. Aspettò un mese che lo zar si arrendesse: non arrivò nessuno.
 >BLR|Nella ritirata dalla Russia Napoleone attraversò il fiume Beresina su due ponti costruiti nell'acqua gelata. In Francia "Beresina" vuol dire ancora disastro.
 >LTU|Si racconta che a Vilnius Napoleone vide la chiesa di Sant'Anna e disse che avrebbe voluto portarsela a Parigi sul palmo della mano.
 >BEL|A Waterloo, il 18 giugno 1815, Napoleone perse la sua ultima battaglia. Oggi c'è una collina artificiale con un leone in cima.
->NLD|Napoleone venne ad Amsterdam nel 1811 e dormì nel palazzo reale di piazza Dam. L'Olanda allora era un pezzo del suo impero.
+>NLD|Napoleone venne ad Amsterdam nell'ottobre del 1811, con la moglie Maria Luisa, e dormì nel palazzo di piazza Dam. L'Olanda allora era un pezzo del suo impero.
 >LUX|Napoleone visitò la fortezza di Lussemburgo nel 1804, pochi mesi dopo essere diventato imperatore. Allora la città era francese.
 <PRT|Napoleone mandò tre volte il suo esercito in Portogallo, ma lui non ci andò mai.
-<GBR|Dopo Waterloo Napoleone arrivò in nave fino a Plymouth, ma gli inglesi non lo fecero scendere. Lo mandarono a Sant'Elena.
+<GBR|Dopo Waterloo Napoleone arrivò fino a Plymouth, prigioniero su una nave inglese. Da lì lo mandarono a Sant'Elena.
 <HRV|Dubrovnik fu conquistata dai soldati di Napoleone, ma lui non ci andò mai.
 @vs-darwin|storia|t|dove ha fatto tappa la nave di Darwin|È il viaggio del Beagle, durato quasi cinque anni.|Charles Darwin salì a bordo a 22 anni e soffrì il mal di mare per tutto il viaggio.|GBR *CPV BRA URY ARG CHL PER ECU NZL AUS *MUS ZAF *PRT|Wikipedia, Second voyage of HMS Beagle
 >GBR|Il Beagle partì da Plymouth il 27 dicembre 1831 con Darwin a bordo. Doveva stare via due anni: tornò dopo quasi cinque.
@@ -25375,17 +25375,17 @@
 >NZL|Darwin passò in Nuova Zelanda il Natale del 1835, e non gli piacque molto: fu contento di ripartire.
 >AUS|In Australia Darwin vide un ornitorinco e i canguri. Gli animali erano così strani che pensò a due creatori diversi. La città di Darwin fu chiamata così in suo onore.
 >MUS|A Mauritius Darwin fece un giro sull'unico elefante dell'isola. Notò che, per essere così grande, camminava senza fare rumore.
->ZAF|A Città del Capo Darwin andò a cena da John Herschel, l'astronomo più famoso del tempo.
+>ZAF|A Città del Capo Darwin andò a trovare John Herschel, uno degli astronomi più famosi del tempo.
 >PRT|Fu l'ultima tappa di Darwin prima di casa: le isole Azzorre, nel settembre del 1836.
 <ESP|La nave di Darwin arrivò a Tenerife, ma non fece scendere nessuno: c'era la quarantena per il colera. Darwin ci rimase malissimo.
-@cs-guerrestellari|schermo|t|dove hanno girato una scena di Star Wars|Contano i film e le serie, e anche i paesaggi filmati e poi aggiunti al computer.|Il primo film, del 1977, costò circa 11 milioni di dollari. Quasi nessuno credeva che avrebbe funzionato.|USA GBR ITA ESP *TUN NOR ISL IRL HRV CHE *GTM *BOL JOR *MDV ARE THA CHN AUS PRT|Wikipedia, List of Star Wars filming locations
+@cs-guerrestellari|schermo|t|dove hanno girato una scena di Star Wars|Contano i film e le serie, e anche i paesaggi filmati e poi aggiunti al computer.|Il primo film, del 1977, costò circa 11 milioni di dollari. Quasi nessuno credeva che avrebbe funzionato.|USA GBR ITA ESP *TUN NOR ISL IRL HRV CHE *GTM *BOL JOR *MDV ARE THA CHN AUS PRT *ISR|Wikipedia, List of Star Wars filming locations
 >USA|La foresta degli Ewok, in Star Wars, è quella delle sequoie della California. Il deserto di Jabba è nella Valle della Morte.
 >GBR|Quasi tutti gli interni di Star Wars sono stati costruiti negli studi vicino a Londra, dal bar degli alieni alla Morte Nera.
 >ITA|Il palazzo della regina Amidala è la Reggia di Caserta. Anakin e Padmé, invece, si sposano sul lago di Como, a Villa del Balbianello.
 >ESP|La piazza di Naboo dove camminano Anakin e Padmé è Plaza de España, a Siviglia.
 >TUN|Il pianeta Tatooine di Luke Skywalker è qui. Il nome viene da una città vera, Tataouine, e nel deserto si visitano ancora i set.
 >NOR|Il pianeta di ghiaccio Hoth è un ghiacciaio norvegese vicino a Finse. C'era una tale bufera che alcune scene le girarono dalla porta dell'albergo.
->ISL|La spiaggia nera di Reynisfjara apre il film Rogue One. In altre scene le montagne islandesi fanno da base nemica.
+>ISL|La spiaggia nera di Reynisfjara è all'inizio del film Rogue One. In altre scene le montagne islandesi fanno da base nemica.
 >IRL|L'isola dove si nasconde Luke Skywalker è Skellig Michael. Le casette di pietra a cupola sono vere: le fecero i monaci, più di mille anni fa.
 >HRV|La città del casinò, in Star Wars, è la città vecchia di Dubrovnik.
 >CHE|Le montagne di Alderaan, il pianeta della principessa Leila, sono quelle di Grindelwald.
@@ -25396,37 +25396,38 @@
 >ARE|Il pianeta Jakku, dove vive Rey all'inizio della storia, è il deserto a sud di Abu Dhabi.
 >THA|Le rocce a picco del pianeta dei Wookiee, il popolo di Chewbecca, sono quelle della baia di Phang Nga.
 >CHN|Una parte del pianeta dei Wookiee sono le colline a punta di Guilin, filmate qui e aggiunte al computer.
->AUS|Tre film di Star Wars sono stati girati soprattutto negli studi di Sydney.
+>AUS|L'attacco dei cloni e La vendetta dei Sith sono stati girati soprattutto in uno studio di Sydney.
 >PRT|Le coste ripide di Madera si vedono nella serie The Acolyte.
+>ISR|La fortezza di Masada, su una rocca nel deserto, è diventata una parte del pianeta Jedha, nel film Rogue One.
 @cs-missione|schermo|t|dove passa un film di Mission: Impossible|Conta dove è ambientata una scena, oppure dove è stata girata.|Tom Cruise ha fatto da solo quasi tutte le scene pericolose, dal 1996 al 2025.|USA GBR CZE *UKR AUS ESP DEU ITA VAT CHN HUN RUS ARE IND CAN MAR AUT *MYS *CUB *BLR FRA NOR NZL *MCO NLD *YEM ZAF *MLT|Wikipedia, voci degli otto film
 >USA|Nello Utah Tom Cruise si arrampica a mani nude su una parete a picco: è l'inizio del secondo Mission: Impossible.
 >GBR|Correndo sui tetti di Londra Tom Cruise si ruppe una caviglia, e arrivò zoppicando fino alla fine della scena. Nel film si vede.
 >CZE|Il primo Mission: Impossible, del 1996, comincia a Praga: sul Ponte Carlo la squadra di Ethan Hunt viene eliminata in una notte.
->UKR|La prima scena del primo Mission: Impossible è a Kiev: una finta, con una parete che cade e una maschera strappata.
+>UKR|Il primo Mission: Impossible, del 1996, comincia a Kiev, con la fine di una missione. Subito dopo la squadra viene mandata a Praga.
 >AUS|Il secondo Mission: Impossible è ambientato quasi tutto a Sydney, con un virus da fermare e un inseguimento in moto.
->ESP|A Siviglia Ethan Hunt conosce una ladra durante uno spettacolo di flamenco, nel secondo Mission: Impossible.
->DEU|Il terzo Mission: Impossible comincia con un salvataggio a Berlino, in una fabbrica abbandonata.
->ITA|A Roma Tom Cruise guida ammanettato una vecchia Fiat 500 gialla. A Venezia, invece, corre di notte tra le calli.
->VAT|Nel terzo Mission: Impossible Ethan Hunt si traveste da prete per rapire un trafficante. La facciata, però, era quella della Reggia di Caserta.
->CHN|A Shanghai Tom Cruise salta giù da un grattacielo, dondolando come un pendolo. Il finale è in un villaggio sull'acqua, Xitang.
->HUN|Il quarto Mission: Impossible si apre a Budapest, con un agente che salta da un tetto della stazione.
->RUS|In Protocollo Fantasma Ethan Hunt entra al Cremlino travestito da generale. Poi il palazzo esplode, e danno la colpa a lui.
+>ESP|A Siviglia Ethan Hunt recluta una ladra di professione, Nyah, per dare la caccia a un agente traditore. È il secondo Mission: Impossible.
+>DEU|Nel terzo Mission: Impossible la squadra di Ethan Hunt va a Berlino a liberare una giovane agente, prigioniera di un trafficante d'armi.
+>ITA|A Roma Tom Cruise guida ammanettato una piccola Fiat 500 gialla. Un'altra parte del film, Dead Reckoning, è a Venezia.
+>VAT|Nel terzo Mission: Impossible la squadra di Ethan Hunt si infila in Vaticano per rapire un trafficante d'armi. Alcune scene furono girate alla Reggia di Caserta.
+>CHN|Nel terzo Mission: Impossible Ethan Hunt salta giù da un palazzo di Shanghai per rubare un'arma misteriosa. Una parte è girata a Xitang, un villaggio sull'acqua.
+>HUN|Protocollo Fantasma, il quarto Mission: Impossible, si apre a Budapest: un agente viene ucciso, e gli rubano dei codici nucleari.
+>RUS|In Protocollo Fantasma Ethan Hunt si infila nel Cremlino per rubare dei documenti. Poi una bomba lo fa esplodere, e danno la colpa a lui.
 >ARE|A Dubai Tom Cruise si è arrampicato davvero fuori dal Burj Khalifa, il grattacielo più alto del mondo. Aveva solo dei cavi, tolti poi dal film.
 >IND|Il finale di Protocollo Fantasma è a Mumbai. Il garage a più piani dove si combatte, però, era stato costruito in Canada.
 >CAN|A Vancouver hanno girato quasi tutti gli interni del quarto Mission: Impossible, con un finto garage alto più piani.
->MAR|In Marocco c'è l'inseguimento in moto di Rogue Nation, senza casco, sulle curve delle montagne dell'Atlante.
->AUT|All'Opera di Vienna, in Rogue Nation, tre assassini si inseguono dietro le quinte mentre va in scena la Turandot.
->MYS|In Rogue Nation si vedono le Torri Petronas di Kuala Lumpur, di notte.
+>MAR|In Rogue Nation, a Casablanca, la squadra entra in una cassaforte sott'acqua. Poi c'è un inseguimento in moto, girato davvero in Marocco.
+>AUT|All'Opera di Vienna, in Rogue Nation, più assassini si muovono dietro le quinte mentre va in scena la Turandot.
+>MYS|Una piccola parte di Rogue Nation si svolge a Kuala Lumpur, la capitale della Malaysia.
 >CUB|In Rogue Nation Ethan Hunt si nasconde all'Avana, mentre la CIA gli dà la caccia.
 >BLR|Tom Cruise appeso fuori da un aereo che decolla: nel film succede a Minsk. In realtà era una base inglese, e lo rifece otto volte.
->FRA|A Parigi Tom Cruise gira contromano in moto intorno all'Arco di Trionfo. Lo girarono all'alba, in un'ora e mezza.
->NOR|In Norvegia Tom Cruise si è lanciato con una moto da una montagna, con il paracadute. L'ha fatto sei volte in un giorno.
+>FRA|A Parigi Tom Cruise gira in moto contromano intorno all'Arco di Trionfo, senza casco. Lo girarono una domenica mattina, in meno di due ore.
+>NOR|In Norvegia Tom Cruise si è lanciato con una moto da una montagna, con il paracadute. Per avere la scena giusta l'ha fatto sei volte.
 >NZL|L'inseguimento in elicottero di Fallout sembra il Kashmir, ma sono le montagne della Nuova Zelanda. Alla guida c'era proprio Tom Cruise.
 >MCO|Una parte di Rogue Nation è stata girata anche a Monaco, il paese dei casinò e delle auto da corsa.
 >NLD|All'inizio di Dead Reckoning Ethan Hunt è nascosto in un covo di Amsterdam.
 >YEM|In Dead Reckoning una tempesta di sabbia copre una sparatoria nel deserto dello Yemen. Il film però fu girato ad Abu Dhabi.
 >ZAF|Il duello su due aerei a elica dell'ultimo film, con Tom Cruise aggrappato all'ala, è stato girato in Sudafrica.
->MLT|Alcune scene in mare dell'ultimo Mission: Impossible sono state girate a Malta, che ha enormi vasche per il cinema.
+>MLT|Alcune scene dell'ultimo Mission: Impossible, uscito nel 2025, sono state girate a Malta, nella capitale La Valletta.
 @cs-indiana|schermo|t|dove passa un film di Indiana Jones|Conta dove è ambientata una scena, oppure dove è stata girata.|Indiana era il nome del cane di George Lucas, che ha inventato il personaggio.|USA *PER *NPL EGY CHN IND ITA AUT DEU TUR PRT GBR GRC MAR TUN FRA JOR ESP *LKA BRA ARG|Wikipedia, voci dei cinque film
 >USA|Indiana Jones insegna archeologia in un'università americana. Il suo nome vero è Henry: Indiana era il cane di famiglia.
 >PER|L'inizio più famoso del cinema: Indiana Jones ruba un idolo d'oro in Perù e scappa da una palla di pietra gigante.
@@ -25456,13 +25457,13 @@
 >EGY|A Suez il detective Fix scambia Phileas Fogg per un ladro di banche. Lo seguirà per tutto il mondo. Il canale era aperto da appena tre anni.
 >YEM|La nave di Phileas Fogg si ferma ad Aden per caricare carbone, prima di attraversare l'oceano verso l'India.
 >IND|In India la ferrovia finisce a metà strada, e Phileas Fogg compra un elefante. Poi salva dal rogo la principessa Aouda, che alla fine sposerà.
->SGP|Phileas Fogg si ferma a Singapore mezza giornata, il tempo di caricare carbone, e fa un giro in carrozza con Aouda.
+>SGP|Phileas Fogg si ferma a Singapore poche ore, il tempo di caricare carbone, e fa un giro in carrozza con Aouda.
 >CHN|A Hong Kong, allora inglese, Phileas Fogg perde la nave perché Passepartout è stato drogato. Ne prende una piccola fino a Shanghai, in mezzo a un tifone.
 >JPN|Passepartout arriva in Giappone senza un soldo e finisce a fare l'acrobata in un circo. Phileas Fogg lo ritrova così.
 >USA|Il treno di Phileas Fogg supera bisonti, un ponte che crolla e un attacco dei Sioux. Poi, con la neve, avanti su una slitta a vela.
 >IRL|Phileas Fogg ha finito il carbone e brucia la nave pezzo per pezzo. Sbarca in Irlanda e guadagna mezza giornata.
 <NLD|Phileas Fogg voleva accompagnare Aouda da un parente in Olanda. Non ci andarono mai: si sposarono a Londra.
-@cs-fast|schermo|r|dove passa un film di Fast and Furious|Conta dove è ambientata una scena, oppure dove è stata girata.|Il primo film, del 2001, parlava di corse a Los Angeles. Poi sono arrivati carri armati, sottomarini e perfino lo spazio.|USA *JPN MEX *DOM *PAN BRA MCO ESP GBR RUS *CRI DEU ARE *AZE CUB ISL *GEO THA ITA PRT|Wikipedia, voci dei film
+@cs-fast|schermo|r|dove passa un film di Fast and Furious|Conta dove è ambientata una scena, oppure dove è stata girata.|Il primo film, del 2001, parlava di corse a Los Angeles. Poi sono arrivati carri armati, sottomarini e perfino lo spazio.|USA *JPN MEX *DOM *PAN BRA MCO ESP GBR RUS DEU ARE *AZE CUB ISL *GEO THA ITA PRT *VAT|Wikipedia, voci dei film
 >USA|Tutto comincia a Los Angeles, con le corse di strada di notte. L'idea del primo Fast and Furious venne da un articolo di giornale.
 >JPN|Tokyo Drift ha fatto scoprire al mondo il drift, la guida di traverso: è nata davvero qui, sulle strade di montagna.
 >MEX|Nel quarto Fast and Furious le auto passano dal Messico agli Stati Uniti a tutta velocità, dentro una galleria nella montagna.
@@ -25470,19 +25471,19 @@
 >PAN|A Panama Dom riceve la telefonata che fa partire il quarto Fast and Furious: gli dicono che Letty è stata uccisa.
 >BRA|A Rio de Janeiro due auto trascinano per strada una cassaforte enorme. Per girarla usarono casseforti finte, una con dentro un guidatore.
 >MCO|Alla fine di Fast Five la banda si gode i milioni rubati: due di loro li perdono subito al casinò di Monaco.
->ESP|Alle Canarie un carro armato insegue le auto di Fast and Furious 6 in autostrada. Il carro armato era vero.
+>ESP|Alle Canarie un carro armato insegue le auto di Fast and Furious 6 in autostrada. Per girare la scena schiacciarono davvero circa 250 auto.
 >GBR|A Londra Fast and Furious 6 ha corso di notte a Piccadilly Circus. A Edimburgo, nel nono, le calamite tirano le auto.
 >RUS|In Russia, nell'ottavo film, le auto scappano sul ghiaccio da un sottomarino nucleare. Lo girarono in Islanda.
->CRI|Alla fine di Fast Five Dom si nasconde su una spiaggia del Costa Rica, dove lo raggiunge il poliziotto che gli dava la caccia.
->DEU|A Berlino, all'inizio dell'ottavo film, la banda ruba un'arma segreta. In Germania, nel nono, costruiscono un'auto a razzo.
+>DEU|A Berlino, nell'ottavo film, la banda ruba un'arma segreta, ma la città era ricostruita negli Stati Uniti. In Germania, nel nono, costruiscono un'auto a razzo.
 >ARE|Ad Abu Dhabi un'auto da oltre tre milioni di dollari vola tra tre grattacieli, da una finestra all'altra.
->AZE|Nel settimo film le auto si lanciano con il paracadute da un aereo, sopra le montagne dell'Azerbaigian. Le auto furono buttate giù davvero, in Colorado.
+>AZE|Nel settimo film le auto si lanciano con il paracadute da un aereo, sopra le montagne dell'Azerbaigian. Le buttarono giù davvero, ma nel deserto dell'Arizona.
 >CUB|L'ottavo Fast and Furious si apre con una corsa sul lungomare dell'Avana. Fu il primo grande film americano girato a Cuba dopo decenni.
 >ISL|La corsa sul ghiaccio con il sottomarino, nell'ottavo film, è stata girata in Islanda, sul lago Mývatn.
->GEO|A Tbilisi, nel nono film, un camion blindato si ribalta nella strada principale. Lo rovesciarono davvero.
->THA|L'inseguimento nella giungla, con il ponte di corda che crolla, è stato girato in Thailandia, nel nono film.
+>GEO|A Tbilisi, nel nono film, la banda insegue un camion blindato con delle calamite potentissime. Il camion fu costruito davvero: pesava 26 tonnellate.
+>THA|Una parte del nono film è stata girata in Thailandia, tra Krabi, Phuket e l'isola di Ko Pha-ngan.
 >ITA|A Roma, in Fast X, una bomba rotonda rotola giù per la città fino al Tevere. Una parte è stata girata a Torino.
->PRT|In Fast X il figlio di Dom viene portato in Portogallo. La grande corsa sull'autostrada è vera: l'hanno chiusa per giorni.
+>PRT|In Fast X il figlio di Dom viene portato in Portogallo. L'inseguimento è su un'autostrada vera, vicino a Vila Real: per girarlo la chiusero più volte.
+>VAT|In Fast X una bomba rotola per le strade di Roma e passa accanto al Vaticano: Dom la spinge nel Tevere per limitare i danni.
 @ft-falco|feste|t|dove l'arte di cacciare con il falco è Patrimonio UNESCO|È il patrimonio condiviso da più paesi: sono 24.|Si pratica da più di quattromila anni. Il falco non è mai davvero domestico: ogni volta che vola potrebbe andarsene.|ARE SAU QAT *SYR MNG KAZ *KGZ PAK *KOR MAR ESP PRT FRA BEL NLD *IRL DEU AUT ITA HUN CZE SVK POL HRV|Wikipedia, Falconry
 >ARE|Qui i falchi hanno il loro passaporto e possono viaggiare in aereo accanto al padrone. Ad Abu Dhabi c'è l'ospedale per falchi più grande del mondo.
 >SAU|A un festival vicino a Riad arrivano migliaia di falchi. I più belli e i più veloci vincono premi da milioni.
