@@ -1,6 +1,7 @@
 // Il volo del giorno: i punti della sfida decidono fin dove arriva il razzo. Ogni giorno si riparte dalla Terra.
-import*as Volo from'./volo.js?v=69';
-import{SISTEMA,CIELO}from'../dati/tappe.js?v=69';
+import*as Volo from'./volo.js?v=70';
+import{SISTEMA,CIELO}from'../dati/tappe.js?v=70';
+import{RACCONTI,TIPI}from'../dati/racconti.js?v=70';
 const AL=9.461e12; // un anno luce in km
 // tutte le tappe: nome, "hai superato...", "sei arrivato...", distanza dalla Terra in km (per i pianeti: circa la più breve possibile), che posto è
 const POSTI={
@@ -42,6 +43,19 @@ export const LUNGO=tutte.flatMap((t,i)=>[...i&&(t.v||0)>(tutte[i-1].v||0)?[casa(
 // distanza tra due tappe: in proporzione, tranne partendo o tornando sulla Terra
 const tra=(A,Z,f)=>A.d>1e10&&Z.d>A.d?A.d*(Z.d/A.d)**f:A.d+(Z.d-A.d)*f;
 export const CURVATURA=LUNGO.findIndex(t=>t.id=='voyager');
+// --- la scheda di una tappa raggiunta: che tipo di astro e' (dal disegno, o dalla frase per le foto) ---
+const DISEGNI={'s-rossa':'rossa','s-bruna':'bruna','s-gigante':'gigante',nana:'nana',neutroni:'neutroni',centro:'buco',pulsar:'pulsar',magnetar:'magnetar',nanagal:'nanagal',resto:'resto',quasar:'quasar',croce:'quasar',prima:'prima',radio:'galassia',pleiadi:'aperto',orione:'nebulosa'},
+ FOTO=[[/^Un ammasso di stelle|^Due famiglie/,'aperto'],[/^Una palla di|palla: è/,'globulare'],[/nebulosa planetaria/,'planetaria'],[/^Un ammasso con/,'ammgal'],[/a spirale/,'spirale'],[/ellittica/,'ellittica'],[/forma di lente/,'lente'],[/forma irregolare/,'irregolare']],
+ NOMI={Iadi:'aperto',Presepe:'aperto','Ammasso di Ercole':'globulare','Nebulosa Elica':'planetaria','Nebulosa Anello':'planetaria','Nebulosa Farfalla':'planetaria','Nebulosa Velo':'resto','Nebulosa del Granchio':'resto','Pilastri della Creazione':'nebulosa','Quintetto di Stephan':'','Oggetto di Hoag':'galassia','HD 209458 b':'caldo','WASP-12b':'caldo','Centaurus A':'galassia'};
+function tipo(t){if(!/^c\d/.test(t.id)&&!['pleiadi','orione'].includes(t.id))return'';if(t.n in NOMI)return NOMI[t.n];const[k,r]=t.r.split('/');
+ if(k=='tappe')return DISEGNI[r]||(/^s-/.test(r)?/gigante/.test(t.t)?'gigante':'stella':/^p-/.test(r)?/due soli/.test(t.t)?'due':'pianeta':'');
+ return FOTO.find(x=>x[0].test(t.t))?.[1]??(/^Nebulosa/.test(t.n)?'nebulosa':/^Ammasso/.test(t.n)?'ammgal':/^(Galassi|Girandola|M\d|NGC|IC|Grande Nube|Piccola Nube)/.test(t.n)?'galassia':'')}
+const interi=v=>v>=1e6?scala(v,'',2).replace(/ di $/,''):cifre(v,v<10?1:2),durata=s=>{const[u,uno,tanti]=UNITA.find(u=>s>=u[0]*.95)||UNITA[4],n=interi(s/u);return n+(/milion|miliard/.test(n)?' di ':' ')+(n=='1'?uno:tanti)};
+// tutto quello che serve a disegnare la scheda della tappa i di LUNGO. I numeri si calcolano dalla distanza; oltre 500 milioni di anni luce la luce ci ha messo meno degli anni luce (lo spazio si allarga), quindi si tace
+export function scheda(i){const t=LUNGO[i],k=tipo(t),T=!RACCONTI[t.n]&&TIPI[k],n=T?LUNGO.slice(0,i).filter(x=>tipo(x)==k&&!RACCONTI[x.n]).length:0,al=t.d/AL,vicino=t.d<1e12,righe=[['Dalla Terra',vicino?scala(t.d,'km',2):misura(t.d,2)]];
+ if(vicino)righe.push(['La luce ci mette',t.d<C_LUCE?'meno di un secondo':durata(t.d/C_LUCE)],['Un aereo ci metterebbe',durata(t.d/900*3600)]);
+ else if(al>=1&&al<5e8){if(k&&k!='buco'||t.id=='proxima'||t.id=='andromeda')righe.push(['La luce che ci arriva è partita',al<1500?'intorno al '+(new Date().getFullYear()-Math.round(al)):interi(al)+(al>=1e6?' di':'')+' anni fa']);righe.push(['Voyager 1 ci metterebbe',durata(t.d/17)])}
+ return{t,racconto:RACCONTI[t.n]||'',tipo:T?[T[0],T[1][n%T[1].length]]:null,righe}}
 // imprese della giornata: r = risposte, con il continente del paese
 export const IMPRESE=[
 {id:'pieno',n:'Cinque su cinque',t:'Tutte le risposte giuste',ok:r=>r.length==5&&r.every(x=>x.l!=null)},
@@ -73,7 +87,7 @@ const DISI={razzo:RAZZO,terra_:palla('#1d86bd','<path d="M24 30C36 18 48 24 46 3
 const disegno=d=>`<svg viewBox="-4 -4 108 108" fill="none" stroke="${C}" stroke-width="4" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 // le 24 tappe principali stanno in una sola immagine piccola, le altre hanno la loro
 const FOGLIO=['terra',...Object.keys(POSTI).slice(1)];
-export const icona=id=>{const k=FOGLIO.indexOf(/^rampa|^casa/.test(id)?'terra':id);if(k>=0)return`<i class="ritratto" style="background-position:${k%6*20}% ${(k/6|0)*100/3}%"></i>`;const t=/^[sc]\d/.test(id)&&tutte.find(t=>t.id==id);return t?`<i class="ritratto${t.r[0]=='c'?' luce':''}" style="background:url(img/${t.r}.webp?v=69) center/100%"></i>`:disegno(DISI[id])};
+export const icona=id=>{const k=FOGLIO.indexOf(/^rampa|^casa/.test(id)?'terra':id);if(k>=0)return`<i class="ritratto" style="background-position:${k%6*20}% ${(k/6|0)*100/3}%"></i>`;const t=/^[sc]\d/.test(id)&&tutte.find(t=>t.id==id);return t?`<i class="ritratto${t.r[0]=='c'?' luce':''}" style="background:url(img/${t.r}.webp?v=70) center/100%"></i>`:disegno(DISI[id])};
 
 // --- il volo: la scena e' in volo.js, qui si dice solo da dove a dove ---
 const cielo=()=>document.getElementById('volo'),scritta=km=>x=>misura(km(x),3);
