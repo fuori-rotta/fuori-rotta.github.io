@@ -26662,208 +26662,233 @@
 <USA|La Statua della Libertà era in finale tra le meraviglie moderne. Restò fuori.
 @ms-uomonero|strano|t|dove i bambini si spaventano con un mostro come l'uomo nero|Contano quelli raccontati nell'elenco di Wikipedia.|Quasi ovunque c'è un mostro inventato dai grandi per mandare i bambini a letto.|ITA FRA ESP PRT DEU GBR IRL NLD LUX CHE CZE POL HUN GRC CYP MLT FIN ISL LVA LTU *BIH HRV SRB *MKD *ALB BGR RUS UKR TUR AZE EGY DZA IRQ IRN SAU *SYR *LBN *ARE *AFG PAK IND *NPL LKA CHN TWN KOR VNM IDN *NER TZA ZAF USA CAN MEX BRA ARG CHL URY *PRY *PAN *BLZ *HTI *TTO *BHR *BOL COL *DOM *SLV *GTM *HND PER VEN|Wikipedia, Bogeyman
 >ITA|L'uomo nero ha un cappotto lungo e un cappello che gli copre la faccia. Nella ninna nanna si tiene il bambino per un anno intero.
->FRA|Il croque-mitaine morde le mani dei bambini disubbidienti: mitaine vuol dire guanto.
->ESP|El Coco si mangia i bambini che non dormono. La ninna nanna su di lui è del Seicento, e Goya lo ha perfino dipinto.
->PRT|Il Bicho Papão, la bestia mangiona, si nasconde sul tetto e aspetta che i bambini facciano i capricci.
+>FRA|Si chiama croque-mitaine: vuol dire più o meno "sgranocchia guanti", cioè quello che morde le mani.
+>ESP|El Coco si mangia i bambini che non dormono. La filastrocca su di lui è del Seicento, e nel 1799 Goya lo ha perfino dipinto.
+>PRT|Il Bicho Papão si nasconde di notte sotto il letto, nell'armadio o sul tetto. Di giorno invece fa paura un altro: l'uomo col sacco.
 >DEU|Si gioca ancora a "Chi ha paura dell'uomo nero?": uno rincorre tutti gli altri. Lui si nasconde negli armadi.
 >GBR|In ogni zona ce n'è uno. Black Annis ha la faccia blu e gli artigli di ferro. Jenny Dentiverdi tira i bambini negli stagni.
 >IRL|Lo chiamano An fear dubh, che vuol dire proprio uomo nero.
 >NLD|Fanno paura i Bokkenrijders: ladri fantasma che volano di notte in groppa a delle capre.
->LUX|Il Kropemann vive nelle fogne e nei fiumi, e tira giù i bambini con un uncino. In città c'è una fontana con la sua storia.
->CHE|Si chiama Böögg ed è un pupazzo di neve. A Zurigo ogni primavera lo bruciano: più in fretta gli scoppia la testa, più bella sarà l'estate.
->CZE|Il bubák è uno spaventapasseri vivo che si nasconde lungo i fiumi. Per attirare la gente piange come un bambino.
->POL|Baba Jaga rapisce i bambini cattivi nel bosco. In certe zone c'è Bebok, piccolo e brutto come un gufo spelacchiato.
->HUN|Si chiama Mumus, e nessuno sa che faccia abbia. Gli fa concorrenza l'uomo col sacco.
+>LUX|Il Kropemann vive nell'acqua, e tira giù i bambini con un uncino: serve a tenerli lontani dai fiumi. A Redange ha una statua e, dal 2012, una festa tutta sua.
+>CHE|Si chiama Böögg, e somiglia a un pupazzo di neve pieno di petardi. A Zurigo ogni primavera lo bruciano: più in fretta gli scoppia la testa, più bella sarà l'estate.
+>CZE|Si chiama bubák, ma chi punisce i bambini cattivi è il diavolo. Il 5 dicembre arriva nelle case insieme a san Nicola.
+>POL|Bebok ha la testa enorme, gli zoccoli da cavallo e un gran sacco. Dentro ci butta i bambini cattivi.
+>HUN|Si chiama Mumus. Gli fanno concorrenza l'uomo col sacco e perfino un gufo gigante.
 >GRC|"Arriva Baboulas e ti mangia": è la frase che ogni bambino greco si è sentito dire almeno una volta.
 >CYP|Kkullas ha un cappuccio in testa e un sacco in spalla: dentro ci finiscono i bambini disubbidienti.
 >MLT|Il Gaw Gaw è grigio e viscido come una lumaca. Sente l'odore della colpa, e passa sotto le porte.
->FIN|Si chiama Mörkö. È diventato famoso nei Mumin: una montagna blu e triste che gela tutto quello che tocca.
->ISL|Grýla è una gigantessa che a Natale mette i bambini cattivi in pentola. I suoi tredici figli portano i regali, il suo gatto fa paura quanto lei.
+>FIN|Si chiama Mörkö. Con lo stesso nome c'è un personaggio dei Mumin: grande, scuro e triste, gela la terra dove si ferma.
+>ISL|Grýla è una troll che la vigilia di Natale si mangia i bambini cattivi. È la mamma dei tredici folletti che portano i regali, e ha un gatto che fa paura quanto lei.
 >LVA|Si chiama Bubulis. Nessuno l'ha mai descritto, ma arriva quando i bambini non ascoltano.
 >LTU|Baubas ha le braccia lunghissime, le dita rugose e gli occhi rossi. Il suo scherzo preferito è tirare i capelli.
->BIH|Babaroga è una vecchia con un corno in testa. Porta i bambini nella sua grotta.
->HRV|Babaroga è una vecchia con un corno in testa, parente della Baba Jaga russa.
+>BIH|Babaroga è una vecchia con un corno in testa, che si porta via i bambini.
+>HRV|Babaroga è una vecchia brutta con un corno in testa. Con lei si minacciano i bambini che non vanno a letto.
 >SRB|Oltre a Babaroga c'è il Bauk, una specie di orso goffo che si nasconde nelle case vuote. Scappa con la luce e il rumore.
 >MKD|Babaroga, la vecchia con il corno, si porta via i bambini che non dormono.
 >ALB|La Buba è un serpente enorme: arriva se i bambini fanno chiasso. C'è anche Gogol, il gigante.
 >BGR|Si chiama Torbalan, "quello col sacco": dentro ci mette i bambini che fanno i capricci.
->RUS|Babajka si nasconde sotto il letto. E nel bosco c'è Baba Jaga, con la casa che cammina su due zampe di gallina.
->UKR|Babaj è un vecchio con il sacco, che passa di notte sotto le finestre dei bambini svegli.
+>RUS|Babajka passa di notte a prendere chi non dorme. E nel bosco c'è Baba Jaga, con la casa che sta su due zampe di gallina.
+>UKR|Babaj è un vecchio nero e storto, con un sacco e un bastone. Porta via i bambini che non dormono.
 >TUR|Si chiama Öcü. Nessuno sa bene com'è fatto, ed è proprio questo che fa paura.
 >AZE|Il Div è un gigante peloso che mangia i bambini. Nella fiaba lo frega Jirtdan, il più piccolo di tutti.
 >EGY|Abu Rigl Maslukha è "l'uomo con la gamba bruciata". Da piccolo non ascoltava i genitori, e adesso cerca chi fa come lui.
 >DZA|L'H'awouahoua è fatto di pezzi di tanti animali, e ha gli occhi di fuoco. Il cappotto è meglio non chiedere di cosa è fatto.
 >IRQ|La Saalua è mezza strega e mezza demone. Di lei si parla già nelle Mille e una notte.
->IRN|Lulu Khorkhore esce di notte e si mangia i bambini che non finiscono la cena.
+>IRN|Lulu Khorkhore esce di notte e si mangia i bambini disubbidienti. Che faccia abbia, ognuno lo racconta a modo suo.
 >SAU|Abu Shalawlaw arriva da chi non va a letto in orario, o non ha finito i compiti.
 >SYR|"Dormi, o arriva re Riccardo!". È Riccardo Cuor di Leone: qui, dalle crociate in poi, è lui l'uomo nero.
 >LBN|Come in Siria, da secoli si minaccia di chiamare Riccardo Cuor di Leone. Da noi è l'amico di Robin Hood.
->ARE|Om al-Khadar wa al-Lif abita tra le palme. Serve a tenere i bambini in casa quando il sole scotta.
+>ARE|Il suo nome vuol dire "madre della verdura e della fibra", e viene dal rumore delle palme di notte. Serve a tenere i bambini in casa dopo il tramonto, e a fargli mangiare la verdura.
 >AFG|Contro Madar-i-Al, una strega della notte, si bruciano dei semi vicino alla culla.
->PAK|Il Mamma è una specie di scimmione delle montagne. Lecca i piedi a chi cattura, così non può più scappare.
->IND|Cambia nome in ogni regione. In un film famosissimo un bandito diceva: "Dormi, o arriva Gabbar Singh!".
->NPL|Gurumapa mangiava i bambini, finché gli offrirono un patto: un pranzo enorme ogni anno. A Katmandu glielo preparano ancora.
->LKA|Goni Billa è "l'uomo del sacco": ci infila dentro i bambini che vanno in giro da soli.
+>PAK|Il Mamma è una specie di scimmione delle montagne. Porta le ragazze nella sua grotta e gli lecca i piedi: così non possono più scappare.
+>IND|Cambia nome in ogni regione. Dal 1975 c'è anche Gabbar Singh, il bandito di un film famosissimo: le mamme lo usano per far dormire i figli.
+>NPL|Gurumapa mangiava i bambini, finché gli offrirono un patto: un pranzo enorme ogni anno. A Katmandu glielo preparano ancora, la notte di Holi.
+>LKA|Goni Billa è "l'uomo del sacco". La leggenda dice che nacque quando, 1.900 anni fa, dall'India venivano a rapire la gente di notte.
 >CHN|Tra i cantonesi gira una vecchia vestita di nero che di notte rapisce i bambini disubbidienti.
->TWN|La zia Tigre si traveste da nonna e bussa alla porta. È la Cappuccetto Rosso di qui, ma con una tigre.
+>TWN|La zia Tigre è una tigre che si trasforma in vecchietta, e di notte rapisce i bambini. Si racconta a chi non vuole dormire.
 >KOR|Il nonno con la rete porta i bambini capricciosi in montagna, e nessuno li rivede più.
 >VNM|Ông Ba Bị ha nove mascelle e dodici occhi. Così vede tutti quelli che non dormono.
 >IDN|Wewe Gombel porta via i bambini maltrattati e li coccola in cima a una palma. Li ridà solo quando i genitori si pentono.
 >NER|I Jobar sono giganti che vivono nel deserto e mangiano i bambini cattivi.
->TZA|Zimwi è l'orco delle fiabe swahili. In una rinchiude una bambina in un tamburo e la fa cantare.
->ZAF|Il Tokoloshe è piccolo e peloso. Per non farsi prendere, c'è chi mette i mattoni sotto le gambe del letto.
+>TZA|Zimwi è l'orco delle fiabe swahili. In una, che viene da Zanzibar, chiude una bambina in un tamburo e la fa cantare.
+>ZAF|Il Tokoloshe è piccolo e peloso. Per non farsi prendere si mettono dei mattoni sotto le gambe del letto.
 >USA|Lo chiamano Boogeyman. In Louisiana c'è Madame Grands-Doigts, che tira le dita dei piedi con le sue dita lunghissime.
 >CAN|In Québec c'è l'Uomo delle sette: alle sette di sera passa a prendere chi non è ancora a letto.
->MEX|Lo chiamano Cucuy, ed è parente del Coco spagnolo. Sta nell'armadio o sotto il letto.
->BRA|La Cuca è una vecchia strega con la testa di coccodrillo. Si dice che dorma solo una notte ogni sette anni.
->ARG|È l'uomo della borsa: passa alla siesta, quando i bambini dovrebbero dormire, e porta via chi è in strada.
->CHL|È il Viejo del Saco, il vecchio col sacco. Se non finisci la cena, bussa lui.
+>MEX|Lo chiamano Cucuy, ed è parente del Coco spagnolo. Si nasconde sotto il letto, e porta via chi non vuole dormire.
+>BRA|La Cuca è una vecchia strega con la faccia di coccodrillo. Si dice che dorma solo una notte ogni sette anni.
+>ARG|È l'uomo della borsa: passa ogni giorno verso l'ora di cena, con un sacco in spalla. I bambini lo prendono per una persona vera.
+>CHL|È il Viejo del Saco, il vecchio col sacco. Gira per il quartiere verso l'ora di cena, in cerca di bambini disubbidienti.
 >URY|È l'uomo della borsa, un vecchio con un sacco in spalla. Lo raccontano uguale anche in Argentina.
->PRY|È l'uomo della borsa. Ma i bambini temono di più Jasy Jatere, un folletto biondo che esce all'ora della siesta.
+>PRY|Jasy Jatere è un folletto biondo con un bastone d'oro. Esce all'ora della siesta, e porta via i bambini che non dormono.
 >PAN|La Tulivieja ha il corpo di gatto, le mani ad artiglio e gli zoccoli. Cerca per sempre il suo bambino.
 >BLZ|Tata Duende ha i piedi girati al contrario e non ha i pollici. Se lo incontri nella giungla, nascondi i tuoi.
 >HTI|Il Signore di Mezzanotte è magrissimo e alto come una casa. Cammina per le strade e mangia chi trova in giro.
->TTO|Fanno paura i Jumbie. La Diablesse, per esempio, è bellissima, ma sotto la gonna ha uno zoccolo di mucca.
->BHR|Anche qui, come negli Emirati, si racconta di Om al-Khadar wa al-Lif, la donna che vive tra le palme e cerca i bambini in giro da soli.
->BOL|È il Cuco, arrivato con gli spagnoli insieme alla sua ninna nanna: "Dormi, bambino, che se no viene il Cuco e ti mangia".
->COL|È il Coco: si nasconde sotto il letto e porta via chi non dorme. Arrivò dalla Spagna, dove fa paura da secoli.
->DOM|È il Cuco, e per i nonni aveva il corpo di uomo e la testa di zucca di cocco. Il nome, forse, viene proprio dal cocco.
->SLV|È il Cuco: i genitori lo chiamano quando un bambino non vuole dormire. Nessuno sa dire che faccia abbia.
->GTM|È il Coco, che arriva da chi non mangia o non dorme. È lo stesso che in Spagna dipinse Goya.
->HND|È il Cuco, il mostro delle ninne nanne spagnole. Attraversò l'oceano con le mamme.
->PER|È il Cuco: "Dormi, che viene il Cuco e ti mangia". La stessa ninna nanna si canta in quasi tutta l'America che parla spagnolo.
->VEN|È il Coco, che si porta via i bambini disubbidienti. In spagnolo si dice anche di chi ha una faccia che fa spavento.
-@ms-vampiri|strano|t|che ha nelle sue leggende un vampiro|Contano quelli dell'elenco di Wikipedia, anche se succhiano sangue a modo loro.|Dracula è solo il più famoso. Storie di mostri che succhiano il sangue si raccontano in mezzo mondo.|ROU SRB BGR HRV SVN *BIH GRC ALB HUN POL UKR RUS *BLR SVK CZE DEU GBR IRL NOR ITA PRT TUR *AZE *ARM IRQ EGY IND NPL *LKA CHN *MNG JPN KOR PHL MYS IDN THA KHM LAO MMR VNM *PNG AUS *GHA ZAF COD *ETH *MDG USA MEX BRA PER COL CHL BOL *HTI *JAM *TTO *SUR *GUY *DZA FRA *IRN *LBY *MUS *NZL|Wikipedia, List of vampires in folklore and mythology
->ROU|Gli strigoi escono dalle tombe di notte. Dracula invece viene da un principe vero, Vlad, che infilava i nemici sui pali. Vampiro, però, no.
->SRB|"Vampiro" è forse l'unica parola serba che usa tutto il mondo. Nel 2012 un comune avvisò i cittadini: il vampiro Sava aveva perso la casa.
->BGR|L'Ustrel è un bambino vampiro che dà la caccia alle mucche. Qui hanno trovato scheletri antichi con un ferro piantato nel petto.
->HRV|Jure Grando, un contadino istriano morto nel 1656, è il primo vampiro con nome e cognome. Il suo paese, Kringa, ne ha fatto un'attrazione.
->SVN|Da qui, nel Seicento, uno scrittore raccontò all'Europa la storia del vampiro istriano Jure Grando.
->BIH|Il Lampir è il vampiro bosniaco. Secondo la gente, il primo a morire in un'epidemia tornava a prendere gli altri.
->GRC|Il vrykolakas bussa alla porta una volta sola. Per questo, in certe isole, si risponde solo quando bussano due volte.
+>TTO|Fanno paura i Jumbie. La Diablesse, per esempio, è bellissima, ma sotto la gonna ha una zampa di mucca.
+>BHR|Come negli Emirati, si racconta di Om al-Khadar wa al-Lif, la donna nata dal rumore delle palme. Dopo il tramonto i bambini devono stare in casa.
+>BOL|È il Cuco, arrivato con gli spagnoli insieme alla sua filastrocca: "Dormi, bambino, che se no viene il Coco e ti mangia".
+>COL|È il Coco, che porta via chi non dorme. È arrivato dalla Spagna, dove lo raccontano almeno dal Seicento.
+>DOM|È il Cuco: "Dormi, bambino, che viene il Cuco e ti mangerà". È cugino del cocco: i marinai portoghesi chiamarono così la noce perché sembrava la sua faccia.
+>SLV|È il Coco, lo stesso delle filastrocche spagnole. Di lui non si dice mai che aspetto ha: si dice solo cosa fa.
+>GTM|È il Coco, che arriva da chi non vuole dormire. È lo stesso che in Spagna dipinse Goya.
+>HND|C'è il Coco, ma anche il Roba Chicos, che vuol dire proprio "ladro di bambini".
+>PER|È il Cuco: "Dormi, che viene il Coco e ti mangia". La stessa filastrocca si dice in quasi tutta l'America che parla spagnolo.
+>VEN|È il Coco, che si porta via i bambini disubbidienti. Le filastrocche su di lui attraversarono l'oceano con gli spagnoli.
+@ms-vampiri|strano|t|che ha nelle sue leggende un vampiro|Contano quelli raccontati da Wikipedia, anche se succhiano sangue a modo loro.|Dracula è solo il più famoso. Storie di mostri che succhiano il sangue si raccontano in mezzo mondo.|ROU SRB BGR HRV SVN *BIH GRC ALB HUN POL UKR RUS *BLR SVK CZE DEU GBR IRL NOR ITA PRT TUR *AZE *ARM IRQ EGY IND NPL *LKA CHN JPN KOR PHL MYS IDN THA KHM LAO MMR VNM AUS *GHA ZAF COD *MDG USA MEX BRA PER COL CHL BOL *HTI *JAM *TTO *SUR *GUY *DZA FRA *IRN *LBY *MUS *ISL *TGO *CIV *GTM *SGP *BRN *PAK *BGD CAN *LCA *DMA *BLZ *BRB *BHS|Wikipedia, List of vampires in folklore and mythology
+>ROU|Gli strigoi escono dalle tombe di notte. Dracula invece prende il nome da un principe vero, Vlad, che infilava i nemici sui pali. Vampiro, però, no.
+>SRB|La parola vampiro, in mezzo mondo, viene dal serbo. Nel 2012 un comune avvisò i cittadini, per scherzo: il vampiro Sava aveva perso la casa.
+>BGR|A Sozopol, nel 2012, trovarono uno scheletro del Medioevo con un ferro piantato nel petto. Serviva a non farlo tornare come vampiro.
+>HRV|Jure Grando, un contadino istriano morto nel 1656, è la prima persona vera chiamata vampiro in un documento. Si diceva che uscisse dalla tomba di notte.
+>SVN|Nel Seicento uno studioso di qui, Valvasor, scrisse la storia di Jure Grando, un contadino istriano. È il primo documento su un vampiro.
+>BIH|In certi paesi si racconta del Drekavac: un morto che di notte esce dalla tomba, come un vampiro. Il nome vuol dire "quello che urla".
+>GRC|Il vrykolakas bussa alla porta e ti chiama per nome. Se non rispondi subito, se ne va. Per questo, in certi villaggi, si apre solo al secondo colpo.
 >ALB|La shtriga è una vecchia che di notte diventa falena, e succhia il sangue ai bambini. Solo lei può guarirli.
->HUN|Il lidérc nasce da un uovo di gallina nera, tenuto al caldo sotto l'ascella. Per liberarsene bisogna dargli un compito impossibile.
+>HUN|Il lidérc nasce dal primo uovo di una gallina nera, tenuto al caldo sotto il braccio. Per liberarsene bisogna dargli un compito impossibile.
 >POL|La strzyga ha due cuori, due anime e due file di denti. Quando muore, una delle due anime resta.
->UKR|L'upyr, nelle storie, può vivere anche di giorno in mezzo agli altri. Lo si riconosce dalla faccia troppo rossa.
->RUS|Gli upiri russi, nelle storie, escono anche di giorno. Si chiamavano così già mille anni fa.
->BLR|Il mjertovjec, si racconta, va a cavallo nelle notti di luna. Da vivo era uno stregone o un lupo mannaro.
->SVK|Il nelapsi ha due cuori e uccide con un'occhiata. La contessa Báthory, detta la contessa sanguinaria, viveva in un castello qui.
->CZE|Il pastore di Blov, si racconta, tornò dalla tomba: gli piantarono un palo nel petto e lui ringraziò, era utile contro i cani.
->DEU|Il Nachzehrer è un vampiro pigro: resta nella tomba e mastica il suo lenzuolo. Per fermarlo gli mettevano una moneta in bocca.
->GBR|Nel 1970 centinaia di persone scavalcarono i cancelli di un cimitero di Londra, a caccia del vampiro di Highgate. Non lo trovarono.
->IRL|Abhartach era un nano cattivo che tornava dalla tomba a chiedere sangue. Lo seppellirono a testa in giù. L'autore di Dracula era irlandese.
->NOR|Il draugr è un vichingo morto che fa la guardia al suo tesoro. È gonfio, blu e fortissimo.
+>UKR|Un vecchio racconto di contadini parla di un vampiro buono: salvò un cosacco dal boia. Qui si chiama upyr, e gira anche di giorno.
+>RUS|Qui si chiama upyr. Un testo di circa 800 anni fa sgridava chi pregava ancora i vampiri.
+>BLR|Si chiama vupyr. Si credeva che l'anima girasse intorno a casa per 40 giorni: chi non era sepolto bene poteva tornare come vampiro.
+>SVK|Il nelapsi ha due cuori e due anime. La contessa Báthory, detta la contessa sanguinaria, visse e morì prigioniera in un castello qui.
+>CZE|Un pastore, Myslata, tornò dalla tomba nel 1336. Gli piantarono un palo nel petto e lui, si racconta, ringraziò: era un bel bastone contro i cani.
+>DEU|Il Nachzehrer resta nella tomba e mastica il suo lenzuolo: così, da lontano, toglie le forze ai parenti. Dai vestiti del morto si toglieva il nome, per sicurezza.
+>GBR|Nel 1970 una folla scavalcò i cancelli del cimitero di Highgate, a Londra, a caccia di un vampiro. La polizia non riuscì a fermarla.
+>IRL|Abhartach era un nano cattivo che tornava dalla tomba a bere sangue. Per fermarlo lo seppellirono a testa in giù. L'autore di Dracula era irlandese.
+>NOR|Il draug è il fantasma di un pescatore annegato. Al posto della testa ha un ciuffo di alghe, e naviga su mezza barca.
 >ITA|La strige dei Romani era un uccello notturno che succhiava il sangue ai bambini nella culla. Da lei viene la parola strega.
->PRT|La bruxa di notte diventa un uccello e succhia il sangue ai bambini. Di giorno è una donna come le altre.
->TUR|Un viaggiatore ottomano raccontò di aver visto gli obur, streghe vampiro, combattere in cielo a cavallo di alberi e pentole.
->AZE|Il khortdan esce dalla tomba e fa paura ai vivi. Era una persona cattiva, e la terra non lo ha voluto.
->ARM|Dakhanavar proteggeva le sue valli succhiando il sangue dai piedi. Due furbi dormirono con i piedi sotto la testa dell'altro, e lui si arrese.
->IRQ|I demoni più antichi del mondo sono di qui: Lamashtu rapiva i neonati, e si teneva lontana con un amuleto a forma di testa.
+>PRT|Si chiama bruxa, strega. Nelle vecchie credenze certe donne volavano di notte in cerca di sangue.
+>TUR|Nel 1666 un viaggiatore ottomano raccontò una battaglia in cielo fra streghe che bevevano sangue. Volavano su alberi, vasi e ruote di carro.
+>AZE|Si chiama xortdan, ed è parente dell'hortlak dei turchi: un morto che esce dalla tomba.
+>ARM|Il dakhanavar succhiava il sangue dai piedi dei viaggiatori. Due furbi dormirono coi piedi sotto la testa dell'altro: vide un essere con due teste e senza piedi, e scappò.
+>IRQ|Qui è nata Lamashtu, un demone che rapiva i neonati. Per tenerla lontana si portava l'amuleto di un altro demone, Pazuzu.
 >EGY|La dea Sekhmet, con la testa di leonessa, beveva il sangue degli uomini. La fermarono con la birra colorata di rosso.
->IND|Il vetala sta appeso a testa in giù nei cimiteri. In un libro antico un re deve portarlo in spalla, e lui gli racconta 25 indovinelli.
->NPL|Kichkandi è una donna bellissima vestita di bianco, che ferma gli autisti di notte. Ha i piedi girati al contrario.
+>IND|Il vetala entra nei morti appesi agli alberi. In un libro antico un re deve portarne uno in spalla, e lui gli racconta 25 storie, quasi tutte con un indovinello.
+>NPL|Kichkandi è una donna bellissima vestita da sposa, di rosso, che di notte chiede un passaggio agli autisti. Ha i piedi girati al contrario.
 >LKA|Riri Yaka è il demone del sangue. Si scaccia con una danza in maschera, che oggi si balla anche per i turisti.
 >CHN|Il jiangshi si muove a saltelli, con le braccia dritte. È cieco: se trattieni il respiro, non ti trova.
->MNG|Tra i demoni della steppa ce ne sono di assetati di sangue. Per tenerli lontani si gettava latte ai quattro venti.
 >JPN|Il kappa vive nei fiumi e ha una ciotola d'acqua in testa. Se gli fai un inchino, si inchina anche lui: l'acqua cade, e perde la forza.
->KOR|Il gumiho è una volpe con nove code che diventa una bella ragazza. Se mangia cento fegati, dice la storia, resta umana.
+>KOR|Il gumiho è una volpe con nove code che diventa una bella ragazza. La madre di un generale famoso, dice la leggenda, era una di loro.
 >PHL|Il manananggal si stacca a metà: la parte sopra vola via, le gambe restano lì. Basta metterci del sale, e non torna più insieme.
->MYS|Il penanggal è una testa di donna che vola, con lo stomaco che penzola. Si tiene lontano con le foglie spinose dell'ananas.
->IDN|A Bali il leyak di giorno è un vicino di casa, di notte una testa che vola. Sull'isola c'è chi ci crede ancora.
->THA|Krasue è una testa luminosa che vola nei campi di notte. Per molti contadini quelle luci sono vere.
->KHM|Si chiama Ahp: una testa di donna che vola di notte. Intorno alle case si mettono rami spinosi per tenerla lontana.
->LAO|Kasu è una testa che vola, con una luce che va e viene. Si racconta anche in Thailandia e in Cambogia.
->MMR|Il thaye è lo spirito di una persona cattiva, alto e scuro, con le orecchie enormi e i denti lunghi.
->VNM|Il ma cà rồng ha un gusto particolare: beve il sangue, ma va matto anche per il letame delle mucche.
->PNG|Suangi è uno spirito che di notte esce dal corpo delle streghe. In certi villaggi ci credono tuttora.
+>MYS|Il penanggal è una testa di donna che vola, con lo stomaco che penzola. Puzza di aceto, e si impiglia nelle foglie spinose messe alle finestre.
+>IDN|A Bali il leyak di giorno è una persona come le altre. Di notte la testa si stacca e vola via.
+>THA|Krasue è una testa di donna che vola di notte. Per altri è solo una luce verde: chi la cattura può chiederle gioielli e oro.
+>KHM|Si chiama Ahp: una testa di donna che vola di notte. Le fanno paura le spine e i cani da guardia.
+>LAO|Si chiama Kasu: una testa di donna che vola di notte. Si racconta anche in Thailandia e in Cambogia.
+>MMR|Il thaye è lo spirito di una persona cattiva: alto e scuro, con le orecchie enormi e i denti come zanne.
+>VNM|Si chiama ma cà rồng. Ne scriveva già uno studioso del Settecento, molto prima di Dracula.
 >AUS|Yara-ma-yha-who è un ometto rosso con le ventose sulle dita, che vive sui fichi. Ti ingoia, poi ti sputa: un po' più basso di prima.
 >GHA|L'asanbosam vive sugli alberi, ha i denti di ferro e i piedi a uncino. Aggancia chi passa sotto.
->ZAF|L'impundulu è un uccello dei fulmini grande come un uomo, che beve sangue e serve le streghe.
->COD|Mamba Mutu è metà donna e metà pesce, e vive nel lago Tanganica. Ha un debole per il sangue.
->ETH|Nell'elenco c'è Vendalla. Molto più temuto, però, è lo spirito buda: chi ha il malocchio, di notte diventa una iena.
+>ZAF|L'impundulu è un uccello bianco e nero grande come un uomo. Con le ali fa i tuoni, beve sangue e serve le streghe.
+>COD|Tra i vampiri dell'elenco c'è anche una sirena: la Mamba Muntu, spirito dell'acqua raccontato in tutta l'Africa centrale.
 >MDG|Il ramanga beveva il sangue e mangiava le unghie tagliate dei nobili: così nessuno poteva usarle per una fattura.
->USA|A New Orleans un signore elegantissimo, Jacques Saint-Germain, a cena beveva solo vino. Poi morse una ragazza, e in casa trovarono bottiglie di sangue.
->MEX|La tlahuelpuchi è una donna che nasce vampiro, e può diventare un tacchino. Si tiene lontana con aglio e cipolla.
->BRA|L'Encourado è un cavaliere vestito di pelle, che puzza di sangue. Quando entra in paese, i cani scappano.
->PER|Il pishtaco non vuole il sangue, ma il grasso. Lo raccontavano come uno straniero bianco, con il cappello e il coltello.
->COL|La patasola ha una gamba sola e aspetta i cacciatori nella foresta, travestita da bella ragazza.
+>USA|A New Orleans si racconta di Jacques Saint-Germain: dava cene elegantissime, ma non mangiava mai. Poi morse una ragazza, e in casa trovarono bottiglie di sangue.
+>MEX|La tlahuelpuchi nasce vampiro, e lo scopre da ragazza. Di notte lascia le gambe in casa e vola via, trasformata in tacchino.
+>BRA|Il Capelobo ha il muso di un formichiere, il corpo di un lupo mannaro e le gambe di capra. Beve il sangue dei cacciatori.
+>PER|Il pishtaco non vuole il sangue, ma il grasso. È uno straniero bianco con un coltello lungo: la leggenda nacque al tempo dei conquistatori spagnoli.
+>COL|La patasola ha una gamba sola, con lo zoccolo di mucca. Aspetta i cacciatori nella foresta, travestita da bella ragazza.
 >CHL|Il peuchen è un serpente volante che paralizza con lo sguardo. Lo raccontano i Mapuche.
->BOL|L'abchanchu finge di essere un vecchio che ha bisogno di aiuto. Chi lo ospita si ammala.
->HTI|Il loogaroo è una strega che ha fatto un patto con il diavolo. Se spargi riso davanti alla porta, deve contarlo tutto.
->JAM|Ol' Higue si toglie la pelle e diventa una palla di fuoco. Se trovi la pelle e la riempi di sale, è finita.
+>BOL|L'anchanchu finge di essere un vecchio che ha bisogno di aiuto. A chi si ferma beve il sangue.
+>HTI|Il lougawou di solito è una donna. Di notte si trasforma in un animale, e beve il sangue di chi dorme.
+>JAM|Ol' Higue si toglie la pelle e diventa una palla di fuoco. Se trovi la pelle e ci metti il sale, non può più rimettersela.
 >TTO|La soucouyant è una vecchia che di notte vola come una palla di fuoco. Se spargi riso per terra, deve contare ogni chicco.
->SUR|L'azeman è una donna che di notte diventa pipistrello. Una scopa contro la porta la ferma.
+>SUR|L'asema deve contare tutto. Davanti alla porta si sparge riso con qualche unghia di gufo: a ogni unghia perde il conto, e ricomincia.
 >GUY|La Ol' Higue vola di notte come una palla di fuoco. La fermano con un mucchio di riso: non resiste, deve contarlo.
->DZA|È il ghul dei racconti arabi, che vive nei cimiteri e mangia i morti. Può sembrare una bella donna, ma i piedi restano zoccoli d'asino.
+>DZA|È il ghul dei racconti arabi: vive nei cimiteri, mangia i morti e beve il sangue. Prende l'aspetto dell'ultima persona che ha mangiato.
 >FRA|Nell'elenco c'è Melusina, bella fata sposata a un conte. Il sabato non si faceva mai vedere: dalla vita in giù diventava un serpente.
->IRN|Il palis attacca chi dorme nel deserto e gli lecca i piedi finché non resta più sangue. Due viaggiatori lo beffarono dormendo piedi contro piedi.
+>IRN|Il palis attacca chi dorme nel deserto e gli beve il sangue leccando i piedi. Due viaggiatori lo beffarono dormendo piedi contro piedi.
 >LBY|Lamia era una bellissima regina della Libia. Era, gelosa, le tolse i figli, e lei cominciò a mangiare quelli degli altri.
->MUS|Come ai Caraibi c'è il loogaroo: il nome viene dal francese loup-garou, lupo mannaro. Di notte si trasforma e cerca sangue.
->NZL|Nell'elenco c'è un certo Zorfabio, ma dei suoi racconti non si trova quasi niente. È il vampiro più misterioso di tutti.
-@ms-draghi|strano|t|che ha nelle sue leggende un drago|Contano quelli raccontati da Wikipedia, anche se sono serpenti giganti.|I draghi europei sputano fuoco e fanno la guardia ai tesori. Quelli d'Oriente portano pioggia e fortuna.|CHN JPN KOR VNM PHL *TWN IND IRN IRQ TUR *ARM GRC *ALB HUN ITA *LTU POL RUS CHE AUT FRA DEU GBR IRL *NOR EGY *TUN MAR *ETH *GHA NGA *GMB *BEN COD ZAF *LSO *ZMB *NAM NZL AUS USA MEX BRA *PRY PER CHL *SVN *ESP *BTN *BGR SRB *CZE *KHM IDN *MYS ROU *EST *LVA SWE *ISL *SLB *PRT *GNB|Wikipedia, List of dragons in mythology and folklore
->CHN|Il drago cinese non sputa fuoco: porta la pioggia. Quello con cinque artigli era solo dell'imperatore. Chi lo usava senza permesso rischiava la testa.
+>MUS|Il lougarou esce con la luna piena, e fa paura ai bambini. Nel 1994, dopo un ciclone, tutta l'isola parlava di uno di loro.
+>ISL|Nelle saghe il draugr è un morto che vive nella sua tomba e fa la guardia al tesoro. È blu scuro, fortissimo e puzza.
+>TGO|L'adze è una lucciola che passa dal buco della serratura e succhia il sangue. Se la catturi, diventa una persona.
+>CIV|Il sasabonsam vive sugli alberi, ha i denti di ferro e i piedi che puntano in due direzioni. Lo raccontano gli Akan, qui e in Ghana.
+>GTM|Camazotz è il dio pipistrello dei Maya. Nel loro libro sacro stacca la testa a un eroe che si era affacciato per vedere se era giorno.
+>SGP|La Pontianak sembra una donna bellissima. Si racconta che trovi le vittime dall'odore del bucato steso.
+>BRN|Anche qui si racconta della testa di donna che di notte si stacca e vola. È la stessa della Malaysia.
+>PAK|La pichal peri è una donna dai capelli lunghi con i piedi girati al contrario. Si dice che giri di notte tra le montagne del nord.
+>BGD|La shakchunni è una donna morta male, che torna per vendicarsi. Vive sugli alberi.
+>CAN|Nell'elenco c'è il wendigo dei popoli del nord: un gigante con il cuore di ghiaccio, che ha sempre fame. Quando arriva, di colpo fa freddo.
+>LCA|La soucouyant di giorno è una vecchietta. Di notte si toglie la pelle e vola come una palla di fuoco.
+>DMA|È la soucouyant: entra in casa anche da una fessura, e la mattina dopo hai un livido.
+>BLZ|Si chiama Ol' Higue, come in Giamaica: una vecchia che di notte si toglie la pelle e vola in cerca di sangue.
+>BRB|Si chiama Hag: si toglie la pelle, la mette in un mortaio e parte in volo. La ferma il sale.
+>BHS|Si chiama Hag, ed è una vecchia che beve il sangue di chi dorme. Le stesse storie girano in tutti i Caraibi.
+@ms-draghi|strano|t|che ha nelle sue leggende un drago|Contano quelli raccontati da Wikipedia, anche se sono serpenti giganti.|I draghi europei sputano fuoco e fanno la guardia ai tesori. Quelli d'Oriente portano pioggia e fortuna.|CHN JPN KOR VNM PHL *TWN IND IRN IRQ TUR *ARM GRC *ALB HUN ITA *LTU POL RUS CHE AUT FRA DEU GBR IRL *NOR EGY *TUN MAR *ETH *GHA NGA *GMB *BEN COD ZAF *LSO *ZMB *NAM NZL AUS USA MEX BRA *PRY PER CHL *SVN *ESP *BTN *BGR SRB *CZE *KHM IDN *MYS ROU *EST *LVA SWE *ISL *SLB *PRT *GNB *GEO THA *LAO GTM CAN UKR *BEL *SYR *ISR *LBY *ZWE *GIN *HTI *MKD|Wikipedia, List of dragons in mythology and folklore
+>CHN|Il drago cinese non sputa fuoco: porta la pioggia. Per secoli quello con cinque artigli lo poteva usare solo l'imperatore.
 >JPN|Yamata no Orochi aveva otto teste e otto code. Un dio lo fece ubriacare con otto barili di sakè, e nella coda trovò una spada.
->KOR|Un drago coreano nasce imugi, un serpente. Deve aspettare mille anni e afferrare una perla che cade dal cielo: allora vola.
+>KOR|Un drago coreano nasce imugi, un grande serpente. Deve aspettare mille anni per diventare drago. Vederne uno porta fortuna.
 >VNM|I vietnamiti dicono di discendere da un drago e da una fata. La baia di Ha Long vuol dire "dove il drago è sceso in mare".
 >PHL|Il Bakunawa è un drago di mare che voleva mangiare la Luna. Durante le eclissi si battevano le pentole, per fargliela sputare.
->TWN|Al festival delle barche del drago si rema al ritmo dei tamburi. In primavera un drago di stoffa balla tra i petardi.
+>TWN|Nelle leggende c'è Han Long, un drago che porta la siccità. Alle feste, però, si rema su barche con la testa di drago, al ritmo dei tamburi.
 >IND|Vritra era un drago che teneva prigioniera tutta l'acqua del mondo. Il dio Indra lo colpì con un fulmine, e tornarono i fiumi.
 >IRN|Azhi Dahaka ha tre teste. È incatenato sotto il monte Damavand, e uscirà alla fine del mondo.
->IRQ|Sulla porta di Babilonia c'è il mushkhushshu: testa di serpente, zampe di leone e artigli d'aquila. Oggi quella porta è a Berlino.
->TUR|I draghi dell'Anatolia si nascondono nelle grotte e fanno la guardia a tesori e sorgenti. L'aria intorno a loro è veleno.
->ARM|Il vishap vive nei laghi. In montagna ci sono pietre di 4.000 anni fa, alte fino a cinque metri, che si chiamano come lui.
+>IRQ|Sulla porta di Babilonia c'è il mushkhushshu: corna, zampe di leone davanti e artigli d'aquila dietro. Oggi quella porta è a Berlino.
+>TUR|L'evren vive in una grotta sottoterra e fa la guardia a un tesoro. In certi racconti il fuoco gli esce dalla coda.
+>ARM|Il vishap è un drago dell'acqua. Vicino a laghi e sorgenti gli scolpivano pietre alte fino a cinque metri: ne restano circa 150.
 >GRC|Un drago che non dorme mai faceva la guardia al vello d'oro. Medea lo addormentò con una pozione, e Giasone scappò.
 >ALB|La kulshedra ha nove lingue e sputa fuoco. Nasce da un serpente che per dodici anni non ha visto nessuno.
->HUN|Il sárkány sembra un uomo gigantesco con sette teste, e va a cavallo. Per batterlo bisogna tagliarle tutte.
+>HUN|Il sárkány è un drago che sembra un gigante con tante teste. La forza sta lì: ogni testa che perde, diventa più debole.
 >ITA|Il drago Thyrus appestava Terni, finché un giovane lo uccise. È ancora sullo stemma della città.
 >LTU|L'aitvaras sembra un gallo con la coda di fuoco. Porta in casa grano e monete, ma li ruba ai vicini.
 >POL|Il drago di Cracovia lo uccise un ciabattino: gli diede una pecora piena di zolfo, e lui bevve fino a scoppiare. La sua statua sputa fuoco.
->RUS|Zmej Gorynych ha tre teste e sputa fuoco. Dobrynja lo combatte per tre giorni su un ponte.
->CHE|Il monte Pilatus era pieno di draghi. Una pietra lasciata cadere da uno di loro è in un museo di Lucerna.
->AUT|A Klagenfurt una fontana ricorda il drago della palude. La testa fu copiata da un cranio vero: era di un rinoceronte dell'era glaciale.
->FRA|La Tarasca aveva sei zampe e un guscio di tartaruga. Santa Marta la ammansì cantando, e la portò in paese al guinzaglio.
->DEU|Sigfrido uccise il drago Fafnir e fece il bagno nel suo sangue: diventò invincibile. Tranne in un punto, dove si era posata una foglia.
+>RUS|Zmej Gorynych ha tre teste e sputa fuoco. Dobrynja lo combatté per tre giorni. Voleva arrendersi, ma una voce gli disse: ancora tre ore.
+>CHE|Nel 1420 un contadino vide un drago volare verso il monte Pilatus e perdere una pietra. Per secoli la usarono come medicina: è ancora in un museo di Lucerna.
+>AUT|A Klagenfurt una fontana ricorda il drago della città. La testa, pare, fu copiata da un cranio trovato nel 1335: era di un rinoceronte lanoso.
+>FRA|La Tarasca aveva sei zampe e il guscio di una tartaruga. Santa Marta la calmò, la legò con la sua cintura e la portò in paese.
+>DEU|Sigfrido uccise un drago e fece il bagno nel suo sangue: diventò invincibile. Tranne in un punto, dove si era posata una foglia.
 >GBR|Il drago rosso è sulla bandiera del Galles. La leggenda dice che combatté sottoterra contro uno bianco, e che vinse.
 >IRL|Oilliphéist era un serpente così grande che scappando da san Patrizio scavò il fiume Shannon.
 >NOR|Il serpente Jörmungandr circonda tutto il mondo e si morde la coda. I vichinghi mettevano teste di drago sulle navi.
->EGY|Apep è il serpente del buio: ogni notte prova a mangiarsi il Sole. Se ogni mattina fa giorno, è perché ha perso.
->TUN|I soldati romani raccontarono di un serpente lungo 35 metri, vicino a un fiume. Lo uccisero con le catapulte.
->MAR|Si racconta di draghi enormi, coperti d'erba come colline, che dormono nel sud del paese.
->ETH|Arwe era un re serpente che pretendeva una ragazza in dono. Lo avvelenò un uomo, che diventò re: sua figlia era la regina di Saba.
->NGA|Oshunmare è il serpente arcobaleno: dopo la pioggia riporta l'acqua in cielo. Lo raccontano gli Yoruba.
->GMB|Il Ninki Nanka vive nelle paludi, e chi lo vede muore presto. Nel 2006 arrivò perfino una spedizione inglese a cercarlo.
->BEN|Ayida Wedo è il serpente arcobaleno, e tiene su il cielo insieme al marito Damballa. Con gli schiavi arrivarono fino ad Haiti.
->COD|Il mokele-mbembe vive nelle paludi del Congo. Chi lo descrive disegna quasi un dinosauro.
->ZAF|Il Grootslang è mezzo elefante e mezzo serpente. Abita una grotta piena di diamanti, e non vuole visite.
->LSO|I Nanabolele vivono sott'acqua e di notte brillano. Una ragazza li sfidò per portare una pelle luminosa a suo fratello.
+>EGY|Apep è il serpente del buio: ogni notte prova a fermare il Sole. Se ogni mattina fa giorno, è perché ha perso.
+>TUN|I Romani raccontarono di un serpente lungo 35 metri, vicino a un fiume. Lo uccisero con le macchine da assedio, e la pelle finì a Roma.
+>MAR|Si racconta di draghi enormi, coperti di piante, nel sud del paese.
+>ETH|Arwe era un re serpente che pretendeva ragazze e bestiame. Lo avvelenò un uomo, che diventò re: sua figlia era la regina di Saba.
+>NGA|Oshunmare è il serpente dell'arcobaleno, e si morde la coda. Lo raccontano gli Yoruba.
+>GMB|Il Ninki Nanka vive nelle paludi, e chi lo guarda muore: per questo si porta uno specchio. Nel 2006 arrivò perfino una spedizione inglese a cercarlo.
+>BEN|Ayida Wedo è il serpente arcobaleno, e con il marito Damballa tiene insieme la terra e il cielo. Con gli schiavi arrivarono fino ad Haiti.
+>COD|Il mokele-mbembe vive nel bacino del Congo. Chi lo descrive disegna quasi un dinosauro.
+>ZAF|Il Grootslang era troppo forte, così gli dèi lo divisero in due: elefanti e pitoni. Uno però scappò, e vive in una grotta piena di diamanti.
+>LSO|I Nanabolele vivono sott'acqua e di notte brillano. Una ragazza ne uccise alcuni: i suoi fratelli volevano vestiti luminosi.
 >ZMB|Nyami Nyami ha il corpo di serpente e la testa di pesce. Quando costruirono la diga di Kariba si arrabbiò, e arrivarono due alluvioni.
->NAM|Nel deserto, negli anni Quaranta, un ragazzo giurò di aver visto un serpente con le ali rotolare giù da una collina.
->NZL|I taniwha dei Maori scavano fiumi e porti. Quello di Wellington, si racconta, è nato così: due di loro volevano uscire dal lago.
->AUS|Il Serpente Arcobaleno, strisciando, ha creato fiumi e montagne. Gli aborigeni lo dipingono da migliaia di anni.
->USA|Il Piasa aveva corna, ali e una coda lunghissima. Era dipinto su una roccia sopra il Mississippi, e spaventò i primi esploratori.
+>NAM|Si parla di un serpente enorme con le ali di pipistrello, visto nel 1942 e nel 1988. Trovarono anche il teschio: era il bacino di uno struzzo.
+>NZL|I taniwha dei Maori scavano fiumi e porti. Quello di Wellington, si racconta, lo scavarono in due: uno di loro oggi è una collina.
+>AUS|Il Serpente Arcobaleno, muovendosi, ha creato fiumi e montagne. Gli aborigeni lo dipingono sulle rocce.
+>USA|Il Piasa era dipinto su una roccia sopra il Mississippi. Nel 1673 spaventò i primi esploratori: corna di cervo, occhi rossi, e una coda che girava intorno a tutto il corpo.
 >MEX|Quetzalcoatl è il serpente con le piume, e agli uomini regalò il cacao. Le sue piramidi si visitano ancora.
 >BRA|Il Boitatá è un serpente di fuoco che protegge i campi da chi li brucia. È fatto di tutti gli occhi che ha mangiato.
 >PRY|Teju Jagua è una lucertola enorme con sette teste di cane. Però mangia solo frutta e miele.
->PER|Amaru è un serpente con le ali che esce dai laghi e porta i terremoti. Lo raccontavano gli Inca.
+>PER|Amaru è un serpente enorme che vive sottoterra, in fondo ai laghi e ai fiumi. Per gli Inca c'entrava con i terremoti.
 >CHL|Due serpenti giganti litigarono: uno era il mare, l'altro la terra. Così, dicono i Mapuche, nacquero le isole del sud.
->SVN|Quattro draghi verdi fanno la guardia a un ponte di Lubiana. La leggenda dice che il drago della città lo uccise Giasone, quello del vello d'oro.
+>SVN|Quattro draghi fanno la guardia a un ponte di Lubiana. La leggenda dice che la città la fondò Giasone, quello del vello d'oro, dopo aver ucciso un drago.
 >ESP|Nelle Asturie il cuélebre fa la guardia ai tesori e alle fate. Più invecchia, più le sue scaglie diventano dure.
 >BTN|Nella sua lingua il paese si chiama Terra del Drago del Tuono, e un drago bianco è al centro della bandiera. I tuoni sono la sua voce.
 >GHA|Il serpente Bida faceva piovere oro, ma voleva una ragazza in cambio. Un fidanzato lo uccise: la testa, dicono, volò fino alla costa del Ghana.
->BGR|Il zmey è un drago buono, che difende i campi dalla grandine. A volte si innamora di una ragazza del villaggio.
->SRB|Lo zmaj è un drago che protegge i raccolti e porta fortuna. Tanti eroi, nei canti, sono figli suoi.
->CZE|Il drago di Brno mangiò una pelle piena di calce viva, bevve al fiume e scoppiò. In municipio lo si vede ancora: è un coccodrillo imbalsamato.
+>BGR|Il zmey è un drago buono, che difende i raccolti dal demone del maltempo. A volte si innamora di una ragazza del villaggio.
+>SRB|Lo zmaj è un drago che difende i raccolti: combatte a colpi di fulmine contro Ala, il demone del maltempo.
+>CZE|Il drago di Brno mangiò una pelle piena di calce viva, bevve e scoppiò. Nel vecchio municipio lo si vede ancora: è un coccodrillo impagliato di cinque metri.
 >KHM|I cambogiani dicono di discendere da una principessa serpente, figlia del re dei naga. I naga di pietra fanno da ringhiera ai ponti di Angkor.
->IDN|Il naga è un serpente con la corona, arrivato dalle leggende indiane. Custodisce le porte dei templi, a Giava e a Bali.
+>IDN|Il naga è un serpente gigante con la corona, a volte con le ali. Lo raccontano a Giava e a Bali.
 >MYS|Nel lago Chini, si racconta, vive un drago: Seri Gumum. In fondo ci sarebbe anche una città sommersa.
 >ROU|Il balaur ha tre, sette o dodici teste, e la sua saliva diventa pietre preziose. Lo batte sempre il bel giovane delle fiabe.
->EST|Il puuk è un draghetto domestico: vola come una scia di fuoco e ruba soldi e latte per il suo padrone.
->LVA|Il pūķis è un drago di casa: ruba ai vicini e porta tutto al padrone. In cambio vuole mangiare per primo.
->SWE|Il flogdrake è un drago senza zampe che attraversa il cielo di notte. Probabilmente erano stelle cadenti.
->ISL|Nel lago Lagarfljót una ragazza mise un vermiciattolo su un anello d'oro, per farlo crescere. Crebbe il verme: oggi, dicono, è lungo quanto il lago.
+>EST|Il puuk è un draghetto di casa: vola come una scia di fuoco, e porta al padrone quello che ruba.
+>LVA|Il pūķis ruba grano e ricchezze e li porta al padrone. In cambio vuole il primo boccone di ogni pasto: se si offende, brucia la casa.
+>SWE|Il flogdrake è un drago senza zampe che attraversa il cielo di notte. Sembra una stella cadente.
+>ISL|Nel lago Lagarfljót vive un verme gigante. Era piccolissimo, ma lo misero sopra dell'oro per farlo aumentare: crebbe il verme.
 >SLB|Hatuibwari è un serpente con le ali e la testa umana. Ha creato lui, raccontano, tutto ciò che vive.
->PRT|A Monção ogni anno san Giorgio combatte contro la Coca, una draghessa con le ruote. Se vince lui, il raccolto sarà buono.
+>PRT|A Monção ogni anno san Giorgio combatte contro la Coca, una draghessa. Se riesce a tagliarle le orecchie, il raccolto sarà buono.
 >GNB|È parente del Ninki Nanka del Gambia: qui il drago delle paludi lo chiamano Ninimini.
+>GEO|Il vello d'oro era qui, nell'antica Colchide. Gli faceva la guardia un drago che non dormiva mai.
+>THA|Il Phaya Naga vive nel Mekong. Certe notti dal fiume salgono palle di luce: per la gente le fa lui. Dal 2022 è un simbolo nazionale.
+>LAO|Il naga vive nel Mekong e protegge la capitale, Vientiane. Lo si vede scolpito in tutto il paese.
+>GTM|Q'uq'umatz è il serpente con le piume dei Maya. Nel loro libro sacro è lui che crea il mondo.
+>CAN|Gaasyendietha vive in fondo al lago Ontario. Attraversa il cielo su una scia di fuoco: lo chiamano drago meteora.
+>UKR|Un eroe attaccò un drago a un aratro gigante. Il solco, si racconta, si vede ancora: sono i Valli del Serpente, lunghi muri di terra antichissimi.
+>BEL|A Mons ogni anno san Giorgio combatte contro un drago lungo dieci metri. La gente cerca di strappargli i peli della coda: portano fortuna.
+>SYR|Sulle tavolette di Ugarit c'è Lotan, il serpente con sette teste. Lo sconfisse il dio della tempesta.
+>ISR|Il Leviatano è il mostro marino della Bibbia. Nei racconti ebraici, alla fine del mondo, sarà servito a cena ai giusti.
+>LBY|La storia di san Giorgio e il drago, nel libro che la rese famosa, si svolge in Libia: il drago mangiava due pecore al giorno, poi volle i ragazzi.
+>ZWE|Nyami Nyami vive nello Zambesi: corpo di serpente e testa di pesce. La gente ne porta uno al collo, come portafortuna.
+>GIN|È parente del Ninki Nanka del Gambia: qui il drago dei fiumi lo chiamano Ninimini.
+>HTI|Damballa e Ayida Wedo sono due serpenti sposati, arrivati dall'Africa con gli schiavi. Lei è l'arcobaleno.
+>MKD|Lo zmev delle fiabe è intelligentissimo e ha gli occhi che ipnotizzano.
+<HRV|A Zagabria c'è una società che si chiama Fratelli del Drago Croato, nata nel 1905. Ma si occupa di storia, non di leggende.
 @ms-atlantide|strano|r|dove qualcuno ha cercato Atlantide|Contano le teorie più famose. Gli scienziati non ne credono nessuna.|Di Atlantide parlò solo Platone: un'isola ricchissima inghiottita dal mare in un giorno e una notte.|GRC *CYP ITA *MLT TUR ESP PRT *CPV *MAR *MRT GBR IRL DNK SWE *BOL *IDN *BHS DEU *CUB *UKR|Wikipedia, Location hypotheses of Atlantis
 >GRC|L'isola di Santorini esplose circa 3.600 anni fa, e un'intera città finì sotto la cenere. Per molti il ricordo di Atlantide nasce lì.
 >CYP|Un architetto americano disse di aver visto le mura di Atlantide sul fondo del mare, vicino a Cipro. Per i geologi sono pieghe naturali della roccia.
