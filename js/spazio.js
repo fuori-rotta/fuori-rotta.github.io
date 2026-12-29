@@ -1,7 +1,7 @@
 // Il volo del giorno: i punti della sfida decidono fin dove arriva il razzo. Ogni giorno si riparte dalla Terra.
-import*as Volo from'./volo.js?v=88';
-import{SISTEMA,CIELO}from'../dati/tappe.js?v=88';
-import{RACCONTI,TIPI}from'../dati/racconti.js?v=88';
+import*as Volo from'./volo.js?v=89';
+import{SISTEMA,CIELO}from'../dati/tappe.js?v=89';
+import{RACCONTI,TIPI}from'../dati/racconti.js?v=89';
 const AL=9.461e12; // un anno luce in km
 // tutte le tappe: nome, "hai superato...", "sei arrivato...", distanza dalla Terra in km (per i pianeti: circa la più breve possibile), che posto è
 const POSTI={
@@ -87,11 +87,13 @@ const DISI={razzo:RAZZO,terra_:palla('#1d86bd','<path d="M24 30C36 18 48 24 46 3
 const disegno=d=>`<svg viewBox="-4 -4 108 108" fill="none" stroke="${C}" stroke-width="4" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 // le 24 tappe principali stanno in una sola immagine piccola, le altre hanno la loro
 const FOGLIO=['terra',...Object.keys(POSTI).slice(1)];
-export const icona=id=>{const k=FOGLIO.indexOf(/^rampa|^casa/.test(id)?'terra':id);if(k>=0)return`<i class="ritratto" style="background-position:${k%6*20}% ${(k/6|0)*100/3}%"></i>`;const t=/^[sc]\d/.test(id)&&tutte.find(t=>t.id==id);return t?`<i class="ritratto${t.r[0]=='c'?' luce':''}" style="background:url(img/${t.r}.webp?v=88) center/100%"></i>`:disegno(DISI[id])};
+export const icona=id=>{const k=FOGLIO.indexOf(/^rampa|^casa/.test(id)?'terra':id);if(k>=0)return`<i class="ritratto" style="background-position:${k%6*20}% ${(k/6|0)*100/3}%"></i>`;const t=/^[sc]\d/.test(id)&&tutte.find(t=>t.id==id);return t?`<i class="ritratto${t.r[0]=='c'?' luce':''}" style="background:url(img/${t.r}.webp?v=89) center/100%"></i>`:disegno(DISI[id])};
 
 // --- il volo: la scena e' in volo.js, qui si dice solo da dove a dove ---
 const cielo=()=>document.getElementById('volo'),scritta=km=>x=>misura(km(x),3);
 export const ferma=()=>Volo.ferma(cielo());
+// il decollo dal paese scelto: il razzo parte sempre dalla Terra e arriva ai punti di oggi. lancio: {l, voci, scritta, mondo, inquadra}
+export const decolla=(punti,area,arrivato,lancio)=>Volo.vola({V:cielo(),tappe:TAPPE,da:0,fine:posto(punti),testo:scritta(km),area,arrivato,lancio});
 // area(): rettangolo libero dove la scena si sistema quando compare la scheda
 // ruota: {l, voci, da, a, su} fa girare la roulette nella stessa scena, prima della partenza
 // il volo del giorno. da: punti che aveva gia' (il razzo riparte da li'). Riaprendo un risultato (subito) il razzo e' gia' fermo alla tappa
