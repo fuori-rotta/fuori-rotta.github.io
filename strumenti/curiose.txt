@@ -29093,3 +29093,133 @@
 <IRQ|Da Baghdad il califfo Harun al-Rashid gli mandò un elefante, Abul-Abbas. Arrivò ad Aquisgrana nell'802.
 <TUN|Dalla costa della Tunisia, forse, partì per nave l'elefante che gli regalò il califfo di Baghdad.
 <DNK|In Danimarca si rifugiava Vitichindo, il capo dei Sassoni che si era ribellato a Carlo Magno.
+@ms-salita|strano|t|dove c'è una strada in cui le auto sembrano salire da sole|Contano le strade elencate da Wikipedia.|È un'illusione. La strada scende piano, ma le colline intorno ingannano l'occhio e sembra una salita. Così un'auto in folle pare andare in su da sola.|ITA USA CAN GBR AUS IND BRA MEX IRL FRA DEU GRC ESP POL PRT JPN KOR CHN ARG CHL TUR ZAF PHL IDN DOM CRI ISR CZE DNK SWE *GTM *HND *SLV *PAN *URY *ROU *SRB *SVK *THA *MYS *ARM *AZE *GEO *BRB *BLZ *CYP *IRQ *JOR *KEN *LBN *LBY *LTU *MDA *OMN *SAU *TTO *UZB|Wikipedia, List of gravity hills
+>ITA|La più famosa è vicino a Roma, tra Ariccia e Rocca di Papa: il tratto in discesa è chiuso dentro una lunga salita. Ce n'è una anche in Trentino, a Montagnaga.
+>USA|In Florida la chiamano Spook Hill, la collina dei fantasmi. Nel Michigan le auto sembrano rotolare verso una chiesa: dicono che attiri i peccatori.
+>CAN|La Magnetic Hill di Moncton è una delle più conosciute al mondo. Un chilometro di strada sterrata è diventato un'attrazione, con tanto di zoo vicino.
+>GBR|In Scozia c'è l'Electric Brae: pensavano che fosse l'elettricità a tirare su le macchine. Il generale Eisenhower ci portava gli ospiti.
+>AUS|A Orroroo, nel sud, c'è una "collina magnetica" con il suo cartello. Un'altra è a Hanging Rock, e a Brisbane c'è la collina dei fantasmi.
+>IND|In Ladakh, sulla strada per Leh, un cartello indica la "collina magnetica". Le auto sembrano salire da sole, ma stanno scendendo.
+>BRA|A Belo Horizonte è una via in piena città. La chiamano Rua do Amendoim, la via della nocciolina.
+>MEX|Vicino a Comala c'è la "zona magica", dove le auto sembrano salire da sole. A Puebla il punto giusto si chiama Punto Marconi.
+>IRL|Vicino a Dundalk c'è la Magic Hill, la collina magica. Ce n'è una anche sui monti Comeragh, sulla strada per le cascate di Mahon.
+>FRA|In Borgogna una di queste strade si chiama "la salita che scende". Nella Loira c'è la "strada magica" di Les Noës.
+>DEU|A Essen basta fermarsi all'incrocio che porta all'ostello della gioventù. La strada sembra salire, e invece scende.
+>GRC|Sul monte Pangeo, salendo verso un monastero, per una quarantina di metri l'auto pare andare in su da sola, verso i monaci. Il punto è segnato sull'asfalto.
+>ESP|Vicino al Moncayo c'è la "salita magica". Altre due strade che ingannano gli occhi sono a Ronda e a Crevillente.
+>POL|A Karpacz, in montagna, una pietra segna il punto dell'"anomalia della gravità". È diventata un'attrazione per i turisti.
+>PRT|A Braga il punto è dietro il santuario del Bom Jesus. A un incrocio due strade scendono, ma una sembra proprio salire.
+>JPN|A Kume-jima, un'isola di Okinawa, la chiamano "la discesa dei fantasmi". Ce n'è un'altra con lo stesso soprannome a Fukuoka.
+>KOR|Sull'isola di Jeju c'è la "strada misteriosa". Il suo nome coreano viene dai dokkaebi, i folletti dispettosi delle fiabe.
+>CHN|Vicino a Shenyang c'è la "strana discesa", lunga 80 metri. Si trova dentro un villaggio turistico.
+>ARG|Appena fuori Tandil c'è "el camino misterioso", la strada misteriosa. Altre due sono in Patagonia e nel nord, a Jujuy.
+>CHL|Ce n'è una perfino sull'Isola di Pasqua, vicino alla spiaggia di Anakena. Un'altra, vicino a Jahuel, è segnata da un grande albero.
+>TUR|A Erzurum c'è la "strada misteriosa". Vicino a Bursa, invece, capita anche su una stradina degli impianti da sci.
+>ZAF|Vicino a Città del Capo c'è Spook Hill, la collina dei fantasmi. A Heidelberg c'è "il ponte dei fantasmi".
+>PHL|A Los Baños succede sulle pendici del monte Makiling. Ce n'è un'altra sull'isola di Negros.
+>IDN|Succede sul Kelud, che è un vulcano, nell'isola di Giava. Ce n'è una anche a Sumatra, vicino ad Aceh.
+>DOM|C'è una cittadina che si chiama Polo, e la sua strada la chiamano "il Polo Magnetico". Ma la calamita non c'entra: è un'illusione.
+>CRI|Si chiama "la cuesta magnética", la salita magnetica. È sulla strada tra Bijagua e Upala, nel nord.
+>ISR|A Gerusalemme c'è la "strada incantata", nel quartiere di Jabel Mukaber. Un'altra è a nord, vicino ad Amuka.
+>CZE|Ce n'è una vicino al villaggio di Kačerov e un'altra vicino a Moravská Třebová, nel punto dove una strada si stacca dall'altra.
+>DNK|È sull'isola di Bornholm e si chiama Magnetbakken, la collina magnetica.
+>SWE|Si chiama Trollvägen, la strada dei troll. È vicino a Idre, tra le montagne.
+>GTM|Si chiama "Paso Misterioso", passaggio misterioso. È sulla strada per San Lucas Tolimán.
+>HND|Ce ne sono due. Una è nella città di Comayagua, in via Il Vulcano; l'altra appena fuori da Toyós.
+>SLV|È a Salcoatitán, su una strada turistica che si chiama Ruta de las Flores, la via dei fiori.
+>PAN|È sulla strada tra Cerro Punta e un paese che si chiama Volcán, nella provincia di Chiriquí.
+>URY|È sulla costa, a Cumbres de la Ballena: vuol dire "cime della balena".
+>ROU|È nel Maramureș, sulla strada tra Budești e Cavnic. Le auto in folle sembrano andare in su.
+>SRB|È sul monte Radan, nel villaggio di Ivanje, vicino a Kuršumlija.
+>SVK|È sulla strada tra due villaggi, Lipovce e Lačnov.
+>THA|La chiamano Magic Hill. È sulla strada tra Tak e Mae Sot, che fa parte di una lunga autostrada attraverso l'Asia.
+>MYS|È nel Borneo, sulla strada tra Kimanis e Keningau. Un'auto in folle sembra risalire la montagna.
+>ARM|È sul monte Aragats, lungo la strada che porta al lago Kari.
+>AZE|È tra la città di Ganja e il lago Goygol. L'auto si lascia in folle e sembra salire da sola.
+>GEO|Non bisogna nemmeno uscire dalla capitale: a Tbilisi c'è una "collina magica".
+>BRB|È a Morgan Lewis, nella zona di Saint Andrew. Anche una piccola isola ha la sua salita che inganna.
+>BLZ|La "collina magnetica" è su una strada dal nome bellissimo: Hummingbird Highway, l'autostrada del colibrì.
+>CYP|È vicino a Pafo, sulla strada che da Droushia scende verso Polis.
+>IRQ|È a Koy Sanjaq, sulla strada che porta a un albergo.
+>JOR|È sulla strada che va dal monte Nebo al Mar Morto.
+>KEN|È sulla collina di Kituluni, a 12 chilometri da Machakos.
+>LBN|È su una strada vicino ad Hamat. Sembra una salita, invece è una discesa leggera.
+>LBY|È nel distretto di Giafara, vicino a una piccola città.
+>LTU|È una stradina di servizio, accanto alla centrale elettrica di Kruonis.
+>MDA|È vicino a Orhei, a due passi dall'autostrada.
+>OMN|È vicino a Salalah, nel sud. Il cartello dice "Anti-Gravity Point", il punto senza gravità.
+>SAU|È vicino a Medina, nella Valle dei Jinn. I jinn sono gli spiriti: il nome l'hanno dato le guide e i turisti.
+>TTO|La "strada magnetica" è sulla costa nord di Trinidad, vicino alla baia di Maracas.
+>UZB|È vicino a Boysun, nel sud. Anche qui un'auto in folle sembra salire.
+@ms-pioggia|strano|t|dove si racconta che siano piovuti animali dal cielo|Pesci, rane, ragni, uccelli... Contano i casi raccontati da Wikipedia.|Succede da secoli: dopo un temporale si trovano pesci o rane per terra. Forse li porta una tromba d'aria. Altre volte li lasciano cadere gli uccelli.|HND USA GBR FRA AUS IND ITA ESP JPN GRC BRA MEX CAN CHN ARG SWE *SGP *PHL *LKA *NOR *BEL *HUN *URY *NGA *ETH *NPL|Wikipedia, Rain of animals (inglese, spagnolo, francese)
+>HND|A Yoro capita ogni anno: dopo i primi grandi temporali si trovano pesci per terra. Dal 1998 gli fanno pure una festa, con sfilata e carnevale.
+>USA|Nel 2021 a Texarkana, in Texas, si trovarono pesci dappertutto dopo un temporale. Erano un po' masticati: forse li avevano sputati degli uccelli in volo.
+>GBR|Nell'ottobre del 1987, in tre città inglesi vicine, tra cui Cheltenham, la gente raccontò di una pioggia di minuscole ranocchie rosa.
+>FRA|Nel 1836 due uomini a cavallo, vicino a Cahors, furono sorpresi da una pioggia di rospi. Quando scossero i mantelli ne caddero ancora.
+>AUS|A Lajamanu, un paese dell'interno, nel 2010 piovvero pesci per due giorni. A Goulburn, nel 2015, toccò ai ragni.
+>IND|Tra il 2008 e il 2016 si è parlato di pioggia di pesci almeno sei volte, dal Kerala al Gujarat.
+>ITA|Nel gennaio del 2011 a Faenza caddero dal cielo centinaia di tortore e piccioni.
+>ESP|Nel 1880 su Valencia piovvero quaglie. A Cadice, qualche anno prima, erano finite nel rancio dei soldati.
+>JPN|Nel giugno del 2009 in diversi paesi della zona di Ishikawa piovvero girini. Il mistero fu risolto: li avevano vomitati gli aironi.
+>GRC|Nel 2002 centinaia di pesciolini caddero su Korona, un villaggio di montagna. Ne parlò già Ateneo, un autore antico: una pioggia di pesci di tre giorni.
+>BRA|Nel febbraio del 2013, a Santo Antônio da Platina, sembrava che dal cielo piovessero ragni.
+>MEX|Nel settembre del 2017 a Tampico piovvero pesci. Nel 2022, nello stato di Chihuahua, caddero uccelli.
+>CAN|Il primo luglio del 1903 si parlò di una pioggia di pesci a Moose Jaw, in mezzo alle praterie, lontanissimo dal mare.
+>CHN|Nel giugno del 2018 a Qingdao, sul mare, piovvero polpi, stelle marine e conchiglie.
+>ARG|Nell'aprile del 2007, nella provincia di Salta, piovvero ragnetti.
+>SWE|Nel gennaio del 2011 a Falköping caddero dal cielo decine di uccelli. I veterinari li studiarono: erano morti per degli urti, non per una malattia.
+>SGP|Nel febbraio del 1861, dopo tre giorni di pioggia, le pozzanghere erano piene di pesci gatto. Uno studioso disse che ci erano arrivati strisciando.
+>PHL|Nel gennaio del 2012 a Loreto, sull'isola di Mindanao, si raccontò di una pioggia di pesci.
+>LKA|Nel 2014 piovvero pesci a Chilaw. Due anni prima, nel sud dell'isola, erano piovuti gamberetti.
+>NOR|Si racconta che nel 1578 sulla città di Bergen siano piovuti grossi topi gialli.
+>BEL|Nel 1625, a Tournai, si raccontò di una pioggia di rane.
+>HUN|Nel giugno del 2010 a Rákóczifalva piovvero ranocchie. In tre giorni capitò due volte.
+>URY|A Cabo Polonio, sulla costa, dal 2011 sono piovute rane due volte.
+>NGA|Nel maggio del 1993 a Ilorin si parlò di una pioggia di pesci.
+>ETH|Nel gennaio del 2016 a Dire Dawa, lontano dal mare, si raccontò di pesci caduti dal cielo.
+>NPL|Nel maggio del 1900 si raccontò di una pioggia di pesci nel Terai, la pianura ai piedi delle montagne.
+@gm-ali|sport|t|dove ha combattuto il pugile Muhammad Ali|Alle Olimpiadi o da professionista. Le esibizioni non contano.|Muhammad Ali, il pugile più famoso di tutti, fece 61 incontri da professionista. Ne vinse 56, e girò mezzo mondo per combattere.|USA ITA GBR COD PHL DEU CAN *JPN *IRL *CHE *IDN *MYS *BHS|Wikipedia, Muhammad Ali
+>USA|Era nato a Louisville, nel Kentucky. Nel 1971, al Madison Square Garden di New York, perse contro Joe Frazier: lo chiamarono "l'incontro del secolo".
+>ITA|A Roma, nel 1960, vinse l'oro alle Olimpiadi. Aveva 18 anni e si chiamava ancora Cassius Clay.
+>GBR|Nel 1966 a Londra batté Henry Cooper nello stadio dell'Arsenal, davanti a 46.000 persone.
+>COD|Nel 1974, a Kinshasa, Ali si riprese il titolo contro George Foreman, che non aveva mai perso. La gente gridava "Ali, bomaye": Ali, uccidilo.
+>PHL|Nel 1975, vicino a Manila, batté Joe Frazier in un caldo terribile. Poi disse: "È la cosa più vicina a morire che io conosca".
+>DEU|Nel 1976, a Monaco, mise al tappeto Richard Dunn. Fu l'ultimo avversario che riuscì a buttare giù.
+>CAN|Nel 1966 a Chicago l'incontro fu vietato, perché Ali aveva parlato contro la guerra in Vietnam. Allora si fece a Toronto, contro George Chuvalo.
+>JPN|Il primo aprile 1972, a Tokyo, Ali salì sul ring con il cartello del quinto round: era quando voleva vincere. Ce ne vollero quindici.
+>IRL|Nel 1972 batté Al "Blue" Lewis a Croke Park, a Dublino. Oggi un tunnel dello stadio porta il suo nome.
+>CHE|Combatté a Zurigo il 26 dicembre del 1971. Batté il tedesco Jürgen Blin al settimo round.
+>IDN|Nel 1973, a Giacarta, tra un round e l'altro Ali si fece intervistare da un giornalista della TV affacciato tra le corde.
+>MYS|Nel 1975, a Kuala Lumpur, Ali batté Joe Bugner in un gran caldo. È l'unico mondiale dei pesi massimi mai fatto in Malaysia.
+>BHS|Il suo ultimo incontro fu a Nassau, nel 1981. Mancava perfino la campana: ne usarono una da mucca. Ali perse e si ritirò.
+<AFG|Nel 2002 Ali andò a Kabul, ma come messaggero di pace delle Nazioni Unite.
+<VNM|Per non andare a combattere in Vietnam, Ali perse il titolo e restò fuori dal ring per più di tre anni.
+<BEL|Ali batté il belga Jean-Pierre Coopman nel 1976, ma a Porto Rico. Coopman raccontò di aver bevuto champagne durante l'incontro.
+<NLD|Ali batté l'olandese Rudie Lubbers nel 1973, ma in Indonesia.
+@ft-uva|feste|t|dove a Capodanno si mangiano dodici chicchi d'uva a mezzanotte|Freschi o secchi. In alcuni paesi lo fa solo una parte della gente.|Un chicco per ogni rintocco della mezzanotte: dodici, come i mesi dell'anno. L'usanza è nata in Spagna e porta fortuna.|ESP MEX PRT COL PER VEN ARG CHL *ECU *URY *BOL *CRI *GTM *SLV *HND *NIC *PAN *CUB *DOM *PHL *AND|Wikipedia, Twelve Grapes
+>ESP|Tutti guardano l'orologio della Puerta del Sol, a Madrid. Nel 1909 i contadini di Alicante avevano troppa uva, e l'usanza li aiutò a venderla.
+>MEX|A ogni chicco si esprime un desiderio. C'è anche chi scrive le cose brutte dell'anno su un foglio e lo brucia prima di mezzanotte.
+>PRT|Qui l'uva è secca: dodici uvette, una per ogni mese, e un desiderio per ciascuna. Il tutto con lo champagne.
+>COL|Chi vuole viaggiare, oltre a mangiare l'uva, fa il giro dell'isolato con una valigia. E la biancheria dev'essere gialla.
+>PER|Dodici chicchi, dodici desideri. A Capodanno ci si veste di giallo e si bruciano pupazzi che somigliano a personaggi famosi.
+>VEN|Uno scrittore, Andrés Eloy Blanco, ci ha fatto una poesia: "L'uva del tempo". La notte di Capodanno la ascoltano alla radio.
+>ARG|L'usanza è arrivata con gli emigrati spagnoli. Chi non trova l'uva usa uvetta, fragole o mirtilli.
+>CHL|Oltre ai dodici chicchi si mangiano lenticchie, si porta biancheria gialla e si gira per strada con la valigia.
+>ECU|Si mangia l'uva e si bruciano grandi pupazzi: è l'anno vecchio che se ne va. Gli uomini si vestono da vedove e chiedono soldi alle auto.
+>URY|A mezzanotte uva e fuochi. Nella parte vecchia di Montevideo, intanto, dagli uffici volano dalle finestre i calendari strappati.
+>BOL|Anche qui l'uva si mangia al ritmo dei dodici rintocchi, per avere dodici mesi fortunati.
+>CRI|Dodici chicchi, dodici desideri. Poi si corre in strada con la valigia: porta viaggi e avventure.
+>GTM|Un chicco a ogni rintocco, vestiti nuovi addosso. A mezzanotte in punto si accendono lunghe file di petardi.
+>SLV|Dodici chicchi, dodici desideri. A mezzanotte si bruciano i pupazzi dell'anno vecchio, e i più coraggiosi ci saltano sopra.
+>HND|Mangiare dodici chicchi d'uva è uno dei riti preferiti per avere fortuna: uno per ogni mese dell'anno.
+>NIC|Oltre all'uva c'è "il Viejo", il vecchio: un pupazzo grande come una persona, che a mezzanotte si brucia insieme alle cose brutte dell'anno.
+>PAN|L'uva a mezzanotte l'hanno portata gli spagnoli. Poi si bruciano pupazzi fatti come i personaggi di cui si è parlato durante l'anno.
+>CUB|L'usanza è spagnola, ma poi l'uva è mancata e in tanti l'hanno lasciata. A mezzanotte si butta fuori casa un secchio d'acqua.
+>DOM|A mezzanotte l'uva, un chicco a rintocco. Qualcuno butta anche un secchio d'acqua, per mandare via la sfortuna.
+>PHL|Tutto dev'essere rotondo, come le monete: l'uva, l'altra frutta, i pois sui vestiti. E a mezzanotte si salta, per diventare più alti.
+>AND|È a due passi dalla Spagna, e la mezzanotte si festeggia allo stesso modo: un chicco d'uva a ogni rintocco.
+<ITA|A Capodanno in Italia ci sono le lenticchie: sembrano monete, e promettono soldi.
+<BRA|Qualcuno mangia l'uva anche in Brasile, ma la vera usanza è vestirsi di bianco.
+<DNK|In Danimarca a mezzanotte si salta giù da una sedia: è un salto nell'anno nuovo.
+<GRC|In Grecia a mezzanotte si taglia una torta con dentro una moneta. Chi la trova avrà fortuna.
+<EST|In Estonia, a Capodanno, si dovrebbe mangiare sette, nove o dodici volte: sono numeri fortunati.

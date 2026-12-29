@@ -1754,3 +1754,5 @@
 @vs-gagarin
 >CUW|Dormì una notte in aeroporto, il 27 luglio 1961: il suo aereo si era fermato a fare il pieno fra Cuba e il Brasile. Ci ripassò al ritorno.
 +NLD|CUW|
+@ft-uva
+>PRI|A Porto Rico si mangiano dodici chicchi d'uva a mezzanotte. Qualcuno butta anche un secchio d'acqua in strada, per mandare via la sfortuna.
