@@ -2735,7 +2735,7 @@
 <SMR|La capitale è a circa 749 metri.
 <CMR|La capitale è a circa 726 metri.
 <SYR|La capitale è a circa 691 metri.
-@nu-capbassa|luoghi|r|che ha la capitale a non più di 5 metri sul mare||Sono le città che temono di più il mare che sale.|DNK KWT LKA CUB BGD MHL BHS USA DZA THA SUR MCO BRN MDV SGP ATG DMA DOM GUY PAN KNA TTO CPV DJI GAB GMB GIN GNB LBR SYC TUN FJI KIR WSM TON TUV VUT NLD AZE TWN|Wikipedia (en): List of capital cities by elevation
+@nu-capbassa|luoghi|r|che ha la capitale a non più di 5 metri sul mare||Le capitali a pochi metri sul mare sono quelle che temono di più l'acqua che sale.|DNK KWT LKA CUB BGD MHL BHS USA DZA THA SUR MCO BRN MDV SGP ATG DMA DOM GUY PAN KNA TTO CPV DJI GAB GMB GIN GNB LBR SYC TUN FJI KIR WSM TON TUV VUT NLD AZE TWN|Wikipedia (en): List of capital cities by elevation
 >DNK|La capitale è a circa 5 metri.
 >KWT|La capitale è a circa 5 metri.
 >LKA|La capitale è a circa 4 metri.
@@ -2924,7 +2924,7 @@
 >ARE|Gli induisti sono circa il 5%.
 <KNA|Gli induisti sono circa il 2%.
 <IDN|Gli induisti sono circa il 2%.
-@nu-affollati|strano|r|dove vivono più di 500 persone per chilometro quadrato|In Italia sono circa 200.|È come mettere più di tre persone in ogni campo da calcio.|BDI BGD BHR BRB KOR LBN MCO MDV MLT MUS NRU RWA SGP SMR VAT TWN|Dati del gioco (paesi.js)
+@nu-affollati|strano|r|dove vivono più di 500 persone per chilometro quadrato|In Italia sono circa 200.|Cinquecento persone per chilometro quadrato vuol dire più di tre persone in ogni campo da calcio.|BDI BGD BHR BRB KOR LBN MCO MDV MLT MUS NRU RWA SGP SMR VAT TWN|Dati del gioco (paesi.js)
 >BDI|Sono circa 517 per chilometro quadrato.
 >BGD|Sono circa 1.191 per chilometro quadrato.
 >BHR|Sono circa 2.096 per chilometro quadrato.
@@ -4066,12 +4066,12 @@
 >MAR|Passa vicino a Tangeri.
 >TUN|Passa vicino a Kairouan.
 >USA|Passa proprio da Santa Fe, nel New Mexico.
-@mo-merroma|luoghi|t|che si incontra andando dritti a nord o a sud da Roma|Senza contare i territori lontani.|È il meridiano di Roma, dal Polo Nord al Polo Sud.|COG COD *NAM CZE DEU NOR SWE DNK LBY AUT ITA NGA AGO *SMR CMR GAB NER|Natural Earth (mappa del gioco)
+@mo-merroma|luoghi|t|che si incontra andando dritti a nord o a sud da Roma|Senza contare i territori lontani.|Il meridiano di Roma va dal Polo Nord al Polo Sud.|COG COD *NAM CZE DEU NOR SWE DNK LBY AUT ITA NGA AGO *SMR CMR GAB NER|Natural Earth (mappa del gioco)
 >NAM|Passa vicino alla costa degli scheletri.
 >SWE|Passa nell'ovest del paese.
 >DNK|Passa vicino a Copenaghen.
 >SMR|San Marino è quasi esattamente a nord di Roma.
-@mo-mercairo|luoghi|t|che si incontra andando dritti a nord o a sud dal Cairo|Senza contare i territori lontani.|È il meridiano del Cairo, dal Mediterraneo al Sudafrica.|SSD TZA COD UKR BLR ZAF RUS *FIN TUR ZMB SDN ZWE MOZ *SWZ UGA EGY|Natural Earth (mappa del gioco)
+@mo-mercairo|luoghi|t|che si incontra andando dritti a nord o a sud dal Cairo|Senza contare i territori lontani.|Il meridiano del Cairo va dal Mediterraneo al Sudafrica.|SSD TZA COD UKR BLR ZAF RUS *FIN TUR ZMB SDN ZWE MOZ *SWZ UGA EGY|Natural Earth (mappa del gioco)
 >UKR|Passa vicino a Kiev.
 >FIN|Passa nell'est del paese.
 >SWZ|Lo attraversa da nord a sud.
@@ -4809,7 +4809,7 @@
 >TLS|È in Asia, vicino all'Australia: era una colonia portoghese.
 >GNQ|È ufficiale dal 2010, ma lo parlano in pochi.
 >STP|Le isole erano disabitate quando arrivarono i portoghesi.
-@al-shukran|parole|t|dove per dire grazie puoi dire "shukran"|Vale dove la lingua è ufficiale o usata dallo stato.|È arabo. Si scrive da destra a sinistra.|ARE BHR *COM DJI DZA EGY *ERI IRQ ISR JOR KWT LBN LBY MAR MRT OMN QAT SAU SDN *SOM SYR *TCD TUN YEM|mledoze/countries (lingue ufficiali)
+@al-shukran|parole|t|dove per dire grazie puoi dire "shukran"|Vale dove la lingua è ufficiale o usata dallo stato.|"Shukran" è arabo. Si scrive da destra a sinistra.|ARE BHR *COM DJI DZA EGY *ERI IRQ ISR JOR KWT LBN LBY MAR MRT OMN QAT SAU SDN *SOM SYR *TCD TUN YEM|mledoze/countries (lingue ufficiali)
 >TCD|È ufficiale insieme al francese.
 >COM|È ufficiale insieme al francese e al comoriano.
 >SOM|È ufficiale insieme al somalo.
@@ -16047,7 +16047,7 @@
 <VNM|Circa 4,3 tonnellate a testa in un anno.
 <GBR|Circa 4,2 tonnellate a testa in un anno.
 <UZB|Circa 4,1 tonnellate a testa in un anno.
-@da-co2poca|genio|t|dove ogni persona produce meno di mezza tonnellata di CO₂ l'anno|È il gas che scalda il pianeta.|È più o meno quanta ne produce un'auto in 3.000 km.|AFG BEN BFA BDI CMR CAF TCD COD ERI ETH GMB GIN GNB HTI KEN LSO LBR MDG MWI MLI MHL FSM MOZ NER RWA SLE SLB SOM SDN TZA TLS TGO UGA YEM|Banca Mondiale, World Development Indicators
+@da-co2poca|genio|t|dove ogni persona produce meno di mezza tonnellata di CO₂ l'anno|È il gas che scalda il pianeta.|Mezza tonnellata è più o meno quanta ne produce un'auto in 3.000 km.|AFG BEN BFA BDI CMR CAF TCD COD ERI ETH GMB GIN GNB HTI KEN LSO LBR MDG MWI MLI MHL FSM MOZ NER RWA SLE SLB SOM SDN TZA TLS TGO UGA YEM|Banca Mondiale, World Development Indicators
 >AFG|Circa 0,3 tonnellate a testa in un anno.
 >BEN|Circa 0,5 tonnellate a testa in un anno.
 >BFA|Circa 0,3 tonnellate a testa in un anno.
@@ -16511,7 +16511,7 @@
 <SLB|In un anno circa 2,3% in più.
 <GIN|In un anno circa 2,3% in più.
 <SEN|In un anno circa 2,3% in più.
-@da-acquapoca|luoghi|t|che ha pochissima acqua dolce propria: meno di 500 metri cubi a testa l'anno||È un decimo di quella che serve per vivere e coltivare comodi. Molti tolgono il sale all'acqua del mare.|DZA BHR BRB DJI EGY ISR JOR KEN KWT LBY MDV MLT MRT NER OMN PAK QAT SAU SGP SOM SDN SYR TUN TKM ARE UZB YEM|Banca Mondiale, World Development Indicators
+@da-acquapoca|luoghi|t|che ha pochissima acqua dolce propria: meno di 500 metri cubi a testa l'anno||Cinquecento metri cubi sono un decimo di quello che serve per vivere e coltivare comodi. Molti tolgono il sale all'acqua del mare.|DZA BHR BRB DJI EGY ISR JOR KEN KWT LBY MDV MLT MRT NER OMN PAK QAT SAU SGP SOM SDN SYR TUN TKM ARE UZB YEM|Banca Mondiale, World Development Indicators
 >DZA|Circa 250 metri cubi a testa ogni anno.
 >BHR|Circa 3 metri cubi a testa ogni anno.
 >BRB|Circa 280 metri cubi a testa ogni anno.
@@ -20433,18 +20433,18 @@
 >POL|Negozi: 2.
 @po-nedecathlon|sport|t|dove c'è un Decathlon||Il primo negozio aprì nel 1976 vicino a Lilla, in Francia.|CHN GBR ARG AUS BGD BEL BRA BGR CAN HRV CZE CHL COL CRI EST FRA DEU GRC HUN IND IDN IRL ISR ITA KAZ KEN LBN LTU MLT MEX NLD POL PRT PHL ROU SRB SGP SVN ESP TWN TUR UKR KHM EGY MYS THA VNM KOS MAR TUN SEN CIV|Wikipedia (en): Decathlon (retailer)
 @po-necarrefour|cibo|t|dove c'è o c'è stato un Carrefour||È francese: il nome vuol dire "incrocio", come quello dove aprì il primo negozio.|EGY TUN MAR DZA CIV ETH KEN CMR SEN UGA ZAF GAB MDG MUS COD ARM PAK MNG IRN IRQ ISR LBN SAU ARE TUR GRC ROU ESP BGR MCO BRA ARG FRA DOM JPN USA MEX ALB AUT BHR CHL CHN COL CYP CZE TWN DEU IND IDN ITA JOR KAZ KWT MYS MKD OMN PRT PHL RUS SGP SVK KOR CHE SYR THA GBR UZB VNM BEL POL|Wikipedia (en): Carrefour
-@po-papa1|feste|t|dove la festa del papà è il 19 marzo, come in Italia||È il giorno di San Giuseppe.|AND AGO BEL BOL HRV HND ITA LIE MOZ PRT ESP LBY KOS|Wikipedia (en): Father's Day
+@po-papa1|feste|t|dove la festa del papà è il 19 marzo, come in Italia||Il 19 marzo è San Giuseppe, il papà di Gesù.|AND AGO BEL BOL HRV HND ITA LIE MOZ PRT ESP LBY KOS|Wikipedia (en): Father's Day
 @po-papa2|feste|t|dove la festa del papà è la terza domenica di giugno||L'idea è nata negli Stati Uniti: la propose Sonora Dodd, cresciuta dal padre insieme a cinque fratelli.|AFG DZA ALB ATG ARG BHS BHR BGD BRB BLZ BIH BWA BRN BFA KHM CAN TCD CHL CHN COL COM CRI CUB CYP CZE DMA ECU SWZ ETH FRA GEO GHA GRC GUY HUN IND IRL CIV JAM JPN KAZ KEN KWT LAO MLI MDG MYS MDV MLT MUS MEX MAR NAM NLD NGA OMN PAK PAN PRY PER PHL QAT LCA VCT SAU SEN SGP SLE SVK SVN ZAF LKA SUR TZA TTO TUN TUR UGA UKR GBR USA VEN VNM ZMB ZWE|Wikipedia (en): Father's Day
 @po-mamma1|feste|t|dove la festa della mamma è la seconda domenica di maggio, come in Italia||La inventò l'americana Anna Jarvis nel 1908. Poi si pentì: era diventata troppo commerciale.|ATG AUS AUT BHS BGD BRB BEL BLZ BTN BWA BRA BRN CAN KHM CAF TCD CHL CHN COL COG HRV CUB CYP CZE DNK DMA ECU GNQ EST ETH FJI FIN GAB GMB DEU GHA GRC GRD GUY HND ISL IND ITA JAM JPN KEN LVA LBR LIE MYS MLT MMR NAM NLD NZL PAK PNG PER PHL KNA LCA VCT WSM SGP SVK ZAF LKA SUR CHE TWN TZA TON TTO TUR UGA UKR USA URY VNM VEN ZMB ZWE|Wikipedia (en): Mother's Day
 @po-mamma2|feste|t|dove la festa della mamma è il 21 marzo, primo giorno di primavera||L'idea partì dall'Egitto, negli anni Cinquanta.|BHR COM DJI EGY IRQ JOR KWT LBY LBN MRT OMN QAT SAU SOM SDN SYR ARE YEM|Wikipedia (en): Mother's Day
 @po-mamma3|feste|t|dove la festa della mamma è l'8 marzo, insieme alla festa della donna||Succede soprattutto nei paesi che facevano parte dell'Unione Sovietica o le erano vicini.|ALB ARM AZE BLR BIH BGR BDI BFA KAZ KOS LAO MDA MNE MKD RUS SRB TJK UZB VNM|Wikipedia (en): Mother's Day
 @po-bimbi1|feste|t|dove la festa dei bambini è il primo giugno||In molti paesi quel giorno i bambini entrano gratis ai musei e alle giostre.|ALB DZA AGO ARM AZE BLR BEN BGR BIH CHN KHM CZE TLS ECU EST ETH GEO GNB KAZ KOS KGZ LAO LVA MDA MNG MNE MOZ MMR NIC PRK MKD POL PRT ROU RUS STP SRB SVK SVN TJK TZA TKM UZB VNM YEM|Wikipedia (en): Children's Day
-@po-bimbi2|feste|t|dove la festa dei bambini è il 20 novembre||È il giorno in cui le Nazioni Unite approvarono i diritti dei bambini.|AZE CAN HRV CYP DNK EGY ETH FIN FRA GRC IRL ISR ITA KEN MYS NLD MKD PHL SRB SVN ZAF ESP SWE CHE TTO UKR ZMB|Wikipedia (en): Children's Day
+@po-bimbi2|feste|t|dove la festa dei bambini è il 20 novembre||Il 20 novembre è il giorno in cui le Nazioni Unite approvarono i diritti dei bambini.|AZE CAN HRV CYP DNK EGY ETH FIN FRA GRC IRL ISR ITA KEN MYS NLD MKD PHL SRB SVN ZAF ESP SWE CHE TTO UKR ZMB|Wikipedia (en): Children's Day
 @po-maestri5|feste|t|dove la festa degli insegnanti è il 5 ottobre|È la giornata mondiale degli insegnanti.|In Italia non è una vera festa: si va a scuola lo stesso.|AFG ARM AZE BHR BGD BEL BRA CMR CAN HRV EST GEO DEU JPN JOR KWT LVA LTU MDV MUS MDA MNG MMR NLD NGA MKD PAK PNG PRT QAT ROU RUS SAU SRB ZAF LKA ARE|Wikipedia (en): Teachers' Day
 @po-gesubambino|feste|t|dove i regali di Natale li porta, o li portava, Gesù Bambino||Prima di Babbo Natale era lui a portare i doni in gran parte d'Europa.|ARG AUT BEL COL CRI HRV CZE ECU FRA DEU HUN ITA LUX MEX NIC PAN POL PRT ROU SVK SVN CHE URY VEN|Wikipedia (en): List of Christmas and winter gift-bringers by country
 @po-n112|strano|t|dove in emergenza si può chiamare il 112, come in Italia||Il numero unico europeo funziona da qualunque telefono, anche senza credito.|AGO BEN BDI BFA CMR EGY GNQ GHA GNB KEN MUS MAR NGA RWA SYC ZAF TZA UGA ZMB ZWE BHS DOM VCT CRI CAN USA ARG COL ECU AFG BHR BTN TLS IND IDN IRQ JPN JOR KAZ KOR KWT KGZ LBN MYS OMN PHL QAT SGP LKA SYR TJK TUR ARM AUT AZE BEL BGR HRV CYP CZE DNK EST FIN FRA DEU GRC HUN ISL IRL ITA LVA LTU LUX MLT MDA MCO MNE MKD NOR POL PRT ROU RUS SMR SRB SVK SVN ESP SWE GBR VAT NRU NZL PNG VUT|Wikipedia (en): List of emergency telephone numbers
 @po-n911|strano|t|dove in emergenza si chiama il 911, come nei film||Fu usato la prima volta nel 1968, in Alabama.|ETH LBR KEN UGA ZMB ATG BHS NLD DOM GRD KNA LCA VCT TTO BLZ CRI SLV HND PAN CAN MEX USA ARG BOL ECU GUY PRY PER URY VEN IRQ JPN JOR MDV PHL SAU SGP TUR ARM DEU ISL PRT ROU GBR WSM FJI MHL FSM NZL PLW SLB TON TUV|Wikipedia (en): List of emergency telephone numbers
-@po-n999|strano|t|dove in emergenza si chiama il 999||È il numero di emergenza più vecchio del mondo: Londra, 1937.|BWA SWZ KEN MWI SYC SLE SOM SDN SSD ZMB ZWE ATG DMA LCA VCT TTO GEO BHR BGD LBN MYS MMR QAT SAU SGP ARE IRL POL GBR KIR NZL SLB TON TUV|Wikipedia (en): List of emergency telephone numbers
+@po-n999|strano|t|dove in emergenza si chiama il 999||Il 999 è il numero di emergenza più vecchio del mondo: Londra, 1937.|BWA SWZ KEN MWI SYC SLE SOM SDN SSD ZMB ZWE ATG DMA LCA VCT TTO GEO BHR BGD LBN MYS MMR QAT SAU SGP ARE IRL POL GBR KIR NZL SLB TON TUV|Wikipedia (en): List of emergency telephone numbers
 @po-n110|strano|r|dove la polizia si chiama con il 110||In Cina, in Giappone e in Germania i bambini lo imparano a memoria.|CIV MAR JAM GTM BOL SUR BTN CHN IDN IRN JPN PRK KOR LKA SYR AND DEU LVA NOR NRU PNG|Wikipedia (en): List of emergency telephone numbers
 @po-domenica|strano|t|dove la domenica si lavora e si va a scuola||In molti paesi musulmani il giorno di riposo è il venerdì.|AFG DZA BHR BGD DJI EGY IRN IRQ ISR JOR KWT LBY MDV NPL OMN QAT SAU SOM SDN SYR YEM|Wikipedia (en): Workweek and weekend
 >AFG|La settimana va da domenica a giovedì.
@@ -29011,3 +29011,85 @@
 >EST|I bambini andavano di casa in casa facendo un gran baccano: portava fortuna al raccolto. Oggi ci vanno cantando, vestiti di scuro.
 >LUX|A Vianden c'è il Miertchen, un corteo con le lanterne. Una volta l'11 novembre era festa in tutto il paese.
 >MLT|I bambini ricevono la "borsa di san Martino", piena di noci, castagne, fichi e un panino dolce.
+@ms-dama|strano|t|dove si racconta della Dama Bianca, il fantasma vestito di bianco|Contano i racconti riportati da Wikipedia.|È quasi sempre una ragazza morta per amore o tradita. Gira di notte vestita di bianco: in un castello, in un bosco o sul ciglio di una strada.|GBR DEU CZE USA CAN IRL NLD CHE BRA HUN *EST *PHL *RUS *SRB *THA|Wikipedia, White Lady
+>GBR|In Galles la Dama Bianca di Ogmore mostrò a un uomo una pentola d'oro: metà era per lui. Lui tornò a prendere anche il resto, e lei lo punì.
+>DEU|La Dama Bianca appariva nei castelli degli Hohenzollern, i re di Prussia. La vedevano prima di una disgrazia: a Berlino, nel 1598, poco prima che morisse il principe.
+>CZE|È Perchta, una nobile del Quattrocento maltrattata dal marito. Lui, in punto di morte, le chiese perdono; lei disse di no e lui la maledisse.
+>USA|A Dallas una ragazza bagnata fradicia chiede un passaggio vicino al lago. Durante il viaggio sparisce, e resta solo il sedile bagnato.
+>CAN|Vicino a Québec il fidanzato morì in battaglia. Lei si gettò nelle cascate di Montmorency con l'abito da sposa: una cascata lì accanto porta il suo nome.
+>IRL|A Charles Fort una sposa morì la notte delle nozze, dopo che suo padre le aveva ucciso il marito. Ogni anno, in quella notte, si sente un grido.
+>NLD|Quando si alza la nebbia, si dice che siano loro: le "witte wieven", le donne bianche. Alcune rapiscono i neonati, altre aiutano le mamme a partorire.
+>CHE|Vicino a Ginevra appare tra le rovine di un castello, soprattutto la vigilia di Natale. Era la moglie di un cavaliere, cacciata perché non aveva avuto un maschio.
+>BRA|La Dama Branca è pallida, in camicia da notte, e di solito non parla. Ogni tanto, però, racconta le sue disgrazie a chi la incontra.
+>HUN|È il fantasma di una ragazza morta di morte violenta, legata per sempre a un posto. A volte dicono che sia Erzsébet Báthory, la contessa sanguinaria.
+>EST|Si nascose nel castello di Haapsalu vestita da corista, per stare con un prete. Scoperta, fu murata viva. Appare alla finestra con la luna piena di agosto.
+>PHL|A Quezon City ferma i taxi di notte, in una strada alberata. Il tassista guarda nello specchietto e vede un volto insanguinato.
+>RUS|In Siberia una sposa maltrattata ballò otto giorni a un matrimonio, poi si uccise. Diventò uno spirito, con altre 350 ragazze: portano via i fidanzati.
+>SRB|È la Donna morta in bianco, che ferma le auto in abito da sposa. Nel 2011 due fratelli si travestirono da lei per scherzo, e arrivò la polizia.
+>THA|Una TV raccontò di alcuni ragazzi morti dopo essere passati davanti a una casa di Bangkok. Lì qualcuno aveva visto una donna in bianco.
+@cs-simpson|schermo|t|dove sono andati i Simpson|Basta uno della famiglia. Contano i viaggi negli episodi raccontati da Wikipedia.|In oltre trent'anni di puntate Homer e i suoi hanno girato mezzo mondo. Quasi sempre combinando un disastro.|USA AUS JPN GBR FRA ITA BRA CHN IND CAN IRL *TZA *ISR *CUB *ISL *PER *DNK *KOR *NLD|Wikipedia, The Simpsons; Bart vs. Australia; Blame It on Lisa; Thirty Minutes over Tokyo; Lost Verizon
+>USA|È casa loro: vivono a Springfield. Di città con quel nome ce ne sono tante, e il cartone non dice mai in quale stato sia la loro.
+>AUS|Bart fa una telefonata carissima a carico di un australiano. Per punizione il Parlamento vuole dargli un calcio con uno scarpone gigante.
+>JPN|Homer lancia via l'imperatore, scambiandolo per un lottatore di sumo. Poi, per pagarsi il ritorno, la famiglia partecipa a un quiz televisivo con prove umilianti.
+>GBR|A Londra li accoglie il primo ministro Tony Blair, quello vero, che ha doppiato sé stesso. Homer lo scambia per Mr. Bean.
+>FRA|Bart ci va in scambio scolastico, e finisce da due viticoltori che lo fanno lavorare come uno schiavo.
+>ITA|In un paesino della Toscana il sindaco è Telespalla Bob, il nemico di Bart. L'hanno eletto perché ha i piedi enormi, ottimi per pestare l'uva.
+>BRA|A Rio de Janeiro Homer viene rapito in taxi, e per liberarlo vogliono 50.000 dollari. In un'altra puntata torna in Brasile a fare l'arbitro ai Mondiali.
+>CHN|Selma vuole adottare una bambina, e Homer deve fingere di essere suo marito. Per rapire la piccola si traveste da Buddha d'oro.
+>IND|La centrale nucleare si trasferisce in India, e a dirigerla mandano Homer. Dopo una settimana si crede un dio.
+>CAN|Homer e il nonno ci vanno a comprare medicine da portare a casa di nascosto. Marge invece fa le Olimpiadi di Vancouver, nel curling.
+>IRL|Il nonno vuole bere un'ultima birra nel suo pub preferito. Il giorno dopo lui e Homer scoprono di averlo comprato, da ubriachi.
+>TZA|I Simpson vincono il viaggio grazie a una giraffa d'oro trovata in una scatola di biscotti vecchia di trent'anni. Homer fa subito arrabbiare un ippopotamo.
+>ISR|A Gerusalemme, con il gruppo di Ned Flanders, Homer si addormenta sul sepolcro di Gesù. Flanders, per la rabbia, si fa cacciare dalla chiesa.
+>CUB|Homer e il signor Burns ci portano un biglietto da mille miliardi di dollari. Fidel Castro chiede di vederlo, e se lo tiene.
+>ISL|Carl scappa in Islanda con i soldi vinti alla lotteria insieme agli amici. Homer, Boe e Lenny partono per riprenderseli.
+>PER|I Simpson seguono un uccellino che ha addosso il localizzatore di Bart, e arrivano fino a Machu Picchu. Al ritorno si dimenticano lì Maggie.
+>DNK|I Simpson portano il nonno a operarsi, perché gli ospedali sono gratis. Si trovano così bene che tutti, tranne Homer, vorrebbero restare.
+>KOR|Bart arriva ai Mondiali di videogiochi, a Seul. Homer visita un tempio, diventa saggio e fa saltare la corrente del torneo.
+>NLD|All'Aia invitano Krusty a ritirare un premio, ma è una trappola: vogliono processarlo. Homer e Bart cercano le prove per salvarlo.
+@ft-doni|feste|t|dove i regali delle feste li porta un personaggio insolito|Da soli non contano Babbo Natale, Gesù Bambino, san Nicola, i Re Magi e Nonno Gelo. Basta una regione.|Babbo Natale ha tanti colleghi: vecchiette, capre, folletti, giganti e perfino un corvo.|ITA ESP FRA DEU AUT NLD BEL FIN ISL SWE GRC JPN CZE CHE *SVK *HUN *SVN *AUS *CHL *DOM *HRV *IRN *POL *GBR|Wikipedia, List of Christmas and winter gift-bringers by country; Yule Lads; Befana; Tió de Nadal; Tante Arie; Amu Nowruz; Companions of Saint Nicholas
+>ITA|La Befana arriva a cavallo di una scopa la notte fra il 5 e il 6 gennaio. È tutta sporca di fuliggine, perché entra dal camino.
+>ESP|In Catalogna i regali li fa un tronco con la faccia dipinta. Per settimane i bambini gli danno da mangiare, poi lo prendono a bastonate finché non li sgancia.
+>FRA|Dalle parti di Montbéliard i doni li porta zia Arie, una fata vestita da contadina. Viaggia con la sua asina, che si chiama Marion.
+>DEU|In molte zone i regali li porta il Christkind, il Bambino Gesù. San Nicola invece gira con un aiutante che spaventa i bambini, il servo Ruprecht.
+>NLD|Sinterklaas arriva dalla Spagna su un battello a vapore, poi gira su un cavallo bianco. Quello di oggi si chiama Ozosnel, "così veloce".
+>AUT|San Nicola premia i bambini buoni. Quelli cattivi se li prende il Krampus: corna, lingua lunga, catene e un fascio di rami.
+>BEL|Sinterklaas, il san Nicola di chi parla olandese, sbarca ogni anno ad Anversa dal suo battello. Ad aspettarlo c'è il sindaco.
+>SVK|San Nicola passa il 6 dicembre, e non è mai solo: con lui ci sono un angelo e un diavolo.
+>HUN|San Nicola si porta dietro un krampusz, che ai bambini capricciosi lascia un mazzo di rametti.
+>SVN|Con san Nicola arriva il Parkelj, un diavolo parente del Krampus austriaco. I regali li portano anche Babbo Natale e Nonno Gelo.
+>FIN|Babbo Natale si chiama Joulupukki, che vuol dire "capra di Natale". Una volta era proprio una capra, e i regali li chiedeva.
+>ISL|Sono tredici fratelli dispettosi, figli di un'orchessa. Arrivano uno per notte e lasciano un regalo nella scarpa, o una patata marcia ai monelli.
+>SWE|Fino all'Ottocento i regali li portava la capra di Natale. Oggi tocca a un folletto, il tomte.
+>GRC|I regali li porta san Basilio, a Capodanno. In suo onore si mangia un dolce con dentro una moneta.
+>JPN|Il 2 gennaio arrivano nel cielo le Sette divinità della fortuna, su una nave piena di tesori.
+>CZE|San Nicola passa il 6 dicembre insieme a un angelo e a un diavolo. A Natale invece i regali li porta Gesù Bambino.
+>CHE|Samichlaus, cioè san Nicola, gira con un compagno, lo Schmutzli: il nome viene da "sporco". Nella parte italiana arriva anche la Befana.
+>AUS|A Warmun, una comunità aborigena dell'ovest, i regali li porta un corvo: si chiama Wangkarnal.
+>CHL|Si chiama Viejito Pascuero, "il vecchietto di Pasqua". In Cile infatti "Pascua" vuol dire anche Natale.
+>DOM|Oltre ai Re Magi c'è una donna anziana, la Vieja Belén: la "vecchia di Betlemme".
+>HRV|In Dalmazia e in Slavonia arriva santa Lucia, la sera prima della sua festa, il 13 dicembre.
+>IRN|A Capodanno, che cade in primavera, arriva zio Nowruz con i regali. Può incontrare sua moglie solo una volta l'anno.
+>POL|Dipende dalla zona. In alcune arriva Gwiazdor, "l'uomo della stella", mentre a Cracovia i regali li porta un angioletto.
+>GBR|In Galles Babbo Natale si chiama Siôn Corn, cioè "Gianni del camino".
+@vs-carlomagno|storia|r|dove comandò Carlo Magno|Il suo impero, tra il 768 e l'814. Valgono i paesi di oggi, anche se era suo solo un pezzo.|Re dei Franchi e poi imperatore, mise insieme mezza Europa. I suoi nipoti se la divisero in tre.|FRA DEU ITA BEL NLD CHE AUT ESP LUX VAT *AND *SVN *HUN *HRV *LIE *MCO *SMR|Wikipedia, Charlemagne; Carolingian Empire; Abul-Abbas; Pannonian Avars; Placitum of Riziano; Untersberg
+>FRA|Carlo era il re dei Franchi, il popolo che ha dato il nome alla Francia. Dove sia nato, però, non lo sa nessuno.
+>DEU|La capitale di Carlo era Aquisgrana, dove è sepolto. Lì teneva anche un elefante, Abul-Abbas, regalo del califfo di Baghdad.
+>ITA|Nel 774 Carlo sconfisse i Longobardi e si prese il loro regno. Nell'801 sbarcò a Portovenere il suo elefante, che passò l'inverno a Vercelli.
+>BEL|Carlo visse almeno quindici anni a Herstal, vicino a Liegi, prima di scegliere Aquisgrana. C'è chi dice che sia anche nato lì.
+>NLD|Una parte era già terra dei Franchi, il popolo di Carlo, molto prima di lui. E la sua capitale, Aquisgrana, è a due passi dal confine.
+>CHE|A Zurigo si racconta che il cavallo di Carlo si inginocchiò sulle tombe dei santi patroni. Così lui fece costruire lì una grande chiesa.
+>AUT|La leggenda dice che Carlo dorma dentro una montagna, l'Untersberg. Ogni cento anni si sveglia: se i corvi volano ancora, si riaddormenta.
+>ESP|A Roncisvalle, nel 778, i Baschi attaccarono l'esercito di Carlo sui Pirenei. Nell'801 suo figlio conquistò Barcellona.
+>LUX|Era terra dei Franchi. La grande abbazia di Echternach era protetta dalla famiglia di Carlo.
+>VAT|A Roma, il giorno di Natale dell'800, papa Leone III incoronò Carlo imperatore. In Occidente non ce n'era uno da più di trecento anni.
+>AND|L'inno nazionale comincia così: "Il grande Carlo Magno, mio padre". La tradizione dice che fu lui a creare Andorra.
+>SVN|Vicino a Capodistria, verso l'804, gli inviati di Carlo ascoltarono le proteste della gente contro il duca. Tra i motivi c'era il diritto di pescare.
+>HUN|Qui comandavano gli Àvari. Pipino, figlio di Carlo Magno, prese la loro fortezza, "l'Anello", dove tenevano i tesori di tante guerre.
+>HRV|Carlo si contese l'Istria con l'imperatore di Costantinopoli. Alla fine fecero pace, e Carlo rinunciò a Venezia.
+>LIE|Faceva parte della Rezia, che entrò nell'impero di Carlo Magno e fu divisa in contee.
+>MCO|Era un pezzetto di costa dentro l'impero di Carlo, che andava dalla Catalogna fino all'Italia centrale.
+>SMR|Era in mezzo alle terre dei Longobardi. Quando Carlo li sconfisse, nel 774, anche il monte Titano finì nella sua zona.
+<IRQ|Da Baghdad il califfo Harun al-Rashid gli mandò un elefante, Abul-Abbas. Arrivò ad Aquisgrana nell'802.
+<TUN|Dalla costa della Tunisia, forse, partì per nave l'elefante che gli regalò il califfo di Baghdad.
+<DNK|In Danimarca si rifugiava Vitichindo, il capo dei Sassoni che si era ribellato a Carlo Magno.
