@@ -25853,17 +25853,17 @@
 >SWE|A metà del Novecento era quasi scomparsa: resisteva solo in Dalarna. L'hanno ricostruita guardando quelle dei musei.
 >ITA|È la zampogna. A Natale gli zampognari scendevano dai monti del Sud e suonavano davanti ai presepi: "Tu scendi dalle stelle" imita la loro musica.
 >MLT|Si chiama żaqq, che in maltese vuol dire pancia, o sacco.
->BGR|Sui monti Rodopi suonano in cento insieme, con una cornamusa dal suono molto basso. Una canzone di queste montagne viaggia nello spazio sulle Voyager.
+>BGR|Sui monti Rodopi si suona la kaba gaida, una cornamusa grande dal suono molto basso. Una canzone di queste montagne viaggia nello spazio sulle Voyager.
 >GRC|Sulle isole si chiama tsampouna, e a Ikaria la suonano ancora alle feste. A Creta c'è una versione tutta sua, l'askomandoura.
->MKD|La gaida ha la sacca di pelle di capra o di pecora. Accompagna le danze in cerchio, tenendosi per mano.
+>MKD|La gaida ha la sacca di pelle di capra o di pecora. Accompagna le danze tradizionali.
 >CZE|In Boemia le cornamuse finiscono con una testa di capra scolpita. A Strakonice si trovano ogni due anni suonatori da tutto il mondo.
->DEU|Si chiama Dudelsack. La disegnò anche Dürer, più di 500 anni fa. Oggi la usano i gruppi di rock medievale.
+>DEU|In Germania si chiama Dudelsack. I gruppi di musica medievale ne usano una rifatta guardando i disegni di quel tempo.
 >ARM|Si chiama parkapzuk ed è di pelle di pecora o di agnello. Le canne migliori sono di legno di albicocco, come il flauto armeno.
 >ROU|Si chiama cimpoi. La pelle di capra si toglie tutta intera, come un calzino, e la lana resta quasi sempre dentro.
 >HUN|La duda ha spesso una testa di capra intagliata. Una vecchia canzone dice che la pelle migliore per farla è quella dei cani dell'inferno.
 >POL|Nella regione di Poznań la suonano ancora, insieme al violino. Sui monti del sud ce n'è un'altra, dei pastori.
 >HRV|In Istria e in Dalmazia ha due canne in un solo pezzo di legno. Il suo nome, mih, vuol dire otre.
->ALB|Nel sud e nell'est del paese si suona la gajde, una cornamusa con una canna lunga che tiene sempre la stessa nota.
+>ALB|In Albania si suona la gajde. Ha due canne: una fa la melodia, l'altra tiene sempre la stessa nota.
 >SRB|Si chiama gajde. Ne esistono di tipi diversi da una regione all'altra.
 >SVK|Si chiama gajdy e dal 2015 è nella lista UNESCO del patrimonio immateriale.
 >BLR|Si chiama duda, oppure mutsianka.
@@ -25871,12 +25871,12 @@
 >UKR|Si chiama duda. Sui Carpazi la suonano i montanari, gli hutsuli.
 >FRA|Ne ha più di una dozzina, una per regione. Alla corte di Versailles c'era una versione di lusso, in seta e avorio.
 >ESP|La gaita è lo strumento della Galizia e delle Asturie, terre verdi e piovose: lì si sentono un po' celti.
->PRT|Nell'angolo di Miranda do Douro la gaita accompagna i pauliteiros, uomini in gonna che ballano battendo dei bastoni.
+>PRT|Nell'angolo di Miranda do Douro si suona la gaita. La sacca è una pelle di capra intera.
 >BEL|È nei quadri di Bruegel: nelle sue feste di paese c'è spesso un suonatore di cornamusa.
->NLD|Si chiama doedelzak. Nei quadri olandesi del Seicento è lo strumento delle taverne e delle feste dei contadini.
+>NLD|Si chiama doedelzak. La dipingeva già Bruegel, nelle feste dei contadini del Cinquecento.
 >CHE|Si racconta che ai soldati svizzeri all'estero fosse vietata: a sentirla, la nostalgia di casa diventava troppo forte.
 >AUT|Si chiama Bock, cioè caprone: ha una testa di capra intagliata e dei corni in fondo alle canne.
->TUR|Il tulum si suona sulle montagne del Mar Nero, dove piove sempre. Ci ballano l'horon, tutti in fila, velocissimi.
+>TUR|Il tulum si suona sulle montagne del Mar Nero. Ci ballano l'horon, tutti in fila.
 >AZE|Si chiama tulum, come l'otre di pelle con cui è fatta.
 >GEO|Si chiama gudastviri. I suonatori giravano i villaggi cantando storie e prese in giro.
 >IRN|Si chiama ney-anban, cioè flauto con il sacco. Si suona nel sud, vicino al Golfo Persico, con un ritmo che fa ballare.
@@ -25892,7 +25892,7 @@
 >SVN|È la diple, la cornamusa dei paesi affacciati sull'Adriatico: ha due canne in un solo pezzo di legno, che suonano insieme.
 >MDA|Si chiama cimpoi, come in Romania: una volta si suonava quasi dappertutto. Il sacco è di solito di pelle di capra.
 @gm-streetfighter|giochi|r|da cui viene un lottatore di Street Fighter|Contano i personaggi di tutta la serie di videogiochi.|Il primo gioco è del 1987. Il secondo, del 1991, riempì le sale giochi di tutto il mondo.|JPN USA CHN BRA IND RUS *THA ESP GBR MEX *JAM KOR *TUR ITA FRA *KEN EGY DEU *CAN|Wikipedia, voci dei giochi di Street Fighter
->JPN|Ryu gira il mondo con una sacca in spalla e cerca sempre un avversario più forte. L'altro è Honda, un lottatore di sumo.
+>JPN|Ryu gira il mondo e cerca sempre un avversario più forte. L'altro è Honda, un lottatore di sumo.
 >USA|Ken è l'amico-rivale di Ryu, biondo e vestito di rosso. Guile invece è un soldato con i capelli più assurdi dei videogiochi.
 >CHN|Chun-Li, poliziotta dal calcio velocissimo, è stata la prima donna da usare in un gioco di lotta famoso.
 >BRA|Blanka è un uomo verde che dà la scossa. Da bambino cadde con l'aereo in Amazzonia, e imparò dalle anguille elettriche.
@@ -25909,7 +25909,7 @@
 >FRA|Manon è una ballerina e campionessa di judo: lancia gli avversari come in un passo di danza.
 >KEN|Elena è la principessa di una tribù di combattenti. Lotta con la capoeira, solo con le gambe, come se ballasse.
 >EGY|Menat è una giovane indovina che lotta con una sfera di cristallo. La sua maestra è un'altra lottatrice del gioco, Rose.
->DEU|Hugo è un wrestler alto quasi due metri e mezzo, vestito di rosa e catene. Somiglia ad André the Giant.
+>DEU|Hugo è un wrestler tedesco gigantesco, in cerca di un compagno di squadra. È ispirato ad André the Giant.
 <SAU|Rashid, il lottatore che comanda il vento, viene dal Medio Oriente. Da quale paese, però, il gioco non lo dice.
 >CAN|Abigail è un gigante alto quasi due metri e mezzo, fissato con le automobili. I suoi capelli, visti dall'alto, formano una foglia d'acero.
 @gm-assassin|giochi|r|dove è ambientato un pezzo di Assassin's Creed|Contano i giochi della serie, con i paesi di oggi.|I creatori studiano le città vere con gli storici. Alcuni giochi hanno anche una versione per le scuole, senza combattimenti.|ISR SYR *CYP ITA TUR ESP USA CUB *BHS *JAM HTI FRA GBR EGY GRC NOR IRQ CHN IND RUS JPN *IRL *PRT *LBY MEX *SAU *STP *LBN *CAN *PAK|Wikipedia, Assassin's Creed e voci dei singoli giochi
@@ -28539,3 +28539,136 @@
 >SDN|Amanitore, regina della Nubia, fece costruire templi e piramidi in Sudan. Nel gioco ha arcieri fortissimi.
 <TUN|Didone fondò Cartagine lì, ma nel gioco la sua capitale è Tiro, in Libano.
 <VEN|Bolívar era nato a Caracas, ma nel gioco guida la Grande Colombia, da Bogotá.
+@vs-titanic|storia|t|da cui veniva un passeggero del Titanic|Conta il paese dove abitava, con i confini di oggi.|Molti passeggeri di terza classe erano famiglie che partivano per rifarsi una vita in America.|GBR IRL USA CAN SWE FIN NOR DNK FRA BEL CHE DEU NLD ESP ITA PRT GRC BGR HRV BIH LBN SYR TUR RUS POL *SVN *LTU *BLR *AUT *MCO *ARG *URY *PER *CUB *MEX *HTI *CHN *JPN *IND *THA *EGY *ZAF *AUS|Wikipedia, Passengers of the Titanic
+>GBR|L'inglese Millvina Dean aveva due mesi: era la passeggera più piccola del Titanic. È stata anche l'ultima superstite, fino al 2009.
+>IRL|Il Titanic si fermò a Queenstown, in Irlanda, a prendere gli ultimi passeggeri. Poi puntò verso New York.
+>USA|Sul Titanic viaggiavano milionari americani, come John Jacob Astor. C'era anche Isidor Straus, padrone dei grandi magazzini Macy's, con la moglie Ida.
+>CAN|Sul Titanic morì Charles Hays, il presidente di una grande ferrovia canadese. Tornava da Londra, dove cercava soldi per i suoi treni.
+>SWE|Uno svedese salvato dal Titanic perse un quadro francese. Chiese il risarcimento più alto di tutti i passeggeri.
+>FIN|Dalla Finlandia partì la signora Panula, con i suoi figli. Andavano a stare in Pennsylvania. Sul Titanic morirono tutti.
+>NOR|La norvegese Karen Abelseth aveva 16 anni e andava a Los Angeles. Si salvò sulla scialuppa numero 16 del Titanic.
+>DNK|Il danese Jacob Milling, di Odense, era diretto nel Wisconsin. Sul Titanic viaggiava in seconda classe, e non arrivò mai.
+>FRA|Un sarto di Nizza rapì i suoi due bambini e li portò sul Titanic con un nome falso. Loro si salvarono, e la mamma li riconobbe dalle foto.
+>BEL|Dal villaggio belga di Kerksken partì la famiglia Van Impe: papà, mamma e una bambina di dieci anni. Sul Titanic morirono tutti e tre.
+>CHE|La famiglia Kink, di Zurigo, viaggiava in terza classe. Papà, mamma e la figlia di quattro anni si salvarono sulla scialuppa numero 2 del Titanic.
+>DEU|Il tedesco Alfred Nourney, vent'anni, si faceva passare per un barone. Sul Titanic riuscì a cambiare la seconda classe con la prima, e si salvò.
+>NLD|Sul Titanic c'era Johan Reuchlin, di Rotterdam, in prima classe. Aveva 38 anni e andava a New York. Non si salvò.
+>ESP|Victor Peñasco, 24 anni, di Madrid, viaggiava in prima classe con la moglie. Lei si salvò sulla scialuppa 8 del Titanic, lui no.
+>ITA|Sebastiano del Carlo, della provincia di Lucca, morì sul Titanic. La moglie si salvò, e a novembre nacque la loro bambina.
+>PRT|Domingos Coelho aveva vent'anni e veniva da Funchal, sull'isola di Madeira. Sul Titanic viaggiava in terza classe.
+>GRC|Dallo stesso paesino greco, Agios Sostis, partirono i fratelli Chronopoulos: Apostolos di 26 anni e Dimitrios di 18. Morirono sul Titanic.
+>BGR|Dal villaggio bulgaro di Gumoshtnik partirono otto uomini, e morirono tutti sul Titanic. Il paese li ricorda ogni anno, davanti a un monumento.
+>HRV|Dallo stesso villaggio croato, Široka Kula, partirono in quattro per Chicago. Nikola Lulić, croato anche lui, si salvò sulla scialuppa 15 del Titanic.
+>BIH|Tre uomini di Bosanska Krupa, in Bosnia, andavano nella stessa città americana, Harrisburg. Morirono tutti e tre sul Titanic.
+>LBN|Dal villaggio libanese di Hardine erano partiti in venti. Sul Titanic morirono undici uomini del paese.
+>SYR|Sui documenti di più di cento passeggeri del Titanic c'era scritto "Siria". Allora il nome comprendeva anche il Libano di oggi.
+>TUR|Neshan Krekorian, 25 anni, veniva da Kiğı, in Turchia, e andava in Canada. Si salvò sulla scialuppa numero 10 del Titanic.
+>RUS|Samuel e Anna Abelson lasciavano la Russia per New York. Lei si salvò sulla scialuppa numero 10 del Titanic, lui no.
+>POL|Berk Pickard, di Varsavia, andava a San Francisco. Si salvò sulla scialuppa numero 9 del Titanic.
+>SVN|Franz Karun e la figlia Manca, di quattro anni, venivano dalla Slovenia. Si salvarono insieme sulla scialuppa numero 15 del Titanic.
+>LTU|Il prete lituano Juozas Montvila portava sul Titanic una raccolta di canti popolari, da stampare in America. Morì nel naufragio.
+>BLR|Jennie Dropkin, 24 anni, veniva da Mogilev, in Bielorussia. Si salvò sulla scialuppa numero 13 del Titanic.
+>AUT|Wenzel Linhart, 27 anni, veniva da Vienna e andava a New York. Morì sul Titanic.
+>MCO|Il violoncellista Roger Bricoux, vent'anni, abitava a Monte Carlo. Era uno degli otto musicisti del Titanic: morirono tutti.
+>ARG|Edgar Andrew aveva 17 anni e veniva dalla campagna di Córdoba, in Argentina. Viaggiava in seconda classe sul Titanic, e non si salvò.
+>URY|Ramón Artagaveytia, di Montevideo, si era già salvato a nuoto da una nave in fiamme. Quarantun anni dopo salì sul Titanic, e morì.
+>PER|Peter Daly abitava a Lima, in Perù, e ci stava tornando passando da New York. Si salvò dal Titanic sulla scialuppa A.
+>CUB|Servando Ovies tornava a casa, all'Avana, in prima classe. Morì sul Titanic a 36 anni.
+>MEX|Manuel Uruchurtu era un avvocato e politico messicano. Tornava a casa sul Titanic, in prima classe, e non si salvò.
+>HTI|L'ingegnere haitiano Joseph Laroche tornava a casa con la moglie e due bambine. Le mise su una scialuppa del Titanic, e lui morì.
+>CHN|Sul Titanic c'erano otto cinesi, quasi tutti marinai. Se ne salvarono sei: uno lo ripescarono dall'acqua.
+>JPN|Masabumi Hosono era l'unico giapponese sul Titanic. Si salvò, e a casa lo trattarono da vigliacco perché non era morto con la nave.
+>IND|Ruth Becker, dodici anni, era nata in India da missionari americani. Sul Titanic perse di vista la mamma, ma si salvarono su due scialuppe diverse.
+>THA|I Caldwell tornavano da Bangkok con il loro bambino. Si salvarono tutti e tre, sulla scialuppa numero 13 del Titanic.
+>EGY|Hammad Hassab faceva l'interprete al Cairo. Una coppia di ricchi americani lo portò con sé sul Titanic: si salvarono tutti e tre.
+>ZAF|I Brown lasciavano il Sudafrica per aprire un albergo a Seattle. Sul Titanic avevano mille rotoli di stoffa per i letti. Il padre morì, la figlia visse cent'anni.
+>AUS|Charles Dahl, di Adelaide, aveva 45 anni e viaggiava in terza classe. Si salvò sulla scialuppa numero 15 del Titanic.
+<SVK|Il sarto che portò sul Titanic i suoi due bambini era nato in Slovacchia, ma viveva a Nizza.
+<BRA|Un portoghese del Titanic era diretto a San Paolo, in Brasile. Ma abitava in Portogallo.
+@vs-cesare|storia|t|dove è stato Giulio Cesare|Contano le guerre e i viaggi, con i confini di oggi.|Non fu mai imperatore. Ma da lui viene la parola "zar", come il tedesco "kaiser".|ITA FRA CHE BEL DEU GBR ESP GRC EGY TUR TUN *ALB *PRT *HRV|Wikipedia, Julius Caesar; Gallic Wars; Caesar's civil war
+>ITA|Nel gennaio del 49 avanti Cristo Cesare passò con l'esercito il Rubicone, un piccolo fiume della Romagna. Era vietato: cominciò la guerra civile.
+>FRA|Cesare conquistò la Gallia in circa otto anni. Vinse ad Alesia, nel 52 avanti Cristo, e il capo dei Galli Vercingetorige si arrese.
+>CHE|Vicino a Ginevra Cesare fece costruire un muro per fermare gli Elvezi, il popolo che voleva passare. La guerra in Gallia cominciò così.
+>BEL|In Belgio il capo Ambiorige distrusse più di una legione. Cesare arrivò appena in tempo a salvare un altro accampamento.
+>DEU|Cesare costruì un ponte di legno sul Reno per spaventare i Germani. Restò di là diciotto giorni, poi tornò indietro e lo fece tagliare.
+>GBR|Cesare sbarcò in Inghilterra due volte. La seconda con 800 navi: passò il Tamigi, si fece promettere un tributo e tornò in Gallia.
+>ESP|In Spagna, a Munda, Cesare vinse la sua ultima battaglia, nel 45 avanti Cristo. Un anno dopo lo uccisero.
+>GRC|In Grecia, a Farsalo, Cesare vinse la battaglia contro il rivale Pompeo. Da giovane, andando a studiare a Rodi, lo avevano rapito i pirati.
+>EGY|Ad Alessandria Cesare si innamorò di Cleopatra. In una battaglia nel porto si salvò a nuoto, tenendo i documenti fuori dall'acqua.
+>TUR|In Turchia, a Zela, Cesare vinse subito. Lo raccontò con tre parole: "Veni, vidi, vici", venni, vidi, vinsi.
+>TUN|Sbarcando in Tunisia Cesare inciampò e cadde: brutto segno. Si racconta che prese due pugni di sabbia e disse: "Africa, ti tengo".
+>ALB|In Albania, a Durazzo, Cesare assediò il rivale Pompeo e perse. Si rifece un mese dopo, in Grecia.
+>PRT|Quando governava la Spagna, Cesare combatté contro i Lusitani, l'antico popolo del Portogallo. Con il bottino pagò i suoi debiti.
+>HRV|La costa della Croazia era nell'Illirico, una delle province di Cesare. Ci andò per conoscerla, ma in Gallia ricominciò la guerra.
+@vs-casanova|storia|r|dove è stato Casanova|Contano i viaggi veri del veneziano, con i confini di oggi.|Fu prete mancato, soldato, violinista, spia e bibliotecario. Le sue avventure le scrisse lui, da vecchio.|ITA FRA CHE AUT DEU CZE GBR ESP *GRC *TUR *NLD *BEL *POL *RUS|Wikipedia, Giacomo Casanova
+>ITA|Casanova nacque a Venezia nel 1725. Lo chiusero nella prigione sotto il tetto del Palazzo Ducale, e lui scappò facendo un buco.
+>FRA|A Parigi Casanova fu tra i responsabili della prima lotteria di Stato, vendette molti biglietti e fece una fortuna. Poi re Luigi XV lo cacciò dalla Francia.
+>CHE|In Svizzera Casanova pensò di farsi monaco, nell'abbazia di Einsiedeln. Tornò in albergo a pensarci, vide una donna e cambiò idea.
+>AUT|A Vienna Casanova fece il segretario dell'ambasciatore di Venezia. Lì conobbe Da Ponte, che scriveva i testi delle opere di Mozart.
+>DEU|A Berlino Federico il Grande offrì a Casanova un posto da insegnante in una scuola per cadetti. Lui si offese e partì.
+>CZE|Casanova passò gli ultimi anni in un castello della Boemia, a fare il bibliotecario. Si annoiava, e scrisse la storia della sua vita.
+>GBR|A Londra Casanova non parlava inglese. Per conoscere una donna mise un annuncio sul giornale: affittava un appartamento.
+>ESP|In Spagna Casanova cercò lavoro dal re, senza fortuna. A Barcellona finì in prigione per sei settimane.
+>GRC|Da giovane Casanova fu soldato di Venezia sull'isola di Corfù. Si annoiava, e perse quasi tutta la paga giocando a carte.
+>TUR|Da giovane Casanova andò a Costantinopoli, oggi Istanbul. Doveva portare una lettera di un cardinale.
+>NLD|Ad Amsterdam Casanova andò a vendere titoli di Stato per conto della Francia. Ci riuscì così bene che gli offrirono la cittadinanza francese.
+>BEL|Casanova lasciò Londra malato e senza soldi. Si rimise in piedi in Belgio, che allora era dell'Austria.
+>POL|A Varsavia Casanova si batté in duello con la pistola, per un'attrice italiana. Lo ferirono alla mano, e dovette lasciare la città.
+>RUS|Casanova andò fino a Mosca e San Pietroburgo. Propose una lotteria all'imperatrice Caterina la Grande, che disse di no.
+@vs-hemingway|genio|r|dove è stato Hemingway|È lo scrittore de "Il vecchio e il mare".|Raccontava guerre, corride, safari e pesca grossa. Nel 1954 vinse il Nobel.|USA ITA FRA ESP CUB KEN TZA CHE *CAN *BHS *UGA *CHN *AUT *DEU *GBR *LUX *PER *TUR|Wikipedia, Ernest Hemingway; Cabo Blanco, Peru
+>USA|Hemingway nacque vicino a Chicago e visse a Key West, in Florida. Lo zio della moglie gli regalò la casa.
+>ITA|A 18 anni Hemingway guidava le ambulanze sul fronte del Piave, e una bomba lo ferì alle gambe. Da lì nacque "Addio alle armi".
+>FRA|A Parigi Hemingway cominciò a scrivere, in un piccolo appartamento. Alla stazione la moglie perse la valigia con quasi tutti i suoi racconti.
+>ESP|A Pamplona Hemingway scoprì le corride e la festa di san Firmino. Ne fece il suo primo romanzo, "Fiesta".
+>CUB|A Cuba Hemingway visse vent'anni, in una casa vicino all'Avana. Durante la guerra dava la caccia ai sottomarini tedeschi con la sua barca da pesca.
+>KEN|In Kenya Hemingway andò a caccia grossa, nel 1933. Ci tornò vent'anni dopo, e diventò membro di una tribù, i Kamba.
+>TZA|In Tanzania Hemingway cacciava nel Serengeti e vicino al lago Manyara. Lo racconta nel libro "Verdi colline d'Africa".
+>CHE|Nel 1922 Hemingway era a Ginevra, e la moglie lo raggiungeva in treno. Nel viaggio sparì la valigia con quasi tutti i suoi racconti.
+>CAN|Hemingway scriveva per un giornale di Toronto. Il suo primo figlio nacque in quella città, nel 1923.
+>BHS|All'isola di Bimini, alle Bahamas, Hemingway pescava i marlin e scriveva "Avere e non avere".
+>UGA|In Uganda Hemingway ebbe due incidenti aerei di fila, nel 1954. Lo diedero per morto: arrivò a Entebbe e trovò i giornalisti.
+>CHN|In Cina Hemingway andò nel 1941 con la moglie, giornalista di guerra. Di quel viaggio aveva poca voglia.
+>AUT|A Schruns, tra le montagne dell'Austria, Hemingway passava l'inverno a sciare. Lì sistemò il suo primo romanzo, "Fiesta".
+>DEU|Nell'autunno del 1944 Hemingway seguì i soldati americani nella foresta di Hürtgen, in Germania. Finì l'anno con la polmonite.
+>GBR|A Londra, nel 1944, Hemingway conobbe la giornalista Mary Welsh. Diventò la sua quarta moglie.
+>LUX|In Lussemburgo Hemingway arrivò malato, nel dicembre del 1944, per raccontare una grande battaglia. Lo misero subito in ospedale.
+>PER|A Cabo Blanco, in Perù, Hemingway restò più di un mese a pescare per il film "Il vecchio e il mare". Prese un marlin di oltre 300 chili.
+>TUR|Nel 1922 Hemingway raccontò per un giornale di Toronto la guerra tra greci e turchi, in Turchia.
+<COD|Nel 1954 Hemingway aveva noleggiato un aereo per vedere il Congo dall'alto, ma cadde in Uganda.
+@vs-humboldt|genio|r|dove è stato l'esploratore Humboldt|È quello della corrente e dei pinguini di Humboldt.|Capì prima degli altri che tagliare i boschi cambia il clima. Era così famoso che portano il suo nome monti, animali e città.|DEU FRA ITA ESP VEN COL ECU PER MEX CUB USA RUS *GBR *NLD *CHE *AUT *KAZ|Wikipedia, Alexander von Humboldt
+>DEU|Humboldt nacque a Berlino nel 1769. Lavorava nelle miniere, e aprì a sue spese una scuola per i minatori.
+>FRA|Parigi per Humboldt era la vera casa. Quando il re di Prussia lo richiamò a Berlino, ubbidì malvolentieri.
+>ITA|In Italia Humboldt venne da giovane, a studiare rocce e piante. Ci tornò nel 1822 con il re di Prussia: Verona, Roma e Napoli.
+>ESP|A Madrid Humboldt ebbe dal re il permesso di esplorare l'America. Partì dalla Spagna nel 1799, e a Tenerife salì sul vulcano Teide.
+>VEN|In Venezuela Humboldt studiò le anguille elettriche. Per prenderle, la gente del posto faceva entrare dei cavalli nel fiume.
+>COL|In Colombia Humboldt risalì il fiume Magdalena fino a Bogotá. Voleva conoscere Mutis, il grande esperto di piante.
+>ECU|In Ecuador Humboldt salì sul vulcano Chimborazo quasi fino in cima. Nessun europeo era mai arrivato così in alto.
+>PER|In Perù Humboldt studiò il guano, la cacca degli uccelli di mare. Grazie ai suoi scritti l'Europa cominciò a usarlo come concime.
+>MEX|In Messico Humboldt restò un anno. A Cuernavaca trovò un clima così bello che la chiamò "la città dell'eterna primavera".
+>CUB|A Cuba Humboldt si fermò due volte, e scrisse un libro sull'isola. Oggi un parco nazionale cubano porta il suo nome.
+>USA|Humboldt andò a trovare il presidente Jefferson a Washington. Lo aveva incuriosito raccontandogli di denti di mammut trovati vicino all'Equatore.
+>RUS|A quasi sessant'anni Humboldt attraversò la Russia: 15.000 chilometri e più di 12.000 cavalli. Aveva previsto i diamanti degli Urali, e li trovarono.
+>GBR|In Inghilterra Humboldt conobbe Joseph Banks, che aveva viaggiato con il capitano Cook. Banks gli mostrò le sue piante dei mari del Sud, e restarono amici per tutta la vita.
+>NLD|Nel 1790, a vent'anni, Humboldt passò dai Paesi Bassi con un amico che aveva fatto il giro del mondo con Cook.
+>CHE|Nel 1795 Humboldt fece un giro in Svizzera per studiare rocce e piante. Allora faceva l'ispettore nelle miniere.
+>AUT|Humboldt fu a Vienna due volte, prima del grande viaggio in America. Studiava l'elettricità nei muscoli, con migliaia di esperimenti.
+>KAZ|Tornando dal viaggio in Siberia, nel 1829, Humboldt passò da Semipalatinsk, oggi Semej, in Kazakistan.
+<BRA|Humboldt arrivò con la canoa fino al confine del Brasile, ma non ci entrò.
+<CHN|Nel 1829 Humboldt arrivò fino a un posto di guardia cinese, al confine con la Siberia, e tornò indietro.
+@cs-bourne|schermo|r|dove passa un film di Jason Bourne|Contano tutti e cinque i film, dal 2002 al 2016.|È una spia che ha perso la memoria. Matt Damon la interpreta in quattro film su cinque.|FRA CHE ITA USA DEU RUS GBR ESP GRC IND MAR *PHL *KOR *ISL *LBN|Wikipedia, voci dei film di Jason Bourne
+>FRA|A Parigi Jason Bourne cerca la sua vecchia casa, nel primo film. L'incontro con il capo che gli dà la caccia è sul Pont Neuf.
+>CHE|A Zurigo Jason Bourne apre una cassetta di sicurezza in banca. Dentro trova soldi, una pistola e passaporti con nomi diversi.
+>ITA|Nel primo film sono dei pescatori italiani a tirare Jason Bourne fuori dal mare. Nel secondo si fa prendere apposta a Napoli.
+>USA|A New York Jason Bourne scopre il suo vero nome, David Webb. Nell'ultimo film l'inseguimento finisce in un casinò di Las Vegas.
+>DEU|A Berlino Jason Bourne incontra una vecchia conoscenza in Alexanderplatz. La città fa anche la parte di Mosca, nel terzo film.
+>RUS|A Mosca Jason Bourne scappa su un taxi rubato, inseguito da un killer. Poi va a chiedere scusa a una ragazza.
+>GBR|Alla stazione di Waterloo, a Londra, Jason Bourne guida un giornalista al telefono in mezzo alla folla. Hanno girato proprio lì.
+>ESP|A Madrid Jason Bourne entra nell'ufficio segreto della CIA. La città fa anche la parte di Torino.
+>GRC|Il primo film di Jason Bourne finisce a Mykonos. Nel quinto lui vive in Grecia facendo il lottatore di strada.
+>IND|A Goa Jason Bourne vive nascosto con la sua ragazza, all'inizio del secondo film. Un killer russo li trova.
+>MAR|A Tangeri Jason Bourne cerca di salvare un uomo che sa tutto del suo passato. Arriva tardi, e lotta con un sicario.
+>PHL|A Manila scappa in moto Aaron Cross, l'agente che prende il posto di Bourne nel quarto film. Alla fine fugge su una barca.
+>KOR|Alcune scene in treno del quarto film di Bourne sono girate a Seul, nella metropolitana.
+>ISL|A Reykjavík, nel quinto film, un'amica di Jason Bourne entra nei computer della CIA. Trova i segreti sul suo passato.
+>LBN|A Beirut uccisero il padre di Jason Bourne, facendolo sembrare un attentato. Lui lo scopre solo nel quinto film.
+<CAN|I boschi dell'Alaska, nel quarto film di Bourne, sono in realtà in Canada. Ma la storia non ci passa mai.
