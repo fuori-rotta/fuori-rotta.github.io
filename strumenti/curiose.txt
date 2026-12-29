@@ -26369,172 +26369,170 @@
 >AFG|Il 25 dicembre qui non è festa: quasi tutti sono musulmani. La festa più attesa è quella che chiude il Ramadan.
 >DZA|Il 25 dicembre qui si lavora: quasi tutti sono musulmani. Il primo dell'anno, invece, è festa.
 >AZE|Il 25 dicembre si lavora, ma pochi giorni dopo arriva Nonno Gelo con i regali: qui li porta a Capodanno.
->BHR|Il 25 dicembre si lavora, anche se gli alberghi fanno l'albero. Il giorno libero è appena passato: il 16 e il 17 è la festa nazionale.
->BTN|Il 25 dicembre qui è un giorno normale. Il paese è buddista, e la festa più amata è il Tshechu, con i monaci che danzano in maschera.
->KHM|Il 25 dicembre si lavora. La grande festa è ad aprile, il Capodanno khmer: tre giorni di acqua e borotalco addosso a tutti.
->CHN|Il 25 dicembre si va a scuola. Però i ragazzi si regalano una mela: in cinese "mela" somiglia a "notte di pace". A Hong Kong e Macao invece è festa.
+>BHR|Il 25 dicembre si lavora. I giorni liberi sono appena passati: il 16 e il 17 dicembre c'è la festa nazionale.
+>BTN|Il 25 dicembre qui è un giorno normale. Il paese è buddista, e le feste più attese sono gli Tshechu, con i monaci che danzano in maschera.
+>KHM|Il 25 dicembre si lavora. La grande festa è ad aprile, il Capodanno khmer: tre giorni tutti in fila.
+>CHN|Il 25 dicembre si va a scuola. Però la sera prima si regala una mela: in cinese "mela" somiglia a "notte di pace". A Hong Kong e Macao invece è festa.
 >COM|Il 25 dicembre è un giorno come gli altri: quasi tutti gli abitanti sono musulmani.
 >IRN|Il 25 dicembre si lavora. Pochi giorni prima, nella notte più lunga dell'anno, tutti restano svegli a mangiare anguria e melagrana.
->ISR|Il 25 dicembre negli uffici si lavora. Ma a Nazaret, la città di Gesù, c'è una grande parata con le luci.
->JPN|Il 25 dicembre si lavora, ma la sera prima è una specie di San Valentino. E la cena tradizionale è il pollo fritto di KFC, da prenotare.
->KWT|Il 25 dicembre è un giorno normale. Le grandi feste sono a febbraio: indipendenza e liberazione, con le battaglie d'acqua.
+>ISR|Il 25 dicembre negli uffici si lavora. Ma a Nazaret, la città di Gesù, si accende un grande albero e le strade si riempiono di luci.
+>JPN|Il 25 dicembre si lavora, ma la sera prima è la festa delle coppie. E la cena tradizionale è il pollo fritto di KFC, da prenotare per tempo.
+>KWT|Il 25 dicembre è un giorno normale. Le grandi feste sono due giorni di fila a febbraio, il 25 e il 26: indipendenza e liberazione.
 >LAO|Il 25 dicembre è un giorno normale. La festa che ferma tutto è ad aprile: il Capodanno, tre giorni a tirarsi acqua.
 >LBY|Il 25 dicembre è un giorno normale, ma il 24 no: è la festa dell'indipendenza, arrivata nel 1951.
->MDV|Per legge gli abitanti sono tutti musulmani e il 25 dicembre si lavora. Negli alberghi per turisti, invece, Babbo Natale arriva in barca.
->MRT|Il 25 dicembre è un giorno come gli altri. È una repubblica islamica: le feste seguono la luna.
->MNG|Il 25 dicembre si lavora. Quattro giorni dopo però è festa: il 29 dicembre 1911 il paese diventò indipendente dalla Cina.
->MAR|Il 25 dicembre si lavora. Dal 2024, poco dopo, c'è una festa in più: il Capodanno berbero, a metà gennaio.
->PRK|Natale non si può festeggiare. Il giorno libero è il 27 dicembre, la festa della Costituzione.
->OMN|Il 25 dicembre è un giorno normale. In compenso è da qui che veniva l'incenso, uno dei doni dei Re Magi.
+>MDV|Per legge i cittadini sono tutti musulmani, e il 25 dicembre si lavora. Nel dicembre 2026 il governo ha ricordato che festeggiare Natale è vietato.
+>MRT|Il 25 dicembre è un giorno come gli altri. È una repubblica islamica, e le feste religiose seguono la luna.
+>MNG|Il 25 dicembre si lavora. Quattro giorni dopo però è festa: il 29 dicembre 1911 il paese, che si era staccato dalla Cina, ebbe di nuovo un suo re.
+>MAR|Il 25 dicembre si lavora. Dal 2024, poco dopo, c'è una festa in più: il Capodanno berbero, il 14 gennaio.
+>PRK|Il 25 dicembre è un giorno come gli altri. Il giorno libero è due giorni dopo, il 27: la festa della Costituzione.
+>OMN|Il 25 dicembre è un giorno normale. Eppure nel sud, nel Dhofar, cresce l'albero dell'incenso, uno dei doni dei Re Magi.
 >QAT|Il 25 dicembre si lavora. La festa nazionale è una settimana prima, il 18: lo stesso giorno, nel 2022, si giocò qui la finale dei Mondiali.
->SAU|Il 25 dicembre è un giorno normale. Fino a pochi anni fa vendere un albero di Natale era vietato: si compravano di nascosto.
+>SAU|Il 25 dicembre è un giorno normale. Fino a non molti anni fa gli addobbi di Natale erano vietati, oggi in qualche negozio si trovano.
 >SOM|Nel 2015 il governo ha vietato di festeggiare Natale, anche negli alberghi. Il 25 dicembre è un giorno come gli altri.
->TJK|Il 25 dicembre si lavora. Nelle scuole, da qualche anno, sono vietati anche l'albero e i regali di Capodanno.
->THA|Il 25 dicembre si lavora, ma ad Ayutthaya i Babbo Natale arrivano in groppa agli elefanti, con regali per i bambini delle scuole.
->TUN|Il 25 dicembre è un giorno normale. Pochi giorni prima, il 17, si ricorda la rivoluzione del 2010.
+>TJK|Il 25 dicembre si lavora. Nelle scuole, dal 2015, sono vietati anche l'albero e i regali di Capodanno.
+>THA|Il 25 dicembre si lavora. Ma ad Ayutthaya, prima di Natale, gli elefanti vestiti da Babbo Natale portano regali ai bambini di una scuola.
+>TUN|Il 25 dicembre è un giorno normale. La festa è una settimana prima, il 17: quel giorno, nel 2010, cominciò la rivoluzione.
 >TUR|San Nicola, quello vero, era un vescovo di Myra, nel sud della Turchia. Però il 25 dicembre qui si lavora.
->TKM|Il 25 dicembre si lavora. Pochi giorni prima, il 12, è festa per la neutralità: il paese non sta con nessuno.
->ARE|Il 25 dicembre si lavora. Eppure ad Abu Dhabi, nel 2010, un albergo fece un albero di Natale da 11 milioni di dollari, con diamanti veri.
+>TKM|Il 25 dicembre si lavora. Il 12 invece è festa per la neutralità: il paese ha scelto di non stare con nessuno.
+>ARE|Il 25 dicembre si lavora. Eppure ad Abu Dhabi, nel 2010, un albergo fece un albero di Natale da 11 milioni di dollari, coperto di gioielli veri.
 >UZB|Il 25 dicembre è un giorno normale. I regali li porta Nonno Gelo a Capodanno, e qui si chiama Qorbobo.
->VNM|Il 25 dicembre si lavora, ma la notte prima le strade di Hanoi e Saigon sono così piene che i motorini non si muovono più.
->YEM|Il 25 dicembre è un giorno come gli altri. Le feste seguono il calendario islamico, che si sposta ogni anno di 11 giorni.
+>VNM|Il 25 dicembre si lavora. Natale però piace sempre di più, anche a chi non è cristiano: la sera prima si esce a vedere luci e chiese.
+>YEM|Il 25 dicembre è un giorno come gli altri. Le feste religiose seguono la luna, e ogni anno arrivano circa 11 giorni prima.
 >EGY|Il Natale dei cristiani copti è il 7 gennaio, e quello è festa per tutti. Il 25 dicembre invece si lavora.
->ETH|Natale qui si chiama Genna e cade il 7 gennaio. Si festeggia anche con un gioco simile all'hockey, che dicono inventato dai pastori di Betlemme.
+>ETH|Natale qui si chiama Genna e cade il 7 gennaio. Si gioca a una specie di hockey: si racconta che lo inventarono i pastori di Betlemme.
 >RUS|Per la Chiesa russa Natale è il 7 gennaio. I regali però arrivano a Capodanno, con Nonno Gelo e sua nipote Snegurochka.
->SRB|I serbi festeggiano Natale il 7 gennaio. La vigilia si brucia un ramo di quercia e ogni scintilla è un augurio.
->GEO|Natale è il 7 gennaio, con una grande processione. L'albero tradizionale è un ramo di nocciolo arricciato: sembra la barba di un vecchio.
+>SRB|I serbi festeggiano Natale il 7 gennaio. La vigilia si brucia un ramo di quercia: più scintille fa, più fortuna si augura alla casa.
+>GEO|Natale è il 7 gennaio. L'albero tradizionale è un ramo di nocciolo tutto arricciato: dicono che sembri la barba di san Basilio.
 >ARM|Qui Natale è il 6 gennaio, insieme all'Epifania. Una volta era così per tutti i cristiani, e gli armeni non hanno mai cambiato.
 >KAZ|Il Natale che vale come festa è quello ortodosso, il 7 gennaio. Il 25 dicembre si lavora.
 >KGZ|Il Natale che vale come festa è quello ortodosso, il 7 gennaio. Il 25 dicembre si lavora.
 >MKD|La festa per tutti è il Natale ortodosso, il 7 gennaio. Il 25 dicembre riposano solo i cattolici.
 >MNE|Gli ortodossi, che sono la maggioranza, fanno Natale il 7 gennaio. Il 25 dicembre riposano solo i cattolici.
-<TWN|Il 25 dicembre qui è festa davvero, ma non per Natale: è il giorno della Costituzione. L'hanno rimesso nel 2025.
+<TWN|Il 25 dicembre qui è festa davvero, ma non per Natale: è il giorno della Costituzione.
 <PAK|Il 25 dicembre qui è festa, ma non solo per i cristiani: è il compleanno di Jinnah, il fondatore del paese.
-<CUB|A Cuba il 25 dicembre non è stato festa dal 1969 al 1997. Lo rimise Fidel Castro per la visita del Papa.
-<IRQ|In Iraq il 25 dicembre è festa per tutti, dal 2020. Eppure i cristiani sono pochissimi.
+<CUB|A Cuba il 25 dicembre non è stato festa dal 1969 al 1997. Tornò per la visita del Papa.
+<IRQ|In Iraq il 25 dicembre è festa per tutti. Eppure i cristiani sono pochissimi.
 <IND|In India il 25 dicembre è festa nazionale, anche se i cristiani sono solo due su cento.
 <BGD|In Bangladesh il 25 dicembre è festa per tutti, anche se i cristiani sono meno di uno su cento.
-@ft-epifania|feste|t|dove il 6 gennaio è festa, come da noi|Per l'Epifania, i Re Magi o il Natale armeno.|Il 6 gennaio ricorda l'arrivo dei Re Magi. In Italia arriva la Befana, altrove i Re in persona.|ITA *SMR VAT ESP *AND AUT DEU CHE *LIE POL SVK HRV SWE FIN GRC *CYP ROU *DOM *COL URY *ARM *LBN|Wikipedia, Epiphany e Public holidays dei singoli paesi
->ITA|Arriva la Befana, che esiste solo da noi. La festa fu cancellata nel 1977 per lavorare di più, e tornò nel 1985 a furor di popolo.
->SMR|Il 6 gennaio è festa e i bambini aspettano la Befana, proprio come nel resto dell'Italia intorno.
->VAT|Il 6 gennaio un corteo in costume sfila fino a piazza San Pietro, con i Re Magi a cavallo che portano doni al Papa.
+@ft-epifania|feste|t|dove il 6 gennaio è festa, come da noi|Per l'Epifania, i Re Magi o il Natale armeno.|Il 6 gennaio ricorda l'arrivo dei Re Magi. In Italia arriva la Befana, altrove i Re in persona.|ITA *SMR VAT ESP *AND AUT DEU CHE *LIE POL SVK HRV SWE FIN GRC *CYP ROU *DOM *COL *ARM *LBN|Wikipedia, Epiphany e Public holidays dei singoli paesi
+>ITA|Arriva la Befana, che vola sulla scopa. La festa fu cancellata nel 1977 per lavorare di più, e tornò nel 1985.
+>SMR|Il 6 gennaio è festa, proprio come nell'Italia che ha tutto intorno.
+>VAT|Il 6 gennaio un corteo in costume arriva fino a piazza San Pietro, con i Re Magi a cavallo.
 >ESP|I regali non li porta Babbo Natale ma i Re Magi, il 6 gennaio. La sera prima sfilano in ogni città, lanciando caramelle.
->AND|La sera del 5 gennaio i Re Magi arrivano in parata, a volte con gli sci. Il giorno dopo è festa, e si aprono i regali.
->AUT|Bambini vestiti da Re Magi bussano alle porte, cantano e raccolgono soldi per i poveri. Poi scrivono con il gesso C+M+B.
->DEU|È festa solo in tre regioni, tra cui la Baviera. Il duomo di Colonia dice di avere le ossa dei tre Re Magi, in una cassa d'oro.
->CHE|È festa solo in alcuni cantoni, come il Ticino. Si mangia una corona di pane dolce: chi trova il re nascosto comanda per un giorno.
->LIE|I bambini vestiti da Re Magi vanno di casa in casa, e il 6 gennaio non si lavora.
->POL|Festa dal 2011, dopo cinquant'anni di divieto. A Varsavia sfilano i Re Magi con i cammelli, e tutti hanno una corona di carta.
->SVK|È festa nazionale, e in tante case si benedice la porta con il gesso: tre lettere, i nomi dei Re Magi, e l'anno nuovo.
->HRV|È la festa dei Tre Re, e non si lavora. È il giorno in cui si smonta l'albero di Natale.
+>AND|La sera del 5 gennaio i Re Magi sfilano sui carri lanciando dolci: c'è chi apre l'ombrello al contrario per prenderne di più. Il giorno dopo è festa.
+>AUT|Bambini vestiti da Re Magi bussano alle porte, cantano e raccolgono offerte. Poi scrivono con il gesso, sopra la porta, C+M+B e l'anno.
+>DEU|È festa solo in tre regioni, tra cui la Baviera. Nel duomo di Colonia, dentro una cassa d'oro, si conservano quelle che si dice siano le ossa dei Re Magi.
+>CHE|È festa solo in tre cantoni, tra cui il Ticino. Si mangia un pane dolce a corona: chi trova il re nascosto comanda per un giorno.
+>LIE|Il 6 gennaio non si lavora. Bambini vestiti da Re Magi vanno di casa in casa a cantare, come nella vicina Austria.
+>POL|È tornata giorno di festa nel 2011. A Varsavia sfila un grande corteo dei Re Magi, con i cammelli veri.
+>SVK|È festa nazionale. Bambini vestiti da Re Magi girano di casa in casa, e sulla porta si scrivono con il gesso tre lettere e l'anno nuovo.
+>HRV|È la festa dei Tre Re, e non si lavora. In tante case è il giorno in cui si toglie l'albero di Natale.
 >SWE|Si chiama "tredicesimo giorno": tanti ne passano da Natale. Ma l'albero si toglie una settimana dopo, ballandoci intorno.
->FIN|Si chiama Loppiainen, che viene da "fine": finisce il Natale. L'avevano spostata di sabato, poi nel 1992 è tornata al suo giorno.
+>FIN|Si chiama Loppiainen. Per quasi vent'anni l'avevano spostata al sabato, per non perdere un giorno di lavoro. Poi è tornata al 6 gennaio.
 >GRC|Il prete lancia una croce in mare e i ragazzi si tuffano a prenderla, anche se fa freddo. Chi la trova avrà fortuna tutto l'anno.
->CYP|La croce viene lanciata nel porto di Larnaca, e i nuotatori si sfidano a chi la prende.
->ROU|Si chiama Boboteaza, e dal 2024 non si lavora. I preti benedicono l'acqua, e in alcuni villaggi si corre a cavallo.
->DOM|I regali li portano i Re Magi. La notte prima i bambini mettono l'erba sotto il letto, per i cammelli.
->COL|È festa, ma spostata al lunedì: così il fine settimana è più lungo. A Pasto, il 6, c'è il Carnevale dei Neri e dei Bianchi.
->URY|Lo Stato è così laico che la chiama Giorno dei bambini. Ma i regali li portano sempre i Re Magi.
+>CYP|A Larnaca la croce viene lanciata nel mare del porto, e i nuotatori si sfidano a chi la prende. Nel 2026 c'era anche un bambino di otto anni.
+>ROU|Si chiama Boboteaza, e dal 2024 non si lavora. I preti benedicono l'acqua, e in alcuni villaggi del sud-est si fanno corse di cavalli.
+>DOM|I regali li portano i Re Magi, nella notte tra il 5 e il 6 gennaio. I bambini li trovano sotto il letto.
+>COL|È festa, ma spostata al lunedì: così il fine settimana è più lungo. A Pasto, negli stessi giorni, c'è il Carnevale dei Neri e dei Bianchi.
+<URY|L'Uruguay è così laico che il 6 gennaio lo chiama Giorno dei bambini. I regali li portano i Re Magi, ma non è un giorno di riposo per tutti.
 >ARM|Qui il 6 gennaio è proprio Natale, insieme all'Epifania. Una volta era così per tutti i cristiani.
->LBN|Il 6 gennaio è festa per il Natale degli armeni. In Libano ne vivono tanti: i loro nonni arrivarono qui scappando da un genocidio.
+>LBN|Il 6 gennaio è festa per il Natale degli armeni. In Libano ne vivono tanti: molti arrivarono qui fuggendo dal genocidio.
 <FRA|In Francia il 6 gennaio si lavora. Però si mangia la torta dei Re: dentro c'è una statuina, e chi la trova si mette la corona.
-<MEX|In Messico i Re Magi portano i regali e si mangia una ciambella enorme. Per legge però il 6 gennaio non è festa.
+<MEX|In Messico i Re Magi portano i regali e si mangia un dolce a ciambella, con una statuina dentro. Per legge però il 6 gennaio non è festa.
 <PRT|In Portogallo il 6 gennaio si lavora, ma si mangia il bolo rei, la torta dei Re.
-<ARG|In Argentina i bambini lasciano le scarpe per i Re Magi, con acqua per i cammelli. Però il 6 gennaio si lavora.
+<ARG|In Argentina i bambini lasciano le scarpe per i Re Magi, con erba e acqua per i cammelli. Però il 6 gennaio si lavora.
 @ft-immacolata|feste|r|dove l'8 dicembre è festa, come da noi|Quasi sempre per l'Immacolata.|L'8 dicembre i cattolici festeggiano l'Immacolata. In alcuni paesi è festa per altri motivi.|ITA *SMR VAT ESP PRT *AND AUT CHE *LIE *MCO MLT ARG CHL COL PER *PRY *NIC *PAN *GNQ *SYC PHL *TLS *UZB|Wikipedia, Feast of the Immaculate Conception e Public holidays dei singoli paesi
 >ITA|È il giorno in cui si fa l'albero. A Roma i vigili del fuoco salgono in cima a una colonna altissima, e mettono una corona di fiori alla Madonna.
->SMR|L'8 dicembre è festa, come in Italia: ed è il giorno in cui si accendono le luci di Natale.
->VAT|Il dogma dell'Immacolata lo proclamò Pio IX, l'8 dicembre 1854. Da allora ogni anno il Papa va in piazza di Spagna.
->ESP|L'Immacolata è la patrona di Spagna. Il 6 dicembre è festa della Costituzione: tutti fanno il ponte più lungo dell'anno.
+>SMR|L'8 dicembre è festa, proprio come nell'Italia che ha tutto intorno.
+>VAT|Il dogma dell'Immacolata lo proclamò Pio IX, l'8 dicembre 1854. Ogni anno, in questo giorno, il Papa va a pregare in piazza di Spagna, a Roma.
+>ESP|L'Immacolata è la patrona di Spagna. Il 6 dicembre è la festa della Costituzione: con due feste così vicine, tanti fanno il ponte.
 >PRT|Nel 1646 il re donò la sua corona alla Madonna. Da quel giorno nessun re portoghese si è più messo la corona in testa.
->AND|L'8 dicembre è festa, e di solito è il ponte che apre la stagione dello sci.
->AUT|È festa, ma i negozi possono aprire: era il giorno dello shopping, e gli austriaci andavano tutti a comprare in Germania.
->CHE|È festa solo nei cantoni cattolici, circa metà del paese. Negli altri si lavora.
->LIE|È festa, ma i negozi restano aperti: è uno dei giorni preferiti per i regali di Natale.
->MCO|L'Immacolata è la patrona della cattedrale di Monaco, e l'8 dicembre non si lavora.
->MLT|A Cospicua si porta in processione una statua della Madonna, la stessa da secoli, tra fuochi d'artificio e bande.
+>AND|L'8 dicembre è festa. Qui il cattolicesimo pesa parecchio: uno dei due capi di Stato è un vescovo.
+>AUT|È festa, ma i negozi possono aprire: a dicembre è uno dei giorni in cui si comprano i regali di Natale.
+>CHE|È festa solo in una parte dei cantoni, circa la metà, quasi tutti cattolici. Negli altri si lavora.
+>LIE|L'8 dicembre è festa. Nel piccolo principato la religione di Stato è quella cattolica.
+>MCO|L'8 dicembre non si lavora, e la festa è doppia: nel Principato quel giorno si festeggiano anche le mamme e le nonne.
+>MLT|A Cospicua l'8 dicembre è la festa della patrona: la statua della Madonna esce in processione per le strade.
 >ARG|L'8 dicembre è festa, ed è il giorno in cui si fa l'albero. Fuori però è quasi estate.
->CHL|Centinaia di migliaia di persone vanno al santuario di Lo Vásquez, a piedi, in bici o in ginocchio. Chiudono l'autostrada.
+>CHL|Centinaia di migliaia di persone vanno al santuario di Lo Vásquez, tra Santiago e il mare. È uno dei pellegrinaggi più grandi del paese.
 >COL|La sera del 7 è la notte delle candeline: tutto il paese accende lumini e lanterne davanti a casa. L'8 si riposa.
->PER|L'8 dicembre è festa nazionale. Il giorno dopo si ricorda Ayacucho, la battaglia che cacciò gli spagnoli.
->PRY|È la festa della Madonna di Caacupé: più di un milione di persone va al santuario, molti a piedi per tutta la notte.
->NIC|La sera del 7 è la Gritería: si va di casa in casa a gridare "Chi causa tanta gioia?". Chi risponde riceve dolci e frutta.
->PAN|L'8 dicembre qui è la festa della mamma. Fu la moglie di un presidente a volerla in questa data.
->GNQ|L'Immacolata è la patrona del paese, e l'8 dicembre è festa. È l'unico paese africano che parla spagnolo.
->SYC|L'Immacolata è la patrona delle Seychelles. A Victoria c'è la processione, a un passo dalle spiagge.
->PHL|È festa in tutto il paese solo dal 2017. Le processioni mostrano decine di statue della Madonna, tutte diverse e piene di fiori.
->TLS|È uno dei due soli paesi quasi tutti cattolici dell'Asia, e l'8 dicembre è festa. L'altro sono le Filippine.
+>PER|L'8 dicembre è festa nazionale. Anche il giorno dopo non si lavora: si ricorda Ayacucho, la battaglia del 1824 che sconfisse gli spagnoli.
+>PRY|È la festa della Madonna di Caacupé: più di un milione di persone va al santuario, e tanti ci arrivano a piedi.
+>NIC|La sera del 7 è la Gritería: si va di casa in casa a gridare "Chi causa tanta gioia?". Risposta: "La Concezione di Maria!". E si ricevono dolci.
+>PAN|L'8 dicembre qui è la festa della mamma. A volerla in questa data, nel 1930, fu la moglie del presidente.
+>GNQ|L'8 dicembre è festa: il paese è quasi tutto cattolico, un'eredità degli spagnoli che lo governarono fino al 1968.
+>SYC|L'8 dicembre è festa. La maggior parte degli abitanti è cattolica, e la cattedrale di Victoria porta proprio il nome dell'Immacolata.
+>PHL|È festa in tutto il paese solo dal 2017. A Manila, nella grande processione di dicembre, sfilano più di cento statue della Madonna.
+>TLS|L'8 dicembre è festa. È uno dei paesi più cattolici del mondo: lo è quasi tutta la popolazione.
 >UZB|Qui l'8 dicembre è festa, ma la Madonna non c'entra: è il giorno della Costituzione, votata nel 1992.
-<IRL|In Irlanda l'8 dicembre si lavora. Una volta però tutta la campagna andava a Dublino a fare i regali di Natale.
-<POL|In Polonia, cattolicissima, l'8 dicembre si va solo a messa. Poi si lavora.
+<IRL|In Irlanda l'8 dicembre è una festa della Chiesa, ma si lavora.
+<POL|In Polonia, cattolicissima, l'8 dicembre è una festa della Chiesa. Però si lavora.
 <FRA|In Francia si lavora, ma a Lione l'8 dicembre ogni finestra ha un lumino: è la Festa delle luci.
-@ft-schiavitu|feste|r|dove è festa nazionale per la fine della schiavitù|Nella data in cui fu abolita lì.|In molte isole la fine della schiavitù è una festa grande quanto l'indipendenza.|USA JAM BRB TTO BHS *ATG *GRD GUY *VCT *DMA *LCA *KNA BLZ SUR *MUS|Wikipedia, Emancipation Day
+@ft-schiavitu|feste|r|dove è festa nazionale per la fine della schiavitù|Il giorno in cui si ricorda che gli schiavi diventarono liberi.|In molte isole la fine della schiavitù è una festa grande quanto l'indipendenza.|USA JAM BRB TTO BHS *ATG *GRD GUY *VCT *DMA *LCA *KNA BLZ SUR *MUS|Wikipedia, Emancipation Day
 >USA|Si chiama Juneteenth, il 19 giugno. Quel giorno del 1865 gli schiavi del Texas seppero di essere liberi: con più di due anni di ritardo.
->JAM|Il 1° agosto si ricorda il 1838. Nella notte prima suonano i tamburi: allora gli schiavi salirono sulle colline ad aspettare l'alba, da liberi.
->BRB|Il 1° agosto si ricorda la fine della schiavitù. Il monumento più famoso è Bussa, uno schiavo che spezza le catene.
->TTO|Fu il primo paese a farne una festa nazionale, nel 1985. Il 1° agosto si sfila con abiti africani e tamburi.
+>JAM|Il 1° agosto si ricorda la fine della schiavitù. Dopo l'indipendenza, nel 1962, la festa era stata tolta: è tornata alla fine degli anni Novanta.
+>BRB|Il 1° agosto si ricorda la fine della schiavitù. Vicino a Bridgetown una statua mostra un uomo che spezza le catene: tutti lo chiamano Bussa.
+>TTO|La festa è il 1° agosto, dal 1985. Per farle posto fu tolta quella dedicata a Cristoforo Colombo.
 >BHS|È il primo lunedì d'agosto. Nel villaggio di Fox Hill, dove la notizia arrivò in ritardo, si festeggia una settimana dopo.
->ATG|Ad agosto, per ricordare la fine della schiavitù, qui c'è il Carnevale. Si comincia a ballare prima dell'alba.
->GUY|Il 1° agosto si ricorda la fine della schiavitù. Gli ex schiavi unirono i risparmi e comprarono intere piantagioni, per farne i loro villaggi.
->VCT|Il 1° agosto si ricorda la fine della schiavitù. Qui vivevano anche i Garifuna, neri che non furono mai schiavi di nessuno.
->DMA|Il primo lunedì d'agosto si ricorda la fine della schiavitù. Molti schiavi erano già scappati sulle montagne, dove nessuno li trovava.
->LCA|Il 1° agosto si ricorda la fine della schiavitù. Per anni gli schiavi fuggiti avevano combattuto nei boschi contro gli inglesi.
+>ATG|Ad agosto, per ricordare la fine della schiavitù, qui c'è il Carnevale. Si comincia a ballare per strada alle quattro del mattino.
+>GUY|Il 1° agosto si ricorda la fine della schiavitù. Nel 1839 ottantatré ex schiavi unirono i risparmi e comprarono una piantagione, per farne il loro villaggio.
+>VCT|Il 1° agosto si ricorda la fine della schiavitù. Qui vivevano anche i Garifuna: si racconta che i loro antenati si salvarono dal naufragio di una nave negriera.
+>DMA|Il primo lunedì d'agosto si ricorda la fine della schiavitù, arrivata nel 1834. Lo chiamano August Monday, il lunedì d'agosto.
+>LCA|Il 1° agosto si ricorda la fine della schiavitù. Alla fine del Settecento, qui, ex schiavi e soldati francesi combatterono nei boschi contro gli inglesi.
 >KNA|Il primo lunedì d'agosto si ricorda la fine della schiavitù. A Nevis, negli stessi giorni, c'è la grande festa Culturama.
->BLZ|È la festa più giovane: il 1° agosto non si lavora solo dal 2021. Prima la fine della schiavitù non aveva un giorno suo.
->SUR|Si chiama Keti Koti, "catene spezzate", ed è il 1° luglio. Le donne portano il koto, un vestito enorme nato al tempo della schiavitù.
->GRD|La festa è il 1° agosto, dal 2025: prima era il primo lunedì del mese. A Carnevale si sfila con le catene e il corpo dipinto di nero.
+>BLZ|È una delle feste più giovani: il 1° agosto non si lavora solo dal 2021.
+>SUR|Si chiama Keti Koti, "catene spezzate": è il 1° luglio e ricorda il 1863. Ma gli schiavi dovettero lavorare nelle piantagioni per altri dieci anni.
+>GRD|La festa è il 1° agosto, ma solo dal 2025: prima era il primo lunedì del mese.
 >MUS|Il 1° febbraio si ricorda il 1835. Si racconta che gli schiavi nascosti sul monte Le Morne videro arrivare i soldati con la notizia, non capirono e si buttarono.
 <BRA|Il Brasile fu l'ultimo paese d'America ad abolire la schiavitù, il 13 maggio 1888. Quel giorno però si lavora: la festa è a novembre, per l'eroe Zumbi.
 <HTI|Ad Haiti gli schiavi si liberarono da soli, con una rivolta, e fondarono il paese. La festa è quella dell'indipendenza, il 1° gennaio.
 <CAN|In Canada il 1° agosto ricorda la fine della schiavitù dal 2021. Però non è un giorno di riposo.
-@ft-donna|feste|t|dove l'8 marzo è festa e non si lavora|Per la festa della donna. In certi paesi riposano solo le donne.|L'8 marzo diventò giorno di riposo prima in Unione Sovietica. Molti paesi l'hanno tenuto anche dopo.|RUS UKR BLR *MDA GEO *ARM AZE KAZ KGZ UZB TKM TJK *MNG CHN *LAO *DEU *CUB AGO *ZMB *UGA *BFA *GNB *ERI *MDG *NPL *KHM *SLE *SSD|Wikipedia, International Women's Day
->RUS|È una delle feste più sentite dell'anno: i prezzi dei fiori volano, e quel giorno gli uomini cucinano.
->UKR|L'8 marzo è festa dai tempi sovietici. Ogni tanto qualcuno propone di toglierla, ma resiste.
->BLR|L'8 marzo non si lavora, e a ogni donna si regalano fiori: tulipani, quasi sempre.
->MDA|L'8 marzo è festa, e arriva subito dopo il Mărțișor: a marzo tutti portano un fiocchetto bianco e rosso.
+@ft-donna|feste|t|dove l'8 marzo è festa e non si lavora|Per la festa della donna. In certi paesi riposano solo le donne.|In Unione Sovietica l'8 marzo diventò giorno di riposo nel 1965. Molti paesi nati da lì l'hanno tenuto.|RUS UKR BLR *MDA GEO *ARM AZE KAZ KGZ UZB TKM TJK *MNG CHN *LAO *DEU AGO *ZMB *UGA *BFA *GNB *ERI *MDG *NPL *KHM *SLE|Wikipedia, International Women's Day
+>RUS|L'8 marzo 1917, a Pietrogrado, le operaie scesero in piazza a chiedere pane e pace. Cominciò così la rivoluzione russa.
+>UKR|L'8 marzo è festa dai tempi sovietici: era diventato giorno di riposo in tutta l'URSS nel 1965.
+>BLR|L'8 marzo non si lavora. È un'eredità dell'Unione Sovietica, che ne fece un giorno di riposo nel 1965.
+>MDA|L'8 marzo è festa, e arriva subito dopo il Mărțișor: a marzo si porta un fiocchetto di fili bianchi e rossi intrecciati.
 >GEO|Qui le feste sono due: il 3 marzo quella della mamma, l'8 quella della donna. Tutti e due giorni di riposo.
->ARM|L'8 marzo comincia un mese intero dedicato alle donne: finisce il 7 aprile, con la festa della maternità e della bellezza.
->AZE|L'8 marzo è festa. Il paese diede il voto alle donne già nel 1918, prima di quasi tutta l'Europa.
->KAZ|L'8 marzo è festa e si regalano tulipani: il fiore è nato proprio su queste montagne.
->KGZ|L'8 marzo è festa. Si ricorda anche Kurmanjan Datka, la donna che guidò il paese nell'Ottocento.
->UZB|L'8 marzo è festa, e le strade si riempiono di venditori di fiori. Due settimane dopo si festeggia la primavera.
->TKM|L'8 marzo è festa. Il presidente regala a ogni donna del paese una piccola somma di denaro.
->TJK|Qui si chiama Festa della mamma, ma è lo stesso giorno: l'8 marzo non si lavora.
->MNG|L'8 marzo è festa. Qui le donne studiano più degli uomini: all'università ci sono molte più ragazze che ragazzi.
+>ARM|L'8 marzo è festa e non si lavora. Un mese dopo, il 7 aprile, si festeggiano la maternità e la bellezza.
+>AZE|L'8 marzo è festa. Fu il primo paese a maggioranza musulmana a dare il voto alle donne, poco più di cent'anni fa.
+>KAZ|L'8 marzo è festa. Se il regalo è un tulipano, qui è di casa: sulle montagne ne crescono di selvatici.
+>KGZ|L'8 marzo è festa. La donna più famosa del paese è Kurmanjan Datka, che nell'Ottocento guidò il suo popolo: è sulla banconota da 50 som.
+>UZB|L'8 marzo è festa. Meno di due settimane dopo si riposa ancora: è Navruz, il Capodanno di primavera.
+>TKM|L'8 marzo è festa, e lo Stato fa un regalo in denaro a tutte le donne: 60 manat a testa.
+>TJK|L'8 marzo è festa e non si lavora. Due settimane dopo arriva Navruz, il Capodanno di primavera: altri quattro giorni di riposo.
+>MNG|L'8 marzo è festa. Già nel 1985, qui, quasi due studenti universitari su tre erano ragazze.
 >CHN|L'8 marzo le donne hanno mezza giornata libera, per legge. Gli uomini restano al lavoro.
->LAO|L'8 marzo riposano solo le donne: per gli uomini è un giorno normale.
->DEU|È festa solo a Berlino, dal 2019, e nel Meclemburgo, dal 2023. A proporre una giornata mondiale delle donne fu una tedesca, Clara Zetkin.
->CUB|L'8 marzo si regalano fiori a ogni donna: anche il tassista, anche il vigile.
->AGO|L'8 marzo è festa. A Luanda si ricorda anche la regina Njinga: quando un governatore non le offrì una sedia, si sedette su un suo servitore.
->ZMB|L'8 marzo è festa e le donne sfilano in piazza, tutte con la stessa stoffa stampata per l'occasione.
->UGA|L'8 marzo è festa. Una città diversa, ogni anno, ospita la grande celebrazione con il presidente.
->BFA|L'8 marzo è festa. In certi anni, per un giorno, agli uomini toccava fare la spesa e cucinare: lo aveva voluto il presidente Sankara.
->GNB|L'8 marzo è festa. Si ricordano anche le donne che combatterono per l'indipendenza, come Titina Silá.
+>LAO|L'8 marzo è festa ufficiale, e il giorno di riposo è pensato per le donne.
+>DEU|È festa solo a Berlino, dal 2019, e nel Meclemburgo, dal 2023. A proporre una giornata delle donne, nel 1910, fu una tedesca: Clara Zetkin.
+>AGO|L'8 marzo è festa. Qui è nata la regina Njinga: si racconta che un governatore non le offrì una sedia, e lei si sedette su un suo servitore.
+>ZMB|L'8 marzo è festa, e le donne sfilano in piazza. Quattro giorni dopo si riposa ancora: è la giornata dei giovani.
+>UGA|L'8 marzo è festa. Nel 2026, a Kampala, c'è stata una parata militare di sole donne.
+>BFA|L'8 marzo è festa. Negli anni Ottanta il presidente Sankara volle un giorno in cui gli uomini andassero al mercato e cucinassero al posto delle donne.
+>GNB|L'8 marzo è festa. Il 30 gennaio c'è anche la giornata delle donne del paese: ricorda Titina Silá, uccisa durante la guerra d'indipendenza.
 >ERI|L'8 marzo è festa. Nella guerra d'indipendenza un combattente su tre era una donna.
->MDG|L'8 marzo riposano solo le donne. Quando il paese era un regno, nell'Ottocento, quasi sempre comandava una regina.
->NPL|L'8 marzo è festa. A settembre le donne ne hanno un'altra, Teej: vestite di rosso, ballano per strada tutto il giorno.
->KHM|L'8 marzo è festa, e si regalano fiori a mamme, mogli e colleghe. Poi, ad aprile, tocca al Capodanno khmer.
->SLE|L'8 marzo è festa. Dal 2023 una legge riserva alle donne quasi un terzo dei posti in parlamento.
->SSD|L'8 marzo è festa nel paese più giovane del mondo, nato nel 2011.
+>MDG|L'8 marzo riposano solo le donne. Quando il paese era un regno, nell'Ottocento, ci furono quattro regine: l'ultima fu cacciata dai francesi.
+>NPL|L'8 marzo è festa. In estate le donne ne hanno un'altra, Teej: vestite di rosso, digiunano, cantano e ballano.
+>KHM|L'8 marzo è festa nazionale, per ricordare la storia delle donne di tutto il mondo.
+>SLE|L'8 marzo è festa. Dal 2023 una legge riserva alle donne almeno il 30% dei posti in parlamento.
 <ITA|In Italia l'8 marzo si regalano mimose, un'idea del 1946. Però si lavora.
-@ft-buddha|feste|t|dove il compleanno di Buddha è festa nazionale|Spesso si chiama Vesak, e cade tra aprile e giugno.|Il compleanno di Buddha cade con la luna piena di maggio. In molti paesi lo stesso giorno si ricorda tutta la sua vita.|THA *LKA MMR KHM IND *NPL *BTN *BGD *MYS SGP *IDN KOR *MNG|Wikipedia, Vesak
->THA|La sera si gira tre volte intorno al tempio, con una candela, un fiore e l'incenso. Per tradizione, quel giorno non si vendono alcolici.
->LKA|La festa di Buddha dura due giorni e le strade si riempiono di lanterne. Le famiglie offrono cibo gratis a chiunque passi.
->MMR|Per la festa di Buddha si versa acqua ai piedi degli alberi di fico: è sotto uno di questi che Buddha capì tutto.
->KHM|La festa di Buddha si celebra ad Angkor, dove i monaci passano in fila tra i templi, con le candele accese.
->IND|A Bodh Gaya c'è ancora un fico discendente di quello di Buddha. Il giorno del suo compleanno arrivano pellegrini da tutta l'Asia.
+@ft-buddha|feste|t|dove il compleanno di Buddha è festa nazionale|Spesso si chiama Vesak, e cade tra aprile e giugno.|Il compleanno di Buddha cade quasi sempre a maggio, spesso con la luna piena. In molti paesi lo stesso giorno si ricorda tutta la sua vita.|THA *LKA MMR KHM IND *NPL *BTN *BGD *MYS SGP *IDN KOR *MNG|Wikipedia, Vesak
+>THA|Si va al tempio con fiori, candele e bastoncini d'incenso. In quel giorno di festa la vendita di alcolici è vietata, o quasi.
+>LKA|Per una settimana case e strade si riempiono di lanterne di carta. E ci sono banchetti che offrono da mangiare gratis a chiunque passi.
+>MMR|Per la festa di Buddha si versa acqua ai piedi degli alberi di fico sacro: è sotto uno di questi che Buddha capì tutto.
+>KHM|È festa nazionale. In tutto il paese i monaci sfilano con la bandiera buddista, fiori di loto, incenso e candele.
+>IND|A Bodh Gaya c'è ancora un fico discendente di quello sotto cui sedeva Buddha. Il giorno della festa il tempio si riempie di decorazioni.
 >NPL|Buddha è nato qui, a Lumbini: una colonna di pietra di quasi 2.300 anni fa segna il posto. Il suo compleanno è festa nazionale.
->BTN|Il paese è buddista e la festa di Buddha è un giorno di riposo e preghiera. Per quel giorno non si vende carne.
->BGD|È un paese musulmano, ma il compleanno di Buddha è festa per tutti. I buddisti sono meno di uno su cento.
->MYS|A Kuala Lumpur sfilano carri coperti di luci e fiori. Il paese è musulmano, ma il compleanno di Buddha è festa nazionale.
->SGP|Il compleanno di Buddha è festa dal 1955. In molti, quel giorno, comprano uccellini in gabbia per liberarli.
->IDN|I monaci camminano fino a Borobudur, il tempio buddista più grande del mondo, e di sera fanno volare migliaia di lanterne.
->KOR|Seul si riempie di lanterne di carta a forma di fiore di loto. Nei templi, quel giorno, il pranzo è gratis per tutti.
+>BTN|È festa il quindicesimo giorno del quarto mese, con la luna piena: si ricordano insieme la nascita, l'illuminazione e la morte di Buddha.
+>BGD|È un paese musulmano, ma il compleanno di Buddha è festa per tutti. I templi si riempiono di candele e decorazioni.
+>MYS|Il paese è a maggioranza musulmana, ma il compleanno di Buddha è festa nazionale. Nei templi si comincia all'alba, e si liberano animali in gabbia.
+>SGP|Il compleanno di Buddha è festa dal 1955: prese il posto del lunedì di Pentecoste. Per tradizione, quel giorno, si liberano animali in gabbia.
+>IDN|Migliaia di monaci e fedeli camminano fino a Borobudur, il tempio buddista più grande del mondo, e ci girano intorno.
+>KOR|Seul si riempie di lanterne a forma di fiore di loto, e una lunga parata di luci attraversa il centro.
 >MNG|Il compleanno di Buddha è festa nazionale solo dal 2020. Sotto il comunismo quasi tutti i monasteri erano stati distrutti.
 <JPN|In Giappone l'8 aprile si versa tè dolce su una statuina di Buddha bambino. Però non è un giorno di festa.
-<LAO|In Laos la festa di Buddha si celebra lanciando razzi di bambù, per chiamare la pioggia. Non è però tra le feste nazionali.
-<TWN|A Taiwan il compleanno di Buddha si festeggia di domenica: è un giorno importante, ma non di riposo.
-<VNM|In Vietnam milioni di persone vanno nei templi, ma il compleanno di Buddha non è più festa dal 1975.
+<LAO|In Laos, all'inizio delle piogge, c'è la festa dei razzi: si lanciano in cielo per chiamare l'acqua. Il compleanno di Buddha però non è festa nazionale.
+<TWN|A Taiwan, dal 1999, il compleanno di Buddha si festeggia la seconda domenica di maggio. Lo stesso giorno della festa della mamma.
+<VNM|In Vietnam i templi si riempiono di gente, ma il compleanno di Buddha non è festa nazionale. Nel sud lo fu fino al 1975.
 @vs-luna|storia|t|dove andarono gli astronauti della Luna, nel giro del mondo dopo lo sbarco|Armstrong, Aldrin e Collins, autunno 1969. Valgono i paesi di oggi.|Due mesi dopo la Luna, Armstrong, Aldrin e Collins fecero il giro della Terra in 38 giorni, per salutare tutti.|USA MEX COL ARG BRA ESP FRA NLD BEL *NOR DEU GBR ITA VAT *SRB TUR *COD IRN IND *BGD THA AUS KOR JPN|Wikipedia, Apollo 11
 >USA|Gli astronauti della Luna, appena tornati, restarono chiusi 21 giorni in quarantena: si temevano microbi lunari. Poi milioni di persone li applaudirono a New York e a Chicago.
 >MEX|Il giro del mondo degli astronauti della Luna cominciò a Città del Messico. La folla regalò loro dei sombreri, e loro se li misero in testa.
@@ -26883,63 +26881,62 @@
 >RUS|Ded Moroz abita a Velikij Ustjug, nel nord, e ha perfino il suo ufficio postale. Viaggia su una slitta con tre cavalli, insieme a Snegurochka.
 >BLR|Dzied Maroz vive nella foresta di Białowieża, tra i bisonti. La sua casa si può visitare tutto l'anno.
 >UKR|Nonno Gelo è arrivato con i sovietici. Oggi quasi tutti gli preferiscono san Nicola, che era quello di prima.
->MDA|Si chiama Moș Gerilă, un nome inventato ai tempi del comunismo. Adesso è tornato Moș Crăciun, il vecchio del Natale.
+>MDA|Ai tempi del comunismo si chiamava Moș Gerilă, il vecchio del gelo. Adesso è tornato Moș Crăciun, il vecchio del Natale.
 >ARM|Si chiama Dzmer Pap, Nonno Inverno. La nipotina ha un nome bellissimo: Dolce di Neve.
 >AZE|Si chiama Şaxta Baba. A dicembre lo si incontra sul lungomare di Baku, con la nipote Qar Qızı, Ragazza di Neve.
->GEO|È Tovlis Babua, il Nonno della Neve. Ha la barba lunga, un mantello di lana da pastore e un sacco pieno di dolci.
+>GEO|È Tovlis Babua, il Nonno della Neve. Ha la barba lunga, un mantello bianco di feltro e il cappello dei montanari dello Svaneti.
 >KAZ|Si chiama Ayaz Ata, Papà Gelo, e porta i regali a Capodanno.
 >KGZ|Si chiama Ayaz Ata, Papà Gelo. Nel 2007 un'azienda svedese calcolò che la casa migliore per Babbo Natale sarebbe stata proprio qui.
->UZB|Si chiama Qorbobo, Nonno Neve. Una volta arrivava in groppa a un asino, e la nipotina è Qorqiz.
->TJK|Si chiama Boboi Barfi, Nonno Neve. Anche se da qualche anno il governo non lo vuole più in televisione.
->TKM|Si chiama Aýaz Baba, Papà Gelo, e porta i regali a Capodanno insieme alla nipotina.
->MNG|È Nonno Inverno, vestito come un pastore: cappello di volpe, abito blu e una frusta. Tiene d'occhio anche il bestiame.
+>UZB|Si chiama Qorbobo, Nonno Neve. Arriva in groppa a un asino, e la nipotina è Qorqiz, Ragazza di Neve.
+>TJK|Si chiama Boboi Barfi, Nonno Neve. Alla fine del 2013 la televisione di Stato smise di farlo vedere.
+>TKM|Si chiama Aýaz Baba, Nonno Gelo, e ha una nipotina, Garpamyk. Ad Ashgabat accende con il bastone il grande albero di Capodanno.
+>MNG|Si chiama Övliin Övgön, Nonno Inverno. Porta i regali la notte di Capodanno, ai bambini e anche ai grandi.
 >BGR|Dyado Mraz, Nonno Gelo, arrivava ai tempi del comunismo. Poi è tornato Dyado Koleda, il Nonno Natale.
->SRB|Si chiama Deda Mraz e arriva a Capodanno. Natale invece è il 7 gennaio, e i regali quel giorno non c'entrano.
+>SRB|Si chiama Deda Mraz e arriva a Capodanno. Natale, per gli ortodossi, viene dopo: è il 7 gennaio.
 >MNE|Si chiama Djed Mraz e i regali li porta a Capodanno, una settimana prima del Natale ortodosso.
->MKD|Si chiama Dedo Mraz e arriva a Capodanno. Natale, il 7 gennaio, è una festa di famiglia intorno al fuoco.
->BIH|Djed Mraz piace a tutti, perché arriva a Capodanno e non è di nessuna religione.
->HRV|C'era Djed Mraz, ma dopo il 1990 lo hanno accusato di essere comunista. Così è nato Djed Božićnjak, Nonno Natale.
->SVN|Dedek Mraz è magro, porta una giacca grigia di pelle e vive sotto il monte Triglav. In inverno se ne vedono tre: lui, san Nicola e Babbo Natale.
+>MKD|Si chiama Dedo Mraz e porta i regali a Capodanno, una settimana prima del Natale ortodosso.
+>BIH|Si chiama Djed Mraz e arriva a Capodanno, che è una festa di tutti: musulmani, ortodossi e cattolici.
+>HRV|C'era Djed Mraz, che arrivava a Capodanno. Poi hanno inventato Djed Božićnjak, Nonno Natale. Oggi i due nomi si usano quasi alla pari.
+>SVN|Dedek Mraz è magro, porta una giacca grigia di pelle e un cappello di pelliccia di ghiro. L'altro nome che gli volevano dare era Uomo di Neve.
 >ROU|Nel 1948 il governo comunista tolse Babbo Natale e mise Moș Gerilă, il vecchio del gelo. È sparito nel 1989, con il dittatore.
 >LTU|Ai tempi sovietici i regali li portava Senelis Šaltis, Nonno Freddo. Oggi c'è il Nonno di Natale.
->LVA|Ai tempi sovietici i regali arrivavano a Capodanno, con Nonno Gelo. Natale si festeggiava in casa, a bassa voce.
->EST|Ai tempi sovietici c'era Näärivana, il vecchio di Capodanno. Oggi è tornato Jõuluvana, il vecchio di Natale.
->CZE|Negli anni Cinquanta il governo provò a sostituire Gesù Bambino con Děda Mráz, Nonno Gelo. I bambini restarono con Gesù Bambino.
->SVK|Negli anni Cinquanta il governo impose Dedo Mráz, Nonno Gelo, al posto di Gesù Bambino. Qualche famiglia lo usa ancora.
->HUN|Si chiama Télapó, Nonno Inverno: il nome piacque ai comunisti, perché non c'era dentro nessun santo. È rimasto fino a oggi.
-<FIN|In Finlandia i regali li porta Joulupukki, che vuol dire caprone di Natale. Abita in Lapponia.
-<POL|Ai tempi del comunismo nelle scuole arrivava Dziadek Mróz, Nonno Gelo. Non piacque quasi a nessuno, e sparì.
+>LVA|Ai tempi sovietici i regali arrivavano a Capodanno, con Salavecis, il vecchio del gelo. Oggi c'è il vecchietto di Natale.
+>EST|Ai tempi sovietici le cartoline di Natale sparirono: si facevano solo gli auguri di Capodanno, con Nonno Gelo. Oggi c'è Jõuluvana, il vecchio di Natale.
+>CZE|Nel 1952 il primo ministro annunciò che Gesù Bambino era cresciuto, gli era venuta la barba ed era diventato Nonno Gelo. I bambini non ci cascarono.
+>SVK|Negli anni Cinquanta il governo voleva mettere Dedo Mráz, Nonno Gelo, al posto di Gesù Bambino. Non ci riuscì.
+>HUN|Si chiama Télapó, Nonno Inverno: il nome piaceva ai comunisti, perché non c'era dentro nessun santo. Si usa ancora oggi.
+<FIN|In Finlandia i regali li porta Joulupukki, che vuol dire caprone di Natale.
+<POL|Negli anni Cinquanta, in Polonia, nelle scuole e nelle fabbriche arrivava Dziadek Mróz, Nonno Gelo. Ma non prese mai piede davvero.
 @ft-dentini|feste|t|dove i denti da latte li compra un topolino|Sotto il cuscino si trova un soldino.|Il topolino Pérez nacque nel 1894, in un racconto per un re di otto anni che aveva perso un dente.|ESP FRA *BEL ITA MEX ARG VEN URY COL PER CHL *BOL *PRY ECU CRI GTM *SLV *HND *NIC PAN CUB *DOM ZAF *CHE|Wikipedia, Tooth fairy e Ratoncito Pérez
->ESP|Il topolino Pérez abita a Madrid, in una scatola di biscotti. All'indirizzo del racconto oggi c'è il suo museo, vicino alla Puerta del Sol.
+>ESP|Il topolino Pérez abita a Madrid, in una scatola di biscotti, nella cantina di una pasticceria. All'indirizzo del racconto oggi c'è una targa.
 >FRA|È la Petite Souris, la topolina. Lascia una moneta sotto il cuscino e porta via il dentino.
 >BEL|Nel sud, dove si parla francese, passa la topolina. Nel nord, dove si parla olandese, la fatina.
 >ITA|In molte case passa la fatina, in altre il topolino. In Veneto a volte tocca a una formichina, e a santa Apollonia.
->MEX|È il Ratón de los Dientes. Certi bambini il dente glielo lasciano in una scatolina sul comodino, così non deve alzare il cuscino.
->ARG|È il Ratón Pérez. Qui il dentino si può lasciare anche in un bicchiere d'acqua: il topo beve, e lascia i soldi nel bicchiere vuoto.
->VEN|È il Ratón Pérez. Era così famoso che una marca di dentifricio lo usava per insegnare a lavarsi i denti.
->URY|È il Ratón Pérez. Il dente va sotto il cuscino, e la mattina dopo c'è una moneta o un dolcetto.
->COL|È il Ratón Pérez, lo stesso della Spagna: arriva di notte e paga in monete.
->PER|È il Ratón, quello dei denti. Il primo dente, dicono, è quello che paga di più.
->CHL|È il Ratón de los Dientes. Alcune mamme il primo dentino non glielo danno: lo fanno diventare un gioiello.
->BOL|Il dentino va sotto il cuscino, e di notte passa il topo. È arrivato dalla Spagna insieme alla lingua.
->PRY|Passa il Ratón Pérez. Un altro modo è lanciare il dente sul tetto, chiedendone in cambio uno più forte.
+>MEX|In tante zone si chiama Ratón de los Dientes, il topo dei denti. Il dentino si mette sotto il cuscino, e al mattino c'è una sorpresa.
+>ARG|È il Ratón Pérez. Nel 2006 è diventato anche la star di un film, fatto da argentini e spagnoli insieme.
+>VEN|È il Ratón Pérez. È così famoso che una marca di dentifricio lo ha usato per la sua pubblicità.
+>URY|È il Ratón Pérez. Il dente va sotto il cuscino, e la mattina dopo c'è un regalino.
+>COL|È il Ratón Pérez, lo stesso della Spagna. Nel racconto, per arrivare nelle camere dei bambini, passa dai tubi della città.
+>PER|In tante case si chiama Ratón de los Dientes, il topo dei denti. In Spagna, invece, ha un cognome: Pérez.
+>CHL|È il Ratón de los Dientes, il topo dei denti. È lo stesso che in Spagna e in Argentina si chiama Pérez.
+>BOL|Il dentino va sotto il cuscino, e di notte passa il Ratón Pérez. È un personaggio arrivato dalla Spagna.
+>PRY|Passa il Ratón Pérez. Nel racconto è un tipo furbo: riesce sempre a ingannare i gatti che incontra per strada.
 >ECU|Passa il Ratón Pérez. Il topo non è scelto a caso: i suoi denti crescono per tutta la vita.
 >CRI|Passa il Ratón Pérez. Perché proprio un topo? Perché i suoi denti non smettono mai di crescere.
->GTM|È il Ratón Pérez: sotto il cuscino il dente, al mattino una moneta. Ma c'è chi lo tira sul tetto, per farselo cambiare.
->SLV|Passa il Ratón Pérez e lascia una moneta. Ha solo un difetto: con l'inflazione, i bambini chiedono di più.
->HND|Passa il Ratón Pérez, e lascia una moneta in cambio del dente.
+>GTM|Passa il topo: sotto il cuscino si mette il dente, al mattino c'è un regalo. C'è chi lo chiama Pérez e chi solo topo dei denti.
+>SLV|Passa il Ratón Pérez. Il racconto da cui viene fu scritto per un bambino vero, il re di Spagna Alfonso XIII, a cui era caduto un dente.
+>HND|Passa il Ratón Pérez, e lascia un regalino in cambio del dente. Lo conoscono quasi tutti i bambini che parlano spagnolo.
 >NIC|Passa il Ratón Pérez. Il racconto da cui viene era per un re bambino, Alfonso XIII di Spagna.
->PAN|Passa il Ratón Pérez. Con gli americani del canale è arrivata anche la fatina, e i due si dividono il lavoro.
->CUB|Passa il Ratoncito Pérez, come in Spagna. È anche il topo di una favola cubana, dove sposa una scarafaggina.
->DOM|Passa il Ratón Pérez, ma tanti bambini tirano il dente sul tetto e recitano una filastrocca.
+>PAN|Passa il Ratón Pérez, come negli altri paesi dove si parla spagnolo. La fatina dei denti è un'usanza dei paesi di lingua inglese.
+>CUB|Passa il Ratoncito Pérez, come in Spagna. In una favola più vecchia il topo Pérez era già famoso: era il marito di una formichina.
+>DOM|Passa il Ratón Pérez. Un topo che aiuta una regina, e ha a che fare con i denti, c'era già in una fiaba francese di tre secoli fa.
 >ZAF|Il Tandmuis non vuole il dente sotto il cuscino, ma in una scarpa. La mattina dopo ci sono i soldi.
->CHE|Nella parte dove si parla francese passa la topolina, come in Francia. Nel resto del paese, di solito, la fatina.
+>CHE|Nella parte dove si parla francese passa la petite souris, la topolina, come in Francia.
 <GBR|Nel Regno Unito passa la fatina dei denti. In certe zone della Scozia, però, una volta era un topo bianco.
-<USA|Negli Stati Uniti passa la fatina. Un giornale calcola ogni anno quanto paga: ormai circa cinque dollari a dente.
+<USA|Negli Stati Uniti passa la fatina. C'è chi calcola ogni anno quanto paga: ormai circa cinque dollari a dente.
 <JPN|In Giappone i denti di sotto si lanciano sul tetto, quelli di sopra per terra: così i nuovi crescono dritti.
-<KOR|In Corea si lanciava il dente sul tetto, e a prenderlo era una gazza.
-<EGY|In Egitto il dente si lancia verso il Sole, chiedendogliene uno nuovo. Si faceva già centinaia di anni fa.
-<PRT|In Portogallo di solito passa la fatina. Una volta il dente si tirava sul tetto.
+<KOR|In Corea si lanciava il dente sul tetto, e si sperava che lo trovasse una gazza: porta fortuna.
+<EGY|In Egitto il dente si lancia verso il Sole. Si faceva già nel Duecento.
 <MLI|In Mali il dente si butta nel pollaio. Il giorno dopo, in cambio, arriva una gallina.
 @ft-nicola|feste|t|dove i bambini ricevono i regali da san Nicola|Arriva di solito il 6 dicembre. In alcuni paesi succede solo in qualche regione.|San Nicola era un vescovo che regalava monete di nascosto. In Olanda si chiama Sinterklaas: da lì viene Santa Claus.|NLD BEL *LUX DEU AUT CHE *LIE CZE SVK HUN POL *SVN HRV UKR *LTU ROU FRA ITA SRB|Wikipedia, Saint Nicholas Day e Sinterklaas
 >NLD|Sinterklaas arriva a metà novembre in nave a vapore, e la TV lo mostra in diretta. La sera del 5 dicembre c'è un regalo per tutti, con una poesia.

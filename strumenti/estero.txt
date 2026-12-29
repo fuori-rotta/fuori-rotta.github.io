@@ -1704,21 +1704,21 @@
 +FRA|NCL|
 @ft-epifania
 >PRI|I regali li portano i Re Magi. La sera prima i bambini riempiono una scatola d'erba, per i cammelli.
->VIR|Il 6 gennaio è festa: si chiama giorno dei Tre Re, e a St. Croix chiude il Carnevale.
+>VIR|Il 6 gennaio è festa: si chiama giorno dei Tre Re, e a St. Croix arriva alla fine del grande carnevale di Natale.
 +USA|PRI|
 @ft-immacolata
->GUM|L'8 dicembre è festa per la patrona dell'isola, la Madonna di Camarin. La statua, si racconta, arrivò dal mare scortata da due granchi.
+>GUM|L'8 dicembre è festa per la patrona dell'isola, la Madonna di Camarin. Si racconta che un pescatore la trovò sulla riva, scortata da due granchi con le candele accese.
 >MAC|L'8 dicembre è festa: è uno dei ricordi lasciati dai portoghesi, che restarono qui più di 400 anni.
 +USA|GUM|
 +CHN|MAC|
 @ft-schiavitu
->AIA|La fine della schiavitù si festeggia il primo lunedì d'agosto, con le barche a vela: qui è lo sport nazionale.
+>AIA|La fine della schiavitù si ricorda ad agosto, e apre la settimana del Carnevale: si comincia a ballare per strada all'alba.
 >BMU|La fine della schiavitù si festeggia con due giorni di cricket, la Cup Match. Si ferma tutta l'isola.
 >VGB CYM MSR TCA|Tra maggio e agosto un giorno di festa ricorda la fine della schiavitù nelle colonie inglesi.
 +GBR|BMU|
 @ft-buddha
 >HKG|Il compleanno di Buddha è festa. Sull'isola di Cheung Chau, negli stessi giorni, ci si arrampica su una torre coperta di panini.
->MAC|Il compleanno di Buddha è festa, e per le strade si balla con un drago di legno, tra i pescatori ubriachi.
+>MAC|Il compleanno di Buddha è festa, ed è anche la festa del Drago ubriaco: i pescatori ballano per strada con la testa e la coda di un drago di legno.
 +CHN|HKG|
 @lg-dollaro
 >CYM|Ha un dollaro tutto suo, e vale più di quello americano.
