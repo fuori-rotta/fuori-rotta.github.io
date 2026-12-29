@@ -27110,7 +27110,7 @@
 >UKR|Nel 1240 i Mongoli distrussero Kiev, una delle città più belle d'Europa. Un viaggiatore, anni dopo, ci contò appena duecento case.
 >KAZ|A Otrar, oggi in Kazakistan, un governatore fece uccidere i mercanti di Gengis Khan. Fu la scintilla che portò i Mongoli verso ovest.
 >UZB|Nel 1220 Gengis Khan prese Bukhara e Samarcanda. A Bukhara risparmiò il grande minareto, che è ancora in piedi.
->IRN|I nipoti di Gengis Khan regnarono in Persia e diventarono musulmani. A Tabriz costruirono un osservatorio per le stelle.
+>IRN|I nipoti di Gengis Khan regnarono in Persia, e poi diventarono musulmani. A Maragheh fecero costruire un grande osservatorio per le stelle.
 >IRQ|Nel 1258 i Mongoli presero Baghdad e distrussero le sue biblioteche. Si racconta che il Tigri diventò nero d'inchiostro.
 >SYR|Nel 1260 i Mongoli presero Aleppo e Damasco. Poi il Gran Khan morì, il grosso dell'esercito tornò indietro, e non riuscirono a tenerle.
 >TUR|Nel 1243 i Mongoli sconfissero i Turchi selgiuchidi a Köse Dağ. Da allora il sultano pagò tributo.
@@ -27118,17 +27118,17 @@
 >HUN|Nel 1241 i Mongoli devastarono l'Ungheria. Dopo, il re riempì il paese di castelli di pietra: erano gli unici che avevano resistito.
 >KOR|Il re di Corea scappò su un'isola: i Mongoli, grandi cavalieri, non sapevano combattere sul mare. Resistette quasi trent'anni.
 >PRK|I Mongoli invasero la Corea molte volte, scendendo da nord. La capitale di allora, Kaesong, oggi è in Corea del Nord.
->KGZ|Anche le montagne del Kirghizistan entrarono nell'impero dei Mongoli. A Bishkek c'è ancora chi vive d'estate nelle yurte come loro.
+>KGZ|Anche le montagne del Kirghizistan entrarono nell'impero dei Mongoli. La yurta è ancora il simbolo del paese: è sulla bandiera.
 >TKM|Merv, sulla Via della Seta, era tra le città più grandi del mondo. I Mongoli la distrussero nel 1221, e non si riprese più.
->TJK|A Khujand un capo resistette ai Mongoli su un'isola in mezzo al fiume. Quando non poté più, scappò di notte in barca.
+>TJK|A Khujand il governatore Timur Malik difese la città dai Mongoli, nel 1220. Perse, ma in Tagikistan è un eroe: ha anche una statua.
 >AFG|A Bamiyan un nipote di Gengis Khan fu ucciso da una freccia. Il nonno, furioso, rase al suolo la città.
 >PAK|Un principe in fuga saltò a cavallo nel fiume Indo da una rupe. Gengis Khan, ammirato, vietò ai suoi arcieri di tirare.
 >IND|I Mongoli attaccarono più volte i sultani di Delhi, senza riuscire a restare. L'imperatore Babur, che discendeva da Gengis Khan, ci riuscì nel 1526.
->GEO|I Mongoli arrivarono in Georgia quasi per caso, inseguendo un re in fuga. Batterono i cavalieri georgiani e tornarono per restare.
+>GEO|I Mongoli arrivarono in Georgia quasi per caso, inseguendo uno scià in fuga. Batterono i cavalieri georgiani e tornarono per restare.
 >ARM|I nobili armeni si arresero ai Mongoli. Più a sud, invece, un re armeno andò fino in Mongolia per farseli amici.
->AZE|Nelle pianure dell'Azerbaigian i Mongoli portavano i cavalli a passare l'inverno: l'erba era ottima.
->BLR|I Mongoli mandarono spedizioni anche in Bielorussia. La maggior parte delle sue foreste, però, fu risparmiata.
->LTU|Boschi e paludi: per i cavalli mongoli la Lituania era un incubo. Fecero incursioni, ma non la conquistarono mai.
+>AZE|I Mongoli comparvero nel Caucaso nel 1220, inseguendo uno scià in fuga. Tornarono pochi anni dopo, e si presero anche l'Azerbaigian.
+>BLR|I Mongoli mandarono spedizioni anche nelle terre della Bielorussia. Dopo le invasioni passarono sotto i Lituani.
+>LTU|I Mongoli fecero più volte incursioni in Lituania, e la devastarono. Non riuscirono però a farne una loro provincia.
 >CZE|I Mongoli attraversarono la Moravia nel 1241, di passaggio dalla Polonia all'Ungheria.
 >SVK|Nel 1241 i Mongoli passarono dalla Slovacchia di oggi, che era Ungheria. Il castello di Bratislava resistette.
 >AUT|Nel 1242 i Mongoli arrivarono vicino a Vienna. Poi il Gran Khan morì, e tornarono a casa per scegliere il nuovo.
@@ -27137,8 +27137,8 @@
 >BGR|Tornando a est, nel 1242, i Mongoli costrinsero anche la Bulgaria a pagare tributo.
 >ROU|Nel 1241 i Mongoli entrarono in Transilvania dai passi dei Carpazi e bruciarono le città.
 >MDA|La Moldavia restò per circa un secolo sotto l'Orda d'Oro, la parte dell'impero mongolo più vicina all'Europa.
->MNE|Inseguendo il re d'Ungheria, nel 1242 i Mongoli arrivarono fino a Cattaro, sul mare.
->ALB|I Mongoli arrivarono fino all'Albania del nord nel 1242. È uno dei punti più lontani toccati in Europa.
+>MNE|Tornando verso est, dopo l'Ungheria, i Mongoli attraversarono la Zeta: era il nome del Montenegro di allora.
+>ALB|Tornando verso est, i Mongoli saccheggiarono Drivasto, nel nord dell'Albania di oggi. È uno dei punti più lontani toccati in Europa.
 >ISR|Nel 1260, ad Ain Jalut, i Mamelucchi d'Egitto batterono i Mongoli. Fu la battaglia che li fermò.
 >VNM|I vietnamiti piantarono pali con la punta di ferro nel fiume. Quando la marea scese, nel 1288, le navi mongole ci restarono infilzate.
 >MMR|I Mongoli di Kublai Khan invasero la Birmania. Marco Polo racconta che i loro cavalli avevano paura degli elefanti da guerra.
@@ -27147,7 +27147,7 @@
 >JPN|I Mongoli sbarcarono in Giappone due volte, e due volte un tifone distrusse le navi. I giapponesi lo chiamarono kamikaze, vento divino.
 >MNG|Gengis Khan nacque qui, e qui, pare, è sepolto. La tomba la cercano ancora: chi lo sapeva non lo disse mai.
 <EGY|I Mongoli in Egitto non arrivarono. Mandarono una lettera di minacce: il sultano fece tagliare la testa ai messaggeri e li fermò più a nord.
-<ITA|In Italia i Mongoli non arrivarono. Ma un genovese e due veneziani, i Polo, andarono da loro.
+<ITA|In Italia i Mongoli non arrivarono. Ma i Polo, mercanti di Venezia, andarono da loro.
 @vs-ottomani|storia|t|che è stato, almeno in parte, dell'Impero ottomano|Anche per poco. Durò dal 1299 al 1922.|L'impero dei sultani di Istanbul durò più di seicento anni e arrivò alle porte di Vienna.|TUR GRC BGR ALB SRB BIH EGY SYR IRQ LBN ISR HUN ROU *MKD *KOS *MNE *HRV *CYP *JOR *SAU *YEM *KWT *QAT *LBY *TUN *DZA *SDN *ERI *SOM *UKR *MDA *GEO *ARM *AZE *RUS *SVK *IRN *ITA|Wikipedia, Ottoman Empire
 >TUR|Nel palazzo Topkapi di Istanbul il sultano poteva spiare i ministri da una finestrella con la grata. Non sapevano mai se c'era.
 >GRC|La Grecia restò ottomana per quasi quattro secoli. Dentro il Partenone c'era una moschea, poi una polveriera, che nel 1687 esplose.
@@ -27165,23 +27165,23 @@
 >MKD|A Skopje c'è ancora il vecchio bazar ottomano, con le botteghe, i bagni e le moschee.
 >KOS|In Kosovo, nel 1389, gli Ottomani vinsero una battaglia in cui morirono tutti e due i capi: il sultano e il principe serbo.
 >MNE|Gli Ottomani presero le valli del Montenegro. In cima alle montagne, però, non riuscirono mai a comandare davvero.
->HRV|Una parte della Croatia fu ottomana per circa 150 anni. Dubrovnik, invece, pagava il sultano per restare libera.
+>HRV|Una parte della Croazia fu ottomana. Dubrovnik, invece, pagava un tributo al sultano per restare libera.
 >CYP|Gli Ottomani presero Cipro a Venezia nel 1571. Nel 1878 la passarono agli inglesi.
->JOR|In Giordania passava la ferrovia ottomana per Medina. Lawrence d'Arabia la faceva saltare in aria: certi vagoni sono ancora nel deserto.
->SAU|I sultani erano i custodi della Mecca e di Medina, e ne andavano fierissimi. Ogni anno ci mandavano oro e un tappeto prezioso.
->YEM|Lo Yemen era ottomano, ma sulle montagne le tribù non smisero mai di ribellarsi. I Turchi lo chiamavano il cimitero dei soldati.
+>JOR|In Giordania passava la ferrovia ottomana per Medina. Lawrence d'Arabia e i ribelli arabi assalivano i treni.
+>SAU|I sultani si facevano chiamare custodi della Mecca e di Medina. Per arrivarci costruirono anche una ferrovia, fino a Medina.
+>YEM|Lo Yemen fu ottomano due volte. Sulle montagne, però, le tribù continuarono a ribellarsi.
 >KWT|Il Kuwait era sotto l'Impero ottomano, almeno sulla carta. Nel 1899 lo sceicco si accordò in segreto con gli inglesi.
 >LBY|L'Italia prese la Libia agli Ottomani nel 1911. In quella guerra, per la prima volta, delle bombe caddero da un aereo.
 >TUN|La Tunisia diventò ottomana nel Cinquecento, strappata agli spagnoli. Poi i governatori fecero sempre più di testa loro.
 >DZA|Algeri, ottomana, era la base dei corsari del Barbarossa. Tra i prigionieri ci fu anche Cervantes, l'autore di Don Chisciotte.
 >SDN|Il Sudan lo conquistò l'Egitto, che era ottomano, a partire dal 1820. Khartum nacque allora.
 >ERI|Il porto di Massaua, in Eritrea, fu ottomano dal Cinquecento. Nella città vecchia si vedono ancora le case con i balconi di legno.
->SOM|Il porto di Zeila, nel nord della Somalia, fu ottomano. Da lì passavano il caffè e gli schiavi.
+>SOM|Il porto di Zeila, nel nord della Somalia di oggi, fu sotto gli Ottomani dal Cinquecento all'Ottocento.
 >UKR|La Crimea obbediva al sultano. Rossolana, una ragazza rapita in Ucraina e venduta schiava, diventò la moglie di Solimano il Magnifico.
 >MDA|Le fortezze sul fiume Dniestr, come Bender, erano ottomane. Un re di Svezia ci si rifugiò per anni.
 >GEO|La parte ovest della Georgia fu ottomana. A Batumi, sul mare, lo restò fino al 1878.
 >ARM|L'Armenia di oggi fu contesa tra Ottomani e Persiani, che se la strapparono più volte.
->AZE|Alla fine del Cinquecento gli Ottomani presero Baku ai Persiani. La tennero solo pochi anni.
+>AZE|Alla fine del Cinquecento gli Ottomani presero Baku ai Persiani. Nel 1607 era già tornata persiana.
 >RUS|La fortezza di Azov, in Russia, era ottomana. Pietro il Grande per prenderla dovette prima costruirsi una flotta.
 >SVK|Il castello di Fiľakovo e altri della Slovacchia del sud furono ottomani. Nel 1663 ne nacque addirittura una provincia.
 >IRN|Gli Ottomani presero più volte Tabriz, la vecchia capitale persiana. Non riuscirono mai a tenerla a lungo.
@@ -27200,13 +27200,13 @@
 >CYP|Nel 1373 i Genovesi presero Famagosta, il porto più ricco di Cipro. La tennero per novant'anni.
 >ISR|Ad Acri i Genovesi e i Veneziani avevano quartieri vicini. Litigarono così tanto che ne venne fuori una guerra.
 >LBN|Biblo, in Libano, fu per quasi due secoli della famiglia Embriaco, di Genova.
->SYR|I Genovesi aiutarono i crociati a prendere Antiochia e le città della costa. In cambio chiesero case, chiese e niente tasse.
+>SYR|Le navi genovesi aiutarono i crociati a prendere Antiochia, nel 1098. In cambio Genova ebbe case e affari sulla costa.
 >TUN|L'isola di Tabarca, in Tunisia, era dei Genovesi, che ci pescavano il corallo. Alcuni si trasferirono in Sardegna, e fondarono Carloforte.
->ROU|I Genovesi avevano porti alle foci del Danubio, in Romania. Compravano grano, miele e cera.
+>ROU|I Genovesi avevano basi alle foci del Danubio, tra la Romania e l'Ucraina di oggi.
 >GEO|I Genovesi avevano una base a Sukhumi, sul Mar Nero. C'era perfino un vescovo cattolico.
->RUS|Alla Tana, vicino alla foce del Don, i Genovesi compravano pellicce, storioni e schiavi. Più a est c'era solo la steppa.
->PAN|A Panama i Genovesi avevano in mano il commercio degli schiavi, nel Seicento. Era la porta tra i due oceani.
->EGY|Ad Alessandria d'Egitto i Genovesi avevano un palazzo con magazzini, letti e forno. Di notte, le porte le chiudevano da fuori.
+>RUS|Alla Tana, vicino alla foce del Don, commerciavano Genovesi e Veneziani. Lì arrivavano merci dalla Russia, dalla Persia e perfino dalla Cina.
+>PAN|A Panama, nel Seicento, c'erano mercanti genovesi. Un banchiere di Genova, Grillo, comprò dal re di Spagna il commercio degli schiavi.
+>EGY|Ad Alessandria d'Egitto i Genovesi avevano un loro fondaco: un palazzo con un cortile, dove i mercanti dormivano e tenevano le merci.
 >MCO|La fortezza di Monaco la costruirono i Genovesi nel 1215. Nel 1297 Francesco Grimaldi ci entrò vestito da frate, e la sua famiglia è ancora lì.
 >BEL|A Bruges c'è ancora la casa dei mercanti genovesi, del 1399. Oggi ci trovi il museo delle patatine fritte.
 <HRV|La Croazia era la costa dei Veneziani, i grandi rivali di Genova. Marco Polo, forse, fu catturato dai Genovesi proprio lì davanti.
@@ -27220,19 +27220,19 @@
 >JPN|Per due secoli gli unici europei ammessi in Giappone furono gli olandesi, chiusi su un'isoletta artificiale a Nagasaki.
 >MYS|Nel 1641 gli olandesi presero Malacca ai portoghesi. Il loro palazzo rosso è ancora in piazza.
 >TWN|Gli olandesi tennero un pezzo di Taiwan per quasi quarant'anni. Li cacciò Koxinga, un pirata diventato eroe.
->THA|Ad Ayutthaya, capitale del Siam, la Compagnia comprava pelli di cervo: ai giapponesi servivano per le armature.
+>THA|Ad Ayutthaya, capitale del Siam, la Compagnia rimase per più di un secolo e mezzo. Da lì partivano per il Giappone le pelli di cervo.
 >MUS|Gli olandesi diedero a Mauritius il nome del loro principe Maurizio. In pochi decenni sparì il dodo, che viveva solo lì.
 >IRN|Dalla Persia la Compagnia portava via la seta. La sua base era Bandar Abbas, sul Golfo.
 >BGD|Dal Bengala la Compagnia portava via seta e mussola, un cotone così sottile che lo chiamavano "aria tessuta".
 >VNM|La Compagnia aveva una base a Hanoi per comprare la seta. A un certo punto si mise anche in mezzo a una guerra, e la perse.
->KHM|In Cambogia, nel 1643, il re fece uccidere l'inviato della Compagnia. Gli olandesi risposero con le navi, e furono sconfitti.
+>KHM|In Cambogia, nel 1643, il re fece uccidere l'ambasciatore della Compagnia. Gli olandesi risposero con le navi, e furono sconfitti.
 >CHN|A Canton la Compagnia comprava tè e porcellane. Le navi affondate ne sono ancora piene, e ogni tanto finiscono all'asta.
->MMR|In Birmania la Compagnia restò circa quarant'anni. Vendeva stoffe indiane e comprava stagno, avorio e lacca.
->YEM|A Mokha, nello Yemen, gli olandesi scoprirono il caffè. Poi si misero a coltivarlo a Giava, e gli arabi persero il monopolio.
->IRQ|A Bassora, in Iraq, la Compagnia vendeva spezie ai mercanti delle carovane. Aprì e chiuse più volte: troppi litigi con i governatori.
+>MMR|In Birmania la Compagnia restò più di quarant'anni, dal 1635 circa. Ci vendeva le stoffe dell'India.
+>YEM|A Mokha, nello Yemen, un olandese della Compagnia assaggiò "qualcosa di caldo e nero": il caffè. Poi si misero a coltivarlo a Giava.
+>IRQ|A Bassora, in Iraq, la Compagnia aprì la sua base tre volte, tra il 1645 e il 1752.
 >OMN|A Mascate, in Oman, gli olandesi restarono solo tre anni, dal 1672 al 1675.
->MOZ|Dove oggi c'è Maputo, la capitale del Mozambico, gli olandesi costruirono un forte nel 1721. Febbri e pirati li cacciarono in nove anni.
->MDG|In Madagascar la Compagnia aprì una base nel 1642, per comprare riso e schiavi. Durò quattro anni.
+>MOZ|Dove oggi c'è Maputo, la capitale del Mozambico, gli olandesi costruirono un forte nel 1721. I pirati lo presero; nel 1730 fu abbandonato.
+>MDG|In Madagascar la Compagnia aprì una base verso il 1642, nella baia di Antongil. Durò circa cinque anni.
 <AUS|In Australia le navi della Compagnia arrivarono per prime, tra gli europei. Ma trovarono deserto, e non aprirono nessuna base.
 <PRT|I portoghesi erano i rivali: la Compagnia nacque per portargli via le spezie.
 @vs-templari|storia|t|dove i Templari avevano un castello o una casa|Tra il 1119 e il 1312. Valgono i paesi di oggi.|Erano monaci e soldati insieme. Inventarono qualcosa di simile agli assegni: versavi i soldi a Londra e li ritiravi a Gerusalemme.|FRA GBR ITA ESP PRT ISR DEU *CYP *SYR *LBN *HRV *HUN *IRL *TUR *POL *CZE *JOR *BEL *GRC|Wikipedia, Knights Templar
@@ -27245,18 +27245,17 @@
 >DEU|Il quartiere di Tempelhof, a Berlino, era dei Templari. Il nome gli è rimasto, e per anni l'ha portato anche un aeroporto.
 >CYP|I Templari comprarono l'intera isola di Cipro da Riccardo Cuor di Leone. Dopo un anno la restituirono: troppe rivolte.
 >SYR|Tartus, in Siria, era una fortezza dei Templari. Fu una delle ultime che lasciarono, nel 1291.
->LBN|A Sidone, in Libano, i Templari resistettero nel castello sul mare fino al 1291. Poi scapparono di notte in nave.
->HRV|I Templari avevano fortezze anche in Croazia, come quella di Klis, sopra Spalato.
->HUN|I Templari combatterono con gli ungheresi contro i Mongoli, nel 1241. Morirono quasi tutti.
+>LBN|A Sidone, in Libano, i Templari avevano il castello sul mare. Lo lasciarono nel 1291, quando cadde la Terra Santa.
+>HRV|I Templari ebbero per qualche anno la fortezza di Klis, in Croazia, sopra Spalato.
+>HUN|Un re d'Ungheria, Andrea II, si fidava dei Templari: quando partì per la crociata lasciò a uno di loro una fortezza.
 >TUR|Nel sud della Turchia i Templari difendevano i passi di montagna. Il castello di Baghras fu il loro per più di un secolo.
->POL|I Templari ebbero case nella Polonia di oggi, vicino al fiume Oder. Alcune loro cappelle sono ancora in piedi.
->CZE|I Templari arrivarono anche in Boemia, e a Praga. Attorno alle loro case, ancora oggi, si raccontano storie di fantasmi.
->IRL|In Irlanda ci sono paesi che si chiamano Templetown o Templetogher. In certi casi il nome ricorda proprio le case dei Templari.
->BEL|Nelle Fiandre i Templari ebbero terre e case fin dall'inizio: gliele regalavano i conti, che partivano per le crociate.
+>POL|A Chwarszczany, in Polonia, c'è ancora una cappella dei Templari. Un principe gli aveva regalato la terra.
+>CZE|I Templari arrivarono anche nella Cechia di oggi: il castello di Templštejn, in Moravia, porta ancora il loro nome.
+>IRL|In Irlanda, nella contea di Wexford, c'è un paese che si chiama Templetown: il nome ricorda i Templari.
+>BEL|In Belgio un paese si chiama Villers-le-Temple: era una casa dei Templari.
 >JOR|Nel 1166 un signore crociato entrò nei Templari e portò in dote la città di Amman, oggi capitale della Giordania.
->GRC|I Templari ebbero per qualche anno il castello di Lamia, in Grecia. Se lo presero dopo la quarta crociata.
+>GRC|I Templari ebbero per qualche anno Lamia, in Grecia, dopo la quarta crociata. Rifecero la fortezza, ma nel 1209 li cacciarono.
 <MLT|Malta è l'isola degli altri cavalieri, gli Ospitalieri. Arrivarono due secoli dopo la fine dei Templari.
-<CHE|In Svizzera una leggenda dice che i Templari in fuga inventarono le banche. Gli storici non ci credono.
 @vs-omayyadi|storia|r|dove comandò il califfo di Damasco|Il primo grande impero arabo, quello degli Omayyadi, tra il 661 e il 750. Valgono i paesi di oggi.|In un secolo gli arabi conquistarono un impero più largo di quello romano. Lo governavano da Damasco.|SYR IRQ SAU EGY ESP PRT TUN MAR IRN *JOR *LBN *ISR *DZA *LBY *YEM *OMN *ARE *KWT *BHR *QAT *PAK *AFG *UZB *TKM *TJK *ARM *AZE *GEO *FRA *TUR|Wikipedia, Umayyad Caliphate
 >SYR|La grande moschea di Damasco la fece costruire un califfo nel 705. Dentro, si dice, c'è la testa di Giovanni Battista.
 >IRQ|L'Iraq era la provincia più ricca e più ribelle del califfo. A Karbala fu ucciso il nipote di Maometto: da lì nacquero gli sciiti.
@@ -27264,17 +27263,17 @@
 >EGY|L'Egitto dava il grano all'impero. Il primo canale tra il Nilo e il Mar Rosso lo riaprirono proprio gli arabi.
 >ESP|Gli arabi sbarcarono in Spagna nel 711. Quando i califfi di Damasco caddero, un principe scappò a Cordova e ricominciò da lì.
 >PRT|Il nome dell'Algarve, la costa del sud del Portogallo, è arabo: vuol dire "l'occidente".
->TUN|A Kairouan, fondata nel 670, c'è la moschea più antica del Nord Africa. Le colonne vengono da Cartagine.
+>TUN|A Kairouan, fondata nel 670, c'è la grande moschea più famosa del Nord Africa. Molte colonne vengono da Cartagine.
 >MAR|L'uomo che guidò lo sbarco in Spagna, Tariq, partì dal Marocco. Gibilterra vuol dire "monte di Tariq".
 >IRN|In Iran i persiani diventarono musulmani, ma si tennero la loro lingua. Oggi la scrivono con le lettere arabe.
 >JOR|Nel deserto della Giordania c'è un castello dove i califfi si facevano il bagno caldo, con le pareti dipinte di donne e di stelle.
 >LBN|Ad Anjar, in Libano, restano strade e portici di una città costruita dai califfi omayyadi. Durò poche decine d'anni.
 >ISR|La Cupola della Roccia di Gerusalemme, con il tetto d'oro, la fece costruire un califfo di Damasco nel 691.
->DZA|In Algeria una regina berbera, la Kahina, fermò gli arabi per anni. La chiamavano la profetessa.
+>DZA|In Algeria una regina berbera, la Kahina, tenne testa agli arabi per cinque anni. Il soprannome vuol dire indovina.
 >LBY|Gli arabi attraversarono la Libia per andare a conquistare il resto del Nord Africa. Tripoli fu tra le prime a cadere.
->YEM|Molti dei soldati che arrivarono fino in Spagna erano partiti dallo Yemen.
->OMN|L'Oman stava ai margini dell'impero: monti e deserto da una parte, mare dall'altra. Si ribellò spesso.
->ARE|Le terre degli Emirati obbedivano al califfo di Damasco. Allora si viveva di perle, pesca e datteri.
+>YEM|Tra gli arabi che si stabilirono in Spagna c'erano anche gruppi arrivati dallo Yemen.
+>OMN|L'Oman stava ai margini dell'impero: monti e deserto da una parte, mare dall'altra.
+>ARE|Le terre degli Emirati obbedivano al califfo di Damasco.
 >KWT|Anche la costa del Kuwait era del califfo di Damasco. La città arrivò mille anni dopo.
 >BHR|Il Bahrein si convertì all'islam quando Maometto era ancora vivo. Poi passò sotto i califfi di Damasco.
 >QAT|Il Qatar, sotto i califfi, era famoso per i cavalli e i cammelli.
@@ -27295,13 +27294,13 @@
 >BOL|In Bolivia Che Guevara fu catturato e ucciso nel 1967, nella scuola di un villaggio. Oggi lì c'è un museo.
 >MEX|In Messico Che Guevara conobbe Fidel Castro, una sera del 1955. Partirono per Cuba in 82, su una barca da dodici posti.
 >CHL|In Cile la moto di Che Guevara, chiamata la Poderosa, si ruppe per sempre. Continuò in autostop.
->PER|In Perù Che Guevara lavorò in un lebbrosario sul Rio delle Amazzoni. La sera del suo compleanno attraversò il fiume a nuoto.
->COL|Che Guevara arrivò in Colombia su una zattera, regalo dei malati di un lebbrosario. Si chiamava Mambo-Tango.
+>PER|In Perù Che Guevara si fermò in un lebbrosario sul Rio delle Amazzoni. I malati e i medici gli regalarono una zattera.
+>COL|Che Guevara arrivò in Colombia su una zattera, regalo di un lebbrosario. Si chiamava Mambo-Tango. A Leticia allenò la squadra di calcio.
 >VEN|In Venezuela finì il viaggio in moto di Che Guevara. L'amico Alberto restò a lavorare, lui tornò a casa a laurearsi.
->ECU|In Ecuador Che Guevara restò senza soldi. Decise lì di andare in Guatemala, dove c'era una rivoluzione da vedere.
->PAN|A Panama Che Guevara passò nel 1953 e pubblicò un articolo sulle rovine di Machu Picchu.
->CRI|In Costa Rica Che Guevara passava le serate in un caffè con esuli di mezza America. Era il 1953.
->NIC|In Nicaragua Che Guevara passò in autostop nel 1953, sotto la pioggia.
+>ECU|In Ecuador, a Guayaquil, Che Guevara incontrò altri giovani argentini. Da lì proseguì in nave verso Panama e il Guatemala.
+>PAN|A Panama Che Guevara si fermò nel 1953, quasi senza soldi, prima di proseguire per il Guatemala.
+>CRI|In Costa Rica Che Guevara passò nel 1953, in viaggio verso il Guatemala.
+>NIC|In Nicaragua Che Guevara passò in autostop nel 1953.
 >HND|Che Guevara attraversò l'Honduras nel 1953, diretto in Guatemala.
 >SLV|Che Guevara passò dal Salvador nel 1953, tra un autostop e l'altro.
 >GTM|In Guatemala, nel 1954, Che Guevara vide cadere il governo con un colpo di stato aiutato dagli americani. Lì decise da che parte stare.
@@ -27314,45 +27313,45 @@
 >MLI|Che Guevara visitò il Mali tra la fine del 1964 e il 1965, poco prima di sparire dalla scena.
 >BEN|Che Guevara passò dal Benin nel 1965. Allora si chiamava Dahomey.
 >TZA|Dalla Tanzania Che Guevara attraversò di nascosto il lago Tanganica per andare in Congo. Si era fatto rasare per non farsi riconoscere.
->EGY|In Egitto Che Guevara andò più volte a trovare il presidente Nasser, che gli sconsigliò l'avventura in Congo.
+>EGY|In Egitto Che Guevara andò più volte, e incontrò il presidente Nasser.
 >MAR|In Marocco Che Guevara fece una delle tappe del giro del 1959, quando rappresentava la nuova Cuba.
 >SYR|In Siria Che Guevara passò nel 1959: allora era unita all'Egitto, in un solo stato.
 >PAK|Che Guevara andò in Pakistan nel 1959, mandato da Castro a cercare amici per Cuba.
->IND|In India Che Guevara incontrò il primo ministro Nehru, nel 1959. Voleva vendere zucchero cubano.
+>IND|In India Che Guevara incontrò il primo ministro Nehru, nel 1959. Da ragazzo ne aveva letto i libri.
 >LKA|In Sri Lanka, nel 1959, Che Guevara piantò un albero di mogano in una piantagione. È ancora lì.
 >MMR|In Birmania Che Guevara passò nel 1959, nel giro che fece per la nuova Cuba.
 >THA|La Thailandia fu una delle tappe asiatiche di Che Guevara nel 1959.
 >IDN|A Giacarta Che Guevara fu ricevuto da Sukarno, il presidente. Avevano in comune una rivoluzione appena vinta.
->JPN|In Giappone, nel 1959, Che Guevara andò a Hiroshima. Scrisse alla moglie una cartolina commossa.
+>JPN|In Giappone, nel 1959, Che Guevara non volle onorare i soldati giapponesi della guerra. Andò invece a Hiroshima.
 >GRC|La Grecia fu una tappa del giro di Che Guevara nel 1959.
 >SGP|Che Guevara passò da Singapore nel 1959, tra una visita e l'altra in Asia.
 >CHN|In Cina, nel 1960, Che Guevara incontrò Mao. Tornò a casa con un contratto: la Cina avrebbe comprato lo zucchero cubano.
 >PRK|Che Guevara andò in Corea del Nord nel 1960. Disse che era un modello da seguire per Cuba.
->RUS|A Mosca, nel 1960, Che Guevara stette sul palco della Piazza Rossa, vicino a Krusciov.
->CZE|Dopo il Congo, nel 1966, Che Guevara si nascose per mesi in una villa vicino a Praga.
+>RUS|Alla fine del 1960 Che Guevara andò a Mosca, in un lungo giro dei paesi comunisti: cercava aiuti per l'economia di Cuba.
+>CZE|Dopo il Congo, nel 1966, Che Guevara si nascose per mesi in una casa vicino a Praga.
 >HUN|L'Ungheria fu tra i paesi comunisti visitati da Che Guevara alla fine del 1960.
 >DEU|Nella Germania Est, nel 1960, Che Guevara firmò un accordo commerciale. L'interprete, Tania, anni dopo lo seguì in Bolivia.
->IRL|Che Guevara aveva antenati irlandesi, i Lynch. Nel 1965 festeggiò san Patrizio in un pub di Limerick.
->GHA|Che Guevara fu in Ghana nel gennaio del 1965, ai tempi del presidente Nkrumah, che sognava un'Africa unita.
->BRA|Nel 1961 il presidente del Brasile diede a Che Guevara la medaglia più importante. Scoppiò uno scandalo, e sei giorni dopo si dimise.
->ESP|Nel 1959 Che Guevara si fermò a Madrid, dove comandava il dittatore Franco. Fece un giro in centro e andò a vedere una plaza de toros.
->CHE|Nel 1964 Che Guevara parlò a una conferenza dell'ONU a Ginevra. Era arrivato in divisa, come sempre.
->FRA|Che Guevara passò da Parigi, e andò al Louvre. Parlava bene il francese: gliel'aveva insegnato la madre.
->HRV|Nel 1959 Che Guevara andò a trovare Tito sulle isole Brioni, davanti a Pola, dove il presidente teneva anche gli animali dello zoo.
->SRB|Nel 1959 Che Guevara andò in Jugoslavia. A Belgrado lo portarono a vedere fabbriche e cantieri.
+>IRL|Che Guevara aveva antenati irlandesi, i Lynch. Nel marzo del 1965, per un guasto all'aereo, passò una serata di festa a Limerick.
+>GHA|Che Guevara passò dal Ghana nel suo giro d'Africa, all'inizio del 1965.
+>BRA|Nel 1961 il presidente del Brasile diede a Che Guevara la medaglia più importante per gli stranieri. Scoppiò uno scandalo, e pochi giorni dopo si dimise.
+>ESP|Che Guevara andò a Madrid di nascosto: voleva incontrare Perón, l'ex presidente argentino, che viveva lì in esilio.
+>CHE|Nel marzo del 1964 Che Guevara parlò a una conferenza dell'ONU a Ginevra. Un americano si lamentò: un'ora e mezza di discorso.
+>FRA|Nel 1964 Che Guevara passò da Parigi: un fotografo lo ritrasse a teatro. Da ragazzo leggeva i libri di Sartre e di Camus.
+>HRV|Nel 1959 Che Guevara andò a trovare Tito sulle isole Brioni, davanti a Pola.
+>SRB|Nel 1959 Che Guevara andò in Jugoslavia: vide Belgrado e Kragujevac, la città delle automobili.
 >SDN|Nel 1959 Che Guevara passò anche da Khartum, in un giro di tre mesi per cercare amici alla nuova Cuba.
 @vs-hansa|storia|r|che aveva una città o una base della Lega anseatica|L'alleanza di mercanti del Baltico, tra il Duecento e il Seicento. Valgono i paesi di oggi.|Circa 200 città di mercanti si misero insieme e diventarono più forti dei re. La Lufthansa prende il nome da lì.|DEU NOR POL SWE BEL NLD GBR EST LVA *RUS *LTU *DNK|Wikipedia, Hanseatic League
 >DEU|Lubecca era la regina dell'Hansa. Amburgo e Brema lo scrivono ancora sulle targhe delle auto: HH vuol dire "città anseatica di Amburgo".
->NOR|Le case di legno colorate di Bergen erano dei mercanti tedeschi. Vivevano solo tra uomini, e gli era vietato sposarsi.
+>NOR|Le case di legno colorate di Bergen erano dei mercanti tedeschi. Compravano stoccafisso, e in cambio portavano grano.
 >POL|Danzica si arricchì con l'Hansa: da lì partiva il grano per tutta Europa. La sua gru medievale sul fiume è ancora in piedi.
 >SWE|Visby, sull'isola di Gotland, era una delle città più ricche del Baltico. Le mura del Duecento girano ancora tutto intorno.
 >BEL|A Bruges i mercanti dell'Hansa compravano stoffe. Si trovavano davanti alla locanda dei Van der Beurse: da lì, forse, la parola "borsa".
 >NLD|Deventer, Zwolle, Kampen: in Olanda molte città dell'Hansa si chiamano ancora così, e ogni anno fanno una festa insieme.
->GBR|A Londra i mercanti dell'Hansa avevano un quartiere recintato, lo Steelyard. Non pagavano le stesse tasse degli inglesi, che li odiavano.
+>GBR|A Londra i mercanti dell'Hansa avevano un quartiere chiuso da mura, lo Steelyard, con magazzini, cappella e cantina.
 >EST|A Tallinn i mercanti tedeschi avevano la loro farmacia: è aperta dal Quattrocento, sempre nello stesso posto.
->LVA|A Riga c'è la Casa delle Teste Nere, dove i mercanti scapoli dell'Hansa facevano festa. Forse lì ci fu uno dei primi alberi di Natale.
->RUS|A Novgorod i mercanti dell'Hansa compravano pellicce e cera. Per dormire si chiudevano in una chiesa di pietra, con i cani fuori.
->LTU|A Kaunas l'Hansa aprì una base nel Quattrocento, per comprare cera e pellicce dalle foreste.
+>LVA|A Riga c'è la Casa delle Teste Nere: era la compagnia dei mercanti non sposati.
+>RUS|A Novgorod i mercanti dell'Hansa compravano pellicce e cera. Vivevano in un recinto intorno alla loro chiesa: di notte i russi non potevano entrare.
+>LTU|A Kaunas l'Hansa aprì una base nel Quattrocento.
 >DNK|I pescatori delle coste danesi prendevano montagne di aringhe, e l'Hansa ci metteva il sale. Fecero affari e guerre insieme.
 <FIN|La Finlandia commerciava con l'Hansa, soprattutto da Turku, ma non c'era nessuna base.
 <ISL|In Islanda i mercanti di Amburgo andavano a comprare pesce secco. Una base dell'Hansa, però, non ci fu mai.
