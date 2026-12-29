@@ -28672,3 +28672,226 @@
 >ISL|A Reykjavík, nel quinto film, un'amica di Jason Bourne entra nei computer della CIA. Trova i segreti sul suo passato.
 >LBN|A Beirut uccisero il padre di Jason Bourne, facendolo sembrare un attentato. Lui lo scopre solo nel quinto film.
 <CAN|I boschi dell'Alaska, nel quarto film di Bourne, sono in realtà in Canada. Ma la storia non ci passa mai.
+@ms-diluvio|strano|t|che ha nelle sue leggende un grande diluvio|Contano quelli raccontati da Wikipedia.|Popoli lontanissimi raccontano la stessa storia: l'acqua copre tutto e si salvano in pochi, su una barca o in cima a un monte.|IRQ ISR TUR GRC IND CHN IRN KOR MEX PER VNM THA AUS USA IRL GBR FRA *FIN *CAN *GTM *BOL *ECU *COL *CHL *LAO *MMR *PHL *MYS *TWN *RUS *NZL *KEN *TZA *NGA *COD|Wikipedia, List of flood myths, Flood myth e voci dei singoli miti
+>IRQ|In Mesopotamia gli uomini facevano troppo rumore e un dio decise di annegarli. Un altro dio avvisò Atrahasis, che costruì una barca. È un racconto più vecchio della Bibbia.
+>ISR|È la terra della Bibbia, quella di Noè: un'arca, la sua famiglia e gli animali. Alla fine compare l'arcobaleno, la promessa che non succederà più.
+>TUR|L'Ararat, la montagna su cui la tradizione fa fermare l'arca di Noè, oggi è in Turchia. C'è chi va ancora a cercarne i resti.
+>GRC|Zeus mandò il diluvio, e Deucalione si salvò in una cassa con la moglie Pirra. Poi gettarono sassi dietro le spalle: diventarono uomini e donne.
+>IND|Un pesce avvisò Manu, il primo uomo, che stava per arrivare il diluvio. Poi trainò la sua barca fino in salvo: era il dio Vishnu.
+>CHN|Yu il Grande combatté il diluvio scavando canali per tredici anni. Passò tre volte davanti a casa sua e non entrò mai: diventò imperatore.
+>IRN|Il dio Ahura Mazda avvisò Yima: sarebbe arrivato un inverno terribile, e poi la neve sciolta. Gli fece costruire un rifugio, con due animali per specie.
+>KOR|Il figlio di una fata e di un albero si salvò dal diluvio a cavallo del padre, cioè del tronco. Per strada tirò su formiche e zanzare, che poi lo aiutarono.
+>MEX|Per gli Aztechi si salvarono Coxcox e sua moglie, in un tronco di cipresso. I loro figli erano muti: fu una colomba a insegnare loro a parlare.
+>PER|Gli Inca raccontavano che il dio Viracocha annegò tutti, tranne un uomo e una donna rimasti dentro una cassa. Poi fece altri uomini con l'argilla.
+>VNM|Uno studioso ha raccolto 307 racconti del diluvio tra i popoli del Vietnam. Quasi sempre si salvano in due, e da una zucca nasce il resto dell'umanità.
+>THA|Gli uomini non pregavano più, e il dio mandò il diluvio. Alcuni si salvarono dentro una zucca magica enorme, che gli dèi bucarono per farli uscire.
+>AUS|La rana Tiddalik si bevve tutta l'acqua del mondo. Per farsela ridare gli altri animali la fecero ridere: ci riuscì un'anguilla, annodandosi.
+>USA|Nu'u, un uomo delle Hawaii, si salvò con un'arca e si fermò in cima al vulcano Mauna Kea. Anche i nativi Hopi raccontano di un diluvio.
+>IRL|Cessair, nipote di Noè, scappò in Irlanda con altre 49 donne e tre uomini. Quando l'acqua arrivò si salvò solo Fintan, trasformandosi in salmone.
+>GBR|Al largo del Galles ci sarebbe un regno affondato, Cantre'r Gwaelod. Un principe ubriacone lasciò aperte le chiuse, e il mare entrò.
+>FRA|In Bretagna si racconta di Ys, una città protetta dal mare con una diga. La figlia del re rubò la chiave, e l'acqua si prese tutto.
+>FIN|In Finlandia il diluvio è di sangue. Esce dal ginocchio ferito dell'eroe Väinämöinen, e copre anche le montagne.
+>CAN|I Saanich, un popolo della costa del Pacifico, si salvarono dal diluvio in cima a un monte. Il loro nome vuol dire "il popolo che emerge".
+>GTM|Nel libro sacro dei Maya gli dèi fecero gli uomini di legno, ma erano venuti male. Li spazzarono via con un diluvio: i superstiti diventarono scimmie.
+>BOL|Gli Inca raccontavano di un diluvio attorno al lago Titicaca, mandato dal dio Viracocha. Si salvarono in due, per portare la civiltà agli altri.
+>ECU|Due fratelli Cañari si salvarono in cima a un monte. Ogni giorno trovavano il pranzo pronto: lo cucinavano due donne con la faccia da pappagallo.
+>COL|Il diluvio aveva allagato la pianura di Bogotá. Bochica comparve sull'arcobaleno e con un bastone d'oro aprì la roccia: così è nata la cascata Tequendama.
+>CHL|Il serpente del mare alzava le acque per annegare gli uomini, quello della terra alzava le montagne per salvarli. Così nacquero le isole di Chiloé.
+>LAO|I Lao raccontano, come i Thai, che un dio offeso mandò il diluvio. Si salvò chi era dentro una zucca magica, e poi imparò a coltivare il riso.
+>MMR|Gli Shan della Birmania sono parenti dei Thai, e hanno la stessa storia: un dio offeso che manda il diluvio, e un nuovo inizio.
+>PHL|Gli Ifugao scavarono nel fiume in secca e fecero arrabbiare gli dèi. L'acqua coprì tutto, e a ripopolare la terra restarono Wigan e Bugan.
+>MYS|I Temuan raccontano che solo in due si salvarono dal diluvio, arrampicati su un albero in cima a un monte. Conoscevano la formula per calmare la tempesta.
+>TWN|Tra i Saisiyat un vecchio dai capelli bianchi apparve in sogno a un uomo e lo avvisò della tempesta. Lui costruì una barca e si salvò con la sorella.
+>RUS|Per i Ket della Siberia di diluvi ce ne sono stati tanti. Uomini e animali si salvavano aggrappati a zolle d'erba galleggianti.
+>NZL|I Maori raccontano di Ruatapu, un figlio offeso legato a una grande inondazione. In una versione annegò anche lui, e le sue budella diventarono le prime meduse.
+>KEN|I Masai, tra Kenya e Tanzania, si tramandano a voce la storia di un diluvio. In Africa è una rarità: quasi nessun popolo ne ha una.
+>TZA|In Tanzania hanno una storia del diluvio i Masai e i Kwaya. In Africa è una cosa rara.
+>NGA|Gli Yoruba si tramandano a voce il racconto di un diluvio. In Africa sono pochi i popoli che ne hanno uno.
+>COD|Tra i pochi popoli africani con un racconto del diluvio ci sono gli Mbuti, i pigmei della foresta del Congo.
+<JPN|Il Giappone un vero mito del diluvio non ce l'ha. Nell'Ottocento qualcuno ne approfittò: diceva che il paese era il punto più alto della Terra.
+<EGY|In Egitto la piena del Nilo era una buona notizia. Nel mito l'umanità la salva la birra: rossa come il sangue, fece addormentare la dea Sekhmet.
+@ms-fuochifatui|strano|t|dove si racconta dei fuochi fatui|Le luci che ballano di notte, di solito sulle paludi. Contano quelle raccontate da Wikipedia.|Sono fiammelle che compaiono di notte e si allontanano se le segui. Forse è gas delle paludi che prende fuoco, ma nessuno ne è sicuro.|GBR IRL ITA FRA DEU ESP SWE USA AUS JPN IND NOR FIN NLD POL MEX BRA ARG CHN *BEL *DNK *EST *LVA *LTU *HUN *SVK *CAN *URY *PRY *COL *TTO *BGD *KOR *THA *IDN|Wikipedia, Will-o'-the-wisp e voci delle singole luci
+>GBR|In Inghilterra la luce è di Will, un fabbro così cattivo che non lo vollero né in paradiso né all'inferno. Gira con un tizzone che gli ha dato il diavolo.
+>IRL|Jack imbrogliò il diavolo due volte, e da morto nessuno lo volle. Vaga con una brace dentro una rapa: è il nonno della zucca di Halloween.
+>ITA|In Italia si chiamano fuochi fatui. Il nome viene da "ignis fatuus", fuoco sciocco: è latino, ma se lo inventò un tedesco del Cinquecento.
+>FRA|In Francia si chiama feu follet, fuoco pazzerello. I francesi lo hanno portato fino in Louisiana, dove è diventato un'anima che si vendica.
+>DEU|In Germania l'Irrlicht era l'anima di un bambino non battezzato. Se lo seppellivano sotto la grondaia della chiesa, a battezzarlo ci pensava la pioggia.
+>ESP|In Galizia passa di notte la Santa Compaña, una processione di morti con le candele. C'è chi vede solo le fiammelle che volano.
+>SWE|In Svezia era l'anima di qualcuno non battezzato. Portava i viaggiatori verso l'acqua, sperando che la battezzassero.
+>USA|In Louisiana il fifollet è un'anima tornata per fare penitenza, che invece si vendica. In Michigan la luce di Paulding attirava i curiosi: erano i fari delle auto.
+>AUS|Nel deserto australiano le luci Min Min seguono i viaggiatori. Se spari spariscono, poi tornano. E chi le raggiunge non torna a raccontarlo.
+>JPN|In Giappone sono anime dei morti, vicino ai cimiteri. Oppure fuochi di volpe: si accendono quando due volpi magiche si sposano.
+>IND|Nel deserto salato del Kutch ballano le chir batti, le luci fantasma. In Kashmir invece c'è uno spirito con una pentola di fuoco in testa.
+>NOR|Nella valle di Hessdalen luci misteriose girano sopra le case. Gli scienziati le studiano davvero, e una spiegazione sicura non c'è ancora.
+>FIN|In Finlandia la fiammella segna un tesoro sepolto. Per trovarlo serve il seme di una felce fiorita, e le felci non fioriscono mai.
+>NLD|Nei Paesi Bassi si chiamano dwaallichtjes, lucine che si perdono.
+>POL|In Polonia è il fuoco errante. In un bosco polacco un ufficiale provò a bruciarci la carta: non prese fuoco, restò solo unta.
+>MEX|In Messico sono streghe trasformate in luci. Oppure "luci del denaro": indicano un tesoro, ma lo si trova solo con l'aiuto dei bambini.
+>BRA|Boitatá è un serpente di fuoco. Dopo il diluvio mangiò solo occhi, e la luce di tutti quegli occhi ora gli brilla nello sguardo.
+>ARG|In Argentina è la luz mala, la luce cattiva: una palla che brilla a pochi centimetri da terra. In campagna fa ancora paura.
+>CHN|In Cina era il fuoco dei fantasmi: il sangue di uomini e cavalli morti in guerra. Il segno per scriverlo ha più di tremila anni.
+>BEL|In Belgio, come nei Paesi Bassi, sono le dwaallichtjes, lucine che si perdono.
+>DNK|Per i danesi la fiammella segnava un tesoro nascosto sotto terra o sott'acqua. Si poteva prendere solo finché restava accesa.
+>EST|Gli estoni credevano che sotto la fiammella ci fosse un tesoro. Ci voleva la magia, e a volte pure la mano di un morto.
+>LVA|Per i lettoni la fiammella voleva dire tesoro. Bisognava fare in fretta: si poteva prendere solo finché il fuoco era acceso.
+>LTU|In Lituania si chiamano žaltvykslės. Come dai vicini, segnavano il posto di un tesoro sepolto.
+>HUN|In Ungheria la luce è del lidérc, uno spirito che di notte vola come una fiamma. Quando tocca terra sembra un parente morto, ma ha i piedi di cavallo.
+>SVK|In Slovacchia hanno due nomi per i fuochi fatui: bludička e svetlonos, cioè "chi porta la luce".
+>CAN|Nella baia di Chaleur appare un galeone in fiamme con tre alberi. Qualcuno giura di sentire anche le urla dei marinai.
+>URY|In Uruguay è la luz mala, la luce cattiva. Con l'Argentina è una delle leggende più importanti della campagna.
+>PRY|In Paraguay la fiammella segna dove è sepolto un tesoro: quello dei gesuiti cacciati, o quello nascosto durante la guerra dell'Ottocento.
+>COL|È la Candileja, una nonna che viziò i nipoti fino a farne dei ladri e degli assassini. Da morta gira per il mondo avvolta dalle fiamme.
+>TTO|A Trinidad è la soucouyant, una strega che di notte diventa una palla di fuoco. Entra in casa da qualunque fessura e succhia il sangue.
+>BGD|Sulle paludi del Bengala c'è l'Aleya, il fantasma dei pescatori annegati. A volte fa perdere la strada, a volte salva da un pericolo.
+>KOR|È il fuoco dei dokkaebi, i folletti coreani. Si vede nelle risaie, e di notte fa cadere i passanti nei fossi.
+>THA|Ogni anno dal fiume Mekong salgono palle di luce rossa. La gente del posto dice che è il Naga, il grande serpente che vive nel fiume.
+>IDN|In Indonesia si chiama Andaru. A volte però è solo una stella cadente.
+@gm-semi|giochi|t|dove si gioca al mancala, il gioco dei semi e delle buche|Contano tutte le versioni, anche quelle di una volta.|Due file di buche, una manciata di semi, e si "semina" uno alla volta. In Africa e in Asia ne esistono tantissime versioni.|GHA NGA KEN TZA UGA RWA ETH EGY IDN MYS PHL IND LKA VNM THA TUR KAZ KGZ BDI ERI SDN SOM ZMB ZWE MOZ MDG COD MWI SEN CIV MLI BEN CMR *CPV *SYC *COM *AGO *GAB *GNQ *LBR *NAM *ZAF *MDV *BRN *SGP *KHM *CHN *MNG *AZE *OMN *SYR *JOR *ISR *DOM *ATG *LCA *SUR *USA *DEU *EST *BIH *SRB *GRC *JPN *TWN|Wikipedia, Mancala, List of mancala games e voci dei singoli giochi
+>GHA|In Ghana si chiama oware, che vuol dire "si sposa", per via di una vecchia leggenda. È il gioco nazionale.
+>NGA|Gli Yoruba lo chiamano ayo: dodici buche e quarantotto semi. Con la tratta degli schiavi un gioco quasi uguale è arrivato in America.
+>KEN|In Kenya giocano a bao, con quattro file di buche. A Lamu, un'isola, ci sono i tornei ufficiali.
+>TZA|A Zanzibar chi è bravo a bao lo chiamano maestro, e lo rispettano tutti. I Masai usano anche tavole da cento buche e quattrocento semi.
+>UGA|In Uganda si chiama omweso. Si racconta che lo portò il popolo leggendario dei Bachwezi, in un regno antico.
+>RWA|In Ruanda si chiama igisoro: trentadue buche e sessantaquattro semi.
+>ETH|In Etiopia si chiama gabata. A Yeha c'è una tavola tagliata nella roccia più di 1.300 anni fa.
+>EGY|Le tavole più vecchie trovate in Egitto sono del quarto secolo, dentro un forte romano in rovina. Per molto tempo si è creduto che il gioco fosse nato qui.
+>IDN|In Indonesia si chiama congklak, e la tavola ha la forma di una barca. Le buche piccole sono "i figli", quella grande è "la madre".
+>MYS|In Malaysia è il congkak: novantotto semi, spesso conchiglie. La buca grande, dove si mettono i punti, si chiama "casa".
+>PHL|Nelle Filippine si chiama sungka e si gioca con le conchiglie. La buca dei punti è "la testa".
+>IND|Nel sud dell'India si chiama pallanguzhi, "tante buche". La leggenda dice che ci giocava Sita, l'eroina del Ramayana, mentre era prigioniera.
+>LKA|In Sri Lanka lo chiamano chonka, e ne esistono parecchie versioni.
+>VNM|In Vietnam si chiama ô ăn quan. Le due buche più grandi sono quelle dei mandarini, i funzionari dell'imperatore.
+>THA|In Thailandia si chiama mak khum, il gioco delle buche.
+>TUR|In Turchia si chiama mangala. Nel 2019 ad Antalya hanno giocato il mondiale della versione kazaka.
+>KAZ|Togyzkumalak: nel 2018 in Kazakistan aveva circa 190.000 giocatori. Il primo mondiale fu ad Astana nel 2010.
+>KGZ|Si chiama toguz korgool, che vuol dire "nove cacche di pecora". Si gioca anche ai Giochi mondiali dei nomadi.
+>BDI|In Burundi si chiama igisoro o urubuguzo, e si gioca su quattro file di buche.
+>ERI|A Matara, in Eritrea, hanno trovato tavole scavate nella roccia più di 1.300 anni fa. Sono tra le più vecchie sicure.
+>SDN|In Sudan ne hanno più di una versione: i nomadi Kababish, per esempio, giocano a El Arnab.
+>SOM|In Somalia si chiama layli goobalay, "esercitarsi con i cerchi".
+>ZMB|In Zambia si chiama nsolo, oppure chisolo.
+>ZWE|In Zimbabwe si chiama tsoro.
+>MOZ|In Mozambico c'è una delle tavole più grandi di tutte: 160 buche e 320 semi.
+>MDG|I Betsileo del Madagascar giocano a katro, con sei file di sei buche. Gli studiosi l'hanno descritto solo nel 1998.
+>COD|I Luba giocano a kisolo, con trentadue buche. I semi si raccolgono da alberi precisi della foresta.
+>MWI|In Malawi si chiama bawo e ha i suoi tornei ufficiali.
+>SEN|In Senegal una delle versioni si chiama kapo.
+>CIV|In Costa d'Avorio si chiama awalé: due file di sei buche, e quattro semi per buca.
+>MLI|In Mali si chiama wari.
+>BEN|In Benin si chiama awalé, come in Costa d'Avorio.
+>CMR|In Camerun si chiama songo. Gli emigrati ci giocano anche in Francia.
+>CPV|A Capo Verde si chiama ouril. Gli emigrati lo hanno portato negli Stati Uniti, e nel New England ci giocano ancora.
+>SYC|Alle Seychelles si chiama makonn.
+>COM|Alle Comore giocano a bao, come a Zanzibar. In swahili vuol dire semplicemente "tavola".
+>AGO|In Angola una versione si chiama kiela.
+>GAB|In Gabon si gioca a songo, come nel vicino Camerun.
+>GNQ|In Guinea Equatoriale si chiama songo.
+>LBR|In Liberia il gioco dei semi si chiama poo.
+>NAM|In Namibia si chiama ǁHus: le due stanghette all'inizio sono uno schiocco della lingua.
+>ZAF|Una tavola è stata trovata a Mapungubwe, una città africana del Duecento.
+>MDV|Alle Maldive si chiama ohvalhu, "otto buche". Per semi si usano le conchiglie.
+>BRN|Nel Brunei si chiama congkak, come in Malaysia, e la tavola di legno sembra una barca.
+>SGP|A Singapore si gioca a congkak: tavola di legno a forma di barca e conchiglie al posto dei semi.
+>KHM|In Cambogia si chiama bay khom.
+>CHN|In Cina ne esistono almeno tre versioni. Quella dell'Anhui si chiama "gioco del vecchio bue".
+>MNG|Nella Mongolia dell'ovest ci giocano i kazaki. Si chiama "nove palline", e gli studiosi l'hanno descritto solo nel 1963.
+>AZE|In Azerbaigian una versione si gioca in cerchio: sei buche e ventuno sassolini a testa.
+>OMN|In Oman si chiama hawalis. È parente di quello di Zanzibar, dove lo chiamano "il bao degli arabi".
+>SYR|In Siria ne giocano più di una versione. La parola mancala è araba e viene da "spostare".
+>JOR|Ad Ain Ghazal, in Giordania, ci sono delle buche nel pavimento di una casa di quasi ottomila anni fa. Forse è la tavola più vecchia del mondo, ma non tutti ci credono.
+>ISR|A Gedera ne hanno trovate alcune in un bagno pubblico romano: hanno circa 1.800 anni.
+>DOM|Nella Repubblica Dominicana si chiama hoyito, "buchetta". Una buca con quattro semi si chiama "casetta".
+>ATG|Ad Antigua si chiama warri ed è il gioco nazionale. Lo portarono gli schiavi dall'Africa.
+>LCA|A Santa Lucia si chiama wa-wee. È parente dell'oware del Ghana.
+>SUR|In Suriname ci giocano i Maroon, i discendenti degli schiavi fuggiti nella foresta.
+>USA|In Louisiana si giocava a warra ancora all'inizio del Novecento. Poi un americano brevettò il kalah, la versione che si trova nei negozi.
+>DEU|In Germania è il Bohnenspiel, il gioco dei fagioli. Nel castello di Weikersheim ci sono due tavoli del Settecento.
+>EST|In Estonia una volta era popolarissimo. Lo scià di Persia ne regalò una tavola a Caterina la Grande, e i nobili del Baltico ne andarono matti.
+>BIH|In Bosnia si chiama ban-ban, e qualcuno ci gioca ancora. In Europa è una rarità.
+>SRB|In Serbia il gioco esisteva, come nella vicina Bosnia. In Europa è una rarità.
+>GRC|In Grecia si gioca nelle isole, e si chiama mandoli.
+>JPN|In Giappone una versione si chiama kakumei.
+>TWN|A Taiwan lo hanno portato gli emigrati filippini, in tempi recenti.
+<CZE|Nel 2012 a Pardubice hanno giocato il mondiale della versione kazaka, ma il gioco in Repubblica Ceca è arrivato da fuori.
+<LTU|In Lituania la versione kazaka piace molto, e dal 2021 c'è una federazione. Ma il gioco è arrivato da fuori.
+<ESP|C'è una tavola d'avorio del decimo secolo, della Spagna musulmana. Ma oggi non è un gioco spagnolo.
+@ms-giganti|strano|t|che ha nelle sue leggende un gigante|Contano quelli raccontati da Wikipedia.|Un sasso enorme in mezzo a un prato? Una montagna strana? Quasi ovunque la spiegazione era la stessa: è stato un gigante.|IRL GBR FRA DEU GRC ITA NOR SWE ISL ISR IND CHN JPN USA ARG TUR IRN BEL NLD ESP *EST *FIN *DNK *POL *CZE *ROU *BGR *HRV *ARM *AZE *KOR *PHL *LKA *LBY *MAR *BWA *BRA *CHL *MEX *GTM *CAN *FJI *NZL *AUS *COD|Wikipedia, List of giants in mythology and folklore e voci dei singoli giganti
+>IRL|Finn McCool costruì una strada di pietre fino in Scozia per sfidare un altro gigante. Poi lo vide, si spaventò e si travestì da neonato.
+>GBR|Rhitta, gigante del Galles, si fece un mantello con le barbe di ventisei re. Voleva anche quella di Artù: gli andò male.
+>FRA|Gargantua, il gigante dei libri di Rabelais, da neonato beveva il latte di 17.913 mucche. A Douai invece portano in giro Gayant, un gigante patrono della festa.
+>DEU|Rübezahl è il signore dei Monti dei Giganti. Il nome vuol dire "contarape": una principessa scappò mentre lui le contava. Non va mai chiamato così.
+>GRC|I ciclopi avevano un occhio solo in mezzo alla fronte. Ulisse finì nella caverna di uno di loro, Polifemo.
+>ITA|Encelado sfidò gli dèi e finì sepolto sotto l'Etna. Le eruzioni sono il suo respiro, e quando si gira nel letto arriva il terremoto.
+>NOR|In Norvegia i troll sono vecchissimi, fortissimi e un po' tonti. Se li tocca il sole diventano pietra: tante rocce strane sono loro.
+>SWE|I troll svedesi non sopportavano le campane, e tiravano massi contro le chiese. Certi grandi sassi isolati si spiegano così.
+>ISL|La gigantessa Grýla è golosa di bambini cattivi. I suoi figli arrivano uno alla volta prima di Natale: un regalino nella scarpa, o una patata marcia.
+>ISR|Golia era un guerriero filisteo alto quasi tre metri, o forse solo due: le Bibbie antiche non sono d'accordo. Lo batté Davide, un pastore con una fionda.
+>IND|Kumbhakarna, il gigante del Ramayana, dormiva sei mesi di fila. Per svegliarlo dovettero fargli camminare sopra mille elefanti.
+>CHN|Pangu uscì da un uovo e divise il cielo dalla terra con un colpo d'ascia. Poi spinse su il cielo, crescendo tre metri al giorno.
+>JPN|Le impronte di Daidarabotchi sono diventate laghi. Una volta pesò il monte Fuji e il monte Tsukuba, e a quest'ultimo spaccò la cima.
+>USA|Paul Bunyan è il boscaiolo gigante, sempre con il suo bue blu, Babe. Lo inventarono i taglialegna, e oggi ha statue dappertutto.
+>ARG|Un marinaio di Magellano raccontò dei giganti della Patagonia: gli europei gli arrivavano alla cintura. L'Europa ci credette per quasi trecento anni.
+>TUR|Tepegöz ha un occhio solo in mezzo alla fronte, e la sua pelle non la taglia nessuna spada. Alla fine lo uccide Basat, un eroe allevato da un lupo.
+>IRN|Il Div Bianco è un gigante che accecò il re e il suo esercito. L'eroe Rostam lo uccise, e si fece un elmo con la sua testa.
+>BEL|Druon Antigoon tagliava la mano a chi non pagava per passare il fiume. Un soldato romano la tagliò a lui e la gettò via: da lì il nome di Anversa.
+>NLD|Ellert e Brammert erano due giganti che derubavano i viaggiatori nella campagna della Drenthe. Oggi hanno un museo tutto loro.
+>ESP|L'Ojáncanu ha un occhio solo, dieci dita per mano e due file di denti. Per ucciderlo basta strappargli l'unico pelo bianco della barba.
+>EST|Suur Tõll era il gigante buono dell'isola di Saaremaa: mangiava cavoli, beveva birra e andava in sauna. Quando si arrabbiava tirava massi.
+>FIN|Antero Vipunen è sepolto sotto terra e conosce tutte le magie. Un eroe gli finì in bocca, e gli fece male alla pancia finché non parlò.
+>DNK|Alle isole Fær Øer, che sono danesi, si racconta di Grýla, la gigantessa golosa di bambini. È la stessa dell'Islanda.
+>POL|Il gigante dei Monti dei Giganti in Polonia si chiama Liczyrzepa, "contarape". Comanda il tempo, e a Szklarska Poręba c'è la sua tomba.
+>CZE|Krakonoš è il signore dei Monti dei Giganti. Ai buoni insegna a curarsi e fa regali, a chi lo prende in giro manda tuoni e grandine.
+>ROU|Il căpcăun è un orco che rapisce bambini e ragazze. Il nome vuol dire "testa di cane".
+>BGR|Prima degli uomini ci sarebbero stati gli ispolini, alti fino a tre metri. Combattevano i draghi, ma inciampavano nei rovi delle more e morivano lì.
+>HRV|Veli Jože è il gigante buono dell'Istria, a servizio degli uomini di Motovun. Per proteggere una quercia lanciò un asino in cima all'albero.
+>ARM|Gli armeni dicono di discendere da Hayk, un arciere gigante. Uccise con una freccia il tiranno di Babilonia, e gli armeni si chiamano "hay" come lui.
+>AZE|Il ciclope Tepegöz esce dal libro di Dede Korkut, un poema degli antichi turchi. Frecce e spade non gli facevano niente.
+>KOR|Seolmundae Halmang è la gigantessa che fece l'isola di Jeju, portando la terra nella gonna. Per dormire usava il vulcano come cuscino.
+>PHL|Il kapre è un gigante peloso che sta seduto sugli alberi a fumare un grosso sigaro. Se tagli il suo albero si vendica.
+>LKA|A Lanka viveva il gigante Kumbhakarna, fratello del re dei demoni. Una dea gli imbrogliò la lingua: voleva un trono, e chiese un letto.
+>LBY|Anteo sfidava tutti alla lotta, e toccando terra riprendeva le forze. Ercole lo capì, lo sollevò e lo strinse fino a ucciderlo.
+>MAR|Vicino a Tangeri si diceva che fosse sepolto il gigante Anteo. Un generale romano fece aprire la tomba, e ci trovò ossa enormi.
+>BWA|A Matsieng ci sono orme incise nella roccia migliaia di anni fa. Per i Tswana sono di un gigante con una gamba sola, uscito da un pozzo con i suoi animali.
+>BRA|Il mapinguari puzza in modo terribile, ha un occhio solo, i piedi al contrario e la bocca sulla pancia. Vive in Amazzonia.
+>CHL|Il cherufe è fatto di roccia e magma, e vive nei vulcani. Quando ha fame arrivano terremoti ed eruzioni.
+>MEX|I Quinametzin erano i giganti degli Aztechi, puniti dagli dèi. Si diceva che la grande piramide di Cholula l'avessero costruita loro.
+>GTM|Zipacna si vantava di fabbricare le montagne. Due gemelli lo attirarono in un canyon con un granchio finto, il suo cibo preferito.
+>CAN|Anche i boscaioli canadesi raccontano di Paul Bunyan, il gigante con il bue blu. Il cognome forse viene da un'esclamazione del Québec, "bon yenne!".
+>FJI|Denti Fiammeggianti aveva denti come tronchi accesi. Gli abitanti lo uccisero con una trappola, e dai suoi denti presero il primo fuoco.
+>NZL|Il maero dei Maori è coperto di peli scuri, con unghie lunghe e una mazza di pietra. Ce l'ha con gli uomini, e li mangia.
+>AUS|Crooked Mick è l'eroe gigantesco dei tosatori di pecore australiani. Con un calcio mandava i coccodrilli sulla Luna.
+>COD|Per i Kuba il gigante Mbombo era solo sulla Terra, con il mal di pancia. Vomitò il Sole, la Luna, le stelle e poi gli animali.
+@cs-pechino|schermo|t|dove è passato Pechino Express|Contano le tredici edizioni italiane, dal 2012 al 2026.|Si viaggia in coppia, chiedendo passaggi e un posto per dormire. Nella prima edizione l'arrivo era davvero a Pechino.|IND NPL CHN VNM KHM LAO THA MMR MYS IDN PER BRA MEX PHL JPN MAR TUR *SGP *ECU *COL *GTM *TWN *TZA *ZAF *KOR *UZB *JOR *ARE *LKA|Wikipedia, voci delle tredici edizioni di Pechino Express
+>IND|La prima corsa di Pechino Express partì dall'India nel 2012, dalla città sacra di Haridwar. Ci sono tornati nel 2023, da Mumbai.
+>NPL|In Nepal è finita l'edizione del 2025: hanno vinto Jury Chechi e Antonio Rossi, i Medagliati.
+>CHN|La prima edizione di Pechino Express finì davvero a Pechino, al Tempio del Cielo. In Cina ci sono tornati nel 2020 e nel 2026.
+>VNM|Dal Vietnam sono partite due edizioni, nel 2013 e nel 2024. La seconda l'hanno vinta i fratelli Carrara, i Pasticcieri.
+>KHM|In Cambogia nel 2023, tra i templi di Angkor, hanno vinto Joe Bastianich e Andrea Belfiore, gli Italoamericani.
+>LAO|In Laos sono passati nel 2013 e nel 2024. Tutte e due le volte da Luang Prabang, la città dei templi.
+>THA|L'edizione del 2013 puntava a Bangkok: vinsero il nuotatore Massimiliano Rosolino e Marco Maddaloni. In Thailandia sono tornati nel 2020 e nel 2025.
+>MMR|L'edizione del 2014 partì da Mandalay, in Birmania, davanti al Palazzo Reale. Passò anche dal lago Inle.
+>MYS|Nel 2014 passarono per Kuala Lumpur, nel 2023 per il Borneo malese, fino a Kota Kinabalu.
+>IDN|In Indonesia finì l'edizione del 2014, a Bali. Da Bali è partita anche quella del 2026.
+>PER|Nel 2015 sono passati da Nazca, da Cusco e dal lago Titicaca. Era la prima volta fuori dall'Asia.
+>BRA|In Brasile finì l'edizione del 2015, allo stadio Maracanã di Rio. Vinsero gli Antipodi, Andrea Pinna e Roberto Bertolini.
+>MEX|L'edizione del 2016 arrivò a Tula, tra le rovine dei Toltechi. Vinsero i ragazzi di theShow, in gara come Socialisti.
+>PHL|Dalle Filippine sono partiti nel 2017 e di nuovo nel 2025, da un'isoletta di Palawan.
+>JPN|L'edizione del 2017 finì a Tokyo, con la vittoria delle Clubber, tra cui Ema Stokholma. Quella del 2026 è finita a Kyoto.
+>MAR|L'edizione africana del 2018 partì da Tangeri. Passò dal deserto, da Marrakech e dalla moschea di Casablanca.
+>TUR|L'edizione del 2022 partì dalla Cappadocia. L'hanno vinta Victoria Cabello e Paride Vitale, i Pazzeschi.
+>SGP|A Singapore nel 2014 c'è stato solo un arrivo di tappa, tra gli alberi giganti di metallo dei giardini sulla baia.
+>ECU|Nel 2015 partirono da Quito, in Ecuador, e salirono subito sul vulcano Pichincha. La corsa si chiamava "Il nuovo mondo".
+>COL|Nel 2016 partirono da Bogotá e arrivarono fino al mare dei Caraibi. L'edizione si chiamava "Le civiltà perdute".
+>GTM|In Guatemala nel 2016 la tappa partì dalla piazza di Tikal, tra le piramidi dei Maya.
+>TWN|A Taiwan sono passati nel 2017, fino a Taipei. Venivano dalle Filippine e andavano in Giappone.
+>TZA|Nel 2018 una tappa finì in un villaggio Masai. Poi attraversarono la Tanzania, fino a Zanzibar.
+>ZAF|L'edizione del 2018 finì a Città del Capo. Vinsero Patrizia Rossetti e Maria Teresa Ruta, le Signore della TV.
+>KOR|L'edizione del 2020 finì a Seul, al Parco Olimpico. Vinsero le Collegiali, Nicole Rossi e Jennifer Poni.
+>UZB|In Uzbekistan nel 2022 sono passati da Khiva, Bukhara e Samarcanda, le città della Via della Seta.
+>JOR|In Giordania nel 2022 una tappa è finita davanti al Tesoro di Petra.
+>ARE|L'edizione del 2022 finì a Dubai. Si chiamava "La rotta dei sultani".
+>LKA|In Sri Lanka finì l'edizione del 2024, sulla roccia davanti a Sigiriya. Si chiamava "La rotta del Dragone".
+<RUS|In Russia sono passate le versioni olandese, tedesca e francese, che partivano da Mosca o ci passavano. Quella italiana no.
+<MNG|In Mongolia sono passate le versioni olandese, tedesca e francese. Quella italiana no.
+<EGY|Dall'Egitto è partita la versione francese, nel 2011. Quella italiana non ci è mai passata.
+<BOL|In Bolivia sono passate le versioni olandese e francese. Quella italiana si è fermata sulla riva peruviana del lago Titicaca.

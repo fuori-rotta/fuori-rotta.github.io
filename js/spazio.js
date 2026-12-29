@@ -1,7 +1,7 @@
 // Il volo del giorno: i punti della sfida decidono fin dove arriva il razzo. Ogni giorno si riparte dalla Terra.
-import*as Volo from'./volo.js?v=82';
-import{SISTEMA,CIELO}from'../dati/tappe.js?v=82';
-import{RACCONTI,TIPI}from'../dati/racconti.js?v=82';
+import*as Volo from'./volo.js?v=83';
+import{SISTEMA,CIELO}from'../dati/tappe.js?v=83';
+import{RACCONTI,TIPI}from'../dati/racconti.js?v=83';
 const AL=9.461e12; // un anno luce in km
 // tutte le tappe: nome, "hai superato...", "sei arrivato...", distanza dalla Terra in km (per i pianeti: circa la più breve possibile), che posto è
 const POSTI={
@@ -87,7 +87,7 @@ const DISI={razzo:RAZZO,terra_:palla('#1d86bd','<path d="M24 30C36 18 48 24 46 3
 const disegno=d=>`<svg viewBox="-4 -4 108 108" fill="none" stroke="${C}" stroke-width="4" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 // le 24 tappe principali stanno in una sola immagine piccola, le altre hanno la loro
 const FOGLIO=['terra',...Object.keys(POSTI).slice(1)];
-export const icona=id=>{const k=FOGLIO.indexOf(/^rampa|^casa/.test(id)?'terra':id);if(k>=0)return`<i class="ritratto" style="background-position:${k%6*20}% ${(k/6|0)*100/3}%"></i>`;const t=/^[sc]\d/.test(id)&&tutte.find(t=>t.id==id);return t?`<i class="ritratto${t.r[0]=='c'?' luce':''}" style="background:url(img/${t.r}.webp?v=82) center/100%"></i>`:disegno(DISI[id])};
+export const icona=id=>{const k=FOGLIO.indexOf(/^rampa|^casa/.test(id)?'terra':id);if(k>=0)return`<i class="ritratto" style="background-position:${k%6*20}% ${(k/6|0)*100/3}%"></i>`;const t=/^[sc]\d/.test(id)&&tutte.find(t=>t.id==id);return t?`<i class="ritratto${t.r[0]=='c'?' luce':''}" style="background:url(img/${t.r}.webp?v=83) center/100%"></i>`:disegno(DISI[id])};
 
 // --- il volo: la scena e' in volo.js, qui si dice solo da dove a dove ---
 const cielo=()=>document.getElementById('volo'),scritta=km=>x=>misura(km(x),3);
