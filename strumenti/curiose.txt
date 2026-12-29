@@ -26292,11 +26292,11 @@
 >ITA|Ciao, la mascotte dei Mondiali del 1990, era un omino di cubetti tricolori con un pallone per testa. È l'unica senza faccia.
 >USA|Nel 1994 la mascotte dei Mondiali era un cane, Striker. Nel 2026 un'aquila calva, Clutch.
 >FRA|Footix, la mascotte dei Mondiali del 1998, era un galletto blu. Nel 2019 le donne ebbero Ettie, sua figlia.
->KOR|Nel 2002 le mascotte dei Mondiali furono tre creature spaziali, Ato, Kaz e Nik. La Corea del Sud le divise con il Giappone.
+>KOR|Nel 2002 le mascotte dei Mondiali furono tre creature futuristiche, Ato, Kaz e Nik. La Corea del Sud le divise con il Giappone.
 >JPN|Nel 2002 le mascotte dei Mondiali furono tre creature del futuro. I nomi si votavano anche al McDonald's.
 >ZAF|Zakumi, la mascotte dei Mondiali del 2010, era un leopardo con i capelli verdi. "Kumi" vuol dire dieci in molte lingue africane.
->BRA|Fuleco, la mascotte dei Mondiali del 2014, era un armadillo. Quello vero si arrotola come un pallone, e rischia di sparire.
->RUS|Zabivaka, la mascotte dei Mondiali del 2018, era un lupo con gli occhiali da sport. Il nome vuol dire "quello che segna".
+>BRA|Fuleco, la mascotte dei Mondiali del 2014, era un armadillo di una specie che rischia di sparire.
+>RUS|Zabivaka, la mascotte dei Mondiali del 2018, era un lupo con gli occhiali da sport. Il nome vuol dire "goleador".
 >QAT|La mascotte dei Mondiali del 2022, La'eeb, era un copricapo arabo che volava. Molti lo scambiarono per un fantasmino.
 >CAN|Maple, una delle tre mascotte dei Mondiali del 2026, è un alce che fa il portiere. Maple vuol dire acero, come la foglia della bandiera.
 <URY|L'Uruguay ospitò il primo Mondiale, nel 1930, ma allora le mascotte non esistevano ancora.
@@ -26307,46 +26307,46 @@
 >IND|Sulle banconote indiane il valore è scritto in 17 lingue diverse. E su tutte c'è il volto di Gandhi.
 >PAK|Il Pakistan nacque nel 1947 e non aveva ancora le sue rupie. All'inizio usò quelle indiane, con sopra un timbro.
 >NPL|Sulle rupie del Nepal c'è il monte Everest. Prima c'era il re, ma nel 2008 il paese è diventato una repubblica.
->LKA|Sulle rupie dello Sri Lanka ci sono uccelli e farfalle che vivono solo sull'isola, e sul retro i danzatori con le maschere.
->IDN|Con circa 50 euro si diventa milionari: in Indonesia un milione di rupie vale più o meno così.
->MDV|Alle Maldive si chiama rufiyaa. Prima dei soldi, qui, si pagava con le conchiglie: le usavano fino in Africa.
->MUS|Il francobollo più famoso di Mauritius vale milioni di euro, ma nel portafoglio ci sono le rupie. Qui arrivarono con gli operai indiani.
->SYC|Sulle rupie delle Seychelles ci sono tartarughe, pesci e uccelli. Su una vecchia banconota, tra le palme, qualcuno aveva nascosto una parola per scherzo.
-<BTN|La moneta del Bhutan si chiama ngultrum. Vale però quanto la rupia indiana, e nei negozi accettano tutte e due.
-<BGD|Il Bangladesh ha il taka. La rupia pakistana la lasciò dopo l'indipendenza, nel 1971.
+>LKA|Sulle rupie dello Sri Lanka ci sono uccelli e farfalle dell'isola, e sul retro i danzatori con i suonatori di tamburo.
+>IDN|Con meno di 100 euro si diventa milionari: basta cambiarli in rupie indonesiane.
+>MDV|Alle Maldive si chiama rufiyaa. Prima dei soldi, qui, si pagava con le conchiglie.
+>MUS|I francobolli più famosi di Mauritius, del 1847, valgono milioni di euro. Nel portafoglio invece ci sono le rupie, dal 1877.
+>SYC|Sulle rupie delle Seychelles ci sono tartarughe e uccelli. Su una banconota del 1968, tra le palme accanto alla regina, si leggeva una parolaccia nascosta.
+<BTN|La moneta del Bhutan si chiama ngultrum, ma vale esattamente quanto la rupia indiana.
+<BGD|Il Bangladesh ha il taka dal 1972. La rupia pakistana la lasciò dopo l'indipendenza.
 @lg-dinaro|parole|r|dove la moneta si chiama dinaro|O denaro, che è la stessa parola.|Dinaro viene dal denario, la moneta d'argento degli antichi Romani. È la stessa parola di "denaro".|DZA TUN LBY *BHR IRQ JOR *KWT *SRB *MKD|Wikipedia, Dinar
 >DZA|Il dinaro algerino è diviso in 100 centesimi. Con l'indipendenza, nel 1964, prese il posto del franco.
->TUN|Il dinaro tunisino non si può portare fuori dal paese: prima di ripartire va cambiato.
+>TUN|Il dinaro tunisino non si può portare fuori dal paese, e nemmeno dentro: si cambia solo lì.
 >LBY|Il dinaro libico si divide in mille dirham, non in cento centesimi.
->BHR|Un dinaro del Bahrein vale più di due euro. È tra le monete più preziose del mondo.
->IRQ|I vecchi dinari iracheni con la faccia di Saddam Hussein furono ritirati nel 2003. Ora ci sono monumenti e palme.
->JOR|Il dinaro giordano vale più di un euro. Sulle banconote ci sono i re, e sul retro Petra e altri monumenti.
->KWT|Il dinaro del Kuwait è la moneta che vale di più al mondo: ce ne vogliono circa tre euro per averne uno.
->SRB|Sul biglietto da 100 dinari serbi c'è Nikola Tesla. Nel 1993 ne stamparono uno da 500 miliardi: i prezzi raddoppiavano ogni giorno e mezzo.
->MKD|Si chiama denar, dal denario dei Romani. Le banconote mostrano mosaici antichi e pavoni.
+>BHR|Un dinaro del Bahrein vale circa 2,66 dollari americani. È la seconda moneta più preziosa del mondo.
+>IRQ|I vecchi dinari iracheni con la faccia di Saddam Hussein furono ritirati tra il 2003 e il 2004, dopo la sua caduta.
+>JOR|Sui dinari giordani ci sono i re. Su quello da 5, anche Petra, la città scavata nella roccia.
+>KWT|Il dinaro del Kuwait è la moneta che vale di più al mondo: per averne uno ci vogliono quasi tre euro.
+>SRB|Sul biglietto da 100 dinari serbi c'è Nikola Tesla. Nel 1993 ne stamparono uno da 500 miliardi: i prezzi arrivarono a salire del 62% in un giorno.
+>MKD|Si chiama denar, dal denario dei Romani. Sul biglietto da 10 c'è il pavone di un mosaico antico, trovato a Stobi.
 <SDN|Il Sudan ha avuto il dinaro fino al 2007. Poi è tornato alla sterlina.
 <ARE|Negli Emirati c'è il dirham. Prima del 1973, ad Abu Dhabi, si usavano i dinari del Bahrein.
 @lg-peso|parole|t|dove la moneta si chiama peso|È un nome spagnolo.|Peso in spagnolo vuol dire proprio peso: una volta contava quanto argento c'era nella moneta.|MEX ARG *CHL COL CUB *DOM *PHL *URY|Wikipedia, Peso
->MEX|Il simbolo del dollaro, la S con la sbarra, nacque per il peso. Le monete d'argento messicane girarono per secoli fino in Cina.
->ARG|In Argentina i prezzi salgono così in fretta che al peso, più volte, hanno dovuto togliere degli zeri. Molti risparmiano in dollari.
->CHL|In Cile un caffè costa migliaia di pesos. Le monetine da 1 e da 5 le hanno abolite: metallo sprecato.
->COL|Sul biglietto da 50.000 pesos colombiani c'è lo scrittore Gabriel García Márquez, circondato dalle farfalle.
->CUB|A Cuba, fino al 2021, c'erano due pesos diversi: uno per i cubani e uno, molto più caro, per i turisti.
+>MEX|Il simbolo del dollaro, la S con la sbarra, nacque per il peso. Le monete d'argento messicane si usavano anche negli Stati Uniti e in Cina.
+>ARG|In Argentina i prezzi salgono così in fretta che la moneta è cambiata più volte. Un peso di oggi, nel 1992, valeva 10.000 dei vecchi soldi.
+>CHL|Le monetine cilene da 1 e da 5 pesos non si fanno più dal 2017: alla cassa si arrotonda a 10.
+>COL|Sul biglietto da 50.000 pesos colombiani c'è lo scrittore Gabriel García Márquez, e sul retro la Città Perduta nella giungla.
+>CUB|A Cuba, fino al 2021, c'erano due pesos diversi. Uno dei due era legato al dollaro, e valeva molto di più.
 >DOM|Sul biglietto da 200 pesos dominicani ci sono le tre sorelle Mirabal, uccise nel 1960 dal dittatore Trujillo.
->PHL|Il peso arrivò nelle Filippine con le navi spagnole cariche d'argento messicano. La Spagna se n'è andata, il nome è rimasto.
+>PHL|Il peso arrivò nelle Filippine con i galeoni spagnoli carichi d'argento dalle Americhe. La Spagna se n'è andata, il nome è rimasto.
 >URY|Sul biglietto da 1.000 pesos uruguaiani c'è una poetessa, Juana de Ibarbourou. Sulle monete, invece, armadilli e capibara.
-<ESP|In Spagna, prima dell'euro, c'era la peseta: il nome viene da "piccolo pezzo".
+<ESP|In Spagna, prima dell'euro, c'era la peseta: il nome viene dal catalano e vuol dire "pezzettino".
 <BOL|In Bolivia c'è il boliviano. Il peso boliviano sparì nel 1987, travolto dai prezzi.
 @lg-franco|parole|r|dove la moneta si chiama franco|Nel mondo di oggi, non prima dell'euro.|Il primo franco lo coniò un re di Francia nel 1360, tornato libero dalla prigionia: "franco" vuol dire libero.|CHE *LIE *BEN *BFA CMR *CAF *TCD *COM COG CIV *GNQ GAB *GNB MLI NER SEN *TGO *BDI COD *DJI GIN *RWA|Wikipedia, Franc
 >CHE|Il franco svizzero è una delle monete più sicure del mondo. Il pezzo da 10 centesimi è uguale dal 1879: è la moneta più vecchia ancora in uso.
->LIE|Il Liechtenstein usa il franco svizzero dal 1924. Le poche monete con il volto del suo principe sono per i collezionisti.
->BEN|Il Benin usa il franco CFA, lo stesso di altri sette paesi dell'Africa occidentale. Il pesce sega sul biglietto era un simbolo portafortuna.
+>LIE|Il Liechtenstein usa il franco svizzero dal 1920. Le poche monete sue sono per i collezionisti.
+>BEN|Il Benin usa il franco CFA, lo stesso di altri sette paesi dell'Africa occidentale. Le banconote sono uguali per tutti e otto.
 >BFA|Il Burkina Faso usa il franco CFA, lo stesso di altri sette paesi. Il suo valore è legato all'euro: 656 franchi, sempre.
 >CMR|Il Camerun usa il franco CFA dell'Africa centrale. La banca che lo emette, per sei paesi, sta nella capitale Yaoundé.
 >CAF|Nel 2022 la Repubblica Centrafricana, accanto al franco CFA, rese ufficiale anche il Bitcoin. Tornò indietro dopo un anno.
->TCD|Il Ciad usa il franco CFA. Vale come quello del Senegal, ma non è lo stesso: in Africa occidentale non lo accettano.
->COM|Le Comore hanno un franco tutto loro. Sulla banconota da 1.000 nuota il celacanto, un pesce che si credeva estinto dai tempi dei dinosauri.
->COG|Il Congo usa il franco CFA. Dall'altra parte del fiume c'è un altro Congo, che ha un altro franco: per cambiare soldi si va in barca.
+>TCD|Il Ciad usa il franco CFA. Vale come quello del Senegal, ma non è lo stesso: uno non si può usare al posto dell'altro.
+>COM|Le Comore hanno un franco tutto loro. Sulla banconota da 1.000 nuota il celacanto, un pesce che si credeva estinto da milioni di anni.
+>COG|Il Congo usa il franco CFA. Dall'altra parte del fiume c'è un altro Congo, che ha un altro franco.
 >CIV|La Costa d'Avorio usa il franco CFA, insieme ad altri sette paesi. È quella con l'economia più forte del gruppo.
 >GNQ|La Guinea Equatoriale parla spagnolo, ma usa il franco CFA dal 1985. Prima aveva l'ekwele.
 >GAB|Il Gabon usa il franco CFA, insieme ad altri cinque paesi dell'Africa centrale.
@@ -26354,12 +26354,12 @@
 >MLI|Il Mali lasciò il franco CFA nel 1962 per averne uno tutto suo. Non andò bene, e nel 1984 tornò indietro.
 >NER|Il Niger usa il franco CFA, che ha due serie di banconote: una per l'Africa occidentale, una per quella centrale.
 >SEN|A Dakar ha sede la banca che emette il franco CFA per otto paesi. Le banconote però si stampano in Francia.
->TGO|Il Togo usa il franco CFA. Da anni otto paesi vogliono cambiarlo con una moneta nuova, l'eco, ma la data slitta sempre.
->BDI|Il Burundi ha un franco tutto suo. Le banconote mostrano i tamburi reali, il simbolo del paese.
->COD|La Repubblica Democratica del Congo ha un suo franco. Vale così poco che per le spese grandi quasi tutti usano i dollari.
->DJI|Il franco di Gibuti è legato al dollaro dal 1949: è rimasto allo stesso valore per decenni.
->GIN|La Guinea fu l'unica colonia a dire no a De Gaulle, nel 1958, e si fece un franco tutto suo. I francesi, andandosene, portarono via perfino i telefoni.
->RWA|Il Ruanda ha un suo franco. Su una banconota c'è un gorilla di montagna, su un'altra dei bambini davanti al computer.
+>TGO|Il Togo usa il franco CFA. Da anni si parla di cambiarlo con una moneta nuova, l'eco, ma la data slitta sempre: ora si dice 2027.
+>BDI|Il Burundi ha un franco tutto suo. Su una banconota ci sono i danzatori con i tamburi, il simbolo del paese.
+>COD|La Repubblica Democratica del Congo ha un suo franco. Per un dollaro ce ne vogliono più di 2.000.
+>DJI|Il franco di Gibuti è legato al dollaro dal 1949: da più di cinquant'anni ne servono sempre 177 e qualcosa.
+>GIN|La Guinea fu l'unica colonia a dire no a De Gaulle, nel 1958, e si fece un franco suo. I servizi segreti francesi la riempirono di banconote false, per rovinarla.
+>RWA|Il Ruanda ha un suo franco. Su una banconota c'è un gorilla di montagna, su un'altra degli studenti davanti al computer.
 <FRA|La Francia ha usato il franco per secoli, ma dal 2002 ha l'euro. Resiste solo in alcune sue isole del Pacifico.
 <BEL|Il franco belga è sparito nel 2002, con l'euro.
 <LUX|Il franco lussemburghese è sparito nel 2002, con l'euro.
@@ -26993,130 +26993,130 @@
 >ISR|Con la luna piena d'autunno comincia Sukkot: per sette giorni si mangia in una capanna di rami, da cui si devono vedere le stelle.
 <THA|In Thailandia si festeggia un'altra luna piena, quella di novembre: si mandano sul fiume barchette con una candela.
 @gm-lotta|sport|t|che ha un suo tipo di lotta tradizionale|Contano quelle dell'elenco di Wikipedia, come il sumo.|La lotta è forse lo sport più antico del mondo: quasi ogni popolo ha inventato la sua.|JPN MNG TUR *SEN CHE ISL GBR IRL FRA AUT ESP PRT ITA *ALB *ROU *MDA SRB BGR POL *LTU SWE KGZ KAZ UZB TKM TJK RUS CHN KOR TWN AZE IRN GEO *ARM *BGD IND PAK MMR *KHM IDN VNM PHL BRA USA CHL MEX BOL *ETH *TUN *GMB *NER *NGA *SDN AUS *BFA *TGO *FJI *KIR *NRU NZL *PNG *WSM *TON|Wikipedia, Folk wrestling
->JPN|Nel sumo perde chi tocca terra con qualcosa che non sia la pianta dei piedi. I lottatori pesano anche 150 chili, e prima buttano il sale per purificare il ring.
->MNG|Si lotta con una giacca aperta sul petto. Si racconta che una donna travestita avesse battuto tutti: da allora il petto si deve vedere. Chi vince fa la danza dell'aquila.
->SEN|La lotta, il laamb, riempie gli stadi più del calcio. I campioni si versano addosso pozioni magiche, preparate dal loro stregone.
->CHE|Nello Schwingen si lotta nella segatura, afferrandosi per i pantaloncini di tela. Alla fine chi vince spolvera la schiena a chi ha perso. In palio c'è un toro.
->ISL|La glíma è la lotta dei Vichinghi. Bisogna stare dritti e guardare oltre la spalla dell'altro: abbassare gli occhi è da maleducati.
+>JPN|Nel sumo perde chi tocca terra con qualcosa che non sia la pianta dei piedi. Prima dell'incontro i lottatori buttano il sale, per purificare il ring.
+>MNG|Si lotta con una giacca aperta sul petto. Si racconta che una donna travestita avesse battuto tutti: da allora il petto si deve vedere. Per rito si fa la danza dell'aquila.
+>SEN|La lotta, il laamb, ha a Dakar un'arena da 20.000 posti. I campioni entrano cantando le proprie lodi, accompagnati dai loro marabutti.
+>CHE|Nello Schwingen si lotta nella segatura, afferrandosi per i pantaloncini di iuta. Alla fine chi vince spolvera la schiena a chi ha perso. In palio c'è un toro.
+>ISL|La glíma è la lotta dei Vichinghi. Bisogna stare dritti e guardare oltre la spalla dell'altro: si lotta a sensazione, non con gli occhi.
 >GBR|In Cornovaglia, prima di lottare con una giacca robusta, si giura in cornico di non barare.
->IRL|Nella lotta "colletto e gomito" ci si afferra proprio lì. Gli emigrati la portarono in America, e tra i praticanti c'era George Washington.
->FRA|In Bretagna c'è il gouren: si comincia con un giuramento di lealtà e si finisce con un abbraccio.
->AUT|Il Ranggeln si fa sui pascoli di montagna, d'estate. Il campione della giornata è Hagmoar, il re del prato.
+>IRL|Nella lotta "colletto e gomito" ci si afferra proprio lì. Gli emigrati la portarono in America, dove si diffuse tra i soldati della guerra civile.
+>FRA|In Bretagna c'è il gouren: prima di lottare si giura lealtà, e ci si abbraccia. Il premio di tradizione è un montone.
+>AUT|Sulle Alpi austriache c'è il Ranggeln, una lotta antica. Il campione della giornata si chiama Hagmoar.
 >ESP|Alle Canarie si lotta scalzi in un cerchio di sabbia. La inventarono i Guanci, il popolo che viveva sulle isole prima degli spagnoli.
 >PRT|La galhofa si faceva nelle stalle, sulla paglia, durante le feste d'inverno. Vince chi mette l'altro con la schiena a terra.
->ITA|In Sardegna c'è s'istrumpa: ci si abbraccia stretti e si cerca di buttare giù l'altro. La facevano i pastori.
->ALB|In un villaggio di montagna si lotta da secoli, e una volta il premio era un montone. Anche il pubblico viene a piedi dalle valli intorno.
->ROU|La trântă si faceva ai matrimoni e alle fiere. Una volta il premio era una pecora intera.
->MDA|La trântă è lo sport nazionale. Il premio di tradizione è un montone, che il vincitore si carica sulle spalle.
->SRB|Si chiama rvanje, e ha tre modi: alla cintura, al petto o come viene.
->BGR|I pelivani lottavano nelle feste di paese, con i pantaloni di cuoio. Da quella tradizione vengono tanti campioni olimpici.
->POL|Una vecchia lotta contadina è diventata uno sport moderno, senza calci né pugni.
->LTU|Le lotte sono due: ristynės e pakištynės, una a est e una a ovest. Nella seconda si può fare lo sgambetto.
->SWE|Ci sono almeno tre tipi di lotta contadina. In uno ci si afferra per il bavero, in un altro per i pantaloni.
->KGZ|Nell'alysh ci si tiene per la cintura e non la si molla mai. C'è anche la lotta a cavallo: perde chi cade dalla sella.
->KAZ|Nella küres si lotta in piedi, con una giacca di tela. Il campione dell'anno vince una cintura d'oro.
->UZB|Il kurash ha più di duemila anni. Si lotta solo in piedi: appena uno tocca terra, ci si rialza.
->TKM|Il göreş si fa alle nozze e alle feste, sulla sabbia. Al vincitore toccava un tappeto, o un cammello.
->TJK|La gushtigiri si fa con una giacca imbottita, a ogni grande festa. Per il Capodanno di primavera, in palio c'è un ariete.
->RUS|I Tatari si passano un asciugamano dietro la schiena dell'altro e tirano. Chi vince la grande festa d'estate porta via un montone vivo.
->CHN|Lo shuai jiao, dicono, ha 4.000 anni: i soldati si affrontavano con in testa un elmo con le corna.
->TWN|I popoli indigeni dell'isola hanno la loro lotta, il mariwariwosu. Si fa alla festa del raccolto.
->AZE|Il gulesh si fa a suon di tamburo e zurna. Prima i lottatori ballano, battendosi le mani sulle cosce.
+>ITA|In Sardegna c'è s'istrumpa: ci si abbraccia stretti e si cerca di buttare giù l'altro. Animava le feste di contadini e pastori.
+>ALB|Nella regione di Dibra, tra i monti, si lotta da secoli. Il primo premio è un montone con le corna.
+>ROU|Nella trântă ci si abbraccia e si cerca di buttare giù l'altro. Si racconta che la facessero già i Daci, prima dei Romani.
+>MDA|La trântă è lo sport nazionale: la Moldova le ha dedicato perfino un francobollo, nel 1999.
+>SRB|Si chiama rvanje, e ha tre modi, secondo la presa: al petto, alla cintura o alla schiena.
+>BGR|La lotta tradizionale si chiama pelivan. La stessa parola si usa anche in Albania e in Serbia.
+>POL|La lotta tradizionale polacca si chiama Koluchstyle, e oggi è un'arte marziale.
+>LTU|Le lotte sono due: ristynės, più comune a est e a sud, e pakištynės, più comune a nord e a ovest.
+>SWE|Ci sono almeno tre tipi di lotta tradizionale. In uno ci si afferra per il colletto, in un altro per i pantaloni. Il terzo è dell'isola di Gotland.
+>KGZ|Nell'alysh ci si tiene per la cintura, e non la si molla mai fino alla fine.
+>KAZ|Nella küres si lotta in piedi, con una giacca, e le gambe non si possono afferrare. È Patrimonio UNESCO dal 2016.
+>UZB|Nel kurash si lotta solo in piedi: a terra ci si ferma. Dal 1999 ci sono anche i campionati del mondo.
+>TKM|Il göreş si fa alle nozze e alle feste, tenendosi per la cintura. In palio, spesso, c'è un cavallo o un cammello.
+>TJK|La gushtigiri si fa con giacca e cintura. I tornei si tengono per il Navruz, il Capodanno di primavera: nel 2010 in uno si vinceva un'automobile.
+>RUS|I Tatari lottano con un asciugamano attorno alla schiena dell'altro. Chi vince la grande festa, il Sabantuy, nei villaggi porta a casa un montone.
+>CHN|Lo shuai jiao viene da un gioco antichissimo: si racconta che i soldati si affrontassero con in testa un elmo con le corna.
+>TWN|I popoli indigeni dell'isola hanno la loro lotta, il mariwariwosu: ci si tiene per la cintura, in una buca di sabbia.
+>AZE|Il gulesh si fa a suon di tamburo e zurna. Prima di affrontarsi i lottatori fanno una danza per scaldarsi.
 >IRN|Ci si allena in una sala rotonda, la casa della forza, con clave di legno e un tamburo che dà il ritmo. È Patrimonio UNESCO.
->GEO|La chidaoba si fa con una giacca corta e la musica. Ha così tante mosse che molti georgiani hanno vinto l'oro olimpico nel judo.
->ARM|Nella kokh, prima di lottare, si balla uno davanti all'altro con gli abiti tradizionali.
->IND|Nel kushti ci si affronta in una buca di terra mescolata a olio e latte. I lottatori vivono insieme e bevono litri di latte al giorno.
->PAK|Il Grande Gama non perse mai in cinquant'anni di lotta. Bruce Lee studiava i suoi esercizi.
->MMR|La lotta si chiama naban. La praticano soprattutto i popoli delle montagne, al confine con l'India.
+>GEO|La chidaoba si fa a suon di musica e ha circa 200 mosse. È Patrimonio UNESCO dal 2018.
+>ARM|Nella kokh la musica popolare accompagna l'incontro. Prima di lottare, si balla.
+>IND|Nel kushti ci si affronta su un terreno mescolato con latticello, olio e ocra rossa. La dieta dei lottatori è a base di latte, mandorle e burro.
+>PAK|Il Grande Gama ha fama di non aver mai perso. Bruce Lee studiava i suoi esercizi.
+>MMR|La lotta si chiama naban. La praticano soprattutto i Kachin e i Chin, popoli delle montagne.
 >KHM|È vecchia quanto Angkor: i lottatori sono scolpiti sui muri dei templi. Prima si balla, al ritmo di due tamburi.
->IDN|Nel benjang chi perde balla con la maschera, e la musica non si ferma mai.
->VNM|Nella đấu vật vince chi solleva l'altro, o gli mette la schiena a terra. Si fa nei villaggi, per il Capodanno.
->PHL|Il dumog imita i bufali che si spingono testa a testa. Chi comanda la testa, dicono, comanda tutto il corpo.
->BRA|Nella huka-huka si comincia in ginocchio e si gira in tondo, imitando il verso del giaguaro. La fanno i popoli dello Xingu.
->USA|La lotta delle scuole americane viene da quella dei pionieri. Abramo Lincoln era un campione: su circa 300 incontri ne perse uno.
->CHL|I Mapuche si afferrano per la cintura e cercano di buttarsi a terra. Serviva ad allenare i guerrieri.
->MEX|Nella lucha libre i lottatori sono mascherati, e perdere la maschera è la vergogna più grande. El Santo fu sepolto con la sua.
->BOL|Il tinku è una danza che diventa una lotta vera, tra villaggi vicini. Serve a offrire forza alla terra.
->ETH|La lotta si chiama tigel. Nel sud, nella valle dell'Omo, c'è anche quella con i bastoni, dopo il raccolto.
->TUN|La lotta tradizionale si chiama grech. Si faceva alle feste di paese, sulla sabbia.
->GMB|Si lotta sulla sabbia al ritmo dei tamburi, la domenica pomeriggio. Prima ogni campione gira ballando, coperto di amuleti.
+>IDN|Nelle campagne di Giava i Sundanesi fanno il benjang, una lotta di villaggio.
+>VNM|Nella đấu vật vince chi mette l'altro con la schiena a terra. Si fa nei villaggi dopo il Capodanno, e una volta un incontro poteva durare ore.
+>PHL|Nel dumog si vince togliendo l'equilibrio all'altro: si spinge e si tira nei punti giusti, soprattutto la testa.
+>BRA|Nella huka-huka si comincia in ginocchio, girando in tondo faccia a faccia. La fanno i popoli dello Xingu, nella cerimonia del Kuarup.
+>USA|La lotta delle scuole americane è nata qui. Anche il presidente Abramo Lincoln, da giovane, era un lottatore famoso.
+>CHL|La lotta dei Mapuche si chiama kollellaulliñ: ci si afferra e si cerca di buttare a terra l'altro.
+>MEX|Nella lucha libre i lottatori sono mascherati. El Santo, il più famoso, fu sepolto con la sua maschera.
+>BOL|Il tinku è una danza che diventa una lotta vera, tra comunità diverse. Serve a offrire forza alla Pachamama, la Madre Terra.
+>ETH|La lotta si chiama tigel. Era molto popolare già ai tempi dell'imperatore Tewodros, nell'Ottocento, e si faceva per festeggiare il raccolto.
+>TUN|La lotta tradizionale tunisina si chiama grech.
+>GMB|La lotta, qui, si chiama boreh: è lo sport nazionale, il più seguito di tutti.
 >NER|È lo sport nazionale. Il campione dell'anno riceve una sciabola d'onore, e lo conoscono tutti.
->NGA|Il romanzo nigeriano più famoso, Il crollo, comincia con un incontro di lotta: il protagonista batte un campione che chiamano il Gatto.
->SDN|I Nuba lottano da migliaia di anni: sono dipinti anche nelle tombe egizie. A Khartum si sfidavano ogni venerdì.
+>NGA|Gli Yoruba hanno il gidigbo, una lotta aiutata dalla magia. E il protagonista del romanzo nigeriano più famoso, Il crollo, è un campione di lotta.
+>SDN|Tra i Nuba i giovani più forti sfidano quelli degli altri villaggi, per le feste della semina e del raccolto. Lottatori nubiani sono dipinti anche in una tomba egizia.
 >AUS|Si chiama coreeda e mescola lotta e danza: all'inizio si imitano i salti del canguro. Riprende giochi antichi degli aborigeni.
->BFA|Si lotta sulla sabbia, al ritmo dei tamburi, dopo il raccolto. È sport nazionale anche nei vicini Niger e Togo.
->TGO|Per diventare uomini i ragazzi del popolo Kabyé lottano ogni luglio nell'Evala. Dura una settimana, e viene a guardarla anche il presidente.
->FJI|La lotta serviva ad allenare i guerrieri. Poi arrivarono gli operai indiani con la loro, e le due si sono mescolate.
->KIR|Si chiama boumwane: si vince facendo cadere l'altro. Si fa per la festa nazionale.
+>BFA|Si chiama lutte traditionnelle, come nel vicino Niger. C'è anche un campionato d'Africa.
+>TGO|Per diventare uomini i ragazzi del popolo Kabyé lottano nell'Evala. Prima passano una settimana in capanna e scalano tre montagne.
+>FJI|La lotta, il veibo, serviva ad allenare i guerrieri. Poi arrivarono i braccianti indiani con la loro, e le due si sono mescolate.
+>KIR|Si chiama boumwane: si vince facendo cadere l'altro. È la stessa lotta dell'isola vicina, Nauru.
 >NRU|Si lotta come nelle vicine isole Kiribati: basta far cadere l'avversario.
 >NZL|Tra i Maori c'è il rongomamau, la lotta a mani nude dei guerrieri. Le mosse imitano gli dei della natura.
->PNG|Sull'isola di Kiwai uno difende un mucchietto di sabbia e l'altro cerca di distruggerlo. È una lotta tra amici.
+>PNG|Sull'isola di Kiwai uno difende un mucchietto di sabbia e l'altro cerca di distruggerlo.
 >WSM|Prima di lottare ci si cospargeva d'olio di cocco, come i lottatori turchi con quello d'oliva.
 >TON|Quando il capitano Cook arrivò qui, nel 1777, lo accolsero con incontri di pugni e lotta. Combattevano anche le donne.
 >TUR|I lottatori si cospargono d'olio d'oliva, e afferrarsi diventa quasi impossibile. A Edirne lo fanno ogni estate da più di 650 anni.
 >KOR|Nel ssireum si comincia inginocchiati nella sabbia, tenendosi per una fascia alla coscia. È il primo patrimonio UNESCO chiesto insieme dalle due Coree.
->BGD|A Chittagong ogni aprile si lotta su un palco di sabbia, davanti a migliaia di persone. Cominciò un mercante nel 1909, per allenare i giovani contro gli inglesi.
-<GRC|La lotta greco-romana non è greca né romana: l'hanno inventata i francesi nell'Ottocento.
+>BGD|A Chittagong ogni anno si lotta su un palco di sabbia. La gara porta il nome del mercante che la rese famosa all'inizio del Novecento, Abdul Jabbar.
+<GRC|La lotta greco-romana non è greca né romana: l'ha inventata un soldato di Napoleone, Jean Exbrayat.
 @lg-weekend|parole|t|dove il fine settimana è venerdì e sabato|La domenica si torna a scuola e al lavoro.|Per i musulmani il giorno della preghiera è il venerdì, per gli ebrei il sabato. La domenica si ricomincia.|EGY *DZA *LBY *SDN SAU YEM OMN QAT *BHR KWT IRQ JOR *SYR *ISR *BGD *MDV AFG *MYS|Wikipedia, Workweek and weekend
->EGY|La settimana comincia di domenica: è il giorno della sveglia presto. Il venerdì a mezzogiorno Il Cairo, per un attimo, è quasi silenziosa.
->DZA|Fino al 2009 il fine settimana era giovedì e venerdì. Poi l'hanno spostato di un giorno, per lavorare di più con l'Europa.
->LBY|Il venerdì è chiuso quasi tutto, il sabato si riposa. La domenica è un lunedì.
->SDN|Il venerdì pomeriggio, a Omdurman, i dervisci ballano girando su sé stessi davanti a una tomba. La domenica si torna al lavoro.
->SAU|Fino al 2013 il fine settimana era giovedì e venerdì. Il re lo spostò di un giorno con un decreto, e bastò una settimana per cambiare tutto.
->YEM|Il venerdì tutta la famiglia pranza insieme, poi gli uomini masticano il qat fino a sera. La domenica si lavora.
->OMN|A Nizwa il venerdì mattina c'è il mercato delle capre: girano in tondo e si compra al volo. La domenica si torna al lavoro.
->QAT|Il venerdì mattina quasi tutto è chiuso. La domenica i bambini tornano a scuola.
->BHR|Il fine settimana è venerdì e sabato. I vicini sauditi attraversano il ponte sul mare e vengono qui a passarlo.
->KWT|Il fine settimana è venerdì e sabato. D'inverno le famiglie lo passano nel deserto, in tenda, con il generatore e la TV.
->IRQ|A Baghdad il venerdì c'è il mercato dei libri, in una strada tutta per loro. Di notte li lasciano fuori: "Chi legge non ruba".
->JOR|La domenica si lavora anche se sei cristiano. Il venerdì invece ci si ritrova tutti attorno al mansaf, agnello e riso mangiati con le mani.
->SYR|Venerdì e sabato si riposa. Nei quartieri cristiani di Damasco i negozi chiudono la domenica.
->ISR|Il riposo comincia al tramonto del venerdì e finisce al tramonto del sabato: si fermano anche gli autobus. La domenica si va a scuola.
->BGD|Venerdì e sabato si riposa. Nel 2022, per risparmiare corrente, le scuole hanno chiuso anche loro due giorni.
->MDV|Il venerdì mattina non partono quasi nemmeno le barche. La domenica i bambini sono già in classe.
->AFG|Si riposa venerdì e sabato, ma il giorno che conta è il venerdì, quello della grande preghiera.
->MYS|Succede in tre regioni: Kedah, Kelantan e Terengganu. Nel resto del paese si riposa sabato e domenica, come da noi.
-<IRN|In Iran si riposava solo il venerdì, con il giovedì a metà. Per anni hanno discusso se aggiungere il sabato.
+>EGY|La settimana comincia di domenica. Il venerdì a mezzogiorno c'è la grande preghiera: è il giorno di festa.
+>DZA|Dal 1976 al 2009 il fine settimana era giovedì e venerdì. Poi l'hanno spostato di un giorno.
+>LBY|Si riposa il venerdì, giorno della grande preghiera, e il sabato. La domenica è come il nostro lunedì.
+>SDN|A Omdurman, il venerdì verso il tramonto, i dervisci si ritrovavano a cantare e girare su sé stessi davanti a una tomba. La domenica si torna al lavoro.
+>SAU|Fino al 2013 il fine settimana era giovedì e venerdì. Il re lo spostò di un giorno con un decreto, e dopo sei giorni era già cambiato.
+>YEM|Fino al 2013 il fine settimana era giovedì e venerdì. Poi è passato a venerdì e sabato: la domenica si lavora.
+>OMN|A Nizwa il venerdì mattina presto c'è il mercato delle capre, venduto all'asta: verso le nove è già finito. La domenica si torna al lavoro.
+>QAT|Il venerdì è il giorno della grande preghiera, il sabato si riposa ancora. La domenica si ricomincia.
+>BHR|È così dal 2006. Molti sauditi passano qui il fine settimana: attraversano in auto un ponte sul mare lungo 25 chilometri.
+>KWT|È così dal 2007. D'inverno molte famiglie vanno a stare in tenda nel deserto: ci sono campi montati apposta, da novembre a marzo.
+>IRQ|A Baghdad il venerdì c'è il mercato dei libri, in via Mutanabbi. Di notte li lasciano fuori: "Chi legge non ruba, e chi ruba non legge".
+>JOR|Si riposa venerdì e sabato, e la domenica si lavora. Nelle feste si mangia il mansaf, agnello e riso: con la mano destra, l'altra dietro la schiena.
+>SYR|Venerdì e sabato si riposa, e la domenica si torna al lavoro. A Damasco però c'è anche un quartiere cristiano antichissimo, Bab Tuma.
+>ISR|Il riposo comincia al tramonto del venerdì e finisce la sera del sabato: è lo Shabbat. La domenica si ricomincia.
+>BGD|Nel 2022, per risparmiare corrente, il governo chiuse le scuole anche il sabato. Prima i ragazzi avevano libero solo il venerdì.
+>MDV|Fino al 2013 il fine settimana era giovedì e venerdì, poi si è spostato di un giorno. La domenica si torna al lavoro.
+>AFG|È così dal 2015: prima si riposava giovedì e venerdì. Il giorno che conta resta il venerdì, quello della grande preghiera.
+>MYS|Succede in tre stati: Kedah, Kelantan e Terengganu. Lo stato di Johor è tornato a sabato e domenica nel 2025.
+<IRN|In Iran si riposa il venerdì. Nel 2024 il parlamento votò per aggiungere il sabato, ma il Consiglio dei Guardiani lo bocciò.
 <ARE|Negli Emirati era così fino al 2022. Poi sono passati a sabato e domenica, con il venerdì a mezza giornata.
-<BRN|In Brunei si riposa il venerdì e la domenica. Il sabato in mezzo si lavora.
+<BRN|In Brunei si riposa il venerdì e la domenica, e il sabato in mezzo si lavora. È l'unico paese al mondo a fare così.
 <PAK|In Pakistan il riposo era il venerdì, dal 1977 al 1997. Poi sono tornati alla domenica.
 <TUR|In Turchia, che è musulmana, si riposa la domenica dal 1935. Prima il giorno libero era il venerdì.
 @lg-dollaro|parole|b|dove la moneta ufficiale è un dollaro|Quello americano, o un altro che si chiama dollaro.|Il nome dollaro viene dal tallero, una moneta d'argento di una valle della Boemia.|USA CAN AUS NZL SGP TWN *BRN JAM BHS *BRB *TTO *BLZ GUY *ATG *DMA *GRD *KNA *LCA *VCT ECU *SLV PAN *TLS *ZWE *LBR NAM *FJI *SLB *TUV *KIR *NRU *MHL *FSM *PLW *SUR|Wikipedia, Dollar
->USA|Il dollaro ha solo banconote della stessa misura e quasi dello stesso colore. Quella da un dollaro ha una piramide con un occhio.
+>USA|Sulla banconota da un dollaro c'è una piramide con un occhio in cima.
 >CAN|Sulla moneta da un dollaro c'è un uccello, la strolaga: per questo tutti la chiamano loonie. Quella da due, per scherzo, è toonie.
->AUS|I primi soldi di plastica del mondo sono australiani, del 1988. Si possono lavare, e resistono anche al mare.
->NZL|Sulla banconota da cinque dollari c'è Edmund Hillary, il primo sull'Everest. La fece stampare quando era ancora vivo.
->SGP|Il biglietto da 10.000 dollari di Singapore era tra i più preziosi del mondo. Hanno smesso di farlo nel 2014.
->TWN|Sulla banconota da 500 dollari ci sono dei bambini che esultano: sono una squadra di baseball.
->BRN|Il dollaro del Brunei vale quanto quello di Singapore, e si può pagare con tutti e due in tutti e due i paesi.
->JAM|Il dollaro giamaicano vale meno di un centesimo di euro. Così una bibita costa centinaia di dollari.
+>AUS|I primi soldi di plastica del mondo sono australiani, del 1988.
+>NZL|Sulla banconota da cinque dollari c'è Edmund Hillary, il primo sull'Everest. Ce lo misero nel 1992, quando era ancora vivo.
+>SGP|Il biglietto da 10.000 dollari di Singapore è tra i più preziosi del mondo. Non lo stampano più, ma vale ancora.
+>TWN|Sulla banconota da 500 dollari ci sono dei ragazzi: sono una squadra di baseball.
+>BRN|Il dollaro del Brunei vale quanto quello di Singapore: i due paesi li accettano tutti e due.
+>JAM|Il dollaro giamaicano vale meno di un centesimo di euro: per uno americano ce ne vogliono circa 160.
 >BHS|Esiste una banconota da tre dollari, e sulla monetina da 15 centesimi c'è un fiore d'ibisco. È quadrata.
 >BRB|Sulla banconota da cinque dollari c'è un campione di cricket, Frank Worrell. Sulla moneta da un dollaro, un pesce volante.
->TTO|Su ogni banconota c'è un uccello diverso. Su quella da un dollaro, l'ibis rosso.
->BLZ|Due dollari del Belize fanno sempre un dollaro americano, dal 1978. Nei negozi si paga con tutti e due.
->GUY|Il dollaro della Guyana vale mezzo centesimo di euro: per un pranzo servono migliaia di dollari.
->ATG|Usa il dollaro dei Caraibi orientali, lo stesso di altre isole. Sulle vecchie banconote c'era la regina, su quelle nuove no.
+>TTO|Sulla monetina da un centesimo c'è un colibrì.
+>BLZ|Due dollari del Belize fanno sempre un dollaro americano, dal 1978.
+>GUY|È l'unico paese del Sud America, con il Suriname, ad avere un dollaro suo. La prima banconota di plastica è del 2022.
+>ATG|Usa il dollaro dei Caraibi orientali, lo stesso di altre isole. Fino al 2023 su tutte le banconote c'era la regina d'Inghilterra.
 >DMA|Usa il dollaro dei Caraibi orientali, insieme ad altre isole. Il suo pappagallo, il sisserou, è anche sulla bandiera.
 >GRD|Usa il dollaro dei Caraibi orientali, insieme ad altre isole. Il suo vero tesoro è la noce moscata: è anche sulla bandiera.
->KNA|Qui ha sede la banca che stampa i dollari dei Caraibi orientali, per otto isole diverse.
+>KNA|Nella capitale, Basseterre, ha sede la banca dei dollari dei Caraibi orientali, che si usano in otto isole o gruppi di isole.
 >LCA|Usa il dollaro dei Caraibi orientali. Sulla banconota da 100 c'è un suo premio Nobel per l'economia, Arthur Lewis.
->VCT|Usa il dollaro dei Caraibi orientali. Dal 2021, con le isole vicine, ha provato anche una moneta che esiste solo sul telefonino.
+>VCT|Usa il dollaro dei Caraibi orientali, insieme ad altre isole. Sulle banconote da 100 c'è un Nobel della vicina Saint Lucia.
 >ECU|Nel 2000, dopo una crisi terribile, l'Ecuador buttò via la sua moneta e prese il dollaro americano.
->SLV|Dal 2001 si paga in dollari americani. Nel 2021 diventarono ufficiali anche i Bitcoin, ma li usavano in pochi.
+>SLV|Dal 2001 si paga in dollari americani. Nel 2021 diventò ufficiale anche il Bitcoin, ma nel 2025 hanno fatto marcia indietro.
 >PAN|La moneta si chiamerebbe balboa, ma di carta non esiste: le banconote sono dollari americani, dal 1904.
->TLS|Si paga in dollari americani, ma le monetine sono sue, con un coccodrillo: l'isola, dicono, è un coccodrillo pietrificato.
->ZWE|Nel 2009 i prezzi salivano così in fretta che stamparono un biglietto da 100 mila miliardi. Oggi si paga soprattutto in dollari americani.
+>TLS|Si paga in dollari americani, ma le monetine sono sue, dal 2003. Sul bordo hanno un disegno dei tessuti locali che ricorda il coccodrillo.
+>ZWE|Nel 2009 i prezzi salivano così in fretta che stamparono un biglietto da 100 mila miliardi. Dal 2024 c'è una moneta nuova, lo ZiG, ma si usa ancora molto il dollaro americano.
 >NAM|Il dollaro namibiano vale quanto il rand sudafricano. Sulle banconote ci sono antilopi e Hendrik Witbooi, che combatté i tedeschi.
->FJI|Esiste una banconota da sette dollari: la stamparono nel 2017, per l'oro olimpico nel rugby a sette.
->SLB|C'è il dollaro, ma per un matrimonio in certe isole si paga ancora con collane di conchiglie, o denti di delfino.
->TUV|Si usa il dollaro australiano, più qualche moneta sua. Una bella parte dei soldi del paese viene dal suo indirizzo internet: .tv.
->KIR|Si usa il dollaro australiano. È uno dei primi paesi del mondo a vedere il sole ogni mattina.
->NRU|Si usa il dollaro australiano. Negli anni Settanta, coi fosfati, erano tra i più ricchi del mondo. Poi i fosfati sono finiti.
->MHL|Si usa il dollaro americano. Prima gli isolani scambiavano stuoie e conchiglie.
->FSM|Si usa il dollaro americano. Ma sull'isola di Yap ci sono ancora le monete di pietra, più alte di un uomo.
->PLW|Si usa il dollaro americano. In certe cerimonie, invece, ci si scambia ancora perline antiche, portate al collo dalle donne.
->SUR|C'è il dollaro del Suriname dal 2004: tolsero tre zeri al vecchio fiorino. Le monetine da un centesimo, però, le tennero.
->LBR|Il paese fu fondato da ex schiavi americani, e il suo primo dollaro è del 1847. Vale mezzo centesimo di euro.
+>FJI|Esiste una banconota da sette dollari: la stamparono nel 2017, per l'oro olimpico nel rugby a sette. Nel 2022 l'hanno rifatta, per il secondo oro.
+>SLB|C'è il dollaro, ma in certe zone i denti di delfino hanno preso il posto delle monetine.
+>TUV|Si usa il dollaro australiano, più qualche moneta sua. Una parte dei soldi del paese viene dal suo indirizzo internet: .tv.
+>KIR|Si usa il dollaro australiano. È stato il primo paese del mondo a vedere l'alba del Duemila.
+>NRU|Si usa il dollaro australiano. Con i fosfati, una volta, gli abitanti erano tra i più ricchi del mondo. Poi i fosfati sono finiti.
+>MHL|Si usa il dollaro americano. Una volta gli isolani imparavano a navigare con mappe fatte di bastoncini e conchiglie.
+>FSM|Si usa il dollaro americano. Ma sull'isola di Yap ci sono ancora le monete di pietra: le più grandi superano i tre metri e mezzo.
+>PLW|Si usa il dollaro americano. Ma per nozze e nascite le donne si scambiano ancora il toluk, piattini di guscio di tartaruga.
+>SUR|C'è il dollaro del Suriname dal 2004: tolsero tre zeri al vecchio fiorino.
+>LBR|Il paese fu fondato da ex schiavi americani, e il suo primo dollaro è del 1847.
 <KHM|In Cambogia si paga quasi tutto in dollari americani, e il resto si riceve in riel. Ma la moneta ufficiale è solo il riel.
 <VEN|In Venezuela molti prezzi sono in dollari americani, perché i bolivar perdono valore ogni giorno. La moneta ufficiale però è il bolivar.
 <WSM|A Samoa c'è il tala: è la parola dollaro, detta alla samoana.

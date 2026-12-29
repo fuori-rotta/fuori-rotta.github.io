@@ -1722,7 +1722,7 @@
 +CHN|HKG|
 @lg-dollaro
 >CYM|Ha un dollaro tutto suo, e vale più di quello americano.
->BMU|Ha un dollaro tutto suo. Le banconote sono in verticale, piene di pesci, uccelli e farfalle.
+>BMU|Ha un dollaro tutto suo. Le banconote sono in verticale, con pesci, uccelli e una ranocchia.
 >AIA MSR|Si usa il dollaro dei Caraibi orientali, lo stesso di altre isole vicine.
 >VGB TCA|È un territorio britannico, ma si paga in dollari americani.
 >PCN|Si usa il dollaro neozelandese, anche se è un territorio britannico.
