@@ -1,6 +1,6 @@
 // Quali domande escono in ogni giorno: uguali per tutti, si cambia a mezzanotte ora italiana. Usato dalla pagina e da strumenti/congela.cjs.
-import{DOMANDE}from'../dati/paesi.js?v=59';
-import*as VE from'../dati/passate.js?v=59';
+import{DOMANDE}from'../dati/paesi.js?v=60';
+import*as VE from'../dati/passate.js?v=60';
 export const INIZIO=Date.UTC(2026,11,25);
 export const oggi=()=>{const[a,m,g]=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()).split('-').map(Number);return Math.max(1,Math.round((Date.UTC(a,m-1,g)-INIZIO)/864e5)+1)};
 const caso=s=>()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
@@ -17,8 +17,9 @@ const GEMELLE=/^cur-vo-dubai-vladivostok$|(LEONIINLIBERTA|TIGRIINLIBERTA|GIRAFFE
 // Il mucchio gira tutto prima di ripetersi; in fondo ci sono le domande piu' scolastiche e quelle gia' uscite nei giorni fissati (PASSATE).
 // voli, distanze, paralleli, frontiere e giochi con le lettere stanno nel mucchio della geografia, per non riempire le giornate
 const DIGEO=/^cur-(vo|di|tr|pa|me|fr|zo|ci|pw|cw|le)-/;
-// domande in prova (v59): si trovano solo nell'Allenamento, finche' Massimo non le approva. Con l'indirizzo ?nuove l'Allenamento pesca solo queste
-const PROVA=/^cur-(vs|cs|ft|ms|lg|gm)-/,prove=lv=>DOMANDE.filter(q=>PROVA.test(q.id)&&q.l.includes(lv));
+// domande in prova: si trovano solo nell'Allenamento, finche' Massimo non le approva. Con l'indirizzo ?nuove l'Allenamento pesca solo queste.
+// Ora non ce n'e' nessuna: per metterne, scrivere qui i loro codici, per esempio /^cur-(vs-colombo|cs-bond)$/
+const PROVA=/^$/,prove=lv=>DOMANDE.filter(q=>PROVA.test(q.id)&&q.l.includes(lv));
 const curiose=lv=>DOMANDE.filter(q=>q.c&&!DIGEO.test(q.id)&&!PROVA.test(q.id)&&q.l.includes(lv)),geografia=lv=>DOMANDE.filter(q=>!q.r&&(!q.c||DIGEO.test(q.id))&&q.l.includes(lv)&&q.ok.length>7&&!SCOLASTICHE.test(q.id)&&!GEMELLE.test(q.id)),scuola=lv=>DOMANDE.filter(q=>!q.r&&!q.c&&q.l.includes(lv)&&q.ok.length>7&&SCOLASTICHE.test(q.id)&&!GEMELLE.test(q.id)),righe=lv=>DOMANDE.filter(q=>q.r&&q.l.includes(lv)&&CINQUE.includes(q.s));
 const memo={},ultimo=lv=>memo['u'+lv]??=Math.max(0,...Object.keys(PASSATE[lv]||{}).map(Number));
 // un giro intero: i mucchi si mescolano in proporzione, poi si sistemano a cinque a cinque con argomenti diversi finche' si puo'
@@ -38,7 +39,7 @@ export const delGiorno=(n,lv)=>{const f=PASSATE[lv]?.[n];if(f?.every(i=>TUTTE[i]
 const sigla=t=>{let a=5381,b=52711;for(const c of t){a=(a*33^c.codePointAt(0))>>>0;b=(b*31+c.codePointAt(0))>>>0}return(a.toString(36)+b.toString(36)).slice(0,9)};
 export const chiavi=q=>q.r?q.r.map(x=>sigla((q.s>17&&q.s<22?q.s:'')+x[1])):[sigla(q.id)];
 const scorta=lv=>scorta[lv]??=(()=>{const F={};for(const q of DOMANDE)if(q.l.includes(lv)){const f=F[q.s]??={t:q.t,n:q.n,intere:[],righe:[{},{},{},{},{}]};if(!q.r)f.intere.push(q);else{f.t=q.t;f.n=q.n;for(const x of q.r){const o=x[0].split(' ');f.righe[q.liv[q.ok.indexOf(o[0])]][x[1]]=x}}}return F})();
-export function aCaso(lv,visti=[],nuove=false){const eta=new Map(visti.map((k,i)=>[k,i])),da=k=>eta.get(k)??-1,F=scorta(lv),usate=[],C=(a)=>a[Math.floor(Math.random()*a.length)];let ora=visti.length;
+export function aCaso(lv,visti=[],nuove=false){nuove=nuove&&prove(lv).length>4;const eta=new Map(visti.map((k,i)=>[k,i])),da=k=>eta.get(k)??-1,F=scorta(lv),usate=[],C=(a)=>a[Math.floor(Math.random()*a.length)];let ora=visti.length;
  const nuova=q=>da(chiavi(q)[0])<0,riga=(s,x)=>da(sigla((s>17&&s<22?s:'')+x[1]));
  // di una lista prende a caso tra le cose mai viste; se sono finite, tra quelle viste da piu' tempo
  const pesca=(a,e)=>{const m=a.map(x=>[x,e(x)]),n=m.filter(x=>x[1]<0);return(n.length?C(n):C(m.sort((x,y)=>x[1]-y[1]).slice(0,Math.ceil(m.length/4))))[0]};
