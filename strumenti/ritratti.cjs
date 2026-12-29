@@ -4,20 +4,21 @@
 const http=require('http'),fs=require('fs'),path=require('path'),R=path.join(__dirname,'..'),pp=require(path.resolve(process.argv[2],'node_modules/puppeteer-core'));
 const src=fs.readFileSync(R+'/js/volo.js','utf8'),pezzo=(a,b)=>src.slice(src.indexOf(a),src.indexOf(b));
 const sciame=src.split('\n').filter(r=>/^const (sciame|caso)/.test(r)).join('\n');
-const codice=`${sciame.includes('sciame')?sciame:''}\n${pezzo('const MONDI={','const immagini=')}\n${pezzo('const RUMORE=','let gl,C,G')}\nreturn{MONDI,SH}`;
+const codice=`${sciame.includes('sciame')?sciame:''}\n${pezzo('const MONDI={','const luogo=')+pezzo('const SASSI=','const immagini=')}\n${pezzo('const RUMORE=','const TRASPARENTE')}\nreturn{MONDI,SH,SASSI}`;
 const M={html:'text/html',webp:'image/webp'};
 const s=http.createServer((q,r)=>{if(q.url=='/')return r.writeHead(200,{'content-type':'text/html'}),r.end('<!doctype html>');fs.readFile(q.url.startsWith('/nasa/')?path.join(process.argv[3]||'',q.url.slice(6)):R+q.url,(e,d)=>{r.writeHead(e?404:200,{'content-type':M[q.url.split('.').pop()]||''});r.end(d)})}).listen(5056);
 (async()=>{const b=await pp.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,args:['--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist']});
 try{const p=await b.newPage();p.on('console',m=>console.log(m.text()));p.on('pageerror',e=>console.log('ERR',e.message));await p.goto('http://localhost:5056/');
-const o=await p.evaluate(async(codice)=>{const{MONDI,SH}=new Function(codice)();const D=1024,C=document.createElement('canvas');C.width=C.height=D;const gl=C.getContext('webgl2',{alpha:true,preserveDrawingBuffer:true}),P={},T={};
- for(const n of['mondo','foto','luce','stella','bolla']){const p=gl.createProgram();SH[n].forEach((t,i)=>{const o=gl.createShader(i?gl.FRAGMENT_SHADER:gl.VERTEX_SHADER);gl.shaderSource(o,t);gl.compileShader(o);gl.attachShader(p,o)});gl.linkProgram(p);P[n]=p}
+const o=await p.evaluate(async(codice)=>{const{MONDI,SH,SASSI}=new Function(codice)();const D=1024,C=document.createElement('canvas');C.width=C.height=D;const gl=C.getContext('webgl2',{alpha:true,preserveDrawingBuffer:true}),P={},T={};
+ for(const n of['mondo','foto','luce','stella','bolla','sasso']){const p=gl.createProgram();SH[n].forEach((t,i)=>{const o=gl.createShader(i?gl.FRAGMENT_SHADER:gl.VERTEX_SHADER);gl.shaderSource(o,t);gl.compileShader(o);gl.attachShader(p,o)});gl.linkProgram(p);P[n]=p}
  gl.bindVertexArray(gl.createVertexArray());gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.viewport(0,0,D,D);
  const tex=async n=>{if(T[n])return T[n];const i=new Image;i.src=n=='buco'?'/img/buco.webp':'/img/volo/'+n+'.webp';await i.decode();const t=T[n]=gl.createTexture();t.w=i.naturalWidth;gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,i);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);return t};
  let u;const usa=n=>{gl.useProgram(P[n]);u=k=>gl.getUniformLocation(P[n],k)},riq=(x,y,r)=>{gl.uniform4f(u('uP'),x*D,y*D,r*D,r*D);gl.uniform2f(u('uS'),D,D);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)};
  const foto=async(n,x,y,r,a,al,c)=>{const t=await tex(n);usa('foto');gl.bindTexture(gl.TEXTURE_2D,t);gl.uniform4f(u('uI'),Math.cos(a),Math.sin(a),al,1.2);gl.uniform3fv(u('uC'),c);riq(x,y,r*1.2)};
+ const pietra=async(n,x,y,r,a,al,c)=>{if(!SASSI[n])return foto(n,x,y,r,a,al,c);usa('sasso');gl.uniform4f(u('uE'),...SASSI[n]);gl.uniform1f(u('uK'),a);gl.uniform1f(u('uB'),r*D);gl.uniform3fv(u('uC'),c);riq(x,y,r*1.12)};
  const out={},tutte=document.createElement('canvas');tutte.width=960;tutte.height=640;const F=tutte.getContext('2d');F.imageSmoothingQuality='high';let k=0;
  for(const[id,o]of Object.entries(MONDI)){gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
-  if(o.pezzi){const[a,...z]=o.pezzi;let i=0;for(const q of z.filter(q=>q[0]!='eros').slice(0,11)){const g=i*2.4+.5,d=.31+.13*((i*7%5)/5);await foto(q[0],.5+Math.cos(g)*d,.5+Math.sin(g)*d*.9,.028+.022*((i*3%4)/3),i,1,o.tinta);i++}await foto(a[0],.5,.5,.25,a[5],1,o.tinta)}
+  if(o.pezzi){const[a,...z]=o.pezzi;let i=0;for(const q of z.filter(q=>q[0]!='eros').slice(0,11)){const g=i*2.4+.5,d=.31+.13*((i*7%5)/5);await pietra(q[0],.5+Math.cos(g)*d,.5+Math.sin(g)*d*.9,.028+.022*((i*3%4)/3),i,1,o.tinta);i++}await pietra(a[0],.5,.5,.25,a[5],1,o.tinta)}
   else if(o.tipo=='foto')await foto(o.t,.5,.5,id=='centro'?.47:.44,o.ang,o.alta,[1,1,1.02]);
   else if(o.tipo=='luce'){const t=await tex(o.t);usa('luce');gl.bindTexture(gl.TEXTURE_2D,t);gl.uniform2f(u('uI'),1,0);gl.uniform1f(u('uF'),1.15);riq(.5,.5,.5)}
   else if(o.tipo=='stella'){usa('stella');gl.uniform3fv(u('uC'),o.c);gl.uniform1f(u('uK'),Math.max(.34,o.nucleo||.26));gl.uniform1f(u('uT'),4);gl.uniform1f(u('uE'),o.lente||0);gl.uniform1f(u('uF'),1);riq(.5,.5,.5)}
@@ -54,4 +55,4 @@ const o=await p.evaluate(async(codice)=>{const{MONDI,SH}=new Function(codice)();
  {vuota();await foto('voyager',.5,.5,.44,2.2,1,[1.06,.98,.86]);salva('sonda',leggi()[0])}
  {const[e,y]=tela(),i=new Image;i.src='/img/buco.webp';await i.decode();luce(y,256,256,240,'255,170,80',.22);y.globalCompositeOperation='source-over';y.drawImage(i,30,70,270,270);y.drawImage(i,235,205,230,230);salva('fusione',e)}
  out.tutte=tutte.toDataURL('image/webp',.76);console.log(Object.keys(MONDI).join(' '));return out},codice);
-fs.mkdirSync(R+'/img/tappe',{recursive:true});for(const k in o){const d=Buffer.from(o[k].split(',')[1],'base64');fs.writeFileSync(`${R}/img/tappe/${k}.webp`,d);process.stdout.write(k+' '+(d.length>>10)+'K  ')}}finally{await b.close();s.close()}})();
+fs.mkdirSync(R+'/img/tappe',{recursive:true});const SOLO=process.env.SOLO?.split(',');for(const k in o){if(SOLO&&!SOLO.includes(k))continue;const d=Buffer.from(o[k].split(',')[1],'base64');fs.writeFileSync(`${R}/img/tappe/${k}.webp`,d);process.stdout.write(k+' '+(d.length>>10)+'K  ')}}finally{await b.close();s.close()}})();

@@ -1,7 +1,7 @@
 // Il volo del giorno: i punti della sfida decidono fin dove arriva il razzo. Ogni giorno si riparte dalla Terra.
-import*as Volo from'./volo.js?v=89';
-import{SISTEMA,CIELO}from'../dati/tappe.js?v=89';
-import{RACCONTI,TIPI}from'../dati/racconti.js?v=89';
+import*as Volo from'./volo.js?v=90';
+import{SISTEMA,CIELO}from'../dati/tappe.js?v=90';
+import{RACCONTI,TIPI}from'../dati/racconti.js?v=90';
 const AL=9.461e12; // un anno luce in km
 // tutte le tappe: nome, "hai superato...", "sei arrivato...", distanza dalla Terra in km (per i pianeti: circa la più breve possibile), che posto è
 const POSTI={
@@ -87,13 +87,19 @@ const DISI={razzo:RAZZO,terra_:palla('#1d86bd','<path d="M24 30C36 18 48 24 46 3
 const disegno=d=>`<svg viewBox="-4 -4 108 108" fill="none" stroke="${C}" stroke-width="4" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 // le 24 tappe principali stanno in una sola immagine piccola, le altre hanno la loro
 const FOGLIO=['terra',...Object.keys(POSTI).slice(1)];
-export const icona=id=>{const k=FOGLIO.indexOf(/^rampa|^casa/.test(id)?'terra':id);if(k>=0)return`<i class="ritratto" style="background-position:${k%6*20}% ${(k/6|0)*100/3}%"></i>`;const t=/^[sc]\d/.test(id)&&tutte.find(t=>t.id==id);return t?`<i class="ritratto${t.r[0]=='c'?' luce':''}" style="background:url(img/${t.r}.webp?v=89) center/100%"></i>`:disegno(DISI[id])};
+export const icona=id=>{const k=FOGLIO.indexOf(/^rampa|^casa/.test(id)?'terra':id);if(k>=0)return`<i class="ritratto" style="background-position:${k%6*20}% ${(k/6|0)*100/3}%"></i>`;const t=/^[sc]\d/.test(id)&&tutte.find(t=>t.id==id);return t?`<i class="ritratto${t.r[0]=='c'?' luce':''}" style="background:url(img/${t.r}.webp?v=90) center/100%"></i>`:disegno(DISI[id])};
 
 // --- il volo: la scena e' in volo.js, qui si dice solo da dove a dove ---
 const cielo=()=>document.getElementById('volo'),scritta=km=>x=>misura(km(x),3);
 export const ferma=()=>Volo.ferma(cielo());
-// il decollo dal paese scelto: il razzo parte sempre dalla Terra e arriva ai punti di oggi. lancio: {l, voci, scritta, mondo, inquadra}
-export const decolla=(punti,area,arrivato,lancio)=>Volo.vola({V:cielo(),tappe:TAPPE,da:0,fine:posto(punti),testo:scritta(km),area,arrivato,lancio});
+// il decollo dal paese scelto: ogni rarita' ha il suo posto dove il razzo si ferma. lancio: {l, voci, mondo, inquadra}
+export const FERMATE=[['Aeroplani','tra gli aeroplani','10 km','Gli aerei di linea volano qui, sopra quasi tutte le nuvole.','volo/aereo'],['Stazione Spaziale','alla Stazione Spaziale','400 km',POSTI.iss[4],'tappe/iss'],
+ ['Telescopio Hubble','al telescopio Hubble','500 km','Fotografa galassie lontanissime dal 1990, senza l\'aria a sfocare le immagini.','volo/hubble'],['Satelliti della TV','tra i satelliti della TV','36.000 km','Girano insieme alla Terra: per questo le parabole stanno ferme e puntano sempre lo stesso punto.','volo/satellite'],['Luna','sulla Luna','384.400 km',POSTI.luna[4],'tappe/luna']];
+const VICINO=['rampa','iss','hubble','satellite','luna'].map((id,i)=>({id,n:FERMATE[i][0]}));
+export const decolla=(area,arrivato,lancio)=>Volo.vola({V:cielo(),tappe:VICINO,da:0,fine:lancio.l||0,testo:()=>'',area,arrivato,lancio});
+// il viaggio finale: un volo solo dalla Terra, una spinta per risposta. risposte: [{n, l, p, c}] nome del paese, rarita', punti, colore
+export const riassunto=(risposte,area,arrivato)=>{let t=0;const spinte=risposte.map(r=>({...r,x:posto(t+=r.p)}));return Volo.vola({V:cielo(),tappe:TAPPE,da:0,fine:posto(t),testo:scritta(km),area,arrivato,spinte})};
+export const preparaVicino=()=>Volo.prepara(['iss','hubble','satellite','luna']);
 // area(): rettangolo libero dove la scena si sistema quando compare la scheda
 // ruota: {l, voci, da, a, su} fa girare la roulette nella stessa scena, prima della partenza
 // il volo del giorno. da: punti che aveva gia' (il razzo riparte da li'). Riaprendo un risultato (subito) il razzo e' gia' fermo alla tappa
