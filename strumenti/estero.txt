@@ -1748,3 +1748,6 @@
 @ms-navi
 >GRL|Nel 1775, si racconta, trovarono davanti alla Groenlandia una nave ferma da anni nel ghiaccio, con l'equipaggio congelato al suo posto.
 +DNK|GRL|
+@gm-aquiloni
+>BMU|Alle Bermuda gli aquiloni volano il Venerdì Santo. Sono fatti in casa, a sei lati, coloratissimi.
++GBR|BMU|
