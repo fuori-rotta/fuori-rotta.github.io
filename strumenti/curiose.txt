@@ -4805,7 +4805,7 @@
 >CAN|Soprattutto in Québec.
 @al-gracias|parole|t|dove per dire grazie puoi dire "gracias"|Vale dove la lingua è ufficiale o usata dallo stato.|Lo spagnolo è la lingua madre di quasi 500 milioni di persone.|ARG BOL CHL COL CRI CUB DOM ECU ESP *GNQ GTM HND MEX NIC PAN PER PRY SLV URY VEN|mledoze/countries (lingue ufficiali)
 >GNQ|È l'unico paese africano dove lo spagnolo è ufficiale.
-@al-obrigado|parole|t|dove per dire grazie puoi dire "obrigado"|Vale dove la lingua è ufficiale o usata dallo stato.|Lo dicono gli uomini. Le donne dicono "obrigada".|AGO BRA CPV GNB *GNQ MOZ PRT *STP *TLS|mledoze/countries (lingue ufficiali)
+@al-obrigado|parole|t|dove per dire grazie puoi dire "obrigado"|Vale dove la lingua è ufficiale o usata dallo stato.|In portoghese "obrigado" lo dicono gli uomini, le donne dicono "obrigada".|AGO BRA CPV GNB *GNQ MOZ PRT *STP *TLS|mledoze/countries (lingue ufficiali)
 >TLS|È in Asia, vicino all'Australia: era una colonia portoghese.
 >GNQ|È ufficiale dal 2010, ma lo parlano in pochi.
 >STP|Le isole erano disabitate quando arrivarono i portoghesi.
@@ -29538,3 +29538,153 @@
 >SYR|Negli anni Trenta seguì il marito archeologo negli scavi di Chagar Bazar. Ci scrisse un libro allegro: Viaggiare è il mio peccato.
 >IRN|Nel 1931 tornò a casa passando dalla Persia. A Shiraz vide una casa che la colpì, e ci ambientò un racconto.
 >BRB|Ci andò in vacanza. Da quei ricordi nacque un'indagine di Miss Marple ai Caraibi.
+@ft-pasqua|feste|t|dove Pasqua ha un'usanza particolare|Contano le usanze più curiose.|A Pasqua le uova si dipingono, si rompono, si rotolano o si lanciano. E in certi posti arrivano perfino l'acqua e il fuoco.|ITA ESP FRA BEL NLD DEU GBR IRL POL CZE SVK HUN SWE FIN NOR DNK GRC BGR UKR RUS USA AUS PHL HRV *SVN *ROU *LBN *EGY *ETH *ERI *JAM *CYP *GTM *HND *ECU *MEX *BIH *MNE *SRB *KOS|Wikipedia (Easter traditions, Holy Week, Easter egg)
+>ITA|A Firenze una finta colomba corre su un filo dentro il duomo, esce e accende un carro pieno di fuochi d'artificio. È lo Scoppio del carro.
+>ESP|Nella Settimana Santa le città si riempiono di processioni. Le statue sono portate a spalla da uomini con lunghi cappucci a punta.
+>FRA|Prima di Pasqua le campane tacciono. Ai bambini si racconta che sono volate a Roma, e che tornano portando le uova.
+>BEL|Le campane smettono di suonare perché, si dice, sono partite per Roma. Tornano la mattina di Pasqua e lasciano cadere le uova.
+>NLD|Si dice che le campane volino a Roma e tornino con le uova. Nelle campagne dell'Est, la sera di Pasqua, si accendono grandi falò.
+>DEU|Al Nord, al tramonto del sabato santo, si accendono i falò di Pasqua. E le uova colorate si appendono agli alberi e sui pozzi.
+>GBR|In Scozia e nel Nord dell'Inghilterra i bambini fanno rotolare le uova giù dalle colline. Le uova sono decorate.
+>IRL|I bambini facevano una festa tutta loro, con uova sode, pane e dolci. Poi si facevano rotolare le uova giù da una collina.
+>POL|Il lunedì di Pasqua ci si tira l'acqua per tutto il giorno. Si chiama Śmigus-dyngus, ed è una vera battaglia.
+>CZE|Il lunedì di Pasqua gli uomini danno colpetti alle donne con una frusta di rami di salice intrecciati. In cambio ricevono un uovo colorato.
+>SVK|Il lunedì di Pasqua gli uomini bagnano le donne con acqua fredda e le toccano con una frusta di salice. Si chiama korbáč.
+>HUN|È il "lunedì dell'annaffiata". Gli uomini spruzzano acqua o profumo sulle donne, e ricevono in cambio un uovo.
+>SWE|I bambini si vestono da streghe e vanno di casa in casa a chiedere dolci. In cambio regalano disegni e biglietti fatti da loro.
+>FIN|I bambini bussano alle porte vestiti da streghe, con rami di salice decorati. E si mangia il mämmi, un dolce scuro di segale.
+>NOR|A Pasqua si leggono libri gialli. Le televisioni trasmettono solo delitti e detective, e i misteri finiscono anche sui cartoni del latte.
+>DNK|Si manda una lettera di carta ritagliata, con dei puntini al posto del nome. Chi indovina il mittente vince un uovo di cioccolato.
+>GRC|Le uova si tingono di rosso il giovedì santo. Poi ci si sfida, uovo contro uovo: chi resta con il suo intero avrà fortuna.
+>BGR|Ci si sfida battendo le uova una contro l'altra. Chi resta con l'ultimo uovo intero si chiama borak, cioè "lottatore".
+>UKR|Le uova sono piccole opere d'arte, disegnate con la cera. Si chiamano pysanky, e a Kolomyia c'è un museo a forma di uovo.
+>RUS|Nel 1885 lo zar regalò alla moglie il primo uovo di Fabergé. Era un gioiello, con una gallina d'oro nascosta dentro.
+>USA|Il lunedì di Pasqua, nel giardino della Casa Bianca, i bambini spingono le uova sull'erba con un cucchiaio. È una gara.
+>AUS|Al posto del coniglio porta le uova un bilby, un animaletto dalle orecchie lunghe che rischia di sparire. I conigli qui fanno danni.
+>PHL|Il Venerdì santo, a nord di Manila, alcuni penitenti si fanno inchiodare davvero a una croce. Succede nella provincia di Pampanga.
+>HRV|Pane, prosciutto e uova colorate finiscono in un cesto coperto da un panno. Si porta in chiesa a farlo benedire.
+>SVN|Si porta in chiesa un cesto con uova, prosciutto, rafano e potica. Quest'ultima è un dolce arrotolato con le noci.
+>ROU|A Pasqua ci si sfida con le uova colorate, una contro l'altra. Chi rimane con il suo intero sarà fortunato.
+>LBN|Le uova dipinte decorano la casa. La mattina di Pasqua i bambini le fanno "combattere", e poi le mangiano.
+>EGY|Il lunedì dopo la Pasqua copta è festa per tutti, anche per i musulmani. Si mangia all'aperto pesce salato, come ai tempi dei faraoni.
+>ETH|Prima di Pasqua si digiuna per 55 giorni, senza carne, latte né uova. Si torna dalla messa alle tre di notte e finalmente si mangia.
+>ERI|Pasqua si chiama Fasika. Arriva dopo 55 giorni senza carne né latte, e la messa dura fino a notte fonda.
+>JAM|Si mangia un dolce speziato con l'uvetta, insieme a una fetta di formaggio. E qualcuno getta aglio per terra, perché porta fortuna.
+>CYP|Si accendono grandi falò e ci si brucia un pupazzo di Giuda. I ragazzi fanno a gara a chi raccoglie più legna.
+>GTM|Nelle strade di Antigua si fanno tappeti coloratissimi, che la processione poi calpesta. Le statue le portano uomini vestiti di viola.
+>HND|A Comayagua, nella notte del Venerdì santo, le strade si coprono di tappeti colorati. Al mattino la processione ci passa sopra.
+>ECU|Si mangia la fanesca, una zuppa densa con tanti tipi di legumi e il merluzzo. Si prepara solo nella Settimana Santa.
+>MEX|A Pasqua si fanno esplodere con i petardi dei pupazzi di Giuda. Spesso sono di cartapesta e hanno la faccia di un diavolo.
+>BIH|È usanza saltare sopra il fuoco. E in chiesa si porta a benedire un cesto con pane, uova colorate e prosciutto.
+>MNE|A Pasqua si salta sopra il fuoco. È un'usanza che c'è anche nei paesi vicini.
+>SRB|È usanza saltare sopra il fuoco. E con le uova colorate ci si sfida: vince chi ha il guscio più duro.
+>KOS|A Pasqua si salta sopra le fiamme. Lo fanno anche in Serbia, Bosnia e Montenegro.
+@ft-ultimo|feste|t|dove l'ultimo dell'anno ha un'usanza particolare|Contano le usanze più curiose.|Per portare fortuna all'anno nuovo la gente fa di tutto: salta, brucia pupazzi, corre con una valigia o indossa mutande colorate.|ITA ESP GBR DNK NLD DEU FIN GRC JPN USA RUS BRA PHL AUT SWE PRT MEX *EST *HUN *IRL *POL *ROU *UKR *KOR *TWN *CRI *SLV *CHL *VEN *ARG *ECU *URY *SUR *BHS *AUS|Wikipedia (New Year's Eve)
+>ITA|La sera del 31 si indossa qualcosa di rosso, spesso la biancheria. Un tempo, al Sud, si buttavano dalla finestra le cose vecchie.
+>ESP|A mezzanotte si mangiano dodici chicchi d'uva, uno per ogni rintocco. Nel 1909 l'usanza la spinsero i coltivatori: avevano troppa uva.
+>GBR|In Scozia conta chi entra per primo in casa dopo mezzanotte. Meglio se è alto, moro e con un pezzo di carbone in mano.
+>DNK|Poco prima di mezzanotte si sale su una sedia o sul divano. Al primo rintocco si salta giù, dentro l'anno nuovo.
+>NLD|Si mangiano gli oliebollen, frittelle rotonde. In campagna si fa esplodere un bidone del latte per lanciarne via il coperchio.
+>DEU|Ogni anno la televisione trasmette lo stesso sketch inglese, Dinner for One. È del 1963, dura 18 minuti ed è recitato in inglese.
+>FIN|Si scioglie un pezzetto di stagno e lo si getta nell'acqua fredda. Dalla forma che prende si legge il futuro. Il più grande pesava 41 chili.
+>GRC|A mezzanotte si taglia la vasilopita, una torta con una moneta nascosta. Chi la trova nella sua fetta avrà fortuna tutto l'anno.
+>JPN|Le campane dei templi suonano 108 volte. Sono i 108 desideri che, secondo i buddisti, fanno soffrire gli uomini.
+>USA|A New York una sfera luminosa scende lungo un palo negli ultimi secondi dell'anno. A Times Square succede dal 1907.
+>RUS|Davanti alla tivù si aspettano i rintocchi del Cremlino. E ogni anno si rivede lo stesso film, L'ironia del destino.
+>BRA|Ci si veste di bianco, perché porta fortuna. A Rio più di un milione di persone va sulla spiaggia di Copacabana.
+>PHL|In tavola ci sono dodici frutti rotondi, perché il tondo ricorda i soldi. A mezzanotte i bambini saltano per diventare più alti.
+>AUT|Si regalano maialini di marzapane, che portano fortuna. E a mezzanotte la radio trasmette il valzer Sul bel Danubio blu.
+>SWE|Ogni anno la televisione trasmette lo stesso sketch inglese del 1963, Dinner for One. È la cena di una signora con quattro amici immaginari.
+>PRT|A mezzanotte si mangiano dodici uvette, una per ogni mese. E a ogni uvetta si esprime un desiderio.
+>MEX|Il colore delle decorazioni è un desiderio: rosso per l'amore, giallo per il lavoro, verde per i soldi, bianco per la salute.
+>EST|Porta bene mangiare sette, nove o dodici volte in una sera. Si dice che a ogni pasto si guadagni la forza di un uomo in più.
+>HUN|Un tempo si credeva che in questa notte gli animali parlassero. E con le bucce di cipolla e il sale si indovinava il tempo dell'anno.
+>IRL|Si faceva una gran cena, per non avere fame nell'anno nuovo. E dalla casa non doveva uscire niente, nemmeno un po' di cibo.
+>POL|A Sławatycze gli uomini girano per le strade con barbe lunghissime. È un paesino al confine con la Bielorussia.
+>ROU|I bambini vanno di casa in casa a cantare gli auguri. Una delle canzoni parla di un piccolo aratro: Plugușorul.
+>UKR|Con l'anno nuovo arriva Malanka. Ci si maschera da capra, da diavolo o da vecchi, e si va di casa in casa a portare fortuna.
+>KOR|A Seul, a mezzanotte, la grande campana di Bosingak suona 33 volte. Migliaia di persone vanno a sentirla.
+>TWN|Dal 2023, a mezzanotte, tanta gente si trova in un parco di Taipei per piangere insieme. Rifanno la scena finale di un film.
+>CRI|A mezzanotte si corre in strada con una valigia. Serve ad avere un anno pieno di viaggi.
+>SLV|Si bruciano pupazzi grandi come persone, con dentro tutto il brutto dell'anno. I più coraggiosi ci saltano sopra dodici volte.
+>CHL|Chi vuole viaggiare va in giro con una valigia in mano. Chi vuole fortuna indossa mutande gialle.
+>VEN|Per avere fortuna ci si mette la biancheria gialla. E a mezzanotte, in casa, si canta l'inno nazionale.
+>ARG|A La Plata i quartieri costruiscono bamboloni giganti di carta e legno. Dopo mezzanotte li bruciano tutti.
+>ECU|Gli uomini si travestono da vedove dell'anno vecchio. Ballano per strada e chiedono monete alle auto per farle passare.
+>URY|A Montevideo gli impiegati strappano i calendari e li buttano dalle finestre. Poi, al mercato del porto, ci si tira acqua e sidro.
+>SUR|Nelle strade si stendono nastri di petardi rossi. I negozi fanno a gara a chi ha il più lungo.
+>BHS|A Capodanno c'è il Junkanoo, una sfilata con tamburi, campanacci e costumi coloratissimi.
+>AUS|A Cameron Corner si incontrano tre stati con tre orari diversi. Così al pub si festeggia Capodanno tre volte in una sera.
+@vs-twain|genio|a|dove è stato Mark Twain, lo scrittore di Tom Sawyer|Contano i suoi viaggi, dal 1866 in poi.|Girò mezzo mondo e ci scrisse sopra libri pieni di battute. A 60 anni, per pagare i debiti, fece il giro del mondo tenendo conferenze.|USA GBR FRA ITA DEU CHE AUT ESP GRC TUR EGY ISR IND AUS NZL CAN BEL NLD IRL ZAF CUB *VAT *PRT *MAR *UKR *SYR *LBN *PAK *LKA *FJI *MUS *MOZ *SWE *HUN *CZE *NIC *PAN *JAM *BHS|Mark Twain, The Innocents Abroad, A Tramp Abroad, Following the Equator; Wikipedia; twainsgeography.com
+>USA|Nacque nel 1835, quando passò la cometa di Halley. Disse che se ne sarebbe andato con lei: morì nel 1910, un giorno dopo il suo ritorno.
+>GBR|Nel 1907 l'Università di Oxford gli diede una laurea ad honorem. E pensare che aveva lasciato la scuola da ragazzino.
+>FRA|A Parigi parlava francese e lo guardavano stupiti. "Non siamo mai riusciti a far capire a quegli idioti la loro lingua", scrisse.
+>ITA|A Genova la guida mostrava orgogliosa una lettera di Cristoforo Colombo. Lui e gli amici, serissimi, chiedevano: "È morto?".
+>DEU|Nel 1878 studiò il tedesco a Heidelberg. Poi scrisse un saggio famoso su quanto fosse terribile quella lingua.
+>CHE|Racconta di essersi seduto su un ghiacciaio per farsi portare a valle, perché i ghiacciai si muovono. Aspettò fino a sera.
+>AUT|Visse a Vienna dal 1897 al 1899. La figlia Clara voleva studiare il pianoforte con un grande maestro.
+>ESP|Nel 1867 la nave era in quarantena. Lui e tre amici la evitarono di nascosto, e passarono sette giorni in Andalusia.
+>GRC|Ad Atene la nave era in quarantena. Lui scese di nascosto, di notte, rubò un po' d'uva e vide il Partenone alla luce della luna.
+>TUR|A Istanbul trovò i cani più pigri del mondo: dormivano in strada e le pecore li scavalcavano. E il caffè gli sembrò orribile.
+>EGY|Sulla piramide di Cheope un uomo gli fece una proposta. Per un dollaro sarebbe corso in cima a quella accanto e tornato, in nove minuti.
+>ISR|Sul lago di Galilea un barcaiolo chiese otto dollari. Il gruppo cercò di trattare, e la barca se ne andò senza di loro.
+>IND|Scese dall'Himalaya su un carrello senza motore, per 56 chilometri di binari. Scrisse che era stato il giorno più bello della sua vita.
+>AUS|Allo zoo di Adelaide vide un kookaburra, l'uccello che ride. Rideva come un pazzo, scrisse, e sembrava proprio una risata umana.
+>NZL|Nel 1895 passò quattro giorni a Christchurch. Scrisse, scherzando, che gli avevano regalato un ornitorinco e lo stava addomesticando.
+>CAN|Nel 1883 andò a Ottawa per proteggere i diritti dei suoi libri. Gli editori di Toronto li stampavano senza pagarlo.
+>BEL|Nel luglio 1879 passò da Bruxelles e Anversa con la famiglia. Tornavano dal lungo viaggio raccontato in Vagabondo in Europa.
+>NLD|Nel luglio 1879 visitò Rotterdam, Amsterdam e L'Aia. Nel suo libro scherza e dice di averla girata a piedi.
+>IRL|Nel 1873 arrivò a Belfast con la famiglia, dopo una traversata con il mare grosso. Stettero male tutti tranne lui.
+>ZAF|Ci arrivò nel 1896. In un albergo di Durban passava il tempo a guardare un camaleonte, con la lingua "come un cucchiaino".
+>CUB|Ci arrivò nel 1902 sul panfilo di un amico milionario. Girarono intorno all'isola, da L'Avana a Santiago.
+>VAT|Nel 1867 la basilica di San Pietro lo deluse: da fuori gli sembrava piccola. Solo dentro capì quanto era grande.
+>PRT|Alle Azzorre un compagno offrì la cena e il conto fu di 21.700 reis. Credette di essere rovinato, ma erano 21 dollari e 70.
+>MAR|Tangeri gli sembrò bella per un giorno, poi una prigione. Per i criminali peggiori propose una pena: fare il console lì.
+>UKR|Nel 1867 andò a Odessa, e gli sembrò una città americana. A Yalta, invece, incontrò lo zar.
+>SYR|Damasco, vista dalla collina, gli sembrò il quadro più bello del mondo. Poi ci entrò, e consigliò a tutti di restare fuori.
+>LBN|Gli mostrarono la tomba di Noè: era lunga 64 metri. "Doveva fare un'ombra come un parafulmine", scrisse.
+>PAK|A Lahore il vicegovernatore gli prestò un elefante. Lui ci girò tranquillo per le strade, mentre i cavalli scappavano.
+>LKA|A Colombo, nel 1896, restò incantato dai vestiti di seta della gente. Al confronto quelli europei gli sembravano brutti.
+>FJI|Nel 1895 la sua nave si fermò a Suva. Trovò il porto blu e verde "perfetto come un quadro".
+>MUS|Qui raccolse una battuta famosa: "Prima fu creata Mauritius, e poi il paradiso. E il paradiso fu copiato da Mauritius".
+>MOZ|Ci passò in nave nel maggio 1896. La baia di Maputo, scrisse, poteva contenere tutte le navi del mondo.
+>SWE|Nel 1899 passò l'estate a Sanna, in riva a un lago. Era la clinica di un medico svedese che curava la figlia Jean.
+>HUN|Andò a Budapest nel marzo 1899, per una festa dei giornalisti. Per l'occasione scrisse un discorso in un tedesco tutto suo.
+>CZE|Nel 1891 andò alle terme di Marienbad. La chiamò "la fabbrica della salute".
+>NIC|Nel 1866, per andare dalla California a New York, attraversò il Nicaragua. A bordo delle navi c'era il colera.
+>PAN|Prima del canale, per andare da una costa all'altra dell'America, si passava da qui via terra. Lo fece anche lui.
+>JAM|Ci arrivò nel marzo 1902, sul panfilo di un amico milionario. Si fermarono a Kingston.
+>BHS|Nel 1902 passò da Nassau in crociera, sul panfilo di un amico milionario del petrolio.
+@ms-forma|strano|t|dove c'è un edificio dalla forma assurda|Scarpe, animali, frutti, astronavi: contano i più famosi.|Certi architetti non si accontentano di quattro muri. Così esistono case a forma di scarpa, di elefante, di ananas e perfino di gabinetto.|USA CAN AUS CHN DEU ESP POL NLD GBR IND THA JPN BRA BEL ARE DNK AUT KOR *TWN *IDN *VNM *LKA *SGP *QAT *PAK *KAZ *AZE *GEO *UKR *ZAF *NZL *MEX|Wikipedia (Novelty architecture)
+>USA|Lucy è un elefante di sei piani, costruito nel 1881 su una spiaggia. È stata ristorante, ufficio, casa e osteria.
+>CAN|A Montréal c'è un ristorante a forma di arancia, alto tre piani. Vende una bibita all'arancia, naturalmente.
+>AUS|Nel Queensland c'è un ananas alto 16 metri, a due piani. È così amato che è un monumento protetto.
+>CHN|A Manzhouli, vicino alla Russia, c'è un albergo a forma di matrioska. E a Huzhou ce n'è uno a forma di ciambella.
+>DEU|Vicino a Karlsruhe c'è un asilo a forma di gatto. A Monaco, invece, la sede della BMW sembra il motore di un'auto, con quattro cilindri.
+>ESP|A Valencia c'è un cinema a forma di occhio gigante. La palpebra si apre davvero, e sotto l'acqua fa da specchio.
+>POL|A Szymbark c'è una casa a testa in giù. A Sopot un'altra è tutta storta, come disegnata in un libro di fiabe.
+>NLD|A Den Bosch c'è un quartiere di case rotonde come palle. A Eindhoven un grande edificio sembra un disco volante appena atterrato.
+>GBR|In Scozia un conte fece mettere in cima a un padiglione un enorme ananas di pietra. Nel Settecento era un frutto rarissimo, da ricchi.
+>IND|A Hyderabad l'ufficio che si occupa della pesca ha la forma di un pesce. A Delhi c'è un tempio a forma di fiore di loto.
+>THA|A Bangkok tre grattacieli uniti formano un elefante, con occhi, zanne e coda. Dentro ci sono uffici, negozi e case.
+>JPN|A Okinawa c'è un ristorante a forma di barile. E a Osaka una torre del 1970 ha più facce, davanti e dietro.
+>BRA|A Curitiba il museo d'arte ha la forma di un occhio. A Niterói, invece, un altro museo sembra un disco volante su uno scoglio.
+>BEL|L'Atomium di Bruxelles è un cristallo di ferro ingrandito 165 miliardi di volte. Nella sfera in cima c'è un ristorante.
+>ARE|A Dubai c'è un albergo a forma di vela, su un'isola artificiale. E ad Abu Dhabi un palazzo rotondo come una moneta in piedi.
+>DNK|Vicino a Copenaghen c'è una bottiglia di birra alta 26 metri. È del 1888, e dentro aveva il primo ascensore del paese.
+>AUT|In Tirolo il museo dei cristalli Swarovski ha la forma di un gigante. Dentro ci sono le "camere delle meraviglie".
+>KOR|A Suwon un sindaco si fece costruire una casa a forma di gabinetto. Voleva bagni pubblici migliori: oggi è un museo.
+>TWN|A Budai c'è una scarpa col tacco di vetro azzurro, alta quasi 18 metri. Ci si va a sposarsi, ma non è una vera chiesa.
+>IDN|A Giava c'è una casa di preghiera a forma di gallina. In realtà chi l'ha costruita voleva fare una colomba.
+>VNM|A Da Lat c'è un albergo che sembra un albero gigante, pieno di grotte e ragnatele. Ogni camera ha un animale: la tigre ha gli occhi rossi.
+>LKA|A Colombo c'è una torre alta più di 350 metri a forma di fiore di loto. È diventata il simbolo della città.
+>SGP|Il teatro sulla baia lo chiamano "il durian", come il frutto puzzolente pieno di spine. L'architetto non ci aveva pensato.
+>QAT|C'è uno stadio dei Mondiali a forma di tenda e un altro a forma di berretto. E il museo sembra una rosa del deserto.
+>PAK|A Islamabad la grande moschea non ha cupola. Ha la forma di una tenda dei beduini, con otto lati di cemento.
+>KAZ|Ad Astana c'è una tenda gigante trasparente. Dentro ci sono negozi, un minigolf e perfino una spiaggia, anche d'inverno.
+>AZE|A Baku il museo dei tappeti ha la forma di un tappeto arrotolato. L'ha disegnato un architetto austriaco.
+>GEO|A Batumi, sul mar Nero, c'è una Casa Bianca a testa in giù. Lì vicino ci sono anche un'Acropoli e un faro finti.
+>UKR|A Kolomyia c'è un museo a forma di uovo di Pasqua dipinto, alto 14 metri. Dentro ci sono più di diecimila uova decorate.
+>ZAF|A Bathurst c'è un ananas alto 17 metri, in mezzo ai campi di ananas. Dentro c'è un museo dedicato al frutto.
+>NZL|A Tīrau l'ufficio turistico è un cane gigante di lamiera. Accanto ci sono una pecora e un montone, sempre di lamiera.
+>MEX|Vicino a Città del Messico c'è una casa ispirata a un guscio di nocciolina. Sono due stanze ovali unite da un passaggio stretto e buio.

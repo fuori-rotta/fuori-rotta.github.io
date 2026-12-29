@@ -1756,3 +1756,6 @@
 +NLD|CUW|
 @ft-uva
 >PRI|A Porto Rico si mangiano dodici chicchi d'uva a mezzanotte. Qualcuno butta anche un secchio d'acqua in strada, per mandare via la sfortuna.
+@ft-ultimo
+>HKG|Per vent'anni una mela luminosa è scesa lungo un palazzo a mezzanotte. Imitava la sfera di Times Square, a New York.
++CHN|HKG|
