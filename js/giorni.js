@@ -1,6 +1,6 @@
 // Quali domande escono in ogni giorno: uguali per tutti, si cambia a mezzanotte ora italiana. Usato dalla pagina e da strumenti/congela.cjs.
-import{DOMANDE}from'../dati/paesi.js?v=60';
-import*as VE from'../dati/passate.js?v=60';
+import{DOMANDE}from'../dati/paesi.js?v=61';
+import*as VE from'../dati/passate.js?v=61';
 export const INIZIO=Date.UTC(2026,11,25);
 export const oggi=()=>{const[a,m,g]=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()).split('-').map(Number);return Math.max(1,Math.round((Date.UTC(a,m-1,g)-INIZIO)/864e5)+1)};
 const caso=s=>()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
@@ -11,7 +11,7 @@ export const TUTTE=Object.fromEntries([...DOMANDE,...(VE.VECCHIE||[])].map(q=>[q
 const CINQUE=[18,19,20,21,22,23,25],SCOLASTICHE=/^((come|popo|mena|piup|piua|clett|nord|sud|p5|p510|p1|p20|p40|medio|vuoto|c1|c5|linspa|lineng|linfra|linara|colgiallo|colblu|colnero|colverde|iniS|capB|lin)-|(lat41|lat40e|vuoto|a1k|p1|p02|p005)$)/;
 // vecchie domande che ora hanno la gemella tra le curiose: restano solo nelle spedizioni
 // e il volo del 29/12/2026: la sua rotta vera e' troppo lontana da quella che ci si immagina
-const GEMELLE=/^cur-vo-dubai-vladivostok$|(LEONIINLIBERTA|TIGRIINLIBERTA|GIRAFFEINLIBERTA|RENNEOCARIBU|PINGUINIINLIBERTA|VINTOLEUROVISION|IMPEROROMANO)[A-Z]{3}$/;
+const GEMELLE=/^cur-(vo-dubai-vladivostok|li-mostri)$|(LEONIINLIBERTA|TIGRIINLIBERTA|GIRAFFEINLIBERTA|RENNEOCARIBU|PINGUINIINLIBERTA|VINTOLEUROVISION|IMPEROROMANO)[A-Z]{3}$/;
 // Le spedizioni (dal 29/12/2026): cinque domande quasi tutte con tante risposte giuste, circa sette curiose ogni tre di geografia.
 // Un giorno su quattro una lascia il posto a una a cinque righe (bandiere, forme, indizi).
 // Il mucchio gira tutto prima di ripetersi; in fondo ci sono le domande piu' scolastiche e quelle gia' uscite nei giorni fissati (PASSATE).
@@ -20,7 +20,7 @@ const DIGEO=/^cur-(vo|di|tr|pa|me|fr|zo|ci|pw|cw|le)-/;
 // domande in prova: si trovano solo nell'Allenamento, finche' Massimo non le approva. Con l'indirizzo ?nuove l'Allenamento pesca solo queste.
 // Ora non ce n'e' nessuna: per metterne, scrivere qui i loro codici, per esempio /^cur-(vs-colombo|cs-bond)$/
 const PROVA=/^$/,prove=lv=>DOMANDE.filter(q=>PROVA.test(q.id)&&q.l.includes(lv));
-const curiose=lv=>DOMANDE.filter(q=>q.c&&!DIGEO.test(q.id)&&!PROVA.test(q.id)&&q.l.includes(lv)),geografia=lv=>DOMANDE.filter(q=>!q.r&&(!q.c||DIGEO.test(q.id))&&q.l.includes(lv)&&q.ok.length>7&&!SCOLASTICHE.test(q.id)&&!GEMELLE.test(q.id)),scuola=lv=>DOMANDE.filter(q=>!q.r&&!q.c&&q.l.includes(lv)&&q.ok.length>7&&SCOLASTICHE.test(q.id)&&!GEMELLE.test(q.id)),righe=lv=>DOMANDE.filter(q=>q.r&&q.l.includes(lv)&&CINQUE.includes(q.s));
+const curiose=lv=>DOMANDE.filter(q=>q.c&&!DIGEO.test(q.id)&&!PROVA.test(q.id)&&!GEMELLE.test(q.id)&&q.l.includes(lv)),geografia=lv=>DOMANDE.filter(q=>!q.r&&(!q.c||DIGEO.test(q.id))&&q.l.includes(lv)&&q.ok.length>7&&!SCOLASTICHE.test(q.id)&&!GEMELLE.test(q.id)),scuola=lv=>DOMANDE.filter(q=>!q.r&&!q.c&&q.l.includes(lv)&&q.ok.length>7&&SCOLASTICHE.test(q.id)&&!GEMELLE.test(q.id)),righe=lv=>DOMANDE.filter(q=>q.r&&q.l.includes(lv)&&CINQUE.includes(q.s));
 const memo={},ultimo=lv=>memo['u'+lv]??=Math.max(0,...Object.keys(PASSATE[lv]||{}).map(Number));
 // un giro intero: i mucchi si mescolano in proporzione, poi si sistemano a cinque a cinque con argomenti diversi finche' si puo'
 const giro=(lv,nome)=>memo[lv+nome]??=(()=>{const usate=new Set(Object.values(PASSATE[lv]||{}).flat()),r=caso(lv.charCodeAt(0)*131+nome.charCodeAt(0)*7919),m=f=>mescola(f(lv).filter(q=>!usate.has(q.id)),r);

@@ -1694,3 +1694,38 @@
 @lg-voto
 >PCN|Ci vivono circa quaranta persone, e per legge devono votare tutti gli adulti.
 +GBR|PCN|
+@vs-cook
+>PYF|A Tahiti il capitano Cook andò nel 1769 per guardare Venere passare davanti al Sole. Era la vera ragione ufficiale del viaggio.
+>NCL|Il capitano Cook fu il primo europeo ad arrivarci, nel 1774. Le montagne gli ricordavano la Scozia, che in latino è Caledonia.
+>ATF|Il capitano Cook ci passò il Natale del 1776. Erano isole così spoglie che pensò di chiamarle "della Desolazione".
++FRA|PYF|
+@lg-franco
+>PYF NCL WLF|Qui il franco esiste ancora: è il franco del Pacifico, con banconote piene di pesci e tartarughe.
++FRA|NCL|
+@ft-epifania
+>PRI|I regali li portano i Re Magi. La sera prima i bambini riempiono una scatola d'erba, per i cammelli.
+>VIR|Il 6 gennaio è festa: si chiama giorno dei Tre Re, e a St. Croix chiude il Carnevale.
++USA|PRI|
+@ft-immacolata
+>GUM|L'8 dicembre è festa per la patrona dell'isola, la Madonna di Camarin. La statua, si racconta, arrivò dal mare scortata da due granchi.
+>MAC|L'8 dicembre è festa: è uno dei ricordi lasciati dai portoghesi, che restarono qui più di 400 anni.
++USA|GUM|
++CHN|MAC|
+@ft-schiavitu
+>AIA|La fine della schiavitù si festeggia il primo lunedì d'agosto, con le barche a vela: qui è lo sport nazionale.
+>BMU|La fine della schiavitù si festeggia con due giorni di cricket, la Cup Match. Si ferma tutta l'isola.
+>VGB CYM MSR TCA|Tra maggio e agosto un giorno di festa ricorda la fine della schiavitù nelle colonie inglesi.
++GBR|BMU|
+@ft-buddha
+>HKG|Il compleanno di Buddha è festa. Sull'isola di Cheung Chau, negli stessi giorni, ci si arrampica su una torre coperta di panini.
+>MAC|Il compleanno di Buddha è festa, e per le strade si balla con un drago di legno, tra i pescatori ubriachi.
++CHN|HKG|
+@lg-dollaro
+>CYM|Ha un dollaro tutto suo, e vale più di quello americano.
+>BMU|Ha un dollaro tutto suo. Le banconote sono in verticale, piene di pesci, uccelli e farfalle.
+>AIA MSR|Si usa il dollaro dei Caraibi orientali, lo stesso di altre isole vicine.
+>VGB TCA|È un territorio britannico, ma si paga in dollari americani.
+>PCN|Si usa il dollaro neozelandese, anche se è un territorio britannico.
+>HKG|Il dollaro di Hong Kong vale sempre quasi uguale rispetto a quello americano. Le banconote le stampano tre banche diverse, con disegni diversi.
++GBR|CYM|
++CHN|HKG|

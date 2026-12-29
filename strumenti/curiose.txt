@@ -25949,3 +25949,1105 @@
 >GRC|Ad Atene si corre tra le colonne dell'Acropoli e si saltano le scalinate del teatro antico.
 >ITA|A Roma si gira dentro il Colosseo e intorno alla Fontana di Trevi. La pista si chiama Rome Avanti.
 >ESP|A Madrid si passa dal museo del Prado, dal parco del Retiro e dentro lo stadio di calcio.
+@vs-earhart|storia|t|dove fece tappa l'aviatrice Amelia Earhart nel suo giro del mondo|Era il 1937. Valgono i paesi di oggi.|Nel 1937 Amelia Earhart provò a fare il giro del mondo in aereo lungo l'equatore. Sparì nel Pacifico quando mancavano tre voli alla fine.|USA *VEN *SUR BRA SEN *MLI *TCD *SDN *ERI PAK IND *MMR THA SGP IDN AUS *PNG|Wikipedia, Amelia Earhart
+>USA|Amelia Earhart partì dalla California e lasciò gli Stati Uniti da Miami, il 1° giugno 1937. Con lei c'era solo il navigatore, Fred Noonan.
+>VEN|Amelia Earhart atterrò a Caripito, tra la giungla e i pozzi di petrolio. Era la sua prima sosta in Sud America.
+>SUR|Il 3 giugno 1937 Amelia Earhart arrivò a Paramaribo. Il giorno dopo ripartì per il Brasile, con quasi duemila chilometri da fare in un colpo solo.
+>BRA|Da Natal, il punto del Brasile più vicino all'Africa, Amelia Earhart partì per attraversare l'Atlantico. Era il 7 giugno 1937.
+>SEN|Dopo l'Atlantico Amelia Earhart toccò terra a Saint-Louis, non a Dakar come previsto. Ci andò il giorno dopo: era a soli 160 chilometri.
+>MLI|Amelia Earhart si fermò a Gao, sul fiume Niger, ai bordi del Sahara. Era il 10 giugno 1937.
+>TCD|Amelia Earhart fece tappa a Fort-Lamy, che oggi si chiama N'Djamena ed è la capitale. Attraversò tutta l'Africa in otto giorni.
+>SDN|Amelia Earhart si fermò a El Fasher e poi a Khartum, dove il Nilo Bianco incontra il Nilo Azzurro. Poi via, verso il Mar Rosso.
+>ERI|Amelia Earhart si fermò a Massaua e ad Assab. Da qui volò fino a Karachi senza scalo: nessuno era mai andato dal Mar Rosso all'India in un volo solo.
+>PAK|Amelia Earhart atterrò a Karachi il 15 giugno 1937, dopo più di 2.600 chilometri senza scalo dal Mar Rosso. Era un primato.
+>IND|Amelia Earhart arrivò a Calcutta nella stagione dei monsoni. Il giorno dopo ripartì subito, prima che la pioggia bloccasse la pista.
+>MMR|Sopra la Birmania Amelia Earhart trovò un monsone così forte che la pioggia staccava la vernice dalle ali. Volò quasi alla cieca fino a Rangoon.
+>THA|Amelia Earhart passò da Bangkok il 20 giugno 1937. Lo stesso giorno era già a Singapore.
+>SGP|Amelia Earhart atterrò a Singapore il 20 giugno 1937. Il giorno dopo ripartì verso l'isola di Giava.
+>IDN|A Bandung Amelia Earhart restò ferma per giorni, tra il monsone, un guasto e una brutta dissenteria. Mancava poco alla fine.
+>AUS|A Darwin Amelia Earhart fece riparare la radio e spedì a casa i paracadute. Sopra il Pacifico, pensava, non sarebbero serviti.
+>PNG|Da Lae, il 2 luglio 1937, Amelia Earhart decollò verso un'isoletta in mezzo al Pacifico. Non arrivò mai, e nessuno sa ancora che fine abbia fatto.
+<GBR|Amelia Earhart atterrò da queste parti nel 1932, quando attraversò l'Atlantico da sola. Nel giro del mondo del 1937, invece, non passò dall'Europa.
+@vs-solare|genio|t|dove è atterrato l'aereo solare che ha fatto il giro del mondo|Solar Impulse 2, tra il 2015 e il 2016.|Solar Impulse 2 ha fatto il giro del mondo tra il 2015 e il 2016 senza una goccia di carburante, solo con l'energia del sole.|ARE *OMN IND *MMR CHN JPN USA ESP EGY|Wikipedia, Solar Impulse
+>ARE|Da Abu Dhabi il 9 marzo 2015 partì Solar Impulse 2, l'aereo senza una goccia di carburante. Ci tornò dopo più di 16 mesi: giro del mondo finito.
+>OMN|A Mascate ci fu la prima tappa di Solar Impulse 2, l'aereo solare. Da Abu Dhabi sono 772 chilometri: ci mise 13 ore, andando piano come un motorino.
+>IND|L'aereo solare Solar Impulse 2 si fermò ad Ahmedabad e a Varanasi, la città sacra sul Gange.
+>MMR|Solar Impulse 2, l'aereo che vola solo con il sole, atterrò a Mandalay. Poi puntò sulla Cina, passando sopra le montagne.
+>CHN|Solar Impulse 2 doveva restare poco a Chongqing, invece aspettò il bel tempo per tre settimane. Un aereo solare teme le nuvole più di tutto.
+>JPN|Il brutto tempo costrinse Solar Impulse 2 a fermarsi a Nagoya. Da lì volò alle Hawaii in quasi cinque giorni e cinque notti, con un solo pilota a bordo.
+>USA|Alle Hawaii le batterie di Solar Impulse 2 si erano surriscaldate: ripartì solo dopo più di nove mesi. Poi California, Arizona e su fino a New York.
+>ESP|A Siviglia Solar Impulse 2 arrivò dopo aver attraversato l'Atlantico in circa tre giorni, senza bruciare niente.
+>EGY|Solar Impulse 2 passò accanto alle piramidi e atterrò al Cairo. Era l'ultima sosta prima di chiudere il giro del mondo.
+<CHE|I due piloti dell'aereo solare, Piccard e Borschberg, sono svizzeri, e l'aereo è nato qui. Nel giro del mondo però non ci passò.
+@vs-fiaccola|sport|t|dove è passata la fiaccola olimpica di Atene 2004|Fu la prima a girare tutti i continenti abitati.|Nel 2004 la fiamma olimpica viaggiò su un aereo tutto suo, chiuso in lampade da minatore. Per la prima volta toccò Africa e Sud America.|GRC AUS JPN KOR CHN IND EGY ZAF BRA MEX USA CAN BEL NLD CHE FRA GBR ESP ITA DEU SWE FIN RUS UKR TUR BGR *CYP *ALB|Wikipedia, 2004 Summer Olympics torch relay
+>GRC|La fiamma di Atene 2004 fu accesa a Olimpia, con uno specchio e i raggi del sole. Dopo il giro del mondo visitò decine di isole greche.
+>AUS|Il giro del mondo della fiaccola di Atene 2004 cominciò da Sydney. Poi passò da Melbourne, nell'intervallo di una partita.
+>JPN|La fiaccola di Atene 2004 passò da Tokyo, che aveva ospitato i Giochi nel 1964.
+>KOR|La fiaccola di Atene 2004 passò da Seul, la città dei Giochi del 1988.
+>CHN|La fiaccola di Atene 2004 passò da Pechino: quattro anni dopo i Giochi sarebbero stati lì.
+>IND|La fiaccola di Atene 2004 passò da Delhi, che i Giochi olimpici non li ha mai avuti.
+>EGY|L'11 giugno 2004, al Cairo, la fiamma olimpica toccò l'Africa per la prima volta nella storia.
+>ZAF|La fiaccola di Atene 2004 passò da Città del Capo. L'Africa aspettava la fiamma olimpica da sempre.
+>BRA|A Rio de Janeiro, nel giugno 2004, la fiamma olimpica arrivò in Sud America per la prima volta. Dodici anni dopo Rio ebbe i suoi Giochi.
+>MEX|La fiaccola di Atene 2004 passò da Città del Messico, dove si erano tenuti i Giochi del 1968.
+>USA|La fiaccola di Atene 2004 passò da Los Angeles, St. Louis, Atlanta e New York. Le prime tre hanno ospitato i Giochi.
+>CAN|La fiaccola di Atene 2004 passò da Montréal, la città dei Giochi del 1976.
+>BEL|La fiaccola di Atene 2004 passò da Anversa, che ospitò i Giochi del 1920, e da Bruxelles.
+>NLD|La fiaccola di Atene 2004 passò da Amsterdam. Proprio lì, ai Giochi del 1928, si accese il primo fuoco olimpico moderno.
+>CHE|La fiaccola di Atene 2004 passò da Losanna: è la casa del Comitato olimpico, anche se i Giochi estivi qui non ci sono mai stati.
+>FRA|La fiaccola di Atene 2004 passò da Parigi, che aveva già ospitato due Olimpiadi e nel 2024 ha avuto la terza.
+>GBR|La fiaccola di Atene 2004 passò da Londra. L'anno dopo la città vinse i Giochi del 2012.
+>ESP|La fiaccola di Atene 2004 passò da Madrid e da Barcellona, la città dei Giochi del 1992.
+>ITA|La fiaccola di Atene 2004 passò da Roma. Ai Giochi del 1960, qui, l'etiope Bikila vinse la maratona correndo a piedi nudi.
+>DEU|La fiaccola di Atene 2004 passò da Monaco e da Berlino. La staffetta della fiamma è nata proprio per i Giochi di Berlino del 1936.
+>SWE|La fiaccola di Atene 2004 passò da Stoccolma, la città dei Giochi del 1912.
+>FIN|La fiaccola di Atene 2004 passò da Helsinki, la città dei Giochi del 1952.
+>RUS|La fiaccola di Atene 2004 passò da Mosca, la città dei Giochi del 1980.
+>UKR|La fiaccola di Atene 2004 passò da Kiev, il 5 luglio.
+>TUR|La fiaccola di Atene 2004 passò da Istanbul. La città ha chiesto più volte i Giochi, senza mai averli.
+>BGR|La fiaccola di Atene 2004 passò da Sofia, il 7 luglio, quasi alla fine del giro del mondo.
+>CYP|Nicosia fu l'ultima tappa del giro del mondo della fiaccola di Atene 2004. Il giorno dopo la fiamma era di nuovo in Grecia, a Creta.
+>ALB|La fiaccola di Atene 2004 ci entrò solo per poco, in barca: attraversò un lago diviso tra Grecia e Albania.
+@vs-fiaccolapechino|sport|r|dove è passata la fiaccola olimpica di Pechino 2008|Fu il viaggio più lungo e più contestato della fiamma.|Nel 2008 la fiaccola di Pechino fece 137.000 chilometri in 129 giorni, tra feste e proteste per il Tibet.|GRC CHN *KAZ TUR RUS GBR FRA USA ARG *TZA *OMN PAK IND THA MYS IDN AUS JPN KOR *PRK VNM|Wikipedia, 2008 Summer Olympics torch relay
+>GRC|Ad accendere la fiamma di Pechino 2008 a Olimpia fu un'attrice vestita da sacerdotessa. La cerimonia fu disturbata da chi protestava per il Tibet.
+>CHN|Una fiamma gemella di quella di Pechino 2008 salì fino in cima all'Everest. La torcia era fatta apposta per bruciare con pochissima aria.
+>KAZ|Ad Almaty, la prima tappa all'estero della fiaccola di Pechino 2008, il primo a portarla fu il presidente del Kazakistan.
+>TUR|La fiaccola di Pechino 2008 corse a Istanbul, dalla piazza della Moschea Blu fino a piazza Taksim.
+>RUS|La fiaccola di Pechino 2008 corse per 20 chilometri a San Pietroburgo.
+>GBR|A Londra un manifestante cercò di strappare la fiaccola di Pechino 2008 dalle mani di una presentatrice della TV.
+>FRA|A Parigi la fiaccola di Pechino 2008 partì dalla Torre Eiffel. Le proteste furono così forti che dovettero spegnerla più volte e caricarla su un autobus.
+>USA|A San Francisco tutti aspettavano la fiaccola di Pechino 2008 da una parte. Lei sparì in un magazzino e ricomparve da tutt'altra, per evitare le proteste.
+>ARG|Buenos Aires fu l'unica tappa in Sud America della fiaccola di Pechino 2008.
+>TZA|A Dar es Salaam la fiaccola di Pechino 2008 partì dalla stazione di una ferrovia costruita dai cinesi negli anni Settanta. Fu l'unica tappa in Africa.
+>OMN|La fiaccola di Pechino 2008 percorse 20 chilometri a Mascate, senza nessuna protesta. Fu l'unica tappa nel mondo arabo.
+>PAK|A Islamabad la fiaccola di Pechino 2008 corse dentro uno stadio, a porte chiuse, per paura di attentati.
+>IND|A Nuova Delhi il percorso della fiaccola di Pechino 2008 fu tagliato a 2,3 chilometri: 70 persone fecero poche decine di metri a testa.
+>THA|A Bangkok la fiaccola di Pechino 2008 passò per Chinatown e accanto al palazzo del re. Era la prima volta della fiamma olimpica in Thailandia.
+>MYS|A Kuala Lumpur la fiaccola di Pechino 2008 partì da piazza dell'Indipendenza e arrivò alle Torri Petronas.
+>IDN|A Giacarta la fiaccola di Pechino 2008 girò solo attorno allo stadio, davanti a pochi invitati.
+>AUS|A Canberra la fiaccola di Pechino 2008 arrivò anche in barca, sul lago in mezzo alla città.
+>JPN|A Nagano un antico tempio buddista rifiutò di far partire la fiaccola di Pechino 2008. Si cominciò da un parcheggio.
+>KOR|A Seul la fiaccola di Pechino 2008 partì dal parco costruito per le Olimpiadi del 1988.
+>PRK|Nel 2008 la fiamma olimpica entrò per la prima volta in Corea del Nord. Ad aspettarla c'erano migliaia di persone con fiori di carta rosa.
+>VNM|A Ho Chi Minh la fiaccola di Pechino 2008 partì dal teatro dell'Opera. Fu l'ultima tappa prima di tornare in Cina.
+@vs-bly|storia|t|dove passò Nellie Bly, la giornalista del giro del mondo in 72 giorni|Era il 1889. Valgono i paesi di oggi.|Nel 1889 la giornalista Nellie Bly sfidò Phileas Fogg: fece il giro del mondo in 72 giorni, da sola e con una borsa a mano.|USA GBR FRA ITA EGY *YEM *LKA *MYS SGP CHN JPN|Wikipedia, Around the World in Seventy-Two Days
+>USA|La giornalista Nellie Bly partì da New York nel 1889, con un vestito solo e una borsetta. Tornò dopo 72 giorni, 6 ore e 11 minuti: primato mondiale.
+>GBR|Nellie Bly sbarcò a Southampton alle due e mezza di notte. Corse a Londra e ripartì subito per la Francia: aveva un giro del mondo da vincere.
+>FRA|Durante la sua corsa intorno al mondo Nellie Bly fece una deviazione ad Amiens, per conoscere Jules Verne. Era l'uomo che aveva inventato Phileas Fogg.
+>ITA|Nellie Bly attraversò l'Italia in treno, da Torino a Brindisi. Lì prese la nave per l'Egitto: era la strada più veloce per le Indie.
+>EGY|Nellie Bly passò dal canale di Suez, aperto da soli vent'anni. Senza quel canale il suo giro del mondo in 72 giorni era impossibile.
+>YEM|La nave di Nellie Bly si fermò ad Aden, il porto dove tutti i piroscafi per l'India facevano scorta di carbone.
+>LKA|A Colombo Nellie Bly restò bloccata per giorni, ad aspettare una nave. Ne approfittò per andare in treno a Kandy.
+>MYS|Nellie Bly fece una sosta di poche ore sull'isola di Penang, durante la sua corsa contro Phileas Fogg.
+>SGP|A Singapore Nellie Bly non resistette e comprò una scimmietta. Se la portò fino a New York.
+>CHN|A Hong Kong Nellie Bly scoprì di avere una rivale: un'altra giornalista stava facendo lo stesso giro, al contrario. Vinse Nellie.
+>JPN|A Yokohama Nellie Bly si imbarcò per attraversare il Pacifico. Una tempesta la fece arrivare con due giorni di ritardo.
+@vs-paolo|storia|r|dove è passato san Paolo nei suoi viaggi|Vale il racconto degli Atti degli apostoli, con i paesi di oggi.|San Paolo fece migliaia di chilometri, a piedi e in nave, per raccontare la storia di Gesù.|ISR SYR *LBN TUR *CYP GRC *MLT ITA|Wikipedia, Paul the Apostle
+>ISR|San Paolo studiò a Gerusalemme e fu tenuto in prigione due anni a Cesarea. Da lì partì in nave per Roma, per farsi giudicare dall'imperatore.
+>SYR|Sulla strada di Damasco Paolo cadde a terra, accecato da una luce, e cambiò vita. In città c'è ancora la Via Diritta di cui parla la Bibbia.
+>LBN|San Paolo si fermò sette giorni a Tiro. Al momento di partire tutti lo accompagnarono alla nave, con mogli e bambini.
+>TUR|San Paolo nacque a Tarso, nel sud della Turchia. A Efeso gli orafi fecero una rivolta contro di lui: non vendevano più le statuette della dea Artemide.
+>CYP|Cipro fu la prima tappa del primo viaggio di san Paolo. A Pafo convinse perfino il governatore romano.
+>GRC|Ad Atene san Paolo parlò sulla collina dell'Areopago, sotto il Partenone. A Corinto restò un anno e mezzo e lavorò fabbricando tende.
+>MLT|La nave che portava Paolo prigioniero a Roma naufragò qui. Un serpente lo morse alla mano, ma lui non si fece niente.
+>ITA|San Paolo sbarcò a Siracusa, poi a Reggio e a Pozzuoli, e arrivò a Roma a piedi. È sepolto nella basilica che porta il suo nome.
+<ESP|San Paolo scrisse che voleva andare fino in Spagna. Se ci sia riuscito davvero, non lo sa nessuno.
+<JOR|San Paolo scrive di essere stato in Arabia, forse nella Giordania di oggi. Non dice dove, né che cosa fece.
+@vs-mozart|musica|r|dove è stato Mozart|Valgono i paesi di oggi.|Mozart passò in viaggio quasi un terzo della sua vita. La prima tournée la fece a sei anni.|AUT DEU BEL NLD FRA GBR CHE ITA CZE *SVK *VAT|Wikipedia, Mozart family grand tour
+>AUT|Mozart nacque a Salisburgo e morì a Vienna. A sei anni suonò a corte per l'imperatrice Maria Teresa, e poi le saltò in braccio.
+>DEU|A sette anni Mozart suonava nelle città tedesche con i tasti coperti da un panno. Lo ascoltò anche Goethe, che era un ragazzo.
+>BEL|Durante la grande tournée d'infanzia Mozart si fermò a Bruxelles per settimane, in attesa del permesso di suonare a corte.
+>NLD|All'Aia Mozart, a nove anni, si ammalò così gravemente da rischiare di morire. Guarì, e suonò per il principe d'Orange.
+>FRA|A Parigi Mozart pubblicò le sue prime musiche: aveva otto anni. Ci tornò da grande, e lì perse la mamma.
+>GBR|A Londra Mozart abitò sopra un barbiere. A otto anni suonò per il re Giorgio III e scrisse la sua prima sinfonia.
+>CHE|Tornando a casa dalla grande tournée, Mozart suonò a Losanna e a Zurigo. Aveva dieci anni.
+>ITA|A Bologna, a 14 anni, Mozart superò l'esame dell'Accademia Filarmonica, che di solito si dava dopo i vent'anni. A Milano scrisse tre opere per il teatro ducale.
+>CZE|Praga amava Mozart più di Vienna. Per lei scrisse il Don Giovanni, che debuttò lì nel 1787.
+>SVK|Nel dicembre 1762 Mozart, a sei anni, suonò a Bratislava per i nobili ungheresi. Allora si chiamava Presburgo.
+>VAT|A 14 anni Mozart ascoltò il Miserere nella Cappella Sistina, un canto segreto che era vietato copiare. Tornò in albergo e lo scrisse a memoria.
+<HUN|Mozart suonò per i nobili ungheresi, ma a Bratislava, che oggi è in Slovacchia. A Budapest non andò mai.
+@vs-garibaldi|storia|r|dove è stato Garibaldi|Valgono i paesi di oggi.|Garibaldi era un marinaio: prima di fare l'Italia girò mezzo mondo.|ITA FRA RUS TUR *TUN *MAR BRA URY ARG USA *NIC PER *CHN *PHL AUS GBR *SMR *CHL|Wikipedia, Giuseppe Garibaldi
+>ITA|Garibaldi sbarcò a Marsala con mille volontari, nel 1860, e in pochi mesi conquistò il sud. Poi tornò a Caprera a coltivare fagioli.
+>FRA|Garibaldi nacque a Nizza, nel 1807. Quando la sua città diventò francese, nel 1860, non lo perdonò mai a Cavour.
+>RUS|A Taganrog, sul Mar d'Azov, Garibaldi arrivò con un carico di arance. In una locanda sentì parlare di un'Italia unita, e decise di combattere per quella.
+>TUR|A 21 anni Garibaldi si ammalò a Costantinopoli e una guerra gli impedì di ripartire. Restò qualche anno e si mantenne facendo il maestro.
+>TUN|Garibaldi, condannato a morte nel suo paese, navigò anche per Tunisi. Poi si imbarcò per il Brasile.
+>MAR|Cacciato da tutti, Garibaldi trovò ospitalità a Tangeri per mesi, tra il 1849 e il 1850. Passava il tempo a pescare e a scrivere le sue memorie.
+>BRA|In Brasile Garibaldi combatté per i ribelli del Rio Grande e a Laguna conobbe Anita, la donna della sua vita.
+>URY|A Montevideo Garibaldi difese la città con una legione di italiani. È lì che nacquero le camicie rosse: erano destinate ai macelli argentini.
+>ARG|Garibaldi combatté in nave sul fiume Paraná. Rimasto senza munizioni, incendiò le sue barche e scappò a terra.
+>USA|A New York Garibaldi lavorò in una fabbrica di candele. Il padrone era Antonio Meucci, l'inventore del telefono.
+>NIC|Garibaldi ci passò nel 1851, durante un viaggio d'affari dagli Stati Uniti al Perù.
+>PER|A Lima Garibaldi prese la cittadinanza peruviana e diventò capitano di una nave, la Carmen. Con quella andò fino in Cina.
+>CHN|Garibaldi arrivò a Canton nel 1852, al comando di una nave partita dal Perù.
+>PHL|Garibaldi fece tappa a Manila nel 1852, durante il suo viaggio in Cina.
+>AUS|Tornando dalla Cina Garibaldi passò a sud dell'Australia e si fermò su un'isoletta deserta, Three Hummock. La ricordò per sempre come un paradiso.
+>GBR|Garibaldi restò più di un mese vicino a Newcastle. Quando tornò, nel 1864, a Londra lo accolsero in mezzo milione. Gli dedicarono pure un biscotto.
+>SMR|Nel 1849 Garibaldi, inseguito da quattro eserciti, si rifugiò a San Marino. Lì sciolse i suoi uomini e scappò di notte.
+>CHL|Con la nave Carmen Garibaldi caricò rame in Cile e lo portò fino a Boston, passando da Capo Horn.
+@vs-cook|storia|t|dove ha fatto tappa il capitano Cook|Nei suoi tre viaggi, tra il 1768 e il 1779. Valgono i paesi di oggi.|Il capitano Cook fece tre viaggi intorno al mondo e disegnò la mappa del Pacifico.|GBR PRT ESP *CPV BRA ARG CHL ZAF AUS NZL IDN *TON *VUT *FJI *KIR USA CAN RUS|Wikipedia, First, Second e Third voyage of James Cook
+>GBR|Tutti e tre i viaggi del capitano Cook partirono da Plymouth. Le sue navi erano carboniere: lente, ma robustissime.
+>PRT|A Madera il capitano Cook caricò vino in abbondanza. Sulle navi si conservava meglio dell'acqua.
+>ESP|A Tenerife il capitano Cook si fermò per comprare fieno per gli animali. Il vino, scrisse, non era un granché.
+>CPV|Il capitano Cook ci fece rifornimento d'acqua nell'agosto del 1772, a Praia, prima di scendere verso l'Antartide.
+>BRA|A Rio de Janeiro il viceré non credette alla storia del viaggio scientifico. Pensava che Cook fosse una spia, e non lo lasciò scendere.
+>ARG|Nella Terra del Fuoco gli scienziati di Cook salirono in montagna e li sorprese la neve. Due servitori morirono di freddo.
+>CHL|Il capitano Cook arrivò all'Isola di Pasqua nel 1774. Molte delle grandi statue erano già a terra.
+>ZAF|A Città del Capo il capitano Cook si fermò in tutti e tre i viaggi, per riposare e riparare le navi.
+>AUS|Nel 1770 Cook arrivò sulla costa est dell'Australia. La nave si squarciò sulla Grande barriera corallina: la salvarono tappando il buco con una vela.
+>NZL|Il capitano Cook fece tutto il giro della Nuova Zelanda e dimostrò che erano due isole. La sua mappa era quasi perfetta.
+>IDN|Cook portò a riparare la nave a Batavia, oggi Giacarta. L'equipaggio, fin lì sano, fu decimato dalle malattie.
+>TON|Qui il capitano Cook fu accolto così bene che chiamò Tonga "le isole degli amici". Una leggenda dice che i capi volevano ucciderlo.
+>VUT|Il capitano Cook chiamò queste isole Nuove Ebridi, come quelle scozzesi. Il nome rimase fino al 1980.
+>FJI|Il capitano Cook toccò solo Vatoa, un'isoletta. La chiamò Isola delle Tartarughe.
+>KIR|Cook sbarcò su un atollo la vigilia di Natale del 1777, e lo chiamò Christmas. Oggi si scrive Kiritimati, ma si legge quasi uguale.
+>USA|Il capitano Cook fu il primo europeo a descrivere le Hawaii. Ci morì nel 1779, sulla spiaggia, in una lite per una barca rubata.
+>CAN|A Nootka, sull'isola di Vancouver, il capitano Cook restò un mese. I suoi marinai scambiarono chiodi con pellicce di lontra che valevano una fortuna.
+>RUS|Il capitano Cook sbarcò in Ciukotka, all'estremo est della Russia, cercando un passaggio a nord. Lo fermò un muro di ghiaccio.
+<CHN|A Macao arrivarono le navi di Cook, ma senza di lui: era morto da mesi alle Hawaii.
+@vs-vichinghi|storia|t|dove sono arrivate le navi dei Vichinghi|Tra l'800 e il 1000 circa. Valgono i paesi di oggi.|Le navi dei Vichinghi erano così leggere che risalivano i fiumi, e si potevano portare a spalla.|NOR SWE DNK GBR IRL FRA ISL *CAN RUS UKR FIN EST LVA *TUR ESP PRT DEU NLD BEL *MAR *ITA POL *AZE|Wikipedia, Viking expansion
+>NOR|Dalla Norvegia i Vichinghi partirono per l'Islanda e la Scozia. A Oslo si vedono ancora le loro navi, sepolte insieme ai capi.
+>SWE|Dalla Svezia i Vichinghi andavano a est, verso i fiumi russi e Costantinopoli. A Birka, su un'isola, c'era il loro mercato.
+>DNK|I Vichinghi danesi arrivarono a comandare su mezza Inghilterra. Un loro re si chiamava Harald Dente Azzurro: in inglese, Bluetooth.
+>GBR|Nel 793 i Vichinghi assalirono il monastero di Lindisfarne: fu lo spavento che aprì la loro epoca. York per loro era Jorvik.
+>IRL|Dublino l'hanno fondata i Vichinghi, nell'anno 841. Ci vendevano gli schiavi.
+>FRA|I Vichinghi risalirono la Senna e assediarono Parigi. Il re regalò loro un pezzo di costa: la terra degli uomini del nord, la Normandia.
+>ISL|L'isola era quasi deserta quando arrivarono i Vichinghi, verso l'870. Gli islandesi leggono ancora le loro saghe quasi senza traduzione.
+>CAN|I Vichinghi arrivarono in America quasi 500 anni prima di Colombo. A Terranova si vedono i resti delle loro case.
+>RUS|I Vichinghi svedesi scendevano i grandi fiumi e furono chiamati Rus'. Da loro viene il nome della Russia.
+>UKR|Kiev diventò la capitale di un regno fondato da Vichinghi. I loro capi avevano nomi come Helgi e Ingvar, diventati Oleg e Igor.
+>FIN|I Vichinghi svedesi passavano lungo la costa finlandese per andare a est. Alle isole Åland si trovano centinaia di loro tombe.
+>EST|A Salme, su un'isola, sono state trovate due navi vichinghe piene di guerrieri sepolti, con le spade e i pezzi di un gioco da tavolo.
+>LVA|A Grobiņa vivevano dei Vichinghi venuti dalla Svezia, già prima dell'800. Ci sono ancora migliaia di loro tombe.
+>TUR|L'imperatore di Costantinopoli aveva come guardie del corpo i Vichinghi. Uno di loro scrisse il suo nome, Halvdan, dentro Santa Sofia: si legge ancora.
+>ESP|Nell'844 i Vichinghi risalirono il fiume e saccheggiarono Siviglia. L'emiro li sconfisse, ma ci mise settimane.
+>PRT|I Vichinghi attaccarono Lisbona nell'844, e la tennero sotto assedio per tredici giorni.
+>DEU|A Hedeby, vicino al confine danese, c'era una delle più grandi città dei Vichinghi. Nell'845 un'altra flotta bruciò Amburgo.
+>NLD|I Vichinghi saccheggiarono tante volte Dorestad, un ricco porto sul Reno. Alla fine il re la affidò a uno di loro, perché la difendesse.
+>BEL|I Vichinghi risalivano i fiumi fino al cuore del Belgio. A Lovanio, nell'891, furono sconfitti, e in Europa cominciarono a perdere.
+>MAR|I Vichinghi arrivarono fino in Marocco: verso l'859 presero la cittadina di Nekor, e la tennero per otto giorni.
+>ITA|Verso l'860 i Vichinghi saccheggiarono Luni, in Liguria. La leggenda dice che pensavano di aver preso Roma.
+>POL|A Wolin, su un'isola, mercanti slavi e Vichinghi vivevano insieme. Ogni estate un grande festival li fa tornare.
+>AZE|I Vichinghi della Russia arrivarono fino al Mar Caspio e nel 943 occuparono Barda, una ricca città.
+<GRC|Il leone di pietra del porto di Atene fu coperto di rune da soldati del nord. Oggi però è a Venezia, davanti all'Arsenale.
+@vs-concorde|genio|r|dove andava il Concorde con i voli di linea|Il Concorde ha volato tra il 1976 e il 2003.|Il Concorde volava al doppio della velocità del suono, a 18 chilometri di altezza. Ha trasportato passeggeri dal 1976 al 2003.|FRA GBR USA *BHR *BRB *SEN BRA *VEN *PRT MEX SGP|Wikipedia, Concorde
+>FRA|Il Concorde di Air France partiva da Parigi. Da lì arrivava a New York in tre ore e mezza: per l'orologio, si atterrava prima di essere partiti.
+>GBR|Il Concorde di British Airways partiva da Londra. Lo costruirono insieme inglesi e francesi, e litigarono perfino sulla "e" finale del nome.
+>USA|New York all'inizio vietò il Concorde, perché faceva troppo rumore. Poi diventò la sua rotta più famosa: da Londra in tre ore e mezza.
+>BHR|Il primo volo di linea del Concorde da Londra, nel 1976, andò in Bahrein. Lì poteva fare il bang del suono sopra il deserto.
+>BRB|D'inverno il Concorde portava i ricchi inglesi al sole di Barbados in quattro ore. Uno è ancora lì, in un museo.
+>SEN|Dakar era lo scalo del Concorde tra Parigi e Rio. Senza una sosta non ce la faceva: consumava troppo.
+>BRA|Il primo volo di linea francese del Concorde, nel 1976, fu da Parigi a Rio de Janeiro. Durò fino al 1982.
+>VEN|Il Concorde volava da Parigi a Caracas, con una sosta per il carburante alle Azzorre.
+>PRT|Il Concorde per Caracas faceva il pieno a Santa Maria, una piccola isola delle Azzorre.
+>MEX|Il Concorde andava da Parigi a Città del Messico passando da Washington. Sopra la Florida doveva rallentare, per non rompere i timpani a nessuno.
+>SGP|Il Concorde volava da Londra a Singapore con una sosta in Bahrein. Da un lato era dipinto con i colori della compagnia di Singapore.
+<ITA|Il Concorde in Italia è venuto solo per occasioni speciali. I voli di linea erano pochissimi, quasi tutti oltre l'oceano.
+<RUS|I russi avevano il loro Concorde, il Tupolev 144. Volò per primo, ma durò pochi mesi.
+@vs-orient|storia|r|dove passava l'Orient Express|Valgono anche le sue linee gemelle, come il Simplon. Paesi di oggi.|L'Orient Express partì nel 1883 da Parigi verso Costantinopoli, con letti, argenteria e cuochi a bordo.|FRA DEU AUT HUN ROU BGR *SRB TUR CHE ITA SVN *HRV *MKD GRC *BEL *SVK|Wikipedia, Orient Express
+>FRA|L'Orient Express partiva da Parigi, dalla Gare de l'Est. L'ultimo treno con quel nome lasciò la città nel 2007.
+>DEU|Il primo Orient Express, nel 1883, passò da Strasburgo, Stoccarda e Monaco.
+>AUT|Vienna fu il capolinea dei primi viaggi dell'Orient Express. Nel 2001 tornò a esserlo: il treno non andava più oltre.
+>HUN|Budapest era una tappa fissa dell'Orient Express. Nel primo viaggio, in Ungheria, salì a bordo una banda di musicisti che suonò per i passeggeri.
+>ROU|All'inizio l'Orient Express finiva in Romania, sul Danubio. Da lì bisognava prendere un traghetto, un altro treno e poi una nave.
+>BGR|Al re Boris di Bulgaria piaceva guidare la locomotiva dell'Orient Express, quando passava nel suo paese. Lo faceva davvero.
+>SRB|Belgrado era uno snodo dell'Orient Express. Vicino alla Croazia, nella neve, Agatha Christie fece fermare il treno del suo delitto.
+>TUR|L'Orient Express arrivava a Istanbul. All'hotel Pera Palace, costruito per i suoi passeggeri, si visita la stanza di Agatha Christie.
+>CHE|Dal 1919 una linea dell'Orient Express passava sotto le Alpi, nel tunnel del Sempione: era allora il più lungo del mondo.
+>ITA|Il Simplon Orient Express passava da Milano, Venezia e Trieste. È il treno di Assassinio sull'Orient Express.
+>SVN|Il Simplon Orient Express, dopo Trieste, passava da Lubiana.
+>HRV|È vicino a Vinkovci che il treno di Assassinio sull'Orient Express resta bloccato nella neve. E la polizia non arriva: ci pensa Poirot.
+>MKD|Le carrozze dell'Orient Express dirette ad Atene passavano da Skopje.
+>GRC|Un ramo dell'Orient Express arrivava fino ad Atene. Dopo la guerra restò fermo per anni, perché il confine era chiuso.
+>BEL|Da Bruxelles e da Ostenda partivano carrozze dirette dell'Orient Express. E la compagnia che lo inventò era belga.
+>SVK|Prima della Grande guerra l'Orient Express passava da Bratislava, tra Vienna e Budapest.
+<GBR|I passeggeri inglesi dell'Orient Express attraversavano la Manica in nave. Il treno li aspettava dall'altra parte.
+@cs-tintin|schermo|t|dove arriva Tintin nei suoi viaggi|Il giornalista col ciuffo e il cane Milù. I paesi inventati non valgono.|Tintin è un giornalista belga con il ciuffo. Con il cane Milù ha girato mezzo mondo, e anche la Luna.|BEL RUS DEU COD USA EGY IND *SAU CHN GBR MAR *ISL PER CHE *NPL IDN FRA|Wikipedia, The Adventures of Tintin
+>BEL|Tintin vive a Bruxelles, dove nacque nel 1929 dalla matita di Hergé. In città c'è un muro intero con lui che scende le scale.
+>RUS|La primissima avventura di Tintin, nel 1929, fu nel paese dei Soviet. Hergé non ci era mai stato, e poi se ne vergognò un po'.
+>DEU|Nella sua prima avventura Tintin passa da Berlino, andando verso la Russia.
+>COD|Tintin andò in Congo nel 1930, quando era una colonia del Belgio. Oggi l'album fa discutere, per come disegna gli africani.
+>USA|Tintin arriva in America e se la vede con Al Capone. È uno dei pochi personaggi veri di tutti i suoi albi.
+>EGY|Nei Sigari del faraone Tintin si addormenta in una tomba egizia. Lì incontra per la prima volta i due poliziotti con i baffi, quasi gemelli.
+>IND|Alla fine dei Sigari del faraone Tintin arriva in India, e impara a parlare con gli elefanti suonando una tromba.
+>SAU|Tintin finisce nel deserto d'Arabia, mentre insegue i trafficanti dei Sigari del faraone.
+>CHN|Nel Loto blu Tintin salva dal fiume Chang, un ragazzo cinese. Esisteva davvero: era un amico di Hergé, che lo ritrovò dopo quasi cinquant'anni.
+>GBR|In Scozia Tintin si mette il kilt e sbarca su un'isola nera, dove tutti hanno paura di un gorilla.
+>MAR|In Marocco Tintin arriva con un nuovo amico, conosciuto poche pagine prima: il capitano Haddock.
+>ISL|Tintin fa rifornimento in un porto islandese, mentre corre in nave verso una stella caduta in mare.
+>PER|In Perù Tintin finisce prigioniero degli Inca, che vogliono bruciarlo. Si salva grazie a un'eclissi letta sul giornale.
+>CHE|In Svizzera Tintin cerca il professor Girasole, rapito. L'albergo di Ginevra dell'albo esiste davvero.
+>NPL|Da Katmandu Tintin parte a piedi per l'Himalaya, a cercare l'amico Chang. Lo ha salvato lo yeti.
+>IDN|In Indonesia l'aereo di Tintin viene dirottato su un'isola con un vulcano e degli strani visitatori dal cielo.
+>FRA|A Saint-Nazaire Tintin arriva tardi: la nave con il professor Girasole, rapito, è già partita per il Perù.
+@cs-trono|schermo|r|dove hanno girato Il trono di spade|Valgono le otto stagioni della serie.|Le otto stagioni del Trono di spade sono state girate in mezzo mondo, tra ghiacciai, deserti e città medievali.|GBR *MLT HRV ISL *MAR ESP *CAN USA|Wikipedia, Game of Thrones
+>GBR|Il quartier generale del Trono di spade era a Belfast, in Irlanda del Nord. Lì vicino c'è il viale di faggi storti da cui scappa Arya.
+>MLT|La prima Approdo del Re del Trono di spade era a Malta. La grande finestra di roccia sul mare, dove si sposa Daenerys, è crollata nel 2017.
+>HRV|Dubrovnik è diventata Approdo del Re, la capitale del Trono di spade. Sulla sua scalinata Cersei fa la camminata della vergogna.
+>ISL|Oltre la Barriera del Trono di spade c'è l'Islanda. Le scene si giravano d'inverno, con quattro o cinque ore di luce al giorno.
+>MAR|A Essaouira, sull'oceano, Daenerys trova il suo esercito nel Trono di spade. Una scena è girata nella città di fango di Aït Ben Haddou.
+>ESP|A Siviglia i giardini dell'Alcázar sono diventati Dorne, nel Trono di spade. A Osuna si presentarono in 86.000 per fare le comparse.
+>CAN|I lupi giganti del Trono di spade erano veri lupi canadesi, ripresi qui e poi ingranditi al computer.
+>USA|L'orso contro cui combatte Brienne nel Trono di spade era vero, e viveva negli Stati Uniti. Hanno portato gli attori da lui.
+<IRL|Il trono di spade è stato girato poco più a nord, a Belfast e dintorni. Ma quella è Irlanda del Nord, Regno Unito.
+@cs-beatles|musica|t|dove i Beatles hanno fatto un concerto|Contano i concerti del gruppo, tra il 1960 e il 1966.|I Beatles fecero centinaia di concerti, poi nel 1966 smisero: il pubblico urlava così forte che non si sentivano suonare.|GBR DEU SWE *IRL FRA USA CAN DNK NLD AUS NZL ITA ESP JPN *PHL|Wikipedia, List of the Beatles' live performances
+>GBR|Al Cavern di Liverpool, una cantina, i Beatles suonarono quasi 300 volte. L'ultimo concerto fu a sorpresa, su un tetto di Londra.
+>DEU|Ad Amburgo i Beatles suonavano anche otto ore a notte, in locali per marinai. George fu rimandato a casa: aveva solo 17 anni.
+>SWE|La prima tournée all'estero dei Beatles già famosi fu in Svezia, nell'ottobre 1963. Al ritorno trovarono l'aeroporto di Londra pieno di ragazze urlanti.
+>IRL|I Beatles suonarono a Dublino nel novembre 1963. Fuori dal teatro ci furono disordini, con auto rovesciate.
+>FRA|A Parigi, nel gennaio 1964, i Beatles seppero di essere primi in classifica in America. Suonavano all'Olympia, due o tre volte al giorno.
+>USA|Nel 1965 i Beatles suonarono allo Shea Stadium di New York per 55.000 persone. Nessuno sentì una nota, per le urla.
+>CAN|A Vancouver, nel 1964, il concerto dei Beatles durò meno di mezz'ora: la folla stava schiacciando le ragazze delle prime file.
+>DNK|A Copenaghen, nel 1964, Ringo era malato. Alla batteria c'era Jimmie Nicol, che fu un Beatle per tredici giorni.
+>NLD|In Olanda, nel 1964, i Beatles girarono i canali di Amsterdam in barca. Molti ragazzi si tuffarono per raggiungerli.
+>AUS|Ad Adelaide, nel 1964, circa 300.000 persone scesero in strada per i Beatles. Era quasi mezza città.
+>NZL|In Nuova Zelanda, nel 1964, i Beatles impararono il saluto maori, naso contro naso.
+>ITA|I Beatles suonarono in Italia nel giugno 1965: Milano, Genova e Roma. A Roma restarono molti posti vuoti.
+>ESP|In Spagna, nel 1965, i Beatles suonarono in due arene per le corride, a Madrid e a Barcellona.
+>JPN|A Tokyo, nel 1966, i Beatles suonarono nel tempio delle arti marziali. Per molti era un sacrilegio, e c'erano migliaia di poliziotti.
+>PHL|A Manila, nel 1966, i Beatles non andarono al pranzo della first lady. Persero la scorta e li inseguirono fino all'aereo.
+<IND|In India i Beatles andarono nel 1968, a imparare la meditazione. Scrissero decine di canzoni, ma non fecero concerti.
+@gm-hitman|giochi|r|dove va in missione l'Agente 47 di Hitman|Vale la trilogia World of Assassination, dal 2016 al 2021.|L'Agente 47 è il sicario calvo di Hitman, con un codice a barre tatuato sulla testa.|FRA ITA *MAR THA USA JPN *NZL COL IND GBR *MDV ARE DEU CHN ARG *ROU|Wikipedia, Hitman, Hitman 2 e Hitman 3
+>FRA|La prima missione di Hitman, nel 2016, è a una sfilata di moda in un palazzo di Parigi. L'Agente 47 può sfilare in passerella.
+>ITA|Sapienza, il paese sul mare di Hitman, non esiste, ma sembra la Costiera Amalfitana. Sotto la villa c'è un laboratorio segreto.
+>MAR|In Hitman l'Agente 47 si muove nel mercato di Marrakech, tra spezie e proteste in piazza.
+>THA|In Hitman l'Agente 47 entra in un albergo di lusso di Bangkok, dove una rockstar sta registrando un disco.
+>USA|In Hitman l'Agente 47 va in Colorado, a New York e nel Vermont. A Miami si infiltra in una gara automobilistica.
+>JPN|In Hitman c'è un ospedale di lusso in cima a una montagna di Hokkaido. Le porte si aprono solo con i vestiti giusti.
+>NZL|Hitman 2 comincia di notte, in una casa sulla spiaggia di Hawke's Bay. Dentro non c'è nessuno, all'inizio.
+>COL|In Hitman 2 l'Agente 47 va nella giungla colombiana, in un villaggio comandato da tre trafficanti.
+>IND|In Hitman 2 l'Agente 47 cerca nelle strade di Mumbai un uomo di cui nessuno conosce la faccia.
+>GBR|In Hitman 3, in una vecchia villa del Dartmoor, l'Agente 47 può fingersi un investigatore e risolvere un delitto. Proprio lui.
+>MDV|In Hitman 2 l'Agente 47 arriva in un'isola per milionari alle Maldive, che fa sparire chi vuole cambiare faccia.
+>ARE|Hitman 3 comincia nel grattacielo più alto del mondo, a Dubai. Ma è inventato: non è il Burj Khalifa.
+>DEU|In Hitman 3 l'Agente 47 è in una discoteca di Berlino, dentro una vecchia centrale. Stavolta danno la caccia a lui.
+>CHN|In Hitman 3 l'Agente 47 cammina sotto la pioggia e i neon di Chongqing.
+>ARG|In Hitman 3 l'Agente 47 va a una festa in un vigneto di Mendoza. Se vuole, può ballare il tango.
+>ROU|Hitman 3 finisce su un treno in mezzo alla neve dei Carpazi. L'Agente 47 è nato qui vicino, in un laboratorio.
+@gm-uncharted|giochi|r|dove porta un videogioco di Uncharted|Valgono i luoghi veri di tutta la serie.|In Uncharted Nathan Drake, lontano parente (dice lui) del pirata Francis Drake, cerca tesori in tutto il mondo.|*PAN TUR *NPL CHN IDN MYS GBR FRA COL *SYR *YEM ITA *MDG IND|Wikipedia, Uncharted
+>PAN|Il primo Uncharted comincia al largo di Panama, con una bara in fondo al mare. Dentro non c'è nessuno: solo un diario.
+>TUR|In Uncharted 2 Nathan Drake ruba una lampada in un museo di Istanbul. Lo tradisce l'amico, e lui finisce in prigione.
+>NPL|In Uncharted 2 Nathan Drake cerca un tempio tra le case di una città del Nepal in guerra.
+>CHN|In Uncharted 2 Nathan Drake si arrampica su un treno che pende da un burrone, sulle montagne del Tibet.
+>IDN|In Uncharted 2 Nathan Drake esplora la giungla del Borneo, l'isola che l'Indonesia divide con altri due paesi.
+>MYS|In Uncharted 2 Nathan Drake esplora la giungla del Borneo. Un pezzo dell'isola è malese.
+>GBR|In Uncharted 4 Nathan Drake cerca la tomba di un pirata in un cimitero scozzese, sotto la neve.
+>FRA|In Uncharted 3 c'è un castello abbandonato in un bosco francese. Va a fuoco, e bisogna scappare dal tetto.
+>COL|In Uncharted 3 si scopre che Nathan Drake da ragazzino rubava per le strade di Cartagena. Lì conobbe Sully, il suo maestro.
+>SYR|In Uncharted 3 Nathan Drake esplora una fortezza dei crociati in Siria.
+>YEM|In Uncharted 3 Nathan Drake arriva in una città dello Yemen e scende nei suoi sotterranei. Poi si perde nel deserto.
+>ITA|In Uncharted 4 Nathan Drake si mette lo smoking per rubare una croce a un'asta, in una villa italiana sul mare.
+>MDG|In Uncharted 4 Nathan Drake guida la jeep in Madagascar, cercando Libertalia, la città dei pirati. È una leggenda vera.
+>IND|In L'eredità perduta, un Uncharted senza Nathan, Chloe e Nadine cercano la zanna di Ganesh tra i monti dell'India.
+@gm-overwatch|giochi|r|da cui viene un eroe di Overwatch|Vale la nazionalità scritta nella storia di ogni personaggio.|In Overwatch si gioca a squadre con eroi di tutto il mondo, ognuno con la sua storia.|KOR GBR USA RUS CHN DEU NLD *DNK JPN AUS EGY CAN IND SWE ITA FRA *HTI *PER THA BRA CHE MEX *WSM *NGA *NPL|Wikipedia, Characters of Overwatch
+>KOR|D.Va, di Busan, era una campionessa di videogiochi. In Overwatch l'esercito l'ha messa a guidare un robot da combattimento.
+>GBR|Tracer, la ragazza col ciuffo che salta nel tempo, è la mascotte di Overwatch. È di Londra.
+>USA|In Overwatch Cassidy è un cowboy del New Mexico, con cappello e pistola. Fino al 2021 si chiamava McCree.
+>RUS|In Overwatch Zarya è una campionessa russa di sollevamento pesi, con i capelli rosa.
+>CHN|In Overwatch Mei è una scienziata cinese del clima. Restò congelata per anni in Antartide, e adesso congela gli altri.
+>DEU|In Overwatch Reinhardt è un cavaliere tedesco con armatura e martello. Ha più di sessant'anni.
+>NLD|In Overwatch Sigma è uno scienziato olandese che controlla la gravità e gira scalzo. Sente sempre una musica in testa.
+>DNK|In Overwatch Freja è una cacciatrice di taglie danese, armata di balestra.
+>JPN|In Overwatch Genji e Hanzo sono due fratelli giapponesi. Il primo è un ninja mezzo robot, perché il secondo lo ha quasi ucciso.
+>AUS|In Overwatch Junkrat e Roadhog sono due banditi australiani, in un'Australia diventata radioattiva.
+>EGY|In Overwatch Ana, cecchina egiziana, è la mamma di Pharah, che vola con i razzi. Combattono tutte e due.
+>CAN|In Overwatch Sojourn è una capitana canadese, con le braccia bioniche.
+>IND|In Overwatch Symmetra è un'architetta indiana che costruisce con la luce.
+>SWE|In Overwatch Torbjörn è un ingegnere svedese basso e barbuto. Brigitte, con scudo e mazza, è sua figlia.
+>ITA|In Overwatch Vendetta è una spadaccina italiana, figlia di un boss del crimine.
+>FRA|In Overwatch Widowmaker è una cecchina francese dalla pelle viola. Prima era una ballerina.
+>HTI|In Overwatch Baptiste è un medico militare haitiano, rimasto orfano da bambino.
+>PER|In Overwatch Illari è una guerriera peruviana che usa la forza del sole, come gli antichi Inca.
+>THA|In Overwatch Lifeweaver è uno scienziato thailandese che cura con fiori fatti di luce.
+>BRA|In Overwatch Lúcio è un DJ brasiliano delle favelas: cura gli amici con la musica, e va sui pattini.
+>CHE|In Overwatch la dottoressa Mercy è svizzera: vola con ali d'angelo e fa rivivere i compagni.
+>MEX|In Overwatch Sombra è una hacker messicana che diventa invisibile e sa i segreti di tutti.
+>WSM|In Overwatch Mauga è un gigante samoano con due mitragliatrici, una per mano.
+>NGA|In Overwatch Doomfist è un cattivo nigeriano con un guanto capace di buttare giù un palazzo.
+>NPL|In Overwatch Zenyatta è un robot monaco, che ha studiato in un tempio del Nepal.
+@gm-mascotte|sport|t|che ha avuto una mascotte dei Mondiali di calcio|Dalla prima, nel 1966, a quelle del 2026. Mondiali maschili.|La prima mascotte dei Mondiali di calcio fu un leone inglese, nel 1966. Da allora ogni edizione ha la sua.|GBR MEX DEU ARG ESP ITA USA FRA *KOR *JPN *ZAF BRA RUS *QAT CAN|Wikipedia, FIFA World Cup official mascots
+>GBR|La prima mascotte dei Mondiali di calcio fu Willie, nel 1966: un leone con la maglietta della bandiera britannica.
+>MEX|Il Messico ha avuto tre mascotte dei Mondiali: il bambino Juanito nel 1970, il peperoncino baffuto Pique nel 1986 e il giaguaro Zayu nel 2026.
+>DEU|Nel 1974 le mascotte dei Mondiali erano due bambini, Tip e Tap. Nel 2006 toccò al leone Goleo, preso in giro perché girava senza pantaloni.
+>ARG|Gauchito, la mascotte dei Mondiali del 1978, era un bambino vestito da gaucho, con cappello, fazzoletto e frustino.
+>ESP|Naranjito, la mascotte dei Mondiali del 1982, era un'arancia con la maglia della Spagna. Ebbe anche un cartone animato tutto suo.
+>ITA|Ciao, la mascotte dei Mondiali del 1990, era un omino di cubetti tricolori con un pallone per testa. È l'unica senza faccia.
+>USA|Nel 1994 la mascotte dei Mondiali era un cane, Striker. Nel 2026 un'aquila calva, Clutch.
+>FRA|Footix, la mascotte dei Mondiali del 1998, era un galletto blu. Nel 2019 le donne ebbero Ettie, sua figlia.
+>KOR|Nel 2002 le mascotte dei Mondiali furono tre creature spaziali, Ato, Kaz e Nik. La Corea del Sud le divise con il Giappone.
+>JPN|Nel 2002 le mascotte dei Mondiali furono tre creature del futuro. I nomi si votavano anche al McDonald's.
+>ZAF|Zakumi, la mascotte dei Mondiali del 2010, era un leopardo con i capelli verdi. "Kumi" vuol dire dieci in molte lingue africane.
+>BRA|Fuleco, la mascotte dei Mondiali del 2014, era un armadillo. Quello vero si arrotola come un pallone, e rischia di sparire.
+>RUS|Zabivaka, la mascotte dei Mondiali del 2018, era un lupo con gli occhiali da sport. Il nome vuol dire "quello che segna".
+>QAT|La mascotte dei Mondiali del 2022, La'eeb, era un copricapo arabo che volava. Molti lo scambiarono per un fantasmino.
+>CAN|Maple, una delle tre mascotte dei Mondiali del 2026, è un alce che fa il portiere. Maple vuol dire acero, come la foglia della bandiera.
+<URY|L'Uruguay ospitò il primo Mondiale, nel 1930, ma allora le mascotte non esistevano ancora.
+<CHL|Il Cile ospitò i Mondiali del 1962. La prima mascotte arrivò solo all'edizione dopo.
+<SWE|La Svezia ospitò i Mondiali del 1958, senza mascotte. Nel 1995, per quelli delle donne, ebbe un elmo vichingo di nome Fiffi.
+<CHE|La Svizzera ospitò i Mondiali del 1954, dodici anni prima della prima mascotte.
+@lg-rupia|parole|t|dove la moneta si chiama rupia, o quasi|Come la rupia indiana.|Rupia viene dal sanscrito e vuol dire argento lavorato: le prime monete erano d'argento.|IND PAK NPL LKA IDN *MDV MUS *SYC|Wikipedia, Rupee
+>IND|Sulle banconote indiane il valore è scritto in 17 lingue diverse. E su tutte c'è il volto di Gandhi.
+>PAK|Il Pakistan nacque nel 1947 e non aveva ancora le sue rupie. All'inizio usò quelle indiane, con sopra un timbro.
+>NPL|Sulle rupie del Nepal c'è il monte Everest. Prima c'era il re, ma nel 2008 il paese è diventato una repubblica.
+>LKA|Sulle rupie dello Sri Lanka ci sono uccelli e farfalle che vivono solo sull'isola, e sul retro i danzatori con le maschere.
+>IDN|Con circa 50 euro si diventa milionari: in Indonesia un milione di rupie vale più o meno così.
+>MDV|Alle Maldive si chiama rufiyaa. Prima dei soldi, qui, si pagava con le conchiglie: le usavano fino in Africa.
+>MUS|Il francobollo più famoso di Mauritius vale milioni di euro, ma nel portafoglio ci sono le rupie. Qui arrivarono con gli operai indiani.
+>SYC|Sulle rupie delle Seychelles ci sono tartarughe, pesci e uccelli. Su una vecchia banconota, tra le palme, qualcuno aveva nascosto una parola per scherzo.
+<BTN|La moneta del Bhutan si chiama ngultrum. Vale però quanto la rupia indiana, e nei negozi accettano tutte e due.
+<BGD|Il Bangladesh ha il taka. La rupia pakistana la lasciò dopo l'indipendenza, nel 1971.
+@lg-dinaro|parole|r|dove la moneta si chiama dinaro|O denaro, che è la stessa parola.|Dinaro viene dal denario, la moneta d'argento degli antichi Romani. È la stessa parola di "denaro".|DZA TUN LBY *BHR IRQ JOR *KWT *SRB *MKD|Wikipedia, Dinar
+>DZA|Il dinaro algerino è diviso in 100 centesimi. Con l'indipendenza, nel 1964, prese il posto del franco.
+>TUN|Il dinaro tunisino non si può portare fuori dal paese: prima di ripartire va cambiato.
+>LBY|Il dinaro libico si divide in mille dirham, non in cento centesimi.
+>BHR|Un dinaro del Bahrein vale più di due euro. È tra le monete più preziose del mondo.
+>IRQ|I vecchi dinari iracheni con la faccia di Saddam Hussein furono ritirati nel 2003. Ora ci sono monumenti e palme.
+>JOR|Il dinaro giordano vale più di un euro. Sulle banconote ci sono i re, e sul retro Petra e altri monumenti.
+>KWT|Il dinaro del Kuwait è la moneta che vale di più al mondo: ce ne vogliono circa tre euro per averne uno.
+>SRB|Sul biglietto da 100 dinari serbi c'è Nikola Tesla. Nel 1993 ne stamparono uno da 500 miliardi: i prezzi raddoppiavano ogni giorno e mezzo.
+>MKD|Si chiama denar, dal denario dei Romani. Le banconote mostrano mosaici antichi e pavoni.
+<SDN|Il Sudan ha avuto il dinaro fino al 2007. Poi è tornato alla sterlina.
+<ARE|Negli Emirati c'è il dirham. Prima del 1973, in alcune città, si usavano i dinari del Bahrein.
+@lg-peso|parole|t|dove la moneta si chiama peso|È un nome spagnolo.|Peso in spagnolo vuol dire proprio peso: una volta contava quanto argento c'era nella moneta.|MEX ARG *CHL COL CUB *DOM *PHL *URY|Wikipedia, Peso
+>MEX|Il simbolo del dollaro, la S con la sbarra, nacque per il peso. Le monete d'argento messicane girarono per secoli fino in Cina.
+>ARG|In Argentina i prezzi salgono così in fretta che al peso, più volte, hanno dovuto togliere degli zeri. Molti risparmiano in dollari.
+>CHL|In Cile un caffè costa migliaia di pesos. Le monetine da 1 e da 5 le hanno abolite: metallo sprecato.
+>COL|Sul biglietto da 50.000 pesos colombiani c'è lo scrittore Gabriel García Márquez, circondato dalle farfalle.
+>CUB|A Cuba, fino al 2021, c'erano due pesos diversi: uno per i cubani e uno, molto più caro, per i turisti.
+>DOM|Sul biglietto da 200 pesos dominicani ci sono le tre sorelle Mirabal, uccise nel 1960 dal dittatore Trujillo.
+>PHL|Il peso arrivò nelle Filippine con le navi spagnole cariche d'argento messicano. La Spagna se n'è andata, il nome è rimasto.
+>URY|Sul biglietto da 1.000 pesos uruguaiani c'è una poetessa, Juana de Ibarbourou. Sulle monete, invece, armadilli e capibara.
+<ESP|In Spagna, prima dell'euro, c'era la peseta: il nome viene da "piccolo pezzo".
+<BOL|In Bolivia c'è il boliviano. Il peso boliviano sparì nel 1987, travolto dai prezzi.
+@lg-franco|parole|r|dove la moneta si chiama franco|Nel mondo di oggi, non prima dell'euro.|Il primo franco lo coniò un re di Francia nel 1360, tornato libero dalla prigionia: "franco" vuol dire libero.|CHE *LIE *BEN *BFA CMR *CAF *TCD *COM COG CIV *GNQ GAB *GNB MLI NER SEN *TGO *BDI COD *DJI GIN *RWA|Wikipedia, Franc
+>CHE|Il franco svizzero è una delle monete più sicure del mondo. Il pezzo da 10 centesimi è uguale dal 1879: è la moneta più vecchia ancora in uso.
+>LIE|Il Liechtenstein usa il franco svizzero dal 1924. Le poche monete con il volto del suo principe sono per i collezionisti.
+>BEN|Il Benin usa il franco CFA, lo stesso di altri sette paesi dell'Africa occidentale. Il pesce sega sul biglietto era un simbolo portafortuna.
+>BFA|Il Burkina Faso usa il franco CFA, lo stesso di altri sette paesi. Il suo valore è legato all'euro: 656 franchi, sempre.
+>CMR|Il Camerun usa il franco CFA dell'Africa centrale. La banca che lo emette, per sei paesi, sta nella capitale Yaoundé.
+>CAF|Nel 2022 la Repubblica Centrafricana, accanto al franco CFA, rese ufficiale anche il Bitcoin. Tornò indietro dopo un anno.
+>TCD|Il Ciad usa il franco CFA. Vale come quello del Senegal, ma non è lo stesso: in Africa occidentale non lo accettano.
+>COM|Le Comore hanno un franco tutto loro. Sulla banconota da 1.000 nuota il celacanto, un pesce che si credeva estinto dai tempi dei dinosauri.
+>COG|Il Congo usa il franco CFA. Dall'altra parte del fiume c'è un altro Congo, che ha un altro franco: per cambiare soldi si va in barca.
+>CIV|La Costa d'Avorio usa il franco CFA, insieme ad altri sette paesi. È quella con l'economia più forte del gruppo.
+>GNQ|La Guinea Equatoriale parla spagnolo, ma usa il franco CFA dal 1985. Prima aveva l'ekwele.
+>GAB|Il Gabon usa il franco CFA, insieme ad altri cinque paesi dell'Africa centrale.
+>GNB|La Guinea-Bissau parla portoghese ed è circondata da ex colonie francesi. Nel 1997 ha lasciato il suo peso per il franco dei vicini.
+>MLI|Il Mali lasciò il franco CFA nel 1962 per averne uno tutto suo. Non andò bene, e nel 1984 tornò indietro.
+>NER|Il Niger usa il franco CFA, che ha due serie di banconote: una per l'Africa occidentale, una per quella centrale.
+>SEN|A Dakar ha sede la banca che emette il franco CFA per otto paesi. Le banconote però si stampano in Francia.
+>TGO|Il Togo usa il franco CFA. Da anni otto paesi vogliono cambiarlo con una moneta nuova, l'eco, ma la data slitta sempre.
+>BDI|Il Burundi ha un franco tutto suo. Le banconote mostrano i tamburi reali, il simbolo del paese.
+>COD|La Repubblica Democratica del Congo ha un suo franco. Vale così poco che per le spese grandi quasi tutti usano i dollari.
+>DJI|Il franco di Gibuti è legato al dollaro dal 1949: è rimasto allo stesso valore per decenni.
+>GIN|La Guinea fu l'unica colonia a dire no a De Gaulle, nel 1958, e si fece un franco tutto suo. I francesi, andandosene, portarono via perfino i telefoni.
+>RWA|Il Ruanda ha un suo franco. Su una banconota c'è un gorilla di montagna, su un'altra dei bambini davanti al computer.
+<FRA|La Francia ha usato il franco per secoli, ma dal 2002 ha l'euro. Resiste solo in alcune sue isole del Pacifico.
+<BEL|Il franco belga è sparito nel 2002, con l'euro.
+<LUX|Il franco lussemburghese è sparito nel 2002, con l'euro.
+<MDG|Il Madagascar aveva il franco fino al 2005. Oggi c'è l'ariary, che si divide in cinque, non in cento.
+<MRT|La Mauritania lasciò il franco nel 1973. Oggi ha l'ouguiya, diviso in cinque parti.
+@ft-nonatale|feste|t|dove il 25 dicembre è un giorno come gli altri|Natale non è festa, o cade in un'altra data.|In una quarantina di paesi il 25 dicembre si va a scuola e al lavoro: o Natale non c'è, o si festeggia a gennaio.|AFG DZA AZE BHR *BTN *KHM CHN COM IRN *ISR JPN KWT LAO LBY MDV MRT *MNG MAR PRK OMN QAT SAU SOM TJK THA TUN TUR TKM ARE UZB *VNM YEM *EGY *ETH RUS *SRB *GEO *ARM KAZ KGZ|Wikipedia, Christmas e Public holidays dei singoli paesi
+>AFG|Il 25 dicembre qui non è festa: quasi tutti sono musulmani. La festa più attesa è quella che chiude il Ramadan.
+>DZA|Il 25 dicembre qui si lavora: quasi tutti sono musulmani. Il primo dell'anno, invece, è festa.
+>AZE|Il 25 dicembre si lavora, ma pochi giorni dopo arriva Nonno Gelo con i regali: qui li porta a Capodanno.
+>BHR|Il 25 dicembre si lavora, anche se gli alberghi fanno l'albero. Il giorno libero è appena passato: il 16 e il 17 è la festa nazionale.
+>BTN|Il 25 dicembre qui è un giorno normale. Il paese è buddista, e la festa più amata è il Tshechu, con i monaci che danzano in maschera.
+>KHM|Il 25 dicembre si lavora. La grande festa è ad aprile, il Capodanno khmer: tre giorni di acqua e borotalco addosso a tutti.
+>CHN|Il 25 dicembre si va a scuola. Però i ragazzi si regalano una mela: in cinese "mela" somiglia a "notte di pace". A Hong Kong e Macao invece è festa.
+>COM|Il 25 dicembre è un giorno come gli altri: quasi tutti gli abitanti sono musulmani.
+>IRN|Il 25 dicembre si lavora. Pochi giorni prima, nella notte più lunga dell'anno, tutti restano svegli a mangiare anguria e melagrana.
+>ISR|Il 25 dicembre negli uffici si lavora. Ma a Nazaret, la città di Gesù, c'è una grande parata con le luci.
+>JPN|Il 25 dicembre si lavora, ma la sera prima è una specie di San Valentino. E la cena tradizionale è il pollo fritto di KFC, da prenotare.
+>KWT|Il 25 dicembre è un giorno normale. Le grandi feste sono a febbraio: indipendenza e liberazione, con le battaglie d'acqua.
+>LAO|Il 25 dicembre è un giorno normale. La festa che ferma tutto è ad aprile: il Capodanno, tre giorni a tirarsi acqua.
+>LBY|Il 25 dicembre è un giorno normale, ma il 24 no: è la festa dell'indipendenza, arrivata nel 1951.
+>MDV|Per legge gli abitanti sono tutti musulmani e il 25 dicembre si lavora. Negli alberghi per turisti, invece, Babbo Natale arriva in barca.
+>MRT|Il 25 dicembre è un giorno come gli altri. È una repubblica islamica: le feste seguono la luna.
+>MNG|Il 25 dicembre si lavora. Quattro giorni dopo però è festa: il 29 dicembre 1911 il paese diventò indipendente dalla Cina.
+>MAR|Il 25 dicembre si lavora. Dal 2024, poco dopo, c'è una festa in più: il Capodanno berbero, a metà gennaio.
+>PRK|Natale non si può festeggiare. Il giorno libero è il 27 dicembre, la festa della Costituzione.
+>OMN|Il 25 dicembre è un giorno normale. In compenso è da qui che veniva l'incenso, uno dei doni dei Re Magi.
+>QAT|Il 25 dicembre si lavora. La festa nazionale è una settimana prima, il 18: lo stesso giorno, nel 2022, si giocò qui la finale dei Mondiali.
+>SAU|Il 25 dicembre è un giorno normale. Fino a pochi anni fa vendere un albero di Natale era vietato: si compravano di nascosto.
+>SOM|Nel 2015 il governo ha vietato di festeggiare Natale, anche negli alberghi. Il 25 dicembre è un giorno come gli altri.
+>TJK|Il 25 dicembre si lavora. Nelle scuole, da qualche anno, sono vietati anche l'albero e i regali di Capodanno.
+>THA|Il 25 dicembre si lavora, ma ad Ayutthaya i Babbo Natale arrivano in groppa agli elefanti, con regali per i bambini delle scuole.
+>TUN|Il 25 dicembre è un giorno normale. Pochi giorni prima, il 17, si ricorda la rivoluzione del 2010.
+>TUR|San Nicola, quello vero, era un vescovo di Myra, nel sud della Turchia. Però il 25 dicembre qui si lavora.
+>TKM|Il 25 dicembre si lavora. Pochi giorni prima, il 12, è festa per la neutralità: il paese non sta con nessuno.
+>ARE|Il 25 dicembre si lavora. Eppure ad Abu Dhabi, nel 2010, un albergo fece un albero di Natale da 11 milioni di dollari, con diamanti veri.
+>UZB|Il 25 dicembre è un giorno normale. I regali li porta Nonno Gelo a Capodanno, e qui si chiama Qorbobo.
+>VNM|Il 25 dicembre si lavora, ma la notte prima le strade di Hanoi e Saigon sono così piene che i motorini non si muovono più.
+>YEM|Il 25 dicembre è un giorno come gli altri. Le feste seguono il calendario islamico, che si sposta ogni anno di 11 giorni.
+>EGY|Il Natale dei cristiani copti è il 7 gennaio, e quello è festa per tutti. Il 25 dicembre invece si lavora.
+>ETH|Natale qui si chiama Genna e cade il 7 gennaio. Si festeggia anche con un gioco simile all'hockey, che dicono inventato dai pastori di Betlemme.
+>RUS|Per la Chiesa russa Natale è il 7 gennaio. I regali però arrivano a Capodanno, con Nonno Gelo e sua nipote Snegurochka.
+>SRB|I serbi festeggiano Natale il 7 gennaio. La vigilia si brucia un ramo di quercia e ogni scintilla è un augurio.
+>GEO|Natale è il 7 gennaio, con una grande processione. L'albero tradizionale è un ramo di nocciolo arricciato: sembra la barba di un vecchio.
+>ARM|Qui Natale è il 6 gennaio, insieme all'Epifania. Una volta era così per tutti i cristiani, e gli armeni non hanno mai cambiato.
+>KAZ|Il Natale che vale come festa è quello ortodosso, il 7 gennaio. Il 25 dicembre si lavora.
+>KGZ|Il Natale che vale come festa è quello ortodosso, il 7 gennaio. Il 25 dicembre si lavora.
+<TWN|Il 25 dicembre qui è festa davvero, ma non per Natale: è il giorno della Costituzione. L'hanno rimesso nel 2025.
+<PAK|Il 25 dicembre qui è festa, ma non solo per i cristiani: è il compleanno di Jinnah, il fondatore del paese.
+<CUB|A Cuba il 25 dicembre non è stato festa dal 1969 al 1997. Lo rimise Fidel Castro per la visita del Papa.
+<IRQ|In Iraq il 25 dicembre è festa per tutti, dal 2020. Eppure i cristiani sono pochissimi.
+<IND|In India il 25 dicembre è festa nazionale, anche se i cristiani sono solo due su cento.
+<BGD|In Bangladesh il 25 dicembre è festa per tutti, anche se i cristiani sono meno di uno su cento.
+@ft-epifania|feste|t|dove il 6 gennaio è festa, come da noi|Per l'Epifania, i Re Magi o il Natale armeno.|Il 6 gennaio ricorda l'arrivo dei Re Magi. In Italia arriva la Befana, altrove i Re in persona.|ITA *SMR VAT ESP *AND AUT DEU CHE *LIE POL SVK HRV SWE FIN GRC *CYP ROU *DOM *COL URY *ARM *LBN|Wikipedia, Epiphany e Public holidays dei singoli paesi
+>ITA|Arriva la Befana, che esiste solo da noi. La festa fu cancellata nel 1977 per lavorare di più, e tornò nel 1985 a furor di popolo.
+>SMR|Il 6 gennaio è festa e i bambini aspettano la Befana, proprio come nel resto dell'Italia intorno.
+>VAT|Il 6 gennaio un corteo in costume sfila fino a piazza San Pietro, con i Re Magi a cavallo che portano doni al Papa.
+>ESP|I regali non li porta Babbo Natale ma i Re Magi, il 6 gennaio. La sera prima sfilano in ogni città, lanciando caramelle.
+>AND|La sera del 5 gennaio i Re Magi arrivano in parata, a volte con gli sci. Il giorno dopo è festa, e si aprono i regali.
+>AUT|Bambini vestiti da Re Magi bussano alle porte, cantano e raccolgono soldi per i poveri. Poi scrivono con il gesso C+M+B.
+>DEU|È festa solo in tre regioni, tra cui la Baviera. Il duomo di Colonia dice di avere le ossa dei tre Re Magi, in una cassa d'oro.
+>CHE|È festa solo in alcuni cantoni, come il Ticino. Si mangia una corona di pane dolce: chi trova il re nascosto comanda per un giorno.
+>LIE|I bambini vestiti da Re Magi vanno di casa in casa, e il 6 gennaio non si lavora.
+>POL|Festa dal 2011, dopo cinquant'anni di divieto. A Varsavia sfilano i Re Magi con i cammelli, e tutti hanno una corona di carta.
+>SVK|È festa nazionale, e in tante case si benedice la porta con il gesso: tre lettere, i nomi dei Re Magi, e l'anno nuovo.
+>HRV|È la festa dei Tre Re, e non si lavora. È il giorno in cui si smonta l'albero di Natale.
+>SWE|Si chiama "tredicesimo giorno": tanti ne passano da Natale. Ma l'albero si toglie una settimana dopo, ballandoci intorno.
+>FIN|Si chiama Loppiainen, che viene da "fine": finisce il Natale. L'avevano spostata di sabato, poi nel 1992 è tornata al suo giorno.
+>GRC|Il prete lancia una croce in mare e i ragazzi si tuffano a prenderla, anche se fa freddo. Chi la trova avrà fortuna tutto l'anno.
+>CYP|La croce viene lanciata nel porto di Larnaca, e i nuotatori si sfidano a chi la prende.
+>ROU|Si chiama Boboteaza, e dal 2024 non si lavora. I preti benedicono l'acqua, e in alcuni villaggi si corre a cavallo.
+>DOM|I regali li portano i Re Magi. La notte prima i bambini mettono l'erba sotto il letto, per i cammelli.
+>COL|È festa, ma spostata al lunedì: così il fine settimana è più lungo. A Pasto, il 6, c'è il Carnevale dei Neri e dei Bianchi.
+>URY|Lo Stato è così laico che la chiama Giorno dei bambini. Ma i regali li portano sempre i Re Magi.
+>ARM|Qui il 6 gennaio è proprio Natale, insieme all'Epifania. Una volta era così per tutti i cristiani.
+>LBN|Il 6 gennaio è festa per il Natale degli armeni. In Libano ne vivono tanti: i loro nonni arrivarono qui scappando da un genocidio.
+<FRA|In Francia il 6 gennaio si lavora. Però si mangia la torta dei Re: dentro c'è una statuina, e chi la trova si mette la corona.
+<MEX|In Messico i Re Magi portano i regali e si mangia una ciambella enorme. Per legge però il 6 gennaio non è festa.
+<PRT|In Portogallo il 6 gennaio si lavora, ma si mangia il bolo rei, la torta dei Re.
+<ARG|In Argentina i bambini lasciano le scarpe per i Re Magi, con acqua per i cammelli. Però il 6 gennaio si lavora.
+@ft-immacolata|feste|r|dove l'8 dicembre è festa, come da noi|Quasi sempre per l'Immacolata.|L'8 dicembre i cattolici festeggiano l'Immacolata. In alcuni paesi è festa per altri motivi.|ITA *SMR VAT ESP PRT *AND AUT CHE *LIE *MCO MLT ARG CHL COL PER *PRY *NIC *PAN *GNQ *SYC PHL *TLS *UZB|Wikipedia, Feast of the Immaculate Conception e Public holidays dei singoli paesi
+>ITA|È il giorno in cui si fa l'albero. A Roma i vigili del fuoco salgono in cima a una colonna altissima, e mettono una corona di fiori alla Madonna.
+>SMR|L'8 dicembre è festa, come in Italia: ed è il giorno in cui si accendono le luci di Natale.
+>VAT|Il dogma dell'Immacolata lo proclamò Pio IX, l'8 dicembre 1854. Da allora ogni anno il Papa va in piazza di Spagna.
+>ESP|L'Immacolata è la patrona di Spagna. Il 6 dicembre è festa della Costituzione: tutti fanno il ponte più lungo dell'anno.
+>PRT|Nel 1646 il re donò la sua corona alla Madonna. Da quel giorno nessun re portoghese si è più messo la corona in testa.
+>AND|L'8 dicembre è festa, e di solito è il ponte che apre la stagione dello sci.
+>AUT|È festa, ma i negozi possono aprire: era il giorno dello shopping, e gli austriaci andavano tutti a comprare in Germania.
+>CHE|È festa solo nei cantoni cattolici, circa metà del paese. Negli altri si lavora.
+>LIE|È festa, ma i negozi restano aperti: è uno dei giorni preferiti per i regali di Natale.
+>MCO|L'Immacolata è la patrona della cattedrale di Monaco, e l'8 dicembre non si lavora.
+>MLT|A Cospicua si porta in processione una statua della Madonna, la stessa da secoli, tra fuochi d'artificio e bande.
+>ARG|L'8 dicembre è festa, ed è il giorno in cui si fa l'albero. Fuori però è quasi estate.
+>CHL|Centinaia di migliaia di persone vanno al santuario di Lo Vásquez, a piedi, in bici o in ginocchio. Chiudono l'autostrada.
+>COL|La sera del 7 è la notte delle candeline: tutto il paese accende lumini e lanterne davanti a casa. L'8 si riposa.
+>PER|L'8 dicembre è festa nazionale. Il giorno dopo si ricorda Ayacucho, la battaglia che cacciò gli spagnoli.
+>PRY|È la festa della Madonna di Caacupé: più di un milione di persone va al santuario, molti a piedi per tutta la notte.
+>NIC|La sera del 7 è la Gritería: si va di casa in casa a gridare "Chi causa tanta gioia?". Chi risponde riceve dolci e frutta.
+>PAN|L'8 dicembre qui è la festa della mamma. Fu la moglie di un presidente a volerla in questa data.
+>GNQ|L'Immacolata è la patrona del paese, e l'8 dicembre è festa. È l'unico paese africano che parla spagnolo.
+>SYC|L'Immacolata è la patrona delle Seychelles. A Victoria c'è la processione, a un passo dalle spiagge.
+>PHL|È festa in tutto il paese solo dal 2017. Le processioni mostrano decine di statue della Madonna, tutte diverse e piene di fiori.
+>TLS|È uno dei due soli paesi quasi tutti cattolici dell'Asia, e l'8 dicembre è festa. L'altro sono le Filippine.
+>UZB|Qui l'8 dicembre è festa, ma la Madonna non c'entra: è il giorno della Costituzione, votata nel 1992.
+<IRL|In Irlanda l'8 dicembre si lavora. Una volta però tutta la campagna andava a Dublino a fare i regali di Natale.
+<POL|In Polonia, cattolicissima, l'8 dicembre si va solo a messa. Poi si lavora.
+<FRA|In Francia si lavora, ma a Lione l'8 dicembre ogni finestra ha un lumino: è la Festa delle luci.
+@ft-schiavitu|feste|r|dove è festa nazionale per la fine della schiavitù|Nella data in cui fu abolita lì.|In molte isole la fine della schiavitù è una festa grande quanto l'indipendenza.|USA JAM BRB TTO BHS *ATG *GRD GUY *VCT *DMA *LCA *KNA BLZ SUR *MUS|Wikipedia, Emancipation Day
+>USA|Si chiama Juneteenth, il 19 giugno. Quel giorno del 1865 gli schiavi del Texas seppero di essere liberi: con più di due anni di ritardo.
+>JAM|Il 1° agosto si ricorda il 1838. Nella notte prima suonano i tamburi: allora gli schiavi salirono sulle colline ad aspettare l'alba, da liberi.
+>BRB|Il 1° agosto si ricorda la fine della schiavitù. Il monumento più famoso è Bussa, uno schiavo che spezza le catene.
+>TTO|Fu il primo paese a farne una festa nazionale, nel 1985. Il 1° agosto si sfila con abiti africani e tamburi.
+>BHS|È il primo lunedì d'agosto. Nel villaggio di Fox Hill, dove la notizia arrivò in ritardo, si festeggia una settimana dopo.
+>ATG|Ad agosto, per ricordare la fine della schiavitù, qui c'è il Carnevale. Si comincia a ballare prima dell'alba.
+>GRD|Il primo lunedì d'agosto si ricorda la fine della schiavitù. La sera del Carnevale si sfila con le catene e il corpo dipinto di nero.
+>GUY|Il 1° agosto si ricorda la fine della schiavitù. Gli ex schiavi unirono i risparmi e comprarono intere piantagioni, per farne i loro villaggi.
+>VCT|Il 1° agosto si ricorda la fine della schiavitù. Qui vivevano anche i Garifuna, neri che non furono mai schiavi di nessuno.
+>DMA|Il primo lunedì d'agosto si ricorda la fine della schiavitù. Molti schiavi erano già scappati sulle montagne, dove nessuno li trovava.
+>LCA|Il 1° agosto si ricorda la fine della schiavitù. Per anni gli schiavi fuggiti avevano combattuto nei boschi contro gli inglesi.
+>KNA|Il primo lunedì d'agosto si ricorda la fine della schiavitù. A Nevis, negli stessi giorni, c'è la grande festa Culturama.
+>BLZ|È la festa più giovane: il 1° agosto non si lavora solo dal 2021. Prima la fine della schiavitù non aveva un giorno suo.
+>SUR|Si chiama Keti Koti, "catene spezzate", ed è il 1° luglio. Le donne portano il koto, un vestito enorme nato al tempo della schiavitù.
+>MUS|Il 1° febbraio si ricorda il 1835. Sul monte Le Morne si nascondevano gli schiavi fuggiti: videro arrivare i soldati con la notizia, e si buttarono.
+<BRA|Il Brasile fu l'ultimo paese d'America ad abolire la schiavitù, il 13 maggio 1888. Quel giorno però si lavora: la festa è a novembre, per l'eroe Zumbi.
+<HTI|Ad Haiti gli schiavi si liberarono da soli, con una rivolta, e fondarono il paese. La festa è quella dell'indipendenza, il 1° gennaio.
+<CAN|In Canada il 1° agosto ricorda la fine della schiavitù dal 2021. Però non è un giorno di riposo.
+@ft-donna|feste|t|dove l'8 marzo è festa e non si lavora|Per la festa della donna. In certi paesi riposano solo le donne.|L'8 marzo diventò giorno di riposo prima in Unione Sovietica. Molti paesi l'hanno tenuto anche dopo.|RUS UKR BLR *MDA GEO *ARM AZE KAZ KGZ UZB TKM TJK *MNG CHN *LAO *DEU *CUB AGO *ZMB *UGA *BFA *GNB *ERI *MDG *NPL *KHM *SLE *SSD|Wikipedia, International Women's Day
+>RUS|È una delle feste più sentite dell'anno: i prezzi dei fiori volano, e quel giorno gli uomini cucinano.
+>UKR|L'8 marzo è festa dai tempi sovietici. Ogni tanto qualcuno propone di toglierla, ma resiste.
+>BLR|L'8 marzo non si lavora, e a ogni donna si regalano fiori: tulipani, quasi sempre.
+>MDA|L'8 marzo è festa, e arriva subito dopo il Mărțișor: a marzo tutti portano un fiocchetto bianco e rosso.
+>GEO|Qui le feste sono due: il 3 marzo quella della mamma, l'8 quella della donna. Tutti e due giorni di riposo.
+>ARM|L'8 marzo comincia un mese intero dedicato alle donne: finisce il 7 aprile, con la festa della maternità e della bellezza.
+>AZE|L'8 marzo è festa. Il paese diede il voto alle donne già nel 1918, prima di quasi tutta l'Europa.
+>KAZ|L'8 marzo è festa e si regalano tulipani: il fiore è nato proprio su queste montagne.
+>KGZ|L'8 marzo è festa. Si ricorda anche Kurmanjan Datka, la donna che guidò il paese nell'Ottocento.
+>UZB|L'8 marzo è festa, e le strade si riempiono di venditori di fiori. Due settimane dopo si festeggia la primavera.
+>TKM|L'8 marzo è festa. Il presidente regala a ogni donna del paese una piccola somma di denaro.
+>TJK|Qui si chiama Festa della mamma, ma è lo stesso giorno: l'8 marzo non si lavora.
+>MNG|L'8 marzo è festa. Qui le donne studiano più degli uomini: all'università ci sono molte più ragazze che ragazzi.
+>CHN|L'8 marzo le donne hanno mezza giornata libera, per legge. Gli uomini restano al lavoro.
+>LAO|L'8 marzo riposano solo le donne: per gli uomini è un giorno normale.
+>DEU|È festa solo a Berlino, dal 2019, e nel Meclemburgo, dal 2023. A proporre una giornata mondiale delle donne fu una tedesca, Clara Zetkin.
+>CUB|L'8 marzo si regalano fiori a ogni donna: anche il tassista, anche il vigile.
+>AGO|L'8 marzo è festa. A Luanda si ricorda anche la regina Njinga: quando un governatore non le offrì una sedia, si sedette su un suo servitore.
+>ZMB|L'8 marzo è festa e le donne sfilano in piazza, tutte con la stessa stoffa stampata per l'occasione.
+>UGA|L'8 marzo è festa. Una città diversa, ogni anno, ospita la grande celebrazione con il presidente.
+>BFA|L'8 marzo è festa. In certi anni, per un giorno, agli uomini toccava fare la spesa e cucinare: lo aveva voluto il presidente Sankara.
+>GNB|L'8 marzo è festa. Si ricordano anche le donne che combatterono per l'indipendenza, come Titina Silá.
+>ERI|L'8 marzo è festa. Nella guerra d'indipendenza un combattente su tre era una donna.
+>MDG|L'8 marzo riposano solo le donne. Quando il paese era un regno, nell'Ottocento, quasi sempre comandava una regina.
+>NPL|L'8 marzo è festa. A settembre le donne ne hanno un'altra, Teej: vestite di rosso, ballano per strada tutto il giorno.
+>KHM|L'8 marzo è festa, e si regalano fiori a mamme, mogli e colleghe. Poi, ad aprile, tocca al Capodanno khmer.
+>SLE|L'8 marzo è festa. Dal 2023 una legge riserva alle donne quasi un terzo dei posti in parlamento.
+>SSD|L'8 marzo è festa nel paese più giovane del mondo, nato nel 2011.
+<ITA|In Italia l'8 marzo si regalano mimose, un'idea del 1946. Però si lavora.
+@ft-buddha|feste|t|dove il compleanno di Buddha è festa nazionale|Spesso si chiama Vesak, e cade tra aprile e giugno.|Il compleanno di Buddha cade con la luna piena di maggio. In molti paesi lo stesso giorno si ricorda tutta la sua vita.|THA *LKA MMR KHM IND *NPL *BTN *BGD *MYS SGP *IDN KOR *MNG|Wikipedia, Vesak
+>THA|La sera si gira tre volte intorno al tempio, con una candela, un fiore e l'incenso. Per tradizione, quel giorno non si vendono alcolici.
+>LKA|La festa di Buddha dura due giorni e le strade si riempiono di lanterne. Le famiglie offrono cibo gratis a chiunque passi.
+>MMR|Per la festa di Buddha si versa acqua ai piedi degli alberi di fico: è sotto uno di questi che Buddha capì tutto.
+>KHM|La festa di Buddha si celebra ad Angkor, dove i monaci passano in fila tra i templi, con le candele accese.
+>IND|A Bodh Gaya c'è ancora un fico discendente di quello di Buddha. Il giorno del suo compleanno arrivano pellegrini da tutta l'Asia.
+>NPL|Buddha è nato qui, a Lumbini: una colonna di pietra di quasi 2.300 anni fa segna il posto. Il suo compleanno è festa nazionale.
+>BTN|Il paese è buddista e la festa di Buddha è un giorno di riposo e preghiera. Per quel giorno non si vende carne.
+>BGD|È un paese musulmano, ma il compleanno di Buddha è festa per tutti. I buddisti sono meno di uno su cento.
+>MYS|A Kuala Lumpur sfilano carri coperti di luci e fiori. Il paese è musulmano, ma il compleanno di Buddha è festa nazionale.
+>SGP|Il compleanno di Buddha è festa dal 1955. In molti, quel giorno, comprano uccellini in gabbia per liberarli.
+>IDN|I monaci camminano fino a Borobudur, il tempio buddista più grande del mondo, e di sera fanno volare migliaia di lanterne.
+>KOR|Seul si riempie di lanterne di carta a forma di fiore di loto. Nei templi, quel giorno, il pranzo è gratis per tutti.
+>MNG|Il compleanno di Buddha è festa nazionale solo dal 2020. Sotto il comunismo quasi tutti i monasteri erano stati distrutti.
+<JPN|In Giappone l'8 aprile si versa tè dolce su una statuina di Buddha bambino. Però non è un giorno di festa.
+<LAO|In Laos la festa di Buddha si celebra lanciando razzi di bambù, per chiamare la pioggia. Non è però tra le feste nazionali.
+<TWN|A Taiwan il compleanno di Buddha si festeggia di domenica: è un giorno importante, ma non di riposo.
+<VNM|In Vietnam milioni di persone vanno nei templi, ma il compleanno di Buddha non è più festa dal 1975.
+@vs-luna|storia|t|dove andarono gli astronauti della Luna, nel giro del mondo dopo lo sbarco|Armstrong, Aldrin e Collins, autunno 1969. Valgono i paesi di oggi.|Due mesi dopo la Luna, Armstrong, Aldrin e Collins fecero il giro della Terra in 38 giorni, per salutare tutti.|USA MEX COL ARG BRA ESP FRA NLD BEL *NOR DEU GBR ITA VAT *SRB TUR *COD IRN IND *BGD THA AUS KOR JPN|Wikipedia, Apollo 11
+>USA|Gli astronauti della Luna, appena tornati, restarono chiusi 21 giorni in quarantena: si temevano microbi lunari. Poi quattro milioni di persone li applaudirono a New York.
+>MEX|Il giro del mondo degli astronauti della Luna cominciò a Città del Messico. Si misero in testa dei sombreri, e la folla impazzì.
+>COL|A Bogotá gli astronauti della Luna fecero la seconda tappa del loro giro del mondo, nell'autunno 1969.
+>ARG|A Buenos Aires gli astronauti della Luna sfilarono tra la folla, nell'autunno 1969. Era il loro giro del mondo in 38 giorni.
+>BRA|Gli astronauti della Luna passarono da Rio de Janeiro, durante il loro giro del mondo del 1969.
+>ESP|Gli astronauti della Luna passarono da Madrid e dalle Canarie. Lì vicino c'era una delle antenne che li avevano seguiti nello spazio.
+>FRA|A Parigi, nel 1969, gli astronauti della Luna ricevettero una medaglia. Jules Verne li aveva immaginati cent'anni prima, partiti dalla Florida.
+>NLD|Ad Amsterdam gli astronauti della Luna incontrarono la regina. Portarono in regalo ai Paesi Bassi un sassolino lunare.
+>BEL|A Bruxelles gli astronauti della Luna furono ricevuti dal re. Tintin c'era arrivato quindici anni prima di loro, ma in un fumetto.
+>NOR|A Oslo gli astronauti della Luna furono ricevuti dal re Olav. Aldrin aveva i nonni svedesi, lì accanto.
+>DEU|Gli astronauti della Luna passarono da Berlino Ovest, a pochi passi dal Muro. Il razzo che li aveva portati lo aveva progettato un tedesco.
+>GBR|A Londra gli astronauti della Luna furono invitati a Buckingham Palace. Armstrong era raffreddato, e aveva paura di attaccarlo alla regina.
+>ITA|A Roma migliaia di persone aspettavano gli astronauti della Luna. Collins, tra l'altro, era proprio nato a Roma.
+>VAT|Il papa Paolo VI ricevette gli astronauti della Luna e regalò loro tre statuine dei Re Magi. Anche loro, disse, avevano seguito una stella.
+>SRB|A Belgrado gli astronauti della Luna incontrarono Tito. Fu l'unico paese comunista del loro giro del mondo.
+>TUR|Ad Ankara gli astronauti della Luna resero omaggio alla tomba di Atatürk, durante il giro del mondo del 1969.
+>COD|A Kinshasa, nel 1969, danzatori e tamburi accolsero gli astronauti della Luna. Aldrin si mise a ballare con loro.
+>IRN|A Teheran gli astronauti della Luna furono ricevuti dallo scià. Dieci anni dopo sarebbe stato cacciato dalla rivoluzione.
+>IND|A Bombay più di un milione di persone scese in strada per vedere gli astronauti della Luna.
+>BGD|Gli astronauti della Luna si fermarono a Dacca, nel 1969. Il Bangladesh non esisteva ancora: si chiamava Pakistan orientale.
+>THA|A Bangkok gli astronauti della Luna furono ricevuti dal re, nell'autunno 1969.
+>AUS|Gli astronauti della Luna passarono da Sydney. Era stata un'antenna australiana a mandare al mondo gran parte delle immagini dello sbarco.
+>KOR|A Seul gli astronauti della Luna sfilarono tra la folla, quasi alla fine del loro giro del mondo.
+>JPN|Il giro del mondo degli astronauti della Luna finì a Tokyo, con una medaglia data di solito solo ai giapponesi.
+<RUS|In Unione Sovietica gli astronauti della Luna non andarono, nel 1969. Armstrong ci passò l'anno dopo, e conobbe la vedova di Gagarin.
+<PRT|Il giro degli astronauti della Luna passò accanto al Portogallo, ma si fermò in Spagna.
+@vs-gama|storia|r|dove fece tappa Vasco da Gama andando in India|Valgono andata e ritorno del primo viaggio, tra il 1497 e il 1499, e i paesi di oggi.|Vasco da Gama trovò la via per l'India girando intorno all'Africa. Partì con quattro navi e ne riportò due.|PRT ESP *CPV ZAF *MOZ KEN IND *SOM *TZA|Wikipedia, Vasco da Gama
+>PRT|Vasco da Gama partì da Lisbona nel 1497, con quattro navi. Riportò a casa un terzo degli uomini e abbastanza spezie da pagare tutto il viaggio.
+>ESP|Vasco da Gama passò dalle Canarie nel luglio 1497. Poi lasciò la costa e restò tre mesi senza vedere terra.
+>CPV|Vasco da Gama si fermò a Capo Verde per acqua e provviste, prima di puntare in mezzo all'Atlantico, dove il vento era migliore.
+>ZAF|Vasco da Gama passò davanti a una costa il giorno di Natale del 1497, e la chiamò Natal. La regione si chiama ancora così.
+>MOZ|In Mozambico Vasco da Gama si finse musulmano per parlare con il sultano. Lo scoprirono, e scappò sparando cannonate.
+>KEN|A Malindi Vasco da Gama trovò finalmente un re amico, che gli prestò una guida per l'India. Il suo pilastro di pietra è ancora lì.
+>IND|Vasco da Gama arrivò in India il 20 maggio 1498. Al re offrì cappelli, miele e catini: i mercanti si misero a ridere.
+>SOM|Al ritorno Vasco da Gama passò davanti a Mogadiscio, grande e ricca, con case a più piani. Non si fermò: le sparò contro.
+>TZA|Vasco da Gama, tornando, passò da Zanzibar. Aveva già perso così tanti marinai che in quei giorni bruciò una nave: non c'era più chi la guidasse.
+<BRA|In Brasile Vasco da Gama non andò mai. Ma una squadra di calcio di Rio porta il suo nome, ed è tra le più famose.
+<MDG|Vasco da Gama passò vicino al Madagascar, senza vederlo. I portoghesi ci arrivarono due anni dopo.
+@vs-zhenghe|storia|r|dove è arrivata la flotta cinese dell'ammiraglio Zheng He|Tra il 1405 e il 1433. Valgono i paesi di oggi.|Quasi un secolo prima di Colombo, la Cina mandò in giro centinaia di navi. Poi, di colpo, smise.|CHN VNM THA MYS IDN LKA IND *MDV IRN *OMN *YEM SAU *SOM *KEN *BGD|Wikipedia, Ming treasure voyages
+>CHN|La flotta di Zheng He partiva da Nanchino, con decine di migliaia di uomini. Le navi più grandi, dicono, erano quattro volte quella di Colombo.
+>VNM|Il porto di Quy Nhon era sempre la prima tappa all'estero della flotta di Zheng He. Ci arrivava in una decina di giorni.
+>THA|La flotta di Zheng He si fermò anche nel Siam, la Thailandia di oggi. Ci sono templi dove lo venerano come un santo.
+>MYS|A Malacca Zheng He costruì i magazzini della flotta, protetti da mura. Il re andò in Cina a ringraziare, con la famiglia e 540 persone.
+>IDN|A Sumatra Zheng He catturò un pirata temutissimo e lo riportò in Cina in catene.
+>LKA|Zheng He lasciò una pietra scritta in tre lingue, con doni per tre religioni. Qualche anno dopo ci fu battaglia, e portò via il re.
+>IND|Calicut era la meta dei primi viaggi di Zheng He: il mercato del pepe. Ci tornò sette volte, e forse ci morì.
+>MDV|La flotta di Zheng He passò anche dalle Maldive. I cinesi ci compravano ambra grigia e conchiglie, che servivano da moneta.
+>IRN|Hormuz, all'ingresso del Golfo Persico, era il posto più ricco raggiunto da Zheng He. Ci comprava perle, rubini e perfino leoni.
+>OMN|La flotta di Zheng He si fermò nel Dhofar. In cambio di seta e porcellana la gente del posto portava incenso.
+>YEM|Il sultano di Aden accolse la flotta di Zheng He e le regalò animali mai visti in Cina, come le zebre.
+>SAU|Alcuni marinai di Zheng He, musulmani, arrivarono fino alla Mecca. Tornarono a casa con un disegno della città.
+>SOM|La flotta di Zheng He arrivò a Mogadiscio. I cinesi notarono le case di pietra a quattro piani, e che non pioveva mai.
+>KEN|Da Malindi, nel 1415, partì per la Cina una giraffa. L'imperatore la scambiò per un unicorno, l'animale che porta fortuna.
+>BGD|Il re del Bengala regalò alla flotta cinese una giraffa, che a sua volta gli era stata regalata dall'Africa. A Pechino impazzirono tutti.
+<PHL|A Manila c'è un monumento a Zheng He, ma quasi certamente la sua flotta non passò mai da queste parti.
+<AUS|Un libro famoso dice che Zheng He scoprì l'Australia. Per gli storici non c'è nemmeno una prova.
+@vs-drake|storia|r|dove passò il pirata Francis Drake nel suo giro del mondo|Tra il 1577 e il 1580. Valgono i paesi di oggi.|Francis Drake fece il giro del mondo rubando agli spagnoli. Per gli inglesi era un eroe, per gli altri un pirata.|GBR *MAR *CPV BRA ARG CHL PER *CRI MEX USA IDN *SLE|Wikipedia, Francis Drake's circumnavigation
+>GBR|Drake tornò a Plymouth nel 1580, con la nave piena d'oro. La regina salì a bordo e lo fece cavaliere: la sua parte valeva più di un anno di tasse.
+>MAR|Il primo porto toccato da Drake fu Mogador, oggi Essaouira. Per nascondere la meta, ai marinai aveva detto che andavano in Egitto.
+>CPV|Vicino a Capo Verde Drake catturò una nave portoghese e si tenne il pilota, che conosceva la strada per il Brasile.
+>BRA|Drake costeggiò il Brasile nella primavera del 1578, cercando la strada per il sud.
+>ARG|In Patagonia Drake fece processare e decapitare un amico, accusato di ribellione. La sera prima avevano cenato insieme.
+>CHL|A Valparaíso gli spagnoli scambiarono la nave di Drake per una delle loro e lo salutarono coi tamburi. Lui rubò il vino e l'oro.
+>PER|Nel porto di Lima Drake tagliò di notte le corde di tutte le navi, così nessuno poté inseguirlo. Poi prese un galeone carico d'argento.
+>CRI|Drake si fermò all'isola del Caño per riparare la nave. Una baia lì davanti si chiama ancora Drake.
+>MEX|A Huatulco Drake saccheggiò il paese, chiesa compresa. Fu il suo ultimo colpo sulla costa americana.
+>USA|Drake sbarcò vicino a San Francisco, in California, e la chiamò Nuova Albione. Poi attraversò il Pacifico.
+>IDN|Alle Molucche Drake caricò sei tonnellate di chiodi di garofano. Quando la nave si incagliò, ne buttò a mare metà.
+>SLE|In Sierra Leone Drake fece l'ultima sosta, due mesi prima di casa. I marinai videro elefanti e ostriche che crescevano sugli alberi.
+<ESP|Drake con gli spagnoli aveva un conto aperto. Nel giro del mondo non si fermò da loro, ma anni dopo bruciò la flotta a Cadice.
+<PAN|A Panama Drake c'era stato prima, e da un albero vide il Pacifico per la prima volta. Ci morì anni dopo, in mare.
+<PLW|Drake si fermò due giorni su un'isola del Pacifico: forse una di Palau, forse Yap. Nessuno lo sa con certezza.
+@vs-fenici|storia|t|dove i Fenici avevano una città o un porto|Vale anche Cartagine, che era una loro colonia. Paesi di oggi.|I Fenici erano i migliori marinai dell'antichità. L'alfabeto che usiamo viene dal loro.|LBN SYR ISR *CYP TUN *LBY *DZA *MAR *MLT ITA ESP PRT|Wikipedia, Phoenicia
+>LBN|Tiro, Sidone e Biblo erano le città dei Fenici. Con i loro cedri facevano navi, e con una lumaca di mare il viola più caro del mondo.
+>SYR|Sull'isola di Arwad c'era una città fenicia così affollata che le case avevano molti piani. L'isola è abitata ancora oggi.
+>ISR|Acri fu per secoli un porto dei Fenici. Sulla stessa costa si raccoglievano le lumache per fare la porpora.
+>CYP|A Kition, sotto l'odierna Larnaca, i Fenici costruirono un grande tempio e i bacini per le navi da guerra.
+>TUN|Cartagine la fondarono i Fenici di Tiro. La leggenda dice che la regina Didone chiese solo la terra coperta da una pelle di bue: poi la tagliò a strisce sottili.
+>LBY|Leptis Magna, prima di essere una splendida città romana, era un porto fondato dai Fenici. Anche Tripoli nacque così.
+>DZA|I Fenici avevano porti lungo tutta la costa. Anche Algeri sta sopra uno di loro: si chiamava Ikosim.
+>MAR|A Lixus, sull'Atlantico, i Fenici arrivarono quasi tremila anni fa. Per gli antichi lì c'era il giardino con le mele d'oro.
+>MLT|I Fenici usavano Malta come porto sicuro. Un'iscrizione in due lingue trovata qui è servita a decifrare la loro scrittura.
+>ITA|Palermo la fondarono i Fenici. In Sardegna, a Tharros e a Nora, si cammina ancora tra le loro strade in riva al mare.
+>ESP|Cadice la fondarono i Fenici, quasi tremila anni fa: è forse la città più antica dell'Europa occidentale.
+>PRT|I Fenici risalivano il Tago per comprare stagno e oro. Sotto Lisbona si trovano ancora i loro vasi.
+<GRC|In Grecia i Fenici venivano a commerciare, ma le città erano dei Greci. Che da loro copiarono l'alfabeto.
+<EGY|In Egitto i Fenici erano mercanti e ospiti. Un faraone, si racconta, li pagò per fare il giro dell'Africa.
+@vs-venezia|storia|r|che è stato, almeno in parte, della Repubblica di Venezia|Valgono i paesi di oggi.|Venezia comandò su isole e porti per quasi 800 anni, fino a Napoleone.|ITA HRV SVN *MNE ALB GRC *CYP TUR|Wikipedia, Stato da Màr
+>ITA|Anche Bergamo e Brescia erano di Venezia. Sulle porte delle città c'è ancora il leone con le ali.
+>HRV|Dalla Croazia veniva il legno per le navi di Venezia, e anche per i pali su cui è costruita la città.
+>SVN|Pirano fu di Venezia per 500 anni. In piazza c'è la statua del violinista Tartini, e in paese si parla anche italiano.
+>MNE|Cattaro fu di Venezia per quasi 400 anni. Le sue mura salgono su per la montagna, con 1.350 scalini.
+>ALB|A Butrinto e a Scutari ci sono ancora fortezze di Venezia. Per difendere Scutari dai turchi si combatté per anni.
+>GRC|Creta fu di Venezia per più di 400 anni, Corfù ancora di più. Corfù non fu mai presa dai turchi, e si vede dalle case.
+>CYP|Cipro arrivò a Venezia nel 1489, in eredità da una regina veneziana, Caterina Cornaro. La torre di Otello è a Famagosta.
+>TUR|A Costantinopoli Venezia aveva un quartiere tutto suo. E per qualche anno anche Gallipoli, sullo stretto dei Dardanelli.
+<MLT|Malta era dei Cavalieri, non di Venezia. Però combatterono insieme contro i turchi, a Lepanto.
+<LBN|A Tiro Venezia aveva un terzo della città, ai tempi delle crociate. Comandava però il re di Gerusalemme.
+@ms-meraviglie|luoghi|t|che ha, o aveva, una delle sette meraviglie del mondo|Valgono le sette antiche e le sette moderne, scelte nel 2007.|Le sette meraviglie antiche le scelsero i Greci. Quelle moderne le hanno votate milioni di persone, nel 2007.|EGY *IRQ GRC TUR CHN *JOR PER MEX BRA ITA IND|Wikipedia, New 7 Wonders of the World e Seven Wonders of the Ancient World
+>EGY|La Grande Piramide è l'unica delle sette meraviglie antiche ancora in piedi. C'era anche il Faro di Alessandria, che crollò per i terremoti.
+>IRQ|I Giardini pensili di Babilonia erano una delle sette meraviglie. Nessuno ne ha mai trovato i resti: forse non sono mai esistiti.
+>GRC|Qui c'erano due meraviglie: la statua di Zeus a Olimpia e il Colosso di Rodi, che restò in piedi solo una cinquantina d'anni.
+>TUR|Qui c'erano due meraviglie: il tempio di Artemide a Efeso e la tomba del re Mausolo. Da lui viene la parola mausoleo.
+>CHN|La Grande Muraglia è una delle meraviglie moderne. Con tutti i suoi rami è lunga più di 21.000 chilometri, ma dalla Luna non si vede.
+>JOR|Petra, una delle meraviglie moderne, è scavata nella roccia rosa. Per secoli la conoscevano solo i beduini: uno svizzero la ritrovò nel 1812.
+>PER|Machu Picchu è una delle meraviglie moderne. Gli Inca la costruirono sulle Ande senza ruote né ferro, e gli spagnoli non la trovarono mai.
+>MEX|La piramide di Chichén Itzá è una delle meraviglie moderne. Due volte l'anno un'ombra a forma di serpente scende la scalinata.
+>BRA|Il Cristo di Rio è una delle meraviglie moderne. È alto 30 metri e i fulmini lo colpiscono più volte l'anno: una volta perse la punta di un dito.
+>ITA|Il Colosseo è una delle meraviglie moderne. Aveva ascensori per far salire i leoni, e un tendone enorme contro il sole.
+>IND|Il Taj Mahal è una delle meraviglie moderne. Un imperatore lo fece costruire per la moglie morta: ci vollero 20.000 operai e vent'anni.
+<KHM|Angkor Wat era tra le finaliste delle sette meraviglie moderne. Non entrò tra le prime sette.
+<CHL|Le statue dell'Isola di Pasqua arrivarono in finale tra le meraviglie moderne, ma non tra le prime sette.
+<FRA|La Torre Eiffel era in finale tra le meraviglie moderne. Restò fuori.
+<AUS|Il teatro dell'Opera di Sydney era in finale tra le meraviglie moderne. Restò fuori.
+<GBR|Stonehenge era in finale tra le meraviglie moderne. Restò fuori.
+@ms-uomonero|strano|t|dove i bambini si spaventano con un mostro come l'uomo nero|Contano quelli raccontati nell'elenco di Wikipedia.|Quasi ovunque c'è un mostro inventato dai grandi per mandare i bambini a letto.|ITA FRA ESP PRT DEU GBR IRL NLD LUX CHE CZE POL HUN GRC CYP MLT FIN ISL LVA LTU *BIH HRV SRB *MKD *ALB BGR RUS UKR TUR AZE EGY DZA IRQ IRN SAU *SYR *LBN *ARE *AFG PAK IND *NPL LKA CHN TWN KOR VNM IDN *NER TZA ZAF USA CAN MEX BRA ARG CHL URY *PRY *PAN *BLZ *HTI *TTO|Wikipedia, Bogeyman
+>ITA|L'uomo nero ha un cappotto lungo e un cappello che gli copre la faccia. Nella ninna nanna si tiene il bambino per un anno intero.
+>FRA|Il croque-mitaine morde le mani dei bambini disubbidienti: mitaine vuol dire guanto.
+>ESP|El Coco si mangia i bambini che non dormono. La ninna nanna su di lui è del Seicento, e Goya lo ha perfino dipinto.
+>PRT|Il Bicho Papão, la bestia mangiona, si nasconde sul tetto e aspetta che i bambini facciano i capricci.
+>DEU|Si gioca ancora a "Chi ha paura dell'uomo nero?": uno rincorre tutti gli altri. Lui si nasconde negli armadi.
+>GBR|In ogni zona ce n'è uno. Black Annis ha la faccia blu e gli artigli di ferro. Jenny Dentiverdi tira i bambini negli stagni.
+>IRL|Lo chiamano An fear dubh, che vuol dire proprio uomo nero.
+>NLD|Fanno paura i Bokkenrijders: ladri fantasma che volano di notte in groppa a delle capre.
+>LUX|Il Kropemann vive nelle fogne e nei fiumi, e tira giù i bambini con un uncino. In città c'è una fontana con la sua storia.
+>CHE|Si chiama Böögg ed è un pupazzo di neve. A Zurigo ogni primavera lo bruciano: più in fretta gli scoppia la testa, più bella sarà l'estate.
+>CZE|Il bubák è uno spaventapasseri vivo che si nasconde lungo i fiumi. Per attirare la gente piange come un bambino.
+>POL|Baba Jaga rapisce i bambini cattivi nel bosco. In certe zone c'è Bebok, piccolo e brutto come un gufo spelacchiato.
+>HUN|Si chiama Mumus, e nessuno sa che faccia abbia. Gli fa concorrenza l'uomo col sacco.
+>GRC|"Arriva Baboulas e ti mangia": è la frase che ogni bambino greco si è sentito dire almeno una volta.
+>CYP|Kkullas ha un cappuccio in testa e un sacco in spalla: dentro ci finiscono i bambini disubbidienti.
+>MLT|Il Gaw Gaw è grigio e viscido come una lumaca. Sente l'odore della colpa, e passa sotto le porte.
+>FIN|Si chiama Mörkö. È diventato famoso nei Mumin: una montagna blu e triste che gela tutto quello che tocca.
+>ISL|Grýla è una gigantessa che a Natale mette i bambini cattivi in pentola. I suoi tredici figli portano i regali, il suo gatto fa paura quanto lei.
+>LVA|Si chiama Bubulis. Nessuno l'ha mai descritto, ma arriva quando i bambini non ascoltano.
+>LTU|Baubas ha le braccia lunghissime, le dita rugose e gli occhi rossi. Il suo scherzo preferito è tirare i capelli.
+>BIH|Babaroga è una vecchia con un corno in testa. Porta i bambini nella sua grotta.
+>HRV|Babaroga è una vecchia con un corno in testa, parente della Baba Jaga russa.
+>SRB|Oltre a Babaroga c'è il Bauk, una specie di orso goffo che si nasconde nelle case vuote. Scappa con la luce e il rumore.
+>MKD|Babaroga, la vecchia con il corno, si porta via i bambini che non dormono.
+>ALB|La Buba è un serpente enorme: arriva se i bambini fanno chiasso. C'è anche Gogol, il gigante.
+>BGR|Si chiama Torbalan, "quello col sacco": dentro ci mette i bambini che fanno i capricci.
+>RUS|Babajka si nasconde sotto il letto. E nel bosco c'è Baba Jaga, con la casa che cammina su due zampe di gallina.
+>UKR|Babaj è un vecchio con il sacco, che passa di notte sotto le finestre dei bambini svegli.
+>TUR|Si chiama Öcü. Nessuno sa bene com'è fatto, ed è proprio questo che fa paura.
+>AZE|Il Div è un gigante peloso che mangia i bambini. Nella fiaba lo frega Jirtdan, il più piccolo di tutti.
+>EGY|Abu Rigl Maslukha è "l'uomo con la gamba bruciata". Da piccolo non ascoltava i genitori, e adesso cerca chi fa come lui.
+>DZA|L'H'awouahoua è fatto di pezzi di tanti animali, e ha gli occhi di fuoco. Il cappotto è meglio non chiedere di cosa è fatto.
+>IRQ|La Saalua è mezza strega e mezza demone. Di lei si parla già nelle Mille e una notte.
+>IRN|Lulu Khorkhore esce di notte e si mangia i bambini che non finiscono la cena.
+>SAU|Abu Shalawlaw arriva da chi non va a letto in orario, o non ha finito i compiti.
+>SYR|"Dormi, o arriva re Riccardo!". È Riccardo Cuor di Leone: qui, dalle crociate in poi, è lui l'uomo nero.
+>LBN|Come in Siria, da secoli si minaccia di chiamare Riccardo Cuor di Leone. Da noi è l'amico di Robin Hood.
+>ARE|Om al-Khadar wa al-Lif abita tra le palme. Serve a tenere i bambini in casa quando il sole scotta.
+>AFG|Contro Madar-i-Al, una strega della notte, si bruciano dei semi vicino alla culla.
+>PAK|Il Mamma è una specie di scimmione delle montagne. Lecca i piedi a chi cattura, così non può più scappare.
+>IND|Cambia nome in ogni regione. In un film famosissimo un bandito diceva: "Dormi, o arriva Gabbar Singh!".
+>NPL|Gurumapa mangiava i bambini, finché gli offrirono un patto: un pranzo enorme ogni anno. A Katmandu glielo preparano ancora.
+>LKA|Goni Billa è "l'uomo del sacco": ci infila dentro i bambini che vanno in giro da soli.
+>CHN|Tra i cantonesi gira una vecchia vestita di nero che di notte rapisce i bambini disubbidienti.
+>TWN|La zia Tigre si traveste da nonna e bussa alla porta. È la Cappuccetto Rosso di qui, ma con una tigre.
+>KOR|Il nonno con la rete porta i bambini capricciosi in montagna, e nessuno li rivede più.
+>VNM|Ông Ba Bị ha nove mascelle e dodici occhi. Così vede tutti quelli che non dormono.
+>IDN|Wewe Gombel porta via i bambini maltrattati e li coccola in cima a una palma. Li ridà solo quando i genitori si pentono.
+>NER|I Jobar sono giganti che vivono nel deserto e mangiano i bambini cattivi.
+>TZA|Zimwi è l'orco delle fiabe swahili. In una rinchiude una bambina in un tamburo e la fa cantare.
+>ZAF|Il Tokoloshe è piccolo e peloso. Per non farsi prendere, c'è chi mette i mattoni sotto le gambe del letto.
+>USA|Lo chiamano Boogeyman. In Louisiana c'è Madame Grands-Doigts, che tira le dita dei piedi con le sue dita lunghissime.
+>CAN|In Québec c'è l'Uomo delle sette: alle sette di sera passa a prendere chi non è ancora a letto.
+>MEX|Lo chiamano Cucuy, ed è parente del Coco spagnolo. Sta nell'armadio o sotto il letto.
+>BRA|La Cuca è una vecchia strega con la testa di coccodrillo. Si dice che dorma solo una notte ogni sette anni.
+>ARG|È l'uomo della borsa: passa alla siesta, quando i bambini dovrebbero dormire, e porta via chi è in strada.
+>CHL|È il Viejo del Saco, il vecchio col sacco. Se non finisci la cena, bussa lui.
+>URY|È l'uomo della borsa, un vecchio con un sacco in spalla. Lo raccontano uguale anche in Argentina.
+>PRY|È l'uomo della borsa. Ma i bambini temono di più Jasy Jatere, un folletto biondo che esce all'ora della siesta.
+>PAN|La Tulivieja ha il corpo di gatto, le mani ad artiglio e gli zoccoli. Cerca per sempre il suo bambino.
+>BLZ|Tata Duende ha i piedi girati al contrario e non ha i pollici. Se lo incontri nella giungla, nascondi i tuoi.
+>HTI|Il Signore di Mezzanotte è magrissimo e alto come una casa. Cammina per le strade e mangia chi trova in giro.
+>TTO|Fanno paura i Jumbie. La Diablesse, per esempio, è bellissima, ma sotto la gonna ha uno zoccolo di mucca.
+@ms-vampiri|strano|t|che ha nelle sue leggende un vampiro|Contano quelli dell'elenco di Wikipedia, anche se succhiano sangue a modo loro.|Dracula è solo il più famoso. Storie di mostri che succhiano il sangue si raccontano in mezzo mondo.|ROU SRB BGR HRV SVN *BIH GRC ALB HUN POL UKR RUS *BLR SVK CZE DEU GBR IRL NOR ITA PRT TUR *AZE *ARM IRQ EGY IND NPL *LKA CHN *MNG JPN KOR PHL MYS IDN THA KHM LAO MMR VNM *PNG AUS *GHA ZAF COD *ETH *MDG USA MEX BRA PER COL CHL BOL *HTI *JAM *TTO *SUR *GUY|Wikipedia, List of vampires in folklore and mythology
+>ROU|Gli strigoi escono dalle tombe di notte. Dracula invece viene da un principe vero, Vlad, che infilava i nemici sui pali. Vampiro, però, no.
+>SRB|"Vampiro" è forse l'unica parola serba che usa tutto il mondo. Nel 2012 un comune avvisò i cittadini: il vampiro Sava aveva perso la casa.
+>BGR|L'Ustrel è un bambino vampiro che dà la caccia alle mucche. Qui hanno trovato scheletri antichi con un ferro piantato nel petto.
+>HRV|Jure Grando, un contadino istriano morto nel 1656, è il primo vampiro con nome e cognome. Il suo paese, Kringa, ne ha fatto un'attrazione.
+>SVN|Da qui, nel Seicento, uno scrittore raccontò all'Europa la storia del vampiro istriano Jure Grando.
+>BIH|Il Lampir è il vampiro bosniaco. Secondo la gente, il primo a morire in un'epidemia tornava a prendere gli altri.
+>GRC|Il vrykolakas bussa alla porta una volta sola. Per questo, in certe isole, si risponde solo quando bussano due volte.
+>ALB|La shtriga è una vecchia che di notte diventa falena, e succhia il sangue ai bambini. Solo lei può guarirli.
+>HUN|Il lidérc nasce da un uovo di gallina nera, tenuto al caldo sotto l'ascella. Per liberarsene bisogna dargli un compito impossibile.
+>POL|La strzyga ha due cuori, due anime e due file di denti. Quando muore, una delle due anime resta.
+>UKR|L'upyr, nelle storie, può vivere anche di giorno in mezzo agli altri. Lo si riconosce dalla faccia troppo rossa.
+>RUS|Gli upiri russi, nelle storie, escono anche di giorno. Si chiamavano così già mille anni fa.
+>BLR|Il mjertovjec, si racconta, va a cavallo nelle notti di luna. Da vivo era uno stregone o un lupo mannaro.
+>SVK|Il nelapsi ha due cuori e uccide con un'occhiata. La contessa Báthory, detta la contessa sanguinaria, viveva in un castello qui.
+>CZE|Il pastore di Blov, si racconta, tornò dalla tomba: gli piantarono un palo nel petto e lui ringraziò, era utile contro i cani.
+>DEU|Il Nachzehrer è un vampiro pigro: resta nella tomba e mastica il suo lenzuolo. Per fermarlo gli mettevano una moneta in bocca.
+>GBR|Nel 1970 centinaia di persone scavalcarono i cancelli di un cimitero di Londra, a caccia del vampiro di Highgate. Non lo trovarono.
+>IRL|Abhartach era un nano cattivo che tornava dalla tomba a chiedere sangue. Lo seppellirono a testa in giù. L'autore di Dracula era irlandese.
+>NOR|Il draugr è un vichingo morto che fa la guardia al suo tesoro. È gonfio, blu e fortissimo.
+>ITA|La strige dei Romani era un uccello notturno che succhiava il sangue ai bambini nella culla. Da lei viene la parola strega.
+>PRT|La bruxa di notte diventa un uccello e succhia il sangue ai bambini. Di giorno è una donna come le altre.
+>TUR|Un viaggiatore ottomano raccontò di aver visto gli obur, streghe vampiro, combattere in cielo a cavallo di alberi e pentole.
+>AZE|Il khortdan esce dalla tomba e fa paura ai vivi. Era una persona cattiva, e la terra non lo ha voluto.
+>ARM|Dakhanavar proteggeva le sue valli succhiando il sangue dai piedi. Due furbi dormirono con i piedi sotto la testa dell'altro, e lui si arrese.
+>IRQ|I demoni più antichi del mondo sono di qui: Lamashtu rapiva i neonati, e si teneva lontana con un amuleto a forma di testa.
+>EGY|La dea Sekhmet, con la testa di leonessa, beveva il sangue degli uomini. La fermarono con la birra colorata di rosso.
+>IND|Il vetala sta appeso a testa in giù nei cimiteri. In un libro antico un re deve portarlo in spalla, e lui gli racconta 25 indovinelli.
+>NPL|Kichkandi è una donna bellissima vestita di bianco, che ferma gli autisti di notte. Ha i piedi girati al contrario.
+>LKA|Riri Yaka è il demone del sangue. Si scaccia con una danza in maschera, che oggi si balla anche per i turisti.
+>CHN|Il jiangshi si muove a saltelli, con le braccia dritte. È cieco: se trattieni il respiro, non ti trova.
+>MNG|Tra i demoni della steppa ce ne sono di assetati di sangue. Per tenerli lontani si gettava latte ai quattro venti.
+>JPN|Il kappa vive nei fiumi e ha una ciotola d'acqua in testa. Se gli fai un inchino, si inchina anche lui: l'acqua cade, e perde la forza.
+>KOR|Il gumiho è una volpe con nove code che diventa una bella ragazza. Se mangia cento fegati, dice la storia, resta umana.
+>PHL|Il manananggal si stacca a metà: la parte sopra vola via, le gambe restano lì. Basta metterci del sale, e non torna più insieme.
+>MYS|Il penanggal è una testa di donna che vola, con lo stomaco che penzola. Si tiene lontano con le foglie spinose dell'ananas.
+>IDN|A Bali il leyak di giorno è un vicino di casa, di notte una testa che vola. Sull'isola c'è chi ci crede ancora.
+>THA|Krasue è una testa luminosa che vola nei campi di notte. Per molti contadini quelle luci sono vere.
+>KHM|Si chiama Ahp: una testa di donna che vola di notte. Intorno alle case si mettono rami spinosi per tenerla lontana.
+>LAO|Kasu è una testa che vola, con una luce che va e viene. Si racconta anche in Thailandia e in Cambogia.
+>MMR|Il thaye è lo spirito di una persona cattiva, alto e scuro, con le orecchie enormi e i denti lunghi.
+>VNM|Il ma cà rồng ha un gusto particolare: beve il sangue, ma va matto anche per il letame delle mucche.
+>PNG|Suangi è uno spirito che di notte esce dal corpo delle streghe. In certi villaggi ci credono tuttora.
+>AUS|Yara-ma-yha-who è un ometto rosso con le ventose sulle dita, che vive sui fichi. Ti ingoia, poi ti sputa: un po' più basso di prima.
+>GHA|L'asanbosam vive sugli alberi, ha i denti di ferro e i piedi a uncino. Aggancia chi passa sotto.
+>ZAF|L'impundulu è un uccello dei fulmini grande come un uomo, che beve sangue e serve le streghe.
+>COD|Mamba Mutu è metà donna e metà pesce, e vive nel lago Tanganica. Ha un debole per il sangue.
+>ETH|Nell'elenco c'è Vendalla. Molto più temuto, però, è lo spirito buda: chi ha il malocchio, di notte diventa una iena.
+>MDG|Il ramanga beveva il sangue e mangiava le unghie tagliate dei nobili: così nessuno poteva usarle per una fattura.
+>USA|A New Orleans un signore elegantissimo, Jacques Saint-Germain, a cena beveva solo vino. Poi morse una ragazza, e in casa trovarono bottiglie di sangue.
+>MEX|La tlahuelpuchi è una donna che nasce vampiro, e può diventare un tacchino. Si tiene lontana con aglio e cipolla.
+>BRA|L'Encourado è un cavaliere vestito di pelle, che puzza di sangue. Quando entra in paese, i cani scappano.
+>PER|Il pishtaco non vuole il sangue, ma il grasso. Lo raccontavano come uno straniero bianco, con il cappello e il coltello.
+>COL|La patasola ha una gamba sola e aspetta i cacciatori nella foresta, travestita da bella ragazza.
+>CHL|Il peuchen è un serpente volante che paralizza con lo sguardo. Lo raccontano i Mapuche.
+>BOL|L'abchanchu finge di essere un vecchio che ha bisogno di aiuto. Chi lo ospita si ammala.
+>HTI|Il loogaroo è una strega che ha fatto un patto con il diavolo. Se spargi riso davanti alla porta, deve contarlo tutto.
+>JAM|Ol' Higue si toglie la pelle e diventa una palla di fuoco. Se trovi la pelle e la riempi di sale, è finita.
+>TTO|La soucouyant è una vecchia che di notte vola come una palla di fuoco. Se spargi riso per terra, deve contare ogni chicco.
+>SUR|L'azeman è una donna che di notte diventa pipistrello. Una scopa contro la porta la ferma.
+>GUY|La Ol' Higue vola di notte come una palla di fuoco. La fermano con un mucchio di riso: non resiste, deve contarlo.
+@ms-draghi|strano|t|che ha nelle sue leggende un drago|Contano quelli raccontati da Wikipedia, anche se sono serpenti giganti.|I draghi europei sputano fuoco e fanno la guardia ai tesori. Quelli d'Oriente portano pioggia e fortuna.|CHN JPN KOR VNM PHL *TWN IND IRN IRQ TUR *ARM GRC *ALB HUN ITA *LTU POL RUS CHE AUT FRA DEU GBR IRL *NOR EGY *TUN MAR *ETH *GHA NGA *GMB *BEN COD ZAF *LSO *ZMB *NAM NZL AUS USA MEX BRA *PRY PER CHL *SVN *ESP *BTN|Wikipedia, List of dragons in mythology and folklore
+>CHN|Il drago cinese non sputa fuoco: porta la pioggia. Quello con cinque artigli era solo dell'imperatore. Chi lo usava senza permesso rischiava la testa.
+>JPN|Yamata no Orochi aveva otto teste e otto code. Un dio lo fece ubriacare con otto barili di sakè, e nella coda trovò una spada.
+>KOR|Un drago coreano nasce imugi, un serpente. Deve aspettare mille anni e afferrare una perla che cade dal cielo: allora vola.
+>VNM|I vietnamiti dicono di discendere da un drago e da una fata. La baia di Ha Long vuol dire "dove il drago è sceso in mare".
+>PHL|Il Bakunawa è un drago di mare che voleva mangiare la Luna. Durante le eclissi si battevano le pentole, per fargliela sputare.
+>TWN|Al festival delle barche del drago si rema al ritmo dei tamburi. In primavera un drago di stoffa balla tra i petardi.
+>IND|Vritra era un drago che teneva prigioniera tutta l'acqua del mondo. Il dio Indra lo colpì con un fulmine, e tornarono i fiumi.
+>IRN|Azhi Dahaka ha tre teste. È incatenato sotto il monte Damavand, e uscirà alla fine del mondo.
+>IRQ|Sulla porta di Babilonia c'è il mushkhushshu: testa di serpente, zampe di leone e artigli d'aquila. Oggi quella porta è a Berlino.
+>TUR|I draghi dell'Anatolia si nascondono nelle grotte e fanno la guardia a tesori e sorgenti. L'aria intorno a loro è veleno.
+>ARM|Il vishap vive nei laghi. In montagna ci sono pietre di 4.000 anni fa, alte fino a cinque metri, che si chiamano come lui.
+>GRC|Un drago che non dorme mai faceva la guardia al vello d'oro. Medea lo addormentò con una pozione, e Giasone scappò.
+>ALB|La kulshedra ha nove lingue e sputa fuoco. Nasce da un serpente che per dodici anni non ha visto nessuno.
+>HUN|Il sárkány sembra un uomo gigantesco con sette teste, e va a cavallo. Per batterlo bisogna tagliarle tutte.
+>ITA|Il drago Thyrus appestava Terni, finché un giovane lo uccise. È ancora sullo stemma della città.
+>LTU|L'aitvaras sembra un gallo con la coda di fuoco. Porta in casa grano e monete, ma li ruba ai vicini.
+>POL|Il drago di Cracovia lo uccise un ciabattino: gli diede una pecora piena di zolfo, e lui bevve fino a scoppiare. La sua statua sputa fuoco.
+>RUS|Zmej Gorynych ha tre teste e sputa fuoco. Dobrynja lo combatte per tre giorni su un ponte.
+>CHE|Il monte Pilatus era pieno di draghi. Una pietra lasciata cadere da uno di loro è in un museo di Lucerna.
+>AUT|A Klagenfurt una fontana ricorda il drago della palude. La testa fu copiata da un cranio vero: era di un rinoceronte dell'era glaciale.
+>FRA|La Tarasca aveva sei zampe e un guscio di tartaruga. Santa Marta la ammansì cantando, e la portò in paese al guinzaglio.
+>DEU|Sigfrido uccise il drago Fafnir e fece il bagno nel suo sangue: diventò invincibile. Tranne in un punto, dove si era posata una foglia.
+>GBR|Il drago rosso è sulla bandiera del Galles. La leggenda dice che combatté sottoterra contro uno bianco, e che vinse.
+>IRL|Oilliphéist era un serpente così grande che scappando da san Patrizio scavò il fiume Shannon.
+>NOR|Il serpente Jörmungandr circonda tutto il mondo e si morde la coda. I vichinghi mettevano teste di drago sulle navi.
+>EGY|Apep è il serpente del buio: ogni notte prova a mangiarsi il Sole. Se ogni mattina fa giorno, è perché ha perso.
+>TUN|I soldati romani raccontarono di un serpente lungo 35 metri, vicino a un fiume. Lo uccisero con le catapulte.
+>MAR|Si racconta di draghi enormi, coperti d'erba come colline, che dormono nel sud del paese.
+>ETH|Arwe era un re serpente che pretendeva una ragazza in dono. Lo avvelenò un uomo, che diventò re: sua figlia era la regina di Saba.
+>GHA|Il serpente Bida aveva sette teste e faceva piovere oro. In cambio voleva una ragazza ogni anno, finché un fidanzato gliele tagliò.
+>NGA|Oshunmare è il serpente arcobaleno: dopo la pioggia riporta l'acqua in cielo. Lo raccontano gli Yoruba.
+>GMB|Il Ninki Nanka vive nelle paludi, e chi lo vede muore presto. Nel 2006 arrivò perfino una spedizione inglese a cercarlo.
+>BEN|Ayida Wedo è il serpente arcobaleno, e tiene su il cielo insieme al marito Damballa. Con gli schiavi arrivarono fino ad Haiti.
+>COD|Il mokele-mbembe vive nelle paludi del Congo. Chi lo descrive disegna quasi un dinosauro.
+>ZAF|Il Grootslang è mezzo elefante e mezzo serpente. Abita una grotta piena di diamanti, e non vuole visite.
+>LSO|I Nanabolele vivono sott'acqua e di notte brillano. Una ragazza li sfidò per portare una pelle luminosa a suo fratello.
+>ZMB|Nyami Nyami ha il corpo di serpente e la testa di pesce. Quando costruirono la diga di Kariba si arrabbiò, e arrivarono due alluvioni.
+>NAM|Nel deserto, negli anni Quaranta, un ragazzo giurò di aver visto un serpente con le ali rotolare giù da una collina.
+>NZL|I taniwha dei Maori scavano fiumi e porti. Quello di Wellington, si racconta, è nato così: due di loro volevano uscire dal lago.
+>AUS|Il Serpente Arcobaleno, strisciando, ha creato fiumi e montagne. Gli aborigeni lo dipingono da migliaia di anni.
+>USA|Il Piasa aveva corna, ali e una coda lunghissima. Era dipinto su una roccia sopra il Mississippi, e spaventò i primi esploratori.
+>MEX|Quetzalcoatl è il serpente con le piume, e agli uomini regalò il cacao. Le sue piramidi si visitano ancora.
+>BRA|Il Boitatá è un serpente di fuoco che protegge i campi da chi li brucia. È fatto di tutti gli occhi che ha mangiato.
+>PRY|Teju Jagua è una lucertola enorme con sette teste di cane. Però mangia solo frutta e miele.
+>PER|Amaru è un serpente con le ali che esce dai laghi e porta i terremoti. Lo raccontavano gli Inca.
+>CHL|Due serpenti giganti litigarono: uno era il mare, l'altro la terra. Così, dicono i Mapuche, nacquero le isole del sud.
+>SVN|Quattro draghi verdi fanno la guardia a un ponte di Lubiana. La leggenda dice che il drago della città lo uccise Giasone, quello del vello d'oro.
+>ESP|Nelle Asturie il cuélebre fa la guardia ai tesori e alle fate. Più invecchia, più le sue scaglie diventano dure.
+>BTN|Nella sua lingua il paese si chiama Terra del Drago del Tuono, e un drago bianco è al centro della bandiera. I tuoni sono la sua voce.
+@ms-atlantide|strano|r|dove qualcuno ha cercato Atlantide|Contano le teorie raccontate da Wikipedia. Gli scienziati non ne credono nessuna.|Di Atlantide parlò solo Platone: un'isola ricchissima inghiottita dal mare in un giorno e una notte.|GRC *CYP ITA *MLT TUR ESP PRT *CPV *MAR *MRT GBR IRL DNK SWE *BOL *IDN|Wikipedia, Location hypotheses of Atlantis
+>GRC|L'isola di Santorini esplose circa 3.600 anni fa, e il mare si portò via tutto. Per molti il ricordo di Atlantide nasce lì.
+>CYP|Nel 2004 un americano disse di aver visto le mura di Atlantide sul fondo, vicino a Cipro. Erano colline di fango.
+>ITA|Un giornalista italiano ha scritto che Atlantide era la Sardegna, con le sue torri di pietra coperte dal fango.
+>MLT|I templi di Malta sono più vecchi delle piramidi. Così già nell'Ottocento qualcuno disse: è quel che resta di Atlantide.
+>TUR|C'è chi dice che Atlantide fosse Troia, raccontata male da un greco all'altro. Platone avrebbe solo aggiunto i dettagli.
+>ESP|Per alcuni Atlantide è sotto le paludi di Doñana, vicino a Cadice. Dal satellite si vedevano strane forme rettangolari.
+>PRT|Le Azzorre spuntano in mezzo all'Atlantico: per tanti sono le cime delle montagne di Atlantide. Sotto, però, è solo vulcano.
+>CPV|Canarie, Madera e Capo Verde: per alcuni sono i pezzi rimasti di Atlantide, sprofondata nel mezzo.
+>MAR|Davanti allo stretto di Gibilterra c'è Spartel, un'isola che il mare coprì circa 12.000 anni fa. Proprio la data di Platone.
+>MRT|Nel deserto c'è un occhio di roccia largo 40 chilometri, a cerchi: come la città descritta da Platone. Lo ha fatto la natura, da sola.
+>GBR|Tra l'Inghilterra e la Danimarca c'era una terra, Doggerland, finita sotto il mare. Per qualcuno è lei Atlantide.
+>IRL|Uno studioso svedese ha misurato Atlantide e ha concluso: è l'Irlanda. L'isola, in effetti, è ancora al suo posto.
+>DNK|Per qualcuno Atlantide era nel Mare del Nord, dove 8.000 anni fa un'onda gigantesca coprì le terre basse.
+>SWE|Nel Seicento uno scienziato svedese scrisse un libro enorme per dimostrare che Atlantide era la Svezia. E che Adamo parlava svedese.
+>BOL|Sull'altopiano boliviano c'è una grande pianura rettangolare, con dei canali. Un inglese è convinto che sia quella di Platone.
+>IDN|Un ingegnere brasiliano sosteneva che Atlantide fosse qui: quando finì l'era glaciale, il mare coprì una pianura enorme.
+<EGY|Secondo Platone la storia di Atlantide veniva dai sacerdoti egizi. Loro, però, la mettevano molto più a ovest.
+<BHS|Alle Bahamas c'è una strada di pietre sott'acqua, e chi ci crede dice che porta ad Atlantide. Le pietre le ha tagliate il mare.
+@ft-gelo|feste|t|dove i regali li porta, o li portava, Nonno Gelo|Arriva a Capodanno, con la nipotina di neve.|Nonno Gelo ha un cappotto lungo, un bastone magico e porta i regali a Capodanno. In russo si chiama Ded Moroz.|RUS BLR UKR *MDA *ARM *AZE *GEO KAZ KGZ UZB *TJK *TKM MNG BGR SRB *MNE *MKD *BIH HRV SVN ROU *LTU *LVA *EST *CZE *SVK *HUN|Wikipedia, Ded Moroz
+>RUS|Ded Moroz abita a Velikij Ustjug, nel nord, e ha perfino il suo ufficio postale. Viaggia su una slitta con tre cavalli, insieme a Snegurochka.
+>BLR|Dzied Maroz vive nella foresta di Białowieża, tra i bisonti. La sua casa si può visitare tutto l'anno.
+>UKR|Nonno Gelo è arrivato con i sovietici. Oggi quasi tutti gli preferiscono san Nicola, che era quello di prima.
+>MDA|Si chiama Moș Gerilă, un nome inventato ai tempi del comunismo. Adesso è tornato Moș Crăciun, il vecchio del Natale.
+>ARM|Si chiama Dzmer Pap, Nonno Inverno. La nipotina ha un nome bellissimo: Dolce di Neve.
+>AZE|Si chiama Şaxta Baba. A dicembre lo si incontra sul lungomare di Baku, con la nipote Qar Qızı, Ragazza di Neve.
+>GEO|È Tovlis Babua, il Nonno della Neve. Ha la barba lunga, un mantello di lana da pastore e un sacco pieno di dolci.
+>KAZ|Si chiama Ayaz Ata, Papà Gelo, e porta i regali a Capodanno.
+>KGZ|Si chiama Ayaz Ata, Papà Gelo. Nel 2007 un'azienda svedese calcolò che la casa migliore per Babbo Natale sarebbe stata proprio qui.
+>UZB|Si chiama Qorbobo, Nonno Neve. Una volta arrivava in groppa a un asino, e la nipotina è Qorqiz.
+>TJK|Si chiama Boboi Barfi, Nonno Neve. Anche se da qualche anno il governo non lo vuole più in televisione.
+>TKM|Si chiama Aýaz Baba, Papà Gelo, e porta i regali a Capodanno insieme alla nipotina.
+>MNG|È Nonno Inverno, vestito come un pastore: cappello di volpe, abito blu e una frusta. Tiene d'occhio anche il bestiame.
+>BGR|Dyado Mraz, Nonno Gelo, arrivava ai tempi del comunismo. Poi è tornato Dyado Koleda, il Nonno Natale.
+>SRB|Si chiama Deda Mraz e arriva a Capodanno. Natale invece è il 7 gennaio, e i regali quel giorno non c'entrano.
+>MNE|Si chiama Djed Mraz e i regali li porta a Capodanno, una settimana prima del Natale ortodosso.
+>MKD|Si chiama Dedo Mraz e arriva a Capodanno. Natale, il 7 gennaio, è una festa di famiglia intorno al fuoco.
+>BIH|Djed Mraz piace a tutti, perché arriva a Capodanno e non è di nessuna religione.
+>HRV|C'era Djed Mraz, ma dopo il 1990 lo hanno accusato di essere comunista. Così è nato Djed Božićnjak, Nonno Natale.
+>SVN|Dedek Mraz è magro, porta una giacca grigia di pelle e vive sotto il monte Triglav. In inverno se ne vedono tre: lui, san Nicola e Babbo Natale.
+>ROU|Nel 1948 il governo comunista tolse Babbo Natale e mise Moș Gerilă, il vecchio del gelo. È sparito nel 1989, con il dittatore.
+>LTU|Ai tempi sovietici i regali li portava Senelis Šaltis, Nonno Freddo. Oggi c'è il Nonno di Natale.
+>LVA|Ai tempi sovietici i regali arrivavano a Capodanno, con Nonno Gelo. Natale si festeggiava in casa, a bassa voce.
+>EST|Ai tempi sovietici c'era Näärivana, il vecchio di Capodanno. Oggi è tornato Jõuluvana, il vecchio di Natale.
+>CZE|Negli anni Cinquanta il governo provò a sostituire Gesù Bambino con Děda Mráz, Nonno Gelo. I bambini restarono con Gesù Bambino.
+>SVK|Negli anni Cinquanta il governo impose Dedo Mráz, Nonno Gelo, al posto di Gesù Bambino. Qualche famiglia lo usa ancora.
+>HUN|Si chiama Télapó, Nonno Inverno: il nome piacque ai comunisti, perché non c'era dentro nessun santo. È rimasto fino a oggi.
+<FIN|In Finlandia i regali li porta Joulupukki, che vuol dire caprone di Natale. Abita in Lapponia.
+<POL|Ai tempi del comunismo nelle scuole arrivava Dziadek Mróz, Nonno Gelo. Non piacque quasi a nessuno, e sparì.
+@ft-dentini|feste|t|dove i denti da latte li compra un topolino|Sotto il cuscino si trova un soldino.|Il topolino Pérez nacque nel 1894, in un racconto per un re di otto anni che aveva perso un dente.|ESP FRA *BEL ITA MEX ARG VEN URY COL PER CHL *BOL *PRY ECU CRI GTM *SLV *HND *NIC PAN CUB *DOM ZAF *CHE|Wikipedia, Tooth fairy e Ratoncito Pérez
+>ESP|Il topolino Pérez abita a Madrid, in una scatola di biscotti. All'indirizzo del racconto oggi c'è il suo museo, vicino alla Puerta del Sol.
+>FRA|È la Petite Souris, la topolina. Lascia una moneta sotto il cuscino e porta via il dentino.
+>BEL|Nel sud, dove si parla francese, passa la topolina. Nel nord, dove si parla olandese, la fatina.
+>ITA|In molte case passa la fatina, in altre il topolino. In Veneto a volte tocca a una formichina, e a santa Apollonia.
+>MEX|È il Ratón de los Dientes. Certi bambini il dente glielo lasciano in una scatolina sul comodino, così non deve alzare il cuscino.
+>ARG|È il Ratón Pérez. Qui il dentino si può lasciare anche in un bicchiere d'acqua: il topo beve, e lascia i soldi nel bicchiere vuoto.
+>VEN|È il Ratón Pérez. Era così famoso che una marca di dentifricio lo usava per insegnare a lavarsi i denti.
+>URY|È il Ratón Pérez. Il dente va sotto il cuscino, e la mattina dopo c'è una moneta o un dolcetto.
+>COL|È il Ratón Pérez, lo stesso della Spagna: arriva di notte e paga in monete.
+>PER|È il Ratón, quello dei denti. Il primo dente, dicono, è quello che paga di più.
+>CHL|È il Ratón de los Dientes. Alcune mamme il primo dentino non glielo danno: lo fanno diventare un gioiello.
+>BOL|Il dentino va sotto il cuscino, e di notte passa il topo. È arrivato dalla Spagna insieme alla lingua.
+>PRY|Passa il Ratón Pérez. Un altro modo è lanciare il dente sul tetto, chiedendone in cambio uno più forte.
+>ECU|Passa il Ratón Pérez. Il topo non è scelto a caso: i suoi denti crescono per tutta la vita.
+>CRI|Passa il Ratón Pérez. Perché proprio un topo? Perché i suoi denti non smettono mai di crescere.
+>GTM|È il Ratón Pérez: sotto il cuscino il dente, al mattino una moneta. Ma c'è chi lo tira sul tetto, per farselo cambiare.
+>SLV|Passa il Ratón Pérez e lascia una moneta. Ha solo un difetto: con l'inflazione, i bambini chiedono di più.
+>HND|Passa il Ratón Pérez, e lascia una moneta in cambio del dente.
+>NIC|Passa il Ratón Pérez. Il racconto da cui viene era per un re bambino, Alfonso XIII di Spagna.
+>PAN|Passa il Ratón Pérez. Con gli americani del canale è arrivata anche la fatina, e i due si dividono il lavoro.
+>CUB|Passa il Ratoncito Pérez, come in Spagna. È anche il topo di una favola cubana, dove sposa una scarafaggina.
+>DOM|Passa il Ratón Pérez, ma tanti bambini tirano il dente sul tetto e recitano una filastrocca.
+>ZAF|Il Tandmuis non vuole il dente sotto il cuscino, ma in una scarpa. La mattina dopo ci sono i soldi.
+>CHE|Nella parte dove si parla francese passa la topolina, come in Francia. Nel resto del paese, di solito, la fatina.
+<GBR|Nel Regno Unito passa la fatina dei denti. In certe zone della Scozia, però, una volta era un topo bianco.
+<USA|Negli Stati Uniti passa la fatina. Un giornale calcola ogni anno quanto paga: ormai circa cinque dollari a dente.
+<JPN|In Giappone i denti di sotto si lanciano sul tetto, quelli di sopra per terra: così i nuovi crescono dritti.
+<KOR|In Corea si lanciava il dente sul tetto, e a prenderlo era una gazza.
+<EGY|In Egitto il dente si lancia verso il Sole, chiedendogliene uno nuovo. Si faceva già centinaia di anni fa.
+<PRT|In Portogallo di solito passa la fatina. Una volta il dente si tirava sul tetto.
+@ft-nicola|feste|t|dove i bambini ricevono i regali da san Nicola|Arriva di solito il 6 dicembre. In alcuni paesi succede solo in qualche regione.|San Nicola era un vescovo che regalava monete di nascosto. In Olanda si chiama Sinterklaas: da lì viene Santa Claus.|NLD BEL *LUX DEU AUT CHE *LIE CZE SVK HUN POL *SVN HRV UKR *LTU ROU FRA ITA SRB|Wikipedia, Saint Nicholas Day e Sinterklaas
+>NLD|Sinterklaas arriva a metà novembre in nave a vapore, e la TV lo mostra in diretta. La sera del 5 dicembre c'è un regalo per tutti, con una poesia.
+>BEL|I bambini mettono fuori una scarpa, con una carota per il cavallo di san Nicola. La mattina del 6 dicembre è piena di mandarini e cioccolato.
+>LUX|Il 6 dicembre i bambini delle elementari stanno a casa da scuola: devono avere il tempo di giocare coi regali di san Nicola.
+>DEU|La sera del 5 dicembre i bambini lucidano uno stivale e lo mettono fuori dalla porta. San Nicola lo riempie, se è pulito.
+>AUT|San Nicola arriva con il Krampus, un diavolo peloso con corna e catene. Uno porta i regali, l'altro fa scappare tutti.
+>CHE|Si chiama Samichlaus e arriva dal bosco con un asinello. Nel sacco ci sono noccioline, mandarini e pan di zenzero.
+>LIE|San Nicola passa di casa in casa il 6 dicembre, con un libro dove è scritto chi ha fatto il bravo.
+>CZE|La sera del 5 dicembre girano a gruppi di tre: san Nicola, un angelo e un diavolo. I bambini devono recitare una poesia.
+>SVK|I bambini mettono gli stivali puliti sulla finestra, e la mattina del 6 dicembre li trovano pieni. O con un pezzo di carbone.
+>HUN|Mikulás mette i dolci negli stivali sul davanzale. A chi è stato così così, anche un rametto dorato.
+>POL|Il 6 dicembre san Nicola lascia i regali sotto il cuscino o nelle scarpe. Per Natale, in certe regioni, ne passa un altro.
+>SVN|Miklavž gira per le strade con angeli e diavoli, la sera del 5 dicembre. I bambini gli scrivono una lettera.
+>HRV|Il 6 dicembre lo stivale sulla finestra è pieno. Chi ha fatto i capricci ci trova un rametto lasciato da Krampus.
+>UKR|San Nicola mette i regali sotto il cuscino. Dal 2023 arriva il 6 dicembre: prima, col vecchio calendario, arrivava il 19.
+>LTU|San Nicola passa il 6 dicembre e lascia qualche dolcetto. È l'antipasto di Natale.
+>ROU|Moș Nicolae riempie gli stivaletti la notte tra il 5 e il 6 dicembre. Ma vanno puliti bene, uno per uno.
+>FRA|Succede in Alsazia e in Lorena. A Nancy la leggenda dice che san Nicola salvò tre bambini finiti in mano a un macellaio.
+>ITA|A Trieste, in Alto Adige, in Friuli e a Bari i regali arrivano il 6 dicembre. A Bari ci sono le ossa di san Nicola, portate dai marinai nel 1087.
+>SRB|San Nicola è il protettore di moltissime famiglie. Gli ortodossi lo festeggiano il 19 dicembre, e in certe zone i bambini trovano un regalo.
+<TUR|San Nicola era di qui, vescovo di Myra. Ma oggi il paese è musulmano, e i bambini aspettano i regali di Capodanno.
+<GRC|In Grecia san Nicola protegge i marinai. I regali li porta san Basilio, il primo dell'anno.
+<ESP|In Spagna i regali li portano i Re Magi, il 6 gennaio. San Nicola invece in Olanda dice sempre di arrivare dalla Spagna.
+@ft-acqua|feste|t|dove ad aprile si festeggia un altro Capodanno|Quello del Sole, a metà aprile. In alcuni paesi solo in qualche regione.|A metà aprile, in mezza Asia, comincia un anno nuovo. In molti posti ci si tira addosso l'acqua.|THA *LAO *KHM MMR *LKA *BGD *NPL IND CHN|Wikipedia, Songkran e Water festival
+>THA|Si chiama Songkran: per tre giorni il paese intero si fa la guerra con le pistole ad acqua. Una volta si versava solo qualche goccia sulle mani dei nonni.
+>LAO|Si chiama Pi Mai: ci si tira acqua per tre giorni. Sulle rive del fiume si costruiscono piccole torri di sabbia, per fortuna.
+>KHM|È il Capodanno khmer: tre giorni di festa ad aprile. Si lavano le statue di Buddha, i genitori e i nonni, con acqua profumata.
+>MMR|Si chiama Thingyan: ai lati delle strade montano palchi con i tubi dell'acqua, e nessuno torna a casa asciutto.
+>LKA|L'ora esatta la decidono gli astrologi. Tutti accendono il fuoco nello stesso momento, e fanno bollire il latte finché trabocca.
+>BGD|Si chiama Pohela Boishakh ed è il 14 aprile. A Dacca sfilano maschere e animali giganti di carta, tutti vestiti di bianco e rosso.
+>NPL|Il calendario del Nepal è avanti di quasi 57 anni: ad aprile 2026 è cominciato il 2083. A Bhaktapur tirano un carro altissimo da due parti opposte.
+>IND|In molte regioni l'anno comincia ad aprile. In Punjab si balla per il raccolto, in Kerala la prima cosa da vedere al risveglio è un vassoio di frutta e oro.
+>CHN|Nello Yunnan, a sud, il popolo Dai si tira l'acqua per giorni, come in Thailandia. Il grande Capodanno cinese, invece, è d'inverno.
+<VNM|In Vietnam il Capodanno si chiama Tết, ed è tra gennaio e febbraio.
+<IRN|In Iran il Capodanno arriva prima, il giorno di primavera, verso il 20 marzo.
+@ft-luna|feste|t|dove si fa festa alla luna piena d'autunno|Tra settembre e ottobre. Contano i paesi raccontati da Wikipedia.|Nella notte della luna più bella dell'anno, in mezza Asia si esce a guardarla e si mangiano dolci tondi.|CHN TWN *KOR JPN VNM SGP *KHM *LAO *MMR IND *LKA *MYS *PRK|Wikipedia, Mid-Autumn Festival
+>CHN|È la festa di metà autunno: tutta la famiglia guarda la luna e mangia le torte della luna. Lassù, dicono, vive Chang'e, con un coniglio.
+>TWN|È la festa della luna, e da qualche decina d'anni tutti fanno la grigliata per strada. Colpa, pare, della pubblicità di una salsa.
+>KOR|Si chiama Chuseok, e dura tre giorni. Milioni di persone tornano al paese dei nonni, e il traffico è da record.
+>JPN|Si chiama Tsukimi: guardare la luna. Si preparano palline di riso bianche, e sulla luna i bambini vedono un coniglio che impasta.
+>VNM|È soprattutto la festa dei bambini: sfilano la sera con le lanterne a forma di stella, tra tamburi e leoni.
+>SGP|Il quartiere cinese si riempie di lanterne giganti, e i negozi fanno a gara con le torte della luna più strane. Anche al durian.
+>KHM|Si saluta la luna offrendole riso schiacciato e banane. Poi i nonni ne riempiono la bocca ai bambini, che devono esprimere un desiderio.
+>LAO|Alla fine delle piogge si mandano sul fiume barchette di foglie con le candele accese, sotto la luna piena.
+>MMR|Per la luna piena d'ottobre si accendono candele su ogni balcone: illuminano la strada a Buddha che scende dal cielo.
+>IND|È la notte in cui la luna, dicono, fa piovere nettare. Si lascia fuori una ciotola di riso e latte, e si mangia al mattino.
+>LKA|Ogni luna piena, tutto l'anno, qui è un giorno di festa: si chiama Poya, e non si lavora.
+>MYS|I cinesi di Malesia accendono le lanterne e mangiano torte della luna. Si racconta che dentro, una volta, si nascondessero messaggi segreti.
+>PRK|È festa anche in Corea del Nord: quel giorno si va a trovare le tombe dei nonni, con cibo appena cucinato.
+<THA|In Thailandia si festeggia un'altra luna piena, quella di novembre: si mandano sul fiume barchette con una candela.
+@gm-lotta|sport|t|che ha un suo tipo di lotta tradizionale|Contano quelle dell'elenco di Wikipedia, come il sumo.|La lotta è forse lo sport più antico del mondo: quasi ogni popolo ha inventato la sua.|JPN MNG TUR *SEN CHE ISL GBR IRL FRA AUT ESP PRT ITA *ALB *ROU *MDA SRB BGR POL *LTU SWE KGZ KAZ UZB TKM TJK RUS CHN KOR TWN AZE IRN GEO *ARM *BGD IND PAK MMR *KHM IDN VNM PHL BRA USA CHL MEX BOL *ETH *TUN *GMB *NER *NGA *SDN|Wikipedia, Folk wrestling
+>JPN|Nel sumo perde chi tocca terra con qualcosa che non sia la pianta dei piedi. I lottatori pesano anche 150 chili, e prima buttano il sale per purificare il ring.
+>MNG|Si lotta con una giacca aperta sul petto. Si racconta che una donna travestita avesse battuto tutti: da allora il petto si deve vedere. Chi vince fa la danza dell'aquila.
+>TUR|I lottatori si cospargono d'olio d'oliva, e afferrarsi diventa quasi impossibile. A Edirne lo fanno ogni estate dal 1300.
+>SEN|La lotta, il laamb, riempie gli stadi più del calcio. I campioni si versano addosso pozioni magiche, preparate dal loro stregone.
+>CHE|Nello Schwingen si lotta nella segatura, afferrandosi per i pantaloncini di tela. Alla fine chi vince spolvera la schiena a chi ha perso. In palio c'è un toro.
+>ISL|La glíma è la lotta dei Vichinghi. Bisogna stare dritti e guardare oltre la spalla dell'altro: abbassare gli occhi è da maleducati.
+>GBR|In Cornovaglia, prima di lottare con una giacca robusta, si giura in cornico di non barare.
+>IRL|Nella lotta "colletto e gomito" ci si afferra proprio lì. Gli emigrati la portarono in America, e tra i praticanti c'era George Washington.
+>FRA|In Bretagna c'è il gouren: si comincia con un giuramento di lealtà e si finisce con un abbraccio.
+>AUT|Il Ranggeln si fa sui pascoli di montagna, d'estate. Il campione della giornata è Hagmoar, il re del prato.
+>ESP|Alle Canarie si lotta scalzi in un cerchio di sabbia. La inventarono i Guanci, il popolo che viveva sulle isole prima degli spagnoli.
+>PRT|La galhofa si faceva nelle stalle, sulla paglia, durante le feste d'inverno. Vince chi mette l'altro con la schiena a terra.
+>ITA|In Sardegna c'è s'istrumpa: ci si abbraccia stretti e si cerca di buttare giù l'altro. La facevano i pastori.
+>ALB|In un villaggio di montagna si lotta da secoli, e una volta il premio era un montone. Anche il pubblico viene a piedi dalle valli intorno.
+>ROU|La trântă si faceva ai matrimoni e alle fiere. Una volta il premio era una pecora intera.
+>MDA|La trântă è lo sport nazionale. Il premio di tradizione è un montone, che il vincitore si carica sulle spalle.
+>SRB|Si chiama rvanje, e ha tre modi: alla cintura, al petto o come viene.
+>BGR|I pelivani lottavano nelle feste di paese, con i pantaloni di cuoio. Da quella tradizione vengono tanti campioni olimpici.
+>POL|Una vecchia lotta contadina è diventata uno sport moderno, senza calci né pugni.
+>LTU|Le lotte sono due: ristynės e pakištynės, una a est e una a ovest. Nella seconda si può fare lo sgambetto.
+>SWE|Ci sono almeno tre tipi di lotta contadina. In uno ci si afferra per il bavero, in un altro per i pantaloni.
+>KGZ|Nell'alysh ci si tiene per la cintura e non la si molla mai. C'è anche la lotta a cavallo: perde chi cade dalla sella.
+>KAZ|Nella küres si lotta in piedi, con una giacca di tela. Il campione dell'anno vince una cintura d'oro.
+>UZB|Il kurash ha più di duemila anni. Si lotta solo in piedi: appena uno tocca terra, ci si rialza.
+>TKM|Il göreş si fa alle nozze e alle feste, sulla sabbia. Al vincitore toccava un tappeto, o un cammello.
+>TJK|La gushtigiri si fa con una giacca imbottita, a ogni grande festa. Per il Capodanno di primavera, in palio c'è un ariete.
+>RUS|I Tatari si passano un asciugamano dietro la schiena dell'altro e tirano. Chi vince la grande festa d'estate porta via un montone vivo.
+>CHN|Lo shuai jiao, dicono, ha 4.000 anni: i soldati si affrontavano con in testa un elmo con le corna.
+>KOR|Nel ssireum si comincia inginocchiati nella sabbia, tenendosi per una fascia alla coscia. È uno dei primi patrimoni UNESCO chiesti insieme dalle due Coree.
+>TWN|I popoli indigeni dell'isola hanno la loro lotta, il mariwariwosu. Si fa alla festa del raccolto.
+>AZE|Il gulesh si fa a suon di tamburo e zurna. Prima i lottatori ballano, battendosi le mani sulle cosce.
+>IRN|Ci si allena in una sala rotonda, la casa della forza, con clave di legno e un tamburo che dà il ritmo. È Patrimonio UNESCO.
+>GEO|La chidaoba si fa con una giacca corta e la musica. Ha così tante mosse che molti georgiani hanno vinto l'oro olimpico nel judo.
+>ARM|Nella kokh, prima di lottare, si balla uno davanti all'altro con gli abiti tradizionali.
+>BGD|A Chittagong ogni aprile lottano migliaia di persone su un palco di sabbia. Cominciò un mercante nel 1909, per allenare i giovani contro gli inglesi.
+>IND|Nel kushti ci si affronta in una buca di terra mescolata a olio e latte. I lottatori vivono insieme e bevono litri di latte al giorno.
+>PAK|Il Grande Gama non perse mai in cinquant'anni di lotta. Bruce Lee studiava i suoi esercizi.
+>MMR|La lotta si chiama naban. La praticano soprattutto i popoli delle montagne, al confine con l'India.
+>KHM|È vecchia quanto Angkor: i lottatori sono scolpiti sui muri dei templi. Prima si balla, al ritmo di due tamburi.
+>IDN|Nel benjang chi perde balla con la maschera, e la musica non si ferma mai.
+>VNM|Nella đấu vật vince chi solleva l'altro, o gli mette la schiena a terra. Si fa nei villaggi, per il Capodanno.
+>PHL|Il dumog imita i bufali che si spingono testa a testa. Chi comanda la testa, dicono, comanda tutto il corpo.
+>BRA|Nella huka-huka si comincia in ginocchio e si gira in tondo, imitando il verso del giaguaro. La fanno i popoli dello Xingu.
+>USA|La lotta delle scuole americane viene da quella dei pionieri. Abramo Lincoln era un campione: su circa 300 incontri ne perse uno.
+>CHL|I Mapuche si afferrano per la cintura e cercano di buttarsi a terra. Serviva ad allenare i guerrieri.
+>MEX|Nella lucha libre i lottatori sono mascherati, e perdere la maschera è la vergogna più grande. El Santo fu sepolto con la sua.
+>BOL|Il tinku è una danza che diventa una lotta vera, tra villaggi vicini. Serve a offrire forza alla terra.
+>ETH|La lotta si chiama tigel. Nel sud, nella valle dell'Omo, c'è anche quella con i bastoni, dopo il raccolto.
+>TUN|La lotta tradizionale si chiama grech. Si faceva alle feste di paese, sulla sabbia.
+>GMB|Si lotta sulla sabbia al ritmo dei tamburi, la domenica pomeriggio. Prima ogni campione gira ballando, coperto di amuleti.
+>NER|È lo sport nazionale. Il campione dell'anno riceve una sciabola d'onore, e lo conoscono tutti.
+>NGA|Il romanzo nigeriano più famoso, Il crollo, comincia con un incontro di lotta: il protagonista batte un campione che chiamano il Gatto.
+>SDN|I Nuba lottano da migliaia di anni: sono dipinti anche nelle tombe egizie. A Khartum si sfidavano ogni venerdì.
+<GRC|La lotta greco-romana non è greca né romana: l'hanno inventata i francesi nell'Ottocento.
+@lg-weekend|parole|t|dove il fine settimana è venerdì e sabato|La domenica si torna a scuola e al lavoro.|Per i musulmani il giorno della preghiera è il venerdì, per gli ebrei il sabato. La domenica si ricomincia.|EGY *DZA *LBY *SDN SAU YEM OMN QAT *BHR KWT IRQ JOR *SYR *ISR *BGD *MDV AFG *MYS|Wikipedia, Workweek and weekend
+>EGY|La settimana comincia di domenica: è il giorno della sveglia presto. Il venerdì a mezzogiorno Il Cairo, per un attimo, è quasi silenziosa.
+>DZA|Fino al 2009 il fine settimana era giovedì e venerdì. Poi l'hanno spostato di un giorno, per lavorare di più con l'Europa.
+>LBY|Il venerdì è chiuso quasi tutto, il sabato si riposa. La domenica è un lunedì.
+>SDN|Il venerdì pomeriggio, a Omdurman, i dervisci ballano girando su sé stessi davanti a una tomba. La domenica si torna al lavoro.
+>SAU|Fino al 2013 il fine settimana era giovedì e venerdì. Il re lo spostò di un giorno con un decreto, e bastò una settimana per cambiare tutto.
+>YEM|Il venerdì tutta la famiglia pranza insieme, poi gli uomini masticano il qat fino a sera. La domenica si lavora.
+>OMN|A Nizwa il venerdì mattina c'è il mercato delle capre: girano in tondo e si compra al volo. La domenica si torna al lavoro.
+>QAT|Il venerdì mattina quasi tutto è chiuso. La domenica i bambini tornano a scuola.
+>BHR|Il fine settimana è venerdì e sabato. I vicini sauditi attraversano il ponte sul mare e vengono qui a passarlo.
+>KWT|Il fine settimana è venerdì e sabato. D'inverno le famiglie lo passano nel deserto, in tenda, con il generatore e la TV.
+>IRQ|A Baghdad il venerdì c'è il mercato dei libri, in una strada tutta per loro. Di notte li lasciano fuori: "Chi legge non ruba".
+>JOR|La domenica si lavora anche se sei cristiano. Il venerdì invece ci si ritrova tutti attorno al mansaf, agnello e riso mangiati con le mani.
+>SYR|Venerdì e sabato si riposa. Nei quartieri cristiani di Damasco i negozi chiudono la domenica.
+>ISR|Il riposo comincia al tramonto del venerdì e finisce al tramonto del sabato: si fermano anche gli autobus. La domenica si va a scuola.
+>BGD|Venerdì e sabato si riposa. Nel 2022, per risparmiare corrente, le scuole hanno chiuso anche loro due giorni.
+>MDV|Il venerdì mattina non partono quasi nemmeno le barche. La domenica i bambini sono già in classe.
+>AFG|Si riposa venerdì e sabato, ma il giorno che conta è il venerdì, quello della grande preghiera.
+>MYS|Succede in tre regioni: Kedah, Kelantan e Terengganu. Nel resto del paese si riposa sabato e domenica, come da noi.
+<IRN|In Iran si riposava solo il venerdì, con il giovedì a metà. Per anni hanno discusso se aggiungere il sabato.
+<ARE|Negli Emirati era così fino al 2022. Poi sono passati a sabato e domenica, con il venerdì a mezza giornata.
+<TUR|In Turchia, che è musulmana, il fine settimana è sabato e domenica dal 1935.
+<BRN|In Brunei si riposa il venerdì e la domenica. Il sabato in mezzo si lavora.
+<PAK|In Pakistan il riposo era il venerdì, dal 1977 al 1997. Poi sono tornati alla domenica.
+@lg-dollaro|parole|b|dove si paga in dollari|Quelli americani, o altri che si chiamano dollari.|Il nome dollaro viene dal tallero, una moneta d'argento di una valle della Boemia.|USA CAN AUS NZL SGP TWN *BRN JAM BHS *BRB *TTO *BLZ GUY *ATG *DMA *GRD *KNA *LCA *VCT ECU *SLV PAN *TLS *ZWE *LBR NAM *FJI *SLB *TUV *KIR *NRU *MHL *FSM *PLW *SUR|Wikipedia, Dollar
+>USA|Il dollaro ha solo banconote della stessa misura e quasi dello stesso colore. Quella da un dollaro ha una piramide con un occhio.
+>CAN|Sulla moneta da un dollaro c'è un uccello, la strolaga: per questo tutti la chiamano loonie. Quella da due, per scherzo, è toonie.
+>AUS|I primi soldi di plastica del mondo sono australiani, del 1988. Si possono lavare, e resistono anche al mare.
+>NZL|Sulla banconota da cinque dollari c'è Edmund Hillary, il primo sull'Everest. La fece stampare quando era ancora vivo.
+>SGP|Il biglietto da 10.000 dollari di Singapore era tra i più preziosi del mondo. Hanno smesso di farlo nel 2014.
+>TWN|Sulla banconota da 500 dollari ci sono dei bambini che esultano: sono una squadra di baseball.
+>BRN|Il dollaro del Brunei vale quanto quello di Singapore, e si può pagare con tutti e due in tutti e due i paesi.
+>JAM|Il dollaro giamaicano vale meno di un centesimo di euro. Così una bibita costa centinaia di dollari.
+>BHS|Esiste una banconota da tre dollari, e sulla monetina da 15 centesimi c'è un fiore d'ibisco. È quadrata.
+>BRB|Sulla banconota da cinque dollari c'è un campione di cricket, Frank Worrell. Sulla moneta da un dollaro, un pesce volante.
+>TTO|Su ogni banconota c'è un uccello diverso. Su quella da un dollaro, l'ibis rosso.
+>BLZ|Due dollari del Belize fanno sempre un dollaro americano, dal 1978. Nei negozi si paga con tutti e due.
+>GUY|Il dollaro della Guyana vale mezzo centesimo di euro: per un pranzo servono migliaia di dollari.
+>ATG|Usa il dollaro dei Caraibi orientali, lo stesso di altre isole. Sulle vecchie banconote c'era la regina, su quelle nuove no.
+>DMA|Usa il dollaro dei Caraibi orientali, insieme ad altre isole. Il suo pappagallo, il sisserou, è anche sulla bandiera.
+>GRD|Usa il dollaro dei Caraibi orientali, insieme ad altre isole. Il suo vero tesoro è la noce moscata: è anche sulla bandiera.
+>KNA|Qui ha sede la banca che stampa i dollari dei Caraibi orientali, per otto isole diverse.
+>LCA|Usa il dollaro dei Caraibi orientali. Sulla banconota da 100 c'è un suo premio Nobel per l'economia, Arthur Lewis.
+>VCT|Usa il dollaro dei Caraibi orientali. Dal 2021, con le isole vicine, ha provato anche una moneta che esiste solo sul telefonino.
+>ECU|Nel 2000, dopo una crisi terribile, l'Ecuador buttò via la sua moneta e prese il dollaro americano.
+>SLV|Dal 2001 si paga in dollari americani. Nel 2021 diventarono ufficiali anche i Bitcoin, ma li usavano in pochi.
+>PAN|La moneta si chiamerebbe balboa, ma di carta non esiste: le banconote sono dollari americani, dal 1904.
+>TLS|Si paga in dollari americani, ma le monetine sono sue, con un coccodrillo: l'isola, dicono, è un coccodrillo pietrificato.
+>ZWE|Nel 2009 i prezzi salivano così in fretta che stamparono un biglietto da 100 mila miliardi. Oggi si paga soprattutto in dollari americani.
+>LBR|Il paese fu fondato da ex schiavi americani, e il dollaro ce l'ha dall'Ottocento. Vale, però, mezzo centesimo di euro.
+>NAM|Il dollaro namibiano vale quanto il rand sudafricano. Sulle banconote ci sono antilopi e Hendrik Witbooi, che combatté i tedeschi.
+>FJI|Esiste una banconota da sette dollari: la stamparono nel 2017, per l'oro olimpico nel rugby a sette.
+>SLB|C'è il dollaro, ma per un matrimonio in certe isole si paga ancora con collane di conchiglie, o denti di delfino.
+>TUV|Si usa il dollaro australiano, più qualche moneta sua. Una bella parte dei soldi del paese viene dal suo indirizzo internet: .tv.
+>KIR|Si usa il dollaro australiano. È uno dei primi paesi del mondo a vedere il sole ogni mattina.
+>NRU|Si usa il dollaro australiano. Negli anni Settanta, coi fosfati, erano tra i più ricchi del mondo. Poi i fosfati sono finiti.
+>MHL|Si usa il dollaro americano. Prima gli isolani scambiavano stuoie e conchiglie.
+>FSM|Si usa il dollaro americano. Ma sull'isola di Yap ci sono ancora le monete di pietra, più alte di un uomo.
+>PLW|Si usa il dollaro americano. In certe cerimonie, invece, ci si scambia ancora perline antiche, portate al collo dalle donne.
+>SUR|C'è il dollaro del Suriname dal 2004: tolsero tre zeri al vecchio fiorino. Le monetine da un centesimo, però, le tennero.
