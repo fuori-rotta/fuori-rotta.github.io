@@ -43,7 +43,7 @@ def una(k):
     if not C: return n
     q,i,s=min(C,key=lambda c:c[0]);N=Image.new('RGB',(320,320));r=None
     if tipo=='nebulosa' and q>.10: # troppo piccola e luminosa per questi archivi: si usa il disegno
-        t=Image.open(Q+'/../tappe/planetaria.webp').resize((320,320)).rotate(k*37%360);i=N.copy();i.paste(t,(0,0),t);r=n+' disegnata'
+        t=Image.open(Q+'/../astri/planetaria.webp').resize((320,320)).rotate(k*37%360);i=N.copy();i.paste(t,(0,0),t);r=n+' disegnata'
     else: i=pulita(i)
     Image.composite(i,N,V).save(f'{Q}/{k}.webp',quality=70,method=6);return r or (f'{n} {q:.2f}' if q>.2 else None)
 with ThreadPoolExecutor(4) as p: m=[x for x in p.map(una,range(len(F))) if x]

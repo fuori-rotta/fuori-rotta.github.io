@@ -1,10 +1,10 @@
 # Europa, Encelado e Tritone interi (prima erano foto della NASA prese solo a meta').
 # python -P strumenti/lune.py <cartella con PIA00502.jpg PIA18435.jpg PIA18668.jpg, da images-assets.nasa.gov>
-# Escono img/tappe/europa.webp, encelado.webp, tritone.webp: 512 punti, disco di raggio 196, luce da sinistra in alto come gli altri mondi.
+# Escono img/astri/europa.webp, encelado.webp, tritone.webp: 512 punti, disco di raggio 196, luce da sinistra in alto come gli altri mondi.
 import sys,os,numpy as np
 from PIL import Image,ImageFilter
 Image.MAX_IMAGE_PIXELS=None
-D=sys.argv[1];O=os.path.join(os.path.dirname(__file__),'..','img','tappe')
+D=sys.argv[1];O=os.path.join(os.path.dirname(__file__),'..','img','astri')
 N=1024;R=392;y,x=np.mgrid[0:N,0:N];x=(x+.5-N/2)/R;y=-(y+.5-N/2)/R;r=np.hypot(x,y);z=np.sqrt(np.clip(1-r*r,0,1))
 def preleva(m,u,v):
     h,w=m.shape[:2];u=np.clip(u,0,w-1.01);v=np.clip(v,0,h-1.01);a=u.astype(int);b=v.astype(int);f=(u-a)[...,None];g=(v-b)[...,None]
