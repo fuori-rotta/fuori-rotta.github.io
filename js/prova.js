@@ -1,7 +1,0 @@
-// pagina di prova del viaggio unico (?serbatoio): cinque domande vere senza tempo, oppure solo i sei effetti in fila. Non salva punti ne' viaggio
-import*as G from'./globo.js?v=104';
-const FILA=[[0,'FRA'],[1,'POL'],[2,'MNG'],[3,'BOL'],[4,'BTN'],[null,'CAN']],ALTRI='ITA ESP EGY IND CHN JPN AUS BRA ZAF MEX USA RUS TUR KEN NGA IDN THA VNM IRN SAU KAZ ARG PER NOR ISL GRL MAR DZA NPL LAO KHM MMR'.split(' ');
-export function prova({meta,gioca,mostra,LIV}){const d=document.createElement('div');d.id='prova';d.innerHTML='<h2>Viaggio unico, in prova</h2><p>Ogni risposta giusta riempie il serbatoio. Alla fine si parte, una volta sola.</p>'+(m=>m?`<p class="oggi"><img src="img/${m.t.r}.webp?v=104" alt=""><span>Obiettivo di oggi<b>${m.t.n}</b>servono ${m.p} punti su 500</span></p>`:'')(meta())+'<button class="btn pieno">Gioca cinque domande</button><button class="btn vuoto">Guarda solo gli effetti</button><button class="btn vuoto">Torna al gioco vero</button>';document.body.append(d);
- const[a,b,c]=d.querySelectorAll('button'),apri=()=>{G.pulisci();document.body.dataset.vista='fine';document.body.dataset.fase='prova';d.hidden=false};apri();
- a.onclick=()=>{d.hidden=true;gioca()};c.onclick=()=>{location.href=location.pathname};
- b.onclick=()=>{d.hidden=true;let i=0;const r=[],via=()=>{if(i>=FILA.length)return apri();const[l,id]=FILA[i++];mostra(l,id,r.slice(),ALTRI.filter(x=>x!=id).map((x,k)=>[x,LIV[k%5][2]]),()=>setTimeout(via,450));r.push({l})};via()}}

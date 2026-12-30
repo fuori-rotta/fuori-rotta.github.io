@@ -25,7 +25,7 @@ export function leggiPacco(C,testo){const i=testo.indexOf('{'),d=JSON.parse(test
  for(const n of Object.keys(d.viaggio))if(/^[1-9]\d{0,4}$/.test(n)&&+n<=oggi)for(const lv in C.LV){const p=d.viaggio[n]?.[lv];if(!intero(p,0,500))continue;(v[n]??={})[lv]=p;
   const s=d.partite?.[lv+'-'+n];if(s&&Array.isArray(s.q)&&Array.isArray(s.r)&&s.q.length&&s.q.length==s.r.length&&s.q.every(q=>typeof q=='string'&&ha(C.DQ,q))){
    const r=s.r.map(x=>{const y={p:ha(C.P,x?.p)?x.p:null,l:intero(x?.l,0,4)?x.l:null};if(!y.p)y.l=null;if(y.p&&ha(C.T,x.t))y.t=x.t;return y});
-   if(C.totale(r)===p)partite[lv+'-'+n]={giorno:+n,lv,...(s.recupero===true?{recupero:true}:{}),q:[...s.q],r,t0:null,fatta:true}}}
+   if(C.totale(r)===p)partite[lv+'-'+n]={giorno:+n,lv,...(s.recupero===true?{recupero:true}:{}),...(s.m===0||s.m===1?{m:s.m}:{}),q:[...s.q],r,t0:null,fatta:true}}}
  const serie={};for(const lv in C.LV){const s=d.serie?.[lv];if(intero(s?.ultimo,1,oggi)&&intero(s.serie,1,s.ultimo))serie[lv]={serie:s.serie,ultimo:s.ultimo,record:intero(s.record,0,500)?s.record:0}}
  return{v,partite,serie,visti:Array.isArray(d.visti)?d.visti.filter(x=>typeof x=='string'&&x.length<80).slice(-2e4):[]}}
 // i giorni gia' giocati qui restano come sono; si aggiungono solo quelli che mancano. Rifarlo con lo stesso file non cambia niente

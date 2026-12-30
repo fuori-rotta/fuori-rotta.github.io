@@ -1,5 +1,5 @@
 // Il giro guidato: una domanda di prova vera (senza tempo e senza punti), poi i pulsanti della pagina iniziale.
-// gioco.js passa i comandi (C) e avvisa con succede('scelto' | 'conferma' | 'arrivo' | 'esito').
+// gioco.js passa i comandi (C) e avvisa con succede('scelto' | 'conferma' | 'esito').
 const $=i=>document.getElementById(i),B=document.body,TOCCO=matchMedia('(pointer:coarse)');
 let C=null,n=-1,box=null,fretta=0,ultima='';
 // d: cosa illuminare; ok: cosa si puo' toccare oltre al fumetto; aspetta: si va avanti facendo, non premendo; prima: da fare all'inizio del passo
@@ -8,11 +8,11 @@ const PASSI=[
  {t:'La domanda',d:'scheda',x:()=>'Quasi sempre le risposte giuste sono tante: a te ne basta <b>una</b>.',prima:()=>C.prova()},
  {t:'Tocca un paese',ok:'#globo,#zoom,#scheda',aspetta:'scelto',basso:true,x:()=>TOCCO.matches?'Gira il mondo con un dito e ingrandisci con due. Poi tocca un paese che <b>confina con l\'Italia</b>.':'Trascina il mondo con il mouse e ingrandisci con la rotella. Poi clicca un paese che <b>confina con l\'Italia</b>.',prima:()=>C.avvicina()},
  {t:'Conferma',d:'barra',ok:'#globo,#zoom,#scheda,#b-conferma',aspetta:'conferma',chiaro:true,x:()=>`Hai scelto <b>${C.scelto()}</b>. Se cambi idea tocca un altro paese, altrimenti premi Conferma. Hai un tentativo solo.`},
- {volo:true,aspetta:'arrivo'},
- {t:'Più è raro, più sali',d:'finale',ok:'#b-dopo',aspetta:'esito',x:()=>`${C.punti()?'Risposta giusta: il razzo parte!':'Stavolta il razzo è rimasto a terra: capita.'} Più il paese è insolito, più punti vale e più il razzo sale, dagli aerei fino alla Luna:<span class="scala">${C.rarita().map(([a,b,c])=>`<i style="--c:${c}">${a} <b>${b}</b></i>`).join('')}</span>Ora premi <b>Vedi la risposta</b>.`},
+ {volo:true,aspetta:'esito'},
+ {t:'Più è raro, più vale',d:'scheda',x:()=>`${C.punti()?'Risposta giusta!':'Stavolta è andata male: capita.'} Più il paese è insolito, più punti vale:<span class="scala">${C.rarita().map(([a,b,c])=>`<i style="--c:${c}">${a} <b>${b}</b></i>`).join('')}</span>I punti riempiono il <b>serbatoio</b> del tuo razzo: è la barra in alto.`},
  {t:'Perché',d:'esito',ok:'#esito .elenco,#esito .ancora,#globo',scorri:'#esito',x:()=>'Qui leggi il motivo, anche quando sbagli. Sul mondo si accendono tutte le altre risposte giuste: <b>toccale</b> per scoprire perché.'},
  {t:'Chi gioca?',d:'livelli',x:()=>'Scegli il livello. Ognuno ha le sue domande e il suo tempo.',prima:()=>C.casa()},
- {t:'La spedizione di oggi',d:'b-oggi',x:()=>'Cinque domande al giorno, uguali per tutti e <b>con il tempo che scorre</b>. Più punti fai, più il razzo va lontano: con 500 arrivi a Plutone.'},
+ {t:'La spedizione di oggi',d:'b-oggi',x:()=>'Cinque domande al giorno, uguali per tutti e <b>con il tempo che scorre</b>. Alla fine il razzo parte con i punti del serbatoio, e il giorno dopo riparte da dove era arrivato. La tacca sul serbatoio è l\'<b>obiettivo del giorno</b>.'},
  {t:'Allenamento',d:'b-allena',x:()=>'Giochi quanto vuoi e senza tempo. I punti però non contano.'},
  {t:'I giorni passati e il tuo viaggio',d:'coppia',x:()=>'Nel <b>Calendario</b> recuperi le spedizioni che hai saltato. In <b>Il mio viaggio</b> trovi la strada fatta, i trofei e i paesi che hai indovinato. Bambini, Ragazzi e Adulti hanno ognuno il suo.'},
  {t:'Porta il viaggio con te',d:'b-viaggio',x:()=>`In <b>Il mio viaggio</b> puoi salvare tutto in un file e riprenderlo su un altro telefono o computer.${C.app?'':' Da lì puoi anche <b>installare il gioco</b>: avrà la sua icona e funzionerà senza internet.'}`},

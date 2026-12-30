@@ -1,11 +1,11 @@
 // lo spettacolo dopo ogni risposta: la luce si raccoglie sul paese scelto, esplode (piu' ricca quanto piu' la risposta e' rara) e riempie il serbatoio
-import*as G from'./globo.js?v=104';
-import*as S from'./suoni.js?v=104';
+import*as G from'./globo.js?v=105';
+import*as S from'./suoni.js?v=105';
 const PIENO=500,TAU=Math.PI*2,liscia=(a,b,v)=>{v=Math.max(0,Math.min(1,(v-a)/(b-a)));return v*v*(3-2*v)};
 // il serbatoio: una fascia di luce per ogni risposta giusta. r = [{punti,c}]
 export const bande=r=>r.filter(x=>x.punti).map(x=>`<i style="width:${x.punti/PIENO*100}%;--c:${x.c}"></i>`).join('');
 // meta = l'obiettivo del giorno {p,t}: una tacca con l'immagine del posto
-export const serbatoio=(r,altro='',meta)=>`<div class="serbatoio ${altro}"><div class="vetro">${bande(r)}</div>${meta?`<span class="tacca${r.reduce((a,x)=>a+x.punti,0)>=meta.p?' presa':''}" style="left:${meta.p/PIENO*100}%"><img src="img/${meta.t.r}.webp?v=104" alt=""></span>`:''}</div>`;
+export const serbatoio=(r,altro='',meta)=>`<div class="serbatoio ${altro}"><div class="vetro">${bande(r)}</div>${meta?`<span class="tacca${r.reduce((a,x)=>a+x.punti,0)>=meta.p?' presa':''}" style="left:${meta.p/PIENO*100}%"><img src="img/${meta.t.r}.webp?v=105" alt=""></span>`:''}</div>`;
 // quanti fuochi, anelli, raggi e quanto dura, dalla Comune alla Introvabile
 const L=[{n:46,anelli:1,raggi:0,colonna:.35,vola:12,ferma:850},{n:80,anelli:2,raggi:0,colonna:.6,vola:18,ferma:950},{n:130,anelli:2,raggi:9,colonna:.8,vola:26,ferma:1100},{n:200,anelli:3,raggi:14,colonna:1,vola:34,ferma:1350},{n:300,anelli:4,raggi:20,colonna:1,vola:46,ferma:2100}],VIAGGIO=640;
 // la suspense: la luce si raccoglie (due battiti), resta in bilico, poi si spegne oppure sale di rarita' in rarita', sempre piu' lenta. Mai far capire prima se e' giusta o dove si ferma
@@ -14,10 +14,10 @@ const COLORI=['#4db4ff','#3ddc84','#ffd23f','#ff8a3d','#a58bff'],rgb=h=>[1,3,5].
 // un puntino di luce sfumato per ogni colore, disegnato una volta sola
 const luci={};const luce=c=>luci[c]??=(()=>{const k=document.createElement('canvas');k.width=k.height=64;const x=k.getContext('2d'),g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.18,`rgba(${rgb(c)},.95)`);g.addColorStop(.45,`rgba(${rgb(c)},.28)`);g.addColorStop(1,`rgba(${rgb(c)},0)`);x.fillStyle=g;x.fillRect(0,0,64,64);return k})();
 const dice=(p,m)=>p>=m.p?`Obiettivo raggiunto: <b>${m.t.n}</b>`:`Obiettivo: <b>${m.t.n}</b>, mancano ${m.p-p}`;
-let mio=0,fine=null;
+let mio=0,fine=null;addEventListener('keydown',e=>{if(fine&&!e.repeat&&/^(Enter| |Escape)$/.test(e.key))fine()});
 // dove sta il mondo durante lo spettacolo: sugli schermi larghi le scritte vanno a sinistra
 export const zona=()=>{const w=innerWidth,h=innerHeight;return w>h?{x:w*.30,y:h*.12,w:w*.70,h:h*.88}:{x:0,y:h*.10,w,h:h*.90}};
-export function ferma(){mio++;fine=null;document.getElementById('festa')?.remove()}
+export function ferma(){mio++;if(fine)S.motore(0);fine=null;document.getElementById('festa')?.remove()}
 /* l = rarita' (null = sbagliata), id = paese, nome, titolo = "Raro", punti, c = colore, r = risposte di prima, altri = [[paese,colore]] le altre risposte giuste, poi() = finito */
 export function festa({l,id,nome,titolo,punti,c,bandiera,r,altri=[],meta,poi}){ferma();const turno=++mio,bene=l!=null,K=bene?L[l]:null,box=document.createElement('div');box.id='festa';
  box.innerHTML=`<canvas></canvas><div class="grande">${serbatoio(r,'',meta)}<b class="conto">${r.reduce((a,x)=>a+x.punti,0)}</b>${meta?`<p class="meta">${dice(r.reduce((a,x)=>a+x.punti,0),meta)}</p>`:''}</div><p class="grido g${l??'no'}" style="--c:${c}"><small>${nome}</small><b>${titolo}</b>${bene?`<i>+${punti}</i>`:''}</p>`;document.body.append(box);

@@ -1,5 +1,5 @@
 // Mappamondo in WebGL2, senza librerie esterne.
-import{leggi}from'./geometria.js?v=104';
+import{leggi}from'./geometria.js?v=105';
 const RAD=Math.PI/180,TEX=256,RMAX=900000;// RMAX: raggio massimo del globo in punti (il Vaticano diventa largo circa 150 punti)
 // LIEVE e PASSO: vedi index.html. Si disegna al massimo a 2 punti per punto: un terzo di lavoro in meno rispetto a 2,5
 const LIEVE=window.LIEVE||0,PASSO=window.PASSO||(()=>{});
@@ -102,10 +102,10 @@ export function prepara(dati,ids){
  pulisci();misuraSchermo();new ResizeObserver(misuraSchermo).observe(document.body);requestAnimationFrame(ciclo);
  // il dettaglio (coste fini, fiumi, laghi, montagne) arriva dopo, mentre si gioca già
  (async()=>{if(LIEVE>1)return;PASSO('terra');await foto('terra',texT,gl.RGB8,gl.RGB);await foto('mare',texS,gl.RGB8,gl.RGB);if(LIEVE)return;PASSO('rilievo');const l=await foto('rilievo',texR,gl.R8,gl.RED);if(l){larga=l;rilievo=1;sporco=true}PASSO('foto ok')})();
- fine=()=>{fine=null;PASSO('mappa fine');const w=new Worker(new URL('./dettaglio.js?v=104',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(0)}}
+ fine=()=>{fine=null;PASSO('mappa fine');const w=new Worker(new URL('./dettaglio.js?v=105',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(0)}}
 // mappa fine: si carica la prima volta che si ingrandisce (serve sopra R 560), non all'apertura: su iPhone la pagina chiedeva troppa memoria
 let fine=null;
-async function foto(nome,t,i,f){try{const r=await fetch(`dati/${nome}.webp?v=104`);if(!r.ok)throw Error(r.status);const im=await createImageBitmap(await r.blob());gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,i,f,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const l=im.width;im.close();sporco=true;return l}catch(e){console.warn(nome,e)}}
+async function foto(nome,t,i,f){try{const r=await fetch(`dati/${nome}.webp?v=105`);if(!r.ok)throw Error(r.status);const im=await createImageBitmap(await r.blob());gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,i,f,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const l=im.width;im.close();sporco=true;return l}catch(e){console.warn(nome,e)}}
 // le montagne piu' fini (file grande) si scaricano solo quando si ingrandisce, e solo se il telefono le regge
 let fini=false;function montagne(){if(fini||!rilievo||R*dpr<1500)return;fini=true;if(gl.getParameter(gl.MAX_TEXTURE_SIZE)<8192||(navigator.deviceMemory||(navigator.maxTouchPoints?2:8))<4)return;foto('rilievo-fine',texR,gl.R8,gl.RED).then(l=>{if(l){larga=l;sporco=true}})}
 export const dettaglio=()=>!!(alta&&acque&&(rilievo||LIEVE));
@@ -152,11 +152,7 @@ export function vola(id,ms=1100,{vicino=120,quieto=false}={}){const p=paesi.get(
  verso(p.lon,p.lat,Math.min(ARCIP.has(p.id)?40:vicino,zmax(),Math.max(1.15,26/m)),ms)}
 export function verso(lon,lat,zoom,ms=1100){const d=((lon-vista.lon+540)%360+360)%360-180;volo={t:performance.now(),ms,a:{...vista},d,lat,zoom};inerzia=null;sporco=true}
 function misuraSchermo(){dpr=Math.min(devicePixelRatio||1,LIEVE>1?1.5:2);W=innerWidth;H=innerHeight;const w=Math.round(W*dpr),h=Math.round(H*dpr);for(const c of[cv,sg])if(c.width!=w||c.height!=h){c.width=w;c.height=h}aggiornaCentro();sporco=true;dispatchEvent(new Event('globo-misura'))}
-// la regia del decollo (volo.js): decide lei dove sta il mondo. regia(id) lo ferma e dice dov'e' il paese, inquadra(c) lo sposta, inquadra(null) lo restituisce
-let diretto=false,resto=null;
-export function regia(id){const p=paesi.get(id);diretto=true;resto=volo=inerzia=null;return{lon:p.lon,lat:p.lat,largo:misura(p),ini:{lon:vista.lon,lat:vista.lat,R:base()*vista.zoom,x:ox,y:oy}}}
-export function inquadra(c){if(c){if(c.lon==vista.lon&&c.lat==vista.lat&&c.x==ox&&c.y==oy&&Math.abs(c.R-R)<.01)return;vista.lon=c.lon;vista.lat=c.lat;vista.zoom=c.R/base();ox=c.x;oy=c.y;sporco=true;return}if(!diretto)return;diretto=false;const x=ox,y=oy;vista.lat=lim(vista.lat);vista.zoom=Math.max(1,vista.zoom);aggiornaCentro();resto={x:x-ox,y:y-oy,t:performance.now()};sporco=true}
-function aggiornaCentro(){if(diretto)return;ox=area.x+area.w/2;oy=area.y+area.h/2}
+function aggiornaCentro(){ox=area.x+area.w/2;oy=area.y+area.h/2}
 const base=()=>Math.min(area.w,area.h)*.47,zmax=()=>RMAX/base();
 function proietta(lon,lat){const a=(lon-vista.lon)*RAD,b=lat*RAD,c=vista.lat*RAD,k=Math.cos(b)*Math.cos(a);return{x:ox+R*Math.cos(b)*Math.sin(a),y:oy-R*(Math.sin(b)*Math.cos(c)-k*Math.sin(c)),z:Math.sin(b)*Math.sin(c)+k*Math.cos(c)}}
 function inverti(x,y){const u=(x-ox)/R,v=(oy-y)/R,r=u*u+v*v;if(r>1)return null;const z=Math.sqrt(1-r),c=vista.lat*RAD,yy=v*Math.cos(c)+z*Math.sin(c),zz=z*Math.cos(c)-v*Math.sin(c);let l=vista.lon+Math.atan2(u,zz)/RAD;return[((l+540)%360+360)%360-180,Math.asin(Math.max(-1,Math.min(1,yy)))/RAD]}
@@ -176,7 +172,6 @@ export const posizione=id=>{const p=paesi.get(id);return p&&proietta(p.lon,p.lat
 let via=false,rientro=0;const esce=()=>{clearTimeout(rientro);via=true},rientra=()=>{clearTimeout(rientro);if(via)rientro=setTimeout(()=>{via=false;passo=0},900)};
 if(navigator.maxTouchPoints){addEventListener('blur',esce);addEventListener('focus',rientra);addEventListener('pageshow',rientra)}addEventListener('pointerdown',()=>{clearTimeout(rientro);via=false},true);document.addEventListener('visibilitychange',()=>document.hidden?esce():rientra());
 function ciclo(t){requestAnimationFrame(ciclo);
- if(resto){const k=Math.min(1,Math.max(0,(t-resto.t)/600)),e=(1-k)**3;ox=area.x+area.w/2+resto.x*e;oy=area.y+area.h/2+resto.y*e;if(k>=1)resto=null;sporco=true}
  if(volo){const k=Math.max(0,Math.min(1,(t-volo.t)/volo.ms)),e=k<0?0:k<.5?4*k*k*k:1-(-2*k+2)**3/2,a=volo.a;vista.lon=a.lon+volo.d*e;vista.lat=a.lat+(volo.lat-a.lat)*e;
   const alto=Math.min(1,Math.hypot(volo.d,volo.lat-a.lat)/70)*Math.log(Math.max(1,Math.min(a.zoom,volo.zoom)));vista.zoom=Math.exp(Math.log(a.zoom)+(Math.log(volo.zoom)-Math.log(a.zoom))*e-alto*Math.sin(Math.PI*e)*.8);if(k>=1)volo=null;sporco=true}
  else if(inerzia){vista.lon-=inerzia.x;vista.lat=lim(vista.lat+inerzia.y);inerzia.x*=.94;inerzia.y*=.94;if(Math.hypot(inerzia.x,inerzia.y)*R*RAD<.15)inerzia=null;sporco=true}
