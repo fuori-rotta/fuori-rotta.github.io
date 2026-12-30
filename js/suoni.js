@@ -53,6 +53,8 @@ const PREMI=[[69,74],[69,74,78],[69,74,78,81],[69,74,78,81,86],[62,69,74,78,81,8
 export const rarita=se((t,l)=>{if(l==null){nota(f(57),t,.5,.12,{tipo:'triangle',fino:f(54),taglio:900});nota(f(53),t+.22,.9,.13,{tipo:'triangle',fino:f(48),taglio:800,eco:.6});return}
  const v=PREMI[l],p=l==4?.075:.085;v.forEach((n,i)=>vetro(f(n),t+i*p,.115,.9+l*.2,(i/v.length-.5)*.7));const q=t+v.length*p;if(l>=2)for(const n of[62,66,69,...(l>2?[74]:[]),...(l>3?[78,81]:[])])nota(f(n),q,1.4+l*.35,.036,{tipo:'triangle',eco:.8,attacco:.03,taglio:2400});
  if(l>=3)vento(t,1.3,.05,[900,5200,7500],{picco:.7,verso:.5,dove:-.5});if(l==4)for(let i=0;i<14;i++)vetro(f(SCALA[5+Math.floor(Math.random()*6)]+12),q+.15+i*.085,.022,.7,Math.random()*1.6-.8)});
+// l'energia che entra nel serbatoio: una scala che sale
+export const goccia=se((t,k)=>vetro(f(SCALA[Math.min(10,3+k)]),t,.05,.5,.1));
 export const risposta=se((t,giusta)=>giusta?(vetro(f(78),t,.09,.7),vetro(f(86),t+.09,.085,.9)):nota(f(60),t,.35,.12,{tipo:'triangle',eco:.4,taglio:1200}));
 export const secondo=se((t,m)=>nota(m<=3?1180:880,t,.07,m<=3?.36:.24,{tipo:'triangle',eco:.1}));
 export const trofeo=se(t=>[74,78,81,86,90].forEach((n,i)=>vetro(f(n),t+.25+i*.09,.075,1.3,(i-2)*.22)));

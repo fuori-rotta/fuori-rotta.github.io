@@ -1,7 +1,7 @@
 // Il volo del giorno: i punti della sfida decidono fin dove arriva il razzo. Ogni giorno si riparte dalla Terra.
-import*as Volo from'./volo.js?v=102';
-import{SISTEMA,CIELO}from'../dati/tappe.js?v=102';
-import{RACCONTI,TIPI}from'../dati/racconti.js?v=102';
+import*as Volo from'./volo.js?v=103';
+import{SISTEMA,CIELO}from'../dati/tappe.js?v=103';
+import{RACCONTI,TIPI}from'../dati/racconti.js?v=103';
 const AL=9.461e12; // un anno luce in km
 // tutte le tappe: nome, "hai superato...", "sei arrivato...", distanza dalla Terra in km (per i pianeti: circa la più breve possibile), che posto è
 const POSTI={
@@ -34,6 +34,10 @@ const posto1=id=>{const[n,s,a,d,t]=POSTI[id];return{id,n,s,a,d,t}};
 // i primi gradini sono gli stessi dei decolli: una sola risposta Comune = aerei, Insolito = Stazione, Introvabile = Luna
 const AEREI={id:'aerei',n:'Aeroplani',s:'gli aeroplani',a:'tra gli aeroplani',d:10,t:'Gli aerei di linea volano qui, sopra quasi tutte le nuvole.'};
 export const TAPPE=Object.entries({rampa:0,aerei:40,iss:55,luna:100,marte:130,asteroidi:175,giove:220,saturno:270,urano:340,nettuno:420,plutone:500}).map(([id,p])=>({...id=='aerei'?AEREI:posto1(id),p}));
+// il decollo dal paese scelto: ogni rarita' ha il suo posto dove il razzo si ferma. lancio: {l, voci, mondo, inquadra}
+export const FERMATE=[[AEREI.n,AEREI.a,'10 km',AEREI.t,'volo/aereo'],['Stazione Spaziale','alla Stazione Spaziale','400 km',POSTI.iss[4],'astri/iss'],
+ ['Telescopio Hubble','al telescopio Hubble','500 km','Fotografa galassie lontanissime dal 1990, senza l\'aria a sfocare le immagini.','volo/hubble'],['Satelliti','tra i satelliti','36.000 km','Ce ne sono migliaia, uno diverso dall\'altro: guardano il meteo, ci mandano la tv, guidano i navigatori. Quelli a 36.000 km girano insieme alla Terra.','volo/satellite'],['Luna','sulla Luna','384.400 km',POSTI.luna[4],'astri/luna']];
+const SERBATOIO=/[?&]serbatoio/.test(location.search);
 // il viaggio totale. Fino a Voyager 1 sono km veri sommati (q = km percorsi per arrivarci).
 // Poi ogni PASSO punti si raggiunge la tappa dopo, in ordine di distanza: con 300 punti al giorno, una al giorno per circa 6 anni.
 // Sette rotte: ognuna va dalle stelle vicine alle galassie piu' lontane, poi si torna sulla Terra e si riparte in un'altra direzione (altrimenti le galassie arriverebbero dopo anni di sole stelle)
@@ -41,7 +45,8 @@ export const TAPPE=Object.entries({rampa:0,aerei:40,iss:55,luna:100,marte:130,as
 // il nome del file di un astro disegnato: uguale a sigla in strumenti/astri.cjs
 const SUO=/^(s-|p-|nana|pulsar$|magnetar$|quasar$|centro$|prima$|resto$)/,sigla=n=>n.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\+/g,'p').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const PASSO=300,tutte=(()=>{const v=(l,k)=>l.map(([n,a,d,r,t,v],i)=>({id:k+i,v:v||0,n,a,d:k=='c'?d*AL:d,t,k:SUO.test(r)?r:'',r:/^\d+$/.test(r)?'cielo/'+r:SUO.test(r)?'mondi/'+sigla(n):'astri/'+r}));
- return[...Object.keys(POSTI).map(id=>({...posto1(id),r:'astri/'+(id=='rampa'?'terra':id),noto:1})),...v(SISTEMA,'s'),...v(CIELO,'c')].sort((a,b)=>(a.v||0)-(b.v||0)||a.d-b.d)})();
+ const vicine=!SERBATOIO?[]:[2,3].map(i=>{const[n,a,,t,r]=FERMATE[i];return{id:['hubble','satellite'][i-2],n,s:i==2?'il telescopio Hubble':'i satelliti',a,d:i==2?500:36000,t,r,noto:1}});
+ return[...vicine,...Object.keys(POSTI).map(id=>({...posto1(id),r:'astri/'+(id=='rampa'?'terra':id),noto:1})),...v(SISTEMA,'s'),...v(CIELO,'c')].sort((a,b)=>(a.v||0)-(b.v||0)||a.d-b.d)})();
 const casa=v=>({id:'casa'+v,n:'Terra',a:'sulla Terra',d:0,r:'astri/terra',noto:1,v,t:`Di nuovo a casa, ma solo per un attimo: comincia la rotta numero ${v+1}, verso un'altra parte del cielo.`});
 export const LUNGO=tutte.flatMap((t,i)=>[...i&&(t.v||0)>(tutte[i-1].v||0)?[casa(t.v)]:[],t]).map(t=>({...t,q:t.d}));
 // distanza tra due tappe: in proporzione, tranne partendo o tornando sulla Terra
@@ -93,18 +98,21 @@ const disegno=d=>`<svg viewBox="-4 -4 108 108" fill="none" stroke="${C}" stroke-
 const FOGLIO=['terra',...Object.keys(POSTI).slice(1)];
 // --g = quanto e' grande rispetto agli altri (taglia in volo.js); lo usano gli elenchi, non le medaglie
 export const misurata=(r,k)=>{const g=Volo.taglia(r,k);return g?`--g:${g.toFixed(3)};`:''};
-export const icona=id=>{if(id=='aerei')return'<i class="ritratto" style="--g:.32;background:url(img/volo/aereo.webp?v=102) center/contain no-repeat"></i>';const k=FOGLIO.indexOf(/^rampa|^casa/.test(id)?'terra':id);if(k>=0&&!/^(lente|proxima|kuiper)$/.test(id))return`<i class="ritratto" style="${misurata(FOGLIO[k])}background-position:${k%6*20}% ${(k/6|0)*100/3}%"></i>`;const t=/^([sc]\d|lente$|proxima$|kuiper$)/.test(id)&&tutte.find(t=>t.id==id);return t?`<i class="ritratto${t.r[0]=='c'?' luce':''}" style="${misurata(t.r,t.k)}background:url(img/${t.r}.webp?v=102) center/100%"></i>`:disegno(DISI[id])};
+export const icona=id=>{if(id=='aerei')return'<i class="ritratto" style="--g:.32;background:url(img/volo/aereo.webp?v=103) center/contain no-repeat"></i>';const k=FOGLIO.indexOf(/^rampa|^casa/.test(id)?'terra':id);if(k>=0&&!/^(lente|proxima|kuiper)$/.test(id))return`<i class="ritratto" style="${misurata(FOGLIO[k])}background-position:${k%6*20}% ${(k/6|0)*100/3}%"></i>`;const t=/^([sc]\d|lente$|proxima$|kuiper$)/.test(id)&&tutte.find(t=>t.id==id);return t?`<i class="ritratto${t.r[0]=='c'?' luce':''}" style="${misurata(t.r,t.k)}background:url(img/${t.r}.webp?v=103) center/100%"></i>`:disegno(DISI[id])};
 
 // --- il volo: la scena e' in volo.js, qui si dice solo da dove a dove ---
 const cielo=()=>document.getElementById('volo'),scritta=km=>x=>misura(km(x),3);
 export const ferma=()=>Volo.ferma(cielo());
-// il decollo dal paese scelto: ogni rarita' ha il suo posto dove il razzo si ferma. lancio: {l, voci, mondo, inquadra}
-export const FERMATE=[[AEREI.n,AEREI.a,'10 km',AEREI.t,'volo/aereo'],['Stazione Spaziale','alla Stazione Spaziale','400 km',POSTI.iss[4],'astri/iss'],
- ['Telescopio Hubble','al telescopio Hubble','500 km','Fotografa galassie lontanissime dal 1990, senza l\'aria a sfocare le immagini.','volo/hubble'],['Satelliti','tra i satelliti','36.000 km','Ce ne sono migliaia, uno diverso dall\'altro: guardano il meteo, ci mandano la tv, guidano i navigatori. Quelli a 36.000 km girano insieme alla Terra.','volo/satellite'],['Luna','sulla Luna','384.400 km',POSTI.luna[4],'astri/luna']];
 const VICINO=['rampa','iss','hubble','satellite','luna'].map((id,i)=>({id,n:FERMATE[i][0]}));
 export const decolla=(area,arrivato,lancio)=>Volo.vola({V:cielo(),tappe:VICINO,da:0,fine:lancio.l||0,testo:()=>'',area,arrivato,lancio});
 // il viaggio finale: un volo solo e continuo, dalla Terra fino ai punti della giornata
 export const riassunto=(punti,area,arrivato)=>{const x=posto(punti);return Volo.vola({V:cielo(),tappe:TAPPE,da:0,fine:x,testo:scritta(km),durata:Math.min(8000,2600+x*650),area,arrivato})};
+// viaggio unico (in prova): un volo solo, da dove si era arrivati fino a dove portano i punti di oggi
+export function riparti(prima,dopo,area,arrivato){const a=viaggio(prima),b=viaggio(dopo),s=Math.max(0,a.i-2);let T=LUNGO.slice(s,b.i+3);if(b.i-a.i>9)T=T.filter((t,k)=>t.noto||k<=a.i-s||k>=b.i-s-2);
+ const da=T.indexOf(a.A)+a.f,fine=T.indexOf(b.A)+b.f,durata=Math.max(4200,Math.min(11000,2600+(fine-da)*720));Volo.vola({V:cielo(),tappe:T,da,fine,testo:x=>{const i=Math.min(T.length-1,Math.floor(x)),A=T[i],Z=T[i+1],f=x-i;return misura(!Z?A.d:tra(A,Z,f),3)},durata,area,arrivato});return durata}
+// l'obiettivo del giorno: la prima tappa che oggi chiede almeno 110 punti (con una tappa ogni 300 punti: tra 110 e 410). p = punti che servono
+export function obiettivo(prima){const i0=viaggio([...prima,105]).i;for(let p=110;p<=500;p+=5){const w=viaggio([...prima,p]);if(w.i>i0&&w.A.d)return{p,t:w.A}}return null}
+export const preparaViaggio=(prima,dopo)=>{const a=viaggio(prima),b=viaggio(dopo);return Volo.prepara(LUNGO.slice(Math.max(0,a.i-1),b.i+3).slice(-14).map(t=>t.id))};
 export const preparaVicino=()=>Volo.prepara(['iss','hubble','satellite','luna']);
 // area(): rettangolo libero dove la scena si sistema quando compare la scheda
 // riaprendo un risultato il razzo e' gia' fermo alla tappa raggiunta
