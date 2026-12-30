@@ -29577,7 +29577,7 @@
 >MEX|A Pasqua si fanno esplodere con i petardi dei pupazzi di Giuda. Spesso sono di cartapesta e hanno la faccia di un diavolo.
 >BIH|È usanza saltare sopra il fuoco. E in chiesa si porta a benedire un cesto con pane, uova colorate e prosciutto.
 >MNE|A Pasqua si salta sopra il fuoco. È un'usanza che c'è anche nei paesi vicini.
->SRB|È usanza saltare sopra il fuoco. E con le uova colorate ci si sfida: vince chi ha il guscio più duro.
+>SRB|È usanza saltare sopra il fuoco. E ci si sfida con le uova colorate: a Mokrin, dagli anni Novanta, c'è perfino un campionato del mondo.
 >KOS|A Pasqua si salta sopra le fiamme. Lo fanno anche in Serbia, Bosnia e Montenegro.
 @ft-ultimo|feste|t|dove l'ultimo dell'anno ha un'usanza particolare|Contano le usanze più curiose.|Per portare fortuna all'anno nuovo la gente fa di tutto: salta, brucia pupazzi, corre con una valigia o indossa mutande colorate.|ITA ESP GBR DNK NLD DEU FIN GRC JPN USA RUS BRA PHL AUT SWE PRT MEX *EST *HUN *IRL *POL *ROU *UKR *KOR *TWN *CRI *SLV *CHL *VEN *ARG *ECU *URY *SUR *BHS *AUS|Wikipedia (New Year's Eve)
 >ITA|La sera del 31 si indossa qualcosa di rosso, spesso la biancheria. Un tempo, al Sud, si buttavano dalla finestra le cose vecchie.
@@ -29688,3 +29688,170 @@
 >ZAF|A Bathurst c'è un ananas alto 17 metri, in mezzo ai campi di ananas. Dentro c'è un museo dedicato al frutto.
 >NZL|A Tīrau l'ufficio turistico è un cane gigante di lamiera. Accanto ci sono una pecora e un montone, sempre di lamiera.
 >MEX|Vicino a Città del Messico c'è una casa ispirata a un guscio di nocciolina. Sono due stanze ovali unite da un passaggio stretto e buio.
+@cs-bourdain|schermo|r|dove ha mangiato in tv lo chef Anthony Bourdain|Contano i suoi programmi No Reservations e Parts Unknown.|Era un cuoco di New York diventato scrittore e viaggiatore. In tv girò il mondo assaggiando di tutto, dai banchetti di strada ai grandi ristoranti.|USA CAN MMR COL MAR *LBY PER *COD ISR ESP DNK ITA ZAF JPN IND FRA MEX RUS THA BRA CHN *PRY VNM TZA IRN JAM KOR GBR *MDG HUN LBN CUB ETH MYS TUR PHL GRC *GEO *SEN DEU ARG *LAO *OMN TTO PRT SGP NGA LKA URY *ARM *BTN KEN IDN ISL *UZB NZL SWE IRL *GHA *NAM ROU *SAU EGY CHL AUS PAN CZE ECU *VCT *LBR ARE *HTI KHM *NIC AUT UKR *IRQ *MOZ HRV FIN DOM|Wikipedia (Anthony Bourdain: No Reservations, Parts Unknown), schede delle puntate
+>USA|Una sera tornò in cucina, nel ristorante di New York dove era stato chef. Voleva capire se reggeva ancora il ritmo.
+>CAN|In Québec andò a caccia di foche con gli Inuit. Poi, a Montréal, si sedette davanti a una cena piena di foie gras.
+>MMR|Nel 2013 il programma Parts Unknown cominciò proprio da qui. Il paese si stava aprendo da poco ai visitatori.
+>COL|A Medellín e a Cartagena raccontò gli anni in cui comandavano i trafficanti di droga. E le speranze di chi ci vive oggi.
+>MAR|A Tangeri seguì le tracce degli artisti ribelli. Ci andavano gli scrittori Burroughs e Bowles, e anche i Rolling Stones.
+>LBY|Arrivò dopo la guerra e ascoltò i rapper tornati dall'estero per combattere Gheddafi. Trovò anche ristoranti italiani.
+>PER|Con l'amico chef Eric Ripert cercò sulle Ande un cacao selvatico rarissimo. Dicono che sia il migliore del mondo.
+>COD|Risalì in barca il fiume Congo. Qui è ambientato Cuore di tenebra, uno dei suoi libri preferiti.
+>ISR|A Gerusalemme mangiò con cuochi, scrittori e famiglie. Nella stessa puntata andò anche in Cisgiordania e a Gaza.
+>ESP|Studiò i segreti di Ferran Adrià, il cuoco di El Bulli. Anni dopo ci tornò e si mise a lavorare in cucina con gli altri.
+>DNK|A Copenaghen andò al Noma, il ristorante di René Redzepi. Per tre anni di fila era stato votato il migliore del mondo.
+>ITA|A Roma girò una puntata tutta in bianco e nero, come un film di Fellini. In Emilia-Romagna guidò una Ferrari sulla pista di Imola.
+>ZAF|Andò a Johannesburg, che un tempo era considerata la città più pericolosa del mondo. Dopo l'apartheid era cambiata molto.
+>JPN|A Tokyo cercò il sushi perfetto e la lama perfetta per un coltello. E provò il kendo, la scherma con le spade di bambù.
+>IND|Nel Rajasthan fu ospite a una festa del maharana di Udaipur. In un altro viaggio imparò a giocare a cricket.
+>FRA|A Parigi girò la prima puntata di No Reservations, nel 2005. Dormì nella stanza dove era morto Oscar Wilde.
+>MEX|A Puebla andò con Carlos, il cuoco messicano del suo vecchio ristorante di New York. Era la sua città natale.
+>RUS|A Mosca pranzò con un ex capo dei servizi segreti sovietici, il KGB. Anni dopo ci tornò, alla vigilia delle Olimpiadi di Sochi.
+>THA|A Bangkok, nel 2009, si trovò in mezzo all'inizio delle proteste. Intanto mangiava ai banchetti di strada.
+>BRA|A San Paolo assaggiò il panino con la mortadella e i testicoli di toro. Poi giocò anche a calcio.
+>CHN|Nel Sichuan portò l'amico chef Eric Ripert a mangiare cose piccantissime. Voleva vedere quanto resisteva.
+>PRY|C'era di mezzo anche un mistero di famiglia dei Bourdain. Il paese è caldissimo, tra la giungla e le terre aride del Chaco.
+>VNM|Ad Hanoi, nel 2016, cenò con il presidente Barack Obama. Mangiarono noodles su sgabelli di plastica, e pagò lui: sei dollari.
+>TZA|Voleva mostrare un'Africa diversa da quella dei telegiornali. Scelse la natura selvaggia e l'avventura.
+>IRN|A Isfahan e a Teheran mangiò nelle case della gente. Tra gli ospiti c'era il giornalista Jason Rezaian, arrestato poco dopo.
+>JAM|Andò a Goldeneye, la villa di Ian Fleming, lo scrittore di James Bond. Lì vicino c'è la James Bond Beach.
+>KOR|Una puntata è raccontata al contrario, dalla fine all'inizio. Tra i piatti c'è uno stufato fatto con la carne in scatola.
+>GBR|A Glasgow un istruttore gli insegnò a difendersi da un coltello. Poi andò sulle tracce dei cervi nelle Highlands.
+>MDG|Ci andò con Darren Aronofsky, il regista del Cigno nero. Partirono dalla capitale, affollata e caotica.
+>HUN|A Budapest mangiò gulasch, zuppa di pesce, sanguinaccio e cavolo ripieno. Dedicò la puntata a un grande maestro della fotografia nel cinema.
+>LBN|Nel 2006, mentre girava a Beirut, scoppiò la guerra. Restò bloccato lì con la troupe, e ne uscì un documentario.
+>CUB|Trovò le strade ancora piene di auto di prima della rivoluzione. Andò all'Avana e a Santiago, la città della musica.
+>ETH|Ad Addis Abeba mangiò l'injera con lo chef Marcus Samuelsson. È un pane morbido e largo, e fa anche da piatto.
+>MYS|Nel Borneo tornò dopo dieci anni da una comunità di Iban. L'aveva promesso, e festeggiò con loro il raccolto.
+>TUR|A Istanbul guardò un incontro di lotta con l'olio. I lottatori sono tutti unti, così è difficilissimo afferrarli.
+>PHL|A Cebu assaggiò il lechon, il maiale intero arrostito. Disse che era il miglior maiale di sempre.
+>GRC|Girò le isole da Creta a Zante, come un nuovo Ulisse. Mangiò lumache e ricci di mare, e andò a caccia di quaglie.
+>GEO|Andò a Tbilisi e a Batumi, sul mar Nero. Arrivò fino a Khurvaleti, al confine con l'Ossezia del Sud.
+>SEN|Incontrò il cantante Youssou N'Dour. E raccontò la cucina della costa, fatta di pesce fresco.
+>DEU|A Colonia raccontò il Carnevale e la birra Kölsch. A Berlino, anni prima, lo aveva guidato un ex agente segreto inglese.
+>ARG|In Patagonia passò del tempo con i gauchos e provò il parapendio. Del paese si scherza così: qui il pollo è roba da vegani.
+>LAO|A Vientiane conobbe un uomo ferito da una bomba americana. Era rimasta lì, inesplosa, dai tempi della guerra.
+>OMN|Era il suo primo viaggio in Oman. Trovò un paese tra deserto e oceano, e incontrò i beduini.
+>TTO|A Trinidad raccontò una festa di cibi e di musiche dalle mille origini. Nascono anche dalla schiavitù e dalle colonie.
+>PRT|A Porto mangiò trippa e lampreda, un pesce antichissimo senza mandibola. Alle Azzorre vide un geyser che bolle.
+>SGP|Mangiò nei centri degli hawker, pieni di banchetti. E discusse una battuta famosa sulla città: "Disneyland con la pena di morte".
+>NGA|A Lagos raccontò una città di 20 milioni di persone che si arrangiano. Da una parte i ricchissimi, dall'altra le baracche di Makoko.
+>LKA|La prima volta c'era la guerra civile. Tornò quasi dieci anni dopo, e trovò un paese in pace ma pieno di ferite.
+>URY|Ci andò con il fratello a cercare le radici della famiglia. Avevano scoperto di avere legami con questo paese.
+>ARM|A fargli da guida c'era Serj Tankian, il cantante dei System of a Down. La sua famiglia è di origine armena.
+>BTN|Ci andò con il regista Darren Aronofsky. Assaggiarono la carne di yak e il tè con il burro.
+>KEN|Ci portò il comico americano Kamau Bell. La puntata andò in onda nel settembre 2018, dopo la morte di Bourdain.
+>IDN|A Giacarta vide i maestri di Pencak Silat, un'arte marziale. Durante le riprese il cameraman fece cadere una pila di piatti pieni.
+>ISL|Ci andò d'inverno, quando c'è luce solo per quattro ore al giorno. Assaggiò lo squalo fermentato.
+>UZB|A Tashkent gli fecero un massaggio così violento da lasciarlo scioccato. Poi andò a un matrimonio.
+>NZL|L'avevano invitato a parlare a un convegno di cucina, ma il pubblico fu freddo. Così andò a trovare i Maori.
+>SWE|A Stoccolma mangiò lo stinco di maiale. E provò il tunnbrödsrulle, un pane sottile arrotolato e ripieno.
+>IRL|A Dublino bevve la Guinness e mangiò lo stufato irlandese. Poi salì fino a Belfast, per raccontare gli anni del conflitto.
+>GHA|Ad Accra aiutò i pescatori a tirare a riva il pesce, insieme al ministro del turismo. Poi mangiarono.
+>NAM|I boscimani gli offrirono il retto di un facocero appena cacciato. Si ammalò, e disse: "Il peggior pasto della mia vita".
+>ROU|In Transilvania finì a una cena di Halloween per turisti, in un castello. Il tema, ovviamente, era Dracula.
+>SAU|Una ragazza di Gedda vinse un concorso del programma. Il premio era far venire Bourdain nella sua città.
+>EGY|Non volle vedere le piramidi, per non fare il turista. Preferì un caffè, una barca sul Nilo e il deserto con i beduini.
+>CHL|Vide un rodeo cileno. E mangiò le sopaipillas, frittelle rotonde che si vendono per strada.
+>AUS|A Sydney si immerse tra gli squali. A Melbourne imparò il trugo, uno sport inventato dai ferrovieri.
+>PAN|Guardò la polizia bruciare un carico di cocaina che valeva milioni di dollari. E visitò la vecchia casa del dittatore Noriega.
+>CZE|A Praga andò in giro con Zdeněk Pohlreich, uno degli chef più famosi del paese.
+>ECU|Assaggiò il porcellino d'India, che sulle Ande si mangia. A Guayaquil andò a una festa a base di granchi.
+>VCT|A Saint Vincent partecipò a una caccia all'opossum. Poi se lo mangiò in umido.
+>LBR|Raccontò un paese che ricominciava dopo due guerre civili. Conobbe anche un ragazzo con il padre emigrato a New York.
+>ARE|A Dubai provò la pista da sci al coperto, con il deserto fuori. Mangiò con giovani sceicchi e con operai stranieri.
+>HTI|Ci andò dopo il terremoto del 2010, con il colera e un uragano in arrivo. Visitò il campo di aiuti dell'attore Sean Penn.
+>KHM|Davanti a un piatto di pesce parlò con i politici del passato più buio del paese: gli anni dei Khmer rossi.
+>NIC|Assaggiò la cucina del posto. E intanto raccontò i contrasti fortissimi del paese.
+>AUT|Girò Vienna d'inverno, tra i mercatini di Natale. Scoprì il Krampus, il diavolo con le corna che spaventa i bambini.
+>UKR|Visitò la zona abbandonata di Chernobyl, 25 anni dopo il disastro nucleare.
+>IRQ|Andò nel Kurdistan iracheno. Prima di partire la troupe si addestrò per le situazioni di pericolo.
+>MOZ|Vide le rovine portoghesi sull'Isola di Mozambico, poi la capitale Maputo. Non somigliava a nessun posto visto prima.
+>HRV|Nuotò in mezzo ai tonni rossi. Poi andò a caccia di tartufo bianco.
+>FIN|A Helsinki girò la città su un tram che è anche un pub. L'avevano invitato i fan finlandesi su Facebook.
+>DOM|È una delle ultime tappe di No Reservations, nel 2012. Ci andò per mangiare pesce fresco.
+@ms-inferno|strano|t|dove c'è una porta dell'inferno|Contano miti, leggende e posti chiamati così.|Grotte, laghi, vulcani: in tutto il mondo qualcuno ha indicato un punto e ha detto che da lì si scende nell'aldilà.|ITA GRC TUR ISL IRL CZE JPN CHN IND KEN USA MEX CAN ESP ISR *TKM *NIC *ETH *GTM *BLZ *VNM *PRT *NZL *WSM *YEM *RUS *BOL *FRA|Wikipedia (Gates of hell e voci dei singoli luoghi), Popular Science, Jewish Encyclopedia
+>ITA|Per gli antichi Romani si entrava dal lago d'Averno, vicino a Napoli. Dicevano che gli uccelli, volandoci sopra, cadessero morti.
+>GRC|Una grotta a capo Matapan portava nell'Ade, il regno dei morti. Da lì scese Orfeo, per riprendersi Euridice.
+>TUR|A Hierapolis c'è la Porta di Plutone, una grotta che soffia gas mortale. I sacerdoti trattenevano il respiro, e sembrava un miracolo.
+>ISL|Nel Medioevo si diceva che fosse il vulcano Hekla. In un poema del 1120 ci sta prigioniero Giuda.
+>IRL|La grotta di Oweynagat è chiamata così ancora oggi. Un'altra, su un'isoletta, portava invece al purgatorio: la chiusero nel 1632.
+>CZE|Il castello di Houska, si racconta, serve a tappare un buco senza fondo. Un condannato calato con la corda risalì invecchiato di 30 anni.
+>JPN|Sul monte Osore, tra sassi bruciati e fumi, scorre un ruscello. Dicono che sia il fiume che i morti attraversano.
+>CHN|È a Fengdu, la "città dei fantasmi". I morti devono superare tre prove: nell'ultima si sta su un piede solo per tre minuti.
+>IND|Sulla via delle carovane, tra le montagne del Karakoram, c'era Murgo. Il nome vuol dire proprio "porta dell'inferno".
+>KEN|C'è un parco nazionale che si chiama così, con gole di roccia e sorgenti bollenti. Ha ispirato i paesaggi del Re Leone.
+>USA|In Kansas c'è il piccolo cimitero di Stull. Si racconta che il diavolo ci appaia due volte l'anno, una ad Halloween.
+>MEX|A Mitla gli spagnoli costruirono una chiesa sopra l'ingresso del regno dei morti. Nel 2023 i radar hanno trovato lì sotto grotte e passaggi.
+>CAN|È una gola strettissima del fiume Fraser. L'esploratore la vide nel 1808 e scrisse che quelle erano di sicuro le porte dell'inferno.
+>ESP|Si racconta che Filippo II costruì l'Escorial per tapparne una. E che un cane nero terrorizzava gli operai.
+>ISR|Secondo il Talmud una è a Gerusalemme, nella valle di Hinnom. Sta fra due palme, e in mezzo sale il fumo.
+>TKM|Nel deserto c'è un cratere di gas largo più di 60 metri. Brucia da decenni, giorno e notte.
+>NIC|Nel Cinquecento gli spagnoli videro il lago di lava del vulcano Masaya. Lo chiamarono "bocca dell'inferno".
+>ETH|Il vulcano Erta Ale ha un lago di lava. Il pozzo più a sud, per la gente del posto, è la porta dell'inferno.
+>GTM|I Maya chiamavano Xibalba il regno dei morti. Nel Cinquecento si diceva che l'ingresso fosse una grotta vicino a Cobán.
+>BLZ|Per i Maya le grotte portavano a Xibalba, il regno dei morti. In una c'è ancora uno scheletro coperto di cristalli che brillano.
+>VNM|C'è una montagna detta Faccia del Diavolo. Gli invasori cinesi, che lì furono sconfitti, la chiamavano porta dell'inferno.
+>PRT|A Cascais il mare si butta con forza in una voragine della scogliera. È la Boca do Inferno, filmata già nel 1896.
+>NZL|Per i Maori gli spiriti dei morti vanno a Cape Reinga. Da lì scendono nell'aldilà lungo le radici di un albero di 800 anni.
+>WSM|Davanti a Falealupo ci sono delle rocce nere nel mare. Per la leggenda sono la porta di Pulotu, il regno degli spiriti.
+>YEM|È un pozzo largo 30 metri e profondo 112. Si racconta che fosse una prigione per i geni, e sul fondo sono arrivati solo nel 2021.
+>RUS|In Siberia il terreno gelato si scioglie, e si è aperta una voragine lunga un chilometro. Il nome viene dai rumori che fa crollando.
+>BOL|Un frate del Cinquecento chiamò così il Cerro Rico, la montagna d'argento. Per i minatori è "la montagna che mangia gli uomini".
+>FRA|In Guadalupa, isola francese dei Caraibi, una baia tra le scogliere si chiama Porte d'Enfer. Lì vicino abitava, si dice, una donna che fece un patto con il diavolo.
+<BGR|C'è la Gola del Diavolo, una grotta con una cascata dentro. Quello che il fiume ci porta non esce più.
+<GBR|Vicino a Darlington ci sono due stagni chiamati Calderoni dell'inferno. Nacquero nel 1179, quando il terreno sprofondò.
+@cs-carmen|schermo|t|dove porta la serie di Carmen Sandiego, la ladra vestita di rosso|Conta la serie a cartoni animati di Netflix.|È una ladra che deruba solo i ladri. È nata nel 1985 in un videogioco che faceva imparare la geografia.|FRA IDN NLD AUS IND USA BRA JPN ITA RUS GBR CHN EGY MEX DEU ESP *MAR *ECU *CHE *CZE *GRC *ARE *NZL *SWE *BWA *ARG *ISL *SGP *NOR *TUR *AUT|Wikipedia (Carmen Sandiego, serie TV 2019-2021)
+>FRA|Carmen ruba nella villa di una contessa a Poitiers. Poi scappa in treno fino a Parigi, con la polizia alle calcagna.
+>IDN|A Giava c'è un laboratorio segreto. I ladri vogliono distruggere il riso con un fungo, per poi vendere il loro riso finto.
+>NLD|Ad Amsterdam la contessa Cleo scambia i quadri veri con copie perfette. Per attirarla, Carmen ruba un Vermeer.
+>AUS|All'Opera di Sydney un suono ipnotizza il pubblico. Il piano è far cadere i pezzi di un razzo sul deserto.
+>IND|A Mumbai rubano le pagine della Magna Carta. La ladra si chiama Paper Star e combatte con gli origami.
+>USA|A San Francisco sparisce un francobollo da dieci milioni di dollari. Carmen lo cerca dentro un gatto portafortuna, a Chinatown.
+>BRA|Al Carnevale di Rio i ladri vogliono portare via delle pietre preziose. Carmen le recupera con un carro a forma di drago.
+>JPN|Al castello di Matsumoto c'è una spada corta. Il maestro di Carmen, tanti anni prima, aveva rubato quella gemella.
+>ITA|A Venezia i ladri vogliono le maschere di un museo. Carmen li inganna: durante la fuga in barca si portano via dei falsi.
+>RUS|Al Cremlino c'è Neal, detto l'Anguilla, che riesce sempre a scivolare via. Ha rubato i piani di un'arma elettronica.
+>GBR|A Londra sembra che Carmen rubi i gioielli della Corona. È un trucco: la colpa finisce sul vero ladro.
+>CHN|A Pechino rapiscono l'uomo che custodisce l'oro della banca più grande. Succede durante uno spettacolo dell'Opera di Pechino.
+>EGY|Nella grande piramide di Giza c'è il tesoro nascosto dei primi capi dei ladri. Per trovarlo rapiscono la storica Julia.
+>MEX|A Veracruz Carmen cerca sua madre. Trova invece una lottatrice mascherata, che si chiama proprio come lei.
+>DEU|In Baviera i ladri trasformano l'oro in nanetti da giardino. Poi li coprono di cioccolato, così sembrano dolci.
+>ESP|La scuola dei ladri è su un'isola segreta delle Canarie. Carmen ci è cresciuta, finché non è scappata.
+>MAR|In uno scavo vicino a Casablanca Carmen salva il capo degli archeologi dai suoi compagni ladri. Da quel giorno decide di fermarli.
+>ECU|Carmen trova in mare un'antica moneta d'oro, ma un tonno la inghiotte. La caccia finisce al mercato del pesce di Quito.
+>CHE|Nella villa della contessa Cleo, sulle Alpi, c'è una cena elegante. Intanto Carmen fa sparire i quadri rubati.
+>CZE|A Praga Carmen è distratta e sbaglia il colpo. Ma trova un indizio che la porta fino a Rio.
+>GRC|Un ladro ruba una stoffa intelligente, e Carmen non riesce a fermarlo. Servirà a controllare la mente delle modelle, a Milano.
+>ARE|A Dubai bisogna rubare l'auto più avanzata del mondo prima dei cattivi. Due amici di Carmen, però, finiscono in prigione.
+>NZL|Ad Auckland c'è il laboratorio di un'arma che spegne la corrente. Carmen entra e cancella tutti i dati.
+>SWE|A Stoccolma un'amica si traveste da Carmen per confondere gli agenti. Quella vera scappa in volo e precipita in una foresta.
+>BWA|Carmen scopre una miniera di diamanti illegale. A comandarla c'è una delle sue vecchie maestre della scuola dei ladri.
+>ARG|In una banca di Buenos Aires Carmen trova un medaglione. Dentro c'è una foto di lei neonata, insieme al padre.
+>ISL|A Reykjavík arrestano Graham, un vecchio compagno di Carmen che ha perso la memoria. Lei prova a liberarlo, ma non ci riesce.
+>SGP|Un robot ladro ruba una corona d'oro da un museo della scienza. Scappa, ma lascia indietro un braccio.
+>NOR|Alle Svalbard c'è una nave vichinga sepolta sotto il ghiaccio. Lì è nascosto un indizio per il tesoro dei ladri.
+>TUR|In una grotta di Nevşehir spunta il simbolo segreto dei ladri. Carmen lo insegue fin sopra una mongolfiera.
+>AUT|A Vienna i suoi amici la ritrovano, ma è cambiata. Le hanno fatto il lavaggio del cervello, e ora Carmen è cattiva.
+@vs-buffalobill|genio|r|dove è stato Buffalo Bill con i suoi cowboy e i suoi indiani|Contano i confini di oggi.|Era stato davvero un cacciatore di bisonti e un esploratore dell'esercito. Poi portò in giro uno spettacolo sul Far West, con centinaia di persone e di cavalli.|USA GBR FRA ITA DEU AUT BEL ESP CAN HUN *VAT *LUX *POL *CZE *SVN *HRV *SVK *ROU *SRB *UKR|Buffalo Bill Museum and Grave (elenco delle tappe), C. E. Griffin, Four Years in Europe with Buffalo Bill, HistoryNet, Wikipedia
+>USA|Fondò il suo spettacolo nel 1883. C'erano cowboy e indiani veri, corse di cavalli e assalti alla diligenza.
+>GBR|Nel 1887 lo vide la regina Vittoria, che festeggiava 50 anni di regno. A Londra vendette più di due milioni e mezzo di biglietti.
+>FRA|Nel 1889 era a Parigi, insieme alla nuovissima Torre Eiffel. Nel 1905 invece una malattia gli uccise circa duecento cavalli.
+>ITA|Nel 1890 i butteri di Cisterna sfidarono i suoi cowboy a domare i puledri. E vinsero, guidati da Augusto Imperiali.
+>DEU|A Bonn, nel 1906, andò a trovarlo la principessa Vittoria di Prussia. Lui le fece da guida tra le tende dell'accampamento.
+>AUT|A Vienna, nel 1906, restò tre settimane al Prater. Quasi ogni giorno tra il pubblico c'era qualche nobile.
+>BEL|A Gand, il 21 settembre 1906, finì il suo ultimo giro d'Europa. I cavalli furono venduti all'asta.
+>ESP|A Barcellona arrivò nel dicembre del 1889, in mezzo a un'epidemia. Ci morì di tifo il presentatore dello spettacolo.
+>CAN|Nel 1885 ci arrivò con Toro Seduto, il grande capo sioux. A Montréal si fecero fotografare uno accanto all'altro.
+>HUN|A Budapest restò più di una settimana, e migliaia di persone rimasero fuori. Era uno dei più grandi mercati di cavalli d'Europa.
+>VAT|Nel marzo 1890 papa Leone XIII lo ricevette con i suoi indiani, dipinti e coperti di piume. Uno, si racconta, salutò con un grido di guerra.
+>LUX|Ci si fermò un giorno solo, il 3 settembre 1906. Uno dei suoi artisti notò che lì giravano quattro monete diverse.
+>POL|A Cracovia, nel 1906, i suoi uomini giocarono a calcio contro la squadra della città. Persero uno a zero.
+>CZE|A Přerov, si racconta, la folla quasi lo aggredì. Aveva salutato il pubblico in tedesco.
+>SVN|A Lubiana arrivò il 16 maggio 1906, con 800 persone e 500 cavalli su tre treni. Al primo spettacolo c'erano novemila spettatori.
+>HRV|Si fermò due giorni a Zagabria, nel maggio 1906. Per uno dei suoi artisti il teatro della città era bello quasi come l'Opera di Parigi.
+>SVK|Il 26 giugno 1906 lo spettacolo arrivò a Košice. Allora la città faceva parte dell'Ungheria.
+>ROU|In Transilvania, nel luglio 1906, cambiava città quasi ogni giorno. I curiosi andavano in stazione di notte per veder arrivare i treni.
+>SRB|A Pančevo, nel 1906, molti spettatori venivano da Belgrado. Con il prezzo del biglietto si compravano 14 chili di pane.
+>UKR|Nel luglio 1906 si fermò quattro giorni a Leopoli. Passò anche da Černivci e da Ternopil'.
+<NLD|Nel 1891 e nel 1906 passò dal vicino Belgio. Nell'elenco delle tappe del suo museo, però, le città olandesi non ci sono.
