@@ -1755,3 +1755,16 @@
 @cs-marvel
 >GRL|Fra i ghiacci della Groenlandia finisce l'aereo di Capitan America, nel 1945. Lo ritrovano quasi settant'anni dopo, ancora vivo.
 +DNK|GRL|
+@vs-diana
+>GIB|Nel 1981, appena sposata, ci arrivò per salire sullo yacht reale per la crociera di nozze.
++GBR|GIB|
+>HKG|Ci andò nel novembre del 1989, con un abito di perle che chiamarono «il vestito di Elvis».
++CHN|HKG|
+@cs-missuniverso
+>HKG|Si fece nel 1976. Vinse Rina Messinger, di Israele.
++CHN|HKG|
+@ft-stefano
+>HKG|È festa il primo giorno feriale dopo Natale. È rimasto così anche dopo il ritorno alla Cina, nel 1997.
++CHN|HKG|
+>VIR|Il 26 dicembre è festa: sul calendario è il «secondo giorno di Natale».
++USA|VIR|

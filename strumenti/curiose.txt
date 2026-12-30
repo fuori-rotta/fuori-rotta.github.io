@@ -30015,3 +30015,437 @@
 <GRC|In Grecia "abbiamo mangiato pane e sale insieme" vuol dire che siamo amici veri.
 <TUR|In Turchia chi mangia insieme pane e sale diventa amico per sempre.
 <ISR|Fra gli ebrei, il sabato, il pane si intinge nel sale.
+@ft-stefano|feste|t|dove il giorno dopo Natale è festa|È il 26 dicembre: contano anche i paesi dove è festa solo in alcune regioni.|Nei paesi cattolici si ricorda santo Stefano, il primo martire. In quelli legati al Regno Unito si chiama Boxing Day, forse dalle scatole con le mance di Natale.|ITA GBR IRL DEU AUT CHE FRA ESP PRT AND SMR VAT LIE LUX NLD DNK NOR SWE FIN ISL EST LVA LTU POL CZE SVK HUN SVN HRV ROU BGR GRC CYP AUS NZL CAN ZAF JAM TTO BRB BHS ATG BLZ DMA GRD GUY KNA LCA VCT *SUR KEN UGA *TZA NGA GHA GMB SLE MWI BWA *LSO *SWZ ZWE *NAM *RWA *SSD *PNG FJI *SLB *VUT *KIR *NRU *TON *TUV *WSM|Wikipedia (Boxing Day, Saint Stephen's Day), calendari ufficiali raccolti dal progetto Python Holidays
+>ITA|Santo Stefano è festa solo dal 1947: prima si tornava al lavoro. Non lo chiese la Chiesa: serviva ad allungare le vacanze di Natale.
+>GBR|Il Boxing Day è festa dal 1871. Era il giorno in cui fattorini e domestici ricevevano la «Christmas box», una scatola con soldi e regali.
+>IRL|È anche il giorno dello scricciolo: gruppi di ragazzi con maschere di paglia girano cantando con l'uccellino in cima a un bastone. Oggi è finto.
+>DEU|Si chiama «secondo giorno di Natale» e i negozi restano chiusi, in tutti gli stati della Germania.
+>AUT|A santo Stefano si fanno cavalcate e si benedicono i cavalli. Il santo dà il nome anche al duomo di Vienna.
+>CHE|È festa in molti cantoni, ma non in tutti. A Davos, in quei giorni, si gioca la Coppa Spengler di hockey.
+>FRA|È festa soltanto in Alsazia e in Mosella, al confine con la Germania. Nel resto della Francia si lavora.
+>ESP|È festa in Catalogna e nelle Baleari. Si mangiano i cannelloni, riempiti con la carne avanzata il giorno prima.
+>PRT|È festa soltanto sull'isola di Madera, in mezzo all'Atlantico. Nel resto del Portogallo si torna al lavoro.
+>AND|Si chiama Sant Esteve, in catalano, la lingua ufficiale del paese.
+>SMR|Santo Stefano è festa come in Italia. Anche il nome sul calendario è lo stesso.
+>VAT|Anche il papa si affaccia: a santo Stefano recita l'Angelus con i fedeli in piazza San Pietro.
+>LIE|Si chiama Stephanstag, giorno di Stefano, come nella vicina Austria.
+>LUX|In lussemburghese si chiama Stiefesdag, il giorno di Stefano.
+>NLD|Si chiama Tweede kerstdag, «secondo giorno di Natale». Per gli olandesi il Natale dura due giorni.
+>DNK|Si chiama Anden juledag, «secondo giorno di Natale». La festa vera comincia già la sera del 24.
+>NOR|Si chiama Andre juledag, «secondo giorno di Natale». Danesi e svedesi dicono quasi le stesse parole.
+>SWE|Si chiama Annandag jul, «l'altro giorno di Natale». È anche una giornata classica per le partite di bandy, l'hockey con la pallina.
+>FIN|Il giorno di Tapani, cioè Stefano, si facevano corse in slitta con i cavalli per le strade del villaggio. La sera si va a ballare.
+>ISL|Si chiama Annar í jólum, «secondo giorno di Natale». In Islanda le feste durano fino all'Epifania.
+>EST|Si chiama «secondo giorno di Natale». Sotto l'Unione Sovietica il Natale era sparito dal calendario, e si festeggiava Capodanno.
+>LVA|Si chiama Otrie Ziemassvētki, «secondo Natale». In lettone Natale vuol dire «festa d'inverno».
+>LTU|I lituani festeggiano due giorni di fila: il 25 è il primo giorno di Natale, il 26 il secondo.
+>POL|È il «secondo giorno di Natale». Dal 2025 è festa anche la vigilia: tre giorni di fila.
+>CZE|Si chiama «secondo giorno di Natale». I regali si sono già aperti la sera del 24.
+>SVK|È il «secondo giorno di Natale». Insieme alla vigilia fa tre giorni di festa di fila.
+>HUN|I ragazzi del villaggio andavano a casa delle ragazze vestiti con pelli di pecora, suonando la cornamusa e cantando auguri.
+>SVN|È festa doppia: il 26 dicembre 1990 fu annunciato il risultato del voto per l'indipendenza dalla Jugoslavia.
+>HRV|Si chiama Sveti Stjepan. In Croazia il nome Stjepan, cioè Stefano, lo portarono anche diversi re.
+>ROU|Natale dura due giorni anche per legge. In quei giorni si gira per le case con la maschera della capra.
+>BGR|Il calendario segna tre giorni di festa: il 24, il 25 e il 26 dicembre. Santo Stefano, però, cade il 27.
+>GRC|Il 26 dicembre si festeggia la Madonna. Santo Stefano, per la Chiesa greca, arriva il giorno dopo.
+>CYP|Sul calendario si chiama semplicemente «giorno dopo Natale». Santo Stefano, per gli ortodossi, è il 27.
+>AUS|Si va allo stadio o al porto: a Melbourne comincia la grande partita di cricket, da Sydney parte la regata per Hobart.
+>NZL|Chi deve lavorare prende una volta e mezza la paga, più un giorno libero da recuperare.
+>CAN|È festa per legge in Ontario. Per anni è stato il giorno di saldi più affollato, con le code davanti ai negozi prima dell'alba.
+>ZAF|Dal 1994, l'anno in cui Mandela diventò presidente, si chiama Giorno della buona volontà.
+>JAM|A Kingston debutta la pantomima, lo spettacolo comico più atteso dell'anno. La tradizione è del 1941.
+>TTO|Il Boxing Day è festa e giorno di saldi. Ormai si pensa già al Carnevale, che è vicino.
+>BRB|Si corre l'ultima giornata di corse dei cavalli, su una pista dentro un'antica zona militare protetta dall'UNESCO.
+>BHS|Il Boxing Day cade in piena stagione di Junkanoo: sfilate con costumi, tamburi e campanacci, nate al tempo degli schiavi.
+>ATG|Il Boxing Day è rimasto sul calendario anche dopo l'indipendenza dal Regno Unito, nel 1981.
+>BLZ|Ha il Boxing Day perché era una colonia inglese, a differenza dei vicini, che erano spagnoli.
+>DMA|Il Boxing Day è festa. L'isola fu inglese fino al 1978.
+>GRD|Il Boxing Day è festa. L'isola fu inglese fino al 1974.
+>GUY|È l'unico paese del Sudamerica in cui si parla inglese, e festeggia il 26 dicembre come gli inglesi.
+>KNA|Il giorno dopo Natale è in pieno svolgimento il carnevale, che comincia a metà dicembre.
+>LCA|Il Boxing Day è festa. Francesi e inglesi si contesero l'isola quattordici volte: alla fine vinsero gli inglesi.
+>VCT|Dopo nove mattine di feste prima dell'alba, che finiscono a Natale, arriva il riposo del Boxing Day.
+>SUR|Si chiama Tweede kerstdag, in olandese: il Suriname fu dei Paesi Bassi fino al 1975.
+>KEN|Il Boxing Day è rimasto festa anche dopo l'indipendenza dal Regno Unito, nel 1963.
+>UGA|Il Boxing Day è rimasto festa anche dopo l'indipendenza dal Regno Unito, nel 1962.
+>TZA|In lingua swahili si chiama Siku ya Kupeana Zawadi: «il giorno in cui ci si scambia i regali».
+>NGA|Il Boxing Day è festa per lavoratori e studenti. Se cade di sabato o domenica, si riposa il lunedì.
+>GHA|Il Boxing Day è festa: il Ghana fu inglese fino al 1957, primo dell'Africa nera a diventare indipendente dal Regno Unito.
+>GMB|È un paese quasi tutto musulmano, eppure Natale e il giorno dopo sono festa. Gli inglesi la governarono fino al 1965.
+>SLE|Il Boxing Day è festa anche se la maggioranza è musulmana. Il paese fu inglese fino al 1961.
+>MWI|Il Boxing Day è festa: il paese fu inglese fino al 1964.
+>BWA|Il Boxing Day è festa: il paese fu un protettorato inglese fino al 1966.
+>LSO|Questo piccolo regno di montagna fu inglese fino al 1966 e ha tenuto il Boxing Day.
+>SWZ|Il Boxing Day è festa. In quel periodo c'è anche l'Incwala, la grande cerimonia del re, che dura circa un mese.
+>ZWE|Il Boxing Day è rimasto festa anche dopo l'indipendenza, nel 1980.
+>NAM|Si chiama Family Day, giorno della famiglia. Così Natale dura due giorni anche in mezzo al deserto.
+>RWA|Sul calendario c'è scritto semplicemente «il giorno che segue Natale». Fu belga, ma il giorno dopo Natale si riposa.
+>SSD|È «il secondo giorno di Natale». Questo paese a maggioranza cristiana esiste solo dal 2011.
+>PNG|Il Boxing Day è arrivato con gli australiani, che governarono il paese fino al 1975.
+>FJI|Il Boxing Day è festa. Se cade nel fine settimana si recupera il lunedì o il martedì.
+>SLB|È il Giorno nazionale del ringraziamento. Le isole furono inglesi fino al 1978.
+>VUT|È il giorno della famiglia. Vanuatu fu governata insieme da inglesi e francesi, con due calendari.
+>KIR|È tra i primi paesi al mondo a entrare nel 26 dicembre: le sue isole più a est sono 14 ore avanti rispetto a Londra.
+>NRU|Il 26 è festa sul calendario. È la repubblica più piccola del mondo: si gira tutta in macchina in mezz'ora.
+>TON|In lingua tongana si chiama «il secondo giorno di Natale».
+>TUV|Il Boxing Day è scritto nella legge sulle feste. Le isole furono inglesi fino al 1978.
+>WSM|Il Boxing Day è festa. Con il cambio di data del 2011, Samoa è tra i primi posti al mondo dove arriva.
+<SGP|A Singapore il Boxing Day era festa, poi è stato tolto dal calendario.
+<IDN|In Indonesia il 26 dicembre non è festa: dal 2023 è un giorno di ferie collettive.
+<MNE|In Montenegro quel giorno riposano solo i cattolici: per gli ortodossi, la maggioranza, Natale è il 7 gennaio.
+@lg-youtube|strano|r|che nei primi dieci anni di YouTube lo ha bloccato, almeno per un po'|YouTube nacque nel 2005: contano i blocchi in tutto il paese fino al 2015.|Spesso bastò un solo video: una presa in giro del re, una protesta, un film offensivo. A volte il blocco durò due giorni, a volte anni.|CHN IRN TUR PAK *TKM AFG *ARM *BGD *BRA IDN LBY *MAR SDN SYR TJK *THA TUN *ARE *ERI PRK|Wikipedia (Censorship of YouTube)
+>CHN|È bloccato dal marzo 2009. Eppure la televisione di Stato cinese ha un suo canale, proprio lì sopra.
+>IRN|La prima volta fu nel dicembre 2006. Dopo le proteste del 2009 il blocco è tornato, ed è rimasto.
+>TUR|Dal 2008 al 2010 rimase spento per più di due anni, per alcuni video che offendevano Atatürk, il padre della patria.
+>PAK|Nel 2008, cercando di bloccarlo in casa, i tecnici sbagliarono: YouTube si spense in tutto il mondo per due ore.
+>TKM|Lo bloccò il giorno di Natale del 2009. È uno dei paesi con internet più controllato del mondo.
+>AFG|Restò spento da settembre a dicembre 2012, per un film americano che offendeva Maometto.
+>ARM|Dopo le elezioni del 2008 fu bloccato per circa un mese: giravano i video della polizia che caricava la folla.
+>BGD|Nel 2009 uscì la registrazione di una riunione molto tesa fra la prima ministra e i militari. YouTube sparì per qualche giorno.
+>BRA|Colpa di una modella ripresa con il fidanzato su una spiaggia spagnola, nel 2007. Dopo pochi giorni il giudice ci ripensò.
+>IDN|Fu spento nell'aprile 2008 per un film olandese contro l'Islam. Durò solo pochi giorni.
+>LBY|Bloccato dal 2010: si vedevano le proteste di Bengasi e le feste dei figli di Gheddafi. Tornò con la caduta del regime.
+>MAR|Nel maggio 2007 sparì per cinque giorni. La spiegazione ufficiale fu: «guasto tecnico».
+>SDN|Lo bloccò nel 2010, quando comparve un video che mostrava brogli alle elezioni, e di nuovo nel 2012.
+>SYR|Vietato dal 2007, tornò visibile nel febbraio 2011. Un mese dopo cominciarono le grandi proteste.
+>TJK|Nel 2013 girava un video del presidente che cantava stonato alle nozze del figlio. YouTube smise di funzionare.
+>THA|Nel 2007 lo spense per mesi: un video prendeva in giro il re, e offendere il re è un reato grave.
+>TUN|Rimase bloccato per anni, fino alla rivoluzione del gennaio 2011.
+>ARE|Lo bloccò nell'estate del 2006, quando YouTube aveva poco più di un anno. Da ottobre si poteva rivedere.
+>ERI|Dal 2011 funziona a tratti. Forse anche perché la linea è debolissima e un video la occupa tutta.
+>PRK|Quasi nessuno può andare su internet, e YouTube è bloccato. Chi prova ad aggirare il divieto rischia una punizione.
+<RUS|In Russia il blocco è arrivato molto più tardi, nel 2026.
+<NPL|In Nepal il blocco è del 2025, vent'anni dopo la nascita di YouTube.
+<UZB|In Uzbekistan il blocco è del 2018.
+<VEN|In Venezuela è successo nel 2019, durante la crisi politica.
+@gm-monopoli|giochi|t|che ha una città nel Monopoly del mondo|È l'edizione del 2008, «Monopoly Here and Now: The World Edition».|Le città le scelse la gente votando su internet: venti vinsero, più due ripescate. La casella più cara è Montréal.|*CAN *LVA ZAF *SRB FRA ISR CHN GBR USA AUS ITA *UKR TUR GRC ESP JPN *TWN *POL|Wikipedia (Monopoly: Here and Now)
+>CAN|Montréal vinse il voto ed è la casella più cara di tutte. Ci sono anche Toronto e Vancouver: tre città, come la Cina.
+>LVA|Riga arrivò seconda nel voto mondiale. Sta nelle caselle blu, le più preziose, accanto a Montréal.
+>ZAF|Città del Capo è l'unica città africana sul tabellone, e vale più di Londra e New York.
+>SRB|I serbi votarono in massa: Belgrado costa quanto Parigi.
+>FRA|Parigi vale tre milioni, come Belgrado. È la quarta città più cara del tabellone.
+>ISR|Durante il voto qualcuno tolse il nome del paese accanto a Gerusalemme. Ne nacque un caso, e l'azienda chiese scusa.
+>CHN|Pechino, Shanghai e Hong Kong: tre città sul tabellone, più di tutti insieme al Canada.
+>GBR|Nel Monopoly inglese Londra riempie tutto il tabellone. In quello del mondo ha una casella sola.
+>USA|New York c'è, ma nove città valgono di più. Il Monopoly, però, è nato in America.
+>AUS|Sydney è l'unica città dell'Oceania sul tabellone. Costa quanto New York.
+>ITA|Roma è l'unica italiana, e vale meno della metà di Montréal.
+>UKR|Kiev costa quanto Istanbul: 1,4 milioni.
+>TUR|Istanbul costa quanto Kiev: 1,4 milioni. In questo Monopoly si paga con la carta, non con le banconote.
+>GRC|Atene è tra le caselle più economiche: appena 1,2 milioni.
+>ESP|C'è Barcellona, non Madrid. Costa solo un milione.
+>JPN|Tokyo, una delle città più care del mondo vero, nel gioco costa pochissimo: un milione.
+>TWN|Taipei entrò con il voto di ripescaggio. Costa pochissimo: 600.000, come la polacca Gdynia.
+>POL|Non Varsavia né Cracovia: c'è Gdynia, un porto sul Baltico. I suoi abitanti la votarono così tanto da farla ripescare.
+<PER|Lima, la capitale del Perù, vinse il voto di un'altra edizione, quella del 2015.
+@gm-lego|giochi|t|che ha un suo monumento o una sua città nei LEGO Architecture|È la serie di scatole che riproduce gli edifici famosi. Non contano i modelli regalati ai dipendenti.|La serie nacque nel 2008 da un architetto di Chicago, che costruiva grattacieli con i mattoncini.|USA FRA GBR ITA DEU ARE AUS *KOR JPN *SGP DNK CHN IND EGY ESP|Wikipedia (Lego Architecture)
+>USA|La serie cominciò con un grattacielo di Chicago, nel 2008. Poi sono arrivate la Casa Bianca e la Statua della Libertà.
+>FRA|Notre-Dame ha 4.383 pezzi e si costruisce nell'ordine in cui la costruirono nel Medioevo. C'è anche la Torre Eiffel.
+>GBR|Il Big Ben, e dal 2026 il Tower Bridge: 3.745 pezzi.
+>ITA|La Torre di Pisa, Venezia e la Fontana di Trevi, che è stata rifatta due volte.
+>DEU|La Porta di Brandeburgo e, dal 2025, il castello di Neuschwanstein, quello del re Ludovico.
+>ARE|Il Burj Khalifa di Dubai, l'edificio più alto del mondo. Fatto di mattoncini sta su una mensola.
+>AUS|Il teatro dell'Opera di Sydney, con le sue vele bianche.
+>KOR|La porta Sungnyemun di Seul uscì nel 2012, mentre quella vera era in restauro dopo un incendio.
+>JPN|Il castello di Himeji, bianco come un airone, e l'Imperial Hotel di Tokyo, che nella realtà non esiste più.
+>SGP|Il Marina Bay Sands: tre torri con una specie di nave appoggiata sopra. Uscì nel 2014.
+>DNK|La LEGO House di Billund, nella città dove i mattoncini sono nati. La scatola si compra soltanto lì.
+>CHN|Un pezzo di Grande Muraglia. Se si comprano più scatole, si possono attaccare e la muraglia si allunga.
+>IND|Il Taj Mahal, con 2.022 pezzi. Nella realtà ci lavorarono circa ventimila persone.
+>EGY|La piramide di Cheope, con 1.476 pezzi. È tagliata a metà: da dietro si vedono i corridoi e le camere del re e della regina.
+>ESP|La Sagrada Família di Barcellona, uscita nel 2026: 12.060 pezzi. Quella vera è in costruzione dal 1882.
+<MEX|In Messico c'è una fabbrica della LEGO, ma il suo edificio in mattoncini è stato solo un regalo per i dipendenti.
+<CZE|Nella Repubblica Ceca c'è una fabbrica della LEGO, ma il suo modello è stato solo un regalo per i dipendenti.
+<HUN|In Ungheria c'è una fabbrica della LEGO, ma il suo modello è stato solo un regalo per i dipendenti.
+@cs-queen|musica|r|dove hanno suonato i Queen con Freddie Mercury|Dal 1970 al 1986. Contano i paesi di oggi.|Circa 700 concerti in sedici anni. L'ultimo fu in Inghilterra il 9 agosto 1986, davanti a 120.000 persone.|GBR USA JPN DEU FRA ITA ESP NLD BEL CHE AUT SWE NOR DNK FIN IRL LUX AUS *NZL CAN ARG BRA *MEX *VEN *ZAF HUN *HRV *SVN|Wikipedia (Queen live performances, The Game Tour, The Works Tour, The Magic Tour)
+>GBR|Il primo concerto fu a Truro, in Cornovaglia, nel 1970. Al Live Aid, nel 1985, bastarono venti minuti per entrare nella storia.
+>USA|Nel 1980 chiudevano i concerti così: Freddie sulle spalle di un uomo vestito da Darth Vader.
+>JPN|Una loro canzone ha due ritornelli in giapponese, e uscì come singolo solo in Giappone. L'ultimo concerto lì fu a Osaka, nel 1985.
+>DEU|Ad Hannover, nel 1984, Freddie cadde dalle scale del palco. Cantò ancora tre canzoni, poi lo portarono in ospedale.
+>FRA|A Parigi, nel 1979, fecero tre sere di fila. Una parte finì nel loro primo disco dal vivo, «Live Killers».
+>ITA|Arrivarono tardi: solo nel settembre 1984, due sere a Milano. Pochi mesi prima erano stati ospiti a Sanremo.
+>ESP|La prima volta fu a Barcellona, nel 1974. Tredici anni dopo Freddie incise «Barcelona» con Montserrat Caballé.
+>NLD|Ci tornarono quasi a ogni giro d'Europa: L'Aia, Rotterdam, Leida. Nel 1986 riempirono Leida tre sere.
+>BEL|Il giro del 1984 cominciò a Bruxelles, con una scenografia di ingranaggi giganti presa dal film «Metropolis».
+>CHE|Suonavano a Zurigo. A Montreux, sul lago, comprarono uno studio di registrazione: oggi è un museo su di loro.
+>AUT|A Vienna, nel 1982, il concerto fu filmato: alcune immagini sono finite in un loro DVD.
+>SWE|L'ultimo grande giro partì da Stoccolma, il 7 giugno 1986. Due mesi dopo era tutto finito.
+>NOR|Suonarono a Drammen, vicino a Oslo, il 12 aprile 1982.
+>DNK|Suonarono a Copenaghen nell'aprile del 1978. «We Are the Champions» era uscita da pochi mesi.
+>FIN|Andarono a Helsinki nel novembre 1974, nel loro primo giro d'Europa da protagonisti.
+>IRL|Nel 1979 suonarono a Dublino. Al castello di Slane, nel 1986, pioveva a dirotto e scoppiarono le risse.
+>LUX|È il primo concerto fuori dall'Inghilterra che si riesce a trovare: 14 ottobre 1973. Erano quasi sconosciuti.
+>AUS|Il primo viaggio fuori dall'Europa fu per un festival all'aperto vicino a Melbourne, nel gennaio del 1974.
+>NZL|Un solo concerto, ad Auckland nel 1985. Sul palco salì anche Tony Hadley, il cantante degli Spandau Ballet.
+>CAN|A Montréal, nel 1981, filmarono due concerti con le cineprese del cinema. È uno dei film più belli su di loro.
+>ARG|Nel 1981 riempirono gli stadi e incontrarono Maradona, che si scambiò la maglia con Freddie.
+>BRA|A San Paolo, nel 1981, cantarono davanti a 131.000 persone. Nel 1985 tornarono per il primo Rock in Rio.
+>MEX|A Puebla, nel 1981, il pubblico tirava le scarpe sul palco. Altri tre concerti furono annullati.
+>VEN|Dopo tre concerti a Caracas morì un ex presidente: lutto nazionale, e gli altri due furono annullati.
+>ZAF|Suonarono a Sun City nel 1984, quando c'era ancora l'apartheid. Li criticarono in tutto il mondo.
+>HUN|A Budapest, nel 1986, Freddie cantò una canzone popolare in ungherese. Le parole se le era scritte sulla mano.
+>HRV|Suonarono a Zagabria il 6 febbraio 1979, quando la Croazia era ancora Jugoslavia.
+>SVN|Suonarono a Lubiana il 7 febbraio 1979, la sera dopo Zagabria. Era ancora Jugoslavia.
+@vs-sissi|storia|t|dove è stata in viaggio la principessa Sissi|L'imperatrice Elisabetta d'Austria (1837-1898). Contano i paesi di oggi.|Odiava la vita di corte a Vienna e fuggiva appena poteva: in treno, in nave, a cavallo, quasi sempre con un nome finto.|AUT DEU HUN ITA GRC CHE CZE *SVK SVN HRV PRT ESP BEL GBR FRA IRL NLD *TUR *CYP EGY *ROU *MLT *TUN *MAR *DZA *VAT|Travels of Empress Elisabeth (Kathleen Van Lierop), Wikipedia, Grotte di Postumia, Matica hrvatska
+>AUT|A Bad Ischl l'imperatore doveva fidanzarsi con la sorella maggiore. Vide Sissi, che aveva quindici anni, e cambiò idea.
+>DEU|Nacque a Monaco e crebbe a Possenhofen, sul lago. Saltava le lezioni per andare a cavallo.
+>HUN|Imparò l'ungherese e fu incoronata regina nel 1867. Le regalarono il castello di Gödöllő, il posto dove stava più volentieri.
+>ITA|Passava gli inverni a Merano per curarsi. Vide anche Venezia, Pompei e Taormina.
+>GRC|A Corfù si fece costruire una villa intera, l'Achilleion, dedicata ad Achille. In Grecia, a 51 anni, si fece tatuare un'ancora.
+>CHE|A Ginevra, il 10 settembre 1898, un anarchico italiano la pugnalò con una lima mentre andava al battello.
+>CZE|Fu il suo primo viaggio da imperatrice, nel giugno del 1854: Boemia, Moravia e Praga, due mesi dopo le nozze.
+>SVK|Nel luglio 1895 passò tre settimane alle terme di Bardejov. C'è ancora l'albergo dove dormì, e una sua statua.
+>SVN|L'11 marzo 1857 visitò le grotte di Postumia. Le avevano preparato una portantina, ma camminò quasi sempre.
+>HRV|A Zagabria, nel 1869, le avevano riservato un posto d'onore. Lei preferì sedersi tra le nobildonne croate.
+>PRT|Nel 1860 si ammalò e partì per Madera: la regina Vittoria le prestò il suo yacht. Ci tornò trent'anni dopo.
+>ESP|Nel 1861, tornando da Madera, si fermò a Cadice e a Siviglia.
+>BEL|Per il fidanzamento del figlio Rodolfo restò a Bruxelles quattro ore in tutto. Del Belgio non le piaceva niente.
+>GBR|Andava a caccia a cavallo, sua grande passione. Nel 1881 arrivò in una casa di campagna con ottanta persone al seguito.
+>FRA|D'inverno stava a Cap Martin, sulla Costa Azzurra. Nel 1875 aveva affittato un castello in Normandia.
+>IRL|Ci andò nel 1879 e nel 1880 per la caccia alla volpe, ospite nella villa di un lord.
+>NLD|Nel 1884 andò ad Amsterdam e a Zandvoort, sulla costa del Mare del Nord.
+>TUR|Nel 1885 volle vedere gli scavi di Troia, la città cantata da Omero.
+>CYP|Ci arrivò nel 1885 con lo yacht imperiale, tra le isole greche e l'Egitto.
+>EGY|Sbarcò a Porto Said, all'imbocco del canale di Suez, nel 1885.
+>ROU|Nel 1887 andò a Sinaia a trovare la regina Elisabetta, che scriveva poesie con il nome di Carmen Sylva.
+>MLT|Ci passò con lo yacht nel 1889. Pochi mesi prima era morto suo figlio Rodolfo, e lei non smetteva più di viaggiare.
+>TUN|Ci andò nel 1889, nella lunga crociera dopo la morte del figlio Rodolfo.
+>MAR|Nel 1890 sbarcò a Tangeri. Viaggiava in incognito, con il nome di contessa di Hohenembs.
+>DZA|Fu a Orano nel 1890 e ad Algeri nel dicembre del 1894. Gli abitanti le sembrarono belli e nobili.
+>VAT|Nel dicembre 1869, mentre era a Roma, andò a trovare papa Pio IX.
+@vs-diana|storia|a|dove è andata in viaggio Lady Diana|Contano i viaggi ufficiali e quelli di beneficenza dopo il matrimonio, non le vacanze.|Prima accanto a Carlo, poi da sola: ospedali, lebbrosari, campi minati. Dava la mano a chi nessuno voleva toccare.|AUS NZL CAN ITA VAT USA *FJI AUT JPN ESP PRT OMN QAT BHR SAU KWT ARE FRA DEU THA IDN NGA *CMR *HUN CZE SVK BRA PAK IND EGY KOR *MCO NOR CHE BEL *ZWE *NPL *ARG RUS *AGO *BIH ZAF|Wikipedia (Diana, Princess of Wales; viaggi ufficiali di Carlo III), royal.uk
+>AUS|Nel 1983 portò con sé William, che aveva nove mesi. Di solito i figli dei reali restavano a casa.
+>NZL|Nel 1983 William, di dieci mesi, gattonò davanti ai fotografi sul prato della residenza di Auckland.
+>CAN|Nel 1986, in visita all'Esposizione di Vancouver, svenne in mezzo alla gente.
+>ITA|Nel 1985 girò l'Italia con Carlo per più di due settimane. Dieci anni dopo tornò per la Biennale di Venezia.
+>VAT|Nel 1985 fu ricevuta da papa Giovanni Paolo II, vestita di nero e con il velo.
+>USA|Alla Casa Bianca, nel 1985, ballò con John Travolta. A New York abbracciò un bambino malato di AIDS, quando molti avevano paura.
+>FJI|Una sosta di un giorno, l'8 novembre 1985, tra l'Australia e la Casa Bianca.
+>AUT|Tre giorni a Vienna nell'aprile del 1986. Oggi in un parco della città c'è un monumento dedicato a lei.
+>JPN|Nel 1986 vide un torneo di sumo. Nel 1990 tornò per l'incoronazione dell'imperatore Akihito.
+>ESP|Nell'aprile del 1987 visitò Madrid, Siviglia, Toledo e Salamanca, ospite di re Juan Carlos.
+>PRT|Nel 1987 era a Lisbona per festeggiare l'alleanza più vecchia del mondo: Inghilterra e Portogallo sono amici da oltre 600 anni.
+>OMN|Nel novembre del 1986 fu ricevuta dal sultano Qabus, nel suo primo viaggio in Medio Oriente.
+>QAT|Ci passò nel novembre del 1986, nel suo primo viaggio in Medio Oriente, insieme a Carlo.
+>BHR|Ci passò nel novembre del 1986. In sei giorni vide quattro paesi del Golfo.
+>SAU|Nel 1986 incontrò re Fahd, in un paese dove allora le donne non potevano neppure guidare.
+>KWT|Ci andò nel marzo del 1989. L'anno dopo il paese fu invaso dall'Iraq.
+>ARE|Dopo il Kuwait, nel marzo del 1989, toccò agli Emirati: era il suo secondo viaggio nel Golfo.
+>FRA|Nel 1987 andò al Festival di Cannes con un abito azzurro rimasto famoso. A Parigi, dieci anni dopo, morì in un incidente.
+>DEU|Nel 1991, durante la guerra del Golfo, andò a trovare le famiglie dei soldati inglesi di stanza in Germania.
+>THA|Nel 1988 partecipò alle feste per i sessant'anni del re Bhumibol.
+>IDN|Nel 1989 strinse la mano ai malati in un ospedale per lebbrosi. Molti credevano ancora che bastasse un tocco per ammalarsi.
+>NGA|Nel marzo del 1990 visitò diversi ospedali e i progetti per le donne.
+>CMR|Nel 1990 arrivò via mare, a bordo del Britannia, lo yacht della regina.
+>HUN|Nel maggio 1990, pochi mesi dopo la fine del comunismo: nessun reale inglese era mai stato in un paese del blocco sovietico.
+>CZE|Nel maggio del 1991 visitò Praga e Brno. Il presidente era uno scrittore, Václav Havel.
+>SVK|Nel 1991 passò da Bratislava, quando era ancora Cecoslovacchia.
+>BRA|Nell'aprile del 1991 andò a trovare chi aiutava i bambini di strada.
+>PAK|Nel 1996 e nel 1997 andò a Lahore, nell'ospedale per i tumori fondato dal campione di cricket Imran Khan.
+>IND|Nel 1992 si fece fotografare da sola davanti al Taj Mahal, il monumento all'amore. Dieci mesi dopo lei e Carlo si separarono.
+>EGY|Nel maggio del 1992, da sola, visitò le piramidi. C'era già passata in luna di miele, con lo yacht.
+>KOR|Nel novembre del 1992 fu l'ultimo viaggio ufficiale con Carlo. Un mese dopo annunciarono la separazione.
+>MCO|Nel 1982, a ventun anni, andò al funerale di Grace Kelly. Era la prima volta che rappresentava da sola la famiglia reale.
+>NOR|Nel febbraio 1984 volò in Norvegia da sola, per uno spettacolo del balletto di Londra. Ne era la madrina.
+>CHE|La Svizzera la conosceva bene: da ragazza ci aveva frequentato per un trimestre una scuola di buone maniere.
+>BEL|Fra i suoi viaggi c'è anche il Belgio, dove ha sede la NATO.
+>ZWE|Visitò gli ospedali dei malati di lebbra. Li toccava, per far capire che non c'era da avere paura.
+>NPL|Nel 1993 fu il primo viaggio dopo la separazione da Carlo. Toccò i malati di lebbra, cosa mai vista fare a una persona importante.
+>ARG|Quattro giorni nel novembre del 1995, per beneficenza. La guerra delle Falkland era finita da tredici anni.
+>RUS|Nel giugno 1995 visitò un ospedale per bambini di Mosca, dove ricevette anche il premio Leonardo.
+>AGO|Nel gennaio 1997 camminò in un campo minato con casco e giubbotto. Quelle foto aiutarono a vietare le mine.
+>BIH|Fu l'ultimo viaggio per le vittime delle mine, dal 7 al 10 agosto 1997. Morì tre settimane dopo.
+>ZAF|Nel marzo del 1997 incontrò Nelson Mandela a Città del Capo, dove viveva suo fratello.
+@vs-vespucci|storia|t|dove ha fatto tappa la nave Amerigo Vespucci nel giro del mondo del 2023-2025|È il veliero scuola della Marina italiana, varato nel 1931.|Partì da Genova il 1° luglio 2023 e ci tornò dopo 710 giorni, con 53 porti in cinque continenti. Per passare nel Pacifico doppiò Capo Horn.|ITA FRA ESP *SEN *CPV *DOM COL *TTO BRA *URY ARG CHL PER *ECU PAN MEX USA JPN PHL AUS SGP IDN THA IND *PAK QAT ARE *OMN SAU *JOR EGY *ALB MLT|Notiziario della Marina (speciale Giro del mondo), tourvespucci.it
+>ITA|Tornò a Trieste dopo venti mesi, accolta dalla bora. Poi quattordici porti italiani, fino a Genova, il 10 giugno 2025.
+>FRA|Marsiglia fu il primo porto straniero, pochi giorni dopo la partenza da Genova.
+>ESP|Alle Canarie gettarono in mare una corona di fiori per i migranti italiani morti nel naufragio del «Sud America», nel 1888.
+>SEN|Dakar fu la prima tappa africana. Da lì gli alisei spinsero la nave verso i Caraibi.
+>CPV|Una sosta di due giorni per fare provviste. Poi ventidue giorni di oceano senza vedere terra, come Colombo.
+>DOM|A Santo Domingo salirono a bordo venticinque bambini di una casa di accoglienza: per un giorno fecero i marinai.
+>COL|Andando a Cartagena gli allievi rimasero chiusi due giorni e due notti a cucire la bandiera del loro corso.
+>TTO|Fece tappa a Port of Spain, nei Caraibi, prima di scendere lungo il Brasile.
+>BRA|Due tappe: Fortaleza, sulla costa nord, e Rio de Janeiro.
+>URY|Si fermò a Montevideo, alla foce del Rio de la Plata. Più di cinque secoli fa da quelle parti era passato il vero Amerigo Vespucci.
+>ARG|Restò quattro mesi in un cantiere di La Plata per i lavori: aveva novantadue anni e l'aspettava Capo Horn.
+>CHL|Il 5 aprile 2024 doppiò Capo Horn, per la prima volta in più di novant'anni. Si fermò a Punta Arenas e a Valparaíso.
+>PER|Si fermò al Callao, il porto di Lima, risalendo il Pacifico dopo Capo Horn.
+>ECU|Si fermò alle Galápagos, le isole delle tartarughe giganti.
+>PAN|Si fermò a Balboa, sul Pacifico. Non usò il canale: aveva fatto il giro lungo, da Capo Horn.
+>MEX|Si fermò a Puerto Vallarta, sul Pacifico, prima di arrivare in California.
+>USA|A Los Angeles 72.000 persone visitarono la nave e il villaggio italiano sul molo. Poi si fermò alle Hawaii.
+>JPN|Dalle Hawaii a Tokyo fece la navigazione più lunga: oltre 3.600 miglia. In cinque giorni salirono quasi 25.000 persone.
+>PHL|Si fermò a Manila, poi attraversò le mille isole delle Filippine diretta in Australia.
+>AUS|A Darwin, nell'ottobre 2024, non era mai stata. Trovò «Lo Spirito di Stella», il catamarano per chi è in sedia a rotelle.
+>SGP|Sul porto si montò il «Villaggio Italia», con cibo, musica e aziende italiane.
+>IDN|Si fermò a Belawan, sull'isola di Sumatra, lungo lo stretto di Malacca.
+>THA|A Phuket i cuochi dei ristoranti italiani ricevettero a bordo un premio dal ministro.
+>IND|A Mumbai incontrò una collega: la Tarangini, il veliero scuola indiano. Il nome vuol dire «colei che cavalca le onde».
+>PAK|Si fermò a Karachi nel dicembre del 2024.
+>QAT|Doha fu la trentesima tappa, dopo oltre 40.000 miglia.
+>ARE|Ad Abu Dhabi si montò uno degli otto «Villaggi Italia» del viaggio, con cibo, musica e aziende italiane.
+>OMN|Si fermò a Mascate, all'inizio di gennaio 2025, prima di girare intorno all'Arabia.
+>SAU|A Gedda, nel gennaio 2025, l'equipaggio ricevette la visita della presidente del Consiglio.
+>JOR|Si fermò ad Aqaba, l'unico porto della Giordania, prima del canale di Suez.
+>EGY|Da Alessandria, il 13 febbraio 2025, si collegò in diretta con il Festival di Sanremo. L'equipaggio era schierato sul ponte.
+>ALB|Si fermò a Durazzo nella primavera del 2025, nell'ultimo giro del Mediterraneo.
+>MLT|La Valletta fu l'ultimo porto straniero del viaggio.
+@ft-mostri|feste|t|dove d'inverno o a carnevale ci si traveste da mostri, diavoli o bestie|Contano le feste antiche e documentate, non Halloween.|Campanacci, pellicce e maschere spaventose: in molti paesi si diceva che servissero a scacciare l'inverno e gli spiriti cattivi.|AUT ITA DEU CHE SVN HRV HUN BGR ROU POL SVK CZE *PRT ESP *AND FRA GRC *MKD *SRB *BIH FIN SWE NOR LTU LVA UKR BLR GEO GBR IRL *CAN USA JPN *BOL *DOM *TTO *GRD *HTI COL|Wikipedia (Krampus, Kukeri, Namahage, Diablada e altre), UNESCO, Visit Haiti
+>AUT|La sera del 5 dicembre arriva il Krampus, un diavolo peloso con le corna. Accompagna san Nicola e spaventa i bambini cattivi.
+>ITA|A Mamoiada, in Sardegna, escono i Mamuthones: maschere nere, pelli scure e grappoli di campanacci sulla schiena.
+>DEU|A carnevale girano gli orsi di paglia: uomini avvolti nella paglia dalla testa ai piedi. In dicembre arriva Belsnickel, tutto pelliccia.
+>CHE|Nella valle di Lötschen escono i Tschäggättä, mostri di pelliccia con maschere di legno. Tirano fuliggine alla gente.
+>SVN|I Kurent hanno pelli di pecora e mazze rivestite di pelle di riccio. A Ptuj arrivano in centomila a vederli.
+>HRV|Vicino a Fiume gli Zvončari, gli scampanatori, vanno di paese in paese facendo un rumore terribile. Li protegge l'UNESCO.
+>HUN|A Mohács escono i Busó, con maschere di legno. La leggenda dice che così misero in fuga i turchi.
+>BGR|I Kukeri portano maschere enormi, pellicce e campanacci. A Pernik c'è un festival con migliaia di persone.
+>ROU|A Capodanno la «capra» balla di casa in casa: un uomo coperto, con una testa di legno che batte la mascella.
+>POL|Arriva il Turoń: una bestia nera, pelosa e con le corna, che sbatte la mascella e rincorre le donne per casa.
+>SVK|Il Turoň, una specie di toro nero e peloso, spalanca e chiude la bocca. Esce tra Natale e Carnevale.
+>CZE|La sera del 5 dicembre san Nicola gira con un angelo e un diavolo. Il diavolo minaccia di portare via i bambini.
+>PRT|A Podence i Caretos, mascherati e coperti di frange colorate e campanelli, salutano la fine dell'inverno. Li protegge l'UNESCO.
+>ESP|A Silió, nel nord, la prima domenica dell'anno i buoni, carichi di campanacci, danno la caccia a un orso, che è il male.
+>AND|A Encamp e a Ordino si fa la festa dell'orso, in pieno inverno. Dal 2022 è patrimonio dell'UNESCO.
+>FRA|Sui Pirenei, a febbraio, tre uomini coperti di fuliggine e olio fanno gli orsi e sporcano chi riescono ad acchiappare.
+>GRC|Nei dodici giorni di Natale, si diceva, i folletti cattivi escono da sottoterra. E la gente si maschera per le strade.
+>MKD|A Prilep escono gli uomini-orso, coperti di pelliccia. A Vevčani, a metà gennaio, tutto il paese si maschera.
+>SRB|Tra Natale e l'Epifania i ragazzi andavano di casa in casa vestiti da animali, con denti fatti di fagioli.
+>BIH|Anche in Bosnia è arrivato il Krampus, il diavolo con le corna che accompagna san Nicola.
+>FIN|Il 13 gennaio arrivava il Nuuttipukki, un caprone con corna e maschera di corteccia. Voleva gli avanzi e da bere.
+>SWE|Nell'Ottocento uno di famiglia si vestiva da caprone e portava i regali. Era il Babbo Natale di allora.
+>NOR|Tra Natale e Capodanno si andava dai vicini mascherati da capra. Bisognava indovinare chi c'era sotto.
+>LTU|A Užgavėnės, il loro carnevale, diavoli, streghe e capre cacciano l'inverno. Poi si mangiano pancake.
+>LVA|I Ķekatas vanno di casa in casa mascherati, per portare fortuna e cacciare gli spiriti cattivi.
+>UKR|L'ultima sera dell'anno, a Malanka, si gira di casa in casa. Uno è vestito da capra, e porta fortuna.
+>BLR|Tra Natale e l'Epifania i ragazzi cantano di casa in casa. Alcuni sono mascherati da animali.
+>GEO|Nel Berikaoba gli uomini si coprono di pelli, corna e zucche, e chiedono vino e miele di porta in porta.
+>GBR|In Galles gira la Mari Lwyd: un vero teschio di cavallo su un bastone, con un lenzuolo. Per entrare in casa sfida a chi canta meglio.
+>IRL|I ragazzi del 26 dicembre portavano maschere di paglia, oppure fatte con la pelle di una capra o di un cavallo.
+>CAN|A Terranova i mascherati entrano nelle case e bisogna riconoscerli. Nel 1861, dopo un omicidio, una legge li vietò.
+>USA|In Pennsylvania arriva Belsnickel, tutto pelliccia e stracci. In una mano ha una frusta, nelle tasche i dolci.
+>JPN|A Capodanno i Namahage, orchi con mantelli di paglia e coltelli finti, entrano in casa gridando: «C'è qualche bambino pigro?».
+>BOL|A Oruro, a carnevale, si balla la Diablada: centinaia di diavoli con le corna. Nacque tra i minatori.
+>DOM|Il re del carnevale è il Diavolo Zoppo: si fece male a una gamba quando lo buttarono giù sulla Terra.
+>TTO|I Diavoli Blu si dipingono dalla testa ai piedi. Altri diavoli si coprono di melassa, nera e appiccicosa.
+>GRD|I Jab Jab si coprono d'olio nero e fanno i diavoli. Gli schiavi prendevano in giro così i loro padroni.
+>HTI|A Jacmel uomini con corna vere di mucca si coprono di carbone e sciroppo di canna, e corrono tra la folla.
+>COL|A Barranquilla, tra le maschere del carnevale, c'è la danza dei diavoli arlecchini.
+<MAR|In Marocco ci si copre di pelli di capra, ma dopo la Festa del Sacrificio, non d'inverno.
+@ms-orologi|genio|r|dove c'è un orologio astronomico, che segna anche la luna o le stelle|Contano gli orologi pubblici, quelli dei musei e le copie fedeli.|I più vecchi hanno più di seicento anni. Mostrano la luna, lo zodiaco, le eclissi: erano il computer del Medioevo.|CZE DEU FRA ITA GBR CHE SWE POL DNK *BEL AUT *HRV NLD NOR *SVK HUN *LVA *MLT ESP *GEO JPN *KOR *TWN USA|Wikipedia (Astronomical clock e voci dei singoli orologi)
+>CZE|A Praga, dal 1410, a ogni ora uno scheletro suona la campana e passano gli apostoli. È il più famoso del mondo.
+>DEU|A Rostock ce n'è uno del 1472, dentro una chiesa. Segna le ore, la luna, lo zodiaco e i mesi.
+>FRA|A Strasburgo a mezzogiorno sfilano gli apostoli e un gallo canta tre volte. Calcola da solo anche la data della Pasqua.
+>ITA|A Venezia due grandi pastori di bronzo battono le ore. A Messina, a mezzogiorno, un leone muove la coda e ruggisce tre volte.
+>GBR|Quello della cattedrale di Wells è del 1390 circa. A Hampton Court, il palazzo di Enrico VIII, ce n'è uno del 1540.
+>CHE|La torre Zytglogge di Berna, prima di avere l'orologio, era una prigione.
+>SWE|A Lund, dal Quattrocento, due volte al giorno escono i Re Magi e un piccolo organo suona da solo.
+>POL|A Danzica lo finirono nel 1470: era il più grande del mondo. In cima, Adamo ed Eva suonano le ore.
+>DNK|A Copenaghen c'è l'orologio di Jens Olsen: 15.448 pezzi. Lui morì dieci anni prima di vederlo finito.
+>BEL|A Lier una lancetta impiega 25.800 anni a fare un giro. Einstein fece i complimenti all'orologiaio.
+>AUT|A Peuerbach, sul municipio, c'è la copia gigante di uno strumento del 1457 per misurare le stelle.
+>HRV|A Dubrovnik, sulla torre della campana, una palla che gira mostra le fasi della luna.
+>NLD|Un cardatore di lana costruì il sistema solare sul soffitto del soggiorno. Funziona dal 1781 e lo protegge l'UNESCO.
+>NOR|A Oslo l'orologio astronomico è sul municipio, il palazzo dove si consegna il Nobel per la pace.
+>SVK|A Stará Bystrica, dal 2009, c'è un orologio a forma di Madonna. Lo regola un segnale radio.
+>HUN|A Székesfehérvár, al museo degli orologi, ce n'è uno moderno con le statuine che si muovono e il carillon.
+>LVA|A Riga è sulla Casa delle Teste Nere, distrutta in guerra e rifatta uguale. Segna anche la luna.
+>MLT|A La Valletta, dal 1745, quattro figure battono le ore nel palazzo del Gran Maestro. Si vede anche la luna.
+>ESP|L'orologio della cattedrale di Astorga, visto da dentro, mostra anche la luna.
+>GEO|A Batumi, sul Mar Nero, ce n'è uno copiato da quello di Mantova.
+>JPN|A Tokyo, in mezzo ai grattacieli di Shinjuku, c'è la copia dell'orologio di Praga.
+>KOR|Lo fece nel 1669 un astronomo del re, con una tecnica inventata in Olanda solo dodici anni prima. È un tesoro nazionale.
+>TWN|A Taichung hanno rifatto a grandezza naturale l'orologio cinese del 1092, che andava ad acqua.
+>USA|A Cedar Rapids, nell'Iowa, c'è la copia di quello di Praga: ci abitano molti discendenti di cechi e slovacchi.
+<CHN|In Cina ne costruirono uno ad acqua già nel 1092, alto dieci metri: oggi non c'è più.
+@gm-olimpscacchi|giochi|a|che ha ospitato le Olimpiadi degli scacchi|Contano quelle ufficiali, dalla prima del 1927 fino al 2026, e i paesi di oggi.|Si giocano a squadre, ogni due anni. La prima volta c'erano sedici paesi, oggi più di centosettanta.|GBR NLD DEU CZE POL SWE ARG HRV FIN RUS BGR ISR CUB CHE *MKD FRA *MLT GRC *ARE SRB *PHL ARM TUR SVN ESP ITA NOR AZE GEO IND HUN *UZB|Wikipedia (Chess Olympiad)
+>GBR|La prima fu a Londra, nel 1927, con sedici squadre. La coppa in palio la offrì un ricco inglese, e si usa ancora.
+>NLD|L'Aia nel 1928 e Amsterdam nel 1954, quando vinse l'Unione Sovietica con il campione del mondo Botvinnik.
+>DEU|Nessuno le ha ospitate più volte: cinque città, da Amburgo nel 1930 a Dresda nel 2008.
+>CZE|Praga le ospitò nel 1931. Vinsero gli Stati Uniti, davanti alla Polonia.
+>POL|Varsavia le ospitò nel 1935. I padroni di casa arrivarono terzi.
+>SWE|Stoccolma le ospitò nel 1937: quarta vittoria di fila per gli Stati Uniti.
+>ARG|A Buenos Aires, nel 1939, la guerra scoppiò il giorno in cui cominciava la finale. La squadra inglese tornò subito a casa.
+>HRV|A Dubrovnik, nel 1950, si ricominciò dopo undici anni di pausa per la guerra. Vinse la Jugoslavia, in casa.
+>FIN|A Helsinki, nel 1952, partecipò per la prima volta l'Unione Sovietica. E vinse subito.
+>RUS|Quattro volte. A Elista, nel 1998, costruirono apposta un intero quartiere: la Città degli scacchi.
+>BGR|Si giocò a Varna, sul Mar Nero, nel 1962. In squadra negli Stati Uniti c'era Bobby Fischer, diciannove anni.
+>ISR|Tel Aviv nel 1964 e Haifa nel 1976. Quell'anno i paesi arabi e quelli comunisti non vennero.
+>CUB|All'Avana, nel 1966, arrivarono 52 squadre. Era cubano Capablanca, campione del mondo negli anni Venti.
+>CHE|Due volte, sempre in riva a un lago: Lugano nel 1968 e Lucerna nel 1982.
+>MKD|A Skopje, nel 1972, si giocò in una città ancora da ricostruire dopo il terremoto del 1963.
+>FRA|Nizza le ospitò nel 1974. Cinquant'anni prima, a Parigi, si era giocata la prima, non ufficiale.
+>MLT|È uno dei paesi più piccoli ad averle ospitate, nel 1980. Vinse l'Unione Sovietica.
+>GRC|A Salonicco due volte di fila, 1984 e 1988. Nel 1988 vinse l'oro con l'Ungheria Judit Polgár, che aveva dodici anni.
+>ARE|Dubai le ospitò nel 1986. Israele non poté partecipare, e per protesta diversi paesi del nord Europa restarono a casa.
+>SRB|Si giocò a Novi Sad nel 1990. Fu l'ultima vittoria dell'Unione Sovietica, che un anno dopo non esisteva più.
+>PHL|A Manila, nel 1992, vinse la Russia, che gareggiava per la prima volta da sola.
+>ARM|Erevan le ospitò nel 1996. In Armenia gli scacchi si studiano a scuola, come la matematica.
+>TUR|Istanbul le ha ospitate due volte, nel 2000 e nel 2012.
+>SVN|Sul lago di Bled, nel 2002, arrivarono i primi controlli antidoping per gli scacchisti.
+>ESP|Si giocò a Calvià, sull'isola di Maiorca, nel 2004. A vincere fu l'Ucraina.
+>ITA|Torino le ospitò nel 2006, pochi mesi dopo le Olimpiadi invernali. Vinse l'Armenia.
+>NOR|A Tromsø, nel 2014, si giocò oltre il Circolo polare. In casa c'era il campione del mondo, Magnus Carlsen.
+>AZE|Si giocò a Baku nel 2016: vinsero gli Stati Uniti. In quella città è nato il campione Garri Kasparov.
+>GEO|Si giocò a Batumi, sul Mar Nero, nel 2018. Le georgiane sono state per trent'anni le più forti del mondo.
+>IND|A Chennai, nel 2022, dipinsero un ponte intero a scacchi bianchi e neri.
+>HUN|A Budapest, nel 2024, l'India vinse sia tra gli uomini sia tra le donne.
+>UZB|Samarcanda le ha ospitate nel settembre del 2026. A vincere sono stati i padroni di casa.
+<LBY|In Libia, nel 1976, se ne giocò una non ufficiale, contro quella di Haifa.
+@cs-missuniverso|schermo|r|che ha ospitato la finale di Miss Universo|Dalla prima, nel 1952, fino al 2026.|Per vent'anni si fece solo negli Stati Uniti. Il concorso era nato per vendere costumi da bagno.|USA MEX THA PHL *SLV PAN GRC DOM AUS KOR PER *SGP *TWN *NAM *TTO *CYP ECU *VNM *BHS BRA RUS ISR|Wikipedia (List of Miss Universe editions)
+>USA|Trentotto volte, più di tutti. Nacque nel 1952 perché una Miss America non volle posare in costume da bagno.
+>MEX|Cinque volte. Nel 2024, a Città del Messico, c'erano 125 concorrenti: il record.
+>THA|Quattro volte, l'ultima nel 2025. Dal 2022 il concorso appartiene in parte a una società di Bangkok.
+>PHL|Tre volte. Nel 2017 a Manila la corona passò alla francese Iris Mittenaere.
+>SLV|Due volte nello stesso palazzetto, a 48 anni di distanza: nel 1975 e nel 2023.
+>PAN|Due volte a Panama, nel 1986 e nel 2003. L'anno prima una panamense era diventata Miss Universo al posto della russa, licenziata.
+>GRC|Nel 1973 si fece ad Atene, sotto l'Acropoli, in un teatro di quasi duemila anni fa.
+>DOM|Nel 1977, a Santo Domingo, vinse Janelle Commissiong di Trinidad: la prima Miss Universo nera.
+>AUS|Si fece a Perth nel 1979. Subito dopo l'incoronazione il palco crollò sotto i fotografi: caddero in venticinque, dieci erano concorrenti.
+>KOR|Si fece a Seul nel 1980. Vinse l'americana Shawn Weatherly, che poi recitò in «Baywatch».
+>PER|Si fece a Lima nel 1982. Vinse la canadese Karen Baldwin.
+>SGP|Si fece a Singapore nel 1987. Vinse la cilena Cecilia Bolocco, che poi sposò un presidente argentino.
+>TWN|Si fece a Taipei nel 1988. Vinse la Thailandia, che non ci riusciva dal 1965.
+>NAM|Nel 1992 vinse la namibiana Michelle McLean. Tre anni dopo la finale si fece a casa sua, a Windhoek.
+>TTO|Nel 1998 vinse Wendy Fitzwilliam, di Trinidad. L'anno dopo la finale si fece lì, e vinse il Botswana al debutto.
+>CYP|Si fece a Nicosia nel 2000. Vinse l'indiana Lara Dutta, poi diventata attrice.
+>ECU|A Quito, nel 2004, si sfilò a 2.850 metri di altezza. Vinse l'australiana Jennifer Hawkins.
+>VNM|Si fece a Nha Trang, in riva al mare, nel 2008. La corona la fece una gioielleria vietnamita.
+>BHS|Si fece in un hotel di Nassau nel 2009. Vinse il Venezuela per la seconda volta di fila: mai successo prima.
+>BRA|Si fece a San Paolo nel 2011. Vinse Leila Lopes, la prima angolana.
+>RUS|Si fece a Mosca nel 2013. Il padrone del concorso era Donald Trump, e c'era anche lui.
+>ISR|Si fece a Eilat, sul Mar Rosso, nel dicembre 2021. Vinse l'indiana Harnaaz Sandhu.
+<CRI|In Costa Rica la finale arriverà nel 2027.
+@gm-tuffi|sport|t|dove si è gareggiato nei tuffi dalle grandi altezze, da 27 metri|Contano le gare del circuito mondiale, nato nel 2009: scogliere, ponti, castelli e palazzi.|Ventisette metri sono un palazzo di nove piani. In tre secondi si arriva a 85 all'ora, e si entra in acqua con i piedi.|FRA NLD HRV ITA TUR DEU CHE GRC MEX NOR USA CHL *UKR PRT IRL GBR *OMN *DNK BRA THA CUB ESP COL BIH JPN ARE PHL *LBN AUS NZL CAN IDN|Wikipedia (Red Bull Cliff Diving World Series)
+>FRA|La prima gara della storia si fece alla Rochelle, nel 2009: 40.000 persone guardavano dal porto.
+>NLD|Si gareggiò a Rotterdam nel 2009. In un paese così piatto le scogliere non ci sono.
+>HRV|Si gareggiò a Dubrovnik nel 2009, nel primo anno del circuito.
+>ITA|A Polignano a Mare, in Puglia, si salta dalla scogliera sotto le case. Quattordici gare: nessuno ne ha avute tante.
+>TUR|Si gareggiò ad Antalya nel 2009, e di nuovo nel 2024.
+>DEU|Si gareggiò nel porto di Amburgo, nel 2009.
+>CHE|A Sisikon ci si tuffa nel lago dei Quattro Cantoni, tra le montagne. Quattro gare.
+>GRC|Si gareggiò vicino ad Atene tre volte: nel 2009, nel 2011 e nel 2024.
+>MEX|A Ik Kil ci si tuffa in un cenote, un pozzo naturale rotondo in mezzo alla foresta dello Yucatán.
+>NOR|A Oslo si salta in piena città, nel fiordo. Tre gare, dopo le prime a Kragerø e a Grimstad.
+>USA|A Boston si salta dal tetto di un museo. I primi tuffi furono alle Hawaii: un re metteva alla prova i suoi guerrieri.
+>CHL|Nel 2011 si gareggiò sull'isola di Pasqua, quella delle grandi statue.
+>UKR|Si gareggiò a Jalta, in Crimea, nel 2011. Fu l'unica volta.
+>PRT|Alle Azzorre, isole vulcaniche in mezzo all'Atlantico, si è gareggiato per otto anni di fila.
+>IRL|Sull'isola di Inis Mór ci si tuffa in una vasca naturale, rettangolare come una piscina.
+>GBR|In Galles si salta in una vecchia cava piena di mare, con l'acqua di un blu fortissimo.
+>OMN|Nel 2012 si gareggiò a Wadi Shab, un canyon con pozze d'acqua verde in mezzo alle rocce.
+>DNK|A Copenaghen si salta in città, nell'acqua del porto. Sei gare, l'ultima nel 2026.
+>BRA|Si gareggiò a Niterói, di fronte a Rio de Janeiro, nel 2013.
+>THA|Si gareggiò a Krabi nel 2013, ultima tappa della stagione.
+>CUB|Si gareggiò all'Avana nel 2014. Era la prima tappa della stagione.
+>ESP|A Bilbao si salta dal ponte La Salve, di fianco al museo Guggenheim.
+>COL|Si gareggiò a Cartagena nel 2015. Il primo campione del mondo era colombiano: Orlando Duque.
+>BIH|Dal ponte di Mostar i ragazzi si tuffano da secoli, nell'acqua gelata. Il circuito mondiale ci è tornato dieci volte.
+>JPN|Nel 2023 si saltò a Takachiho, dove secondo la leggenda il nipote della dea del sole scese dal cielo.
+>ARE|Si gareggiò a Dubai nel 2016, in mezzo ai grattacieli.
+>PHL|A El Nido, tra isole di roccia che spuntano dal mare, si è gareggiato nel 2019 e nel 2025.
+>LBN|Si gareggiò a Beirut nel 2019, sul mare, davanti alla città.
+>AUS|Si gareggia nella baia di Sydney. È il paese di Rhiannan Iffland, che ha vinto dieci titoli.
+>NZL|Si gareggiò nel porto di Auckland, per la stagione del 2023.
+>CAN|Si gareggiò a Montréal nel 2024. Le canadesi sono tra le più forti: Molly Carlson è arrivata seconda più volte.
+>IDN|La stagione del 2026 è cominciata a Bali.
+<AZE|In Azerbaigian la gara era in programma a Baku, ma fu annullata.

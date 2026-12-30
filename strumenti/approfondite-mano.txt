@@ -6008,3 +6008,21 @@
 >FRA|Le persone nate lì che vivono a Milano sono circa 5.900.
 >SLV|Le persone nate lì che vivono a Milano sono circa 5.900.
 >RUS|Le persone nate lì che vivono a Milano sono circa 4.900.
+@l2-statue
+>MMR|La più alta è il Buddha in piedi di Monywa: 115,8 metri, finito nel 2008. Un'altra statua di Buddha è alta 77,9 metri.
+>TWN|La più alta è il Buddha Maitreya, nella contea di Hsinchu: 56,7 metri. Un'altra, di 54 metri, è del condottiero Zheng Chenggong.
+@li-minareti
+>VEN|Il più alto è quello della moschea dello sceicco Ibrahim Al-Ibrahim, a Caracas: 113 metri.
+@li-moschee
+>GIN|È la grande moschea di Conakry: può accogliere 20.000 persone.
+@torripendenti
+>POL|È la torre pendente di Toruń. +
+@li-planetari
+>TWN|Per esempio nel museo nazionale di scienze naturali, a Taichung. +
+>EST|Per esempio nel vecchio osservatorio dell'università di Tartu. +
+>CHL|Per esempio all'università di Santiago, a Santiago del Cile. +
+@l2-pontisosp
+>HUN|Si chiama ponte dell'unità nazionale, a Sátoraljaújhely. +
+@l2-acquari
+>TWN|Per esempio il museo nazionale di biologia marina, a Checheng. +
+>COL|Per esempio l'acquario e museo del mare del Rodadero. +
