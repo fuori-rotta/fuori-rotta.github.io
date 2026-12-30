@@ -1,5 +1,5 @@
 // Mappamondo in WebGL2, senza librerie esterne.
-import{leggi}from'./geometria.js?v=109';
+import{leggi}from'./geometria.js?v=110';
 const RAD=Math.PI/180,TEX=256,RMAX=900000;// RMAX: raggio massimo del globo in punti (il Vaticano diventa largo circa 150 punti)
 // LIEVE e PASSO: vedi index.html. Si disegna al massimo a 2 punti per punto: un terzo di lavoro in meno rispetto a 2,5
 const LIEVE=window.LIEVE||0,PASSO=window.PASSO||(()=>{});
@@ -102,10 +102,10 @@ export function prepara(dati,ids){
  pulisci();misuraSchermo();new ResizeObserver(misuraSchermo).observe(document.body);requestAnimationFrame(ciclo);
  // il dettaglio (coste fini, fiumi, laghi, montagne) arriva dopo, mentre si gioca già
  (async()=>{if(LIEVE>1)return;PASSO('terra');await foto('terra',texT,gl.RGB8,gl.RGB);await foto('mare',texS,gl.RGB8,gl.RGB);if(LIEVE)return;PASSO('rilievo');const l=await foto('rilievo',texR,gl.R8,gl.RED);if(l){larga=l;rilievo=1;sporco=true}PASSO('foto ok')})();
- fine=()=>{fine=null;PASSO('mappa fine');const w=new Worker(new URL('./dettaglio.js?v=109',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(0)}}
+ fine=()=>{fine=null;PASSO('mappa fine');const w=new Worker(new URL('./dettaglio.js?v=110',import.meta.url),{type:'module'});w.onmessage=({data:d})=>{if(d.errore)return console.warn(d.errore);if(d.acqua)acque=carica(d);else alta=carica(d);sporco=true;if(alta&&acque)w.terminate()};w.onerror=e=>console.warn('dettaglio',e.message);w.postMessage(0)}}
 // mappa fine: si carica la prima volta che si ingrandisce (serve sopra R 560), non all'apertura: su iPhone la pagina chiedeva troppa memoria
 let fine=null;
-async function foto(nome,t,i,f){try{const r=await fetch(`dati/${nome}.webp?v=109`);if(!r.ok)throw Error(r.status);const im=await createImageBitmap(await r.blob());gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,i,f,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const l=im.width;im.close();sporco=true;return l}catch(e){console.warn(nome,e)}}
+async function foto(nome,t,i,f){try{const r=await fetch(`dati/${nome}.webp?v=110`);if(!r.ok)throw Error(r.status);const im=await createImageBitmap(await r.blob());gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,i,f,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);const l=im.width;im.close();sporco=true;return l}catch(e){console.warn(nome,e)}}
 // le montagne piu' fini (file grande) si scaricano solo quando si ingrandisce, e solo se il telefono le regge
 let fini=false;function montagne(){if(fini||!rilievo||R*dpr<1500)return;fini=true;if(gl.getParameter(gl.MAX_TEXTURE_SIZE)<8192||(navigator.deviceMemory||(navigator.maxTouchPoints?2:8))<4)return;foto('rilievo-fine',texR,gl.R8,gl.RED).then(l=>{if(l){larga=l;sporco=true}})}
 export const dettaglio=()=>!!(alta&&acque&&(rilievo||LIEVE));

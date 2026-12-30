@@ -1371,7 +1371,6 @@
 >ARM|Prima di oggi lo fu anche Goris, fino al 1921.
 >AZE|Prima di oggi lo fu anche Gəncə, fino al 1918.
 >HUN|Prima di oggi lo fu anche Buda, fino al 1873.
->AUT|Prima di oggi lo fu anche Vienna, fino al 1918.
 >POL|Prima di oggi lo fu anche Łódź, fino al 1947.
 >UKR|Prima di oggi lo fu anche Chust, fino al 1939.
 >DNK|Prima di oggi lo fu anche Copenaghen, fino al 1814.

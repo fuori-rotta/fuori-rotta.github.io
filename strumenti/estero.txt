@@ -280,10 +280,6 @@
 >GRL|Ci stanno dentro circa 7 Italie.
 +DNK|GRL|Insieme ci stanno dentro circa 7 Italie.
 @mo-satellite
->HKG|Il primo è del 1990.
->BMU|Il primo è del 2000.
->JEY|Il primo è del 2013.
->MAC|Il primo è del 2023.
 @mo-cricket
 >HKG|
 @mo-oscarnomina
@@ -1357,7 +1353,6 @@
 >CUW|Ne risultano 2, tra cui Riechedly Bazoer e Tahith Chong.
 >NCL|Uno solo finora: Angelo Fulgini.
 @po-cogaga
->PRI|Una delle tappe fu San Juan.
 @po-nekrispy
 >HKG|
 @po-nebaskin
@@ -1398,7 +1393,6 @@
 >BMU|
 +GBR|BMU|
 @li-polenta
->VGB|
 @li-girevoli
 >NCL|
 +FRA|NCL|
@@ -1420,7 +1414,6 @@
 >NCL|
 +FRA|NCL|La sua barriera è tra le più lunghe del mondo.
 @l2-capvecchia
->PRI|
 @fl-piante
 >HKG|È il fiore di bauhinia, un'orchidea che cresce sugli alberi.
 >NFK|È il suo pino altissimo.
