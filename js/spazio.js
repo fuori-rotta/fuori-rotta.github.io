@@ -1,7 +1,7 @@
 // Il volo del giorno: i punti della sfida decidono fin dove arriva il razzo. Ogni giorno si riparte dalla Terra.
-import*as Volo from'./volo.js?v=100';
-import{SISTEMA,CIELO}from'../dati/tappe.js?v=100';
-import{RACCONTI,TIPI}from'../dati/racconti.js?v=100';
+import*as Volo from'./volo.js?v=101';
+import{SISTEMA,CIELO}from'../dati/tappe.js?v=101';
+import{RACCONTI,TIPI}from'../dati/racconti.js?v=101';
 const AL=9.461e12; // un anno luce in km
 // tutte le tappe: nome, "hai superato...", "sei arrivato...", distanza dalla Terra in km (per i pianeti: circa la più breve possibile), che posto è
 const POSTI={
@@ -93,14 +93,14 @@ const disegno=d=>`<svg viewBox="-4 -4 108 108" fill="none" stroke="${C}" stroke-
 const FOGLIO=['terra',...Object.keys(POSTI).slice(1)];
 // --g = quanto e' grande rispetto agli altri (taglia in volo.js); lo usano gli elenchi, non le medaglie
 export const misurata=(r,k)=>{const g=Volo.taglia(r,k);return g?`--g:${g.toFixed(3)};`:''};
-export const icona=id=>{if(id=='aerei')return'<i class="ritratto" style="--g:.32;background:url(img/volo/aereo.webp?v=100) center/contain no-repeat"></i>';const k=FOGLIO.indexOf(/^rampa|^casa/.test(id)?'terra':id);if(k>=0&&!/^(lente|proxima|kuiper)$/.test(id))return`<i class="ritratto" style="${misurata(FOGLIO[k])}background-position:${k%6*20}% ${(k/6|0)*100/3}%"></i>`;const t=/^([sc]\d|lente$|proxima$|kuiper$)/.test(id)&&tutte.find(t=>t.id==id);return t?`<i class="ritratto${t.r[0]=='c'?' luce':''}" style="${misurata(t.r,t.k)}background:url(img/${t.r}.webp?v=100) center/100%"></i>`:disegno(DISI[id])};
+export const icona=id=>{if(id=='aerei')return'<i class="ritratto" style="--g:.32;background:url(img/volo/aereo.webp?v=101) center/contain no-repeat"></i>';const k=FOGLIO.indexOf(/^rampa|^casa/.test(id)?'terra':id);if(k>=0&&!/^(lente|proxima|kuiper)$/.test(id))return`<i class="ritratto" style="${misurata(FOGLIO[k])}background-position:${k%6*20}% ${(k/6|0)*100/3}%"></i>`;const t=/^([sc]\d|lente$|proxima$|kuiper$)/.test(id)&&tutte.find(t=>t.id==id);return t?`<i class="ritratto${t.r[0]=='c'?' luce':''}" style="${misurata(t.r,t.k)}background:url(img/${t.r}.webp?v=101) center/100%"></i>`:disegno(DISI[id])};
 
 // --- il volo: la scena e' in volo.js, qui si dice solo da dove a dove ---
 const cielo=()=>document.getElementById('volo'),scritta=km=>x=>misura(km(x),3);
 export const ferma=()=>Volo.ferma(cielo());
 // il decollo dal paese scelto: ogni rarita' ha il suo posto dove il razzo si ferma. lancio: {l, voci, mondo, inquadra}
 export const FERMATE=[[AEREI.n,AEREI.a,'10 km',AEREI.t,'volo/aereo'],['Stazione Spaziale','alla Stazione Spaziale','400 km',POSTI.iss[4],'astri/iss'],
- ['Telescopio Hubble','al telescopio Hubble','500 km','Fotografa galassie lontanissime dal 1990, senza l\'aria a sfocare le immagini.','volo/hubble'],['Satelliti della TV','tra i satelliti della TV','36.000 km','Girano insieme alla Terra: per questo le parabole stanno ferme e puntano sempre lo stesso punto.','volo/satellite'],['Luna','sulla Luna','384.400 km',POSTI.luna[4],'astri/luna']];
+ ['Telescopio Hubble','al telescopio Hubble','500 km','Fotografa galassie lontanissime dal 1990, senza l\'aria a sfocare le immagini.','volo/hubble'],['Satelliti','tra i satelliti','36.000 km','Girano insieme alla Terra, quindi stanno sempre sopra lo stesso punto. Da lì guardano il meteo e ci mandano la tv.','volo/satellite'],['Luna','sulla Luna','384.400 km',POSTI.luna[4],'astri/luna']];
 const VICINO=['rampa','iss','hubble','satellite','luna'].map((id,i)=>({id,n:FERMATE[i][0]}));
 export const decolla=(area,arrivato,lancio)=>Volo.vola({V:cielo(),tappe:VICINO,da:0,fine:lancio.l||0,testo:()=>'',area,arrivato,lancio});
 // il viaggio finale: un volo solo e continuo, dalla Terra fino ai punti della giornata

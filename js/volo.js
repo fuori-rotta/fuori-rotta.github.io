@@ -1,7 +1,7 @@
 // Il volo del razzo in prospettiva: la telecamera segue il razzo, i mondi si avvicinano e scorrono di lato.
 // Misure: x = posizione sul percorso (5,5 = a meta' tra la quinta e la sesta tappa); le tappe stanno a distanza 1 l'una dall'altra lungo la profondita'.
-import*as S from'./suoni.js?v=100';
-import{ANELLI}from'../dati/anelli.js?v=100';
+import*as S from'./suoni.js?v=101';
+import{ANELLI}from'../dati/anelli.js?v=101';
 const Q=new URL(import.meta.url).search;
 // sciame di sassi sempre uguale: [immagine, x, y, z, raggio, rotazione]; al centro resta libera la strada del razzo
 const sciame=(n,seme,imm,rag)=>{let k=seme;const c=()=>(k=(k*16807)%2147483647)/2147483647;return Array.from({length:n},(_,i)=>{const l=i%2?1:-1;return[imm[i%imm.length],l*(.13+c()*.55),-.06+c()*.42,-.5+c()*1.0,rag*(.35+c()*1.1),c()*6.28]})};
@@ -131,8 +131,12 @@ const mat2 G2=mat2(.8,.6,-.6,.8);float nu(vec2 q){float v=0.,a=.52;for(int i=0;i
 void main(){vec2 q=p*vec2(1.9,1.)*1.7+uT;float n=nu(q),n2=nu(q+vec2(-.10,.13)),r=length(p),a=smoothstep(.40,.78,n+.40-r*.60)*smoothstep(1.,.72,r)*uF*smoothstep(1.002,.95,length(gl_FragCoord.xy-uG.xy)/uG.z);o=vec4(mix(vec3(.62,.74,.88),vec3(1.),clamp(.62+(n-n2)*2.6+(n-.5)*.7,0.,1.))*a,a);}`],
 scia:[VR,TESTA+`in vec2 p;out vec4 o;uniform vec2 uI;uniform float uF,uT;${RUMORE}
 void main(){vec2 q=vec2(p.x*uI.x-p.y*uI.y,p.x*uI.y+p.y*uI.x);float y=-q.y;if(y<.09||y>1.)discard;float w=.008+.022*y,x=abs(abs(q.x)-.043*(1.-y*.55))/w,a=exp(-x*x*1.6)*smoothstep(.09,.16,y)*smoothstep(1.,.35,y)*(.65+.6*(g(vec2(q.x*30.,(q.y-uT)*22.))-.3))*uF;o=vec4(vec3(1.)*a,a);}`],
+// il segnale di un satellite: archi sottili che scendono verso la Terra dentro un fascio che si allarga. uI = direzione, uT = tempo
+segnale:[VR,TESTA+`in vec2 p;out vec4 o;uniform vec2 uI;uniform float uF,uT,uB;void main(){vec2 q=vec2(p.x*uI.x+p.y*uI.y,p.y*uI.x-p.x*uI.y);float y=q.x*.5+.5,r=length(vec2(y,q.y*.5)),l=abs(q.y*.5)/max(y*.13+.004,.001),k=fract(r*uB-uT),w=smoothstep(.17,.04,abs(k-.5))*smoothstep(1.,.55,l);float a=(w*.50+.06*smoothstep(1.,.2,l))*smoothstep(.03,.14,r)*smoothstep(1.,.80,r)*uF;o=vec4(vec3(.50,.84,1.)*a,0.);}`],
 sbuffo:[VR,TESTA+`in vec2 p;out vec4 o;uniform float uF,uT;${RUMORE}
 void main(){float n=nube(p*1.7+uT),r=length(p),a=smoothstep(.95,.15,r+(n-.5)*.9)*uF;float l=smoothstep(-.6,.7,dot(p,vec2(-.7,.6))+(n-.5)*1.4);o=vec4(mix(vec3(.20,.27,.40),vec3(.74,.80,.88),l)*a,a);}`]};
+// i satelliti in fila sulla loro orbita: posto e grandezza di ognuno, dal piu' lontano al piu' vicino (in prova con ?satelliti)
+const FILA=[[-.335,.150,.030,.5],[-.262,.052,.038,-.35],[-.150,-.022,.049,.3],[.005,-.040,.066,-.2],[.170,.100,.125,-.1]],PROVA=/[?&]satelliti/.test(location.search);
 let lascia=null,gl,C,G,tex={},foto={},turno=0,rotto=false;
 // le immagini si scaricano mentre si gioca: al momento del volo sono gia' pronte
 const carica=n=>foto[n]??=new Promise((si,no)=>{const i=new Image;i.onload=()=>i.decode().then(()=>si(i),()=>si(i));i.onerror=()=>{delete foto[n];no(Error('immagine '+n))};i.src=(FUORI[n]||'img/'+(n.includes('/')?n:'volo/'+n)+'.webp')+Q});
@@ -221,7 +225,10 @@ export async function vola({V,tappe,da,fine,testo,area,arrivato,subito,durata,la
   u=usa('stelle');gl.uniform2f(u.uS,C.width,C.height);gl.uniform2f(u.uV,vx*d,vy*d);gl.uniform1f(u.uD,d);gl.uniform1f(u.uM,M*d);gl.uniform1f(u.uZ,cam*.9+s*.006);gl.uniform1f(u.uK,.002+Math.min(vel,2.4)*.085);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,420);
   const mondo=(o,X,Y,R)=>{const g=Math.max(o.forza?1.45:1.02,o.anello?o.anello[1]+.03:0);if(X+R*g<0||X-R*g>W||Y-R*g>H||Y+R*g<0)return;if(!tex[o.t])return;const u=usa('mondo'),an=o.anello&&tex.anelli?o.anello:[0,0,0,0];gl.uniform4f(u.uN,...an);gl.uniform1i(u.uT,0);gl.uniform1i(u.uI,1);if(an[3]){gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,tex.anelli);gl.activeTexture(gl.TEXTURE0)}gl.bindTexture(gl.TEXTURE_2D,tex[o.t]);gl.uniform1f(u.uB,g);gl.uniform1f(u.uR,R*d);gl.uniform1f(u.uW,tex[o.t].w);gl.uniform1f(u.uL,o.forza);gl.uniform3fv(u.uA,o.aria);gl.uniform4f(u.uG,o.da+s*o.giro,o.rilievo||0,Math.cos(o.asse),Math.sin(o.asse));riq(u,X,Y,R*g,R*g,d)};
   // la Terra resta sotto e affonda; tutto il resto viene incontro, dal piu' lontano al piu' vicino
-  const AE=tappe[1]?.id=='aerei',g=!AE?cam:cam<=1.667?.3*cam*cam:cam-.833,R0=M*(1.25-.30*liscia(0,1.3,g)),yT=vy+ah*(.40+.40*liscia(0,1.6,g)+.75*Math.max(0,g-1.1))+R0,xT=vx+M*(.10-.35*g);mondo(terra,xT,yT,R0);
+  const AE=tappe[1]?.id=='aerei',g=!AE?cam:cam<=1.667?.3*cam*cam:cam-.833,R0=M*(1.25-.30*liscia(0,1.3,g)),yT=vy+ah*(.40+.40*liscia(0,1.6,g)+.75*Math.max(0,g-1.1))+R0,xT=vx+M*(.10-.35*g);
+  // verso i satelliti la Terra si allontana davvero: diventa una palla intera, in basso a sinistra
+  const via=PROVA&&lancio,vk=via?liscia(1.95,2.92,cam):0,RT=via?Math.exp(mix(Math.log(M*1.0),Math.log(M*.21),vk))*(cam>3?Math.exp((3-cam)*.9):1):R0,XT=via?mix(xT,Math.max(RT*1.12,vx-M*.34*largo),vk):xT,YT=via?mix(Math.min(yT,vy+ah*.78+M),vy+ah*.60,vk)+Math.max(0,cam-3)*ah*.7:yT,kT=via?liscia(1.95,2.3,cam):0;
+  const tx=mix(xT,XT,kT),ty=mix(yT,YT,kT),tr=mix(R0,RT,kT);mondo(terra,tx,ty,tr);
   const dentro=(X,Y,R)=>X+R>0&&X-R<W&&Y+R>0&&Y-R<H,sprite=(n,X,Y,R,an,al,c)=>{if(!tex[n]||!dentro(X,Y,R*1.2))return;const u=usa('foto');gl.bindTexture(gl.TEXTURE_2D,tex[n]);gl.uniform4f(u.uI,Math.cos(an),Math.sin(an),al,1.2);gl.uniform3fv(u.uC,c);riq(u,X,Y,R*1.2,R*1.2,d)};
   const sasso=(n,X,Y,R,giro,c)=>{if(!dentro(X,Y,R*1.2))return;const u=usa('sasso'),v=SASSI[n];gl.uniform4f(u.uE,...v);gl.uniform1f(u.uK,giro);gl.uniform1f(u.uB,R*d);gl.uniform3fv(u.uC,c);riq(u,X,Y,R*1.12,R*1.12,d)};
   N.forEach(n=>n.style.opacity=0);
@@ -231,13 +238,16 @@ export async function vola({V,tappe,da,fine,testo,area,arrivato,subito,durata,la
    const n=N[0],lw=n.offsetWidth/2+12;n.style.opacity=liscia(.15,.6,cam)*liscia(1.75,1.3,cam);n.style.transform=`translate(${Math.max(lw,xT-M*.36)}px,${yT-R0*.90}px) translate(-50%,0)`}
   for(let i=Math.min(tappe.length-1,Math.ceil(cam)+3);i>0&&i>cam-1.6;i--){if(AE&&i==1)continue;const o=MONDI[tappe[i].id],z0=i-cam+DIETRO;if(!o)continue;
    if(o.pezzi){for(const[n,px,py,pz,pr,pa]of o.ordine??=[...o.pezzi].sort((a,b)=>b[3]-a[3])){const z=z0+pz;if(z<.05||z>2.6)continue;const f=M/z;const A=[vx+px*f*largo,vy+py*f,pr*f*liscia(2.6,1.9,z),pa+s*(pa>3?.22:-.17)];SASSI[n]?sasso(n,...A,o.tinta):sprite(n,A[0],A[1],A[2],pa+s*(pa>3?.12:-.09),1,o.tinta)}}
-   const z=z0;if(z<.045||z>2.6)continue;const f=M/z,X=vx+o.x*f*largo,Y=vy+o.y*f,R=(lancio&&o.vicino||o.r)*f*liscia(2.6,1.9,z),vic=liscia(.05,.22,z); // i mondi lontani spuntano piano
-   if(o.tipo=='foto')sprite(o.t,X,Y,R,o.ang+Math.sin(s*.25)*.05,o.alta,[1,1,1.02]);
+   const z=z0;if(z<.045||z>2.6)continue;const f=M/z,X=vx+o.x*f*largo,Y=vy+o.y*f,R=(lancio&&o.vicino||o.r)*f*(via&&tappe[i].id=='luna'?liscia(1.5,1.05,z):liscia(2.6,1.9,z)),vic=liscia(.05,.22,z); // i mondi lontani spuntano piano
+   if(via&&tappe[i].id=='satellite'){const F=liscia(.92,.60,z)*liscia(.30,.5,z),pos=FILA.map(([x,y,r,a],j)=>[vx+x*f*largo,vy+y*f+Math.sin(s*.7+j*2)*M*.004,r*f*liscia(2.6,1.9,z),a+Math.sin(s*.25+j)*.05]);
+    if(F>0)pos.forEach(([x,y,r],j)=>{const dx=tx-x,dy=ty-y,n=Math.hypot(dx,dy),l=n-tr*.96;if(l<20)return;const u=usa('segnale');gl.uniform2f(u.uI,dx/n,-dy/n);gl.uniform1f(u.uF,F*(.55+.1*j));gl.uniform1f(u.uT,s*.55+j*.37);gl.uniform1f(u.uB,l/(M*.085));riq(u,x+dx/n*l/2,y+dy/n*l/2,l/2,l/2,d)});
+    pos.forEach(([x,y,r,a])=>sprite(o.t,x,y,r,a,1,[1,1,1.02]))}
+   else if(o.tipo=='foto')sprite(o.t,X,Y,R,o.ang+Math.sin(s*.25)*.05,o.alta,[1,1,1.02]);
    else if(o.tipo=='luce'){if(tex[o.t]){const u=usa('luce'),an=Math.sin(s*.08)*.06;gl.bindTexture(gl.TEXTURE_2D,tex[o.t]);gl.uniform2f(u.uI,Math.cos(an),Math.sin(an));gl.uniform1f(u.uF,vic*liscia(2.6,1.7,z));riq(u,X,Y,R,R,d)}}
    else if(o.tipo=='stella'){const u=usa('stella');gl.uniform3fv(u.uC,o.c);gl.uniform1f(u.uK,o.nucleo||.26);gl.uniform1f(u.uT,s%1000);gl.uniform1f(u.uE,o.lente||0);gl.uniform1f(u.uF,vic);riq(u,X,Y,R,R,d)}
    else if(o.tipo=='bolla'){const u=usa('bolla');gl.uniform1f(u.uT,s%1000);gl.uniform1f(u.uF,liscia(.05,.3,z)*liscia(2.6,1.7,z));riq(u,X,Y,R,R,d)}
    else if(!o.pezzi)mondo(o,X,Y,R);
-   const n=N[i-1],h=o.h?o.h*f:o.alta?R*.62:R,lw=n.offsetWidth/2+12;n.style.opacity=(aperto?liscia(420,900,t-aperto):1)*liscia(1.75,1.3,z)*liscia(.24,.36,z)*(1-cor*.35);n.style.transform=`translate(${Math.max(lw,Math.min(W-lw,X))}px,${Y+h+10}px) translate(-50%,0) scale(${Math.max(.72,Math.min(1,.62/z))})`}
+   const n=N[i-1],sat=via&&tappe[i].id=='satellite',nx=sat?vx+FILA[4][0]*f*largo:X,ny=sat?vy+FILA[4][1]*f:Y,h=sat?FILA[4][2]*f*.62:o.h?o.h*f:o.alta?R*.62:R,lw=n.offsetWidth/2+12;n.style.opacity=(aperto?liscia(420,900,t-aperto):1)*(via&&tappe[i].id=='luna'?liscia(1.4,1.05,z):liscia(1.75,1.3,z))*liscia(.24,.36,z)*(1-cor*.35);n.style.transform=`translate(${Math.max(lw,Math.min(W-lw,nx))}px,${ny+h+10}px) translate(-50%,0) scale(${Math.max(.72,Math.min(1,.62/z))})`}
   if(visto>0&&t-visto<900){const w=(t-visto)/900,l=lancio.l,u=usa('alone');gl.uniform3fv(u.uC,esa(lancio.voci[l][2]));gl.uniform1f(u.uF,(1-w)*(.55+l*.12));gl.uniform1f(u.uW,.02+w*.95);riq(u,vx,vy+ah*.485,M*(.55+l*.07),M*(.55+l*.07),d)}
   const fr=x-Math.floor(x+1e-6),L=Math.max(84,Math.min(400,M*.32))*(1-.10*cor),tosse=fermo&&k<1?[.10,.42].reduce((p,c)=>p+Math.max(0,1-Math.abs(k-c)/.07),0):0,deriva=fermo?liscia(.5,1,k):0;
   const rx=vx+Math.sin(s*1.1)*M*.008+(fermo?deriva*M*.03:0)+tosse*Math.sin(s*60)*2.5,ry=vy+ah*(.485-.05*fr*q)-tosse*L*.10+deriva*L*.12+Math.sin(s*1.7)*M*.006-cor*M*.05,ro=Math.sin(s*.9)*1.2+deriva*9+tosse*Math.sin(s*50)*3;
