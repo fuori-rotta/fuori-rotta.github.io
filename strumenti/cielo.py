@@ -224,6 +224,8 @@ for k,q in QUOTE.items():
     # sette rotte: ogni famiglia e' distribuita in tutte, le famose per due terzi nella prima
     for i,t in enumerate(L): t['v']=(0 if i%3<2 else 1+i//3%6) if k=='famosa' else i%7
     fuori+=L;print(k,len(L))
+for t in fuori: # confrontato con Wikipedia: diametro all'equatore 35% piu' largo che ai poli
+    if t['n']=='Achernar': t['t']='Una stella azzurra nella costellazione dell\'Eridano: fa 1.100 volte la luce del Sole. Gira così in fretta che si è schiacciata: è larga un terzo più di quanto è alta.'
 fuori.sort(key=lambda t:(t['v'],t['d']));foto=[]
 for t in fuori:
     if t['r']=='buco': t['r']='centro'

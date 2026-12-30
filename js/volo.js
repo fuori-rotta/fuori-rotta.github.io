@@ -1,6 +1,7 @@
 // Il volo del razzo in prospettiva: la telecamera segue il razzo, i mondi si avvicinano e scorrono di lato.
 // Misure: x = posizione sul percorso (5,5 = a meta' tra la quinta e la sesta tappa); le tappe stanno a distanza 1 l'una dall'altra lungo la profondita'.
-import*as S from'./suoni.js?v=96';
+import*as S from'./suoni.js?v=97';
+import{ANELLI}from'../dati/anelli.js?v=97';
 const Q=new URL(import.meta.url).search;
 // sciame di sassi sempre uguale: [immagine, x, y, z, raggio, rotazione]; al centro resta libera la strada del razzo
 const sciame=(n,seme,imm,rag)=>{let k=seme;const c=()=>(k=(k*16807)%2147483647)/2147483647;return Array.from({length:n},(_,i)=>{const l=i%2?1:-1;return[imm[i%imm.length],l*(.13+c()*.55),-.06+c()*.42,-.5+c()*1.0,rag*(.35+c()*1.1),c()*6.28]})};
@@ -16,13 +17,13 @@ const MONDI={
  urano:{t:'urano',x:.22,y:.17,r:.175,aria:[.66,.95,1],forza:.5,giro:.03,da:0,asse:1.35,anello:[1.62,1.94,.26,.30]},
  nettuno:{t:'nettuno',x:-.215,y:.17,r:.173,aria:[.36,.58,1],forza:.65,giro:.07,da:.9,asse:.45},
  plutone:{t:'plutone',x:.17,y:.16,r:.095,aria:[.55,.72,1],forza:.28,giro:.04,da:.15,asse:.25,rilievo:1.6},
- kuiper:{tipo:'sciame',x:-.17,y:.16,r:.10,pezzi:[['arrokoth',-.17,.16,0,.10,.7],...sciame(18,313,['arrokoth','ida','bennu'],.026)],tinta:[.92,.95,1.06]},
+ kuiper:{t:'astri/kuiper',tipo:'foto',alta:1,x:-.17,y:.13,r:.25,h:.155,ang:0},
  eris:{t:'eris',x:.17,y:.16,r:.095,aria:[.8,.88,1],forza:.12,giro:.04,da:1,asse:.3,rilievo:2},
  eliopausa:{tipo:'bolla',x:0,y:.10,r:.52,h:.0001},
  voyager:{t:'voyager',tipo:'foto',alta:1,x:.18,y:.16,r:.13,h:.09,ang:.1},
  lente:{t:'astri/lente',tipo:'foto',alta:1,x:-.2,y:.15,r:.42,h:.31,ang:0},
  sedna:{t:'sedna',x:.16,y:.16,r:.08,aria:[1,.5,.34],forza:.16,giro:.04,da:2,asse:.2,rilievo:2},
- oort:{tipo:'sciame',x:-.18,y:.16,r:.05,pezzi:[['bennu',-.18,.16,0,.05,1],...sciame(30,911,['bennu','ida','arrokoth'],.018)],tinta:[.74,.94,1.25]},
+ oort:{tipo:'sciame',x:-.18,y:.16,r:.05,pezzi:[['bennu',-.18,.16,0,.05,1],...sciame(30,911,['bennu','ida','eros'],.018)],tinta:[.74,.94,1.25]},
  fuori:{tipo:'stella',x:.15,y:.15,r:.12,h:.05,c:[1,.90,.66],nucleo:.10},
  proxima:{t:'astri/proxima',tipo:'foto',alta:1,x:-.2,y:.16,r:.33,h:.25,ang:0},
  pleiadi:{t:'pleiadi',tipo:'luce',x:.17,y:.15,r:.30,h:.17},
@@ -36,14 +37,15 @@ const MONDI={
  satellite:{t:'satellite',tipo:'foto',alta:1,x:.21,y:.15,r:.18,h:.09,ang:-.1}};
 // Le grandezze (richiesta di Massimo: giuste tra loro). Il Sole e' 109 volte la Terra: a misura vera non si vedrebbe altro.
 // Una legge sola per tutti, (raggio / raggio del Sole) alla 0,2: chi e' piu' grande si vede sempre piu' grande, solo con meno distacco. Il disco del Sole vale 1
-const KM={terra:6371,luna:1737,marte:3390,giove:69911,saturno:38000,urano:25362,nettuno:24622,plutone:1188,eris:1163,sedna:500,mercurio:2440,venere:6052,sole:696e3,io:1822,europa:1561,titano:2575,encelado:252,tritone:1353,miranda:236,cerere:473,vesta:262,haumea:800,makemake:715,quaoar:555,gonggong:615,
+const KM={terra:6371,luna:1737,marte:3390,giove:69911,saturno:38000,urano:25362,nettuno:24622,plutone:1188,eris:1163,sedna:500,mercurio:2440,venere:6052,sole:696e3,io:1822,europa:1561,titano:2575,encelado:252,tritone:1353,miranda:236,cerere:473,vesta:262,haumea:800,makemake:715,quaoar:555,gonggong:615,farout:250,farfarout:200,arrokoth:18,
  'p-lava':8500,'p-oceano':12000,'p-roccia':7500,'p-ghiaccio':8000,'p-freddo':25e3,'p-caldo':9e4,'p-blu':25e3,'p-nettuno':27e3,'p-fasce':75e3,
  's-azzurra':12e5,'s-bianca':11e5,'s-gialla':7e5,'s-arancio':52e4,'s-rossa':16e4,proxima:107e3,'s-bruna':68e3,'s-gigante':21e5,nana:7e3}, // saturno: palla un po' ridotta, per far stare gli anelli
- DISCO={saturno:.435,urano:.508,nana:.34},OGGETTI=['iss','voyager','sonda'];
+ DISCO={saturno:.435,urano:.508,arrokoth:.6,quaoar:.44},OGGETTI=['iss','voyager','voyager2','sonda'];
 // larghezza dell'immagine img/astri/<nome>.webp quando il disco del Sole e' largo 1; niente per cinture, nebulose e galassie
-export const taglia=r=>{const n=r.replace('astri/','');return OGGETTI.includes(n)?.36:KM[n]?(KM[n]/696e3)**.2/(DISCO[n]||(/^(s-|sole|prox)/.test(n)?.72:.77)):0};
+// k = tipo di astro, per quelli che hanno un disegno tutto loro in img/mondi (strumenti/astri.cjs)
+export const taglia=(r,k)=>{const n=k||r.replace('astri/','');return OGGETTI.includes(n)?.36:KM[n]?(KM[n]/696e3)**.2/(k&&ANELLI.has(r.slice(6))?.44:DISCO[n]||(/^(s-|nana|sole|prox)/.test(n)?.72:.77)):0};
 // le tappe aggiunte (dati/tappe.js) non hanno una scena loro: si mostra la loro immagine, un po' a destra e un po' a sinistra
-const luogo=(t,i)=>{if(!t.id)return MONDI[t];if(MONDI[t.id]||!t.r)return MONDI[t.id];const g=taglia(t.r)*.34,r=g||(t.r[0]=='c'?.25:.19),h=g?g*.74:.14;return MONDI[t.id]={t:t.r,tipo:t.r[0]=='c'?'luce':'foto',alta:1,x:(i%2?-1:1)*Math.max(.16,h*.78),y:.16,r,h,ang:0}};
+const luogo=(t,i)=>{if(!t.id)return MONDI[t];if(MONDI[t.id]||!t.r)return MONDI[t.id];const g=taglia(t.r,t.k)*.34,r=g||(t.r[0]=='c'?.25:.19),h=g?g*.74:.14;return MONDI[t.id]={t:t.r,tipo:t.r[0]=='c'?'luce':'foto',alta:1,x:(i%2?-1:1)*Math.max(.16,h*.78),y:.16,r,h,ang:0}};
 // gli asteroidi sono disegnati dalla scheda grafica (shader sasso): proporzioni e seme di ognuno
 const SASSI={bennu:[1,.92,.96,3],eros:[1.5,.72,.76,11],ida:[1.42,.70,.62,23]};
 const immagini=o=>o.pezzi?[...new Set(o.pezzi.map(p=>p[0]))].filter(n=>!SASSI[n]):[o.t,o.anello&&'anelli'].filter(Boolean),FUORI={buco:'img/buco.webp'};

@@ -13,14 +13,14 @@ Miranda|su Miranda|2.61e9 km|miranda||Questa piccola luna di Urano ha una delle 
 Tritone|su Tritone|4.31e9 km|tritone||Gira intorno a Nettuno al contrario: forse arrivava da fuori ed è stata catturata.|Triton (moon)
 Cometa di Halley|al punto più lontano della cometa di Halley|5.25e9 km|cometa||Arriva fin quaggiù e poi torna indietro: la rivedremo dalla Terra nel 2061.|Halley's Comet
 Quaoar|su Quaoar|6.4e9 km|quaoar||Questo piccolo mondo ha un anello, e sta più lontano di quanto si credeva possibile.|50000 Quaoar
-Arrokoth|su Arrokoth|6.5e9 km|kuiper||Due sassi appoggiati l'uno all'altro: è l'oggetto più lontano mai visitato da una sonda, nel 2019.|486958 Arrokoth
+Arrokoth|su Arrokoth|6.5e9 km|arrokoth||Due sassi appoggiati l'uno all'altro: è l'oggetto più lontano mai visitato da una sonda, nel 2019.|486958 Arrokoth
 Haumea|su Haumea|7.5e9 km|haumea||Gira così in fretta, un giro ogni quattro ore, che ha preso la forma di un uovo.|Haumea
 Makemake|su Makemake|7.9e9 km|makemake||È stato scoperto poco dopo la Pasqua del 2005: porta il nome di un dio dell'Isola di Pasqua.|Makemake
 Gonggong|su Gonggong|1.33e10 km|gonggong||Il suo nome è stato scelto con un voto su internet: è un dio cinese dell'acqua.|225088 Gonggong
-Farout|su Farout|1.85e10 km|eris||Il nome vuol dire "lontanissimo": quando fu scoperto, nel 2018, era il più distante mai visto nel sistema solare.|2018 VG18
-Farfarout|su Farfarout|1.98e10 km|sedna||"Ancora più lontano": ha tolto il record a Farout pochi mesi dopo.|2018 AG37
+Farout|su Farout|1.85e10 km|farout||Il nome vuol dire "lontanissimo": quando fu scoperto, nel 2018, era il più distante mai visto nel sistema solare.|2018 VG18
+Farfarout|su Farfarout|1.98e10 km|farfarout||"Ancora più lontano": ha tolto il record a Farout pochi mesi dopo.|2018 AG37
 Pioneer 10|fino a Pioneer 10|2.12e10 km|sonda||Partita nel 1972, porta una targa con il disegno di un uomo e una donna. Non risponde più dal 2003.|Pioneer 10
-Voyager 2|fino a Voyager 2|2.16e10 km|voyager||È l'unica sonda ad aver visitato da vicino Urano e Nettuno.|Voyager 2
+Voyager 2|fino a Voyager 2|2.16e10 km|voyager2||È l'unica sonda ad aver visitato da vicino Urano e Nettuno.|Voyager 2
 Alfa Centauri A|ad Alfa Centauri A|4.344 al|s-gialla||È quasi una copia del Sole, e con la sua compagna B forma la terza stella più brillante del cielo.|Alpha Centauri
 Stella di Barnard|alla Stella di Barnard|5.96 al|s-rossa||È la stella che si sposta più in fretta nel nostro cielo.|Barnard's Star
 Luhman 16|a Luhman 16|6.5 al|s-bruna||Due nane brune, stelle mancate: troppo piccole per accendersi davvero.|Luhman 16

@@ -1,7 +1,7 @@
 // Il volo del giorno: i punti della sfida decidono fin dove arriva il razzo. Ogni giorno si riparte dalla Terra.
-import*as Volo from'./volo.js?v=96';
-import{SISTEMA,CIELO}from'../dati/tappe.js?v=96';
-import{RACCONTI,TIPI}from'../dati/racconti.js?v=96';
+import*as Volo from'./volo.js?v=97';
+import{SISTEMA,CIELO}from'../dati/tappe.js?v=97';
+import{RACCONTI,TIPI}from'../dati/racconti.js?v=97';
 const AL=9.461e12; // un anno luce in km
 // tutte le tappe: nome, "hai superato...", "sei arrivato...", distanza dalla Terra in km (per i pianeti: circa la più breve possibile), che posto è
 const POSTI={
@@ -38,7 +38,9 @@ export const TAPPE=Object.entries({rampa:0,aerei:40,iss:55,luna:100,marte:130,as
 // Poi ogni PASSO punti si raggiunge la tappa dopo, in ordine di distanza: con 300 punti al giorno, una al giorno per circa 6 anni.
 // Sette rotte: ognuna va dalle stelle vicine alle galassie piu' lontane, poi si torna sulla Terra e si riparte in un'altra direzione (altrimenti le galassie arriverebbero dopo anni di sole stelle)
 // Le tappe nuove stanno in dati/tappe.js (astri veri, da strumenti/cielo.py); r = immagine
-const PASSO=300,tutte=(()=>{const v=(l,k)=>l.map(([n,a,d,r,t,v],i)=>({id:k+i,v:v||0,n,a,d:k=='c'?d*AL:d,t,r:/^\d+$/.test(r)?'cielo/'+r:'astri/'+r}));
+// il nome del file di un astro disegnato: uguale a sigla in strumenti/astri.cjs
+const SUO=/^(s-|p-|nana|pulsar$|magnetar$|quasar$|centro$|prima$|resto$)/,sigla=n=>n.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\+/g,'p').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const PASSO=300,tutte=(()=>{const v=(l,k)=>l.map(([n,a,d,r,t,v],i)=>({id:k+i,v:v||0,n,a,d:k=='c'?d*AL:d,t,k:SUO.test(r)?r:'',r:/^\d+$/.test(r)?'cielo/'+r:SUO.test(r)?'mondi/'+sigla(n):'astri/'+r}));
  return[...Object.keys(POSTI).map(id=>({...posto1(id),r:'astri/'+(id=='rampa'?'terra':id),noto:1})),...v(SISTEMA,'s'),...v(CIELO,'c')].sort((a,b)=>(a.v||0)-(b.v||0)||a.d-b.d)})();
 const casa=v=>({id:'casa'+v,n:'Terra',a:'sulla Terra',d:0,r:'astri/terra',noto:1,v,t:`Di nuovo a casa, ma solo per un attimo: comincia la rotta numero ${v+1}, verso un'altra parte del cielo.`});
 export const LUNGO=tutte.flatMap((t,i)=>[...i&&(t.v||0)>(tutte[i-1].v||0)?[casa(t.v)]:[],t]).map(t=>({...t,q:t.d}));
@@ -49,8 +51,8 @@ export const CURVATURA=LUNGO.findIndex(t=>t.id=='voyager');
 const DISEGNI={'s-rossa':'rossa','s-bruna':'bruna','s-gigante':'gigante',nana:'nana',neutroni:'neutroni',centro:'buco',pulsar:'pulsar',magnetar:'magnetar',nanagal:'nanagal',resto:'resto',quasar:'quasar',croce:'quasar',prima:'prima',radio:'galassia',pleiadi:'aperto',orione:'nebulosa'},
  FOTO=[[/^Un ammasso di stelle|^Due famiglie/,'aperto'],[/^Una palla di|palla: è/,'globulare'],[/nebulosa planetaria/,'planetaria'],[/^Un ammasso con/,'ammgal'],[/a spirale/,'spirale'],[/ellittica/,'ellittica'],[/forma di lente/,'lente'],[/forma irregolare/,'irregolare']],
  NOMI={Iadi:'aperto',Presepe:'aperto','Ammasso di Ercole':'globulare','Nebulosa Elica':'planetaria','Nebulosa Anello':'planetaria','Nebulosa Farfalla':'planetaria','Nebulosa Velo':'resto','Nebulosa del Granchio':'resto','Pilastri della Creazione':'nebulosa','Quintetto di Stephan':'','Oggetto di Hoag':'galassia','HD 209458 b':'caldo','WASP-12b':'caldo','Centaurus A':'galassia'};
-function tipo(t){if(!/^c\d/.test(t.id)&&!['pleiadi','orione'].includes(t.id))return'';if(t.n in NOMI)return NOMI[t.n];const[k,r]=t.r.split('/');
- if(k=='tappe')return DISEGNI[r]||(/^s-/.test(r)?/gigante/.test(t.t)?'gigante':'stella':/^p-/.test(r)?/due soli/.test(t.t)?'due':'pianeta':'');
+function tipo(t){if(!/^c\d/.test(t.id)&&!['pleiadi','orione'].includes(t.id))return'';if(t.n in NOMI)return NOMI[t.n];const k=t.r.split('/')[0],r=t.k||t.r.slice(6);
+ if(k!='cielo')return DISEGNI[r]||(/^s-/.test(r)?/gigante/.test(t.t)?'gigante':'stella':/^p-/.test(r)?/due soli/.test(t.t)?'due':'pianeta':'');
  return FOTO.find(x=>x[0].test(t.t))?.[1]??(/^Nebulosa/.test(t.n)?'nebulosa':/^Ammasso/.test(t.n)?'ammgal':/^(Galassi|Girandola|M\d|NGC|IC|Grande Nube|Piccola Nube)/.test(t.n)?'galassia':'')}
 const interi=v=>v>=1e6?scala(v,'',2).replace(/ di $/,''):cifre(v,v<10?1:2),durata=s=>{const[u,uno,tanti]=UNITA.find(u=>s>=u[0]*.95)||UNITA[4],n=interi(s/u);return n+(/milion|miliard/.test(n)?' di ':' ')+(n=='1'?uno:tanti)};
 // tutto quello che serve a disegnare la scheda della tappa i di LUNGO. I numeri si calcolano dalla distanza; oltre 500 milioni di anni luce la luce ci ha messo meno degli anni luce (lo spazio si allarga), quindi si tace
@@ -90,8 +92,8 @@ const disegno=d=>`<svg viewBox="-4 -4 108 108" fill="none" stroke="${C}" stroke-
 // le 24 tappe principali stanno in una sola immagine piccola, le altre hanno la loro
 const FOGLIO=['terra',...Object.keys(POSTI).slice(1)];
 // --g = quanto e' grande rispetto agli altri (taglia in volo.js); lo usano gli elenchi, non le medaglie
-export const misurata=r=>{const g=Volo.taglia(r);return g?`--g:${g.toFixed(3)};`:''};
-export const icona=id=>{if(id=='aerei')return'<i class="ritratto" style="--g:.32;background:url(img/volo/aereo.webp?v=96) center/contain no-repeat"></i>';const k=FOGLIO.indexOf(/^rampa|^casa/.test(id)?'terra':id);if(k>=0&&!/^(lente|proxima)$/.test(id))return`<i class="ritratto" style="${misurata(FOGLIO[k])}background-position:${k%6*20}% ${(k/6|0)*100/3}%"></i>`;const t=/^([sc]\d|lente$|proxima$)/.test(id)&&tutte.find(t=>t.id==id);return t?`<i class="ritratto${t.r[0]=='c'?' luce':''}" style="${misurata(t.r)}background:url(img/${t.r}.webp?v=96) center/100%"></i>`:disegno(DISI[id])};
+export const misurata=(r,k)=>{const g=Volo.taglia(r,k);return g?`--g:${g.toFixed(3)};`:''};
+export const icona=id=>{if(id=='aerei')return'<i class="ritratto" style="--g:.32;background:url(img/volo/aereo.webp?v=97) center/contain no-repeat"></i>';const k=FOGLIO.indexOf(/^rampa|^casa/.test(id)?'terra':id);if(k>=0&&!/^(lente|proxima|kuiper)$/.test(id))return`<i class="ritratto" style="${misurata(FOGLIO[k])}background-position:${k%6*20}% ${(k/6|0)*100/3}%"></i>`;const t=/^([sc]\d|lente$|proxima$|kuiper$)/.test(id)&&tutte.find(t=>t.id==id);return t?`<i class="ritratto${t.r[0]=='c'?' luce':''}" style="${misurata(t.r,t.k)}background:url(img/${t.r}.webp?v=97) center/100%"></i>`:disegno(DISI[id])};
 
 // --- il volo: la scena e' in volo.js, qui si dice solo da dove a dove ---
 const cielo=()=>document.getElementById('volo'),scritta=km=>x=>misura(km(x),3);

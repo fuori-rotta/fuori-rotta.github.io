@@ -13,14 +13,14 @@ export const SISTEMA=[
 ["Tritone","su Tritone",4310000000.0,"tritone","Gira intorno a Nettuno al contrario: forse arrivava da fuori ed è stata catturata."],
 ["Cometa di Halley","al punto più lontano della cometa di Halley",5250000000.0,"cometa","Arriva fin quaggiù e poi torna indietro: la rivedremo dalla Terra nel 2061."],
 ["Quaoar","su Quaoar",6400000000.0,"quaoar","Questo piccolo mondo ha un anello, e sta più lontano di quanto si credeva possibile."],
-["Arrokoth","su Arrokoth",6500000000.0,"kuiper","Due sassi appoggiati l'uno all'altro: è l'oggetto più lontano mai visitato da una sonda, nel 2019."],
+["Arrokoth","su Arrokoth",6500000000.0,"arrokoth","Due sassi appoggiati l'uno all'altro: è l'oggetto più lontano mai visitato da una sonda, nel 2019."],
 ["Haumea","su Haumea",7500000000.0,"haumea","Gira così in fretta, un giro ogni quattro ore, che ha preso la forma di un uovo."],
 ["Makemake","su Makemake",7900000000.0,"makemake","È stato scoperto poco dopo la Pasqua del 2005: porta il nome di un dio dell'Isola di Pasqua."],
 ["Gonggong","su Gonggong",13300000000.0,"gonggong","Il suo nome è stato scelto con un voto su internet: è un dio cinese dell'acqua."],
-["Farout","su Farout",18500000000.0,"eris","Il nome vuol dire \"lontanissimo\": quando fu scoperto, nel 2018, era il più distante mai visto nel sistema solare."],
-["Farfarout","su Farfarout",19800000000.0,"sedna","\"Ancora più lontano\": ha tolto il record a Farout pochi mesi dopo."],
+["Farout","su Farout",18500000000.0,"farout","Il nome vuol dire \"lontanissimo\": quando fu scoperto, nel 2018, era il più distante mai visto nel sistema solare."],
+["Farfarout","su Farfarout",19800000000.0,"farfarout","\"Ancora più lontano\": ha tolto il record a Farout pochi mesi dopo."],
 ["Pioneer 10","fino a Pioneer 10",21200000000.0,"sonda","Partita nel 1972, porta una targa con il disegno di un uomo e una donna. Non risponde più dal 2003."],
-["Voyager 2","fino a Voyager 2",21600000000.0,"voyager","È l'unica sonda ad aver visitato da vicino Urano e Nettuno."]];
+["Voyager 2","fino a Voyager 2",21600000000.0,"voyager2","È l'unica sonda ad aver visitato da vicino Urano e Nettuno."]];
 export const CIELO=[
 ["Alfa Centauri A","ad Alfa Centauri A",4.344,"s-gialla","È quasi una copia del Sole, e con la sua compagna B forma la terza stella più brillante del cielo."],
 ["Stella di Barnard","alla Stella di Barnard",5.96,"s-rossa","È la stella che si sposta più in fretta nel nostro cielo."],
@@ -1895,7 +1895,7 @@ export const CIELO=[
 ["Meridiana","a Meridiana",125.3,"s-bianca","Una stella bianca nella costellazione della Corona Australe: fa 29 volte la luce del Sole.",6],
 ["HD 23472 e","al pianeta HD 23472 e",127.3,"p-roccia","È più piccolo della Terra. Fa parte di una famiglia di 5 pianeti.",6],
 ["Elnath","a Elnath",133.9,"s-azzurra","Una stella gigante azzurra nella costellazione del Toro: fa 320 volte la luce del Sole. Un messaggio radio partito oggi arriverebbe nel 2160.",6],
-["Achernar","ad Achernar",139.4,"s-azzurra","Una stella azzurra nella costellazione dell'Eridano: fa 1.100 volte la luce del Sole. La vediamo com'era intorno al 1887.",6],
+["Achernar","ad Achernar",139.4,"s-azzurra","Una stella azzurra nella costellazione dell'Eridano: fa 1.100 volte la luce del Sole. Gira così in fretta che si è schiacciata: è larga un terzo più di quanto è alta.",6],
 ["K2-3 d","al pianeta K2-3 d",143.7,"p-oceano","La temperatura stimata è di circa 32 gradi: niente male. Il suo anno dura 44,6 giorni.",6],
 ["Alrescha","ad Alrescha",150.6,"s-bianca","Una stella bianca nella costellazione dei Pesci: fa 55 volte la luce del Sole. La vediamo com'era intorno al 1875.",6],
 ["Merga","a Merga",159.8,"s-bianca","Una stella bianca nella costellazione del Boote: fa 10 volte la luce del Sole.",6],
