@@ -372,3 +372,788 @@ dove si incontrano cammelli|CHN MNG KAZ|È il cammello vero, con due gobbe, che 
 dove si incontrano cammelli|*|Quello con una gobba è il dromedario. Nella gobba non c'è acqua ma grasso: una riserva di energia. Può bere più di 100 litri in pochi minuti.
 dove a Natale è estate|*|La Terra è inclinata: a dicembre è l'emisfero sud a ricevere più sole. Più ci si allontana dall'equatore, più la differenza si sente.
 dove a Natale è estate|AUS NZL|La Terra è inclinata: a dicembre il sole batte di più sull'emisfero sud. Qui il pranzo di Natale si fa spesso in spiaggia o alla griglia.
+# v107: la cosa vera, paese per paese (al posto della spiegazione uguale per tutti)
+med|ITA|Ha quasi 8.000 km di coste, su tre lati e tante isole. I Romani chiamavano il Mediterraneo "Mare Nostrum", il nostro mare, perché ne possedevano tutte le sponde.
+med|ESP|Va dalla Costa Brava fino allo stretto di Gibilterra, dove finisce il Mediterraneo: lì, nel punto più stretto, l'Africa è ad appena 13 o 14 km.
+med|FRA|Marsiglia, il suo grande porto, è la città più antica di Francia: la fondarono coloni greci verso il 600 avanti Cristo.
+med|EGY|Alessandria d'Egitto la fondò Alessandro Magno nel 331 avanti Cristo. Il suo faro era una delle sette meraviglie del mondo antico.
+med|ISR|Tel Aviv, sulla spiaggia, è nata nel 1909 fuori dalle mura di Giaffa, che invece è un porto da migliaia di anni.
+med|ALB|Tra le sue coste e la Puglia ci sono poco più di 70 km di mare: è lo stretto di Otranto, la porta dell'Adriatico.
+med|GRC|Contando anche gli isolotti arriva a circa 6.000 isole, ma quelle abitate sono al massimo 227. La più grande è Creta.
+med|MLT|È un arcipelago proprio in mezzo al Mediterraneo. La capitale, La Valletta, nacque dopo il Grande Assedio del 1565, quando i Cavalieri respinsero gli ottomani.
+med|TUR|A Mira, sulla costa mediterranea, fu vescovo san Nicola: è il santo da cui è nato Babbo Natale.
+med|LBY|Con circa 1.770 km ha la costa mediterranea più lunga d'Africa. Sulla riva c'è ancora Leptis Magna, grande città romana dove nacque l'imperatore Settimio Severo.
+med|HRV|Ha più di mille isole, isolotti e scogli: solo una cinquantina sono abitati tutto l'anno. Le più grandi sono Cherso e Veglia.
+med|CYP|Secondo il mito, Afrodite, dea dell'amore, uscì qui dalla schiuma del mare. Vicino a Pafo c'è ancora il suo scoglio: Petra tou Romiou.
+med|DZA|Algeri la chiamano "la bianca", per le case chiare che si vedono dal mare. Il suo nome arabo vuol dire "le isole".
+med|MNE|Nelle Bocche di Cattaro il mare entra per 28 km tra montagne altissime: sembra un fiordo della Norvegia.
+med|TUN|Cartagine, la grande rivale di Roma, era qui. Le sue rovine sono sul mare, alla periferia di Tunisi.
+med|SYR|Vicino a Latakia c'era il porto di Ugarit: oltre 3.000 anni fa qui si scriveva già con un alfabeto di 30 segni.
+med|LBN|Era la terra dei Fenici, i grandi navigatori. Dal loro porto di Biblo, che vendeva papiro, viene la parola "Bibbia".
+nero|RUS|A Soci, sul Mar Nero, crescono le palme, ma nel 2014 ci si sono fatte le Olimpiadi invernali: le piste erano sulle montagne lì dietro.
+nero|UKR|Il suo grande porto è Odessa, fondata da Caterina la Grande nel 1794. La sua scalinata di 192 gradini è una scena famosa del cinema muto.
+nero|ROU|Il suo porto, Costanza, è l'antica Tomi: qui l'imperatore Augusto mandò in esilio il poeta Ovidio, che non tornò mai più a Roma.
+nero|TUR|A Istanbul c'è il Bosforo, l'unica uscita del Mar Nero. Nel punto più stretto è largo circa 700 metri: di qua è Europa, di là è Asia.
+nero|GEO|Era la Colchide degli antichi Greci: secondo il mito Giasone e gli Argonauti vennero qui a prendere il vello d'oro.
+nero|BGR|A Varna, vicino alla spiaggia, è stato trovato l'oro lavorato più antico del mondo: ha più di 6.000 anni.
+baltico|RUS|San Pietroburgo la fece costruire Pietro il Grande nel 1703, per avere un porto sul Baltico. Fu la capitale per circa due secoli.
+baltico|DEU|Lubecca era una delle città più ricche della Lega Anseatica, i mercanti che dominavano il Baltico. Oggi è famosa per il marzapane.
+baltico|POL|A Danzica, nei cantieri navali, nel 1980 nacque Solidarność: il sindacato di Lech Wałęsa che aiutò a far cadere il comunismo.
+baltico|FIN|Davanti a Turku il mare è pieno di isole: contando anche gli scogli sono circa 50.000. È forse l'arcipelago più affollato del mondo.
+baltico|SWE|Stoccolma è costruita su 14 isole. Nel suo porto la nave da guerra Vasa affondò nel 1628, al primo viaggio: oggi è intera in un museo.
+baltico|DNK|Ha in mano le porte del Baltico: per oltre 400 anni, a Elsinore, le navi straniere dovevano fermarsi e pagare il pedaggio.
+baltico|EST|Ha più di duemila isole. Sulla più grande, Saaremaa, ci sono i crateri di un meteorite caduto migliaia di anni fa.
+baltico|LTU|La Penisola di Neringa è una striscia di dune lunga 98 km tra il mare e una laguna: metà è lituana, metà russa.
+baltico|LVA|A Jūrmala c'è una spiaggia di sabbia bianca lunga 33 km. Ai tempi dell'Unione Sovietica ci andavano in vacanza i capi del partito.
+rosso|EGY|Qui il canale di Suez, aperto nel 1869, unisce il Mar Rosso al Mediterraneo. È lungo 193 km e non ha neanche una chiusa.
+rosso|SAU|Gedda è da secoli il porto dei pellegrini che vanno alla Mecca. Sul mare ha la fontana più alta del mondo: il getto supera i 250 metri.
+rosso|ERI|Davanti a Massaua ci sono le isole Dahlak, quasi tutte disabitate: già i Romani conoscevano le loro perle.
+rosso|YEM|Dal suo porto di Mokha partiva il caffè per l'Europa: è da quel nome che viene la nostra "moka".
+rosso|SDN|Il vecchio porto di Suakin era costruito con blocchi di corallo. Oggi è una città fantasma, su un'isoletta rotonda.
+golfo|IRN|La sua isola di Hormuz ha una terra rossa così ricca di minerali che gli abitanti la usano per dipingere e perfino in cucina.
+golfo|ARE|Dubai si è allungata dentro il mare con isole artificiali: Palm Jumeirah, vista dall'alto, ha la forma di una palma.
+golfo|SAU|In questo mare ha Safaniya, il più grande giacimento di petrolio sott'acqua del mondo.
+golfo|IRQ|Ci arriva con appena 58 km di costa. È lì che finiscono, uniti in un solo fiume, il Tigri e l'Eufrate.
+golfo|QAT|È una penisola che spunta nel Golfo. Sotto il suo mare c'è il giacimento di gas più grande del mondo, diviso con l'Iran.
+golfo|KWT|Il nome vuol dire "piccola fortezza". Prima del petrolio viveva di perle: ogni stagione partivano centinaia di barche di pescatori.
+golfo|BHR|Il nome vuol dire "due mari". È un gruppo di isole, unito all'Arabia Saudita da una strada sul mare lunga 25 km.
+caspio|RUS|Qui sfocia il Volga, il fiume più lungo d'Europa: porta al Caspio circa l'80% dell'acqua dolce che riceve.
+caspio|IRN|Qui l'Iran non è un deserto: la costa è verde e piovosa. Le sue foreste antichissime, dette ircane, sono patrimonio UNESCO dal 2019.
+caspio|KAZ|Sotto questo tratto di mare c'è Kashagan, trovato nel 2000: è tra le più grandi scoperte di petrolio degli ultimi decenni.
+caspio|AZE|La sua capitale, Baku, è sulla riva del Caspio e sta 28 metri sotto il livello del mare: nessuna capitale è più in basso.
+caspio|TKM|Una sua laguna, il Kara-Bogaz-Gol, è tra le acque più salate del mondo: il mare ci entra e nel deserto evapora.
+adriatico|ITA|Venezia è costruita su 118 isolette. Ogni anno il doge "sposava" l'Adriatico lasciando cadere un anello nell'acqua.
+adriatico|ALB|Da Durazzo, il suo porto, partiva la via Egnazia: la strada con cui i Romani sbarcati dall'Italia arrivavano fino a Bisanzio.
+adriatico|SVN|Ha circa 47 km di costa. A Pirano, che fu veneziana, nacque il violinista Giuseppe Tartini: la piazza principale porta il suo nome.
+adriatico|HRV|Dubrovnik, l'antica Ragusa, è stata per secoli una repubblica indipendente: vietò il commercio di schiavi già nel 1416.
+adriatico|BIH|Ha solo una ventina di km di costa, a Neum, e tagliano in due la Croazia. Dal 2022 i croati li aggirano con un ponte lungo 2,4 km.
+adriatico|MNE|L'isolotto di Santo Stefano era un villaggio di pescatori fortificato: negli anni Cinquanta è diventato un albergo di lusso.
+nordmare|FRA|È la costa di Dunkerque: nel 1940 da queste spiagge oltre 338.000 soldati alleati scapparono in nave, in pochi giorni.
+nordmare|GBR|Su una sua spiaggia, a Happisburgh, il mare ha scoperto impronte umane di oltre 800.000 anni fa: le più antiche fuori dall'Africa.
+nordmare|DEU|Qui, con la bassa marea, il fondo resta scoperto per chilometri: si cammina nel fango fino alle isole. È il Mare dei Wadden, patrimonio UNESCO.
+nordmare|NLD|Circa un quarto del paese è sotto il livello del mare. Dopo l'alluvione del 1953 lo protegge un enorme sistema di dighe e barriere.
+nordmare|BEL|Ha solo 67 km di costa, e un tram li percorre tutti, da un confine all'altro: è una delle linee di tram più lunghe del mondo.
+nordmare|NOR|Nel 1969 ci trovò il petrolio, a Ekofisk. I guadagni finiscono in un fondo per le generazioni future: è il più ricco del mondo.
+nordmare|DNK|Nel 2002 costruì qui Horns Rev, il primo grande parco eolico in mare aperto del mondo.
+guinea|NGA|Qui il fiume Niger finisce in un delta enorme. Lagos, sulla costa, deve il nome ai portoghesi: significa "laghi". È tra le città più popolose dell'Africa.
+atlaf|NGA|Qui il fiume Niger finisce in un delta enorme. Lagos, sulla costa, deve il nome ai portoghesi: significa "laghi". È tra le città più popolose dell'Africa.
+guinea|CIV|I mercanti europei chiamavano questa costa con il nome di quello che compravano: l'avorio, le zanne degli elefanti. Oggi vende soprattutto cacao.
+atlaf|CIV|I mercanti europei chiamavano questa costa con il nome di quello che compravano: l'avorio, le zanne degli elefanti. Oggi vende soprattutto cacao.
+guinea|CMR|Nel 1472 i portoghesi trovarono la foce di un fiume piena di gamberetti e la chiamarono Rio dos Camarões: da lì viene il nome del paese.
+atlaf|CMR|Nel 1472 i portoghesi trovarono la foce di un fiume piena di gamberetti e la chiamarono Rio dos Camarões: da lì viene il nome del paese.
+guinea|GHA|A Elmina i portoghesi costruirono nel 1482 un castello, il primo degli europei su questa costa. Cercavano oro: poi divenne una prigione di schiavi.
+atlaf|GHA|A Elmina i portoghesi costruirono nel 1482 un castello, il primo degli europei su questa costa. Cercavano oro: poi divenne una prigione di schiavi.
+guinea|LBR|Dal 1822 ci sbarcarono neri liberi arrivati dagli Stati Uniti, che fondarono lo stato. La capitale, Monrovia, prende il nome dal presidente americano Monroe.
+atlaf|LBR|Dal 1822 ci sbarcarono neri liberi arrivati dagli Stati Uniti, che fondarono lo stato. La capitale, Monrovia, prende il nome dal presidente americano Monroe.
+guinea|GNQ|Malabo sta su un'isola vulcanica, Bioko, davanti al Camerun: il resto del paese è più a sud, sulla terraferma, a centinaia di km.
+atlaf|GNQ|Malabo sta su un'isola vulcanica, Bioko, davanti al Camerun: il resto del paese è più a sud, sulla terraferma, a centinaia di km.
+guinea|BEN|A Ouidah, sulla spiaggia, c'è la Porta del Non Ritorno: ricorda le persone imbarcate da qui come schiave. Era uno dei porti più attivi della tratta.
+atlaf|BEN|A Ouidah, sulla spiaggia, c'è la Porta del Non Ritorno: ricorda le persone imbarcate da qui come schiave. Era uno dei porti più attivi della tratta.
+guinea|TGO|Ha appena 56 km di costa, tra le più corte dell'Africa. La capitale, Lomé, è sul mare e attaccata al confine con il Ghana.
+atlaf|TGO|Ha appena 56 km di costa, tra le più corte dell'Africa. La capitale, Lomé, è sul mare e attaccata al confine con il Ghana.
+guinea|GAB|Nel parco di Loango gli elefanti e gli ippopotami arrivano fin sulla spiaggia, e qualche ippopotamo entra tra le onde.
+atlaf|GAB|Nel parco di Loango gli elefanti e gli ippopotami arrivano fin sulla spiaggia, e qualche ippopotamo entra tra le onde.
+guinea|STP|Le isole erano deserte quando arrivarono i portoghesi, verso il 1470. All'inizio del Novecento erano il primo produttore di cacao del mondo.
+atlaf|STP|Le isole erano deserte quando arrivarono i portoghesi, verso il 1470. All'inizio del Novecento erano il primo produttore di cacao del mondo.
+atlaf|MAR|A Casablanca la moschea di Hassan II è costruita in parte sopra l'oceano. Il suo minareto è alto 210 metri, come un grattacielo.
+atlaf|ZAF|Davanti a Città del Capo c'è Robben Island: su quest'isola Nelson Mandela passò in prigione 18 dei suoi 27 anni di carcere.
+atlaf|CPV|Sono dieci isole vulcaniche in mezzo all'Atlantico, a circa 600 km dall'Africa. Erano disabitate fino all'arrivo dei portoghesi, nel Quattrocento.
+atlaf|COD|È il secondo paese più grande d'Africa, ma tocca l'oceano con appena una quarantina di km: lì sbocca il fiume Congo.
+atlaf|SEN|Dakar è sulla penisola di Capo Verde, il punto più a ovest dell'Africa continentale. Fino al 2007 qui finiva la corsa Parigi-Dakar.
+atlaf|MRT|A Nouadhibou arriva dal deserto uno dei treni più lunghi del mondo: fino a 3 km di vagoni carichi di ferro.
+atlaf|AGO|Luanda, la capitale sul mare, la fondarono i portoghesi nel 1576. Da questa costa partirono moltissimi schiavi per il Brasile.
+atlaf|NAM|È la Costa degli Scheletri: nebbia, onde e deserto. Il nome viene dalle ossa di balena sulla spiaggia, ma ci sono anche i relitti delle navi.
+atlaf|GIN|La capitale, Conakry, è nata su un'isoletta, Tombo, poi unita alla terraferma da una strada sul mare. Oggi si allunga su una penisola strettissima.
+atlaf|SLE|La capitale si chiama Freetown, "città libera": la fondarono nel 1792 ex schiavi arrivati dall'America.
+atlaf|GMB|Ha solo 80 km di costa, attorno alla foce del fiume. Un'isoletta porta il nome di Kunta Kinteh, lo schiavo del romanzo "Radici".
+atlaf|COG|Il suo porto è Pointe-Noire. Per costruire la ferrovia che lo unisce a Brazzaville, finita nel 1934, morirono più di 17.000 operai.
+atlaf|GNB|Davanti alla costa ci sono le 88 isole Bijagós: in una di queste, Orango, gli ippopotami vivono anche nell'acqua salata.
+indaf|ZAF|Tra maggio e luglio passa qui la "sardine run": miliardi di sardine risalgono la costa, inseguite da delfini, squali, balene e uccelli.
+indaf|MUS|Era la casa del dodo, l'uccello che non sapeva volare. Gli olandesi arrivarono nel 1598: in meno di un secolo era estinto.
+indaf|KEN|A Mombasa c'è Fort Jesus, costruito dai portoghesi alla fine del Cinquecento. Lo disegnò un italiano, e visto dall'alto ha la forma di un uomo.
+indaf|TZA|Zanzibar, l'isola delle spezie, è sua. Per anni fu il primo produttore di chiodi di garofano del mondo. Ci è nato Freddie Mercury.
+indaf|SYC|Sull'atollo di Aldabra vivono circa 100.000 tartarughe giganti: molte di più che alle Galápagos.
+indaf|MDG|Si staccò dall'India circa 90 milioni di anni fa. Da allora la natura ha fatto da sola: quasi tutti i suoi animali e le sue piante vivono solo qui.
+indaf|SOM|Ha più di 3.000 km di costa: nessun paese dell'Africa continentale ne ha così tanta.
+indaf|MOZ|Prende il nome da un'isoletta, l'Isola di Mozambico, scalo di mercanti arabi prima di Vasco da Gama. Fu la capitale fino al 1898.
+indaf|DJI|Nel golfo di Tagiura, da novembre a gennaio, si può nuotare accanto agli squali balena, i pesci più grandi del mondo.
+indaf|COM|Nelle sue acque vive il celacanto: tutti lo credevano estinto dal tempo dei dinosauri, finché nel 1938 un pescatore ne tirò su uno in Sudafrica.
+cinese|CHN|Ha un'isola tropicale, Hainan, tutta spiagge e palme. Da lì, a Wenchang, partono anche i razzi per lo spazio.
+cinese|IDN|Le sue isole Natuna sono in questo mare. Nel 2017 ha cambiato nome a quel tratto: per l'Indonesia ora si chiama Mare di Natuna Settentrionale.
+cinese|SGP|È il passaggio obbligato tra Asia ed Europa: il suo porto è il secondo del mondo per numero di container.
+cinese|THA|Il suo golfo è un braccio di questo mare. Sull'isola di Koh Phangan, a ogni luna piena, migliaia di turisti ballano fino all'alba sulla spiaggia.
+cinese|VNM|Più a nord c'è la baia di Ha Long, con quasi duemila isolotti di roccia a picco. Il nome vuol dire "dove il drago scende in mare".
+cinese|TWN|Occupa l'isolotto di Itu Aba, la più grande isola naturale delle Spratly: ci sono una pista per aerei e un faro, ma lo vogliono anche i vicini.
+cinese|PHL|Nel 2016 un tribunale internazionale gli ha dato ragione contro la Cina, che vuole quasi tutto questo mare. Pechino non ha accettato la sentenza.
+cinese|KHM|Sihanoukville è il suo unico porto per le grandi navi: fu costruito negli anni Cinquanta e porta il nome del re Sihanouk.
+cinese|BRN|Nel 1929 si trovò il petrolio a Seria, proprio sulla costa: un monumento ricorda il miliardesimo barile. Da allora il paese è ricchissimo.
+cinese|MYS|Sta sulle due sponde: metà paese è sulla penisola di Malacca, metà sull'isola del Borneo, con questo mare in mezzo.
+pacam|USA|San Francisco è la porta del Pacifico: il Golden Gate, aperto nel 1937, all'epoca era il ponte sospeso più lungo del mondo.
+pacam|CAN|Vancouver è il suo grande porto sul Pacifico: ci arrivò nel 1887 la ferrovia che attraversava tutto il paese, da un oceano all'altro.
+pacam|MEX|Ad Acapulco, dagli anni Trenta, i tuffatori si lanciano dalla scogliera della Quebrada: devono aspettare l'onda giusta.
+pacam|PER|Qui passa la corrente di Humboldt, fredda e piena di vita: in questo mare si pescano enormi quantità di acciughe.
+pacam|CHL|Ha avuto il terremoto più forte mai misurato: magnitudo 9,5, nel 1960 a Valdivia. L'onda attraversò il Pacifico fino al Giappone.
+pacam|COL|È l'unico paese del Sudamerica con le coste su due oceani. Sul Pacifico ha Malpelo, un isolotto sperduto dove girano branchi di squali martello.
+pacam|CRI|È sua l'Isola del Cocco, sperduta nell'oceano a 550 km dalla costa. Per secoli i cacciatori di tesori ci hanno cercato l'oro dei pirati.
+pacam|SLV|È l'unico paese dell'America centrale senza una costa sui Caraibi: ha solo il Pacifico. Le sue onde attirano i surfisti di tutto il mondo.
+pacam|ECU|Le Galápagos sono sue. Darwin ci arrivò nel 1835: gli animali diversi da un'isola all'altra lo aiutarono a capire l'evoluzione.
+pacam|PAN|Fu proprio qui, nel 1513, che Balboa vide il Pacifico: era il primo europeo a guardarlo dalle Americhe. Lo chiamò Mare del Sud.
+pacam|GTM|Le sue spiagge sul Pacifico sono scure, perché la sabbia viene dai vulcani: il paese ne ha 37, e quattro sono attivi.
+pacam|NIC|Al tempo della corsa all'oro si passava di qui per andare da New York a San Francisco: fiume, lago, un tratto a cavallo e poi la nave.
+pacam|HND|Ci arriva solo dal golfo di Fonseca, che divide con El Salvador e Nicaragua. L'isola del Tigre, lì in mezzo, è un vulcano a cono perfetto.
+marcaraibi|USA|Ci arriva con Porto Rico e con le Isole Vergini americane, comprate dalla Danimarca nel 1917 per 25 milioni di dollari in oro.
+marcaraibi|FRA|Ci arriva con Guadalupa e Martinica, che sono Francia a tutti gli effetti. In Martinica nacque Giuseppina, la moglie di Napoleone.
+marcaraibi|GBR|Ci arriva con isole come le Cayman, Anguilla, Montserrat. Nel 1997 un vulcano ha sepolto la capitale di Montserrat, Plymouth: oggi è una città fantasma.
+marcaraibi|NLD|Ci arriva con sei isole, tra cui Curaçao e Aruba. A Sint Maarten gli aerei atterrano passando pochi metri sopra la testa dei bagnanti.
+marcaraibi|MEX|Cancún nel 1970 aveva appena tre abitanti, che badavano a una piantagione di cocco: poi il governo decise di farne una città per turisti.
+marcaraibi|CUB|È l'isola più grande dei Caraibi. Nella Baia dei Porci, sulla costa sud, nel 1961 fallì uno sbarco organizzato dagli americani contro Fidel Castro.
+marcaraibi|HTI|Colombo ci perse la nave: la Santa María si incagliò qui la notte di Natale del 1492. Con il legno fecero il primo forte europeo.
+marcaraibi|COL|Davanti a Cartagena, nel 1708, affondò il galeone San José carico di oro e argento. L'hanno ritrovato nel 2015: il tesoro vale miliardi.
+marcaraibi|VEN|Los Roques, davanti alla costa, è un arcipelago di circa 350 isolotti di sabbia bianca attorno a una laguna: è parco nazionale dal 1972.
+marcaraibi|DOM|Santo Domingo, sul mare, è la più antica città europea delle Americhe: la fondò Bartolomeo Colombo, il fratello di Cristoforo.
+marcaraibi|CRI|Sulla spiaggia di Tortuguero migliaia di tartarughe verdi vengono ogni anno a deporre le uova. Il paese si raggiunge solo in barca o in aereo.
+marcaraibi|JAM|Port Royal era il covo dei pirati e la città più "malvagia" della Terra: nel 1692 un terremoto la fece sprofondare in mare.
+marcaraibi|PAN|Davanti a Portobelo, nel 1596, il corsaro Francis Drake fu sepolto in mare con l'armatura addosso, in una bara di piombo. La cercano ancora.
+marcaraibi|TTO|Qui, con i bidoni vuoti del petrolio, è nato lo steelpan: uno dei pochissimi strumenti inventati nel Novecento. È il suono del suo Carnevale.
+marcaraibi|GTM|Il suo pezzetto di Caraibi è Livingston, dove si arriva solo in barca. Ci vivono i Garifuna, discendenti di africani e di indigeni caribi.
+marcaraibi|BRB|È la più a est delle isole caraibiche. Qui si fa rum da secoli: la distilleria Mount Gay ha documenti del 1703, tra le più antiche al mondo.
+marcaraibi|NIC|È la Costa dei Mosquito, dal nome di un popolo indigeno. Fu a lungo sotto la protezione inglese: ancora oggi molti parlano un creolo inglese.
+marcaraibi|HND|L'isola di Roatán sta sulla barriera corallina mesoamericana, la più grande dopo quella australiana: è uno dei posti preferiti dai sub.
+marcaraibi|BLZ|In mezzo alla barriera corallina c'è il Grande Buco Blu: un cerchio perfetto largo circa 300 metri e profondo 124.
+marcaraibi|KNA|Sull'isola di Nevis nacque Alexander Hamilton, uno dei padri degli Stati Uniti: è l'uomo sulla banconota da 10 dollari.
+marcaraibi|GRD|Sul fondale, dal 2006, c'è il primo parco di sculture sott'acqua del mondo: statue di persone su cui crescono i coralli.
+marcaraibi|ATG|Qui l'ammiraglio Nelson, da giovane, comandò la base navale inglese: il cantiere porta il suo nome ed è patrimonio UNESCO.
+marcaraibi|DMA|Nelle sue acque i capodogli vivono tutto l'anno: è uno dei pochi posti dove si vedono in ogni stagione.
+marcaraibi|VCT|Qui, nel 2002, girarono "La maledizione della prima luna": il porto dei pirati del film, con Johnny Depp, era in una sua baia.
+marcaraibi|LCA|I suoi Piton sono due montagne appuntite che escono dritte dal mare. Francesi e inglesi combatterono 14 volte per avere l'isola.
+danubio|DEU|Il Danubio nasce qui, nella Foresta Nera. Bagna Ulma, la città dove nel 1879 è nato Albert Einstein.
+danubio|AUT|Attraversa Vienna. Nel 1867 Johann Strauss gli dedicò "Sul bel Danubio blu": gli austriaci lo ballano a ogni Capodanno, appena passata mezzanotte.
+danubio|SRB|Belgrado è nata dove la Sava entra nel Danubio. Più a valle, a Lepenski Vir, circa 8.000 anni fa si scolpivano facce mezze umane e mezze pesce.
+danubio|UKR|Nel suo pezzo di delta c'è Vylkove, la "Venezia ucraina": al posto di molte strade ci sono i canali.
+danubio|ROU|Dopo quasi 2.900 km il Danubio finisce qui, in un delta pieno di uccelli. Alle Porte di Ferro c'è il volto di re Decebalo scolpito nella roccia, alto 55 metri.
+danubio|HUN|Buda sta sulla riva alta, Pest su quella piatta: le due città, con Óbuda, sono diventate Budapest solo nel 1873.
+danubio|BGR|Il Danubio fa quasi tutto il suo confine con la Romania, per circa 470 km: in mezzo ci sono solo due ponti.
+danubio|HRV|Sul Danubio c'è Vukovar, assediata per 87 giorni nel 1991. La sua torre dell'acqua, piena di buchi, è rimasta così come monumento.
+danubio|SVK|Bratislava, sul Danubio, è l'unica capitale del mondo che confina con due paesi stranieri. Vienna è a una sessantina di km.
+reno|FRA|Fa da confine con la Germania. A Strasburgo un ponte pedonale lo attraversa: si va a piedi da un paese all'altro.
+reno|DEU|Lungo il suo tratto più stretto c'è la rupe di Loreley: la leggenda parla di una ragazza che, cantando, faceva naufragare i barcaioli.
+reno|CHE|Nasce sulle sue Alpi. Vicino a Sciaffusa fa le cascate più potenti d'Europa: larghe 150 metri e alte 23.
+reno|AUT|Passa solo dal Vorarlberg, all'estremo ovest: per un tratto fa da confine con la Svizzera, poi entra nel lago di Costanza.
+reno|NLD|Qui il Reno si divide in tanti rami e arriva al mare. Alla foce c'è Rotterdam, il porto più grande d'Europa.
+reno|LIE|Il Reno fa tutto il confine con la Svizzera, per meno di 30 km. La capitale, Vaduz, è a due passi dalla riva.
+mekong|CHN|Nasce sull'altopiano del Tibet e qui si chiama Lancang, "fiume turbolento". La Cina ci ha costruito una fila di grandi dighe.
+mekong|THA|Fa da confine con il Laos. A Sop Ruak c'è il Triangolo d'Oro: Thailandia, Laos e Birmania si toccano in mezzo al fiume.
+mekong|VNM|Qui finisce il viaggio: il delta si chiama "Nove draghi", per i suoi rami. Si fa il mercato direttamente sulle barche.
+mekong|MMR|Lo tocca solo ai margini: per circa 200 km il Mekong fa da confine con il Laos, nella zona del Triangolo d'Oro.
+mekong|KHM|Il suo affluente, il Tonlé Sap, ogni anno cambia verso: con le piogge il Mekong lo spinge all'indietro e il lago diventa anche cinque volte più grande.
+mekong|LAO|Lo attraversa da nord a sud e bagna la capitale, Vientiane. Al confine con la Cambogia fa le cascate di Khone, larghe quasi 11 km.
+niger|NGA|Finisce qui, in un delta grande quasi quanto tre Sicilie, pieno di petrolio. Dal fiume la Nigeria ha preso il nome.
+niger|GIN|Nasce qui, a soli 240 km dall'Atlantico, ma gli gira le spalle: farà un giro di oltre 4.000 km prima di arrivare al mare.
+niger|MLI|Attraversa il paese e arriva fino alle porte del deserto, vicino a Timbuctù. In mezzo forma un delta interno, dove d'inverno arrivano milioni di uccelli.
+niger|NER|Gli dà il nome e bagna la capitale, Niamey. Poco lontano, a Kouré, vivono le ultime giraffe selvatiche dell'Africa occidentale.
+niger|BEN|Il fiume fa da confine con il Niger. I due paesi litigavano per l'isola di Lété: nel 2005 una corte internazionale l'ha data al Niger.
+zambesi|AGO|Il fiume nasce in Zambia, entra in Angola per un tratto a est e poi torna indietro. È il quarto fiume più lungo d'Africa.
+zambesi|NAM|Ci arriva con un lungo "dito" di terra, il Caprivi: i tedeschi lo ottennero nel 1890 sperando di scendere in barca fino all'oceano. Ma ci sono le cascate.
+zambesi|ZWE|Sullo Zambesi ha le cascate Vittoria e la diga di Kariba, che ha creato il più grande lago artificiale del mondo per quantità d'acqua.
+zambesi|MOZ|Qui lo Zambesi arriva all'oceano. La sua diga di Cahora Bassa dà corrente anche al Sudafrica, con cavi lunghi oltre 1.400 km.
+zambesi|BWA|Lo tocca solo a Kazungula, per poche centinaia di metri: lì si incontrano quasi quattro paesi. Dal 2021 c'è un ponte curvo, fatto apposta per evitare lo Zimbabwe.
+zambesi|ZMB|Lo Zambesi nasce qui e gli ha dato il nome. Dalla sua sponda, quando l'acqua è bassa, si fa il bagno sull'orlo delle cascate: è la Piscina del Diavolo.
+nilo|EGY|Quasi tutti gli egiziani vivono lungo il Nilo: attorno è deserto. Dal 1970 la grande diga di Assuan ha fermato le piene di ogni estate.
+nilo|ETH|Dal suo lago Tana esce il Nilo Azzurro: nella stagione delle piogge porta più dell'80% dell'acqua del Nilo.
+nilo|KEN|I suoi fiumi finiscono nel lago Vittoria, da cui esce il Nilo Bianco. Del lago, però, il Kenya possiede solo il 6%.
+nilo|TZA|Possiede quasi metà del lago Vittoria, il più grande dell'Africa. Nel 1858 l'inglese Speke lo vide da qui e capì di aver trovato la sorgente del Nilo.
+nilo|RWA|Nella foresta di Nyungwe nasce il Rukarara, un torrente: per molti è la sorgente più lontana del Nilo.
+nilo|SDN|A Khartum si incontrano i due Nili: il Bianco e l'Azzurro scorrono fianco a fianco e, per un po', i colori restano divisi.
+nilo|UGA|Il Nilo Bianco esce dal lago Vittoria a Jinja. Le cascate che segnavano il punto oggi sono sott'acqua, coperte da una diga.
+nilo|SSD|Qui il Nilo Bianco si perde nel Sudd, una palude immensa: per secoli ha fermato chi cercava di risalire il fiume.
+nilo|BDI|Nella provincia di Bururi c'è una delle sorgenti del Nilo, la più a sud: da lì l'acqua fa oltre 6.000 km per arrivare al Mediterraneo.
+nilo|COD|Ci arriva dai laghi Alberto ed Edoardo, al confine con l'Uganda: le loro acque finiscono nel Nilo Bianco.
+nilo|ERI|Il fiume Setit, che segna un pezzo del confine con l'Etiopia, porta le sue acque all'Atbara e quindi al Nilo.
+amazzonia|BRA|Ne ha circa il 60%, più di tutti gli altri messi insieme. In mezzo alla foresta c'è Manaus, che ai tempi della gomma si costruì un teatro dell'opera.
+amazzonia|PER|Copre più di metà del paese. Iquitos, in piena foresta, è la città più grande del mondo dove non arriva nessuna strada: si va solo in barca o in aereo.
+amazzonia|COL|Nel 2023 quattro bambini indigeni, unici superstiti di un aereo caduto, sopravvissero da soli nella foresta per 40 giorni.
+amazzonia|VEN|Qui c'è una stranezza unica: il Casiquiare, un fiume che si stacca dall'Orinoco e finisce nel Rio delle Amazzoni, unendo i due bacini.
+amazzonia|SUR|La foresta copre oltre il 90% del paese: in proporzione, quasi nessuno al mondo ne ha di più.
+amazzonia|ECU|Nel parco Yasuní, nel 2023, la gente ha votato per lasciare il petrolio sotto terra e salvare la foresta.
+amazzonia|BOL|Il parco Madidi va dalle nevi delle Ande alla foresta calda: è tra i posti con più specie di animali e piante di tutto il pianeta.
+amazzonia|GUY|In mezzo alla foresta c'è la cascata di Kaieteur: un salto unico di 226 metri, più di quattro volte il Niagara.
+sahara|EGY|A ovest del Nilo comincia il Grande Mare di Sabbia. Lì, racconta Erodoto, sparì un intero esercito persiano sorpreso da una tempesta.
+sahara|MAR|A Merzouga, ai bordi del Sahara, le dune dell'Erg Chebbi sono alte fino a 150 metri: si va a vedere l'alba a dorso di cammello.
+sahara|LBY|È quasi tutta deserto. L'oasi di Gadames, "la perla del deserto", ha vicoli coperti per camminare al fresco e tetti dove passavano le donne.
+sahara|DZA|Sulle rocce del Tassili n'Ajjer ci sono più di 15.000 disegni antichissimi: mandrie, coccodrilli, giraffe. Allora qui c'era l'erba.
+sahara|TUN|A Matmata le case sono scavate sotto terra, per difendersi dal caldo. Una è diventata la casa di Luke Skywalker in "Guerre stellari".
+sahara|SDN|Nel deserto, a Meroe, ci sono circa 200 piramidi: sono più piccole e più appuntite di quelle egiziane.
+sahara|MRT|Nel deserto c'è l'"Occhio del Sahara": un cerchio di roccia largo circa 40 km, così grande che si riconosce dallo spazio.
+sahara|MLI|Da Taoudenni, in pieno deserto, le carovane di cammelli portano ancora lastre di sale fino a Timbuctù.
+sahara|NER|Qui viveva l'albero più solitario del mondo, l'albero del Ténéré: attorno, per centinaia di km, non ce n'erano altri. Nel 1973 un camion ci andò a sbattere.
+sahara|TCD|Ha la montagna più alta del Sahara: l'Emi Koussi, un vulcano di 3.415 metri. E a Ounianga, tra le dune, ci sono 18 laghi.
+alpi|ITA|Sul confine con l'Austria, nel 1991, due escursionisti trovarono nel ghiaccio Ötzi: un uomo morto circa 5.300 anni fa. Oggi è a Bolzano.
+alpi|FRA|Il Monte Bianco, circa 4.806 metri, è la cima più alta delle Alpi. La prima scalata, nel 1786, partì da Chamonix: così nacque l'alpinismo.
+alpi|DEU|Ne ha solo un bordo, in Baviera. La sua cima più alta è la Zugspitze, 2.962 metri: ci si sale con un trenino e con la funivia.
+alpi|CHE|Coprono più di metà del paese. La sua montagna più famosa è il Cervino, che fu scalato solo nel 1865: era tra le ultime grandi cime a cedere.
+alpi|AUT|Occupano quasi due terzi del paese. La cima più alta è il Grossglockner, 3.798 metri: una strada con 36 tornanti porta a vederlo da vicino.
+alpi|SVN|La sua montagna simbolo è il Triglav, 2.864 metri: le tre punte sono disegnate sulla bandiera.
+alpi|LIE|Tutto il paese sta nelle Alpi, dalla valle del Reno fino al Grauspitz, 2.599 metri. È lungo appena 25 km.
+carpazi|AUT|Ci arriva appena: i Carpazi cominciano qui, con le colline di Hainburg sul Danubio, proprio davanti a Bratislava.
+carpazi|SRB|Ci arriva a est, sul Danubio: alle Porte di Ferro il fiume taglia la montagna in una gola con pareti altissime.
+carpazi|POL|Nei Tatra, il pezzo più alto dei Carpazi, c'è il monte Rysy: circa 2.500 metri, il tetto della Polonia. Ai piedi c'è Zakopane, capitale dello sci.
+carpazi|UKR|La sua cima più alta è l'Hoverla, 2.061 metri. Sui monti vivono gli Hutsuli, famosi per il "trembita", un corno di legno lungo tre metri.
+carpazi|ROU|Ne ha la parte più grande. La Transfăgărășan, una strada piena di curve che sale oltre i 2.000 metri, è tra le più spettacolari del mondo.
+carpazi|CZE|Ci arriva con i suoi monti dell'est, al confine con la Slovacchia: i Carpazi Bianchi hanno prati con decine di orchidee diverse.
+carpazi|HUN|La sua montagna più alta, il Kékes, è appena 1.014 metri, ma ci si scia lo stesso. Il nome vuol dire "bluastro".
+carpazi|SVK|Ha la cima più alta di tutti i Carpazi: il Gerlach, 2.655 metri, negli Alti Tatra.
+himalaya|CHN|Il lato nord dell'Everest è cinese: in Tibet lo chiamano Chomolungma. Una strada asfaltata arriva fino al campo base.
+himalaya|IND|Ha il Kangchenjunga, terza montagna del mondo con 8.586 metri. Per rispetto agli abitanti, gli alpinisti si fermano poco sotto la vetta.
+himalaya|PAK|Ha il Nanga Parbat, 8.126 metri, detto "la montagna assassina". Nel 1953 l'austriaco Hermann Buhl arrivò in cima da solo.
+himalaya|MMR|La punta nord del paese arriva alle ultime montagne dell'Himalaya: l'Hkakabo Razi, circa 5.880 metri, è la vetta più alta del Sud-est asiatico.
+himalaya|NPL|Otto delle dieci montagne più alte del mondo sono qui, Everest compreso.
+himalaya|BTN|Ha il Gangkhar Puensum, 7.570 metri: è la montagna più alta del mondo mai scalata. La legge vieta di salirci, per rispetto agli spiriti.
+ande|ARG|Ha l'Aconcagua, quasi 7.000 metri: la montagna più alta del mondo fuori dall'Asia.
+ande|PER|Gli Inca costruirono Machu Picchu a 2.430 metri, tra due cime, senza ferro e senza ruote. Gli spagnoli non lo trovarono mai.
+ande|CHL|Ha il vulcano più alto del mondo, l'Ojos del Salado: 6.893 metri, al confine con l'Argentina.
+ande|COL|Qui le Ande si dividono in tre catene, come una forchetta. Nelle valli in mezzo vivono quasi tutti, e si coltiva il caffè.
+ande|VEN|A Mérida una funivia sale fino a 4.765 metri: è la più alta del mondo.
+ande|ECU|La cima del Chimborazo è il punto più lontano dal centro della Terra, più dell'Everest: la Terra all'equatore è un po' più larga.
+ande|BOL|La Paz è a oltre 3.600 metri: nessun'altra sede di governo è così in alto. Ci si sposta in funivia, da un quartiere all'altro.
+balcani|SRB|Ogni estate, nel paesino di Guča, arrivano centinaia di migliaia di persone per la gara delle fanfare: trombe giorno e notte.
+balcani|ALB|È piena di piccoli bunker di cemento: il dittatore Hoxha ne fece costruire oltre 170.000 per paura di un'invasione che non arrivò mai.
+balcani|GRC|Ha il monte Olimpo, la casa degli dèi: 2.918 metri. Per i Greci antichi lassù abitava Zeus.
+balcani|ROU|Ci sta solo con la Dobrugia, la parte tra il Danubio e il Mar Nero: per i geografi il Danubio è il confine nord dei Balcani.
+balcani|TUR|Ci sta solo con la Tracia orientale, il 3% del suo territorio. Lì c'è Edirne, che fu capitale ottomana prima di Istanbul.
+balcani|SVN|È sul bordo, tra Alpi e Balcani. Le sue grotte di Postumia si visitano in trenino, e ci vive il proteo, un animale cieco che sembra un draghetto.
+balcani|BGR|È il paese che ha dato il nome a tutti: la catena dei Balcani lo taglia in due da ovest a est.
+balcani|HRV|Il monte Dinara, 1.831 metri, è la sua cima più alta e dà il nome alle Alpi Dinariche. I cani dalmata prendono il nome dalla Dalmazia, qui accanto.
+balcani|BIH|A Sarajevo, il 28 giugno 1914, fu ucciso l'arciduca Francesco Ferdinando: un mese dopo scoppiò la Prima guerra mondiale.
+balcani|MKD|Sul lago di Ocrida, tra i più antichi d'Europa, si diceva che ci fossero 365 chiese: una per ogni giorno dell'anno.
+balcani|MNE|Il fiume Tara ha scavato un canyon profondo fino a 1.300 metri: è tra i più profondi d'Europa.
+balcani|KOS|È lo stato più giovane dei Balcani: ha dichiarato l'indipendenza nel 2008. Non tutti i paesi, però, lo riconoscono.
+nordici|NOR|Tira su più petrolio e gas di tutti i suoi vicini, ma quasi tutte le auto nuove che compra sono elettriche.
+nordici|FIN|Ha più di 2 milioni di saune per 5,6 milioni di abitanti. Da anni è in cima alla classifica dei paesi più felici del mondo.
+nordici|SWE|Assegna i premi Nobel, tranne quello per la pace. Alfred Nobel, che era svedese, aveva fatto fortuna inventando la dinamite.
+nordici|DNK|La Groenlandia è sua: contando anche quella è il più grande dei paesi nordici. Qui è nato il LEGO, nel 1932.
+nordici|ISL|È stata popolata dai Vichinghi. Il suo parlamento, l'Althing, si riunì la prima volta nel 930: è tra i più antichi del mondo.
+centroam|CRI|Non ha più l'esercito dal 1948. In compenso ha parchi e foreste pieni di animali: bradipi, tucani, scimmie.
+centroam|SLV|È il più piccolo dell'America centrale e il più affollato. A Joya de Cerén un vulcano seppellì un villaggio maya: è detta "la Pompei d'America".
+centroam|PAN|È il punto più stretto: per il canale una nave passa da un oceano all'altro in 82 km, ed evita di girare attorno a tutto il Sudamerica.
+centroam|GTM|È il più popoloso dell'America centrale. A Tikal, nella giungla, le piramidi maya spuntano sopra gli alberi.
+centroam|NIC|È il più grande dell'America centrale. Nel suo lago c'è Ometepe, un'isola fatta da due vulcani uniti.
+centroam|HND|Qui, a Copán, i Maya scolpirono una scalinata piena di simboli: ogni gradino racconta la storia dei loro re.
+centroam|BLZ|È l'unico dell'America centrale dove la lingua ufficiale è l'inglese: fino al 1981 era una colonia, l'Honduras Britannico.
+indocina|THA|È l'unico paese del Sud-est asiatico mai diventato colonia europea: stava in mezzo tra i possedimenti inglesi e quelli francesi.
+indocina|VNM|Fu colonia francese fino al 1954. I francesi hanno lasciato il pane: il bánh mì è una baguette con carne, erbe e peperoncino.
+indocina|MMR|A Bagan, in una pianura, restano più di duemila templi buddhisti costruiti circa mille anni fa.
+indocina|KHM|Angkor Wat è il monumento religioso più grande del mondo. È anche sulla bandiera.
+indocina|MYS|Ci sta solo con la metà attaccata alla Thailandia: il resto è sull'isola del Borneo. Le sue Torri Petronas furono le più alte del mondo.
+indocina|LAO|È l'unico paese del Sud-est asiatico senza mare. Durante la guerra del Vietnam ci caddero più di due milioni di tonnellate di bombe.
+maghreb|MAR|In arabo si chiama proprio "al-Maghrib": il paese del tramonto. È la terra più a ovest del Nord Africa.
+maghreb|LBY|È il più orientale: a volte la contano, a volte no. Dal 1989 fa parte dell'Unione del Maghreb arabo con gli altri quattro.
+maghreb|DZA|È il più grande del Maghreb e di tutta l'Africa. Qui è nato il raï, la musica di Orano.
+maghreb|TUN|È il più piccolo del Maghreb. Qui, a Kairouan, c'è una delle moschee più antiche dell'Africa: fu fondata nel 670.
+maghreb|MRT|È il più a sud, quasi tutto Sahara. A Chinguetti le biblioteche di famiglia conservano libri scritti a mano da secoli.
+arabica|ARE|Sono sette emirati uniti nel 1971. A Dubai c'è il Burj Khalifa, 828 metri: il grattacielo più alto del mondo.
+arabica|SAU|Occupa circa l'80% della penisola. Ha un deserto, il Rub' al-Khali o "Quarto Vuoto", grande più della Francia.
+arabica|YEM|A Shibam ci sono palazzi di fango alti fino a undici piani, costruiti nel Cinquecento: è la "Manhattan del deserto".
+arabica|QAT|Ha ospitato i Mondiali di calcio del 2022, per la prima volta d'inverno. Gli abitanti con passaporto qatariota sono circa uno su dieci.
+arabica|KWT|La sua moneta, il dinaro, è quella che vale di più al mondo: con uno si comprano circa 3 dollari.
+arabica|OMN|Ha montagne di oltre 3.000 metri, e nel Dhofar da migliaia di anni si raccoglie l'incenso, la resina dei Re Magi.
+arabica|BHR|È fatto di isole davanti alla penisola. Nel deserto c'è l'"Albero della vita": ha circa 400 anni e cresce da solo in mezzo alla sabbia.
+equatore|BRA|Passa sopra la città di Macapá: lo stadio si chiama Zerão, "grande zero", perché la linea di metà campo segue quasi l'equatore.
+equatore|IDN|A Pontianak, nel Borneo, c'è un monumento sulla linea: due volte l'anno, a mezzogiorno, le ombre spariscono.
+equatore|COL|Attraversa il sud del paese, in Amazzonia: Bogotà, invece, è più a nord, e a 2.600 metri fa sempre fresco.
+equatore|COD|Passa vicino a Mbandaka, sul fiume Congo. Qui la foresta pluviale è la seconda del mondo dopo l'Amazzonia.
+equatore|KEN|Passa vicino al Monte Kenya, dove all'equatore c'è il ghiaccio: ma i suoi ghiacciai si stanno sciogliendo in fretta.
+equatore|SOM|Attraversa la punta sud del paese, poco a nord di Chisimaio. La Somalia è tutta affacciata sull'oceano, eppure è quasi ovunque arida.
+equatore|ECU|Il suo nome vuol dire proprio "equatore". Vicino a Quito c'è il monumento Mitad del Mundo: ma la linea vera passa circa 240 metri più in là.
+equatore|UGA|A Kayabwe, sulla strada principale, due cerchi bianchi segnano la linea: tutti si fermano a fare la foto con un piede per emisfero.
+equatore|COG|Attraversa la foresta nel nord del paese, a Makoua: una fila di sassi e una stele segnano il punto.
+equatore|GAB|Passa poco a sud della capitale, Libreville. Quasi tutto il paese è foresta: ci vivono gorilla ed elefanti.
+equatore|STP|La linea passa su un isolotto, Ilhéu das Rolas: c'è un monumento con il mappamondo disegnato per terra.
+geo-cancro|CHN|Passa poco a nord di Canton. È la linea oltre la quale, a sud, almeno un giorno l'anno il sole sta esattamente sopra la testa.
+geo-cancro|IND|Attraversa il paese da ovest a est e passa vicino a Bhopal: metà India è ai tropici, metà no.
+geo-cancro|MEX|Passa a nord di Mazatlán. In un paese di Tamaulipas una fila di pali gialli segna dove si sposta ogni anno, perché la linea si muove.
+geo-cancro|EGY|Passa sul lago Nasser, a sud di Assuan. Lì vicino, a Siene, Eratostene notò che il sole illuminava il fondo dei pozzi: così misurò la Terra.
+geo-cancro|LBY|Attraversa il Sahara nel sud del paese, dove non vive quasi nessuno.
+geo-cancro|ARE|Taglia il deserto nel sud del paese, vicino al confine con l'Arabia Saudita. Dubai resta appena più a nord.
+geo-cancro|SAU|Passa tra Medina e La Mecca: due volte l'anno alla Mecca il sole è esattamente sopra la Kaaba, e l'ombra sparisce.
+geo-cancro|BGD|Passa vicino alla capitale, Dacca. È il paese dei grandi fiumi: qui il Gange e il Brahmaputra si uniscono prima di arrivare al mare.
+geo-cancro|DZA|Attraversa il sud, vicino a Tamanrasset, tra le montagne nere dell'Hoggar.
+geo-cancro|TWN|La linea taglia l'isola a metà: a Chiayi un monumento la segna dal 1908, quando si inaugurò la ferrovia.
+geo-cancro|BHS|Passa sulle isole di Exuma e Long Island. Vicino, a Big Major Cay, vivono dei maiali che nuotano incontro alle barche.
+geo-cancro|MMR|Attraversa il nord del paese. Più a sud, fuori dalle montagne, è tutto clima da monsone: mesi asciutti, poi pioggia ogni giorno.
+geo-cancro|MRT|Passa nel nord, in pieno Sahara, dove il deserto è così vuoto che ci sono pochissime strade.
+geo-cancro|OMN|Passa poco a sud della capitale, Mascate, stretta tra il mare e montagne di roccia nuda.
+geo-cancro|MLI|Taglia solo la punta nord, nel Sahara. Quasi tutti i maliani vivono molto più a sud, lungo il fiume Niger.
+geo-cancro|NER|Tocca solo l'estremo nord, tra Algeria e Libia, in mezzo al Sahara.
+geo-cancro|TCD|Tocca appena la punta nord, ai piedi del Tibesti, le montagne più alte del Sahara.
+geo-capri|BRA|Passa sopra San Paolo, che è la più grande città del Sudamerica: Rio de Janeiro resta appena più a nord, dentro i tropici.
+geo-capri|AUS|Passa vicino ad Alice Springs, nel deserto rosso, e a Rockhampton, la "capitale della carne".
+geo-capri|ARG|Attraversa le province di Jujuy e Salta. A Huacalera un grande orologio solare segna il punto esatto.
+geo-capri|ZAF|Taglia l'estremo nord e il parco Kruger, che per i leoni e gli elefanti è grande quasi come la Puglia.
+geo-capri|PRY|Taglia il paese in due: a nord-ovest c'è il Chaco, una pianura spinosa e caldissima dove vive pochissima gente.
+geo-capri|CHL|Passa poco a nord di Antofagasta, nel deserto di Atacama: è uno dei posti più asciutti della Terra.
+geo-capri|MDG|Passa vicino a Toliara, nel sud, dove crescono foreste di piante spinose che esistono solo qui.
+geo-capri|NAM|Attraversa il deserto del Namib. Sulla strada per le dune un cartello segna la linea, coperto dagli adesivi dei viaggiatori.
+geo-capri|MOZ|Attraversa il sud, vicino a Inhambane. Lì davanti si nuota con le mante e gli squali balena.
+geo-capri|BWA|Passa nel deserto del Kalahari, dove vivono i San: sono tra i popoli più antichi del mondo.
+geo-polare|USA|Lo attraversa solo in Alaska. A Utqiaġvik, la città più a nord, il sole a novembre tramonta e torna dopo circa 65 giorni.
+geo-polare|RUS|Ha più terra di tutti oltre questa linea. Murmansk è la più grande città del mondo a nord del Circolo polare.
+geo-polare|CAN|Al nord, nel Nunavut, c'è Alert: è il posto abitato più vicino al Polo Nord, a circa 800 km.
+geo-polare|NOR|Ne ha un terzo oltre la linea. A Tromsø d'estate il sole non tramonta per due mesi: qualcuno gioca a golf a mezzanotte.
+geo-polare|FIN|Passa vicino a Rovaniemi, la città ufficiale di Babbo Natale: la linea è disegnata per terra davanti al suo ufficio.
+geo-polare|SWE|Attraversa la Lapponia. A Jukkasjärvi, poco sopra la linea, ogni inverno costruiscono un albergo tutto di ghiaccio.
+geo-polare|DNK|Passa in Groenlandia, che è danese. Lassù le città non sono unite da strade: si va in aereo, in barca o con i cani da slitta.
+geo-green|ESP|Passa vicino a Castellón, e sull'autostrada tra Saragozza e Barcellona un grande arco lo segna. Eppure usa l'ora di Roma, non quella di Londra.
+geo-green|FRA|Lo attraversa dalla Normandia ai Pirenei. I francesi volevano la linea zero a Parigi: usarono la loro fino al 1911.
+geo-green|GBR|Prende il nome da Greenwich, a Londra: lì si sta con un piede in ogni emisfero. Fu scelto nel 1884, perché quasi tutte le navi usavano carte inglesi.
+geo-green|DZA|Passa a ovest, vicino a Mostaganem, poi taglia tutto il Sahara fino al Mali.
+geo-green|BFA|Passa a est della capitale, Ouagadougou, dove ogni due anni c'è un grande festival del cinema africano, il FESPACO.
+geo-green|GHA|Passa a Tema, il porto accanto ad Accra. È il paese più vicino al punto zero della Terra, dove il meridiano incrocia l'equatore, in mezzo al mare.
+geo-green|MLI|Passa a est di Timbuctù, vicino a Gao, e attraversa Sahara e fiume Niger.
+geo-green|TGO|Lo tocca solo nell'estremo nord-ovest, per pochi km.
+g7|ITA|Lo ha ospitato sette volte. Nel 2001, a Genova, con la Russia era il G8: ci furono scontri durissimi e morì un ragazzo, Carlo Giuliani.
+g7|USA|È la prima economia del mondo. Nel 2012 ospitò il gruppo a Camp David, la casa di campagna dei presidenti.
+g7|FRA|L'idea partì da qui: il primo incontro, nel 1975, fu nel castello di Rambouillet, e i paesi erano sei.
+g7|GBR|Nel 2005 ospitò il gruppo in Scozia, a Gleneagles: i grandi promisero di cancellare i debiti dei paesi più poveri.
+g7|DEU|Nel 2015 lo ospitò in Baviera, nel castello di Elmau, ai piedi delle Alpi. È la prima economia d'Europa.
+g7|JPN|È l'unico paese asiatico del gruppo. Nel 2023 lo ospitò a Hiroshima, la prima città colpita dalla bomba atomica.
+g7|CAN|Entrò un anno dopo gli altri, nel 1976: con il Canada il gruppo passò da sei a sette.
+g20|ITA|Lo ha guidato nel 2021, con il vertice di Roma. È tra i membri fin dall'inizio, nel 1999.
+g20|USA|Ospitò i primi due incontri tra capi di stato: a Washington nel novembre 2008, in piena crisi delle banche, e poi a Pittsburgh.
+g20|RUS|Lo ospitò nel 2013 a San Pietroburgo. Dopo l'invasione dell'Ucraina, nel 2022, è rimasta nel gruppo, ma Putin non è più andato ai vertici di persona.
+g20|FRA|Nel 2011 ospitò il gruppo a Cannes, la città del festival del cinema, mentre la Grecia rischiava la bancarotta.
+g20|GBR|A Londra, nell'aprile 2009, i venti misero insieme oltre mille miliardi di dollari per fermare la crisi.
+g20|DEU|Il primo incontro di tutti fu a Berlino, nel dicembre 1999: allora c'erano solo i ministri dell'economia e i governatori delle banche.
+g20|JPN|Lo ospitò a Osaka nel 2019. È la quarta o quinta economia del mondo, con pochissime materie prime: vive di fabbriche e di idee.
+g20|CHN|È la seconda economia del mondo. Nel 2016 ospitò il vertice a Hangzhou, la città di Alibaba.
+g20|BRA|È la più grande economia del Sudamerica. Nel 2024 ospitò il gruppo a Rio de Janeiro e lanciò un'alleanza contro la fame.
+g20|CAN|Nel 2010 lo ospitò a Toronto: il ministro delle finanze canadese Paul Martin era stato uno degli inventori del gruppo.
+g20|AUS|Nel 2014 ospitò il vertice a Brisbane. È uno dei soli due membri dell'emisfero sud che parlano inglese: l'altro è il Sudafrica.
+g20|IND|Nel 2023, al vertice di Nuova Delhi, fece entrare nel gruppo anche l'Unione africana.
+g20|MEX|Nel 2012 fu il primo paese latinoamericano a ospitarlo, a Los Cabos, in riva al mare.
+g20|ARG|Nel 2018 a Buenos Aires ci fu il primo vertice in Sudamerica. È uno dei più grandi produttori di soia e carne.
+g20|TUR|Lo ospitò nel 2015 ad Antalya, sul mare, mentre milioni di profughi siriani arrivavano nel paese.
+g20|KOR|Nel 2010 fu il primo paese asiatico a ospitare il vertice. Negli anni Cinquanta era tra i più poveri del mondo.
+g20|ZAF|È stato a lungo l'unico paese africano del gruppo. Nel 2025 ha ospitato a Johannesburg il primo vertice in Africa.
+g20|IDN|È l'unico del Sud-est asiatico. Nel 2022 ospitò il vertice sull'isola di Bali.
+g20|SAU|È l'unico paese arabo del gruppo, grazie al petrolio. Nel 2020 doveva ospitare tutti a Riad: per il Covid si fece in video.
+val-peso|MEX|Il simbolo $ è nato con il peso, prima che con il dollaro. Il peso d'argento messicano si usava perfino in Cina.
+val-peso|ARG|Ha avuto un'inflazione fortissima: in certi anni i prezzi sono più che raddoppiati. Per questo molti argentini risparmiano in dollari.
+val-peso|CUB|Dal 1994 al 2020 ne aveva due diversi: uno per i cubani e uno "convertibile", che valeva quanto un dollaro, per i turisti.
+val-peso|URY|Sulle sue banconote ci sono pittori, scrittori e musicisti: su quella da 1.000 c'è una poetessa, Juana de Ibarbourou.
+val-peso|CHL|Si divideva in centesimi, ma dal 1984 non esistono più: valevano troppo poco. Oggi un caffè costa qualche migliaio di pesos.
+val-peso|COL|La banconota da 50.000 ha il volto di Gabriel García Márquez, l'autore di "Cent'anni di solitudine".
+val-peso|DOM|Sulla banconota da 200 ci sono le sorelle Mirabal, uccise nel 1960 dal dittatore Trujillo: per loro il 25 novembre è la giornata contro la violenza sulle donne.
+val-dollar|USA|È la moneta più usata negli scambi del mondo. Sulla banconota da un dollaro ci sono George Washington e una piramide con un occhio.
+val-dollar|CAN|La moneta da un dollaro si chiama "loonie", perché c'è disegnata una strolaga, uccello che in inglese è "loon".
+val-dollar|AUS|Nel 1988 ha fatto la prima banconota di plastica del mondo: resiste anche alla lavatrice.
+val-dollar|NZL|Nel mondo delle banche si chiama "kiwi": è l'uccello disegnato sulla moneta da un dollaro.
+val-dollar|SGP|Vale esattamente quanto il dollaro del Brunei, e nei due paesi si può pagare con l'uno o con l'altro.
+val-dollar|BRN|Vale esattamente quanto il dollaro di Singapore. Nel 1996 ha avuto una banconota da 10.000: tra le più preziose del mondo.
+val-dollar|TWN|Il "nuovo dollaro" arrivò nel 1949: ne serviva uno per cambiare 40.000 di quelli vecchi, divorati dall'inflazione.
+val-dollar|SUR|C'è solo dal 2004: prima si usava il fiorino, come in Olanda. Il cambio fu di mille a uno.
+val-dollar|BHS|Vale quanto un dollaro americano. Esiste una curiosa banconota da 3 dollari.
+val-dollar|JAM|Arrivò nel 1969 al posto della sterlina. Oggi per un dollaro americano ce ne vogliono oltre 150.
+val-dollar|FJI|Nel 2016 i suoi giocatori di rugby vinsero la prima medaglia d'oro del paese: finirono su una banconota da 7 dollari.
+val-dollar|NAM|C'è dal 1993, tre anni dopo l'indipendenza. Vale quanto il rand sudafricano, e si può pagare con tutti e due.
+val-dollar|TTO|Le sue banconote sono piene di uccelli: su quella da un dollaro c'è l'ibis scarlatto, uccello nazionale.
+val-dollar|GUY|Per un dollaro americano ce ne vogliono circa 200, eppure con il petrolio trovato in mare il paese si sta arricchendo in fretta.
+val-dollar|BRB|Dal 1975 due dollari di Barbados valgono sempre un dollaro americano.
+val-dollar|LBR|Lo stato nacque con ex schiavi americani, e anche la moneta si ispira a quella degli Stati Uniti: si usano tutte e due.
+val-dollar|NRU|Usa il dollaro australiano. Grazie ai fosfati, negli anni Settanta era tra i paesi più ricchi del mondo: poi sono finiti.
+val-dollar|KIR|Usa il dollaro australiano: con circa 130.000 abitanti sparsi su 33 isole, una moneta tutta sua costerebbe troppo.
+val-dollar|TUV|Usa il dollaro australiano, ma conia monete sue. Un altro guadagno arriva da internet: affitta il suo indirizzo ".tv".
+val-dollar|BLZ|Due dollari del Belize valgono sempre un dollaro americano. Sulle banconote c'era la regina Elisabetta, anche se siamo in America centrale.
+val-dollar|SLB|Prima dell'arrivo dei dollari qui si pagava con conchiglie: in alcune isole le collane di conchiglie si usano ancora per i matrimoni.
+val-dollar|KNA|È il dollaro dei Caraibi orientali, lo stesso per sei stati. La banca centrale che lo stampa è proprio qui, a Basseterre.
+val-dollar|GRD|È il dollaro dei Caraibi orientali: dal 1976 ne servono sempre 2,70 per un dollaro americano.
+val-dollar|ATG|È il dollaro dei Caraibi orientali, uguale in sei stati. Dal 2019 le nuove banconote sono di plastica e si leggono in verticale.
+val-dollar|DMA|È il dollaro dei Caraibi orientali. Attenzione a non confondersi: la Repubblica Dominicana, invece, usa il peso.
+val-dollar|VCT|È il dollaro dei Caraibi orientali, che divide con altri cinque stati e due colonie inglesi, Anguilla e Montserrat.
+val-dollar|LCA|È il dollaro dei Caraibi orientali. Sulla banconota da 100 c'è un suo premio Nobel: l'economista Arthur Lewis.
+val-dollar|SLV|Dal 2001 usa il dollaro americano al posto del colón. Nel 2021 fu il primo paese al mondo a rendere moneta legale anche il bitcoin.
+val-dollar|ECU|Usa il dollaro americano dal 2000: la sua moneta, il sucre, era crollata. Conia però monetine sue, i centesimi.
+val-dollar|KHM|La sua moneta è il riel, ma nei negozi si paga anche in dollari americani: il resto piccolo te lo danno in riel.
+val-dollar|PAN|La moneta si chiama balboa, ma esistono solo gli spiccioli: per le banconote si usa il dollaro americano, dal 1904.
+val-dollar|TLS|Usa il dollaro americano dal 2000, dopo la separazione dall'Indonesia. Ha solo monetine sue, i centavos.
+val-dollar|MHL|Usa il dollaro americano: gli Stati Uniti le amministrarono fino al 1986. Prima, nell'atollo di Bikini, ci avevano provato 23 bombe atomiche.
+val-dollar|FSM|Usa il dollaro americano. Ma a Yap per le cose importanti contano ancora i dischi di pietra: i più grandi pesano come un'auto e non si spostano mai.
+val-dollar|PLW|Usa il dollaro americano: fu sotto gli Stati Uniti fino al 1994. Ha circa 18.000 abitanti.
+val-franc|CHE|Le sue banconote sono tra le più difficili da falsificare, e quella da 1.000 franchi è tra le più preziose del mondo.
+val-franc|LIE|Usa il franco svizzero: i due paesi hanno anche la dogana in comune, e tra loro non c'è un confine controllato.
+val-franc|COD|È il franco congolese. Sotto il dittatore Mobutu si chiamava zaire: quando cadde, dalle banconote fu tagliata via la sua faccia.
+val-franc|RWA|Sulle sue banconote si vedono i gorilla di montagna e i bambini a scuola con il computer.
+val-franc|GIN|È il franco guineano. Nel 1958 fu l'unica colonia francese dell'Africa nera a dire subito no a Parigi, e poi si fece una moneta sua.
+val-franc|BDI|È il franco del Burundi: ne servono migliaia per un dollaro. È uno dei paesi più poveri del mondo.
+val-franc|DJI|È il franco di Gibuti: dal 1973 il suo cambio con il dollaro americano è fisso, 177,721 per uno.
+val-franc|COM|È il franco delle Comore, legato all'euro. Le isole producono fiori di ylang-ylang, usati nei profumi francesi.
+val-dinar|SRB|È l'ultimo dei paesi della vecchia Jugoslavia a chiamare la moneta dinaro. Sulla banconota da 100 c'è Nikola Tesla, l'inventore.
+val-dinar|LBY|Si divide in mille parti, i dirham, e non in cento centesimi. Arrivò nel 1971 al posto della sterlina.
+val-dinar|DZA|Arrivò nel 1964, due anni dopo l'indipendenza, al posto del franco francese.
+val-dinar|TUN|Si divide in mille millesimi, non in cento centesimi. Per legge non si può portare fuori dal paese.
+val-dinar|IRQ|Per anni si usarono banconote con Saddam Hussein: dopo la guerra del 2003 furono tutte cambiate in pochi mesi.
+val-dinar|JOR|Vale più di un euro. Il cambio con il dollaro è fisso dal 1995.
+val-dinar|KWT|È la moneta che vale di più al mondo: con un dinaro si comprano circa 3 dollari americani.
+val-dinar|BHR|È tra le monete che valgono di più: più di due dollari e mezzo. Con un ponte di 25 km si va in Arabia, dove lo accettano volentieri.
+val-rupee|IND|Sulle banconote c'è Gandhi, e il valore è scritto in 17 lingue. Dal 2010 ha un simbolo tutto suo: ₹.
+val-rupee|IDN|Si chiama rupia, ma con molti zeri: per un euro ce ne vogliono più di quindicimila.
+val-rupee|MDV|Si chiama rufiyaa. Anticamente qui si pagava con le conchiglie, le cauri, che da queste isole arrivavano fino in Africa.
+val-rupee|LKA|È la rupia dello Sri Lanka. Nel 2022 crollò, e il paese smise di pagare i suoi debiti per la prima volta nella storia.
+val-rupee|PAK|All'indipendenza, nel 1947, non aveva ancora banconote: per qualche tempo usò quelle indiane.
+val-rupee|MUS|È la rupia di Mauritius. La portarono dall'India: oggi circa due abitanti su tre hanno antenati indiani.
+val-rupee|SYC|È la rupia delle Seychelles. Sulle monete e banconote ci sono animali e piante delle isole, come il coco de mer, il seme più grande del mondo.
+val-rupee|NPL|È la rupia del Nepal, legata a quella indiana. Su quasi tutte le banconote c'è l'Everest.
+val-rupee|BTN|La moneta si chiama ngultrum e vale quanto la rupia indiana, che nei negozi è accettata.
+val-pound|GBR|È la moneta più antica del mondo ancora in uso: ha più di 1.200 anni.
+val-pound|EGY|Gli egiziani la chiamano "gineih", dalla ghinea inglese. Sulle banconote un lato è in arabo, con le moschee, e l'altro in inglese, con i faraoni.
+val-pound|TUR|È la lira turca. Nel 2005 le tolsero sei zeri: fino al giorno prima un caffè costava milioni.
+val-pound|SYR|È la sterlina siriana. Con la guerra è crollata: da 47 per un dollaro a più di 10.000. Per questo le hanno tolto due zeri.
+val-pound|LBN|È la lira libanese: per vent'anni il cambio fu fermo a 1.507 per un dollaro. Dal 2019 ha perso oltre il 95% del suo valore.
+val-pound|SDN|Dal 1992 al 2007 il Sudan usò il dinaro, poi tornò alla sterlina, che per molti era la moneta di sempre.
+val-pound|SSD|È la sterlina del Sud Sudan, nata nel 2011 insieme al paese. Sulle banconote c'è John Garang, l'eroe dell'indipendenza.
+val-krone|NOR|Le nuove banconote hanno per tema il mare: al posto dei personaggi famosi ci sono un merluzzo, un faro e una nave vichinga.
+val-krone|SWE|Nacque nel 1873. Oggi quasi nessuno usa più i contanti: si paga tutto con il telefono, anche al mercatino.
+val-krone|DNK|Si chiama corona e ha un cambio quasi fermo con l'euro. Nel 2000 i danesi votarono se adottarlo: vinse il no.
+val-krone|ISL|Sulle monete non ci sono re ma pesci: merluzzi, delfini, granchi. È la ricchezza dell'isola.
+val-rial|IRN|Vale pochissimo: nella vita di tutti i giorni la gente conta in toman, cioè dieci rial, per non impazzire con gli zeri.
+val-rial|SAU|È il riyal saudita: dal 1986 il suo cambio con il dollaro è fermo, 3,75 per uno.
+val-rial|YEM|È il rial dello Yemen. Con la guerra il paese ha due banche centrali: la stessa moneta vale cifre diverse da una città all'altra.
+val-rial|QAT|È il riyal del Qatar. Prima, fino al 1966, qui si pagava con rupie fatte apposta per il Golfo.
+val-rial|OMN|È una delle monete che valgono di più al mondo: con un rial si comprano circa 2,60 dollari.
+dove arrivò l'impero romano|ITA|Tutto partì da qui. Al Colosseo di Roma, aperto nell'80 dopo Cristo, entravano gratis almeno 50.000 spettatori.
+dove arrivò l'impero romano|ESP|Da qui venivano gli imperatori Traiano e Adriano, nati a Italica, vicino a Siviglia. L'acquedotto di Segovia è ancora in piedi.
+dove arrivò l'impero romano|FRA|Era la Gallia, conquistata da Giulio Cesare nel 52 avanti Cristo, dopo l'assedio di Alesia. Il Pont du Gard portava l'acqua a Nîmes.
+dove arrivò l'impero romano|GBR|L'imperatore Adriano ci fece costruire un muro di 117 km, da mare a mare, per tenere fuori i popoli del nord.
+dove arrivò l'impero romano|DEU|Treviri fu una delle capitali dell'impero: la sua porta romana, la Porta Nigra, è ancora in piedi. A Teutoburgo, invece, i Germani distrussero tre legioni.
+dove arrivò l'impero romano|CHE|Ad Aventicum, oggi Avenches, ci sono ancora l'arena e il teatro. Era la città più importante degli Elvezi, il popolo che viveva qui.
+dove arrivò l'impero romano|PRT|Era la Lusitania. A Conímbriga ci sono ancora mosaici, terme e fontane di una città romana.
+dove arrivò l'impero romano|EGY|Diventò romano nel 30 avanti Cristo, quando si uccise Cleopatra. Da allora il suo grano sfamava Roma.
+dove arrivò l'impero romano|AUT|A Carnuntum, sul Danubio, visse per tre anni Marco Aurelio, l'imperatore filosofo: qui scrisse una parte dei suoi "Pensieri".
+dove arrivò l'impero romano|ISR|I Romani distrussero il Tempio di Gerusalemme nel 70. A Masada gli ultimi ribelli resistettero su una rupe, fino alla fine.
+dove arrivò l'impero romano|SRB|Ben diciotto imperatori nacquero dove oggi c'è la Serbia: più che in ogni altro paese, Italia a parte. Costantino era di Niš.
+dove arrivò l'impero romano|SMR|San Marino era un tagliapietre arrivato dalla Dalmazia: secondo la leggenda fondò il paese nel 301, per sfuggire alle persecuzioni dell'imperatore Diocleziano.
+dove arrivò l'impero romano|NLD|Il confine dell'impero era il Reno, che tagliava il paese in due. Nimega ha più di 2.000 anni e fu fondata come campo militare romano.
+dove arrivò l'impero romano|UKR|I Romani tenevano un presidio in Crimea, a Chersoneso, colonia greca: le sue colonne sono ancora sulla spiaggia.
+dove arrivò l'impero romano|MAR|Volubilis, tra gli ulivi vicino a Meknès, era l'ultima grande città dell'impero verso ovest: restano archi, colonne e mosaici.
+dove arrivò l'impero romano|ALB|A Butrinto, davanti a Corfù, ci sono un teatro e una città romana nel bosco. Ad Apollonia studiò da ragazzo il futuro imperatore Augusto.
+dove arrivò l'impero romano|GRC|Roma la conquistò nel 146 avanti Cristo, distruggendo Corinto, ma ne copiò dèi, statue e filosofi. L'imperatore Nerone gareggiò perfino alle Olimpiadi.
+dove arrivò l'impero romano|BEL|Il nome viene dai Belgi, che Giulio Cesare chiamò i più coraggiosi di tutti i Galli. La città più antica, Tongeren, era romana.
+dove arrivò l'impero romano|MLT|Secondo gli Atti degli Apostoli, san Paolo ci fece naufragio mentre lo portavano prigioniero a Roma.
+dove arrivò l'impero romano|ROU|Traiano la conquistò nel 106 per le sue miniere d'oro: la guerra è scolpita sulla Colonna Traiana. Il nome del paese viene proprio da "romano".
+dove arrivò l'impero romano|TUR|Nel 330 Costantino spostò qui la capitale: Costantinopoli, oggi Istanbul. Caduta Roma, l'impero d'Oriente andò avanti altri mille anni.
+dove arrivò l'impero romano|CZE|Qui l'impero arrivò solo di passaggio: a Mušov, in Moravia, c'era un forte dei legionari durante le guerre di Marco Aurelio.
+dove arrivò l'impero romano|MCO|Giulio Cesare si imbarcò da questo porto per andare a combattere Pompeo. Poco lontano, a La Turbie, c'è un enorme trofeo dell'imperatore Augusto.
+dove arrivò l'impero romano|HUN|Budapest era Aquincum, città romana sul Danubio con due anfiteatri: le rovine sono ancora in mezzo ai palazzi.
+dove arrivò l'impero romano|LBY|L'imperatore Settimio Severo nacque a Leptis Magna, e la riempì di marmi: è tra le città romane meglio conservate al mondo.
+dove arrivò l'impero romano|LUX|Qui, a Dalheim, c'era un villaggio romano con un teatro da 3.000 posti, lungo la strada che portava a Treviri.
+dove arrivò l'impero romano|SVN|Lubiana era Emona, una città romana di cui restano le mura. Al fiume Frigido, nel 394, si combatté una delle ultime grandi battaglie dell'impero unito.
+dove arrivò l'impero romano|GEO|Era ai confini dell'impero: a Gonio, sul Mar Nero, c'è ancora una fortezza romana. Si dice che ci sia sepolto l'apostolo Mattia.
+dove arrivò l'impero romano|BGR|A Plovdiv, in mezzo alla città, c'è un teatro romano: si usa ancora per concerti e opere.
+dove arrivò l'impero romano|SAU|I Romani arrivarono fin qui, nel deserto: a Hegra, tra le tombe scavate nella roccia, hanno lasciato scritte in latino.
+dove arrivò l'impero romano|HRV|A Pola c'è una delle arene romane meglio conservate. A Spalato il palazzo dell'imperatore Diocleziano è diventato il centro della città: ci si abita dentro.
+dove arrivò l'impero romano|VAT|La basilica di San Pietro sta sopra un cimitero romano. L'obelisco della piazza era già lì vicino, nel circo di Nerone.
+dove arrivò l'impero romano|CYP|A Pafo viveva il governatore romano: nelle case dei ricchi restano mosaici splendidi, con storie di dèi.
+dove arrivò l'impero romano|ARM|Traiano la conquistò nel 114, ma la perse quasi subito. A Garni c'è un tempio con le colonne, l'unico di quello stile in tutta l'ex Unione Sovietica.
+dove arrivò l'impero romano|LIE|Era parte della provincia della Rezia, e una strada romana lo attraversava da sud a nord. A Schaan c'era un forte.
+dove arrivò l'impero romano|DZA|Timgad, fondata da Traiano nel 100, ha ancora le strade dritte come una scacchiera. Sant'Agostino fu vescovo a Ippona, oggi Annaba.
+dove arrivò l'impero romano|MDA|Il sud del paese era sul confine: resta il "Vallo di Traiano", un lungo terrapieno che ancora oggi si vede nei campi.
+dove arrivò l'impero romano|BIH|I Romani ci misero quasi due secoli a piegare gli Illiri che vivevano qui. A Mogorjelo c'è ancora una grande villa di campagna.
+dove arrivò l'impero romano|AND|Di qui, tra le montagne, passavano le strade verso la Spagna. Gli Andosini, il popolo da cui forse viene il nome, combatterono contro Annibale.
+dove arrivò l'impero romano|MKD|A Stobi i Romani lasciarono un teatro e mosaici con i pavoni. Qui passava la via Egnazia, la strada per Bisanzio.
+dove arrivò l'impero romano|MNE|Doclea, vicino a Podgorica, era una città romana: l'imperatore Diocleziano ne fece la capitale di una provincia.
+dove arrivò l'impero romano|TUN|A El Jem c'è un anfiteatro da 35.000 posti, terzo per grandezza dopo il Colosseo e quello di Capua. Dai campi qui attorno partiva l'olio per Roma.
+dove arrivò l'impero romano|SVK|Sulla rupe del castello di Trenčín c'è una scritta latina del 179: la incisero i soldati romani che passarono lì l'inverno.
+dove arrivò l'impero romano|SYR|Palmira, l'oasi nel deserto, con la regina Zenobia si ribellò a Roma e conquistò mezzo Oriente. L'imperatore Aureliano la sconfisse nel 272.
+dove arrivò l'impero romano|LBN|A Baalbek il tempio di Giove era tra i più grandi di tutto l'impero: ne restano in piedi sei colonne enormi.
+dove arrivò l'impero romano|IRQ|Traiano la conquistò nel 116, sognando di imitare Alessandro Magno. Morì l'anno dopo, e Adriano rinunciò subito.
+dove arrivò l'impero romano|JOR|A Gerasa si cammina ancora su strade romane con i solchi dei carri. Petra, la città scavata nella roccia rosa, divenne romana nel 106.
+dove arrivò l'impero romano|KOS|Vicino a Pristina c'era Ulpiana, città romana che prende il nome dall'imperatore Traiano. Attorno si scavavano argento e piombo.
+che ha vinto l'Eurovision|ESP|Ha vinto nel 1968 con Massiel e nel 1969 con Salomé: ma la seconda volta furono in quattro ad arrivare primi, a pari punti.
+che ha vinto l'Eurovision|RUS|Ha vinto nel 2008 con Dima Bilan: sul palco, accanto a lui, pattinava il campione olimpico Plushenko. Dal 2022 è esclusa.
+che ha vinto l'Eurovision|FRA|Ha vinto cinque volte, l'ultima nel 1977 con Marie Myriam: da allora non ci è più riuscita.
+che ha vinto l'Eurovision|GBR|Ha vinto cinque volte. L'ultima, nel 1997, con "Love Shine a Light" di Katrina and the Waves.
+che ha vinto l'Eurovision|DEU|Ha vinto nel 1982 con Nicole, 17 anni e una chitarra bianca, e nel 2010 con Lena.
+che ha vinto l'Eurovision|NLD|Ha vinto cinque volte, l'ultima nel 2019 con "Arcade" di Duncan Laurence: una canzone triste al pianoforte.
+che ha vinto l'Eurovision|GRC|Ha vinto nel 2005 con "My Number One" di Helena Paparizou, a 31 anni dalla sua prima gara.
+che ha vinto l'Eurovision|BEL|Ha vinto nel 1986 con Sandra Kim, che aveva solo 13 anni: è la vincitrice più giovane di sempre.
+che ha vinto l'Eurovision|NOR|Ha vinto tre volte. Nel 2009 Alexander Rybak, con il suo violino, prese 387 punti: un record per l'epoca.
+che ha vinto l'Eurovision|TUR|Ha vinto nel 2003 con Sertab Erener e "Everyway That I Can". Dal 2013 non partecipa più.
+che ha vinto l'Eurovision|MCO|È lo stato più piccolo ad aver vinto: nel 1971, con Séverine. Rinunciò a ospitare la gara dell'anno dopo, perché non aveva un posto adatto.
+che ha vinto l'Eurovision|DNK|Ha vinto nel 1963, nel 2000 e nel 2013: l'ultima volta con Emmelie de Forest e "Only Teardrops".
+che ha vinto l'Eurovision|LUX|Ha vinto cinque volte, ma quasi sempre con cantanti francesi o greci. Poi è mancato per 31 anni: è tornato nel 2024.
+che ha vinto l'Eurovision|BGR|Ha vinto per la prima volta nel 2026, con la canzone "Bangaranga".
+che ha vinto l'Eurovision|HRV|Nel 1989 vinsero i Riva, un gruppo di Zara: allora però gareggiavano per la Jugoslavia, che esisteva ancora.
+che ha vinto l'Eurovision|EST|Ha vinto nel 2001: era il primo paese dell'ex Unione Sovietica a riuscirci. Cantavano in due: Tanel Padar e Dave Benton, nato ad Aruba.
+che ha vinto l'Eurovision|LVA|Ha vinto nel 2002, al terzo tentativo: Marie N cominciò a cantare vestita da uomo, con giacca e cappello, e finì in abito da sera.
+che ha vinto gli Europei|CZE|Fu la Cecoslovacchia, nel 1976: Antonín Panenka, di Praga, decise la finale con un rigore a cucchiaio. Da allora quel tiro si chiama "panenka".
+che ha vinto gli Europei|SVK|Fu la Cecoslovacchia, nel 1976: in quella finale contro la Germania la maggior parte dei giocatori in campo era slovacca.
+dove si usa l'alfabeto cirillico|RUS|Ha 33 lettere. Pietro il Grande, nel 1708, le ridisegnò per farle somigliare a quelle latine.
+dove si usa l'alfabeto cirillico|SRB|Qui si usano tutti e due gli alfabeti, cirillico e latino: a scuola i bambini imparano prima l'uno e poi l'altro.
+dove si usa l'alfabeto cirillico|UKR|Il suo ha alcune lettere che il russo non ha: la "ї", con due puntini, è diventata un simbolo di resistenza all'invasione.
+dove si usa l'alfabeto cirillico|BIH|Cirillico e latino valgono tutti e due: sui cartelli stradali il nome delle città è scritto due volte.
+dove si usa l'alfabeto cirillico|MKD|A Ocrida lavorarono Clemente e Naum, allievi di Cirillo e Metodio: la loro scuola aiutò a diffondere l'alfabeto tra gli slavi.
+dove si usa l'alfabeto cirillico|MNE|Cirillico e latino hanno lo stesso valore, ma sulla costa si vede soprattutto il latino. Nel 2009 ha aggiunto due lettere sue.
+dove si usa l'alfabeto cirillico|BLR|Il suo ha una lettera che nessuna delle altre lingue slave usa: "ў", una u breve. A Polack le hanno fatto un monumento.
+dove si usa l'alfabeto cirillico|KAZ|Lo usa dal 1940, ma sta passando un po' alla volta all'alfabeto latino. Prima ancora si scriveva con quello arabo.
+dove si usa l'alfabeto cirillico|MNG|Lo usa dagli anni Quaranta, su spinta dei sovietici. Dal 2025 è di nuovo ufficiale anche la vecchia scrittura mongola, che va dall'alto in basso.
+dove si usa l'alfabeto cirillico|UZB|Dopo l'indipendenza è passato all'alfabeto latino, ma molti adulti scrivono ancora in cirillico: nelle strade si vedono tutti e due.
+dove si usa l'alfabeto cirillico|KGZ|Ha 36 lettere: le 33 del russo più tre inventate apposta, per suoni che a Mosca non esistono.
+dove si usa l'alfabeto cirillico|TJK|La lingua è un tipo di persiano, come in Iran: ma lì si scrive in arabo e qui, dal 1940 circa, in cirillico.
+dove si può vedere l'aurora|USA|Il posto migliore è Fairbanks, in Alaska: è proprio sotto l'anello delle aurore, e tra fine agosto e aprile se ne vedono moltissime.
+dove si può vedere l'aurora|RUS|Si vede nella penisola di Kola, vicino a Murmansk, dove in dicembre il sole non sorge per circa 40 giorni.
+dove si può vedere l'aurora|GBR|Si vede soprattutto dalle isole Shetland, in Scozia: sono più vicine alla Norvegia che a Londra.
+dove si può vedere l'aurora|CAN|A Yellowknife e a Churchill si vede quasi per metà dell'anno. A Churchill, in autunno, ci sono anche gli orsi polari.
+dove si può vedere l'aurora|NOR|Tromsø è tra i posti più famosi per vederla. Fu un norvegese, Birkeland, a spiegare che nasce dal Sole: è finito su una banconota.
+dove si può vedere l'aurora|IRL|Con un po' di fortuna si vede dal nord del Donegal, a Malin Head: è la punta più a nord dell'isola.
+dove si può vedere l'aurora|FIN|In finlandese si chiama "revontulet", i fuochi della volpe. Si vede soprattutto in Lapponia, a nord del Circolo polare.
+dove si può vedere l'aurora|SWE|Ad Abisko, in Lapponia, il cielo è spesso limpido perché le montagne fermano le nuvole: si sale in seggiovia fino alla Stazione dell'Aurora.
+dove si può vedere l'aurora|DNK|Si vede in Groenlandia, che è danese: d'inverno, a nord, il sole non sorge per settimane e il cielo resta sempre buio.
+dove si può vedere l'aurora|ISL|Si vede da tutta l'isola, da settembre ad aprile. È così a nord che, se il cielo è limpido, non serve nemmeno allontanarsi molto dalla capitale.
+dove si può vedere l'aurora|EST|Qui capita solo qualche notte all'anno, quando il Sole è molto agitato: è il paese più a sud di questo elenco.
+dove vivono renne|USA|In Alaska e Canada la mandria del Porcupine fa ogni anno la migrazione via terra più lunga di tutti gli animali.
+dove vivono renne|RUS|I Nenet della Siberia vivono spostandosi con le renne: danno loro la carne, i vestiti, le tende e tirano le slitte.
+dove vivono renne|CHN|Le allevano gli Evenchi, un piccolo popolo del nord, ai confini con la Russia: sono gli ultimi pastori di renne della Cina.
+dove vivono renne|CAN|Il caribù è sulla moneta da 25 centesimi. In inverno scava nella neve con gli zoccoli per trovare i licheni.
+dove vivono renne|NOR|Sull'altopiano dell'Hardangervidda vive la più grande mandria di renne selvatiche d'Europa. Nel 2016 un fulmine ne uccise 323 insieme.
+dove vivono renne|FIN|In Lapponia quasi tutte hanno un padrone, che le riconosce dai tagli sulle orecchie. Nei boschi del centro ne vivono circa 4.000 selvatiche.
+dove vivono renne|SWE|Per legge solo i Sami possono allevarle: in inverno le portano nei boschi, in primavera sulle montagne.
+dove vivono renne|DNK|Vivono in Groenlandia, soprattutto a ovest, vicino a Kangerlussuaq: qui si cacciano e si mangiano.
+dove vivono renne|MNG|Nel nord i Tsaatan, poche centinaia di persone, le cavalcano e bevono il loro latte: vivono nelle tende, nella taiga.
+dove vivono pinguini|FRA|Vivono nelle isole francesi vicino all'Antartide: alle Crozet e alle Kerguelen ci sono colonie enormi di pinguini reali.
+dove vivono pinguini|GBR|Vivono alle isole Falkland, che sono britanniche: ce ne sono cinque specie diverse, più pinguini che persone.
+dove vivono pinguini|AGO|Qui si può incontrare il pinguino africano: nasce in Namibia e in Sudafrica, e segue il pesce lungo la corrente fredda.
+dove vivono pinguini|ARG|A Punta Tombo c'è una delle colonie più grandi di pinguini di Magellano: centinaia di migliaia, che scavano il nido nella terra.
+dove vivono pinguini|PER|Il pinguino di Humboldt vive sulle isole Ballestas e lungo la costa deserta: fa il nido scavando nel guano, la cacca degli uccelli.
+dove vivono pinguini|CHL|È uno dei paesi con più specie: a nord il pinguino di Humboldt, in Patagonia quello di Magellano e perfino una colonia di pinguini reali.
+dove vivono pinguini|ZAF|A Boulders Beach, vicino a Città del Capo, si fa il bagno accanto ai pinguini. Hanno un verso da asino, e sono a forte rischio di estinzione.
+dove vivono pinguini|NAM|Vivono sulle isolette davanti a Lüderitz, a pochi passi da uno dei deserti più caldi: li rinfresca una corrente marina gelida.
+dove si beve il mate|BRA|Si beve nel sud, tra i gauchos: lo chiamano "chimarrão". A Rio, invece, lo vendono freddo sulla spiaggia, con il limone.
+dove si beve il mate|ARG|È la bevanda nazionale: ogni argentino ne usa circa 5 kg l'anno. La tazza passa di mano in mano tra amici.
+dove si beve il mate|PRY|Qui lo bevono anche ghiacciato, con le erbe: si chiama tereré, ed è patrimonio UNESCO.
+dove si beve il mate|URY|Sono i più grandi bevitori di mate del mondo: circa 10 kg di foglie a testa l'anno. Girano per strada con il thermos sotto il braccio.
+dove si beve il mate|CHL|Si beve soprattutto in Patagonia, nel sud freddo e piovoso, tra chi alleva pecore.
+dove si beve il mate|SYR|Lo portarono gli emigranti siriani tornati dall'Argentina, più di cento anni fa. Le foglie arrivano ancora da laggiù.
+dove si beve il mate|LBN|Lo bevono soprattutto i Drusi, sulle montagne: l'abitudine arrivò con gli emigranti tornati dal Sudamerica.
+dove arrivava l'impero inca|ARG|Sul vulcano Llullaillaco, a 6.700 metri, furono trovate tre bambine e bambini inca sacrificati 500 anni fa: il freddo li ha conservati perfetti.
+dove arrivava l'impero inca|PER|La capitale era Cusco: per gli Inca era l'ombelico del mondo. Le sue mura sono fatte di pietre incastrate senza cemento.
+dove arrivava l'impero inca|CHL|Gli Inca arrivarono fino alla zona di Santiago, poi li fermarono i Mapuche. Gli spagnoli non riuscirono a batterli per altri tre secoli.
+dove arrivava l'impero inca|COL|L'impero toccava solo la punta sud-ovest del paese, vicino all'Ecuador: era il suo confine nord.
+dove arrivava l'impero inca|ECU|Quito era la seconda capitale. Qui era cresciuto Atahualpa, l'ultimo imperatore: gli spagnoli lo uccisero nel 1533.
+dove arrivava l'impero inca|BOL|Gli Inca dicevano che il Sole era nato sul lago Titicaca, nell'Isola del Sole: ci sono ancora i loro templi.
+dove vivevano i Maya|MEX|A Chichén Itzá, nei giorni dell'equinozio, l'ombra disegna un serpente che scende lungo la piramide.
+dove vivevano i Maya|SLV|A Joya de Cerén un vulcano coprì di cenere un villaggio maya verso il 600: si sono salvati perfino gli orti e il cibo nei piatti.
+dove vivevano i Maya|GTM|Il cuore dei Maya era qui, nella giungla del Petén: a Tikal una piramide è alta circa 70 metri. Ancora oggi quattro abitanti su dieci sono maya.
+dove vivevano i Maya|HND|A Copán c'è un campo del gioco della palla: con una palla di gomma pesante si giocava usando i fianchi, mai le mani.
+dove vivevano i Maya|BLZ|La piramide maya di Caracol, 43 metri, è ancora oggi uno degli edifici più alti del paese.
+dove si mangia con le bacchette|PRK|Si usano di metallo, piatte e sottili, sempre insieme a un cucchiaio: con quello si mangia il riso.
+dove si mangia con le bacchette|KOR|Sono di metallo e piatte, e si usa anche il cucchiaio: portare la ciotola alla bocca, qui, è maleducato.
+dove si mangia con le bacchette|SGP|Tre abitanti su quattro hanno origini cinesi: i noodle si mangiano con le bacchette, il riso indiano e malese con le mani.
+dove si mangia con le bacchette|VNM|Sono di legno o di bambù. La zuppa più famosa, il pho, si mangia così: bacchette in una mano per i noodle, cucchiaio nell'altra per il brodo.
+con tanti lama|ARG|Vivono nel nord-ovest, sugli altopiani delle Ande attorno a Salta e Jujuy. Più a sud, in Patagonia, c'è il loro cugino selvatico: il guanaco.
+con tanti lama|PER|Gli Inca non avevano cavalli né ruote: tutto viaggiava sui lama, in carovane di centinaia di animali. A Machu Picchu brucano tra le rovine.
+con tanti lama|CHL|Vivono al nord, sull'altopiano vicino alla Bolivia, con gli Aymara, che li decorano con fiocchi di lana colorata.
+con tanti lama|ECU|Vivono sulle montagne. Ai piedi del Chimborazo ci sono anche le vigogne, i loro cugini selvatici: erano sparite e le hanno riportate.
+con tanti lama|BOL|È il paese che ne ha di più: sull'altopiano, a quasi 4.000 metri, danno lana, carne e anche concime per i campi.
+dove vivono gli orsi polari|USA|Vivono solo in Alaska, sulla costa nord: a Kaktovik, in autunno, arrivano a decine vicino alle case.
+dove vivono gli orsi polari|RUS|L'isola di Wrangel, nell'estremo nord-est, si chiama proprio "isola degli orsi polari": ogni inverno tante femmine ci vanno a partorire.
+dove vivono gli orsi polari|CAN|Ne ha circa due terzi del mondo. A Churchill passano ogni autunno per aspettare che il mare geli: chi disturba finisce nella "prigione degli orsi".
+dove vivono gli orsi polari|NOR|Vivono alle isole Svalbard, a metà strada tra la Norvegia e il Polo Nord, insieme a renne e volpi artiche.
+dove vivono gli orsi polari|DNK|Vivono in Groenlandia, che è danese: l'orso bianco è nel suo stemma. Il parco del nord-est è il più grande del mondo.
+dove si incontrano cammelli|CHN|È il cammello a due gobbe, tra il deserto del Gobi e lo Xinjiang: qui passava la Via della Seta. Pochi, selvatici, sopravvivono nel Lop Nur.
+dove si incontrano cammelli|KAZ|Qui si incontrano le due specie: il cammello a due gobbe e il dromedario. Il latte fermentato di cammella, lo "shubat", è una bevanda comune.
+dove si incontrano cammelli|MNG|Nel Gobi ce ne sono centinaia di migliaia, a due gobbe. I pastori suonano uno strumento per commuovere la madre che rifiuta il piccolo.
+dove si incontrano cammelli|IND|Nel deserto del Thar, a Pushkar, ogni autunno c'è una fiera con migliaia di dromedari, dipinti e decorati.
+dove si incontrano cammelli|EGY|Alle piramidi i dromedari portano i turisti. Ma ai tempi dei faraoni quasi non c'erano: sono diventati comuni molto dopo.
+dove si incontrano cammelli|ISR|Li allevano i beduini nel deserto del Negev: ai bordi delle strade ci sono cartelli che avvisano di fare attenzione ai cammelli.
+dove si incontrano cammelli|MAR|Si cavalcano all'alba tra le grandi dune di Merzouga, al confine con l'Algeria. Sono dromedari, con una gobba sola.
+dove si incontrano cammelli|TUR|Sulla costa dell'Egeo d'inverno si fa la lotta tra cammelli: vince chi fa scappare o cadere l'altro. A Selçuk ci va mezza città.
+dove si incontrano cammelli|IRN|È uno dei pochi paesi con tutte e due le specie: dromedari nei deserti caldi del centro, qualche cammello a due gobbe nel nord-ovest freddo.
+dove si incontrano cammelli|AFG|I nomadi Kuchi si spostano con i dromedari carichi di tende. Nel nord-est, sui monti del Pamir, usano quelli a due gobbe.
+dove si incontrano cammelli|LBY|I Tuareg e i beduini li usano da secoli per attraversare il Sahara: un dromedario può portare più di 150 kg.
+dove si incontrano cammelli|ARE|Qui si corrono gare con dromedari che valgono milioni. In sella, al posto dei bambini di una volta, ci sono piccoli robot.
+dove si incontrano cammelli|ETH|Nella depressione della Dancalia, tra i posti più caldi della Terra, lunghe carovane di dromedari portano via lastre di sale.
+dove si incontrano cammelli|SAU|C'è un festival con un concorso di bellezza per dromedari: hanno squalificato quelli con le labbra gonfiate dal botulino.
+dove si incontrano cammelli|DZA|I Tuareg dell'Hoggar cavalcano dromedari bianchi, veloci e alti: si chiamano "mehari", come una vecchia auto della Citroën.
+dove si incontrano cammelli|PAK|A Karachi c'è una razza che sa nuotare: il cammello di Kharai attraversa il mare per mangiare le mangrovie.
+dove si incontrano cammelli|NGA|Si incontrano nel nord, dove comincia la savana secca. Kano, la grande città di quella zona, è cresciuta con le carovane che attraversavano il Sahara.
+dove si incontrano cammelli|TUN|A Douz, "la porta del Sahara", ogni dicembre c'è un festival con le corse dei dromedari.
+dove si incontrano cammelli|KEN|Vivono nel nord arido: a Maralal per anni si è corso un derby di dromedari, aperto anche ai turisti. Con la siccità, molti pastori li preferiscono alle mucche.
+dove si incontrano cammelli|SYR|A Palmira erano la ricchezza della città: le sue carovane di dromedari portavano a Roma seta e spezie dell'Oriente.
+dove si incontrano cammelli|ERI|Tra le montagne e il Mar Rosso trasportano ancora sale, legna e acqua. Il dromedario è anche nello stemma del paese.
+dove si incontrano cammelli|UZB|A Samarcanda e Bukhara arrivavano le carovane della Via della Seta: camminavano di notte e dormivano nei caravanserragli.
+dove si incontrano cammelli|SEN|Nel piccolo deserto di Lompoul, vicino all'oceano, si fanno giri sulle dune a dorso di dromedario.
+dove si incontrano cammelli|IRQ|I primi a scrivere di loro furono gli Assiri, che vivevano proprio qui: erano le cavalcature degli arabi del deserto.
+dove si incontrano cammelli|JOR|Nel deserto rosso del Wadi Rum i beduini portano in giro i visitatori: lì è stato girato "Lawrence d'Arabia".
+dove si incontrano cammelli|SOM|È il paese che ne ha di più al mondo: oltre sei milioni. Il loro latte si beve ogni giorno e lo si vende per strada.
+dove si incontrano cammelli|YEM|Da qui partiva la Via dell'incenso: carovane di dromedari attraversavano tutta l'Arabia per portarlo fino al Mediterraneo.
+dove si incontrano cammelli|QAT|Alla pista di Al Shahaniya corrono con un robot in sella: i padroni seguono la gara in auto, a fianco.
+dove si incontrano cammelli|SDN|Ne ha milioni. Ogni anno mandrie intere camminano per settimane nel deserto fino al mercato di Birqash, vicino al Cairo.
+dove si incontrano cammelli|KWT|È un paese quasi tutto di deserto: i dromedari si allevano ancora, per il latte e per le corse.
+dove si incontrano cammelli|MRT|Dai dromedari arriva quasi tutto: latte, carne, viaggi. Qui fanno perfino un formaggio di cammella, il "caravane".
+dove si incontrano cammelli|TKM|Qui il latte di cammella si beve fermentato e un po' frizzante: si chiama "chal", ed è la bevanda dell'estate.
+dove si incontrano cammelli|OMN|Nel sud, nel Dhofar, quando arriva il monsone i dromedari pascolano su colline verdi e nebbiose che sembrano l'Irlanda.
+dove si incontrano cammelli|MLI|Le carovane di dromedari portano il sale dalle miniere di Taoudenni a Timbuctù: ogni animale carica quattro grandi lastre.
+dove si incontrano cammelli|BHR|A Janabiyah c'è un allevamento con un centinaio di dromedari: è uno dei posti che si va a vedere sull'isola.
+dove si incontrano cammelli|NER|Alla festa della "Cure Salée", quando finiscono le piogge, i Tuareg sfilano sui dromedari a Ingall.
+dove si incontrano cammelli|TCD|È tra i paesi che ne hanno di più. All'oasi di Archei bevono a centinaia tra pareti di roccia, dove vivono ancora dei coccodrilli.
+dove si incontrano cammelli|DJI|Portano il sale dal lago Assal, il punto più basso dell'Africa: 155 metri sotto il mare.
+lin-ara|EGY|L'arabo egiziano lo capiscono quasi tutti nel mondo arabo, grazie ai film e alle canzoni del Cairo. Lo parlano oltre 100 milioni di persone.
+lin-ara|MAR|Nella vita di tutti i giorni si parla la darija, un arabo pieno di parole berbere, francesi e spagnole: gli altri arabi faticano a capirlo.
+lin-ara|LBY|L'arabo di qui è pieno di parole prese dall'italiano: sono rimaste dal tempo della colonia, che durò fino alla Seconda guerra mondiale.
+lin-ara|DZA|È ufficiale insieme al berbero, dal 2016. Per strada si mescolano arabo e francese, anche nella stessa frase.
+lin-ara|TUN|L'arabo di qui ha parole berbere, turche, francesi e anche italiane: la Sicilia è a circa 150 km.
+lin-ara|SYR|Qui si parla arabo, ma in un paesino di montagna, Maalula, si usa ancora l'aramaico: la lingua di Gesù.
+lin-ara|LBN|Molti a Beirut mescolano tre lingue nella stessa frase: arabo, francese e inglese. I francesi governarono qui fino al 1943.
+lin-ara|IRQ|A Baghdad, circa 1.200 anni fa, si traducevano in arabo i libri dei Greci: la "Casa della Sapienza" ci ha salvato molti testi antichi.
+lin-ara|JOR|Il primo alfabeto arabo viene quasi certamente da quello dei Nabatei, il popolo che costruì Petra.
+lin-ara|SAU|L'arabo del Corano è quello che si parlava qui, tra La Mecca e Medina, 1.400 anni fa. A scuola si studia ancora quello.
+lin-ara|YEM|A nord si parlava un'altra lingua antica, il sudarabico: ne resta traccia nel mehri, che gli arabi non capiscono.
+lin-ara|ARE|Qui solo un abitante su dieci è del posto: l'arabo è la lingua ufficiale, ma nei negozi si parla soprattutto inglese, hindi e urdu.
+lin-ara|QAT|Da Doha trasmette Al Jazeera, la televisione in arabo più seguita: nacque nel 1996.
+lin-ara|KWT|L'arabo di qui ha preso parole dall'inglese, dal persiano e dalle lingue dell'India: le portarono i mercanti di perle.
+lin-ara|OMN|Oltre all'arabo ci si parla lo swahili: per secoli Zanzibar fu sua, e molti sono tornati da lì.
+lin-ara|BHR|Ci sono due parlate arabe diverse, una dei villaggi sciiti e una delle famiglie sunnite venute dal deserto.
+lin-ara|ERI|Non c'è una lingua ufficiale scritta nella Costituzione: si lavora in tigrino, arabo e inglese.
+lin-ara|SOM|Qui la lingua di casa è il somalo: l'arabo si impara soprattutto alla scuola coranica e serve per il commercio con l'altra sponda del mare.
+lin-ara|SDN|Lo parlano quasi tutti, con accento e parole africane: insieme all'inglese è lingua ufficiale. "Bilad as-Sudan" in arabo vuol dire "terra dei neri".
+lin-ara|MRT|L'arabo di qui si chiama hassaniya: lo portarono tribù beduine arrivate dallo Yemen, si racconta, molti secoli fa.
+lin-ara|TCD|È lingua ufficiale con il francese. L'arabo ciadiano è quello con cui si capiscono al mercato popoli che parlano più di 100 lingue diverse.
+lin-ara|DJI|È lingua ufficiale con il francese, ma in casa si parlano somalo e afar.
+lin-ara|COM|È ufficiale con il francese e il comoriano, che è un cugino dello swahili pieno di parole arabe.
+dove a Natale è estate|BRA|A Brasilia a dicembre di giorno ci sono in media 27 gradi, a luglio 26: è estate, ma anche l'inverno è dolce.
+dove a Natale è estate|ARG|A Buenos Aires a dicembre di giorno ci sono in media 29 gradi, a luglio 16: Natale cade all'inizio dell'estate.
+dove a Natale è estate|PER|A Lima a dicembre di giorno ci sono in media 24 gradi, a luglio 20: è estate, ma anche l'inverno è dolce.
+dove a Natale è estate|ZAF|A Città del Capo a dicembre di giorno ci sono in media 26 gradi, a luglio 18: Natale cade all'inizio dell'estate.
+dove a Natale è estate|PRY|A Asunción a dicembre di giorno ci sono in media 33 gradi, a luglio 22: Natale cade all'inizio dell'estate.
+dove a Natale è estate|URY|A Montevideo a dicembre di giorno ci sono in media 26 gradi, a luglio 15: Natale cade all'inizio dell'estate.
+dove a Natale è estate|CHL|A Santiago a dicembre di giorno ci sono in media 29 gradi, a luglio 16: Natale cade all'inizio dell'estate.
+dove a Natale è estate|MUS|A Port Louis a dicembre di giorno ci sono in media 31 gradi, a luglio 27: è estate, ma anche l'inverno è dolce.
+dove a Natale è estate|TZA|A Dar es Salaam a dicembre di giorno ci sono in media 32 gradi, a luglio 30: è estate, ma anche l'inverno è dolce.
+dove a Natale è estate|SYC|A Victoria, la capitale, di giorno ci sono in media 30 gradi a dicembre e 28 a luglio: vicino all'equatore l'estate quasi non si distingue.
+dove a Natale è estate|MDG|A Antananarivo a dicembre di giorno ci sono in media 27 gradi, a luglio 20: Natale cade all'inizio dell'estate.
+dove a Natale è estate|RWA|A Kigali di giorno ci sono in media 27 gradi sia a dicembre sia a luglio: vicino all'equatore l'estate quasi non si distingue.
+dove a Natale è estate|BOL|A La Paz, oltre 3.600 metri di quota, a dicembre di giorno ci sono in media solo 16 gradi. È estate lo stesso: a luglio sono 14, e di notte si gela.
+dove a Natale è estate|FJI|A Suva a dicembre di giorno ci sono in media 31 gradi, a luglio 27: è estate, ma anche l'inverno è dolce.
+dove a Natale è estate|AGO|A Luanda a dicembre di giorno ci sono in media 29 gradi, a luglio 25: è estate, ma anche l'inverno è dolce.
+dove a Natale è estate|NAM|A Windhoek a dicembre di giorno ci sono in media 31 gradi, a luglio 21: Natale cade all'inizio dell'estate.
+dove a Natale è estate|PNG|A Port Moresby a dicembre di giorno ci sono in media 32 gradi, a luglio 30: è estate, ma anche l'inverno è dolce.
+dove a Natale è estate|ZWE|A Harare a dicembre di giorno ci sono in media 26 gradi, a luglio 22: è estate, ma anche l'inverno è dolce.
+dove a Natale è estate|SWZ|A Mbabane a dicembre di giorno ci sono in media 25 gradi, a luglio 19: Natale cade all'inizio dell'estate.
+dove a Natale è estate|MOZ|A Maputo a dicembre di giorno ci sono in media 31 gradi, a luglio 26: è estate, ma anche l'inverno è dolce.
+dove a Natale è estate|BWA|A Gaborone a dicembre di giorno ci sono in media 33 gradi, a luglio 23: Natale cade all'inizio dell'estate.
+dove a Natale è estate|ZMB|A Lusaka a dicembre di giorno ci sono in media 28 gradi, a luglio 26: è estate, ma anche l'inverno è dolce.
+dove a Natale è estate|MWI|A Lilongwe a dicembre di giorno ci sono in media 28 gradi, a luglio 23: Natale cade all'inizio dell'estate.
+dove a Natale è estate|TLS|A Dili di giorno ci sono in media 32 gradi a dicembre e 31 a luglio: vicino all'equatore l'estate quasi non si distingue.
+dove a Natale è estate|WSM|A Apia di giorno ci sono in media 31 gradi a dicembre e 30 a luglio: vicino all'equatore l'estate quasi non si distingue.
+dove a Natale è estate|BDI|A Bujumbura di giorno ci sono in media 28 gradi a dicembre e 29 a luglio: vicino all'equatore l'estate quasi non si distingue.
+dove a Natale è estate|VUT|A Port Vila a dicembre di giorno ci sono in media 31 gradi, a luglio 26: è estate, ma anche l'inverno è dolce.
+dove a Natale è estate|LSO|A Maseru a dicembre di giorno ci sono in media 28 gradi, a luglio 17: Natale cade all'inizio dell'estate.
+dove a Natale è estate|SLB|A Honiara di giorno ci sono in media 32 gradi a dicembre e 31 a luglio: vicino all'equatore l'estate quasi non si distingue.
+dove a Natale è estate|TUV|A Funafuti di giorno ci sono in media 32 gradi a dicembre e 31 a luglio: vicino all'equatore l'estate quasi non si distingue.
+dove a Natale è estate|TON|A Nuku'alofa a dicembre di giorno ci sono in media 29 gradi, a luglio 25: è estate, ma anche l'inverno è dolce.
+dove a Natale è estate|COM|A Moroni a dicembre di giorno ci sono in media 31 gradi, a luglio 28: è estate, ma anche l'inverno è dolce.
+dove a Natale è estate|AUS|A Sydney a dicembre di giorno ci sono in media 26 gradi, a luglio 18: Natale cade all'inizio dell'estate. Il pranzo di Natale si fa spesso alla griglia o in spiaggia.
+dove a Natale è estate|NZL|A Auckland a dicembre di giorno ci sono in media 22 gradi, a luglio 15: Natale cade all'inizio dell'estate. Il pranzo di Natale si fa spesso alla griglia o in spiaggia.
+dove a Natale è estate|NRU|L'equatore passa a circa 60 km dall'isola: qui dicembre e luglio sono caldi uguali, e l'estate esiste solo sul calendario.
+geo-sud|AUS|Canberra è circa 3.900 km sotto l'equatore. Alla stessa distanza, ma sopra, c'è Tokyo, più o meno. Quando da noi è estate, lì è inverno.
+geo-sud|ARG|L'equatore passa circa 3.830 km più a nord di Buenos Aires. Dall'altra parte, alla stessa distanza, c'è Kabul. Quando da noi è estate, lì è inverno.
+geo-sud|PER|Lima è circa 1.330 km sotto l'equatore. Alla stessa distanza, ma sopra, c'è Managua.
+geo-sud|ZAF|L'equatore passa circa 3.750 km più a nord di Città del Capo. Dall'altra parte, alla stessa distanza, c'è Beirut, più o meno. Quando da noi è estate, lì è inverno.
+geo-sud|NZL|Wellington è circa 4.570 km sotto l'equatore. Alla stessa distanza, ma sopra, c'è Tirana. Quando da noi è estate, lì è inverno.
+geo-sud|PRY|L'equatore passa circa 2.800 km più a nord di Asunción. Dall'altra parte, alla stessa distanza, c'è Doha. Quando da noi è estate, lì è inverno.
+geo-sud|URY|Montevideo è circa 3.860 km sotto l'equatore. Alla stessa distanza, ma sopra, c'è Nicosia. Quando da noi è estate, lì è inverno.
+geo-sud|CHL|L'equatore passa circa 3.700 km più a nord di Santiago. Dall'altra parte, alla stessa distanza, c'è Damasco. Quando da noi è estate, lì è inverno.
+geo-sud|MUS|Port Louis è circa 2.230 km sotto l'equatore. Alla stessa distanza, ma sopra, c'è Naypyidaw, la capitale del Myanmar. Quando da noi è estate, lì è inverno.
+geo-sud|TZA|L'equatore passa circa 680 km più a nord di Dodoma. Dall'altra parte, alla stessa distanza, c'è Lomé, la capitale del Togo. Così vicino, fa caldo tutto l'anno.
+geo-sud|SYC|Victoria, la capitale, è circa 510 km sotto l'equatore. Alla stessa distanza, ma sopra, c'è Bogotá. Così vicino, fa caldo tutto l'anno.
+geo-sud|MDG|L'equatore passa circa 2.090 km più a nord di Antananarivo. Dall'altra parte, alla stessa distanza, c'è Port-au-Prince, più o meno. Quando da noi è estate, lì è inverno.
+geo-sud|RWA|Kigali è circa 220 km sotto l'equatore. Alla stessa distanza, ma sopra, c'è Mogadiscio. Così vicino, fa caldo tutto l'anno.
+geo-sud|BOL|L'equatore passa circa 1.820 km più a nord di La Paz. Dall'altra parte, alla stessa distanza, c'è Dakar, più o meno.
+geo-sud|FJI|Suva è circa 2.000 km sotto l'equatore. Alla stessa distanza, ma sopra, c'è Kingston, in Giamaica.
+geo-sud|AGO|L'equatore passa circa 980 km più a nord di Luanda. Dall'altra parte, alla stessa distanza, c'è la città di Panama. Così vicino, fa caldo tutto l'anno.
+geo-sud|PNG|Port Moresby è circa 1.050 km sotto l'equatore. Alla stessa distanza, ma sopra, c'è Conakry, in Guinea. Così vicino, fa caldo tutto l'anno.
+geo-sud|ZWE|L'equatore passa circa 1.970 km più a nord di Harare. Dall'altra parte, alla stessa distanza, c'è Kingston, in Giamaica.
+geo-sud|SWZ|Mbabane è circa 2.910 km sotto l'equatore. Alla stessa distanza, ma sopra, c'è Manama, in Bahrein. Quando da noi è estate, lì è inverno.
+geo-sud|MOZ|L'equatore passa circa 2.870 km più a nord di Maputo. Dall'altra parte, alla stessa distanza, c'è Manama, in Bahrein. Quando da noi è estate, lì è inverno.
+geo-sud|BWA|Gaborone è circa 2.730 km sotto l'equatore. Alla stessa distanza, ma sopra, c'è Riad. Quando da noi è estate, lì è inverno.
+geo-sud|ZMB|L'equatore passa circa 1.700 km più a nord di Lusaka. Dall'altra parte, alla stessa distanza, c'è Asmara.
+geo-sud|MWI|Lilongwe è circa 1.550 km sotto l'equatore. Alla stessa distanza, ma sopra, c'è Bangkok.
+geo-sud|TLS|L'equatore passa circa 950 km più a nord di Dili. Dall'altra parte, alla stessa distanza, c'è Freetown, in Sierra Leone. Così vicino, fa caldo tutto l'anno.
+geo-sud|WSM|Apia è circa 1.530 km sotto l'equatore. Alla stessa distanza, ma sopra, c'è Bangkok.
+geo-sud|BDI|L'equatore passa circa 380 km più a nord di Gitega. Dall'altra parte, alla stessa distanza, c'è Kuala Lumpur. Così vicino, fa caldo tutto l'anno.
+geo-sud|VUT|Port Vila è circa 1.960 km sotto l'equatore. Alla stessa distanza, ma sopra, c'è Vientiane, in Laos.
+geo-sud|LSO|L'equatore passa circa 3.240 km più a nord di Maseru. Dall'altra parte, alla stessa distanza, c'è Kuwait City. Quando da noi è estate, lì è inverno.
+geo-sud|SLB|Honiara è circa 1.040 km sotto l'equatore. Alla stessa distanza, ma sopra, c'è Conakry, in Guinea. Così vicino, fa caldo tutto l'anno.
+geo-sud|TUV|L'equatore passa circa 940 km più a nord di Funafuti. Dall'altra parte, alla stessa distanza, c'è Freetown, in Sierra Leone. Così vicino, fa caldo tutto l'anno.
+geo-sud|TON|Nuku'alofa è circa 2.340 km sotto l'equatore. Alla stessa distanza, ma sopra, c'è Hanoi. Quando da noi è estate, lì è inverno.
+geo-sud|COM|L'equatore passa circa 1.290 km più a nord di Moroni. Dall'altra parte, alla stessa distanza, c'è Gibuti.
+geo-sud|NAM|Il Tropico del Capricorno passa circa 100 km a sud di Windhoek, la capitale. Quando da noi è estate, qui è inverno e di notte può gelare.
+geo-sud|NRU|Sta sotto l'equatore per un soffio: circa 60 km. Fa caldo tutto l'anno, e le stagioni quasi non esistono.
+dove vivono leoni|ZAF|Nel parco Kruger, grande come la Puglia, ce ne sono più di 1.500: si vedono dalla macchina.
+dove vivono leoni|ETH|I maschi di qui hanno spesso la criniera scura. Alcuni vivono nella foresta umida di Harenna, sui monti Bale.
+dove vivono leoni|COD|Vivono nel parco dei Virunga, lo stesso dei gorilla di montagna: ai leoni la savana, ai gorilla i vulcani.
+dove vivono leoni|NGA|Ne restano pochissimi, nei parchi di Kainji e Yankari. Nell'Africa occidentale il leone è a un passo dalla scomparsa.
+dove vivono leoni|KEN|Nel parco di Nairobi si fotografano i leoni con i grattacieli sullo sfondo. A Tsavo molti maschi sono senza criniera.
+dove vivono leoni|SEN|Gli ultimi sono nel parco di Niokolo-Koba, nel sud-est. Il leone è anche il simbolo del paese e della nazionale di calcio.
+dove vivono leoni|TZA|È il paese che ne ha di più. Nel Serengeti sono circa 3.000 e seguono la grande migrazione degli gnu.
+dove vivono leoni|SOM|Ne resta qualcuno solo nel sud, verso il confine con il Kenya.
+dove vivono leoni|BFA|Vivono nel parco di Arly, nel sud-est: con quelli di Benin e Niger sono il gruppo più grande dell'Africa occidentale.
+dove vivono leoni|RWA|Erano spariti dopo la guerra. Nel 2015 ne hanno portati sette dal Sudafrica nel parco dell'Akagera: ora sono decine.
+dove vivono leoni|SDN|Vivono nel parco di Dinder, vicino al confine con l'Etiopia.
+dove vivono leoni|CMR|Vivono nei parchi del nord, come Waza e Bénoué. La nazionale di calcio si chiama "i leoni indomabili".
+dove vivono leoni|AGO|La lunga guerra civile li ha quasi fatti sparire: ne restano pochi, soprattutto nel sud-est del paese.
+dove vivono leoni|UGA|Nel parco Queen Elizabeth i leoni si arrampicano sugli alberi e dormono sui rami.
+dove vivono leoni|NAM|Alcuni vivono nel deserto e arrivano fino alla spiaggia dell'Atlantico, dove cacciano le otarie.
+dove vivono leoni|ZWE|Nel parco di Hwange viveva Cecil, il leone dalla criniera nera ucciso da un cacciatore nel 2015: ne parlò tutto il mondo.
+dove vivono leoni|SWZ|Vivono nel parco reale di Hlane. Il re qui ha come titolo "Ngwenyama": vuol dire proprio leone.
+dove vivono leoni|MOZ|Nel parco di Gorongosa, dopo la guerra, erano rimasti in pochissimi. Oggi sono più di cento.
+dove vivono leoni|NER|I pochi rimasti sono nel parco W, che prende il nome dalle curve a W del fiume Niger.
+dove vivono leoni|TCD|Vivono nel parco di Zakouma, insieme a branchi enormi di bufali.
+dove vivono leoni|SSD|Vivono nel parco di Boma, dove passano milioni di antilopi in migrazione.
+dove vivono leoni|BEN|Vivono nel parco della Pendjari, nel nord: uno degli ultimi rifugi dei leoni in Africa occidentale.
+dove vivono leoni|BWA|Nella zona di Savuti, nel parco del Chobe, alcuni branchi hanno imparato a cacciare gli elefanti.
+dove vivono leoni|ZMB|Nella pianura di Liuwa per anni visse una sola leonessa, Lady Liuwa: era così sola che cercava la compagnia degli uomini.
+dove vivono leoni|MWI|Erano spariti quasi del tutto: dal 2012 sono stati riportati nelle riserve di Majete e poi di Liwonde.
+dove vivono leoni|CAF|Vivono nelle savane del nord, dove i guardaparco devono difenderli da bande armate di bracconieri.
+dove vivono giraffe|ZAF|Se ne incontrano migliaia nel parco Kruger. È alta più di 5 metri, ma nel collo ha sette vertebre, come noi.
+dove vivono giraffe|ETH|È la giraffa della Nubia, rarissima: la si trova nel parco di Gambella, al confine con il Sud Sudan.
+dove vivono giraffe|COD|Ne restano poche decine, tutte nel parco della Garamba. Qui vive anche la sua unica parente: l'okapi.
+dove vivono giraffe|KEN|È l'unico paese con tre tipi diversi: masai, reticolata e di Rothschild. A Nairobi, in un hotel, infilano la testa dalle finestre.
+dove vivono giraffe|TZA|La giraffa masai è l'animale nazionale: ha macchie frastagliate, come foglie di vite.
+dove vivono giraffe|SOM|È la giraffa reticolata, con le macchie disegnate come una rete. Ne resta qualcuna nel sud.
+dove vivono giraffe|RWA|Vivono nel parco dell'Akagera: discendono da sei giraffe portate dal Kenya nel 1986.
+dove vivono giraffe|CMR|Vivono nel parco di Waza, nell'estremo nord, vicino al lago Ciad.
+dove vivono giraffe|AGO|Erano sparite dal parco di Iona: nel 2023 ne hanno riportate 14 dalla Namibia, con un viaggio in camion di 36 ore.
+dove vivono giraffe|UGA|Nel parco delle cascate Murchison ne vive il gruppo più grande di giraffe della Nubia al mondo.
+dove vivono giraffe|NAM|Nel parco di Etosha, per bere alle pozze, devono allargare le zampe davanti: è il momento in cui i leoni attaccano.
+dove vivono giraffe|ZWE|Si incontrano nei parchi di Hwange e Gonarezhou.
+dove vivono giraffe|SWZ|Si vedono nel parco reale di Hlane: era la riserva di caccia del re.
+dove vivono giraffe|MOZ|Erano quasi sparite con la guerra: sono state riportate nel parco di Zinave e in quello di Maputo.
+dove vivono giraffe|NER|Sono le ultime dell'Africa occidentale. Negli anni Novanta erano 49: oggi sono centinaia, e vivono accanto ai villaggi.
+dove vivono giraffe|TCD|Nel parco di Zakouma vive più della metà di tutte le giraffe del Kordofan, un tipo rarissimo.
+dove vivono giraffe|SSD|Vivono nei parchi di Boma e Badingilo, nelle grandi pianure lungo il Nilo Bianco.
+dove vivono giraffe|BWA|Nel parco del Chobe si vedono bere al fiume insieme agli elefanti. Una lingua di giraffa è lunga quasi mezzo metro.
+dove vivono giraffe|ZMB|Nella valle del Luangwa vive un tipo di giraffa che non esiste in nessun altro posto: è la giraffa di Thornicroft.
+dove vivono giraffe|MWI|Vivono nel parco di Lengwe e, dal 2018, nella riserva di Majete: ne hanno portate 13 dal Sudafrica.
+dove vivono giraffe|CAF|Ne restano poche, nelle savane del nord: sono giraffe del Kordofan, tra le più rare.
+dove vivono elefanti asiatici|CHN|Vivono solo nello Yunnan, nel sud. Nel 2021 un branco si mise in marcia per 500 km e attraversò paesi e città.
+dove vivono elefanti asiatici|IND|Più della metà di tutti gli elefanti asiatici vive qui. Il dio Ganesh, che porta fortuna, ha la testa di elefante.
+dove vivono elefanti asiatici|IDN|Vive a Sumatra, nel parco del Gunung Leuser: l'unico posto con elefanti, tigri, rinoceronti e oranghi insieme.
+dove vivono elefanti asiatici|THA|È l'animale nazionale, e un elefante bianco era sulla vecchia bandiera. Quelli selvatici vivono nei parchi, come Kaeng Krachan.
+dove vivono elefanti asiatici|BGD|Ne restano poche centinaia, nel sud-est, verso il confine con il Myanmar.
+dove vivono elefanti asiatici|LKA|A Minneriya, quando il lago si abbassa, se ne radunano centinaia: è il più grande raduno di elefanti asiatici.
+dove vivono elefanti asiatici|VNM|Ne restano forse un centinaio. Nel parco di Yok Đôn hanno smesso di farli cavalcare: ora i turisti li guardano da lontano.
+dove vivono elefanti asiatici|MMR|Migliaia lavorano ancora nelle foreste, a trascinare tronchi di teak. A sera li lasciano liberi nel bosco.
+dove vivono elefanti asiatici|NPL|Vivono nella pianura del sud, nei parchi di Chitwan e Bardiya, insieme a tigri e rinoceronti.
+dove vivono elefanti asiatici|BTN|Vivono nelle foreste del sud, nel parco di Royal Manas. D'estate salgono in montagna.
+dove vivono elefanti asiatici|KHM|Vivono sui monti Cardamomi, una delle ultime grandi foreste della zona. Ad Angkor sono scolpiti sulle mura.
+dove vivono elefanti asiatici|MYS|Oltre che nella penisola vivono nel Borneo: lì sono più piccoli e tranquilli, con una coda così lunga che quasi tocca terra.
+dove vivono elefanti asiatici|LAO|L'antico nome del paese era Lan Xang: "un milione di elefanti". Oggi quelli selvatici sono poche centinaia.
+dove vivono tigri|CHN|Nel nord-est, al confine con la Russia, c'è un parco grande quasi come la Calabria creato apposta per tigri e leopardi.
+dove vivono tigri|IND|Ci vivono circa tre quarti di tutte le tigri selvatiche del mondo: più di 3.000. È l'animale nazionale.
+dove vivono tigri|IDN|È la tigre di Sumatra, la più piccola. Quelle di Bali e di Giava, invece, si sono estinte nel Novecento.
+dove vivono tigri|THA|Vivono nelle foreste dell'ovest, a Huai Kha Khaeng. È uno dei pochi paesi del sud-est asiatico dove stanno aumentando.
+dove vivono tigri|BGD|Vivono nelle Sundarbans, una foresta di mangrovie sul mare: nuotano da un'isola all'altra.
+dove vivono tigri|MMR|Ne restano poche decine. Per loro è nata la riserva della valle di Hukaung, una delle più grandi del mondo.
+dove vivono tigri|NPL|Nel 2009 erano 121: oggi sono quasi il triplo. Vivono nei parchi di Chitwan e Bardiya.
+dove vivono tigri|BTN|Qui le tigri salgono sull'Himalaya: le hanno fotografate oltre i 4.000 metri, dove vive il leopardo delle nevi.
+dove vivono tigri|MYS|È nello stemma, ed è il soprannome della nazionale di calcio. Ma in libertà ne restano meno di 150.

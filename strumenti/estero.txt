@@ -416,14 +416,14 @@
 >SXM|Sint Maarten e Philipsburg: 11 lettere.
 >SHN|Sant'Elena e Jamestown: 9 lettere.
 @al-siglastrana
->FRO|La sua è .fo.
->SPM|La sua è .pm.
->MAF|La sua è .fr.
->BLM|La sua è .bl.
->COK|La sua è .ck.
->NFK|La sua è .nf.
->IOA|La sua è .cx.
->HMD|La sua è .hm.
+>FRO|La sigla dei suoi siti è .fo.
+>SPM|La sigla dei suoi siti è .pm.
+>MAF|La sigla dei suoi siti è .fr.
+>BLM|La sigla dei suoi siti è .bl.
+>COK|La sigla dei suoi siti è .ck.
+>NFK|La sigla dei suoi siti è .nf.
+>IOA|La sigla dei suoi siti è .cx.
+>HMD|La sigla dei suoi siti è .hm.
 @al-merci
 >GGY JEY SXM|
 @al-gracias

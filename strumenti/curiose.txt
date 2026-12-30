@@ -522,7 +522,7 @@
 >SWE|Sette volte: la prima con gli ABBA, nel 1974.
 >IRL|Sette volte, di cui tre di fila.
 >HRV|Vinse nel 1989 per la Jugoslavia, con un gruppo di Zara.
-@bond|schermo|t|dove è ambientata almeno una scena di James Bond|Contano i film ufficiali: vale il paese mostrato nella storia.|Il primo film, del 1962, si svolge in Giamaica, dove Ian Fleming scriveva i romanzi.|JAM GBR RUS TUR ITA MEX USA CHE FRA BHS NOR JPN PRT EGY ZAF NLD DEU CHN LBN THA CAN AUT PLW MLT MAR BRA GTM ALB GRC ESP CUB IND ISL SVK AFG PAK MCO VNM AZE *KAZ PRK KOR CZE *UGA *MDG SRB MNE *HTI PAN BOL CHL VAT|Wikipedia (en): List of James Bond film locations
+@bond|schermo|t|dove è ambientata almeno una scena di James Bond|Contano i film ufficiali: vale il paese mostrato nella storia.|Il primo film, del 1962, si svolge in Giamaica, dove Ian Fleming scriveva i romanzi.|JAM GBR RUS TUR ITA MEX USA CHE FRA BHS NOR JPN PRT EGY ZAF NLD DEU CHN LBN THA CAN AUT MLT MAR BRA GTM ALB GRC ESP CUB IND ISL SVK AFG PAK MCO VNM AZE *KAZ PRK KOR CZE *UGA *MDG SRB MNE *HTI PAN BOL CHL VAT|Wikipedia (en): List of James Bond film locations
 >ITA|Venezia, Cortina, Matera, il lago di Garda: Bond ci torna spesso.
 >MDG|È qui l'inseguimento sulla gru, all'inizio di Casino Royale.
 >UGA|Casino Royale comincia proprio qui.
@@ -4757,47 +4757,47 @@
 >ISR|I suoi siti finiscono in .il
 >DOM|I suoi siti finiscono in .do
 @al-siglastrana|parole|r|che ha una sigla internet con un'iniziale diversa dal nome in italiano|È quella in fondo agli indirizzi dei siti: per l'Italia è .it||ARE CAF CHE COD COM CZE DEU DJI DOM DZA ESP FSM GBR HRV HUN JAM JOR JPN KHM KNA KOR LCA LKA MCO MHL MMR NLD PHL PRK SAU SLB SLV SRB SWZ TCD USA VCT WSM ZAF VAT KOS|mledoze/countries
->ARE|La sua è .ae.
->CAF|La sua è .cf.
->CHE|La sua è .ch, da Confoederatio Helvetica, il nome latino.
->COD|La sua è .cd.
->COM|La sua è .km.
->CZE|La sua è .cz.
->DEU|La sua è .de, da Deutschland.
->DJI|La sua è .dj.
->DOM|La sua è .do.
->DZA|La sua è .dz, da Dzayer, il nome berbero.
->ESP|La sua è .es, da España.
->FSM|La sua è .fm.
->GBR|La sua è .uk, da United Kingdom.
->HRV|La sua è .hr, da Hrvatska.
->HUN|La sua è .hu, da Hungary.
->JAM|La sua è .jm.
->JOR|La sua è .jo, da Jordan.
->JPN|La sua è .jp, da Japan.
->KHM|La sua è .kh, da Kampuchea, il nome locale.
->KNA|La sua è .kn.
->KOR|La sua è .kr, da Korea.
->LCA|La sua è .lc.
->LKA|La sua è .lk.
->MCO|La sua è .mc.
->MHL|La sua è .mh.
->MMR|La sua è .mm.
->NLD|La sua è .nl, da Netherlands.
->PHL|La sua è .ph.
->PRK|La sua è .kp, dalle iniziali del nome ufficiale.
->SAU|La sua è .sa.
->SLB|La sua è .sb.
->SLV|La sua è .sv.
->SRB|La sua è .rs.
->SWZ|La sua è .sz.
->TCD|La sua è .td.
->USA|La sua è .us.
->VCT|La sua è .vc.
->WSM|La sua è .ws.
->ZAF|La sua è .za, da Zuid-Afrika, in olandese.
->VAT|La sua è .va.
->KOS|La sua è .xk.
+>ARE|La sigla dei suoi siti è .ae.
+>CAF|La sigla dei suoi siti è .cf.
+>CHE|La sigla dei suoi siti è .ch, da Confoederatio Helvetica, il nome latino.
+>COD|La sigla dei suoi siti è .cd.
+>COM|La sigla dei suoi siti è .km.
+>CZE|La sigla dei suoi siti è .cz.
+>DEU|La sigla dei suoi siti è .de, da Deutschland.
+>DJI|La sigla dei suoi siti è .dj.
+>DOM|La sigla dei suoi siti è .do.
+>DZA|La sigla dei suoi siti è .dz, da Dzayer, il nome berbero.
+>ESP|La sigla dei suoi siti è .es, da España.
+>FSM|La sigla dei suoi siti è .fm.
+>GBR|La sigla dei suoi siti è .uk, da United Kingdom.
+>HRV|La sigla dei suoi siti è .hr, da Hrvatska.
+>HUN|La sigla dei suoi siti è .hu, da Hungary.
+>JAM|La sigla dei suoi siti è .jm.
+>JOR|La sigla dei suoi siti è .jo, da Jordan.
+>JPN|La sigla dei suoi siti è .jp, da Japan.
+>KHM|La sigla dei suoi siti è .kh, da Kampuchea, il nome locale.
+>KNA|La sigla dei suoi siti è .kn.
+>KOR|La sigla dei suoi siti è .kr, da Korea.
+>LCA|La sigla dei suoi siti è .lc.
+>LKA|La sigla dei suoi siti è .lk.
+>MCO|La sigla dei suoi siti è .mc.
+>MHL|La sigla dei suoi siti è .mh.
+>MMR|La sigla dei suoi siti è .mm.
+>NLD|La sigla dei suoi siti è .nl, da Netherlands.
+>PHL|La sigla dei suoi siti è .ph.
+>PRK|La sigla dei suoi siti è .kp, dalle iniziali del nome ufficiale.
+>SAU|La sigla dei suoi siti è .sa.
+>SLB|La sigla dei suoi siti è .sb.
+>SLV|La sigla dei suoi siti è .sv.
+>SRB|La sigla dei suoi siti è .rs.
+>SWZ|La sigla dei suoi siti è .sz.
+>TCD|La sigla dei suoi siti è .td.
+>USA|La sigla dei suoi siti è .us.
+>VCT|La sigla dei suoi siti è .vc.
+>WSM|La sigla dei suoi siti è .ws.
+>ZAF|La sigla dei suoi siti è .za, da Zuid-Afrika, in olandese.
+>VAT|La sigla dei suoi siti è .va.
+>KOS|La sigla dei suoi siti è .xk.
 @al-merci|parole|t|dove per dire grazie puoi dire "merci"|Vale dove la lingua è ufficiale o usata dallo stato.|Il francese oggi si parla più in Africa che in Europa.|BDI BEL BEN BFA CAF CAN CHE CIV CMR COD COG COM DJI FRA GAB GIN GNQ HTI LBN LUX MCO MDG MLI MUS NER RWA SEN SYC TCD TGO *VUT DZA MAR TUN MRT|mledoze/countries (lingue ufficiali)
 >VUT|Fu governato insieme da francesi e inglesi.
 >LUX|Si usa insieme al lussemburghese e al tedesco.
@@ -19582,7 +19582,7 @@
 >SEN|Ne risultano 26, tra cui Bara Sapoko Ndiaye e Demba Ba.
 >JPN|Ne risultano 59, tra cui Ritsu Dōan e Keisuke Gotō.
 >USA|Ne risultano 79, tra cui Mathis Albert e Noahkai Banks.
-@po-nba|sport|t|che ha avuto almeno un giocatore nel basket NBA|Oltre agli Stati Uniti, naturalmente.|Il primo italiano a giocarci fu Vincenzo Esposito, nel 1995.|ARG AUS AUT BHS BEL BIH BRA CMR CAN CHN HRV CZE COD DOM EST FIN FRA GEO DEU GBR GRC GIN HUN ISR ITA JAM JPN LVA LTU MEX MNE NLD NZL NIC NGA PAN PRT ROU RUS SEN SRB SVN SSD ESP SWE CHE TUR UKR VEN|Wikipedia (en): List of foreign NBA players
+@po-nba|sport|t|che ha avuto almeno un giocatore nel basket NBA|Oltre agli Stati Uniti, naturalmente.|Il primo italiano a giocarci fu Vincenzo Esposito, nel 1995.|ARG AUS AUT BHS BEL BIH BRA CMR CAN CHN HRV CZE COD DOM EST FIN FRA GEO DEU GBR GRC GIN HUN ISR ITA JAM JPN LVA LTU MEX MNE NLD NZL NIC NGA PAN PRT ROU RUS SEN SRB SVN SSD ESP SWE CHE TUR UKR VEN POL DNK NOR *ISL IRL *LUX SVK BGR MKD AGO *CPV EGY GAB GHA MLI TUN TZA COG HTI CUB COL URY *DMA *VCT TTO LBN IRN KOR GUY SDN|Wikipedia (en): List of foreign NBA players
 >ARG|Finora uno solo.
 >AUS|Ne risultano 10.
 >AUT|Finora uno solo.
@@ -19632,7 +19632,7 @@
 >TUR|Ne risultano 9.
 >UKR|Ne risultano 2.
 >VEN|Finora uno solo.
-@po-tvmaster|schermo|t|che ha un suo MasterChef||È nato in Inghilterra nel 1990. In Italia va in onda dal 2011.|ALB ARG AUS AZE BEL BOL BRA BGR KHM CAN CHL CHN COL HRV CZE DNK DOM ECU EST FIN FRA GEO DEU GRC HUN ISL IND IDN IRL ISR ITA LTU MYS MLT MEX MMR NLD NZL NGA NOR PAK PAN PRY PER PHL POL PRT ROU RUS SRB SGP SVK SVN ZAF KOR ESP LKA SWE CHE THA TUR UKR GBR USA URY UZB VEN VNM|Wikipedia (en): MasterChef
+@po-tvmaster|schermo|t|che ha un suo MasterChef||È nato in Inghilterra nel 1990. In Italia va in onda dal 2011.|ALB ARG AUS BEL BOL BRA BGR KHM CAN CHL CHN COL HRV CZE DNK DOM ECU EST FIN FRA GEO DEU GRC HUN ISL IND IDN IRL ISR ITA LTU MYS MLT MEX MMR NLD NZL NGA NOR PAK PAN PRY PER PHL POL PRT ROU RUS SRB SGP SVK SVN ZAF KOR ESP LKA SWE CHE THA TUR UKR GBR USA URY UZB VEN VNM|Wikipedia (en): MasterChef
 >ALB|Lì si chiama "MasterChef Albania".
 >ARG|Lì si chiama "MasterChef Argentina".
 >AUS|Lì si chiama "MasterChef Australia".
@@ -19734,7 +19734,7 @@
 >URY|Lì si chiama "Got Talent Uruguay".
 >UZB|Lì si chiama "O'zbekiston Got Talent".
 @po-tvvoice|schermo|t|che ha un suo The Voice, con le poltrone girevoli||È nato in Olanda nel 2010.|ALB ARM AUS BEL BGR FIN FRA GEO DEU ITA KAZ LTU MEX MNG MMR NPL NGA POL ROU ZAF LKA THA UKR GBR ARG BRA KHM CAN CHL COL HRV GRC HUN IND IDN ISR NLD NOR PER PHL PRT RUS KOR ESP TUR USA URY VNM|Wikipedia (en): The Voice (franchise)
-@po-tvfratello|schermo|t|che ha avuto un suo Grande Fratello||È nato in Olanda nel 1999. Il nome viene dal romanzo "1984" di George Orwell.|ALB BHR ARG AUS BIH BEL NLD BRA BGR CAN CHL CHN COL HRV CZE DNK ECU FIN FRA DEU GRC HUN IND IDN ISR ITA KOS LTU MLT MEX MNG NGA NOR PAK PAN PRY PER PHL POL PRT ROU RUS SVK SVN ZAF ESP SWE CHE THA TUR UKR GBR JOR USA URY VNM|Wikipedia (en): Big Brother (franchise)
+@po-tvfratello|schermo|t|che ha avuto un suo Grande Fratello||È nato in Olanda nel 1999. Il nome viene dal romanzo "1984" di George Orwell.|ALB BHR ARG AUS BIH BEL NLD BRA BGR CAN CHL CHN COL HRV CZE DNK ECU FIN FRA DEU GRC HUN IND IDN ISR ITA KOS LTU MLT MEX MNG NGA NOR PAK PAN PER PHL POL PRT ROU RUS SVK SVN ZAF ESP SWE CHE THA TUR UKR GBR JOR USA URY VNM|Wikipedia (en): Big Brother (franchise)
 >ALB|Lì si chiama "Big Brother Albania".
 >ARG|Lì si chiama "Gran Hermano".
 >AUS|Lì si chiama "Big Brother".
@@ -21928,7 +21928,7 @@
 @li-stadio60|sport|t|che ha uno stadio con almeno 60.000 posti|Di qualsiasi sport.|In Italia i più grandi sono San Siro e l'Olimpico di Roma.|IND PRK USA AUS ESP ZAF EGY GBR QAT MEX MYS ARG IRL IDN DEU FRA RUS PER ITA CHN COD IRN TUR MAR BRA JPN GRC UKR KOR AZE PRT HUN COL SOM IRQ MWI TUN LBY SAU DZA URY COG CIV ETH TZA KWT KHM NGA ZMB ZWE CMR SEN|Wikipedia (en): List of stadiums by capacity
 @li-stadio80|sport|t|che ha uno stadio con almeno 80.000 posti|Di qualsiasi sport.|San Siro, a Milano, ne ha circa 75.000.|IND PRK USA AUS ESP ZAF EGY GBR QAT MEX MYS ARG IRL IDN DEU FRA RUS PER CHN COD|Wikipedia (en): List of stadiums by capacity
 @li-circuitifia|sport|r|che ha un circuito automobilistico omologato dalla FIA|La FIA è la federazione mondiale dell'automobile.|Ci sono sei gradi: per la Formula 1 serve il Grado 1.|AUS MEX PRT ITA BRA BHR AZE THA ESP MCO FRA BEL CAN USA NLD ARE JPN DEU HUN RUS SAU QAT SGP MYS AUT CHN GBR TUR CZE SVK MAR KOR ZAF TWN BGR NZL IDN IND ARG URY HRV DNK IRL SWE POL LVA FIN NOR LTU|Wikipedia (en): List of motor racing circuits by FIA grade
-@li-girevoli|strano|t|dove c'è, o c'è stato, un ristorante che gira su se stesso||Di solito sta in cima a una torre e fa un giro completo in circa un'ora.|ALB ARG AUS GBR AUT AZE BGD BOL BIH BRA BGR KHM CAN CHL CHN COL EGY FIN DEU GRC GTM ISL IND IDN IRN IRQ JPN KAZ KEN KWT LBN LBY LTU MYS MEX NPL NLD NZL PRK NOR PAK PHL QAT RUS SAU SRB SGP SVK ZAF KOR LKA CHE SYR TWN TZA THA TTO TUR UGA ARE USA GEO URY UZB VEN|Wikipedia (en): List of revolving restaurants
+@li-girevoli|strano|t|dove c'è, o c'è stato, un ristorante che gira su se stesso||Di solito sta in cima a una torre e fa un giro completo in circa un'ora.|ALB ARG AUS GBR AUT AZE BGD BOL BIH BRA BGR KHM CAN CHL CHN COL EGY FIN DEU GRC GTM ISL IND IDN IRN IRQ JPN KAZ KEN KWT LBN LBY LTU MYS MEX NPL NLD NZL PRK NOR PAK PHL QAT RUS SAU SRB SGP SVK ZAF KOR LKA CHE SYR TWN TZA THA TTO TUR UGA ARE USA URY UZB VEN|Wikipedia (en): List of revolving restaurants
 @li-gattocafe|strano|t|dove c'è, o c'è stato, un bar con i gatti||Il primo aprì a Taiwan nel 1998, poi l'idea esplose in Giappone.|JPN MYS SGP KOR TWN THA ARE AUT BEL DEU GRC ITA LTU NLD POL ROU RUS SVK SWE CHE UKR GBR CAN USA NZL|Wikipedia (en): Cat café
 @li-planetari|luoghi|t|dove c'è un planetario|Contano quelli dell'elenco di Wikipedia.|Il primo planetario moderno fu costruito in Germania negli anni Venti.|DZA EGY GHA LBY ZAF TUN BGD CHN IND IDN IRQ ISR JPN KWT KAZ MYS MMR PAK PHL KOR LKA TWN THA TKM AUT BLR BEL BGR HRV CYP CZE DNK EST FIN FRA DEU GRC HUN IRL ITA KOS LTU MLT NLD NOR POL PRT ROU RUS SRB SVK ESP SWE CHE TUR UKR GBR CAN CRI MEX USA GEO AUS NZL ARG BRA CHL COL ECU URY VEN|Wikipedia (en): List of planetariums
 @li-museiarte|luoghi|t|che ha uno dei musei d'arte più grandi del mondo||Il più grande è il Louvre: per vedere tutto servirebbero settimane.|FRA RUS CHN USA VAT EGY GBR KOR DEU UKR BEL AUS ISR JPN SGP BRA ESP ITA TWN CZE CAN CHE HUN HRV KAZ ARE|Wikipedia (en): List of largest art museums
@@ -22520,7 +22520,7 @@
 <TKM|il palazzo più alto misura circa 173 metri.
 <UKR|il palazzo più alto misura circa 168 metri.
 @un-grotte|luoghi|t|che ha una grotta Patrimonio UNESCO|Conta solo se si capisce dal nome ufficiale del luogo.|In Italia c'è Matera, con i suoi Sassi scavati nella roccia.|HUN SVK BIH CHN FRA DEU GRC IND ISR ITA MYS MEX RUS SVN ESP LKA GBR USA|UNESCO World Heritage List
-@un-castelli|luoghi|t|che ha un castello o una fortezza Patrimonio UNESCO|Conta solo se si capisce dal nome ufficiale del luogo.|In Italia c'è Castel del Monte, tutto fatto di ottagoni.|BLR COL CUB CZE DNK FIN FRA DEU GHA HTI HUN IND IRN IRQ ITA KEN LBN LUX OMN PAK PAN POL PRT KOR ROU RUS KNA ZAF LKA CHE TUR TKM GBR VNM|UNESCO World Heritage List
+@un-castelli|luoghi|t|che ha un castello o una fortezza Patrimonio UNESCO|Conta solo se si capisce dal nome ufficiale del luogo.|In Italia c'è Castel del Monte, tutto fatto di ottagoni.|BLR COL CUB CZE DNK FIN FRA DEU GHA HTI HUN IND IRN IRQ ITA KEN LBN LUX OMN PAK PAN POL PRT KOR ROU RUS KNA LKA CHE TUR TKM GBR VNM|UNESCO World Heritage List
 @un-chiese|luoghi|t|che ha una cattedrale o una chiesa Patrimonio UNESCO|Conta solo se si capisce dal nome ufficiale del luogo.|In Italia ce ne sono moltissime: una è il Duomo di Modena.|DEU DNK GBR USA ARM BEL BGR CHL HRV CYP CZE ETH FIN FRA IND ITA NIC NOR PHL POL PRT ROU RUS SVK ESP SWE UKR URY|UNESCO World Heritage List
 @un-monasteri|luoghi|t|che ha un monastero o un'abbazia Patrimonio UNESCO|Conta solo se si capisce dal nome ufficiale del luogo.|Per secoli i monaci hanno copiato i libri a mano: senza di loro ne avremmo persi molti.|ARM BGR FRA GEO DEU GRC HUN IND ITA MEX PRT KOR ROU RUS SRB ESP CHE GBR|UNESCO World Heritage List
 @un-foreste|luoghi|t|che ha una foresta Patrimonio UNESCO|Conta solo se si capisce dal nome ufficiale del luogo.|Tra queste ci sono le antiche faggete, che si trovano anche in Italia.|ALB AUT BIH BEL BGR CHE CZE DEU ESP FRA HRV ITA MKD POL ROU SVN SVK UKR AZE IRN BLR AUS BRA CHN COG GEO IDN KEN LBN MDG MYS MEX RUS LKA TJK THA|UNESCO World Heritage List

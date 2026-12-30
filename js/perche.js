@@ -1,9 +1,9 @@
 // Il perché di ogni risposta: prende i dati veri del paese scelto e li mette a confronto con la domanda.
 // Ogni pezzo della domanda diventa una "prova" {ok, f}: f comincia con un verbo (il soggetto si aggiunge) oppure con la maiuscola.
-import{PAESI,DOMANDE}from'../dati/paesi.js?v=106';
-import{FATTI,LINGUE}from'../dati/fatti.js?v=106';
-import{TERRITORI}from'../dati/territori.js?v=106';
-import{NOMIL,FT,TE,AG}from'../dati/estero.js?v=106';
+import{PAESI,DOMANDE}from'../dati/paesi.js?v=107';
+import{FATTI,LINGUE}from'../dati/fatti.js?v=107';
+import{TERRITORI}from'../dati/territori.js?v=107';
+import{NOMIL,FT,TE,AG}from'../dati/estero.js?v=107';
 Object.assign(LINGUE,NOMIL);
 const P=Object.fromEntries(PAESI.map(p=>[p.id,{...p,...FATTI[p.id],nk:p.k,id:p.id,cap:FATTI[p.id].c}]));
 const num=n=>n.toLocaleString('it-IT',{useGrouping:'always'}),maiu=s=>s[0].toUpperCase()+s.slice(1);
@@ -11,7 +11,7 @@ const con=p=>p.a?p.a+(p.a.endsWith("'")?'':' ')+p.n:p.n,di=p=>({il:'del ',lo:'de
 const tanti=p=>['i','gli','le'].includes(p.a),donna=p=>p.a=='la'||p.a=='le'||(p.a!='il'&&p.a!='lo'&&p.a!='gli'&&p.a!='i'&&/a$/.test(p.n)&&p.n!='Vanuatu');
 // il verbo si accorda con il paese: "ha" / "hanno", "è attraversato" / "sono attraversate"
 const PL={ha:'hanno','è':'sono',fa:'fanno',usa:'usano',guida:'guidano',faceva:'facevano',confina:'confinano',affaccia:'affacciano',trova:'trovano',misura:'misurano',inizia:'iniziano',finisce:'finiscono',sta:'stanno',arriva:'arrivano',raccoglie:'raccolgono',divide:'dividono',produce:'producono',estrae:'estraggono',porta:'portano',manca:'mancano',incontra:'incontrano',sorvola:'sorvolano',nasconde:'nascondono',pesca:'pescano',alleva:'allevano',spende:'spendono',festeggia:'festeggiano','può':'possono','ha,':'hanno,'};
-const accorda=(p,t)=>{const w=t.split(' ');for(let i=0;i<Math.min(w.length,3);i++)if(PL[w[i]]){const e=w[i]=='è';if(tanti(p))w[i]=PL[w[i]];if(e)for(let j=i+1;j<w.length&&j<i+4;j++)if(w[j]=='stato,'){w[j]=donna(p)?tanti(p)?'state,':'stata,':tanti(p)?'stati,':'stato,';break}else if(/^(attraversato|bagnato|stato|fatto|corto|diventato|nato|andato|arrivato|entrato|candidato|piccolo|tranquillo)$/.test(w[j])){w[j]=w[j].slice(0,-1)+(donna(p)?tanti(p)?'e':'a':tanti(p)?'i':'o');if(w[j+1]=='indipendente'&&tanti(p))w[j+1]='indipendenti';if(!/^stat/.test(w[j]))break}else if(w[j]=='grande'){if(tanti(p))w[j]='grandi';break};break}const f=w.join(' ');if(!tanti(p))return f;const g=donna(p)?'lunghe':'lunghi';return f.replace(/\b(un|una) (suo|sua)\b/g,'$1 loro').replace(/\b(tutto|tutta) su[oa]\b/g,'$1 loro').replace(/\bi suoi\b/g,'i loro').replace(/\b(della|la) sua\b/g,'$1 loro').replace(', o ha avuto',', o hanno avuto').replace('perché è lungo','perché sono '+g)};
+const accorda=(p,t)=>{const w=t.split(' ');for(let i=0;i<Math.min(w.length,3);i++)if(PL[w[i]]){const e=w[i]=='è';if(tanti(p))w[i]=PL[w[i]];if(e)for(let j=i+1;j<w.length&&j<i+4;j++)if(w[j]=='stato,'){w[j]=donna(p)?tanti(p)?'state,':'stata,':tanti(p)?'stati,':'stato,';break}else if(/^(attraversato|bagnato|stato|fatto|corto|diventato|nato|andato|arrivato|entrato|candidato|piccolo|tranquillo)$/.test(w[j])){w[j]=w[j].slice(0,-1)+(donna(p)?tanti(p)?'e':'a':tanti(p)?'i':'o');if(w[j+1]=='indipendente'&&tanti(p))w[j+1]='indipendenti';if(!/^stat/.test(w[j])&&w[j+1]!='o')break}else if(w[j]=='grande'){if(tanti(p))w[j]='grandi';break};break}const f=w.join(' ');if(!tanti(p))return f;const g=donna(p)?'lunghe':'lunghi';return f.replace(/\b(un|una) (suo|sua)\b/g,'$1 loro').replace(/\b(tutto|tutta) su[oa]\b/g,'$1 loro').replace(/\bi suoi\b/g,'i loro').replace(/\b(della|la) sua\b/g,'$1 loro').replace(', o ha avuto',', o hanno avuto').replace('perché è lungo','perché sono '+g)};
 const elenco=(a,max=8)=>{if(a.length==max+1)max++;const r=a.slice(0,max),n=a.length-r.length;return n>0?r.join(', ')+` e altri ${n}`:r.length>1?r.slice(0,-1).join(', ')+' e '+r.at(-1):r[0]||''};
 const cifre=n=>{const v=+n.toPrecision(3);return v>=1e6?num(+(v/1e6).toPrecision(3))+(v==1e6?' milione':' milioni'):num(v)};
 const gente=n=>{const c=cifre(n);return`circa ${c}${/milion/.test(c)?' di':''} abitanti`},spazio=n=>`circa ${num(n<10?n:+n.toPrecision(3))} km²`;
@@ -113,7 +113,7 @@ function prove(p,q){const i=q.id,m=i.split('-'),x=P[m[1]];
 for(const p of Object.values(P)){p.v2=FATTI[p.id].v;p.v=PAESI.find(x=>x.id==p.id).v}
 
 // --- il testo enciclopedico per le risposte giuste: si carica in sottofondo, senza bloccare il gioco ---
-let S=null;export const pronto=import('../dati/sapere.js?v=106').then(m=>{S=m.SAPERE},()=>{});
+let S=null;export const pronto=import('../dati/sapere.js?v=107').then(m=>{S=m.SAPERE},()=>{});
 const NOME=0,BAND=1,CAP=2,TERRA=3,CHI={GBR:['i britannici','britannica'],FRA:['i francesi','francese'],ESP:['gli spagnoli','spagnola'],PRT:['i portoghesi','portoghese'],BEL:['i belgi','belga'],NLD:['gli olandesi','olandese'],AUS:['gli australiani','australiana'],NZL:['i neozelandesi','neozelandese'],ZAF:['i sudafricani','sudafricana']};
 // l'origine del nome va annunciata: "Viene dal fiume Indo" da solo non si capisce
 const origine=t=>'Origine del nome: '+(/^(Viene|Forse|Dal?|Dalla|Dall'|Dai|Dagli|Significa|Il|La|Lo|Un|Una|È|È|Come|Prende|Porta|Era|Unisce|I|Per|Sta|Secondo|Compare|Inventato|Si|Incerta:?|Incerta,|Nella|Sette|Fu)(?= )|^(Dall'|L'orig)/.test(t)?t[0].toLowerCase()+t.slice(1):t);
@@ -157,7 +157,19 @@ export function percheTerritorio(q,id,t,m){
  return frase(p,q)+'.'}
 
 // q domanda, id paese scelto. Restituisce {ok, t}: t è la spiegazione
-export function perche(q,id){const p=P[id],si=q.ok.includes(id),Con=maiu(con(p)),[sa,solo]=si?sapere(q,p):['',false],poi=sa&&' '+sa;
+// risposta giusta: le prove che ripetono soltanto la domanda ("ha il mare", "inizia per A") si tolgono o diventano una notizia;
+// restano quelle con un numero o con i nomi dei vicini
+const VUOTE=/^si trova |^è fatto solo di isole$|inizia per|finisce per|: la . c'è$|: ha \d+ lettere$|è una parola sola|più di una parola|nella bandiera$|^ha un re, un|^guida a sinistra$|^si affaccia /;
+const ACQUE={"sull'Atlantico":'PRT IRL ISL BRA ARG URY SUR GUY BHS ESP FRA GBR USA CAN NOR',"sul Pacifico":'JPN AUS NZL FJI PNG NRU WSM VUT KIR SLB TUV MHL TON FSM PLW RUS CHN TWN PHL IDN',"sull'Oceano Indiano":'IND BGD MDV LKA PAK AUS IDN THA MMR MYS OMN YEM IRN',"sull'Artico":'RUS NOR CAN USA',"sul Mar Giallo":'PRK KOR CHN',"sul Mar del Giappone":'PRK KOR JPN RUS',"sul mare di Timor":'TLS AUS IDN'};
+function mari(p){const m=DOMANDE.filter(q=>!q.c&&!q.r&&/si affaccia su/.test(q.t)&&q.ok.includes(p.id)).map(q=>q.t.replace(/.* si affaccia /,''));for(const[k,v]of Object.entries(ACQUE))if(v.split(' ').includes(p.id)&&!m.includes(k))m.push(k);return m.filter(x=>x!='sul Mar Caspio'&&!(x=='sul Mediterraneo'&&m.includes("sull'Adriatico")&&p.id!='ITA')).slice(0,4)}
+function succo(q,p,v){const o=[];for(const x of v){const f=x.f;let n=f;
+ if(f=='ha il mare'){const m=/^mare-|^confs-/.test(q.id)?mari(p):[];n=m.length?'si affaccia '+(m.length>1?m.slice(0,-1).join(', ')+' e '+m.at(-1):m[0]):''}
+ else if(/^non ha il mare/.test(f)){const c=/^confm-/.test(q.id);n=c?'':p.v.length==1?`sta tutto dentro ${con(P[p.v[0]])}`:'sta tra '+vicini(p)+f.slice(14)}
+ else if(/^confina con /.test(f)&&/^(conf|due)/.test(q.id))n=p.v.length>1?`confina con ${p.v.length} paesi: ${elenco(p.v.map(i=>P[i].n),20)}`:f;
+ else if(/ tra le lingue ufficiali/.test(f))n=f.replace(/^.*?\. /,'');
+ else if(q.id=='geo-sud'||VUOTE.test(f))n='';
+ if(n&&!o.some(y=>y.f==n))o.push({ok:true,f:n})}return o}
+export function perche(q,id){const p=P[id],si=q.ok.includes(id),Con=maiu(con(p)),[sa]=si?sapere(q,p):['',false],poi=sa&&' '+sa;
  if(q.r){const v=q.r.find(x=>x[0].split(' ').includes(id))?.[1];
   if(q.s==18)return{ok:si,t:si?sa||'Era una delle cinque bandiere.':`La bandiera ${di(p)} è quella qui sopra: non era tra le cinque.`+(bandiere(q,p)||' '+S?.p[id][BAND])};
   if(q.s==19)return{ok:si,t:si?sa||'La sua forma era una delle cinque.':`La forma ${di(p)} non era tra le cinque.`+(S?' '+S.p[id][TERRA]:'')};
@@ -168,9 +180,10 @@ export function perche(q,id){const p=P[id],si=q.ok.includes(id),Con=maiu(con(p))
  const rif=q.id.match(/^(?:conf|confm|confs|due|come|popo|piup|piua|mena|vic|nord|sud)-([A-Z]{3})(?:-([A-Z]{3}))?/);
  if(!si&&(rif&&(rif[1]==id||rif[2]==id)||(q.id=='lat41'||/^(grande|pieno)-/.test(q.id))&&id=='ITA'))return{ok:false,t:`${Con} ${tanti(p)?'erano':'era'} già nella domanda: ne serviva un altro.`};
  let v=prove(p,q);
- if(v){const ok=v.every(x=>x.ok);if(!ok)v=v.filter(x=>!x.ok);else if(v.length>1&&sa&&/^si trova /.test(v[0].f))v=v.slice(1);let sogg=true;return{ok,t:v.map(x=>{if(/^\p{Lu}/u.test(x.f))return x.f+'.';const f=accorda(p,x.f.replace(/^non /,''));const s=(x.f.startsWith('non ')?'non ':'')+f;const r=sogg?`${Con} ${s}.`:maiu(s)+'.';sogg=false;return r}).join(' ')+poi}}
+ if(v){const ok=v.every(x=>x.ok);if(!ok)v=v.filter(x=>!x.ok);else if(sa){v=succo(q,p,v);if(!v.length)return{ok,t:sa}}
+  if(!ok);else if(v.length>1&&sa&&/^si trova /.test(v[0].f))v=v.slice(1);let sogg=true;return{ok,t:v.map(x=>{if(/^\p{Lu}/u.test(x.f))return x.f+'.';const f=accorda(p,x.f.replace(/^non /,''));const s=(x.f.startsWith('non ')?'non ':'')+f;const r=sogg?`${Con} ${s}.`:maiu(s)+'.';sogg=false;return r}).join(' ')+poi}}
  // elenchi: mari, monti, organizzazioni, sport... si ripete la domanda in positivo o in negativo
- if(sa&&solo)return{ok:si,t:sa};
+ if(sa)return{ok:si,t:sa};
  const nota=q.n&&!si?' '+q.n.replace(/ ?(I paesi a cavallo tra due continenti valgono in entrambi|Vale il nome in italiano, senza articolo)\./g,'').trim():'';
  if(q.c&&!si&&id=='ITA'&&/Italia\b/.test(q.t))return{ok:false,t:"L'Italia era già nella domanda: ne serviva un altro."};
  if(!si)return{ok:false,t:numeri(sbagliata(q,p))};
@@ -178,7 +191,7 @@ export function perche(q,id){const p=P[id],si=q.ok.includes(id),Con=maiu(con(p))
 
 // --- risposta sbagliata (richiesta di Massimo: mai ripetere la domanda con un "non" davanti). Nell'ordine:
 // 1 com'e' davvero in quel paese (dati/sbagliate.js); 2 cosa c'e' invece li' (animali, sport, negozi...); 3 il paese giusto piu' vicino, con la sua storia
-let SB=null;export const pronte=import('../dati/sbagliate.js?v=106').then(m=>{SB=m.SB},()=>{});
+let SB=null;export const pronte=import('../dati/sbagliate.js?v=107').then(m=>{SB=m.SB},()=>{});
 export const nel=p=>/^(Cuba|Cipro|Malta|Haiti|Singapore|San Marino|Taiwan|Palau|Tonga|Nauru|Vanuatu|Tuvalu|Samoa|Gibuti|Barbados|Antigua|Grenada|Dominica|Santa Lucia|Saint |São|Mauritius|Trinidad|Capo Verde|Timor|Hong Kong|Macao|Porto Rico|Curaçao|Aruba|Bermuda)/.test(p.n)?(/^[AH]/.test(p.n)?'ad ':'a ')+p.n:p.n=='Bahrein'?'in Bahrein':/^(Repubblica|Città)/.test(p.n)?'nella '+p.n:p.n=='Regno Unito'||/^Principato/.test(p.n)?'nel '+p.n:p.a=='i'?'nei '+p.n:p.a=='gli'?'negli '+p.n:p.a=='le'?(/^(Seychelles|Maldive|Bahamas|Comore|Figi|Kiribati|Isole)/.test(p.n)?'alle ':'nelle ')+p.n:'in '+p.n;
 const dal=p=>{const s=con(p);return/^il /.test(s)?'dal '+p.n:/^(lo|la|le|gli|i) /.test(s)?s.replace(/^(lo|la|le) /,(_,x)=>'dal'+x+' ').replace(/^gli /,'dagli ').replace(/^i /,'dai '):/^l'/.test(s)?"dall'"+p.n:'da '+s};
 function vero(q,p){const r=SB?.[q.id];if(!r)return'';const x=r[2].split(';').find(x=>x.startsWith(p.id));if(!x)return'';

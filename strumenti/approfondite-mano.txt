@@ -605,3 +605,2130 @@
 >AUS|È il Melbourne Cricket Ground: 100.000 posti, il più grande dell'emisfero sud. È soprattutto per il cricket, ma nel 1956 ospitò le Olimpiadi.
 >IND|È il più grande del mondo: 132.000 posti, ad Ahmedabad. Non serve per il calcio, ma per il cricket.
 >MEX|È lo stadio Azteca, a Città del Messico: circa 87.000 posti. È l'unico che ha ospitato partite di tre Mondiali: 1970, 1986 e 2026.
+@mo-natura
+>PRT|È la foresta di alloro dell'isola di Madera: un bosco sempreverde e pieno di nebbia, come ce n'erano in Europa milioni di anni fa.
+>EGY|È Wadi al-Hitan, la "valle delle balene": in pieno deserto ci sono scheletri di balene che avevano ancora le zampe.
+>AUT|Sono le antiche faggete, boschi quasi mai toccati dall'uomo: un solo sito diviso tra 18 paesi, Italia compresa.
+>NLD|È il mare dei Wadden: con la bassa marea il fondo resta scoperto, e si può camminare fino alle isole.
+>PRK|È il monte Kumgang, la "montagna di diamante": cime di granito quasi bianco e cascate, a picco sul mare. È entrato in lista nel 2025.
+>UKR|Sono le antiche faggete dei Carpazi: boschi quasi mai toccati dall'uomo, un solo sito diviso tra 18 paesi, Italia compresa.
+>BEL|È un pezzo della foresta di Soignes, vicino a Bruxelles: fa parte delle antiche faggete, un solo sito diviso tra 18 paesi.
+>NOR|Sono i fiordi di Geiranger e Nærøy: pareti di roccia che salgono dritte dall'acqua per più di mille metri.
+>CZE|Sono le faggete dei monti Jizera, entrate nel 2021: un pezzo delle antiche faggete, un solo sito diviso tra 18 paesi.
+>FIN|È l'arcipelago di Kvarken, 5.600 isole basse: la terra si sta ancora sollevando dopo i ghiacci, e ogni anno ne spunta un po' di nuova.
+>HUN|Sono le grotte di Aggtelek, 712 cavità sotto il confine con la Slovacchia.
+>GEO|Sono le foreste della Colchide, umidissime, sul Mar Nero: è la terra dove Giasone andò a cercare il vello d'oro.
+>ARE|È Wadi Wurayah, una valle con acqua tutto l'anno tra le montagne del deserto. È entrata in lista nel 2026.
+>SAU|È un angolo del Rub' al-Khali, la più grande distesa di sabbia della Terra. È entrato in lista nel 2023.
+>BGD|Sono le Sundarbans, una delle più grandi foreste di mangrovie del mondo, sul delta del Gange. Ci vivono le tigri del Bengala.
+>DZA|È il Tassili n'Ajjer, nel Sahara: tra rocce che sembrano lunari ci sono più di 15.000 disegni preistorici.
+>VEN|È il parco di Canaima: tra montagne dalla cima piatta c'è il Salto Angel, la cascata più alta del mondo.
+>MNE|È il parco del Durmitor: lì scorre la Tara, nel canyon più profondo d'Europa.
+>TUN|È il lago Ichkeul, a nord: d'inverno ci si fermano centinaia di migliaia di uccelli in viaggio dall'Europa.
+>SUR|È una riserva di foresta tropicale grande quasi quanto il Lazio, rimasta quasi intatta.
+>BLR|È la foresta di Białowieża, divisa con la Polonia: è l'ultimo posto dove si salvò il bisonte europeo.
+>AZE|Sono le foreste ircane, sul Mar Caspio: boschi antichi di milioni di anni, divisi con l'Iran.
+>IRQ|Sono le paludi del sud, dove si vive in case di canne: Saddam Hussein le fece prosciugare, poi l'acqua è tornata.
+>YEM|È l'isola di Socotra, con alberi che sembrano ombrelli rovesciati: se si incidono, la resina è rossa come il sangue.
+>BFA|È il parco di Arly, unito a quelli di Benin e Niger: lì vivono i più numerosi elefanti dell'Africa occidentale.
+>RWA|È la foresta di Nyungwe, in montagna, con gli scimpanzé e tredici specie di scimmie. È entrata in lista nel 2023.
+>JAM|Sono le Blue Mountains, dove si rifugiavano gli schiavi in fuga. Oggi sui loro fianchi si coltiva un caffè famoso.
+>SDN|È l'atollo di Sanganeb, nel Mar Rosso: una barriera corallina lontana 25 km dalla costa, con squali e delfini.
+>KGZ|Sono i monti del Tien Shan occidentale, divisi con Kazakistan e Uzbekistan: da qui vengono gli antenati delle nostre mele e noci.
+>BOL|È il parco Noel Kempff Mercado, dedicato a un naturalista ucciso dai trafficanti di droga proprio mentre lo esplorava.
+>MRT|È il Banc d'Arguin: dove il deserto finisce nell'oceano svernano milioni di uccelli. I pescatori si facevano aiutare dai delfini.
+>TKM|Sono i deserti del Turan, divisi con Kazakistan e Uzbekistan: d'inverno gelano, d'estate superano i 40 gradi.
+>NAM|Sono le dune del Namib, tra le più alte del mondo: scendono fino all'oceano e bevono solo la nebbia.
+>GIN|È il monte Nimba, diviso con la Costa d'Avorio: ci vive un rospo che non fa uova, partorisce piccoli già formati.
+>MLI|È la falesia di Bandiagara: i villaggi dei Dogon sono aggrappati a una parete di roccia lunga circa 150 km.
+>GTM|È Tikal, dove le piramidi maya spuntano sopra la giungla: in "Guerre stellari" era la base segreta dei ribelli.
+>SLE|È la foresta di Gola con l'isola di Tiwai, dove vive l'ippopotamo pigmeo. È il primo sito UNESCO del paese, dal 2025.
+>LAO|È il parco di Hin Nam No, pieno di grotte: è unito a quello vietnamita di Phong Nha dal 2025.
+>MOZ|È il parco di Maputo, sulla costa, con elefanti, tartarughe marine e balene: è entrato in lista nel 2025, unito al Sudafrica.
+>SSD|È la savana di Boma e Badingilo, dove si muovono milioni di antilopi: è una delle più grandi migrazioni della Terra. In lista dal 2026.
+>BEN|È il parco della Pendjari, unito a quelli di Burkina Faso e Niger: uno degli ultimi rifugi dei leoni in Africa occidentale.
+>BWA|È il delta dell'Okavango: un fiume che non arriva mai al mare e si perde nel deserto, creando un'enorme oasi.
+>HND|È il Río Plátano, una delle ultime foreste pluviali dell'America centrale. Si racconta che nasconda la "Città Bianca".
+>ZMB|Sono le cascate Vittoria, che qui si chiamano Mosi-oa-Tunya: "il fumo che tuona".
+>MWI|È il lago Malawi: ci vivono centinaia di specie di pesci colorati, e quasi tutte esistono solo qui.
+>BLZ|È la barriera corallina più grande dell'emisfero nord. Nel mezzo c'è il Blue Hole, un buco blu perfettamente rotondo.
+>KIR|Sono le isole della Fenice, quasi disabitate: un pezzo di oceano protetto più grande dell'Italia.
+>GNB|Sono le isole Bijagós, dove vivono ippopotami che fanno il bagno nel mare. È il primo sito UNESCO del paese, dal 2025.
+>LSO|È il parco di Sehlabathebe, a oltre 2.000 metri sui monti Drakensberg, con pitture rupestri del popolo San.
+>SLB|È East Rennell: un pezzo di un'isola che è il più grande atollo sollevato dal mare, con un grande lago al centro.
+>DMA|È il Morne Trois Pitons: un vulcano nella giungla con un lago che bolle davvero.
+>LCA|Sono i Pitons, due picchi vulcanici gemelli che escono dritti dal mare, alti più di 700 metri.
+>PLW|Sono le Rock Islands: 445 isolette a forma di fungo, con un lago dove si nuota tra le meduse.
+>ESP|Sono sei: tra questi il Teide, il vulcano di Tenerife, e Doñana, dove vive la lince iberica.
+>GBR|Sono sei: tra questi il Giant's Causeway, 40.000 colonne di basalto a sei lati, e la costa dei fossili del Dorset.
+>DEU|Sono tre: il mare dei Wadden, le faggete e Messel, una cava piena di fossili dove c'erano cavalli grandi come un cane.
+>GRC|Sono tre: il monte Olimpo, il monte Athos, dove le donne non possono entrare, e i monasteri delle Meteore, in cima alle rocce.
+>NZL|Sono tre: c'è il Tongariro, il vulcano che nel "Signore degli Anelli" è la terra di Mordor.
+>BGR|Sono tre: i monti Pirin, le faggete e il lago Srebarna, dove fanno il nido i pellicani.
+>THA|Sono tre grandi foreste: a Khao Yai vivono elefanti e gibboni, a Huai Kha Khaeng le tigri.
+>KAZ|Sono tre: ci sono anche i laghi della steppa di Saryarka, dove i fenicotteri arrivano più a nord che in ogni altro posto.
+>VNM|Sono tre: la baia di Ha Long, Trang An e Phong Nha, dove c'è la grotta più grande del mondo.
+>COL|Sono tre: a Chiribiquete, su montagne isolate nella giungla, ci sono circa 75.000 disegni, molti di giaguari.
+>KEN|Sono tre: il monte Kenya, il lago Turkana e i laghi della Rift Valley, a volte rosa di fenicotteri.
+>PHL|Sono tre: uno è un fiume che scorre sottoterra per più di 8 km e sfocia direttamente in mare.
+>CRI|Sono tre: c'è l'isola del Cocco, nel Pacifico, dove i pirati avrebbero nascosto un tesoro mai trovato.
+>CIV|Sono tre: nella foresta di Taï gli scimpanzé rompono le noci usando pietre come martelli.
+>PAN|Sono tre: uno è il Darién, la giungla che interrompe l'unica strada tra Nord e Sud America.
+>JPN|Sono cinque: sull'isola di Yakushima ci sono cedri di migliaia di anni, che hanno ispirato la foresta della "Principessa Mononoke".
+>ARG|Sono cinque: tra questi il ghiacciaio Perito Moreno, le cascate dell'Iguazú e Valdés, dove si vedono le balene.
+>DNK|Sono cinque: a Stevns Klint, in una scogliera, si vede la riga lasciata dall'asteroide che fece sparire i dinosauri.
+>ZAF|Sono cinque: uno è Vredefort, il più grande cratere d'asteroide riconosciuto sulla Terra. Ha due miliardi di anni.
+>COD|Sono cinque: nel Virunga vivono i gorilla di montagna, e nella foresta dell'Ituri l'okapi, che esiste solo qui.
+>CHE|Sono quattro: c'è l'Aletsch, il più grande ghiacciaio delle Alpi, e il monte San Giorgio, pieno di fossili, diviso con l'Italia.
+>PER|Sono quattro: uno è Machu Picchu, protetto anche per la sua natura; un altro è il Huascarán, la cima più alta del paese.
+>IDN|Sono quattro: c'è Komodo, con i suoi draghi, e Ujung Kulon, l'ultimo rifugio del rinoceronte di Giava.
+>TZA|Sono quattro: il Serengeti, il Kilimangiaro, il cratere di Ngorongoro e il Selous.
+>IND|Sono otto: nel parco di Kaziranga vivono due terzi dei rinoceronti indiani di tutto il mondo.
+>MEX|Sono otto: uno è il bosco dove ogni inverno arrivano milioni di farfalle monarca, in volo dal Canada.
+>POL|Sono due: le faggete e la foresta di Białowieża, dove vivono i bisonti.
+>ALB|Sono due: le faggete e il lago di Ocrida, uno dei più antichi d'Europa, diviso con la Macedonia del Nord.
+>ROU|Sono due: le faggete e il delta del Danubio, con più di 300 specie di uccelli.
+>TUR|Sono due: i camini delle fate della Cappadocia e Pamukkale, le vasche bianche di acqua calda.
+>KOR|Sono due: le pianure di fango lungo la costa e l'isola vulcanica di Jeju, con tunnel di lava lunghi chilometri.
+>IRN|Sono due: le foreste sul Mar Caspio e il deserto di Lut, dove il suolo ha superato i 70 gradi.
+>SWE|Sono due: la Lapponia, dove i Sami seguono ancora le renne, e l'Alta Costa, che si alza dal mare dopo l'era dei ghiacci.
+>ISL|Sono due: il Vatnajökull, un enorme ghiacciaio con i vulcani sotto, e Surtsey, un'isola nata da un'eruzione nel 1963.
+>SVN|Sono due: le faggete e le grotte di San Canziano, con uno dei canyon sotterranei più grandi del mondo.
+>CUB|Sono due parchi: in uno, dedicato a Humboldt, vive una delle rane più piccole del mondo.
+>ETH|Sono due: i monti Simien, dove vivono le scimmie gelada, e i monti Bale, la casa del lupo etiope.
+>HRV|Sono due: le faggete e i laghi di Plitvice, sedici laghi uno sopra l'altro uniti da cascate.
+>LKA|Sono due: la foresta di Sinharaja e gli altopiani centrali, con gli uccelli e gli alberi che vivono solo qui.
+>BIH|Sono due: le faggete e la grotta di Vjetrenica, entrata nel 2024: ha una quantità record di animaletti ciechi.
+>MKD|Sono due: le faggete e il lago di Ocrida, uno dei più antichi d'Europa, diviso con l'Albania.
+>SVK|Sono due: le faggete e le grotte del Carso slovacco, una delle quali è piena di ghiaccio.
+>MNG|Sono due: il bacino del lago Uvs, dove vive il leopardo delle nevi, e la steppa della Dauria, con le sue gru.
+>UZB|Sono due: i monti del Tien Shan e i deserti del Turan, divisi con Kazakistan e altri vicini.
+>SEN|Sono due: Djoudj, dove arrivano milioni di uccelli dall'Europa, e Niokolo-Koba, con gli ultimi leoni del paese.
+>SYC|Sono due: l'atollo di Aldabra, con più di 100.000 tartarughe giganti, e una valle con la palma dal seme più grande del mondo.
+>JOR|Sono due: il deserto del Wadi Rum e, dal 2025, i coralli di Aqaba, sul Mar Rosso.
+>MDG|Sono due: le foreste umide dell'est, con i lemuri, e quelle secche dell'ovest, con le rocce affilate degli Tsingy.
+>ECU|Sono due: le Galápagos, dove Darwin studiò gli animali, e il Sangay, un vulcano quasi sempre in eruzione.
+>NPL|Sono due: il parco dell'Everest e Chitwan, nella pianura, con tigri e rinoceronti.
+>CMR|Sono due: la foresta del Dja, quasi tutta circondata da un fiume, e quella del Sangha, con i gorilla.
+>UGA|Sono due: i monti Rwenzori, con la neve vicino all'equatore, e Bwindi, dove vive circa metà dei gorilla di montagna.
+>TJK|Sono due: le montagne del Pamir e, dal 2023, le foreste lungo il Vachš, dove viveva la tigre del Caspio.
+>ZWE|Sono due: le cascate Vittoria e Mana Pools, sullo Zambesi, con elefanti, leopardi e tanti coccodrilli.
+>MYS|Sono due, nel Borneo: il monte Kinabalu e le grotte di Mulu, da cui la sera escono milioni di pipistrelli.
+>NER|Sono due: il parco W, chiamato così per le curve del fiume, e il massiccio dell'Aïr, nel Sahara.
+>TCD|Sono due: i laghi di Ounianga, in pieno Sahara, e l'Ennedi, con archi di roccia e coccodrilli del deserto.
+>COG|Sono due foreste, Sangha e Odzala: nelle radure si incontrano elefanti e gorilla.
+>GAB|Sono due: Lopé, tra savana e foresta, e Ivindo, con cascate e fiumi neri.
+>CAF|Sono due: la foresta del Sangha, con elefanti e gorilla, e il parco di Manovo-Gounda, colpito dal bracconaggio.
+@po-nba
+>ITA|Sono una dozzina: Andrea Bargnani fu la prima scelta assoluta nel 2006, Marco Belinelli ha vinto il titolo con San Antonio nel 2014.
+>ARG|Il più grande è Manu Ginóbili: quattro titoli con i San Antonio Spurs. In tutto sono 16.
+>AUS|Sono quasi quaranta: Andrew Bogut fu la prima scelta assoluta nel 2005, Ben Simmons nel 2016.
+>AUT|Uno solo: Jakob Poeltl, un centro nato a Vienna, arrivato nel 2016.
+>BHS|Il primo fu Mychal Thompson, prima scelta assoluta nel 1978: è il papà di Klay Thompson.
+>BEL|Il primo fu D.J. Mbenga, nato in Congo e arrivato in Belgio da rifugiato: ha vinto due titoli con i Lakers.
+>BIH|Il più famoso è Jusuf Nurkić, un centro di oltre 2 metri e 10. Anche suo padre, poliziotto, è un gigante.
+>BRA|Leandro Barbosa era così veloce che lo chiamavano "Brazilian Blur". In tutto i brasiliani sono stati 20.
+>CMR|Il più forte è Joel Embiid, miglior giocatore dell'NBA nel 2023: cominciò a giocare a basket a 15 anni.
+>CAN|È il paese straniero che ne ha avuti di più, quasi 70. Il migliore è Shai Gilgeous-Alexander. E il basket lo inventò un canadese.
+>CHN|Yao Ming, 2 metri e 29, fu la prima scelta assoluta nel 2002: in Cina lo guardavano milioni di persone.
+>HRV|Il primo grande fu Dražen Petrović, morto in un incidente a 28 anni. Toni Kukoč vinse tre titoli con Michael Jordan.
+>CZE|Il primo fu Jiří "George" Zídek, nel 1995. In tutto sono stati cinque.
+>COD|Dikembe Mutombo stoppava gli avversari e poi agitava il dito: "No, no, no". Con i soldi guadagnati ha costruito un ospedale a Kinshasa.
+>DOM|Al Horford ha vinto il titolo con Boston nel 2024. Anche suo padre Tito aveva giocato nell'NBA: fu il primo dominicano.
+>EST|Il primo fu Martin Müürsepp, nel 1996. Poi, nel 2023, Henri Drell.
+>FIN|Il più forte è Lauri Markkanen, 2 metri e 13: per la nazionale lo chiamano "Finnisher".
+>FRA|Tony Parker ha vinto quattro titoli, Victor Wembanyama è alto 2 metri e 24. In tutto i francesi sono quasi 60.
+>GEO|Zaza Pachulia ha vinto due titoli con i Golden State Warriors, nel 2017 e nel 2018.
+>DEU|Dirk Nowitzki ha giocato 21 stagioni, tutte con Dallas, e ha vinto il titolo nel 2011.
+>GBR|Luol Deng arrivò a Londra da rifugiato, dal Sudan, e giocò due volte la partita delle stelle.
+>GRC|Giannis Antetokounmpo da ragazzo vendeva occhiali da sole e orologi per le strade di Atene. Ha vinto il titolo con Milwaukee nel 2021.
+>GIN|Il primo fu Sekou Doumbouya, nato a Conakry e cresciuto in Francia: arrivò a Detroit nel 2019.
+>HUN|Uno solo: Kornél Dávid. Arrivò ai Chicago Bulls subito dopo l'addio di Michael Jordan.
+>ISR|Il primo fu Omri Casspi, nel 2009. Oggi il più forte è Deni Avdija.
+>JAM|Il più grande nato qui è Patrick Ewing, simbolo dei New York Knicks: partì da Kingston a 12 anni.
+>JPN|Yuta Tabuse, alto solo 1 metro e 75, fu il primo nel 2004. Oggi c'è Rui Hachimura.
+>LVA|Kristaps Porziņģis, 2 metri e 18, ha vinto il titolo con Boston nel 2024.
+>LTU|Arvydas Sabonis arrivò a 30 anni, quando era già una leggenda in Europa. Oggi ci gioca suo figlio Domantas.
+>MEX|Eduardo Nájera giocò 12 stagioni; il primo fu Horacio Llamas, nel 1996.
+>MNE|Il più famoso è Nikola Vučević, due volte alla partita delle stelle.
+>NLD|Rik Smits, 2 metri e 24, giocò 12 anni con Indiana: lo chiamavano "The Dunking Dutchman", l'olandese che schiaccia.
+>NZL|Steven Adams è il più giovane di una famiglia enorme: sua sorella Valerie ha vinto due ori olimpici nel lancio del peso.
+>NIC|Norchad Omier, arrivato nel 2025, è il primo nicaraguense nella storia dell'NBA.
+>NGA|Hakeem Olajuwon, nato a Lagos, vinse due titoli con Houston: da ragazzo giocava a pallamano e in porta a calcio.
+>PAN|Rolando Blackman, nato a Panama, giocò quattro volte la partita delle stelle.
+>PRT|Uno solo: Neemias Queta, che ha vinto il titolo con Boston nel 2024.
+>ROU|Gheorghe Mureșan, 2 metri e 31, è tra i due giocatori più alti di sempre. Ha fatto anche un film.
+>RUS|Andrei Kirilenko portava il numero 47: con le sue iniziali faceva "AK-47", come il fucile.
+>SEN|Tacko Fall, 2 metri e 29, è uno dei più alti di sempre. In tutto i senegalesi sono stati 14.
+>SRB|Nikola Jokić è stato tre volte il miglior giocatore dell'NBA. A casa, a Sombor, alleva cavalli da corsa.
+>SVN|Luka Dončić era già campione d'Europa con la nazionale a 18 anni, un anno prima di arrivare nell'NBA.
+>SSD|Manute Bol, 2 metri e 31, era del popolo Dinka: da giovane, raccontava, aveva ucciso un leone con una lancia.
+>ESP|I fratelli Pau e Marc Gasol nel 2008 furono scambiati uno con l'altro. Pau ha vinto due titoli con i Lakers.
+>SWE|Jonas Jerebko, arrivato nel 2009, ha giocato dieci stagioni.
+>CHE|Thabo Sefolosha fu il primo, nel 2006. Poi è arrivato Clint Capela, di Ginevra.
+>TUR|Mehmet Okur vinse il titolo con Detroit nel 2004. Oggi la stella è Alperen Şengün.
+>UKR|Il primo fu Alexander Volkov, nel 1989, quando c'era ancora l'Unione Sovietica. Era nato in Russia, ma giocava a Kiev.
+>VEN|Il primo fu Carl Herrera, nel 1991: vinse due titoli con Houston.
+>POL|Il più famoso è Marcin Gortat, 12 stagioni da centro: lo chiamavano "il martello polacco".
+>DNK|Gabriel "Iffe" Lundberg è arrivato a Phoenix nel 2022, a 27 anni.
+>NOR|Uno solo, e per pochissimo: Torgeir Bryn, nel 1989, giocò appena tre partite.
+>ISL|Uno solo: Pétur Guðmundsson, un centro alto 2 metri e 18, che cominciò nel 1981.
+>IRL|Pat Burke, nato a Tullamore, arrivò nel 2002: è l'unico nato davvero in Irlanda.
+>LUX|Uno solo: Alvin Jones, nato in Lussemburgo, che giocò una stagione con Philadelphia.
+>SVK|Uno solo: Richard Petruška, che vinse il titolo con Houston nel 1994.
+>BGR|Georgi Glouchkov, nel 1985, fu il primo giocatore arrivato nell'NBA dall'Europa dell'Est.
+>MKD|Il primo fu Pero Antić, nel 2013, con gli Atlanta Hawks.
+>AGO|Uno solo: Bruno Fernando, nato a Luanda, arrivato nel 2019.
+>CPV|Uno solo: Edy Tavares, 2 metri e 20. Poi è diventato una stella del Real Madrid.
+>EGY|Il primo fu Alaa Abdelnaby, nato ad Alessandria, nel 1990.
+>GAB|Il primo fu Stéphane Lasme, nel 2007.
+>GHA|Il primo fu Ben Bentil, nel 2016.
+>MLI|Il primo fu Soumaila Samaké, nel 2000. In tutto sono stati quattro.
+>TUN|Uno solo: Salah Mejri, 2 metri e 18, che giocò quattro stagioni con Dallas.
+>TZA|Uno solo: Hasheem Thabeet, 2 metri e 21, seconda scelta assoluta nel 2009.
+>COG|Serge Ibaka, nato a Brazzaville, ha vinto il titolo con Toronto nel 2019. Poi ha giocato per la nazionale spagnola.
+>HTI|Samuel Dalembert, nato a Port-au-Prince, è stato per anni uno dei migliori stoppatori.
+>CUB|Il primo fu Andrés Guibert, che nel 1993 era fuggito dalla nazionale cubana durante una trasferta.
+>COL|Uno solo: Jaime Echenique, nel 2021, con Washington.
+>URY|Uno solo: Esteban Batista, nel 2005, con gli Atlanta Hawks.
+>DMA|Uno solo: Garth Joseph, 2 metri e 18, nel 2000.
+>VCT|Adonal Foyle, nato sull'isola di Canouan, giocò 12 stagioni.
+>TTO|Il primo fu Ken Charles, negli anni Settanta.
+>LBN|Rony Seikaly, nato a Beirut, giocò 11 stagioni. Oggi fa il DJ.
+>IRN|Uno solo: Hamed Haddadi, 2 metri e 18, che giocò cinque stagioni.
+>KOR|Uno solo: Ha Seung-jin, 2 metri e 21, nel 2004.
+>GUY|Rawle Marshall, nato a Georgetown, arrivò nel 2005.
+>SDN|Bol Bol, nato a Khartoum, è alto quasi 2 metri e 20: è il figlio di Manute Bol, uno dei più alti di sempre.
+@mo-oscar
+>ITA|È il paese che ne ha vinti di più, 14: da "Ladri di biciclette" a "La vita è bella" e "La grande bellezza".
+>FRA|Ne ha vinti 12. L'ultimo però è del 1992: "Indocina", con Catherine Deneuve.
+>ESP|Sono quattro: uno è "Tutto su mia madre" di Almodóvar, un altro "Mare dentro" con Javier Bardem.
+>DNK|Sono quattro: "Il pranzo di Babette", "Pelle alla conquista del mondo", "In un mondo migliore" e "Un altro giro".
+>RUS|L'ha vinto "Sole ingannatore" di Nikita Michalkov, nel 1995. Prima ne aveva vinti tre l'Unione Sovietica.
+>GBR|L'ha vinto nel 2024 "La zona d'interesse", la vita di una famiglia accanto ad Auschwitz: è girato in tedesco.
+>DEU|Gli ultimi sono "Le vite degli altri", sulle spie della Germania Est, e "Niente di nuovo sul fronte occidentale".
+>BRA|L'ha vinto nel 2025 "Io sono ancora qui", la storia vera di una madre durante la dittatura.
+>CAN|L'ha vinto nel 2004 "Le invasioni barbariche", girato in francese nel Québec.
+>MEX|L'ha vinto nel 2019 "Roma" di Alfonso Cuarón: Roma è un quartiere di Città del Messico.
+>POL|L'ha vinto nel 2015 "Ida", in bianco e nero: una giovane suora scopre di essere ebrea.
+>NOR|L'ha vinto nel 2026 "Sentimental Value" di Joachim Trier: è stata la prima volta.
+>KOR|L'ha vinto nel 2020 "Parasite", che quella sera si prese anche il premio di miglior film: mai successo a un film non in inglese.
+>CZE|L'ha vinto nel 1997 "Kolya", un vecchio musicista scapolo e un bambino russo. La Cecoslovacchia ne aveva vinti altri due.
+>ZAF|L'ha vinto nel 2006 "Il suo nome è Tsotsi": un ragazzo ruba un'auto e sul sedile trova un neonato.
+>CHL|L'ha vinto nel 2018 "Una donna fantastica", con l'attrice transgender Daniela Vega.
+>DZA|L'ha vinto nel 1970 "Z - L'orgia del potere", girato ad Algeri dal greco Costa-Gavras.
+>BIH|L'ha vinto nel 2002 "No Man's Land": due soldati nemici bloccati nella stessa trincea.
+>TWN|L'ha vinto nel 2001 "La tigre e il dragone", con i guerrieri che volano sugli alberi di bambù.
+>CIV|L'ha vinto nel 1977 "Bianco e nero a colori", girato qui dal francese Jean-Jacques Annaud: era il suo primo film.
+>CHE|Sono due: "Mosse pericolose", su una sfida a scacchi, e "Viaggio della speranza", su una famiglia di emigranti.
+>ARG|Sono due: "La storia ufficiale", sui bambini rubati dalla dittatura, e "Il segreto dei suoi occhi".
+>AUT|Sono due: "Il falsario" e "Amour" di Michael Haneke, girato in francese.
+>IRN|Sono due, tutti e due di Asghar Farhadi: "Una separazione" e "Il cliente".
+>HUN|Sono due: "Mephisto", nel 1982, e "Il figlio di Saul", nel 2016.
+>NLD|Sono tre: "Assault - Attacco al passato", "L'albero di Antonia" e "Character".
+>SWE|Sono tre, tutti di Ingmar Bergman: l'ultimo è "Fanny e Alexander".
+>JPN|Il primo, già nel 1952, fu "Rashomon" di Kurosawa: lo stesso delitto raccontato in quattro modi diversi.
+@mo-oscarnomina
+>RUS|L'ha anche vinto, con "Sole ingannatore". Tra i finalisti ci sono "Leviathan" e "Loveless".
+>CAN|L'ha anche vinto, con "Le invasioni barbariche". Tra i finalisti c'è "La donna che canta" di Denis Villeneuve.
+>NLD|L'ha vinto tre volte: una con "L'albero di Antonia", di Marleen Gorris, la prima regista donna premiata in questa categoria.
+>NOR|L'ha vinto nel 2026 con "Sentimental Value". Prima era arrivata in finale anche con "Kon-Tiki".
+>GBR|L'ha vinto con "La zona d'interesse", girato in tedesco. Prima ci era arrivato due volte con film in gallese.
+>IND|Tre finali e nessuna vittoria: l'ultima con "Lagaan", dove un villaggio sfida gli inglesi a cricket.
+>IRN|L'ha vinto due volte. Il primo finalista fu "I bambini del cielo": due fratellini con un solo paio di scarpe.
+>CZE|L'ha vinto con "Kolya". Tra i finalisti c'è anche "Divisi si perde", su un ebreo nascosto in una dispensa.
+>TWN|L'ha vinto con "La tigre e il dragone" di Ang Lee. Suo anche "Il banchetto di nozze", finalista nel 1994.
+>DEU|Tra i finalisti ci sono "La sala professori" e "Il seme del fico sacro", girato di nascosto in Iran.
+>AUS|C'è arrivata con "Tanna", una storia d'amore girata tra le tribù di Vanuatu.
+>ROU|C'è arrivata nel 2021 con "Collective", un documentario sull'incendio di una discoteca e sugli ospedali corrotti.
+>PER|C'è arrivato nel 2010 con "Il canto di Paloma": la protagonista ha una paura ereditata dalla madre.
+>IRL|C'è arrivata nel 2023 con "The Quiet Girl", girato in gaelico.
+>KOR|L'ha anche vinto, con "Parasite", nel 2020.
+>FIN|C'è arrivata nel 2003 con "L'uomo senza passato" di Aki Kaurismäki, che per protesta contro la guerra non andò alla cerimonia.
+>ISL|C'è arrivata nel 1992 con "Figli della natura": due anziani scappano dall'ospizio.
+>GEO|C'è arrivata nel 1997 con "Le mille e una ricetta del cuoco innamorato".
+>CUB|C'è arrivata nel 1995 con "Fragola e cioccolato", su un'amicizia che al regime non piaceva.
+>KAZ|C'è arrivato nel 2008 con "Mongol", sulla giovinezza di Gengis Khan.
+>URY|Fu un pasticcio: nel 1993 "Un posto nel mondo" era in finale, ma si scoprì che era quasi tutto argentino e fu squalificato.
+>VNM|C'è arrivato nel 1994 con "Il profumo della papaya verde": Saigon era tutta ricostruita in uno studio in Francia.
+>COL|C'è arrivata nel 2016 con "El abrazo de la serpiente", in bianco e nero, sul Rio delle Amazzoni degli esploratori.
+>EST|C'è arrivata nel 2015 con "Tangerines - Mandarini": un contadino cura due soldati nemici nella stessa casa.
+>LVA|C'è arrivata nel 2025 con "Flow", un gatto in un mondo allagato: ha vinto come miglior film d'animazione.
+>JOR|C'è arrivata nel 2016 con "Theeb", la storia di un bambino beduino girata nel deserto.
+>CIV|L'ha anche vinto, con "Bianco e nero a colori", nel 1977.
+>NPL|C'è arrivato nel 2000 con "Himalaya - L'infanzia di un capo": gli attori erano veri pastori del Dolpo.
+>MRT|C'è arrivata nel 2015 con "Timbuktu": la città occupata dai fanatici, dove è vietato anche giocare a pallone.
+>BTN|C'è arrivato nel 2022 con "Lunana": un maestro finisce nella scuola più isolata del mondo, con uno yak in classe.
+>KHM|C'è arrivata nel 2014 con "L'immagine mancante": i massacri dei Khmer rossi raccontati con statuine di argilla.
+>NIC|C'è arrivato nel 1983 con "Alsino e il condor", girato durante la rivoluzione.
+>CHN|C'è arrivata due volte, con "Ju Dou" e con "Hero", tutti e due di Zhang Yimou.
+>ZAF|L'ha vinto con "Il suo nome è Tsotsi". L'anno prima era in finale "Yesterday", il primo film in lingua zulu.
+>CHL|L'ha vinto con "Una donna fantastica". Prima era in finale "No", sulla pubblicità che fece cadere Pinochet.
+>BIH|L'ha vinto con "No Man's Land". Poi è arrivato in finale "Quo Vadis, Aida?", sulla strage di Srebrenica.
+>MKD|C'è arrivata con "Prima della pioggia" e con "Honeyland", un documentario su una donna che raccoglie il miele selvatico.
+>TUN|C'è arrivata due volte, con la stessa regista: Kaouther Ben Hania, l'ultima nel 2026 con "La voce di Hind Rajab".
+>LBN|C'è arrivato due anni di fila: con "L'insulto" e con "Cafarnao", dove un bambino fa causa ai genitori.
+>CHE|L'ha vinto due volte: una con "Viaggio della speranza", su una famiglia turca che attraversa le Alpi.
+>GRC|Cinque finali e nessuna vittoria: l'ultima nel 2011 con "Dogtooth" di Yorgos Lanthimos.
+>DZA|L'ha vinto con "Z - L'orgia del potere". Un altro finalista è "Ballando ballando" del nostro Ettore Scola.
+>ARG|L'ha vinto due volte. Tra i finalisti ci sono "Storie pazzesche" e "Argentina, 1985", sul processo ai generali.
+>BEL|Tante finali, mai una vittoria: tra le ultime "Alabama Monroe" e "Close".
+>ISR|Dieci finali e nessuna vittoria: una con "Valzer con Bashir", un cartone animato sulla guerra.
+>HUN|L'ha vinto con "Mephisto" e "Il figlio di Saul". Era in finale anche "I ragazzi della via Pál", nel 1970.
+@po-nobelpace
+>ITA|Uno solo: Ernesto Teodoro Moneta, nel 1907, un giornalista milanese. Da giovane aveva combattuto con Garibaldi.
+>CHN|Liu Xiaobo, nel 2010: era in prigione, e alla cerimonia misero la medaglia su una sedia vuota.
+>MEX|Alfonso García Robles, nel 1982: convinse l'America latina a rinunciare alle armi atomiche.
+>UKR|Il Centro per le libertà civili, nel 2022: raccoglie le prove dei crimini di guerra.
+>ROU|Elie Wiesel, nel 1986: sopravvissuto ad Auschwitz da ragazzo, lo raccontò nel libro "La notte".
+>KOR|Kim Dae-jung, nel 2000: il presidente che incontrò per primo il capo della Corea del Nord.
+>FIN|Martti Ahtisaari, nel 2008: ex presidente, ha fatto da paciere in tre continenti.
+>DNK|Fredrik Bajer, nel 1908: si batteva anche per il voto alle donne.
+>ETH|Abiy Ahmed, nel 2019, per la pace con l'Eritrea. Un anno dopo nel suo paese scoppiò una guerra civile.
+>VNM|Lê Đức Thọ, nel 1973, insieme a Kissinger. È l'unico che ha rifiutato il Nobel per la pace: "La pace non c'è ancora".
+>COL|Juan Manuel Santos, nel 2016: il presidente che firmò la pace con i guerriglieri delle FARC dopo mezzo secolo.
+>PAK|Malala Yousafzai, nel 2014, a 17 anni: è la più giovane di sempre. I talebani le avevano sparato perché andava a scuola.
+>COD|Denis Mukwege, nel 2018: un medico che ha curato decine di migliaia di donne vittime di violenza.
+>TUN|Quattro associazioni insieme, nel 2015: aiutarono il paese a restare una democrazia dopo la rivoluzione.
+>KEN|Wangari Maathai, nel 2004: con le donne dei villaggi ha fatto piantare decine di milioni di alberi.
+>PHL|La giornalista Maria Ressa, nel 2021, per aver difeso la libertà di raccontare i fatti.
+>BLR|Ales Bialiatski, nel 2022: quando glielo diedero era in carcere.
+>CRI|Óscar Arias, nel 1987: il presidente che fece da paciere tra i vicini in guerra. Il suo paese non ha l'esercito.
+>IRQ|Nadia Murad, nel 2018: rapita dall'ISIS, è scappata e ha raccontato al mondo la strage degli yazidi.
+>YEM|Tawakkol Karman, nel 2011: giornalista, a 32 anni guidava le proteste in piazza.
+>MMR|Aung San Suu Kyi, nel 1991: era agli arresti in casa sua, e ci rimase in tutto quasi 15 anni.
+>GHA|Kofi Annan, nel 2001, quando era segretario generale dell'ONU.
+>GTM|Rigoberta Menchú, nel 1992: figlia di contadini maya, difendeva i diritti degli indigeni.
+>VEN|María Corina Machado, nel 2025: la guida dell'opposizione, che da mesi viveva nascosta.
+>RUS|Quattro: tra loro Michail Gorbačëv, che mise fine alla guerra fredda, e il fisico Sacharov, padre della bomba H sovietica.
+>DEU|Quattro: uno è Willy Brandt, il cancelliere che si inginocchiò davanti al monumento del ghetto di Varsavia.
+>BEL|Quattro: uno è Dominique Pire, un frate che costruì case per i profughi della guerra.
+>JPN|Due: il secondo, nel 2024, è andato ai sopravvissuti di Hiroshima e Nagasaki.
+>CAN|Due: uno è Lester Pearson, che inventò i caschi blu dell'ONU.
+>ARG|Due: uno è Adolfo Pérez Esquivel, che sfidava la dittatura. Il primo, nel 1936, fu il primo mai dato a un latinoamericano.
+>EGY|Due: Anwar al-Sadat, per la pace con Israele, e Mohamed ElBaradei, che controllava le armi atomiche.
+>AUT|Due: Bertha von Suttner, nel 1905, fu la prima donna. Era amica di Alfred Nobel e lo aveva convinto lei.
+>POL|Il più famoso è Lech Wałęsa, un elettricista dei cantieri navali che divenne presidente. Il premio è del 1983.
+>NLD|Due: uno è Tobias Asser, nel 1911, un giurista.
+>NOR|Due: uno è Christian Lange. Proprio qui, a Oslo, il premio viene consegnato ogni anno.
+>IRL|Seán MacBride, nel 1974: da giovane aveva guidato l'IRA, poi fu tra i fondatori di Amnesty International.
+>IRN|Due donne: Shirin Ebadi, nel 2003, e Narges Mohammadi, nel 2023, premiata mentre era in prigione.
+>BGD|Due, insieme: Muhammad Yunus e la sua banca, che presta piccole somme ai più poveri.
+>LBR|Due donne, insieme, nel 2011: Ellen Johnson Sirleaf, la presidente, e Leymah Gbowee, che fece finire la guerra.
+>TLS|Due, insieme, nel 1996: il vescovo Belo e José Ramos-Horta, che poi è diventato presidente.
+>IND|Madre Teresa, nel 1979, chiese di non fare il banchetto e di dare i soldi ai poveri. Gandhi invece non l'ha mai avuto.
+>ISR|Tre: Begin nel 1978, poi Rabin e Peres nel 1994. Rabin fu ucciso un anno dopo da un estremista.
+>SWE|Cinque: uno è Dag Hammarskjöld, segretario dell'ONU, premiato dopo la morte in un incidente aereo.
+>ZAF|Nelson Mandela lo ebbe nel 1993, insieme al presidente bianco de Klerk. Prima di loro l'aveva avuto il vescovo Desmond Tutu.
+@mo-spazio
+>AUS|Il primo fu Paul Scully-Power, un oceanografo: nel 1984 salì sullo Shuttle per studiare il mare dall'alto.
+>PRT|Mário Ferreira, un imprenditore di Porto: nel 2022 fece un breve volo con il razzo di Jeff Bezos.
+>MLT|Chun Wang, nato in Cina ma cittadino maltese: nel 2025 ha pagato e guidato il primo volo che è passato sopra i due Poli.
+>NOR|Jannicke Mikkelsen, nel 2025: una regista di documentari, sul primo volo che è passato sopra i due Poli.
+>PAK|Il primo in orbita, nel 2026, è stato Muhammad Zeeshan Ali: è salito sulla stazione spaziale cinese.
+>NGA|Owolabi Salis, avvocato: nel 2025 fece un volo di circa dieci minuti con il razzo di Jeff Bezos.
+>PAN|Jaime Alemán, ex ambasciatore: nel 2025 fece un breve volo con il razzo di Jeff Bezos.
+>KNA|Justin Sun, un miliardario nato in Cina, cittadino di qui: aveva pagato 28 milioni di dollari per un volo di dieci minuti.
+@al-oroestate
+>PER|È quello di Edwin Vásquez, nel tiro con la pistola, a Londra nel 1948.
+>LUX|È quello di Josy Barthel, che nel 1952 a Helsinki vinse a sorpresa i 1.500 metri.
+>SGP|È quello di Joseph Schooling, che nel 2016 batté nei 100 farfalla Michael Phelps, il suo idolo da bambino.
+>ARE|È quello di Ahmed Al Maktoum, uno sceicco di Dubai: vinse nel tiro a volo ad Atene, nel 2004.
+>VNM|È quello di Hoàng Xuân Vinh, un colonnello dell'esercito, nel tiro con la pistola a Rio nel 2016.
+>SYR|È quello di Ghada Shouaa, che nel 1996 vinse l'eptathlon: sette gare in due giorni.
+>SUR|È quello di Anthony Nesty, che nel 1988 vinse i 100 farfalla per un centesimo di secondo. In tutto il paese c'era una sola piscina olimpica.
+>CRI|È quello di Claudia Poll, che vinse i 200 stile libero ad Atlanta nel 1996.
+>JOR|È quello di Ahmad Abughaush, nel taekwondo, a Rio nel 2016: fu anche la prima medaglia in assoluto.
+>CIV|È quello di Cheick Cissé, nel taekwondo a Rio: vinse con un calcio all'ultimo secondo.
+>PAN|È quello di Irving Saladino, nel salto in lungo, a Pechino nel 2008.
+>TJK|È quello di Dilshod Nazarov, nel lancio del martello, a Rio nel 2016.
+>GTM|È quello di Adriana Ruano, nel tiro a volo, a Parigi nel 2024. Era una ginnasta: cambiò sport dopo un infortunio alla schiena.
+>MOZ|È quello di Maria Mutola, che vinse gli 800 metri a Sydney nel 2000. Da ragazza giocava a calcio con i maschi.
+>BWA|È quello di Letsile Tebogo, nei 200 metri, a Parigi nel 2024: sulle scarpe aveva scritto la data di nascita della mamma morta.
+>BDI|È quello di Vénuste Niyongabo, nei 5.000 metri del 1996: era la prima Olimpiade del paese.
+>GRD|È quello di Kirani James, nei 400 metri, a Londra nel 2012: aveva 19 anni.
+>DMA|È quello di Thea LaFond, nel salto triplo, a Parigi nel 2024. È anche l'unica medaglia del paese.
+>LCA|È quello di Julien Alfred, la donna più veloce del mondo: vinse i 100 metri a Parigi nel 2024.
+>PAK|Tre sono dell'hockey su prato. Il quarto è di Arshad Nadeem, nel giavellotto nel 2024: il suocero gli regalò una bufala.
+>FJI|Sono due, tutti e due nel rugby a sette: dopo il primo il governo proclamò un giorno di festa.
+>QAT|Uno è di Mutaz Barshim, salto in alto: a Tokyo lui e il nostro Tamberi decisero di vincere insieme.
+>URY|Sono due, tutti e due nel calcio, nel 1924 e nel 1928: per questo sulla maglia ha quattro stelle.
+>MNG|Sono due, tutti e due del 2008: uno nel judo e uno nella boxe.
+>KOS|Sono tre, tutti nel judo: la prima fu Majlinda Kelmendi, nel 2016, alla prima Olimpiade del paese.
+>TTO|Il primo fu Hasely Crawford, che vinse i 100 metri nel 1976: gli hanno dedicato lo stadio.
+>PHL|Il primo, nel sollevamento pesi, è di Hidilyn Diaz nel 2021. Poi due di Carlos Yulo, ginnasta, a Parigi.
+>ECU|Il primo fu Jefferson Pérez, nella marcia, nel 1996. Poi tornò a casa a piedi: 459 km, per ringraziare.
+>ETH|Il primo fu Abebe Bikila, che nel 1960 vinse la maratona a Roma correndo a piedi nudi.
+>CMR|Uno è del calcio: nel 2000, in finale, batté la Spagna ai rigori.
+>NGA|Uno è del calcio: nel 1996 batté in finale l'Argentina. Un altro è di Chioma Ajunwa, nel salto in lungo.
+>ZWE|Due sono di Kirsty Coventry, nel nuoto: oggi guida il Comitato Olimpico Internazionale.
+>CHL|Due sono del tennis, ad Atene nel 2004: Nicolás Massú vinse sia il singolare sia il doppio.
+>VEN|Uno è di Yulimar Rojas, che nel salto triplo ha il record del mondo: 15 metri e 74.
+@al-maioro
+>PRY|È l'argento del calcio nel 2004: in finale perse contro l'Argentina.
+>CPV|È il bronzo di David de Pina, pugile, a Parigi nel 2024.
+>MNE|È l'argento della pallamano femminile, nel 2012: perse la finale con la Norvegia per tre gol.
+>MUS|È il bronzo di Bruno Julie, pugile, a Pechino nel 2008.
+>ERI|È il bronzo di Zersenay Tadese, nei 10.000 metri, ad Atene nel 2004. Aveva cominciato con la bicicletta.
+>SEN|È l'argento di Amadou Dia Ba, nei 400 ostacoli, a Seul nel 1988.
+>IRQ|È il bronzo di Abdul Wahid Aziz, nel sollevamento pesi, a Roma nel 1960.
+>BFA|È il bronzo di Hugues Fabrice Zango, nel salto triplo, a Tokyo. Studiava anche per diventare ingegnere.
+>SDN|È l'argento di Ismail Ahmed Ismail, negli 800 metri, a Pechino nel 2008.
+>TKM|È l'argento di Polina Guryeva, nel sollevamento pesi, a Tokyo.
+>GUY|È il bronzo di Michael Parris, pugile, a Mosca nel 1980.
+>BRB|È il bronzo di Obadele Thompson, nei 100 metri, a Sydney nel 2000.
+>TGO|È il bronzo di Benjamin Boukpeti nella canoa slalom, nel 2008: per la gioia spezzò la pagaia sulla barca.
+>GAB|È l'argento di Anthony Obame, nel taekwondo, a Londra nel 2012: in finale perse contro l'italiano Carlo Molfetta.
+>WSM|È l'argento di Ele Opeloge, sollevamento pesi, 2008: le arrivò otto anni dopo, quando le altre furono squalificate per doping.
+>DJI|È il bronzo di Hussein Ahmed Salah, nella maratona, a Seul nel 1988.
+>TON|È l'argento di Paea Wolfgramm, pugile di oltre 140 kg, ad Atlanta nel 1996.
+>SMR|Sono tre, tutte vinte a Tokyo: è il paese più piccolo mai salito sul podio. Una è di Alessandra Perilli, nel tiro a volo.
+>KWT|Sono tutte nel tiro. Il primo a vincerla, nel 2000, fu Fehaid Al-Deehani.
+>HTI|Una è di Silvio Cator, argento nel salto in lungo nel 1928: gli hanno dedicato lo stadio nazionale.
+>AFG|Sono due bronzi, tutti e due di Rohullah Nikpai, nel taekwondo: da bambino era stato profugo in Iran.
+>CYP|Sono due argenti, tutti e due di Pavlos Kontides, nella vela: a Londra nel 2012 e a Parigi nel 2024.
+>TZA|Sono due argenti, tutti e due a Mosca nel 1980, nella corsa.
+>LKA|Una è di Susanthika Jayasinghe, argento nei 200 metri nel 2000.
+>NER|La prima è di Issaka Daborg, pugile, nel 1972. L'altra è di Abdoul Razak Issoufou, taekwondo, nel 2016.
+>ISL|Una è l'argento della pallamano, nel 2008: al ritorno, in strada, c'era più di un decimo degli abitanti.
+>SAU|Una è di Hadi Al-Somaily, argento nei 400 ostacoli a Sydney, nel 2000.
+>ZMB|Una è di Samuel Matete, argento nei 400 ostacoli ad Atlanta nel 1996.
+>NAM|Quattro sono di Frankie Fredericks, nella velocità. La quinta è di Christine Mboma, nei 200 metri.
+>GHA|Una è della nazionale di calcio, nel 1992: fu la prima medaglia olimpica del calcio africano.
+@al-oroneve
+>BRA|È quello di Lucas Pinheiro Braathen, nello slalom gigante, nel 2026: il primo del Sudamerica. È nato in Norvegia.
+>BGR|È quello di Ekaterina Dafovska, nel biathlon, a Nagano nel 1998.
+>LVA|È quello della squadra di bob a quattro, a Soči nel 2014: arrivò dopo la squalifica dei russi.
+>UZB|È quello di Lina Cheryazova, nelle gobbe acrobatiche, nel 1994. La mamma era morta poche settimane prima, e glielo dissero solo dopo la gara.
+>ESP|Il primo fu Francisco Fernández Ochoa, nello slalom, a Sapporo nel 1972: nessuno lo aspettava.
+>NZL|Il primo fu Zoi Sadowski-Synnott, con lo snowboard, nel 2022.
+>LIE|Sono due, tutti e due di Hanni Wenzel, nello sci a Lake Placid nel 1980.
+@un-citta
+>RUS|Per esempio il centro di San Pietroburgo, costruito su decine di isole: lo volle lo zar Pietro il Grande nel 1703, in mezzo a una palude.
+>FRA|Per esempio Carcassonne, con 52 torri, e Avignone, dove per quasi settant'anni vissero i papi.
+>GBR|Bath, con le terme romane ancora piene d'acqua calda. Ed Edimburgo, con la città vecchia ai piedi del castello.
+>DEU|Per esempio Lubecca, la città del marzapane, e Bamberga, con il municipio costruito in mezzo al fiume.
+>CAN|Il centro di Québec, l'unica città del Nord America che ha ancora le mura. E Lunenburg, con le case di legno colorate.
+>PRT|Per esempio Porto, da cui viene il nome del paese, ed Évora, con una cappella rivestita di ossa umane.
+>SMR|È proprio la capitale, in cima al monte Titano: è una repubblica da più di settecento anni.
+>BEL|Bruges, la città dei canali: era uno dei porti più ricchi d'Europa, poi la sabbia lo chiuse e tutto rimase com'era.
+>PER|Per esempio Cusco, la capitale degli Inca: le case spagnole poggiano su muri incastrati senza calce.
+>IRN|Yazd, nel deserto, tutta di fango: le torri del vento rinfrescano le case da secoli, senza elettricità.
+>CZE|Per esempio Praga e Český Krumlov, chiusa in un'ansa del fiume come in un anello.
+>LBY|Ghadames, un'oasi nel deserto con le vie coperte: le donne si spostavano sui tetti, gli uomini sotto.
+>CUB|L'Avana vecchia, con le piazze coloniali e le auto degli anni Cinquanta. E anche Trinidad, Cienfuegos e Camagüey.
+>BGR|Nessebar, su una penisoletta del Mar Nero: ha più di tremila anni ed è piena di chiese medievali.
+>ETH|Harar, chiusa dalle mura, con 82 moschee: di sera un uomo dà da mangiare alle iene con le mani.
+>BIH|Mostar, con il ponte che i ragazzi usano per tuffarsi. Fu distrutto dalla guerra nel 1993 e ricostruito uguale.
+>SVK|Per esempio Banská Štiavnica, nata sulle miniere d'argento, e Bardejov, con una piazza medievale intatta.
+>CIV|Grand-Bassam, sull'oceano: era la prima capitale coloniale, abbandonata per la febbre gialla.
+>ECU|Quito, a 2.850 metri: con Cracovia fu la prima città in assoluto a entrare nella lista, nel 1978.
+>BOL|Per esempio Potosí, a 4.000 metri: con l'argento della sua montagna la Spagna diventò ricchissima.
+>MLI|Djenné, con la più grande moschea di fango del mondo: ogni anno gli abitanti la intonacano tutti insieme.
+>NER|Agadez, la porta del deserto, con un minareto di fango alto 27 metri.
+>COM|Sei cittadine di sultani, come Mutsamudu e Moroni, con porte scolpite e case di corallo. Sono in lista dal 2026.
+@un-nuovi
+>ESP|I grandi monumenti di pietra di Minorca, nel 2023. E il viale del Prado con il parco del Retiro a Madrid, nel 2021.
+>BRA|Per esempio i Lençóis Maranhenses, dune bianche che con le piogge si riempiono di laghetti azzurri. In lista dal 2024.
+>CAN|Il Klondike della corsa all'oro e l'isola di Anticosti, piena di fossili: tutti e due nel 2023.
+>MEX|La strada sacra del popolo Wixárika, nel 2025: ogni anno fanno in pellegrinaggio oltre 500 km.
+>POL|Il centro di Gdynia, nel 2026: cent'anni fa era un villaggio di pescatori, poi in pochi anni diventò una città moderna.
+>PER|Chankillo, nel 2021: tredici torri in fila su una collina, che 2.300 anni fa facevano da calendario del sole.
+>ZAF|I luoghi di Nelson Mandela e le grotte dei primi uomini moderni, tutti e due nel 2024.
+>IDN|La via sacra di Yogyakarta, nel 2023: collega in linea retta il palazzo del sultano, il vulcano e il mare.
+>ARE|Faya, nel 2025: gli uomini vivevano in quel deserto già 200.000 anni fa. E la valle di Wadi Wurayah, nel 2026.
+>URY|La chiesa di Atlántida, nel 2021: è tutta di mattoni, con le pareti che ondeggiano come una tenda.
+>SVK|Le fortezze romane sul Danubio, nel 2021: era il confine dell'Impero.
+>LTU|Kaunas, nel 2023: tra le due guerre fu capitale per vent'anni, e la riempirono di palazzi moderni.
+>MNG|Le pietre dei cervi, nel 2023: lastre di tremila anni fa con cervi scolpiti che sembrano volare.
+>AZE|Il villaggio di Khinalig, nel 2023: è a oltre 2.000 metri e si parla una lingua che non esiste altrove.
+>LVA|Il centro di Kuldīga, nel 2023: accanto c'è la cascata più larga d'Europa.
+>BFA|La corte reale di Tiébélé, nel 2024: case di terra dipinte a mano dalle donne con disegni geometrici.
+>CIV|Otto moschee di fango del nord, nel 2021, con le travi di legno che sporgono come spine.
+>CMR|Le terrazze e le rovine di pietra dei monti Mandara, nel 2025: nessuno sa bene chi le costruì.
+>PAN|La strada che univa i due oceani, nel 2025: ci passava, a dorso di mulo, l'oro del Perù diretto in Spagna.
+>SLE|La foresta di Gola e l'isola di Tiwai, nel 2025: è il primo sito del paese.
+>SSD|La savana di Boma e Badingilo, nel 2026: ci passano ogni anno circa sei milioni di antilopi.
+>GNB|Le isole Bijagós, nel 2025: è il primo sito del paese.
+>COM|Le città dei sultani, nel 2026: è il primo sito del paese.
+>STP|Le "roças", nel 2026: le grandi piantagioni di cacao dei portoghesi. È il primo sito del paese.
+>AUT|Per esempio Baden, vicino a Vienna, nel 2021: fa parte delle grandi città termali d'Europa. Lì Beethoven finì la Nona sinfonia.
+>CZE|Karlovy Vary e le altre terme nel 2021, e nel 2023 Žatec: da lì viene il luppolo delle birre più famose.
+>UZB|Le città della Via della Seta nel 2023 e i palazzi moderni di Tashkent nel 2026: anche la metropolitana.
+>TKM|I deserti del Turan e un tratto della Via della Seta, tutti e due nel 2023.
+@un-castelli
+>RUS|La cittadella di Derbent, sul Caspio: le sue mura chiudevano il passaggio tra le montagne e il mare.
+>PRT|Le mura di Elvas, a forma di stella, al confine con la Spagna.
+>IRN|Alamut, nel 2026: il castello da cui il "Vecchio della Montagna" mandava i suoi Assassini.
+>HUN|Il castello di Buda, sopra il Danubio, a Budapest.
+>LUX|Le fortificazioni della capitale: sotto la città ci sono chilometri di gallerie scavate nella roccia.
+>HTI|La Citadelle, in cima a una montagna: la costruirono gli ex schiavi dopo l'indipendenza, per paura che i francesi tornassero.
+>LKA|Il forte di Galle, sull'oceano: lo costruirono i portoghesi e poi gli olandesi.
+>COL|Le fortezze di Cartagena, contro i pirati: da qui partiva l'oro per la Spagna.
+>KEN|Fort Jesus, a Mombasa: lo disegnò un italiano per i portoghesi, a forma di uomo sdraiato.
+>IRQ|La cittadella di Erbil, su una collina fatta di città costruite una sull'altra: ci si vive da circa 6.000 anni.
+>PAN|I forti di Portobelo, contro i pirati: nel porto, si dice, è sepolto il corsaro Francis Drake.
+@un-chiese
+>PRT|Il monastero dei Jerónimos, a Lisbona: dentro c'è la tomba di Vasco da Gama.
+>UKR|Santa Sofia, a Kyiv, con tredici cupole e i mosaici d'oro: ha circa mille anni.
+>CZE|La chiesa di Zelená Hora, a forma di stella a cinque punte. A Kutná Hora c'è quella di Santa Barbara, patrona dei minatori.
+>FIN|La chiesa di Petäjävesi, tutta di legno: la costruirono i contadini nel Settecento.
+>SWE|Gammelstad, un villaggio di oltre 400 casette rosse attorno alla chiesa: ci dormiva chi veniva a messa da lontano.
+>URY|La chiesa di Atlántida, tutta di mattoni, con le pareti che ondeggiano.
+>CHL|Le chiese di legno dell'isola di Chiloé: le costruivano i falegnami delle barche.
+>NIC|La cattedrale di León: si può camminare a piedi nudi sul tetto bianco. Ci è sepolto il poeta Rubén Darío.
+@un-monasteri
+>IND|Le chiese e i conventi di Goa: lì è conservato il corpo di san Francesco Saverio.
+>GRC|Per esempio le Meteore, in cima a torri di roccia: una volta i monaci salivano dentro una rete tirata con le corde.
+>GEO|Gelati, del 1106: era anche una famosa scuola, e ci è sepolto il re più amato del paese.
+>BGR|Il monastero di Rila, nascosto tra le montagne: ha la facciata a strisce ed è pieno di affreschi.
+@un-foreste
+>MEX|La foresta di Calakmul: tra gli alberi spuntano le piramidi di una grande città maya.
+>IRN|Le foreste ircane, sul Mar Caspio: boschi antichi di milioni di anni.
+>AZE|Le foreste ircane, sul Mar Caspio: boschi antichi di milioni di anni, divisi con l'Iran.
+>BLR|La foresta di Białowieża, divisa con la Polonia: lì si salvò il bisonte europeo.
+>LBN|Il bosco dei Cedri di Dio: con quel legno si facevano le navi dei Fenici. Il cedro è anche sulla bandiera.
+>MYS|Un bosco vicino a Kuala Lumpur, nel 2025: cent'anni fa era una terra rovinata dalle miniere, poi l'hanno ripiantata tutta.
+>POL|La foresta di Białowieża, dove vivono i bisonti, e le antiche faggete dei monti Bieszczady.
+>BEL|È un pezzo della foresta di Soignes, vicino a Bruxelles: faggi altissimi, dritti come colonne.
+@un-isole
+>BRA|Fernando de Noronha e l'Atol das Rocas: lì si riuniscono centinaia di delfini.
+>GRC|Patmos: in una grotta dell'isola san Giovanni avrebbe scritto l'Apocalisse. Ci sono anche Delo e Samo.
+>SEN|L'isola di Gorée, davanti a Dakar: da lì partivano gli schiavi per l'America.
+>CRI|L'isola del Cocco, nel Pacifico: i pirati ci avrebbero nascosto un tesoro mai trovato.
+>ECU|Le Galápagos: fu il primo sito in assoluto della lista, nel 1978.
+>BHR|La strada delle perle, sull'isola di Muharraq: prima del petrolio si viveva tuffandosi a cercare ostriche.
+>GMB|L'isola di Kunta Kinteh, nel fiume Gambia: ha il nome dello schiavo del romanzo "Radici".
+>KIR|Le isole della Fenice, quasi disabitate: un pezzo di oceano protetto più grande dell'Italia.
+>PLW|Le Rock Islands: 445 isolette a forma di fungo, con un lago dove si nuota tra le meduse.
+@un-miniere
+>ROU|Le miniere d'oro di Roșia Montană: i Romani ci scavarono chilometri di gallerie. In lista dal 2021.
+>NOR|Røros, la città del rame: case di legno, inverni a 40 sotto zero, e una miniera aperta per più di 300 anni.
+>CZE|I Monti Metalliferi: dall'argento di Jáchymov nacque la parola "dollaro". Lì Marie Curie prese il minerale per scoprire il radio.
+@un-archeo
+>RUS|Bolgar, sul Volga: era la capitale dei Bulgari del Volga, poi dell'Orda d'Oro.
+>DEU|Hedeby, al confine con la Danimarca: era una delle più grandi città dei Vichinghi.
+>JPN|I templi e i giardini di Hiraizumi: una sala è tutta coperta d'oro.
+>CHN|Liangzhu, una città di 5.000 anni fa con dighe e canali: è tra le più antiche del paese.
+>IRL|Newgrange, una tomba più antica delle piramidi: all'alba del solstizio d'inverno il sole entra fino in fondo.
+>AFG|La valle di Bamiyan: c'erano due Buddha giganti scolpiti nella roccia, distrutti dai talebani nel 2001.
+>ETH|Melka Kunture, dal 2024: ci vivevano i nostri antenati quasi due milioni di anni fa.
+>TUN|Cartagine, la grande nemica di Roma: i Romani la distrussero e poi la ricostruirono.
+>LTU|Kernavė, cinque colline con i castelli dei pagani: era la prima capitale, prima di Vilnius.
+>SLV|Joya de Cerén, la "Pompei d'America": un villaggio maya sepolto in un attimo dalla cenere di un vulcano.
+>ATG|Il porto di Nelson: il cantiere delle navi da guerra inglesi, dove lavoravano gli schiavi.
+@un-parchi
+>PER|Per esempio il Manú, in Amazzonia, e il Huascarán, con la montagna più alta del paese.
+>TUR|Göreme, in Cappadocia: camini di roccia dove la gente ha scavato case e chiese.
+>HUN|Aggtelek, con centinaia di grotte sotto il confine con la Slovacchia.
+>ISL|Þingvellir, dove si riuniva il parlamento dei Vichinghi, dal 930: lì si vede la spaccatura tra Europa e America.
+>CRI|L'isola del Cocco e La Amistad, un parco diviso con Panama.
+>CIV|Taï, una foresta dove gli scimpanzé rompono le noci con le pietre, e la Comoé.
+>SDN|Sanganeb, una barriera corallina nel Mar Rosso.
+>GTM|Tikal, dove le piramidi maya spuntano sopra la giungla.
+@un-primi
+>BRA|Ouro Preto, nel 1980: la città dell'oro, con chiese piene di sculture dell'Aleijadinho, che lavorava con gli attrezzi legati alle mani.
+>SRB|Stari Ras e il monastero di Sopoćani, nel 1979: era il cuore del regno medievale.
+>CYP|Pafo, nel 1980: lì vicino, secondo il mito, Afrodite nacque dalla schiuma del mare.
+>BLR|La foresta di Białowieża, divisa con la Polonia: quella polacca entrò già nel 1979.
+>SEN|L'isola di Gorée, nel 1978: era tra i primi dodici luoghi in assoluto.
+>PAN|I forti di Portobelo, nel 1980: difendevano l'oro del Perù dai pirati.
+>GTM|Tikal e Antigua, tutte e due nel 1979.
+@un-grotte
+>FRA|Le grotte della Vézère, con Lascaux: tori e cavalli dipinti circa 20.000 anni fa. Le trovarono quattro ragazzi nel 1940.
+>GBR|Le grotte di Gorham, a Gibilterra: ci vissero gli ultimi uomini di Neanderthal.
+>MEX|Le grotte di Yagul e Mitla, vicino a Oaxaca: lì ci sono i più antichi semi coltivati d'America, di zucca.
+>HUN|Le grotte di Aggtelek, 712 cavità sotto il confine con la Slovacchia.
+>SVK|Le grotte del Carso slovacco, una delle quali è piena di ghiaccio.
+@un-comuni
+>JPN|Il Museo di arte occidentale di Tokyo: lo disegnò Le Corbusier, e fa parte di un sito diviso tra sette paesi.
+>IND|Chandigarh, la città disegnata da Le Corbusier: il sito è diviso tra sette paesi.
+>BRA|Le missioni dei gesuiti tra i Guaraní, divise con l'Argentina: sono quelle del film "Mission".
+>ARG|Per esempio la grande strada degli Inca, 30.000 km sulle Ande: è divisa tra sei paesi.
+>PER|La grande strada degli Inca, 30.000 km sulle Ande: è divisa tra sei paesi. Partiva da Cusco.
+>CHL|La grande strada degli Inca, 30.000 km sulle Ande: è divisa tra sei paesi.
+>COL|La grande strada degli Inca, 30.000 km sulle Ande: è divisa tra sei paesi. Qui finiva, a nord.
+>ECU|La grande strada degli Inca, 30.000 km sulle Ande: è divisa tra sei paesi.
+>BOL|La grande strada degli Inca, 30.000 km sulle Ande: è divisa tra sei paesi. Passava sulle rive del Titicaca.
+>PRT|Le incisioni della valle del Côa, divise con la Spagna: animali di oltre 20.000 anni fa. Per salvarli fermarono una diga.
+>SRB|Gli stećci, pietre tombali medievali con cavalieri e balli: sono divise con Bosnia, Croazia e Montenegro.
+>IRN|Le foreste ircane, sul Mar Caspio, divise con l'Azerbaigian.
+>AZE|Le foreste ircane, sul Mar Caspio, divise con l'Iran.
+>SEN|I cerchi di pietre, divisi con il Gambia: sono più di mille, sopra antiche tombe.
+>GMB|I cerchi di pietre, divisi con il Senegal: sono più di mille, sopra antiche tombe.
+>CRI|La Amistad, "l'amicizia": un parco nella giungla diviso con Panama.
+>PAN|La Amistad, "l'amicizia": un parco nella giungla diviso con la Costa Rica.
+>CMR|La foresta del Sangha, con elefanti e gorilla, divisa con il Congo e la Repubblica Centrafricana.
+>COG|La foresta del Sangha, con elefanti e gorilla, divisa con il Camerun e la Repubblica Centrafricana.
+>CAF|La foresta del Sangha, con elefanti e gorilla, divisa con il Camerun e il Congo.
+>ZWE|Le cascate Vittoria, divise con lo Zambia: sul ponte in mezzo si passa da un paese all'altro.
+>ZMB|Le cascate Vittoria, divise con lo Zimbabwe: qui si chiamano Mosi-oa-Tunya, "il fumo che tuona".
+@po-tvmaster
+>ITA|È "MasterChef Italia". Bruno Barbieri è in giuria dalla prima stagione; con lui cominciarono Joe Bastianich e Carlo Cracco.
+>RUS|Si chiama "MasterŠef" e andò in onda sul canale STS nel 2013 e nel 2014.
+>CHN|Partì nel luglio 2012 su Dragon TV, con il titolo "Dingji Chushi": vuol dire "chef di prima classe".
+>IND|È "MasterChef India". Nella prima stagione il giudice più famoso non era un cuoco ma un attore di Bollywood, Akshay Kumar.
+>ISR|È "MasterChef Israel". Gli chef Haim Cohen ed Eyal Shani sono in giuria dalla prima stagione.
+>UKR|È "MasterŠef". In giuria dalla prima stagione c'è uno chef arrivato dalla Colombia, Hector Jimenez-Bravo.
+>BGR|È "MasterChef Bălgarija". Per sette stagioni i giudici fissi sono stati Andre Tokev e Petar Mihalchev.
+>THA|Nel 2013 arrivò prima la versione per bambini, "Junior MasterChef Thailand".
+>VNM|È "MasterChef Vietnam: Vua đầu bếp", cioè "il re degli chef". In giuria è arrivata Christine Ha, la cuoca non vedente che vinse il MasterChef americano.
+>PAK|È "MasterChef Pakistan", con una giuria tutta di chef: nella prima stagione Zakir Qureshi, Mehboob Khan e Khurram Awan.
+>UZB|È uno dei più giovani: "MasterChef Oʻzbekiston" è cominciato il 12 dicembre 2026 su Zoʻr TV.
+@po-tvtalent
+>ITA|È "Italia's Got Talent". La prima puntata andò in onda il 12 dicembre 2009 su Canale 5.
+>RUS|Si chiama "Minuta slavy", "un minuto di gloria", ed è partito nel febbraio 2007 sul Primo Canale.
+>JPN|È arrivato tardi, nel febbraio 2023. La prima stagione l'ha vinta una cantante lirica, Maria Seiren.
+>CHN|"China's Got Talent" è partito nel luglio 2010 su Dragon TV, il canale di Shanghai.
+>BRA|La prima stagione è del 2013 e la vinse Domingues da Palha.
+>CHE|Nella Svizzera tedesca è "Die grössten Schweizer Talente", dal gennaio 2011. In giuria c'era DJ Bobo.
+>MEX|È "México tiene talento", partito nell'ottobre 2014 su Azteca.
+>ISR|La prima versione, nel 2007, si chiamava "La prossima grande cosa". In quella del 2018 in giuria c'era Uri Geller, famoso per i cucchiaini piegati.
+>SRB|È "Ja imam talenat!", "io ho talento!". Partì nel 2009, in comune con Bosnia ed Erzegovina e Montenegro.
+>NLD|La prima stagione, nel 2008, la vinse una contorsionista di 13 anni, Daniëlle Bubberman. La terza Martin Hurkens, cantante d'opera di 57 anni.
+>UKR|È "Ukrajina maje talant", partito nell'aprile 2009 sul canale STB. C'è stata anche l'edizione per bambini.
+>GRC|È "Ellada eheis talento", "Grecia, hai talento": partì già nel marzo 2007.
+>PER|È "Perú tiene talento", partito nel settembre 2012 su Latina.
+>KOR|"Korea's Got Talent" partì nel giugno 2011. La prima stagione la vinse un ballerino di 17 anni, Joo Min-jung.
+>ISL|Anche con meno di 400.000 abitanti: "Ísland Got Talent" partì nel dicembre 2013 su Stöð 2.
+>SVN|È "Slovenija ima talent", partito nel marzo 2010 su POP TV.
+>GEO|Si chiama "Nichieri", "il talentuoso", ed è partito nel febbraio 2010 su Rustavi 2.
+>BGR|È "Bălgarija tărsi talant", "la Bulgaria cerca un talento", partito nel marzo 2010 su bTV.
+>KAZ|È "Zhuldyzdy Set", partito nel 2013. Il Kazakistan ha partecipato anche a un'edizione in comune con gli altri paesi dell'Asia centrale.
+>ARM|È "Taqnvats taghand", "talento nascosto", partito nel 2009 su Shant TV.
+>CHL|È "Talento chileno", partito nel settembre 2010 su Chilevisión.
+>VNM|È "Tìm kiếm tài năng", "alla ricerca del talento", partito nel dicembre 2011 su VTV3.
+>COL|È "Colombia tiene talento", partito nel febbraio 2012 su RCN.
+>SVK|Nel 2008 ne ebbe uno tutto suo. Dal 2010 lo fa insieme alla Repubblica Ceca: "Česko Slovensko má talent".
+>LTU|È "Lietuvos talentai", "i talenti della Lituania", partito nel settembre 2009 su TV3.
+>MNG|"Mongolia's Got Talent" è partito nel settembre 2015 su Mongol TV.
+>ECU|È "Ecuador tiene talento", partito nel marzo 2012 su Ecuavisa.
+@po-tvfratello
+>ITA|È "Grande Fratello", in onda dal 2000 su Canale 5.
+>RUS|"Bol'šoj Brat" andò in onda nel 2005 sul canale TNT. La presentava l'attrice Ingeborga Dapkunaite.
+>CHN|Andò solo su internet, tra il 2015 e il 2016. Il titolo cinese era "Coinquilini, restiamo insieme".
+>ISR|È "HaAh HaGadol". La prima edizione, nel 2008, la vinse Shifra Cornfeld.
+>UKR|"Big Brother Ukraine" andò in onda nel 2011 sul canale K1. Lo vinse Kristina Kotvickaja.
+>VNM|Lo chiamarono "Người Giấu Mặt", "la persona che nasconde il volto". Andò in onda tra il 2013 e il 2014.
+>JOR|Partecipò a "Il Capo", il Grande Fratello comune del mondo arabo, nel 2004: fu interrotto durante la prima stagione.
+>BHR|Nel 2004 partecipò a "Il Capo", il Grande Fratello comune del mondo arabo: fu interrotto durante la prima stagione.
+@po-tvxfactor
+>RUS|Ha cambiato nome tre volte: "Il segreto del successo", "Fattore A" e "Il palco principale".
+>ISR|È "The X Factor Israel". Per tre stagioni l'ha presentato la modella Bar Refaeli.
+>UZB|È "X-Faktor Oʻzbekiston".
+@po-tvballando
+>RUS|È "Tancy so zvëzdami", partito nel 2006 su Rossija 1.
+>CHN|Nelle prime tre stagioni teneva il nome inglese, "Strictly Come Dancing China". Alla quarta diventò "Ballando con le stelle".
+>ISR|È "Rokdim im kokhavim". La prima edizione, nel 2005, la vinse Eliana Bakeer con il ballerino Oron Dahan.
+>UKR|La prima edizione, nel 2006, la vinse un comico: Volodymyr Zelensky. Tredici anni dopo diventò presidente.
+>KAZ|È "Zvëzdnye tancy", "balli di stelle", andato in onda nel 2012 su Channel 7.
+>VNM|È "Bước nhảy hoàn vũ", partito nel 2010 su VTV3. La prima edizione la vinse l'attrice Ngô Thanh Vân.
+>MKD|È "Tanc so zvezdite", in onda nel 2013 e nel 2014.
+>MNG|È partito nel 2021 su Mongol TV. La seconda edizione è arrivata nel 2025.
+>PAN|È "Dancing with the Stars Panamá", in onda nel 2012 e nel 2013.
+@po-tvisola
+>ITA|Prima dell'"Isola dei famosi" ci fu "Survivor Italia", nel 2001 su Italia 1. Lo vinse Milica Miletic.
+>RUS|È "Poslednij geroj", "l'ultimo eroe", partito nel 2001.
+>GBR|"Survivor" andò in onda su ITV nel 2001 e nel 2002, solo due edizioni.
+>JPN|Tra il 2002 e il 2003 la rete TBS ne fece quattro edizioni, una dopo l'altra.
+>CHN|Nel 2001 la TV di stato lo fece in casa: "Into the Shangri-La". Non vinse una persona ma un intero villaggio.
+>IND|"Survivor India" andò in onda nel 2012 su Star Plus. Lo vinse Raj Rani.
+>ISR|È "Hisardut", "sopravvivenza", partito nel 2007.
+>UKR|È "Ostannij heroj", "l'ultimo eroe", in onda nel 2011 e nel 2012.
+>HUN|È "Survivor – A sziget", "l'isola". Partì nel 2003 su RTL.
+>BGR|È "Survivor BG", partito nel 2006 su bTV.
+>VNM|Lo chiamarono "Sono io il capo". Andò in onda nel 2012 e lo vinse Quách Văn Đen.
+>BIH|Lo ha fatto in comune con i vicini: Croazia, Serbia e Montenegro.
+>AZE|Si chiamava "Ekstrim Azərbaycan", "Azerbaigian estremo", e andò in onda nel 2011.
+>LBN|Andò in onda nel 2004 sul canale LBC. Lo vinse Hussein El-Abass.
+@po-tvruota
+>ITA|"La ruota della fortuna" cominciò nell'ottobre 1987 su Odeon TV. Al timone c'era Casti, prima di Mike Bongiorno.
+>EGY|Si chiamava "Dayret Al Hayat", "la ruota della vita". Partì nell'agosto 2012.
+>ISR|"Galgal HaMazal" andò in onda dal 1993 al 2000 su Channel 2.
+>UKR|L'ultima edizione è del 2025, su 1+1: solo tre mesi, da marzo a giugno.
+>GRC|"O trochós tis tychis" andò in onda negli anni Novanta su ANT1, in comune con Cipro.
+>IRN|"Charkhe Shans" va in onda dal 2022 su MBC Persia, un canale che trasmette dall'estero.
+>BGR|"Koleloto na kasmeta" partì nel gennaio 2010 su Nova TV.
+>THA|La prima versione è del 1983, su Channel 5.
+>VNM|La ruota diventò un cappello: "Chiếc nón kỳ diệu", "il magico cappello a cono". Andò in onda dal 2001 al 2016.
+>MKD|"Trkalo na srekjata" andò in onda dal 2009 al 2011 sul canale A1.
+>LBN|"Dulab al hazz" andò in onda nel 1988 su Télé Liban.
+@po-tvmaschera
+>POL|È "Mask Singer", partito nel 2022 su TVN. La prima edizione la vinse Natasza Urbańska, nascosta nel costume della Pioggia.
+>CZE|È "Zlatá maska", "la maschera d'oro", nel 2020, in comune con la Slovacchia. Sotto il costume da mostro vinse Lucia Siposová.
+>VNM|È "Ca sĩ mặt nạ", partito nel 2022. La prima edizione la vinse Ngọc Mai, vestita da fiore di loto.
+>AZE|È "Maska", partito nel 2023. La prima edizione la vinse Dilara Kazimova, vestita da lupo.
+@po-tvpacchi
+>ITA|È "Affari tuoi". Nel febbraio 2004 Roberto Pepi vinse il premio massimo: 500.000 euro.
+>USA|Si chiama "Deal or No Deal". La prima a vincere il milione di dollari fu Jessica Robinson, nel settembre 2008.
+>ESP|Si chiama "¡Allá tú!", cioè "veditela tu". Nel 2007 un concorrente trovò il pacco da 600.000 euro.
+>FRA|Si chiama "À prendre ou à laisser", "prendere o lasciare". Nel marzo 2004 Mylène trovò il pacco da 500.000 euro.
+>GBR|Si chiama "Deal or No Deal". Laura Pearce fu la prima a vincere il massimo, 250.000 sterline, nel gennaio 2007.
+>BRA|Si chiama "Topa ou Não Topa", "ci stai o non ci stai". Nell'aprile 2007 Paulo vinse il milione di real.
+>CHE|Si chiamava "Deal or No Deal – Das Risiko". Nel giugno 2010 Peter Meier vinse 250.000 franchi.
+>AUS|Si chiama "Deal or No Deal". Nel 2004 Dean Cartechini vinse 200.000 dollari: l'altro pacco rimasto ne conteneva 5.
+>IND|Si chiama "Deal or No Deal". Nel 2015 l'attore Ayushmann Khurrana aveva in mano il pacco più ricco, da 9 milioni di rupie.
+>MEX|Si chiama "Vas o no vas", "ci stai o no". Nel giugno 2005 Elena trovò il pacco da 5 milioni di pesos.
+>ARG|Si chiama "Trato hecho", "affare fatto". Nell'ottobre 2021 Martín vinse 2 milioni di pesos.
+>EGY|La prima versione si chiamava "Lebet el Hayat", "il gioco della vita". Il pacco più ricco valeva 250.000 sterline egiziane.
+>SRB|Si chiama "Uzmi ili ostavi", "prendi o lascia". Nell'ottobre 2007 Vidoje vinse un milione e mezzo di dinari.
+>NLD|È nato qui, nel 2000, con il nome "Miljoenenjacht", "caccia ai milioni". Nel 2001 Arno Woesthoff vinse 10 milioni di fiorini, circa 4,5 milioni di euro.
+>GRC|Si chiama solo "Deal". Nel novembre 2006 uscì il premio massimo, 200.000 euro: metà andò a Georgia Kastrada, metà a chi giocava da casa.
+>MLT|Si chiama "Deal or No Deal Malta". Nell'ottobre 2008 Maria Abela vinse 25.000 euro.
+>ROU|Si chiama "Batem palma?", "ci stringiamo la mano?". Nel maggio 2024 David Neacșu vinse 100.000 lei.
+>PER|Lo hanno chiamato "Vas o no vas" e "Trato hecho". Nell'ottobre 2016 Licet vinse 20.000 soles.
+>TUR|Si chiama "Var mısın? Yok musun?", "ci sei o non ci sei?". Nel 2009 Ülkühan Yılmaz vinse 500.000 lire.
+>KOR|Si chiamava "Yes or No". Nel giugno 2007 Lee Chang-geun vinse 100 milioni di won.
+>ZAF|Si chiama "Deal or No Deal". Nel marzo 2023 Siyabonga Ngqola vinse 250.000 rand: l'altro pacco rimasto ne conteneva 500.
+>AFG|Si chiamava "Ganjina", "il tesoro". Il primo a vincere il milione di afghani fu Mohammad Easa Sediqi.
+>HUN|Si chiama "Áll az alku", "affare fatto". Nel maggio 2006 Sándor Szőke vinse 50 milioni di fiorini.
+>BGR|Si chiama "Sdelka ili ne". Nel maggio 2006 vinse il massimo una celebrità della TV, Veneta Raykova.
+>URY|Si chiama "Trato hecho", e c'è anche l'edizione a coppie: nel 2022 Natalia e Gastón vinsero un milione di pesos.
+>CHL|Si chiama "¡Allá tú!", "veditela tu". Nel maggio 2007 Mauricio Hermosilla vinse 10 milioni di pesos.
+>DZA|Si chiama "Eddi ouela kheli", "prendi o lascia". Nel luglio 2015 Mohamed Meziane trovò il pacco da 10 milioni di dinari.
+>VNM|Si chiamava "Đi tìm ẩn số", "alla ricerca dell'incognita". Il pacco più ricco valeva 50 milioni di dong, il più povero uno.
+>TUN|Si chiamava "Dlilek mlak". Nel marzo 2006 Mohamed Mabrouk vinse 300.000 dinari, divisi con chi giocava da casa per SMS.
+>PHL|Si chiama "Kapamilya, Deal or No Deal". Nel dicembre 2006 Terry Lim Cua vinse 2 milioni di pesos.
+>AZE|Si chiamava "Davam ya tamam", "continua o basta". Nel marzo 2017 Sevda vinse 30.000 manat: l'altro pacco ne conteneva uno.
+>ECU|Si chiamava "Trato hecho", "affare fatto". Nel 2006 qualcuno trovò il pacco da 100.000 dollari.
+>KHM|Si chiama "Prom rer min prom", "d'accordo o non d'accordo". Il pacco più ricco valeva 10 milioni di riel, circa 2.400 dollari.
+>MYS|Si chiama "Deal or No Deal Malaysia". Nel marzo 2008 Timothy Shim vinse 100.000 ringgit.
+@po-tvmilionario
+>ITA|Cominciò il 22 maggio 2000 con Gerry Scotti. Con le lire si chiamava "Chi vuol essere miliardario?": il premio era un miliardo.
+>RUS|Partì nell'ottobre 1999 con il titolo "O, sčastlivčik!", "oh, che fortunato!". Il premio era un milione di rubli.
+>JPN|Lo presentava Monta Mino. La sua domanda in inglese, "Final answer?", era il cuore del gioco. In palio 10 milioni di yen.
+>CHN|Andò in onda tra il 2007 e il 2008 sulla TV del Guizhou. In palio c'era un milione di yuan.
+>IND|È "Kaun Banega Crorepati", dal 2000 con l'attore Amitabh Bachchan. È il quiz del film "The Millionaire", otto Oscar nel 2009.
+>EGY|"El Milyoner" partì nel luglio 2012, con il libanese George Kordahi. In palio un milione di sterline egiziane.
+>AUT|Partì nel gennaio 2000 come "Alles ist möglich – Die 10-Millionen Show": in palio 10 milioni di scellini.
+>ISR|Partì nel novembre 1999. Il conduttore non chiedeva "l'accendiamo?" ma solo "Sofi?", "definitiva?".
+>NLD|Partì nel febbraio 1999, tra i primi dopo l'originale inglese: si chiamava "Weekend Miljonairs".
+>UKR|Partì nel novembre 2000 sul canale 1+1. In palio un milione di grivnie.
+>GRC|Partì nell'ottobre 1999, in comune con Cipro. In palio 50 milioni di dracme.
+>KOR|È durato pochissimo: due puntate, tra maggio e giugno 2013. In palio 500 milioni di won.
+>AFG|Ne ha avuti due: uno in lingua pashto dal 2008, uno in persiano dal 2010.
+>SVN|Partì nel marzo 2000 come "Lepo je biti milijonar", "è bello essere milionario". In palio 10 milioni di talleri.
+>GEO|Il titolo chiede: "Chi vuole ventimila?". Era il premio massimo, 20.000 lari. Partì nel settembre 2000.
+>BGR|È "Stani bogat", "diventa ricco", partito nel maggio 2001. In palio 100.000 lev.
+>THA|"Kemsresthi", "il gioco del milionario", andò in onda dal 2000 su Channel 3. In palio un milione di baht.
+>KAZ|Ne ha avuti due: uno in russo dal 2001 e uno in kazako dal 2004. In palio 5 milioni di tenge.
+>BGD|È "Ke hotey chay kotipoti", partito nel luglio 2011. In palio 10 milioni di taka.
+>ARM|Partì nell'aprile 2003. In palio 5 milioni di dram.
+>LKA|È "Obada lakshapathi mamada lakshapathi", partito nel 2010. In palio 2 milioni di rupie.
+>VNM|È "Ai là triệu phú", in onda dal gennaio 2005 su VTV3.
+>MKD|Partì nel marzo 2004 sul canale A1. In palio 3 milioni di dinari.
+>MNG|È tornato nel febbraio 2024. In palio 20 milioni di tugrik.
+>AZE|È "Milyonçu", partito nell'agosto 2002. In palio 100 milioni di vecchi manat.
+>UZB|È arrivato solo nell'ottobre 2025, su Zoʻr TV. In palio 100 milioni di som.
+>KGZ|Partì nel settembre 2016. In palio 3 milioni di som.
+>NPL|È "Ko banchha crorepati?", del 2019, con l'attore Rajesh Hamal. In palio 10 milioni di rupie.
+>KHM|Andò in onda dal 2013 al 2016 sul canale CTN. In palio 100 milioni di riel.
+@l2-automobili
+>CHE|Monteverdi costruiva auto di lusso; Sbarro e Rinspeed sono famose per i prototipi più strani dei saloni.
+>MEX|La Mastretta è una piccola sportiva. Oggi c'è anche la VUHL, un'auto da pista.
+>ISR|Autocars faceva auto di fibra di vetro. Oggi la Tomcar costruisce piccoli fuoristrada.
+>GRC|La Namco fece il Pony, un'utilitaria da campagna con il motore Citroën.
+>IRL|Ne ha avuta una che si chiamava Shamrock, trifoglio.
+>ZAF|Perana, a lungo famosa per infilare grossi motori V8 dentro le auto normali.
+>NZL|La Trekka, un piccolo fuoristrada degli anni Sessanta con meccanica Škoda.
+>HUN|Ikarus, che ha riempito di autobus mezza Europa, e Rába per i camion.
+>IDN|La Esemka. Negli anni Novanta ci fu anche la Timor, voluta come "auto nazionale".
+>LUX|La MDI, che lavora a un'auto ad aria compressa.
+>SVN|Tushek costruisce supersportive. La TAM faceva camion e autobus.
+>BGR|La Bulgaralpine: una Alpine francese costruita su licenza a Plovdiv, negli anni Sessanta.
+>SAU|Ceer, nata per costruire auto elettriche.
+>BGD|La BMTF, una fabbrica gestita dall'esercito.
+>HRV|La Rimac: le sue auto elettriche sono tra le più veloci del mondo.
+>ARM|La ErAZ, che faceva furgoni a Erevan in epoca sovietica.
+>LKA|La Micro, piccole auto da città. La Vega EVX è una sportiva elettrica.
+>PAK|La Adam Motor, che nel 2005 fece la Revo: la prima auto progettata in Pakistan.
+>VEN|La Venirauto, nata da un accordo con l'Iran.
+>NGA|La Innoson, a Nnewi: produce auto e autobus nigeriani.
+>PHL|La Sarao, famosa per le jeepney: i taxi collettivi colorati nati dalle jeep americane.
+>LBN|La W Motors: la sua Lykan Hypersport si vede volare tra i grattacieli in "Fast & Furious 7".
+>MMR|La Shan Star, piccoli fuoristrada.
+>NPL|La Hulas Motors, che fece un fuoristrada semplice per le strade di montagna.
+>OMN|La Mays, che ha presentato una sportiva elettrica.
+>GTM|La Rosmo.
+>BWA|La Motor Company of Botswana, che oggi non c'è più.
+@l2-formaggi
+>ITA|Il Parmigiano, il Gorgonzola, il pecorino, la mozzarella: ce n'è uno per ogni valle.
+>ESP|Il Manchego: latte di pecore della Mancia, la terra di Don Chisciotte.
+>RUS|Il formaggio circasso, morbido e friabile, del Caucaso del nord.
+>DEU|Produce circa un terzo di tutto il formaggio d'Europa. Ama anche il Limburger, celebre per la puzza.
+>JPN|Il Sakura: un formaggio cremoso di Hokkaido profumato con foglie di ciliegio.
+>CAN|Il Bleu Bénédictin, un erborinato fatto dai monaci in Québec.
+>AUS|Il "tasty", cioè "gustoso": è il nome locale del cheddar.
+>EGY|Il Domiati, bianco e morbido, che prende il nome dalla città di Damietta.
+>AUT|Il Bergkäse, "formaggio di montagna".
+>ISR|Lo Tzfatit, bianco e morbido. Prende il nome da Safed, città della Galilea.
+>SRB|Il kačkavalj, parente del nostro caciocavallo anche nel nome.
+>NLD|Il Gouda. Prende il nome dalla città dove si vendeva: i portatori portavano cappelli di paglia di colore diverso.
+>UKR|Il Bukovynskyj, un formaggio duro della Bucovina.
+>ALB|Il djathë i bardhë, "formaggio bianco": è un parente della feta.
+>BEL|L'Herve, fatto dal Quattrocento e famoso per l'odore. Lo produce lo stesso batterio dei piedi sudati.
+>PER|Il queso andino, fatto a Cajamarca.
+>TUR|Il beyaz peynir, "formaggio bianco": è un pezzo fisso della colazione.
+>IRL|Il Cashel Blue, un erborinato nato nel 1984 in una fattoria del Tipperary.
+>IRN|Il Lighvan, in salamoia e pieno di buchi. Prende il nome da un villaggio.
+>ZAF|Il Kwaito: un formaggio tipo Gouda che si chiama come un genere di musica delle township.
+>NZL|Anche qui il più comune è il "tasty", il cheddar locale.
+>HUN|Il körözött: una crema piccante di formaggio di pecora e paprica.
+>PRY|Il "queso Paraguay", morbido e un po' acido. Finisce anche nella "zuppa paraguaiana", che in realtà è una torta salata.
+>LUX|La cancoillotte, un formaggio fuso da spalmare. Lì la chiamano Kachkéis.
+>SVN|Il Mohant, di Bohinj: morbido e dall'odore fortissimo.
+>ETH|L'ayibe, fresco e quasi senza sapore: serve a spegnere il piccante degli stufati.
+>URY|Il Colonia, con grandi buchi: cominciò a farlo nel 1868 un colono svizzero.
+>CHL|Il Chanco, nato in una fattoria del Maule con quel nome.
+>DZA|Il bouhezza, delle montagne dell'Aurès: matura dentro una pelle di capra.
+>COL|Il quesito, un formaggio fresco di campagna.
+>BIH|Il formaggio di Livno, stagionato circa due mesi.
+>VEN|Il queso de mano, "formaggio a mano": si mette dentro le cachapas, le frittelle di mais.
+>MKD|Il kashkaval, di latte di pecora: lì la parola indica tutti i formaggi gialli.
+>MNE|Il formaggio di Kolašin, che si sfoglia in tanti strati sottili.
+>EST|L'Eesti Juust: vuol dire semplicemente "formaggio estone".
+>LTU|Il Džiugas, un formaggio duro che porta il nome di un gigante delle leggende.
+>MNG|Il byaslag, una via di mezzo tra mozzarella e feta senza sale.
+>CRI|Il palmito: una palla di fili di formaggio annodati.
+>SLV|Il quesillo, che si scioglie dentro le pupusas, le focaccine di mais ripiene.
+>YEM|Il formaggio di Taiz: di pecora, affumicato, fatto a mano.
+>BOL|Il "menonita": lo fanno le colonie mennonite, contadini che vivono quasi come nell'Ottocento.
+>MRT|Il Caravane: è fatto con latte di cammella.
+>KOS|Il formaggio dei monti Šar, di pecora e mucca. Si grattugia sulle insalate.
+>MYS|Il susu masam, latte di bufala fermentato: una rarità di Kuala Berang.
+>NIC|Il quesillo, che si mangia per strada arrotolato in una tortilla con cipolla e panna.
+>HND|Il quesillo, un formaggio filante, e la cuajada, fresca.
+@l2-frittelle
+>USA|I pancake: spessi, soffici, impilati a due o tre e coperti di sciroppo d'acero.
+>ESP|I frixuelos delle Asturie e le filloas della Galizia, sottili come crêpe.
+>DEU|I Pfannkuchen. Attenzione a Berlino: lì la stessa parola indica il krapfen.
+>JPN|L'okonomiyaki, con cavolo e "quello che ti piace". C'è anche il pancake soufflé, alto e tremolante.
+>CHN|Si fanno con un impasto da stendere, non con una pastella: la più famosa è quella al cipollotto.
+>BRA|La tapioca: una frittella bianca fatta solo con amido di manioca.
+>AUS|I pikelets: piccoli e spessi, con la marmellata all'ora del tè.
+>IND|La dosa: riso e lenticchie nere fermentati, sottile e croccante.
+>MEX|Gli "hotcakes", come quelli americani. Le crêpes arrivarono con i francesi, nell'Ottocento.
+>ARG|I panqueques, arrotolati con il dulce de leche.
+>POL|I naleśniki, sottili e arrotolati, dolci o salati.
+>NLD|I pannenkoeken, larghi come il piatto, anche con pancetta e sciroppo. Ci sono ristoranti che fanno solo quelli.
+>GRC|I tiganites: piccoli, fritti nell'olio d'oliva, con il miele.
+>IRL|Il boxty: una frittella di patate.
+>FIN|I lettu, sottili e con i bordi croccanti.
+>SWE|I pannkakor, con panna e marmellata. Per tradizione si mangiano il giovedì dopo la zuppa di piselli.
+>DNK|Gli æbleskiver: sono tonde come palline. Il nome vuol dire "fette di mela", ma le mele di solito non ci sono.
+>ZAF|La pannekoek, arrotolata con zucchero e cannella: c'è a ogni festa di paese.
+>IDN|La serabi, di farina di riso e latte di cocco, con sciroppo di zucchero di palma.
+>ISL|Le pönnukökur, sottili, piegate con marmellata e panna.
+>LKA|I pancake al cocco: una crêpe sottile piena di cocco dolce e spezie.
+>COL|L'arepa di mais dolce, il choclo.
+>PAK|Il rishiki, di farina integrale: si mangia con il miele.
+>KEN|Si mangiano a colazione al posto del pane, con lo zucchero già nell'impasto.
+>PHL|La salukara, di riso glutinoso, uova e latte di cocco. Quella salata, l'okoy, è di gamberetti.
+>CRI|Le chorreadas, di mais fresco.
+>MMR|Il bein mont, di farina di riso con cocco e semi di papavero.
+>NPL|Il chatamari, di riso, con carne o uova sopra: lo chiamano "la pizza dei Newari".
+>UGA|Le kabalagala: banane molto mature e farina di manioca.
+>GTM|I panqueques, con frutta e miele.
+>MYS|Il lempeng kelapa, al cocco: a colazione con il curry.
+@l2-carnevale
+>ITA|Quello di Venezia è documentato dal 1296, quando il Senato dichiarò festa il giorno prima della Quaresima.
+>RUS|È la Maslenica, la "settimana delle frittelle". Alla fine si brucia un pupazzo di paglia: è l'inverno.
+>FRA|Il più scatenato è a Dunkerque: è legato ai pescatori che partivano per l'Islanda.
+>GBR|Il martedì grasso ad Ashbourne tutto il paese gioca una partita di pallone senza quasi regole: due giorni, circa cinque chilometri tra le porte.
+>IND|Si festeggia solo a Goa. L'hanno portato i portoghesi.
+>ISR|La festa in maschera è Purim: costumi, sfilate e dolci a tre punte.
+>POL|Il giovedì grasso si mangiano i pączki, i krapfen. La tradizione vuole anche il kulig, una gita in slitta a cavalli.
+>NLD|Si fa nel sud cattolico, nel Limburgo e nel Brabante.
+>ALB|A Korça, la città dei Carnevali, si faceva già prima del 1940.
+>GRC|Il più grande è a Patrasso. Quello di Corfù assomiglia a quello di Venezia.
+>TUR|A Istanbul c'era il Baklahorani, il Carnevale dei greci della città, nel quartiere di Tatavla. Era l'ultimo lunedì prima della Quaresima.
+>DNK|È il Fastelavn: i bambini in maschera prendono a bastonate un barile pieno di dolci.
+>IDN|A Kupang, sull'isola di Timor, i cattolici hanno fatto un Carnevale di Pasqua.
+>CYP|Probabilmente lo portarono i veneziani, nel Cinquecento. Il più grande è a Limassol e lo apre il Re Carnevale.
+>COL|Il più famoso è quello di Barranquilla.
+>VEN|Dura due giorni, e in molti paesi di campagna si gioca a gavettoni.
+>SVK|Si chiama Fašiangy: va dall'Epifania alla notte prima delle Ceneri.
+>LTU|È l'Užgavėnės: si brucia la Morė, il fantoccio dell'inverno, e si mangiano frittelle.
+>PHL|Il Carnevale di Manila cominciò nel 1908, sotto gli americani: due settimane di circo, teatro e parate.
+>DOM|I protagonisti sono i "diablos cojuelos", i diavoli zoppi, con maschere enormi piene di corna.
+>SYC|È giovane: è nato nel 2011, a Victoria.
+>BHS|È il Junkanoo: costumi di carta colorata, tamburi e campanacci. Lo festeggiavano già gli schiavi.
+>JAM|Dura una settimana e arriva dopo Pasqua, non prima della Quaresima.
+>BOL|A Oruro si balla la Diablada, vestiti da diavoli, in onore della Vergine dei minatori.
+>PAN|Il più famoso è a Las Tablas: due strade rivali si sfidano a colpi di carri e regine.
+>NAM|Lo portarono i coloni tedeschi, e segue ancora le usanze della Renania.
+>TTO|È la festa dell'anno, con costumi, calypso e le orchestre di steel pan, i tamburi ricavati dai bidoni.
+>GTM|È quello di Mazatenango: si fa da più di un secolo.
+>ZWE|È quello di Harare, a fine maggio, con sfilate di moda e una grande festa di strada.
+>BRB|È il Crop Over, nato come festa per la fine del raccolto della canna da zucchero.
+>HND|È quello di La Ceiba, a maggio, in onore di sant'Isidoro.
+@li-fantasma
+>USA|Bodie, in California: esplose nel 1876 con la scoperta dell'oro. Oggi le case sono ancora in piedi, vuote.
+>GBR|Derwent, nel Derbyshire: negli anni Quaranta la demolirono per fare posto a un lago artificiale.
+>DEU|Diversi paesi furono svuotati per far posto ai campi di addestramento dell'esercito.
+>CAN|Kitsault: una cittadina nuova con centro commerciale e piscina. La evacuarono dopo soli 18 mesi, nel 1982, quando crollò il prezzo del molibdeno.
+>EGY|Yamit, nel Sinai: una città israeliana svuotata quando il Sinai tornò all'Egitto, nel 1982.
+>POL|Kłomino, costruita per i soldati sovietici: quando se ne andarono restò vuota.
+>NLD|Schokland era un'isola. Il mare la mangiò tanto che la lasciarono: oggi è in mezzo ai campi, su terra asciutta.
+>PER|Machu Picchu, la città inca più famosa del mondo.
+>IRL|L'isola di Great Blasket: nel 1953 portarono via gli ultimi abitanti, troppo spesso isolati dal maltempo.
+>SWE|Laver e Messaure: una era nata per una miniera, l'altra per una diga. Finito il lavoro, finito il paese.
+>NZL|Denniston, un paese di minatori di carbone in cima a una montagna: ci vivevano circa 1.400 persone.
+>HUN|Derenk: nel 1943 il governo la distrusse per farne una riserva di caccia.
+>SGP|Un gruppo di palazzi popolari vuoti a Lim Chu Kang: è l'unica "città fantasma" del paese.
+>THA|La vecchia Ayutthaya: fu capitale per quattro secoli, finché nel 1767 i birmani la distrussero.
+>KAZ|Čagan, una base aerea sovietica abbandonata.
+>HRV|Dvigrad, in Istria: un borgo medievale tra le mura, vuoto dal Settecento.
+>VEN|Carmen de Uria: la cancellarono le frane e le alluvioni del 1999.
+>LTU|Konstantinava, dove sono rimasti vuoti una scuola e le case degli studenti.
+>SYR|Quneitra, sul Golan: distrutta dopo le guerre del 1967 e del 1973 e mai ricostruita.
+>LBN|Bjerrine: aveva una fabbrica di seta, e si svuotò per la grande carestia della Prima guerra mondiale.
+>CRI|Cinchona: la distrusse il terremoto del 2009.
+>QAT|Al ʽArish, un villaggio di pescatori sul Golfo, lasciato all'inizio del Novecento.
+>SDN|Suakin, un vecchio porto sul Mar Rosso, oggi in rovina.
+>OMN|Sap Bani Khamis: è a metà parete di un canyon e ci si arriva solo per un sentiero stretto.
+>CAF|Goroumo e Beogombo Deux, svuotati dalle violenze della guerra civile.
+@li-infestati
+>USA|Lo Stanley Hotel, in Colorado. Stephen King prese da lì l'idea di "Shining".
+>RUS|I dormitori dell'università di Vladivostok, sull'isola Russkij: gli studenti dicono che i fantasmi bussano alle finestre.
+>GBR|La Torre di Londra: dicono che Anna Bolena, decapitata nel 1536, ci passeggi con la testa sotto il braccio.
+>JPN|Il pozzo del castello di Himeji: di notte il fantasma di Okiku conterebbe i piatti che l'accusarono di aver perso.
+>IND|Il forte di Bhangarh. La leggenda: un santone lo maledisse, nessuna casa doveva fare ombra alla sua.
+>MEX|L'Isola delle Bambole, a Città del Messico: un uomo ne appese a centinaia agli alberi.
+>ISR|Il Centro congressi di Gerusalemme: ci sarebbe il fantasma di un operaio caduto durante i lavori.
+>NLD|Villa Binnenveld, a Huissen: tutti la chiamano "la casa dei fantasmi".
+>ROU|Il bosco di Hoia-Baciu, vicino a Cluj, famoso per storie di fantasmi e di UFO.
+>KOR|L'ospedale psichiatrico abbandonato di Gonjiam: è diventato anche un film dell'orrore.
+>MCO|Uno yacht ormeggiato nel porto: ci si aggirerebbe il fantasma dell'attore Errol Flynn, che ne era il padrone.
+>ZAF|Il Castello di Buona Speranza, a Città del Capo: è il più vecchio edificio coloniale del paese.
+>AFG|Un avamposto militare sopra una collina, l'"Observation Rock": i soldati americani e inglesi lo credevano infestato.
+>SGP|Il vecchio ospedale di Changi. Da vuoto ci sono andati a girare film dell'orrore.
+>CUB|Una torre di guardia a San Juan: nel 1860 sei soldati sparirono nel nulla dopo aver sparato qualche colpo.
+>KAZ|Barsa-Kelmes, un'ex isola del lago d'Aral. Il nome vuol dire "se ci vai, non torni".
+>VNM|Il palazzo vuoto di via Kim Mã 300, ad Hanoi: doveva diventare l'ambasciata bulgara.
+>EST|Un vecchio maniero nel parco di Lahemaa: ci sarebbe il figlio assassinato del padrone, e non è solo.
+>TWN|La casa di Minxiong, vicino a Chiayi: era della famiglia Liu, oggi ci crescono dentro gli alberi.
+>PHL|Il Manila Film Center: nel 1981 crollò un'impalcatura e almeno 169 operai finirono nel cemento.
+>SEN|L'isola di Sarpan, davanti a Dakar: gli spiriti butterebbero giù tutto quello che si prova a costruirci.
+>JOR|Petra: per i beduini è la casa dei jinn, gli spiriti del deserto.
+>GHA|Il lago Volta: ci sarebbero i fantasmi di chi perse la casa quando la diga lo riempì.
+>PAN|L'isola di Coiba, che per decenni fu una colonia penale.
+>MYS|La casa di Agnes Keith, a Sandakan: ci si vedrebbe una figura di donna.
+>KNA|Le rovine di Eden Brown, a Nevis: un'ereditiera perse il fidanzato in duello alla vigilia delle nozze.
+@bond
+>CAN|"La spia che mi amava": il famoso salto con gli sci e il paracadute fu girato sul monte Asgard, nell'isola di Baffin.
+>IND|"Octopussy": il palazzo in mezzo al lago è a Udaipur.
+>MEX|"Vendetta privata" fu girato quasi tutto lì. "Spectre" comincia a Città del Messico, durante il Giorno dei Morti.
+>SRB|"Dalla Russia con amore": l'Orient Express si ferma a Belgrado.
+>NLD|"Una cascata di diamanti": Tiffany Case abita ad Amsterdam, sul canale Reguliersgracht.
+>PRK|"La morte può attendere" comincia lì. In realtà le scene furono girate in Inghilterra e alle Hawaii.
+>ALB|"Solo per i tuoi occhi": la nave affonda al largo dell'Albania. In realtà erano a Corfù.
+>MLT|"La spia che mi amava": al largo di Malta furono girate le scene in mare.
+>KOR|"La morte può attendere": c'è una base americana in Corea del Sud. In realtà era in Inghilterra.
+>MCO|"GoldenEye": Bond corre in Aston Martin contro una Ferrari e poi gioca al casinò.
+>ZAF|"Una cascata di diamanti" comincia nelle miniere di Kimberley.
+>AFG|"007 – Zona pericolo" va in piena guerra afghana. Le scene però furono girate in Marocco.
+>ISL|"La morte può attendere": l'inseguimento in auto sul ghiaccio è a Jökulsárlón, una laguna piena di iceberg.
+>VAT|"Spectre": si vede piazza San Pietro.
+>CHL|"Quantum of Solace": il deserto è l'Atacama, e l'albergo che esplode è la residenza degli astronomi dell'ESO.
+>BHS|"Thunderball": le scene sott'acqua furono girate lì. Oggi si nuota nella "grotta di Thunderball".
+>PAN|"Quantum of Solace": Panama fa la parte di Haiti e della Bolivia.
+>BOL|"Quantum of Solace" si svolge lì, ma fu girato in Cile e a Panama.
+>HTI|"Quantum of Solace": Bond arriva a Port-au-Prince. In realtà era il porto di Colón, a Panama.
+@li-girevoli
+>GBR|Uno era in cima alla BT Tower di Londra. Ha chiuso nel 1980.
+>JPN|Uno era a Sapporo, in cima al Century Royal Hotel: ha chiuso nel 2024.
+>CHN|Uno è dentro la torre della televisione di Pechino.
+>CHE|Mittelallalin, sopra Saas-Fee, è il più alto del mondo. Il Piz Gloria è quello del film di James Bond.
+>CAN|Uno è in cima alla Calgary Tower.
+>IND|A Mysore ce n'è uno all'aperto: gira senza tetto.
+>ARG|È a Bariloche, in Patagonia, in cima al Cerro Otto.
+>SRB|Era in cima alla torre Genex di Belgrado, due grattacieli uniti da un ponte.
+>NLD|De Koperen Hoogte, vicino a Zwolle: è una vecchia torre dell'acqua.
+>ALB|È in cima alla Sky Tower di Tirana.
+>LBY|È nella torre al-Fateh, a Tripoli.
+>BGR|È a Varna, sul Mar Nero.
+>SAU|È nella torre al-Faisaliya di Riad.
+>KAZ|È ad Astana.
+>BGD|È a Chittagong, e si chiama "Top of the World".
+>URY|Si chiama La Vista ed è a Punta del Este.
+>LKA|È nella Torre del Loto di Colombo: è il ristorante più alto dell'Asia meridionale.
+>VEN|È a Maracaibo, in cima all'hotel El Paseo. Si chiama "Il Girasole".
+>KEN|È al ventottesimo piano del centro congressi di Nairobi.
+>AZE|È in cima all'hotel Hilton di Baku.
+>LBN|È a Zahle, all'hotel Monte Alberto.
+>KWT|È nelle Kuwait Towers, le torri con le grandi sfere azzurre.
+>NPL|È a Kathmandu, vicino all'aeroporto.
+>BOL|È a Potosí, a circa 4.000 metri di quota.
+>GTM|È a Città del Guatemala, nella zona di Vista Quince.
+>MYS|Uno è nella torre delle telecomunicazioni di Kuala Lumpur.
+@li-trenivecchi
+>DEU|Il Molli, sul Baltico: una locomotiva a vapore che passa in mezzo alle strade di Bad Doberan.
+>ISR|La "ferrovia delle querce", nel kibbutz di Ein Shemer.
+>SMR|Della vecchia Rimini–San Marino, distrutta in guerra, nel 2012 hanno riaperto 800 metri.
+>NLD|Il treno a vapore da Hoorn a Medemblik.
+>BEL|La Ferrovia a vapore delle Tre Valli, al confine con la Francia.
+>CZE|La ferrovia-museo di Zubrnice.
+>HUN|La Ferrovia dei bambini, a Budapest: capistazione e controllori sono ragazzi delle scuole. Il macchinista no.
+>LUX|Il "Train 1900".
+>CHL|Il treno dell'Araucanía, da Temuco: lo tira una locomotiva a vapore del 1953.
+>COL|Il treno turistico della Savana, da Bogotá.
+>BIH|Un pezzo della vecchia Sarajevo–Višegrad, fino al confine serbo.
+>LVA|La Gulbene–Alūksne, a scartamento ridotto.
+>ECU|Il Tren Crucero: un viaggio di più giorni tra le Ande e la costa.
+@li-cabinovie
+>USA|Una è a Heavenly, in California: si sale guardando il lago Tahoe.
+>FRA|Una sale da Luchon a Superbagnères, nei Pirenei.
+>IND|Quella di Gulmarg, nel Kashmir, è una delle più alte dell'Asia.
+>AUT|Ne ha più di 270, in oltre 90 stazioni sciistiche.
+>ISR|Quella di Haifa, del 1986: le cabine sono palline trasparenti.
+>BEL|Quella della cittadella di Namur, sopra la Mosa.
+>PER|Quella di Kuélap porta a una fortezza più antica degli Inca.
+>FIN|Quella di Levi, in Lapponia, oltre il circolo polare.
+>SWE|Quella di Åre si chiama "Olympiagondolen".
+>HUN|Quella di Sátoraljaújhely.
+>IDN|Quella di Ancol, a Giacarta, corre lungo il mare.
+>SVN|Quella del Kanin, sopra Bovec, è la più lunga del paese.
+>BGR|Una sale sul Vitoša direttamente da Sofia.
+>THA|È dentro un parco divertimenti, il Dream World.
+>SAU|È sulle montagne di Abha, nel sud-ovest fresco e verde.
+>BIH|Quella di Sarajevo sale sul monte Trebević, dove passava la pista da bob delle Olimpiadi del 1984.
+>MNE|Quella di Cattaro sale dal mare alla montagna.
+>DOM|A Santo Domingo è un mezzo pubblico, come un autobus. Quella di Puerto Plata è per i turisti.
+>CRI|È nella foresta nebulosa di Monteverde, e passa tra le cime degli alberi.
+>NPL|Quella di Manakamana porta i pellegrini a un tempio.
+@mo-satellite
+>ESP|Il primo si chiamava Intasat, nel 1974. Lo lanciò un razzo americano.
+>NLD|Il primo fu l'ANS, nel 1974: un telescopio spaziale. Lo costruirono con la Philips.
+>MEX|Il primo fu il Morelos 1, nel 1985.
+>SAU|Il primo fu l'Arabsat-1A, nel 1985, per le televisioni arabe.
+>BRA|Il primo fu il Brasilsat A1, nel 1985.
+>ARG|Il primo fu il Lusat, nel 1990: lo fecero dei radioamatori.
+>PAK|Il primo fu il Badr-1, nel 1990.
+>PRT|Il primo fu il PoSAT-1, nel 1993.
+>THA|Il primo fu il Thaicom-1, nel 1993.
+>EGY|Il primo fu il Nilesat 101, nel 1998: porta la TV in tutto il mondo arabo.
+>SGP|Il primo fu l'ST-1, nel 1998, in società con Taiwan.
+>AUT|I primi due partirono insieme, nel 2013.
+>PER|Il primo fu il PUCP-Sat 1, nel 2013. Lo fece un'università.
+>EST|Il primo fu l'ESTCube-1, nel 2013, fatto dagli studenti.
+>AZE|Il primo fu l'Azerspace-1, nel 2013.
+>QAT|Il primo fu l'Es'hail 1, nel 2013, in società con i francesi.
+>ECU|Il primo fu il Pegaso, nel 2013.
+>BOL|Il primo, nel 2013, si chiama Túpac Katari: è un capo indigeno che si ribellò agli spagnoli.
+>ISR|Il primo fu l'Ofek-1, nel 1988, con un razzo tutto suo.
+>LUX|Il primo fu l'Astra 1A, nel 1988: da lì arrivò la TV satellitare in mezza Europa.
+>PRK|Il primo arrivò in orbita nel dicembre 2012, ma non funzionò mai.
+>HUN|Il primo fu il MaSat-1, nel 2012.
+>BLR|Il primo in orbita fu il BelKA-2, nel 2012.
+>POL|Il primo fu il PW-Sat, nel 2012, fatto al Politecnico di Varsavia.
+>UKR|Il primo fu il Sich-1, nel 1995.
+>CZE|Il primo da paese indipendente fu il Magion 4. Quello cecoslovacco, il Magion 1, è del 1978.
+>ALB|I primi due, Albania-1 e Albania-2, partirono insieme nel gennaio 2023.
+>OMN|Il primo fu l'AMAN-1, nel novembre 2023.
+>DJI|Il primo partì nel novembre 2023, sullo stesso razzo di quello dell'Oman.
+>GRC|Il primo fu l'Hellas-Sat 2, nel 2003.
+>NGA|Il primo fu il NigeriaSat-1, nel 2003.
+>FIN|Il primo fu l'Aalto-2, nel 2017, fatto da un'università.
+>BGD|Il primo fu il BRAC Onnesha, nel 2017, sullo stesso razzo dei primi satelliti di Ghana e Mongolia.
+>GHA|Partì nel giugno 2017, sullo stesso razzo dei primi satelliti di Bangladesh e Mongolia.
+>MNG|Partì nel giugno 2017, sullo stesso razzo dei primi satelliti di Bangladesh e Ghana.
+>LVA|Il primo fu il Venta-1, nel 2017, dell'università di Ventspils.
+>SVK|Partì nel 2017, sullo stesso razzo del primo satellite lettone.
+>AGO|Il primo fu l'AngoSat 1, nel dicembre 2017: perse il contatto subito dopo il lancio.
+>ZAF|Il primo fu il SUNSAT, nel 1999, fatto dall'università di Stellenbosch.
+>DNK|Il primo fu l'Ørsted, nel 1999: porta il nome del fisico che scoprì il legame tra elettricità e magnetismo.
+>GEO|Il primo fu il Reflektor, nel 1999, fatto insieme ai russi.
+>TWN|Il primo tutto suo fu il Formosat-1, nel 1999.
+>AFG|Usa l'Afghansat 1: è un satellite europeo del 2008, preso in affitto nel 2014.
+>VNM|Il primo fu il Vinasat-1, nel 2008.
+>VEN|Il primo fu il Venesat-1, nel 2008, costruito e lanciato in Cina.
+>PRY|Il primo fu il GuaraniSat-1, nel 2021.
+>MMR|Partì nel febbraio 2021, sullo stesso razzo del primo satellite del Paraguay.
+>TUN|Il primo fu il Challenge-1, nel marzo 2021.
+>KWT|Il primo fu il QMR-KWT, nel giugno 2021.
+>BHR|Il primo fu il Light-1, nel dicembre 2021, in società con gli Emirati.
+>SVN|Il primo fu il TriSat, nel 2020, dell'università di Maribor.
+>MCO|Partì nel settembre 2020, sullo stesso razzo del primo satellite sloveno.
+>GTM|Il primo fu il Quetzal-1, nel 2020: gli studenti gli diedero il nome dell'uccello nazionale.
+>ETH|Il primo fu l'ETRSS-1, nel dicembre 2019: guarda i campi e il clima dall'alto.
+>RWA|Il primo fu il RWASAT-1, nel 2019.
+>SDN|Il primo partì dalla Cina, nel novembre 2019.
+>NPL|Il primo fu il NepaliSat-1, nell'aprile 2019.
+>HRV|Il primo fu il CroCube, nel dicembre 2024.
+>SEN|Il primo fu il Gaindesat, nel 2024. "Gaindé" vuol dire leone.
+>ARM|Il primo fu l'ARMSAT-1, nel maggio 2022, in società con gli spagnoli.
+>MDA|Il primo fu il TUMnanoSAT, nel 2022, dell'università tecnica di Chișinău.
+>UGA|Il primo fu il PearlAfricaSat-1, nel novembre 2022.
+>ZWE|Partì nel novembre 2022, sullo stesso razzo del primo satellite dell'Uganda.
+>COL|Il primo fu il Libertad-1, nel 2007.
+>MUS|Il primo registrato lì fu il Rascom-QAF 1, nel 2007: serviva alle telecomunicazioni africane.
+>MNE|Il primo, nel 2025, si chiama Luča.
+>BWA|Il primo fu il BOTSAT-1, nel marzo 2025.
+>LTU|I primi due arrivarono in orbita nel 2014, liberati dalla Stazione Spaziale.
+>IRQ|Il primo fu il Tigrisat, nel 2014: lo fecero studenti iracheni alla Sapienza di Roma.
+>CRI|Il primo fu l'Irazú, nel 2018, il primo di tutta l'America Centrale. Porta il nome di un vulcano.
+>JOR|Il primo fu il JY1-SAT, nel 2018: è la sigla da radioamatore di re Hussein.
+>TKM|Il primo fu il TurkmenÄlem, nel 2015.
+>LAO|Il primo fu il Laosat-1, nel 2015, costruito e lanciato in Cina.
+>CHL|Il primo, il FASat-Alfa del 1995, non si staccò mai dal satellite con cui era partito. Il secondo, nel 1998, andò bene.
+@leonestemma
+>ESP|È il leone del regno di León, accanto al castello della Castiglia: i loro nomi, disegnati.
+>CAN|C'è un leone incoronato che tiene nella zampa una foglia d'acero.
+>NLD|Il leone tiene una spada e sette frecce legate: erano le sette province che si unirono contro la Spagna.
+>BEL|È un leone d'oro su fondo nero.
+>FIN|Il leone incoronato calpesta una sciabola ricurva, tra nove rose bianche. La sciabola rappresentava il nemico a est, la Russia.
+>SWE|Due leoni con la coda doppia reggono lo scudo.
+>LUX|È un leone rosso con la coda doppia, su strisce bianche e azzurre.
+>GEO|Due leoni d'oro reggono lo scudo di san Giorgio che uccide il drago.
+>BGR|Ne ha tre: uno sullo scudo e due che lo reggono. Anche la moneta, il lev, si chiamava "leone".
+>ARM|Un leone e un'aquila reggono lo scudo. Al centro c'è il monte Ararat, che oggi è in Turchia.
+>LKA|È un leone con la spada, lo stesso della bandiera: i singalesi sono "il popolo del leone".
+>MNE|Un leone d'oro sta sul petto dell'aquila a due teste.
+>KEN|Due leoni con la lancia reggono lo scudo. Sotto c'è scritto "Harambee", "tiriamo tutti insieme".
+>LVA|Il leone rosso è della Curlandia, una delle regioni del paese.
+>SEN|Metà scudo è un leone, l'altra metà un baobab.
+@aquilastemma
+>DEU|È l'aquila nera su fondo oro: viene dal Sacro Romano Impero.
+>AUT|L'aquila tiene falce e martello, per contadini e operai. Le catene spezzate alle zampe ricordano la fine del nazismo.
+>SRB|È bianca e ha due teste, come quella dell'impero bizantino.
+>POL|È bianca su fondo rosso. La corona gliela tolsero i comunisti e tornò nel 1990.
+>ROU|È d'oro e tiene una croce nel becco. La corona è tornata nel 2016.
+>CZE|Ne ha due: quella a scacchi della Moravia e quella nera della Slesia.
+>ARM|Un'aquila e un leone reggono lo scudo con il monte Ararat.
+>LIE|L'aquila nera è quella della Slesia: uno dei tanti titoli della famiglia dei principi.
+>MDA|L'aquila tiene una croce nel becco. Sullo scudo c'è la testa di un uro, il bue selvatico estinto.
+>NGA|Un'aquila rossa sta in cima, sopra due cavalli bianchi.
+>MNE|È d'oro e ha due teste, con un leone sul petto.
+>SYR|È nuova, dal 2025: sopra la testa ha tre stelle.
+>IRQ|È l'aquila di Saladino, il sultano che riprese Gerusalemme ai crociati: era nato a Tikrit, in Iraq.
+>JOR|L'aquila sta in piedi sul mondo, e lo tocca con le ali.
+>YEM|È l'aquila di Saladino. Sul petto ha la diga di Marib, costruita quasi tremila anni fa.
+>SSD|È un'aquila pescatrice africana, con una lancia e una vanga.
+>ZMB|Un'aquila d'oro sta in cima, sopra una zappa e un piccone. È la stessa della bandiera.
+@li-torte
+>RUS|Il medovik: tanti strati sottili di biscotto al miele con crema.
+>LTU|Lo šakotis, "albero": la pasta cola su uno spiedo che gira davanti al fuoco e diventa piena di punte.
+>BLR|La kutia, un dolce delle feste con grano, noci e uvetta.
+>CHE|La torta al kirsch di Zugo: meringa alle nocciole, pan di Spagna e acquavite di ciliegie.
+>LUX|I poffertjes, piccole frittelle soffici che si mangiano anche in Belgio e in Olanda.
+>MEX|La tres leches, bagnata in tre tipi di latte: evaporato, condensato e panna.
+>CRI|La tres leches, bagnata in tre tipi di latte: evaporato, condensato e panna.
+>NIC|La tres leches, bagnata in tre tipi di latte: evaporato, condensato e panna.
+>ISR|La krantz: una treccia lievitata ripiena di cioccolato o semi di papavero.
+>IRL|La torta alla birra scura e cioccolato.
+>ARM|La torta Mikado: strati croccanti e latte condensato bollito, che sa di caramello.
+>COL|La torta al vino, scura e piena di frutta secca.
+>MYS|La torta al pandan: è verde, per una foglia profumata.
+>POL|La karpatka: la crosta gonfia e irregolare sembra la catena dei Carpazi innevati.
+>UKR|La torta di Kiev: meringa alle nocciole, crema al burro e cioccolato.
+>NLD|I poffertjes, frittelline soffici con burro e zucchero a velo.
+>BEL|I merveilleux: due meringhe unite con panna montata e coperte di scaglie di cioccolato.
+>SVN|La kremšnita di Bled: un cubo di crema tra due sfoglie.
+>HRV|La kremšnita di Samobor, crema tra due sfoglie.
+>JAM|Il black cake, con frutta secca tenuta a lungo nel rum.
+>TTO|Il black cake, con frutta secca tenuta a lungo nel rum.
+@li-ciambelle
+>RUS|Il pončik. A San Pietroburgo lo chiamano pyška.
+>ARM|Il ponchik: tondo, fritto e ripieno di crema.
+>IDN|La donat kentang, con le patate nell'impasto.
+>KHM|Il nom kong: vuol dire "dolce ruota".
+>TWN|Il tian tian chuan, "anello dolce dolce".
+>MDG|Il mofo boule, una pallina fritta venduta per strada.
+>SOM|Il kac kac, a pezzetti.
+>TKM|Il pişme, a rombi, che si butta sulla tavola nei giorni di festa.
+>TJK|Il chalpak, sottile e fritto.
+>BRN|Il kuih galang.
+>ZMB|I vitumbuwa, palline fritte da colazione.
+@li-scacchi10
+>SVN|Ne ha avuti almeno dieci, con poco più di due milioni di abitanti.
+>MDA|Ne ha avuti almeno dieci, con meno di tre milioni di abitanti.
+@an-leone
+>ZAF|Un posto dove incontrarne: la riserva Babanango. +
+>ETH|Un posto dove incontrarne: il parco nazionale Awash. +
+>NGA|Un posto dove incontrarne: il parco nazionale Gashaka Gumti. +
+>KEN|Un posto dove incontrarne: il parco nazionale Nairobi. +
+>TZA|Un posto dove incontrarne: il parco nazionale Serengeti. +
+>SDN|Un posto dove incontrarne: il parco nazionale Dinder. +
+>CMR|Un posto dove incontrarne: il parco nazionale Waza. +
+>AGO|Un posto dove incontrarne: il parco nazionale Mupa. +
+>UGA|Un posto dove incontrarne: il parco nazionale del lago Mburo. +
+>NAM|Un posto dove incontrarne: il parco nazionale Bwabwata. +
+>ZWE|Un posto dove incontrarne: il parco nazionale Gonarezhou. +
+>SWZ|Un posto dove incontrarne: il parco nazionale Hlane. +
+>TCD|Un posto dove incontrarne: il parco nazionale Zakouma. +
+>SSD|Un posto dove incontrarne: il parco nazionale Bandingilo. +
+>BWA|Un posto dove incontrarne: il parco nazionale Chobe. +
+>CAF|Un posto dove incontrarne: il parco nazionale Bamingui-Bangoran. +
+@an-giraffa
+>ZAF|Un posto dove incontrarne: il parco nazionale Mapungubwe. +
+>ETH|Un posto dove incontrarne: il parco nazionale Gambella. +
+>COD|Un posto dove incontrarne: il parco nazionale Garamba. +
+>KEN|Un posto dove incontrarne: il parco nazionale Nairobi. +
+>TZA|Un posto dove incontrarne: il parco nazionale Nyerere. +
+>CMR|Un posto dove incontrarne: il parco nazionale Waza. +
+>AGO|Un posto dove incontrarne: il parco nazionale Luengue-Luiana. +
+>UGA|Un posto dove incontrarne: il parco nazionale del lago Mburo. +
+>NAM|Un posto dove incontrarne: il parco nazionale Mudumu. +
+>ZWE|Un posto dove incontrarne: il parco nazionale Matobo. +
+>SWZ|Un posto dove incontrarne: il parco nazionale Hlane. +
+>TCD|Un posto dove incontrarne: il parco nazionale Zakouma. +
+>SSD|Un posto dove incontrarne: il parco nazionale Boma. +
+>BWA|Un posto dove incontrarne: il parco nazionale Chobe. +
+>MWI|Un posto dove incontrarne: il parco nazionale Lengwe. +
+>CAF|Un posto dove incontrarne: il parco nazionale Manovo-Gounda St. Floris. +
+@an-tigre
+>IND|Un posto dove incontrarne: il parco nazionale Kaziranga. +
+>IDN|Un posto dove incontrarne: il parco nazionale Gunung Leuser. +
+>THA|Un posto dove incontrarne: la riserva Thung Yai Naresuan. +
+>BGD|Un posto dove incontrarne: il parco nazionale Himchari. +
+>MMR|Un posto dove incontrarne: la riserva Kyaikhtiyo. +
+>NPL|Un posto dove incontrarne: il parco nazionale Shuklaphanta. +
+>LAO|Un posto dove incontrarne: il parco nazionale Nam Et-Phou Louey. +
+@an-elefante
+>IND|Un posto dove incontrarne: il parco nazionale Jim Corbett. +
+>ZAF|Un posto dove incontrarne: la riserva Babanango. +
+>IDN|Un posto dove incontrarne: il parco nazionale Gunung Leuser. +
+>THA|Un posto dove incontrarne: il parco nazionale Khao Sok. +
+>ETH|Un posto dove incontrarne: il parco nazionale Gambella. +
+>BGD|Un posto dove incontrarne: il parco nazionale Himchari. +
+>LKA|Un posto dove incontrarne: il parco nazionale Yala. +
+>VNM|Un posto dove incontrarne: il parco nazionale Yok Đôn. +
+>COD|Un posto dove incontrarne: il parco nazionale Kahuzi-Biéga. +
+>NGA|Un posto dove incontrarne: il parco nazionale Okomu. +
+>KEN|Un posto dove incontrarne: il parco nazionale Nairobi. +
+>TZA|Un posto dove incontrarne: il parco nazionale Saadani. +
+>CIV|Un posto dove incontrarne: il parco nazionale Marahoué. +
+>MMR|Un posto dove incontrarne: il parco nazionale Tanintharyi. +
+>CMR|Un posto dove incontrarne: il parco nazionale Waza. +
+>AGO|Un posto dove incontrarne: il parco nazionale Iona. +
+>BTN|Un posto dove incontrarne: il parco nazionale Phrumsengla. +
+>KHM|Un posto dove incontrarne: il parco nazionale Botum Sakor. +
+>GHA|Un posto dove incontrarne: il parco nazionale Kakum. +
+>UGA|Un posto dove incontrarne: il parco nazionale di Bwindi, la "foresta impenetrabile". +
+>NAM|Un posto dove incontrarne: il parco nazionale Bwabwata. +
+>GIN|Un posto dove incontrarne: il parco nazionale Badiar. +
+>ZWE|Un posto dove incontrarne: il parco nazionale Matobo. +
+>MYS|Un posto dove incontrarne: il parco nazionale Endau-Rompin. +
+>SLE|Un posto dove incontrarne: il parco nazionale Outamba-Kilimi. +
+>LAO|Un posto dove incontrarne: il parco nazionale Nam Et-Phou Louey. +
+>SWZ|Un posto dove incontrarne: il parco nazionale Hlane. +
+>TCD|Un posto dove incontrarne: il parco nazionale Sena Oura. +
+>SSD|Un posto dove incontrarne: il parco nazionale Boma. +
+>COG|Un posto dove incontrarne: il parco nazionale Nouabalé-Ndoki. +
+>BEN|Un posto dove incontrarne: il parco nazionale Pendjari. +
+>BWA|Un posto dove incontrarne: il parco nazionale Chobe. +
+>ZMB|Un posto dove incontrarne: il parco nazionale Kasanka. +
+>GAB|Un posto dove incontrarne: il parco nazionale Minkébé. +
+>MWI|Un posto dove incontrarne: il parco nazionale Liwonde. +
+>CAF|Un posto dove incontrarne: il parco nazionale Dzanga-Ndoki. +
+@an-lupo
+>USA|Un posto dove incontrarne: il parco nazionale Yellowstone. +
+>ESP|Un posto dove incontrarne: il parco Saja-Besaya. +
+>RUS|Un posto dove incontrarne: il parco nazionale Bashkiriya. +
+>FRA|Un posto dove incontrarne: il parco nazionale Vanoise. +
+>CHN|Un posto dove incontrarne: la riserva Chang Tang. +
+>CAN|Un posto dove incontrarne: il parco nazionale Banff. +
+>IND|Un posto dove incontrarne: il parco nazionale Nagarhole. +
+>PRT|Un posto dove incontrarne: il parco nazionale Peneda-Gerês. +
+>SRB|Un posto dove incontrarne: la riserva Uvac. +
+>POL|Un posto dove incontrarne: il parco nazionale Białowieża. +
+>ALB|Un posto dove incontrarne: il parco nazionale Shebenik. +
+>GRC|Un posto dove incontrarne: il parco nazionale Vikos–Aoös. +
+>ROU|Un posto dove incontrarne: il parco nazionale Retezat. +
+>NOR|Un posto dove incontrarne: il parco nazionale Rondane. +
+>TUR|Un posto dove incontrarne: il parco nazionale Soğuksu. +
+>IRN|Un posto dove incontrarne: il parco nazionale Golestan. +
+>SWE|Un posto dove incontrarne: il parco nazionale Sarek. +
+>AFG|Un posto dove incontrarne: il parco nazionale Wakhan. +
+>HUN|Un posto dove incontrarne: il parco nazionale Aggtelek. +
+>GEO|Un posto dove incontrarne: il parco nazionale Tusheti. +
+>BGR|Un posto dove incontrarne: il parco nazionale Pirin. +
+>KAZ|Un posto dove incontrarne: il parco nazionale Karkaraly. +
+>ARM|Un posto dove incontrarne: il parco nazionale Dilijan. +
+>PAK|Un posto dove incontrarne: il parco nazionale Hazarganji-Chiltan. +
+>EST|Un posto dove incontrarne: il parco nazionale Lahemaa. +
+>SVK|Un posto dove incontrarne: il parco nazionale Veľká Fatra. +
+>LTU|Un posto dove incontrarne: il parco Labanoras. +
+>MNG|Un posto dove incontrarne: il parco nazionale Hustai. +
+>LVA|Un posto dove incontrarne: la riserva Grīņu. +
+>KGZ|Un posto dove incontrarne: il parco Alatay. +
+>NPL|Un posto dove incontrarne: il parco nazionale Makalu Barun. +
+@an-iena
+>ZAF|Un posto dove incontrarne: la riserva Babanango. +
+>LBY|Un posto dove incontrarne: il parco nazionale El-Kouf. +
+>GEO|Un posto dove incontrarne: la riserva Vashlovani. +
+>ETH|Un posto dove incontrarne: il parco nazionale Awash. +
+>PAK|Un posto dove incontrarne: il parco nazionale Hazarganji-Chiltan. +
+>COD|Un posto dove incontrarne: il parco nazionale Garamba. +
+>KEN|Un posto dove incontrarne: il parco nazionale Nairobi. +
+>TZA|Un posto dove incontrarne: il parco nazionale Nyerere. +
+>SOM|Un posto dove incontrarne: il parco nazionale Jilib. +
+>CMR|Un posto dove incontrarne: il parco nazionale Waza. +
+>MRT|Un posto dove incontrarne: il parco nazionale Diawling. +
+>AGO|Un posto dove incontrarne: il parco nazionale Mupa. +
+>UGA|Un posto dove incontrarne: il parco nazionale Queen Elizabeth. +
+>OMN|Un posto dove incontrarne: la riserva Jabal Samhan. +
+>NAM|Un posto dove incontrarne: il parco nazionale Bwabwata. +
+>GIN|Un posto dove incontrarne: il parco nazionale Badiar. +
+>ZWE|Un posto dove incontrarne: il parco nazionale Matobo. +
+>GMB|Un posto dove incontrarne: il parco nazionale Niumi. +
+>SSD|Un posto dove incontrarne: la riserva Kidepo. +
+>BWA|Un posto dove incontrarne: la riserva Mokolodi. +
+>MWI|Un posto dove incontrarne: il parco nazionale Liwonde. +
+>GNB|Un posto dove incontrarne: il parco Lagoas Cufada. +
+@an-orsi
+>ITA|Un posto dove incontrarne: il parco nazionale della Maiella. +
+>USA|Un posto dove incontrarne: il parco nazionale Yellowstone. +
+>ESP|Un posto dove incontrarne: il parco nazionale Aigüestortes i Estany de Sant Maurici. +
+>RUS|Un posto dove incontrarne: il parco nazionale Alkhanay. +
+>JPN|Un posto dove incontrarne: il parco nazionale Shiretoko. +
+>CHN|Un posto dove incontrarne: la riserva Chang Tang. +
+>CAN|Un posto dove incontrarne: il parco nazionale Banff. +
+>IND|Un posto dove incontrarne: il parco nazionale Kaziranga. +
+>MEX|Un posto dove incontrarne: il parco nazionale Cumbres de Majalca. +
+>SRB|Un posto dove incontrarne: la riserva Uvac. +
+>POL|Un posto dove incontrarne: il parco nazionale Magura. +
+>ALB|Un posto dove incontrarne: il parco nazionale Shebenik. +
+>GRC|Un posto dove incontrarne: il parco nazionale Vikos–Aoös. +
+>ROU|Un posto dove incontrarne: il parco nazionale Retezat. +
+>NOR|Un posto dove incontrarne: il parco nazionale Øvre Pasvik. +
+>TUR|Un posto dove incontrarne: il parco nazionale Soğuksu. +
+>IRN|Un posto dove incontrarne: il parco nazionale Golestan. +
+>FIN|Un posto dove incontrarne: il parco nazionale Pallas-Yllästunturi. +
+>SWE|Un posto dove incontrarne: il parco nazionale Sarek. +
+>AFG|Un posto dove incontrarne: il parco nazionale Wakhan. +
+>IDN|Un posto dove incontrarne: il parco nazionale Bukit Tigapuluh. +
+>GEO|Un posto dove incontrarne: il parco nazionale Tusheti. +
+>BGR|Un posto dove incontrarne: il parco nazionale Pirin. +
+>THA|Un posto dove incontrarne: il parco nazionale Khao Sok. +
+>KAZ|Un posto dove incontrarne: il parco nazionale Sayram-Ugam. +
+>BGD|Un posto dove incontrarne: il parco nazionale Satchari. +
+>ARM|Un posto dove incontrarne: il parco nazionale Dilijan. +
+>LKA|Un posto dove incontrarne: il parco nazionale Minneriya. +
+>VNM|Un posto dove incontrarne: il parco nazionale Núi Chúa. +
+>BIH|Un posto dove incontrarne: il parco nazionale Drina. +
+>PAK|Un posto dove incontrarne: il parco nazionale Chitral Gol. +
+>VEN|Un posto dove incontrarne: il parco nazionale Sierra Nevada. +
+>EST|Un posto dove incontrarne: il parco nazionale Lahemaa. +
+>SVK|Un posto dove incontrarne: il parco nazionale Veľká Fatra. +
+>MNG|Un posto dove incontrarne: il parco nazionale Khogno Khan. +
+>BLR|Un posto dove incontrarne: la riserva Berezinsky. +
+>UZB|Un posto dove incontrarne: il parco nazionale Zaamin. +
+>ECU|Un posto dove incontrarne: il parco nazionale Sangay. +
+>KGZ|Un posto dove incontrarne: il parco Alatay. +
+>MMR|Un posto dove incontrarne: la riserva Htamanthi. +
+>NPL|Un posto dove incontrarne: il parco nazionale Makalu Barun. +
+>KOS|Un posto dove incontrarne: la riserva Oshlak. +
+>BTN|Un posto dove incontrarne: il parco nazionale Wangchuck. +
+>MYS|Un posto dove incontrarne: il parco nazionale Gunung Mulu. +
+>LAO|Un posto dove incontrarne: il parco nazionale Nam Et-Phou Louey. +
+@an-orso
+>USA|Un posto dove incontrarne: il parco nazionale Yellowstone. +
+>ESP|Un posto dove incontrarne: il parco nazionale Aigüestortes i Estany de Sant Maurici. +
+>RUS|Un posto dove incontrarne: il parco nazionale Bashkiriya. +
+>CHN|Un posto dove incontrarne: la riserva Taxkorgan. +
+>CAN|Un posto dove incontrarne: il parco nazionale Banff. +
+>IND|Un posto dove incontrarne: il parco nazionale Nanda Devi. +
+>POL|Un posto dove incontrarne: il parco nazionale Magura. +
+>ALB|Un posto dove incontrarne: il parco nazionale Shebenik. +
+>GRC|Un posto dove incontrarne: il parco nazionale Vikos–Aoös. +
+>ROU|Un posto dove incontrarne: il parco nazionale Retezat. +
+>NOR|Un posto dove incontrarne: il parco nazionale Øvre Pasvik. +
+>TUR|Un posto dove incontrarne: il parco nazionale della valle Munzur. +
+>IRN|Un posto dove incontrarne: il parco nazionale Golestan. +
+>FIN|Un posto dove incontrarne: il parco nazionale Pallas-Yllästunturi. +
+>SWE|Un posto dove incontrarne: il parco nazionale Sarek. +
+>AFG|Un posto dove incontrarne: il parco nazionale Wakhan. +
+>GEO|Un posto dove incontrarne: il parco nazionale Tusheti. +
+>BGR|Un posto dove incontrarne: il parco nazionale Pirin. +
+>KAZ|Un posto dove incontrarne: il parco nazionale Sayram-Ugam. +
+>ARM|Un posto dove incontrarne: il parco nazionale Dilijan. +
+>BIH|Un posto dove incontrarne: il parco nazionale Drina. +
+>EST|Un posto dove incontrarne: il parco nazionale Lahemaa. +
+>SVK|Un posto dove incontrarne: il parco nazionale Veľká Fatra. +
+>BLR|Un posto dove incontrarne: la riserva Berezinsky. +
+>KGZ|Un posto dove incontrarne: il parco Alatay. +
+>KOS|Un posto dove incontrarne: la riserva Oshlak. +
+@an-leopardo
+>IND|Un posto dove incontrarne: il parco nazionale Jim Corbett. +
+>TUR|Un posto dove incontrarne: il parco nazionale della valle Hatila. +
+>IRN|Un posto dove incontrarne: il parco nazionale Sorkheh Hesar. +
+>ZAF|Un posto dove incontrarne: il parco nazionale Kruger. +
+>IDN|Un posto dove incontrarne: il parco nazionale Gunung Leuser. +
+>THA|Un posto dove incontrarne: la riserva Thung Yai Naresuan. +
+>ETH|Un posto dove incontrarne: il parco nazionale Awash. +
+>BGD|Un posto dove incontrarne: il parco nazionale Lawachara. +
+>LKA|Un posto dove incontrarne: il parco nazionale Yala. +
+>PAK|Un posto dove incontrarne: il parco nazionale Hazarganji-Chiltan. +
+>COD|Un posto dove incontrarne: il parco nazionale Kahuzi-Biéga. +
+>NGA|Un posto dove incontrarne: il parco nazionale Gashaka Gumti. +
+>KEN|Un posto dove incontrarne: il parco nazionale Nairobi. +
+>SEN|Un posto dove incontrarne: il parco nazionale Basse Casamance. +
+>TZA|Un posto dove incontrarne: il parco nazionale Serengeti. +
+>MMR|Un posto dove incontrarne: il parco nazionale Hkakaborazi. +
+>NPL|Un posto dove incontrarne: il parco nazionale Makalu Barun. +
+>CMR|Un posto dove incontrarne: il parco nazionale Waza. +
+>AGO|Un posto dove incontrarne: il parco nazionale Luengue-Luiana. +
+>BTN|Un posto dove incontrarne: il parco nazionale Jigme Singye Wangchuck. +
+>GHA|Un posto dove incontrarne: il parco nazionale Kyabobo. +
+>UGA|Un posto dove incontrarne: il parco nazionale Kibale. +
+>NAM|Un posto dove incontrarne: il parco nazionale Bwabwata. +
+>GIN|Un posto dove incontrarne: il parco nazionale Badiar. +
+>ZWE|Un posto dove incontrarne: il parco nazionale Matobo. +
+>MYS|Un posto dove incontrarne: il parco nazionale Endau-Rompin. +
+>LBR|Un posto dove incontrarne: il parco nazionale Sapo. +
+>TCD|Un posto dove incontrarne: il parco nazionale Zakouma. +
+>SSD|Un posto dove incontrarne: il parco nazionale Boma. +
+>BWA|Un posto dove incontrarne: la riserva Mokolodi. +
+>ZMB|Un posto dove incontrarne: il parco nazionale Kasanka. +
+>GAB|Un posto dove incontrarne: il parco nazionale Lopé. +
+>MWI|Un posto dove incontrarne: il parco nazionale Lengwe. +
+>GNB|Un posto dove incontrarne: il parco Lagoas Cufada. +
+>CAF|Un posto dove incontrarne: il parco nazionale Manovo-Gounda St. Floris. +
+@an-sciacallo
+>MMR|Un posto dove incontrarne: la riserva Bumhpa Bum. +
+>ZAF|Un posto dove incontrarne: la riserva Groenkloof. +
+>COD|Un posto dove incontrarne: il parco nazionale Kundelungu. +
+>SOM|Un posto dove incontrarne: il parco nazionale Jilib. +
+>UGA|Un posto dove incontrarne: il parco nazionale del lago Mburo. +
+>NAM|Un posto dove incontrarne: il parco nazionale Khaudum. +
+>BWA|Un posto dove incontrarne: la riserva Nata. +
+>LSO|Un posto dove incontrarne: il parco nazionale Ts'ehlanyane. +
+@an-caracal
+>TUR|Un posto dove incontrarne: il parco nazionale Marmaris. +
+>ETH|Un posto dove incontrarne: il parco nazionale Awash. +
+>PAK|Un posto dove incontrarne: il parco nazionale Hazarganji-Chiltan. +
+>NGA|Un posto dove incontrarne: il parco nazionale Gashaka Gumti. +
+>SOM|Un posto dove incontrarne: il parco nazionale Jilib. +
+>OMN|Un posto dove incontrarne: la riserva Al Wusta. +
+>ZMB|Un posto dove incontrarne: il parco nazionale Kafue. +
+>LSO|Un posto dove incontrarne: il parco nazionale Ts'ehlanyane. +
+@an-gattosel
+>RUS|Un posto dove incontrarne: la riserva Bogdo-Baskunchak. +
+>DEU|Un posto dove incontrarne: il parco nazionale Harz. +
+>SRB|Un posto dove incontrarne: la riserva Zasavica. +
+>ALB|Un posto dove incontrarne: il parco nazionale Llogara. +
+>LBY|Un posto dove incontrarne: il parco nazionale El-Kouf. +
+>ETH|Un posto dove incontrarne: il parco nazionale dei monti Simien. +
+>SOM|Un posto dove incontrarne: il parco nazionale Jilib. +
+>TUR|Un posto dove incontrarne: il parco nazionale İğneada. +
+@an-ghiro
+>ITA|Un posto dove incontrarne: il parco nazionale delle Cinque Terre. +
+>SRB|Un posto dove incontrarne: la riserva Zasavica. +
+@an-pangolino
+>IND|Un posto dove incontrarne: il parco nazionale Kaziranga. +
+>ZAF|Un posto dove incontrarne: la riserva Ithala. +
+>IDN|Un posto dove incontrarne: il parco nazionale Kayan Mentarang. +
+>THA|Un posto dove incontrarne: il parco nazionale Op Luang. +
+>BGD|Un posto dove incontrarne: il parco nazionale Lawachara. +
+>LKA|Un posto dove incontrarne: il parco nazionale Maduru Oya. +
+>VNM|Un posto dove incontrarne: il parco nazionale Phong Nha–Kẻ Bàng. +
+>COD|Un posto dove incontrarne: il parco nazionale Salonga. +
+>TZA|Un posto dove incontrarne: il parco nazionale Serengeti. +
+>NPL|Un posto dove incontrarne: il parco nazionale Chitwan. +
+>CMR|Un posto dove incontrarne: il parco nazionale Campo Ma'an. +
+>KHM|Un posto dove incontrarne: il parco nazionale Botum Sakor. +
+>MYS|Un posto dove incontrarne: il parco nazionale Gunung Mulu. +
+>LBR|Un posto dove incontrarne: il parco nazionale Sapo. +
+>ZMB|Un posto dove incontrarne: il parco nazionale Kafue. +
+>GAB|Un posto dove incontrarne: il parco nazionale Lopé. +
+@an-lepre
+>UKR|Un posto dove incontrarne: la riserva Polissia. +
+>LTU|Un posto dove incontrarne: il parco Krekenava. +
+>LVA|Un posto dove incontrarne: la riserva Grīņu. +
+>TUN|Un posto dove incontrarne: il parco nazionale Jebil. +
+>BTN|Un posto dove incontrarne: il parco nazionale Royal Manas. +
+>PAK|Un posto dove incontrarne: il parco nazionale Manglot. +
+>LSO|Un posto dove incontrarne: il parco nazionale Ts'ehlanyane. +
+@an-scoiattolo
+>ITA|Un posto dove incontrarne: il parco delle Alpi Marittime. +
+>RUS|Un posto dove incontrarne: il parco nazionale Shushensky Bor. +
+>GBR|Un posto dove incontrarne: la riserva Gosforth. +
+>PRT|Un posto dove incontrarne: il parco nazionale Peneda-Gerês. +
+>ALB|Un posto dove incontrarne: il parco nazionale Llogara. +
+>FIN|Un posto dove incontrarne: il parco nazionale Pallas-Yllästunturi. +
+>SWE|Un posto dove incontrarne: il parco nazionale Skuleskogen. +
+>BGR|Un posto dove incontrarne: il parco Sinite Kamani. +
+>LVA|Un posto dove incontrarne: la riserva Grīņu. +
+@an-gazzella
+>CHN|Un posto dove incontrarne: la riserva Chang Tang. +
+>IND|Un posto dove incontrarne: la riserva Nauradehi. +
+>EGY|Un posto dove incontrarne: il parco nazionale Wadi El Gemal. +
+>MAR|Un posto dove incontrarne: il parco nazionale Khenifra. +
+>TUR|Un posto dove incontrarne: il parco nazionale dei monti Tek Tek. +
+>IRN|Un posto dove incontrarne: il parco nazionale Golestan. +
+>ETH|Un posto dove incontrarne: il parco nazionale Awash. +
+>PAK|Un posto dove incontrarne: il parco nazionale Kirthar. +
+>TUN|Un posto dove incontrarne: il parco nazionale Jebil. +
+>KEN|Un posto dove incontrarne: il parco nazionale Nairobi. +
+>TZA|Un posto dove incontrarne: il parco nazionale Nyerere. +
+>CMR|Un posto dove incontrarne: il parco nazionale Waza. +
+>OMN|Un posto dove incontrarne: il parco nazionale Al Saleel. +
+>TCD|Un posto dove incontrarne: la riserva Ouadi Rimé-Ouadi Achim. +
+>CAF|Un posto dove incontrarne: il parco nazionale Manovo-Gounda St. Floris. +
+@an2-ratele
+>IND|Un posto dove incontrarne: il parco nazionale Gir. +
+>ETH|Un posto dove incontrarne: il parco nazionale Abijatta-Shalla. +
+>PAK|Un posto dove incontrarne: il parco nazionale Kirthar. +
+>SOM|Un posto dove incontrarne: il parco nazionale Jilib. +
+>NPL|Un posto dove incontrarne: il parco nazionale Chitwan. +
+>OMN|Un posto dove incontrarne: la riserva Al Wusta. +
+@an-lince
+>USA|Un posto dove incontrarne: il parco nazionale Yellowstone. +
+>ESP|Un posto dove incontrarne: il parco nazionale Doñana. +
+>RUS|Un posto dove incontrarne: il parco nazionale Alkhanay. +
+>FRA|Un posto dove incontrarne: il parco nazionale Vanoise. +
+>DEU|Un posto dove incontrarne: il parco nazionale Harz. +
+>CHN|Un posto dove incontrarne: la riserva Chang Tang. +
+>CAN|Un posto dove incontrarne: il parco nazionale Banff. +
+>IND|Un posto dove incontrarne: la riserva Gulmarg. +
+>POL|Un posto dove incontrarne: il parco nazionale Białowieża. +
+>UKR|Un posto dove incontrarne: la riserva Polissia. +
+>ROU|Un posto dove incontrarne: il parco nazionale Retezat. +
+>NOR|Un posto dove incontrarne: il parco nazionale Rondane. +
+>TUR|Un posto dove incontrarne: il parco nazionale Beydağları. +
+>FIN|Un posto dove incontrarne: il parco nazionale Pallas-Yllästunturi. +
+>SWE|Un posto dove incontrarne: il parco nazionale Sarek. +
+>AFG|Un posto dove incontrarne: il parco nazionale Wakhan. +
+>HUN|Un posto dove incontrarne: il parco nazionale Aggtelek. +
+>GEO|Un posto dove incontrarne: il parco nazionale Tusheti. +
+>KAZ|Un posto dove incontrarne: il parco nazionale Karkaraly. +
+>ARM|Un posto dove incontrarne: il parco nazionale Dilijan. +
+>PAK|Un posto dove incontrarne: il parco nazionale Saiful Muluk. +
+>EST|Un posto dove incontrarne: il parco nazionale Lahemaa. +
+>SVK|Un posto dove incontrarne: il parco nazionale Veľká Fatra. +
+>LTU|Un posto dove incontrarne: il parco Labanoras. +
+>MNG|Un posto dove incontrarne: il parco nazionale Hustai. +
+>LVA|Un posto dove incontrarne: la riserva Grīņu. +
+>UZB|Un posto dove incontrarne: il parco nazionale Zaamin. +
+>KGZ|Un posto dove incontrarne: il parco Alatay. +
+@an-oritteropo
+>ZAF|Un posto dove incontrarne: la riserva Babanango. +
+>ETH|Un posto dove incontrarne: il parco nazionale Abijatta-Shalla. +
+>TZA|Un posto dove incontrarne: il parco nazionale Serengeti. +
+>SOM|Un posto dove incontrarne: il parco nazionale Jilib. +
+>CMR|Un posto dove incontrarne: il parco nazionale Waza. +
+>ZMB|Un posto dove incontrarne: il parco nazionale Kafue. +
+@an-facocero
+>ZAF|Un posto dove incontrarne: il parco nazionale Mapungubwe. +
+>ETH|Un posto dove incontrarne: il parco nazionale Awash. +
+>COD|Un posto dove incontrarne: il parco nazionale Kundelungu. +
+>NGA|Un posto dove incontrarne: il parco nazionale Kamuku. +
+>KEN|Un posto dove incontrarne: il parco nazionale Nairobi. +
+>SEN|Un posto dove incontrarne: il parco nazionale Niokolo-Koba. +
+>TZA|Un posto dove incontrarne: il parco nazionale Serengeti. +
+>SOM|Un posto dove incontrarne: il parco nazionale Jilib. +
+>CIV|Un posto dove incontrarne: il parco nazionale Comoé. +
+>CMR|Un posto dove incontrarne: il parco nazionale Waza. +
+>MRT|Un posto dove incontrarne: il parco nazionale Diawling. +
+>GHA|Un posto dove incontrarne: il parco nazionale Mole. +
+>UGA|Un posto dove incontrarne: il parco nazionale Kibale. +
+>ZWE|Un posto dove incontrarne: il parco nazionale Matobo. +
+>SLE|Un posto dove incontrarne: il parco nazionale Outamba-Kilimi. +
+>GMB|Un posto dove incontrarne: il parco nazionale Niumi. +
+>ZMB|Un posto dove incontrarne: il parco nazionale Kafue. +
+>MWI|Un posto dove incontrarne: il parco nazionale Liwonde. +
+@an-ippopotamo
+>ZAF|Un posto dove incontrarne: il parco nazionale Mapungubwe. +
+>ETH|Un posto dove incontrarne: il parco nazionale Awash. +
+>COD|Un posto dove incontrarne: il parco nazionale Virunga. +
+>NGA|Un posto dove incontrarne: il parco nazionale Kainji. +
+>KEN|Un posto dove incontrarne: il parco nazionale Nairobi. +
+>TZA|Un posto dove incontrarne: il parco nazionale Serengeti. +
+>SOM|Un posto dove incontrarne: il parco nazionale Jilib. +
+>BFA|Un posto dove incontrarne: il parco nazionale Deux Balés. +
+>CIV|Un posto dove incontrarne: il parco nazionale Comoé. +
+>CMR|Un posto dove incontrarne: il parco nazionale Mbam Djerem. +
+>AGO|Un posto dove incontrarne: il parco nazionale Luengue-Luiana. +
+>GHA|Un posto dove incontrarne: il parco nazionale Mole. +
+>UGA|Un posto dove incontrarne: il parco nazionale Semuliki. +
+>NAM|Un posto dove incontrarne: il parco nazionale Bwabwata. +
+>GIN|Un posto dove incontrarne: la riserva del monte Nimba. +
+>ZWE|Un posto dove incontrarne: il parco nazionale Matobo. +
+>SLE|Un posto dove incontrarne: il parco nazionale Outamba-Kilimi. +
+>BEN|Un posto dove incontrarne: il parco nazionale Pendjari. +
+>BWA|Un posto dove incontrarne: la riserva Mokolodi. +
+>ZMB|Un posto dove incontrarne: il parco nazionale Kasanka. +
+>MWI|Un posto dove incontrarne: il parco nazionale Liwonde. +
+>BDI|Un posto dove incontrarne: il parco nazionale Ruvubu. +
+@an-dugongo
+>AUS|Un posto dove incontrarne: la riserva Noosa. +
+>IND|Un posto dove incontrarne: il parco nazionale dell'isola Middle Button. +
+>IDN|Un posto dove incontrarne: il parco nazionale Teluk Cenderawasih. +
+>VNM|Un posto dove incontrarne: il parco nazionale Phú Quốc. +
+>COM|Un posto dove incontrarne: il parco nazionale Mohéli. +
+@an-castoro
+>USA|Un posto dove incontrarne: il parco nazionale Yosemite. +
+>RUS|Un posto dove incontrarne: il parco nazionale Bashkiriya. +
+>DEU|Un posto dove incontrarne: il parco nazionale della foresta Bavarese. +
+>CAN|Un posto dove incontrarne: il parco nazionale Banff. +
+>AUT|Un posto dove incontrarne: il parco nazionale Donau-Auen. +
+>POL|Un posto dove incontrarne: il parco nazionale Drawa. +
+>NLD|Un posto dove incontrarne: il parco nazionale De Maasduinen. +
+>SWE|Un posto dove incontrarne: il parco nazionale Skuleskogen. +
+>BLR|Un posto dove incontrarne: la riserva Berezinsky. +
+>LVA|Un posto dove incontrarne: la riserva Krustkalni. +
+@an-volpivolanti
+>AUS|Un posto dove incontrarne: il parco nazionale Kakadu. +
+>IND|Un posto dove incontrarne: il parco nazionale Periyar. +
+>IDN|Un posto dove incontrarne: il parco nazionale Lore Lindu. +
+>THA|Un posto dove incontrarne: il parco nazionale Doi Suthep–Pui. +
+>VNM|Un posto dove incontrarne: il parco nazionale Núi Chúa. +
+>PHL|Un posto dove incontrarne: il parco nazionale Balbalasang–Balbalan. +
+>MYS|Un posto dove incontrarne: il parco Kuala Selangor. +
+>COM|Un posto dove incontrarne: il parco nazionale Mohéli. +
+@an-stambecco
+>RUS|Un posto dove incontrarne: la riserva Teberda. +
+>DEU|Un posto dove incontrarne: il parco nazionale Berchtesgaden. +
+>CHN|Un posto dove incontrarne: la riserva Taxkorgan. +
+>CHE|Un posto dove incontrarne: il parco nazionale svizzero. +
+>IND|Un posto dove incontrarne: il parco nazionale Hemis. +
+>EGY|Un posto dove incontrarne: il parco nazionale Wadi El Gemal. +
+>AUT|Un posto dove incontrarne: il parco nazionale Hohe Tauern. +
+>ISR|Un posto dove incontrarne: la riserva Ein Gedi. +
+>TUR|Un posto dove incontrarne: il parco nazionale Marmaris. +
+>IRN|Un posto dove incontrarne: il parco nazionale Golestan. +
+>AFG|Un posto dove incontrarne: il parco nazionale Wakhan. +
+>GEO|Un posto dove incontrarne: il parco nazionale Tusheti. +
+>KAZ|Un posto dove incontrarne: il parco nazionale Ile-Alatau. +
+>PAK|Un posto dove incontrarne: il parco nazionale Hazarganji-Chiltan. +
+>MNG|Un posto dove incontrarne: il parco nazionale Khogno Khan. +
+>JOR|Un posto dove incontrarne: la riserva Dana. +
+>KGZ|Un posto dove incontrarne: il parco Alatay. +
+>OMN|Un posto dove incontrarne: la riserva Al Wusta. +
+@an-istrice
+>KAZ|Un posto dove incontrarne: il parco nazionale Sayram-Ugam. +
+>KGZ|Un posto dove incontrarne: la riserva Kulun-Ata. +
+>LBY|Un posto dove incontrarne: il parco nazionale El-Kouf. +
+>SOM|Un posto dove incontrarne: il parco nazionale Jilib. +
+>GMB|Un posto dove incontrarne: la riserva Abuko. +
+>BGD|Un posto dove incontrarne: il parco nazionale Satchari. +
+@an2-ienastri
+>LBY|Un posto dove incontrarne: il parco nazionale El-Kouf. +
+>GEO|Un posto dove incontrarne: la riserva Vashlovani. +
+>ETH|Un posto dove incontrarne: il parco nazionale Awash. +
+>PAK|Un posto dove incontrarne: il parco nazionale Hazarganji-Chiltan. +
+>OMN|Un posto dove incontrarne: la riserva Jabal Samhan. +
+@an2-megaloc
+>ITA|Un posto dove incontrarne: il parco delle Alpi Marittime. +
+@an-riccio
+>ETH|Un posto dove incontrarne: la riserva Kafa. +
+@an2-donnola
+>ITA|Un posto dove incontrarne: il parco nazionale delle Cinque Terre. +
+>KAZ|Un posto dove incontrarne: il parco nazionale Burabay. +
+@an-lamantino
+>FRA|Un posto dove incontrarne: la riserva di Kaw-Roura, nella Guyana francese. +
+>HND|Un posto dove incontrarne: la riserva Río Plátano. +
+>COD|Un posto dove incontrarne: il parco nazionale delle Mangrovie. +
+>GMB|Un posto dove incontrarne: il parco nazionale Niumi. +
+>GNB|Un posto dove incontrarne: il parco Lagoas Cufada. +
+@an-mangusta
+>MMR|Un posto dove incontrarne: la riserva Bumhpa Bum. +
+>ESP|Un posto dove incontrarne: il parco nazionale Doñana. +
+@an-alce
+>USA|Un posto dove incontrarne: il parco nazionale Yellowstone. +
+>RUS|Un posto dove incontrarne: il parco nazionale Alkhanay. +
+>DEU|Un posto dove incontrarne: il parco nazionale della foresta Bavarese. +
+>CHN|Un posto dove incontrarne: la riserva Hanma. +
+>CAN|Un posto dove incontrarne: il parco nazionale Banff. +
+>POL|Un posto dove incontrarne: il parco nazionale Białowieża. +
+>UKR|Un posto dove incontrarne: la riserva Polissia. +
+>NOR|Un posto dove incontrarne: il parco nazionale Øvre Pasvik. +
+>FIN|Un posto dove incontrarne: il parco nazionale Pallas-Yllästunturi. +
+>SWE|Un posto dove incontrarne: il parco nazionale Sarek. +
+>EST|Un posto dove incontrarne: il parco nazionale Soomaa. +
+>LTU|Un posto dove incontrarne: il parco Labanoras. +
+>BLR|Un posto dove incontrarne: il parco nazionale Pripyatsky. +
+>LVA|Un posto dove incontrarne: la riserva Krustkalni. +
+>KAZ|Un posto dove incontrarne: il parco nazionale Karkaraly. +
+>MNG|Un posto dove incontrarne: il parco nazionale Altai Tavan Bogd. +
+@an-marmotta
+>ITA|Un posto dove incontrarne: il parco nazionale delle Dolomiti Bellunesi. +
+>USA|Un posto dove incontrarne: il parco nazionale Grand Teton. +
+>RUS|Un posto dove incontrarne: il parco nazionale Zabaykalsky. +
+>FRA|Un posto dove incontrarne: il parco nazionale Mercantour. +
+>CAN|Un posto dove incontrarne: il parco nazionale Grands-Jardins. +
+>KAZ|Un posto dove incontrarne: il parco nazionale Sayram-Ugam. +
+>PAK|Un posto dove incontrarne: il parco nazionale Deosai. +
+>SVK|Un posto dove incontrarne: il parco nazionale del Paradiso Slovacco. +
+>MNG|Un posto dove incontrarne: il parco nazionale Khogno Khan. +
+>KGZ|Un posto dove incontrarne: il parco Ala-Archa. +
+>NPL|Un posto dove incontrarne: il parco nazionale Makalu Barun. +
+@an-martora
+>SRB|Un posto dove incontrarne: la riserva Uvac. +
+>MNG|Un posto dove incontrarne: il parco nazionale Altai Tavan Bogd. +
+>BTN|Un posto dove incontrarne: il parco nazionale Phrumsengla. +
+>BGD|Un posto dove incontrarne: il parco nazionale Satchari. +
+>LVA|Un posto dove incontrarne: la riserva Krustkalni. +
+>KGZ|Un posto dove incontrarne: il parco Alatay. +
+>IND|Un posto dove incontrarne: il parco nazionale Singalila. +
+>IDN|Un posto dove incontrarne: il parco nazionale Kutai. +
+@an-puma
+>USA|Un posto dove incontrarne: il parco nazionale Yellowstone. +
+>BRA|Un posto dove incontrarne: il parco nazionale Serra do Gandarela. +
+>CAN|Un posto dove incontrarne: il parco nazionale Banff. +
+>MEX|Un posto dove incontrarne: il parco nazionale Sierra de San Pedro Mártir. +
+>ARG|Un posto dove incontrarne: il parco nazionale Nahuel Huapi. +
+>PER|Un posto dove incontrarne: il parco nazionale Huascarán. +
+>CHL|Un posto dove incontrarne: il parco nazionale Torres del Paine. +
+>COL|Un posto dove incontrarne: il parco nazionale Chiribiquete. +
+>VEN|Un posto dove incontrarne: il parco nazionale Henri Pittier. +
+>CRI|Un posto dove incontrarne: il parco nazionale Corcovado. +
+>ECU|Un posto dove incontrarne: il parco nazionale Yasuní. +
+>BOL|Un posto dove incontrarne: il parco nazionale Amboró. +
+>PAN|Un posto dove incontrarne: il parco nazionale Soberanía. +
+>BLZ|Un posto dove incontrarne: la riserva Bladen. +
+@an-camoscio
+>ESP|Un posto dove incontrarne: il parco nazionale Aigüestortes i Estany de Sant Maurici. +
+>RUS|Un posto dove incontrarne: il parco nazionale Prielbrusye. +
+>FRA|Un posto dove incontrarne: il parco nazionale Mercantour. +
+>CHE|Un posto dove incontrarne: il parco nazionale svizzero. +
+>AUT|Un posto dove incontrarne: il parco nazionale Hohe Tauern. +
+>ALB|Un posto dove incontrarne: il parco nazionale Llogara. +
+>GRC|Un posto dove incontrarne: il parco nazionale Vikos–Aoös. +
+>ROU|Un posto dove incontrarne: il parco nazionale Retezat. +
+>GEO|Un posto dove incontrarne: il parco nazionale Tusheti. +
+>BGR|Un posto dove incontrarne: il parco nazionale Pirin. +
+>BIH|Un posto dove incontrarne: il parco nazionale Drina. +
+>SVK|Un posto dove incontrarne: il parco nazionale del Paradiso Slovacco. +
+@an-armadillo
+>BRA|Un posto dove incontrarne: il parco nazionale Serra do Gandarela. +
+>MEX|Un posto dove incontrarne: la riserva Chamela-Cuixmala. +
+>ARG|Un posto dove incontrarne: il parco nazionale Sierra de las Quijadas. +
+>PER|Un posto dove incontrarne: il parco nazionale Ichigkat Muja – Cordillera del Condor. +
+>COL|Un posto dove incontrarne: il parco nazionale Chiribiquete. +
+>VEN|Un posto dove incontrarne: il parco nazionale Cueva del Guácharo. +
+>ECU|Un posto dove incontrarne: il parco nazionale Cayambe Coca. +
+>BLZ|Un posto dove incontrarne: il parco nazionale Guanacaste. +
+@an-tapiro
+>BRA|Un posto dove incontrarne: il parco nazionale Pico da Neblina. +
+>MEX|Un posto dove incontrarne: la riserva La Sepultura. +
+>ARG|Un posto dove incontrarne: il parco nazionale Calilegua. +
+>PER|Un posto dove incontrarne: il parco nazionale Cutervo. +
+>PRY|Un posto dove incontrarne: il parco nazionale San Rafael. +
+>COL|Un posto dove incontrarne: il parco nazionale Chiribiquete. +
+>VEN|Un posto dove incontrarne: il parco nazionale della Neblina. +
+>CRI|Un posto dove incontrarne: il parco nazionale Corcovado. +
+>ECU|Un posto dove incontrarne: il parco nazionale Yasuní. +
+>MYS|Un posto dove incontrarne: il parco nazionale Endau-Rompin. +
+>HND|Un posto dove incontrarne: la riserva Río Plátano. +
+>BLZ|Un posto dove incontrarne: la riserva Aguacaliente. +
+>THA|Un posto dove incontrarne: il parco nazionale Khao Sok. +
+>MMR|Un posto dove incontrarne: il parco nazionale Tanintharyi. +
+@an-vampiri
+>MEX|Un posto dove incontrarne: il parco nazionale Los Mármoles. +
+>COL|Un posto dove incontrarne: la riserva Laguna de Sonso. +
+@an-volpe
+>AFG|Un posto dove incontrarne: il parco nazionale Wakhan. +
+>LBY|Un posto dove incontrarne: il parco nazionale El-Kouf. +
+>MNG|Un posto dove incontrarne: il parco nazionale Hustai. +
+>NPL|Un posto dove incontrarne: il parco nazionale Makalu Barun. +
+>KOS|Un posto dove incontrarne: la riserva Oshlak. +
+@an-talpa
+>ITA|Un posto dove incontrarne: il parco nazionale delle Cinque Terre. +
+@an2-genetta
+>LBY|Un posto dove incontrarne: il parco nazionale El-Kouf. +
+>ETH|Un posto dove incontrarne: la riserva Kafa. +
+>SOM|Un posto dove incontrarne: il parco nazionale Jilib. +
+@an2-sciacdor
+>MMR|Un posto dove incontrarne: la riserva Bumhpa Bum. +
+@an-ghepardo
+>ZAF|Un posto dove incontrarne: la riserva Babanango. +
+>ETH|Un posto dove incontrarne: il parco nazionale Awash. +
+>KEN|Un posto dove incontrarne: il parco nazionale Nairobi. +
+>TZA|Un posto dove incontrarne: il parco nazionale Tarangire. +
+>NAM|Un posto dove incontrarne: il parco nazionale Bwabwata. +
+>ZWE|Un posto dove incontrarne: il parco nazionale Gonarezhou. +
+>TCD|Un posto dove incontrarne: il parco nazionale Sena Oura. +
+>SSD|Un posto dove incontrarne: il parco nazionale Boma. +
+>BEN|Un posto dove incontrarne: il parco nazionale Pendjari. +
+>BWA|Un posto dove incontrarne: la riserva Khutse. +
+>ZMB|Un posto dove incontrarne: il parco nazionale Kafue. +
+>CAF|Un posto dove incontrarne: il parco nazionale Bamingui-Bangoran. +
+@an-formichiere
+>BRA|Un posto dove incontrarne: il parco nazionale Serra da Canastra. +
+>ARG|Un posto dove incontrarne: il parco nazionale Copo. +
+>PER|Un posto dove incontrarne: il parco nazionale Alto Purús. +
+>COL|Un posto dove incontrarne: il parco nazionale Chiribiquete. +
+>VEN|Un posto dove incontrarne: il parco nazionale Henri Pittier. +
+>CRI|Un posto dove incontrarne: il parco nazionale Corcovado. +
+>ECU|Un posto dove incontrarne: il parco nazionale Yasuní. +
+>BOL|Un posto dove incontrarne: il parco nazionale Amboró. +
+>HND|Un posto dove incontrarne: la riserva Río Plátano. +
+@an-cinghiale
+>ITA|Un posto dove incontrarne: il parco nazionale delle Cinque Terre. +
+>SRB|Un posto dove incontrarne: la riserva Zasavica. +
+>GRC|Un posto dove incontrarne: il parco nazionale dell'Olimpo. +
+>IDN|Un posto dove incontrarne: il parco nazionale Kelimutu. +
+>MNG|Un posto dove incontrarne: il parco nazionale Hustai. +
+>KGZ|Un posto dove incontrarne: la riserva Padysha-Ata. +
+>KOS|Un posto dove incontrarne: la riserva Oshlak. +
+@an-giaguaro
+>BRA|Un posto dove incontrarne: il parco nazionale Pico da Neblina. +
+>MEX|Un posto dove incontrarne: la riserva Calakmul. +
+>ARG|Un posto dove incontrarne: il parco nazionale Calilegua. +
+>PER|Un posto dove incontrarne: il parco nazionale Yanachaga–Chemillén. +
+>PRY|Un posto dove incontrarne: il parco nazionale San Rafael. +
+>COL|Un posto dove incontrarne: il parco nazionale Amacayacu. +
+>VEN|Un posto dove incontrarne: il parco nazionale Henri Pittier. +
+>CRI|Un posto dove incontrarne: il parco nazionale Corcovado. +
+>ECU|Un posto dove incontrarne: il parco nazionale Yasuní. +
+>BOL|Un posto dove incontrarne: il parco nazionale Madidi. +
+>PAN|Un posto dove incontrarne: il parco nazionale Soberanía. +
+>HND|Un posto dove incontrarne: la riserva Río Plátano. +
+>BLZ|Un posto dove incontrarne: la riserva Bladen. +
+@an-scimpanze
+>NGA|Un posto dove incontrarne: il parco nazionale Gashaka Gumti. +
+>TZA|Un posto dove incontrarne: il parco nazionale Gombe. +
+>CIV|Un posto dove incontrarne: il parco nazionale Comoé. +
+>CMR|Un posto dove incontrarne: il parco nazionale Korup. +
+>GHA|Un posto dove incontrarne: il parco nazionale Bia. +
+>UGA|Un posto dove incontrarne: il parco nazionale di Bwindi, la "foresta impenetrabile". +
+>GIN|Un posto dove incontrarne: il parco nazionale Badiar. +
+>GNQ|Un posto dove incontrarne: il parco nazionale Monte Alén. +
+>COG|Un posto dove incontrarne: il parco nazionale Nouabalé-Ndoki. +
+>GAB|Un posto dove incontrarne: il parco nazionale Minkébé. +
+>BDI|Un posto dove incontrarne: il parco nazionale Kibira. +
+>GNB|Un posto dove incontrarne: il parco Lagoas Cufada. +
+>CAF|Un posto dove incontrarne: il parco nazionale Dzanga-Ndoki. +
+@an-foca
+>MRT|Un posto dove incontrarne: il parco nazionale Banc d'Arguin. +
+>CHL|Un posto dove incontrarne: il parco nazionale Alberto de Agostini. +
+@an-capriolo
+>SRB|Un posto dove incontrarne: la riserva delle foreste di Bosut. +
+>NLD|Un posto dove incontrarne: il parco nazionale Zuid-Kennemerland. +
+>GRC|Un posto dove incontrarne: il parco nazionale Vikos–Aoös. +
+>ARM|Un posto dove incontrarne: il parco nazionale Dilijan. +
+>KOS|Un posto dove incontrarne: la riserva Oshlak. +
+>MNG|Un posto dove incontrarne: il parco nazionale Hustai. +
+>KGZ|Un posto dove incontrarne: il parco Ala-Archa. +
+@an2-alcelafo
+>NGA|Un posto dove incontrarne: il parco nazionale Kamuku. +
+>CMR|Un posto dove incontrarne: il parco nazionale Waza. +
+>GHA|Un posto dove incontrarne: il parco nazionale Mole. +
+>SSD|Un posto dove incontrarne: il parco nazionale Boma. +
+>BWA|Un posto dove incontrarne: la riserva Nata. +
+@an-zebra
+>ZAF|Un posto dove incontrarne: il parco nazionale Mapungubwe. +
+>ETH|Un posto dove incontrarne: il parco nazionale Nechisar. +
+>COD|Un posto dove incontrarne: il parco nazionale Upemba. +
+>KEN|Un posto dove incontrarne: il parco nazionale Nairobi. +
+>TZA|Un posto dove incontrarne: il parco nazionale Nyerere. +
+>AGO|Un posto dove incontrarne: il parco nazionale Iona. +
+>UGA|Un posto dove incontrarne: il parco nazionale del lago Mburo. +
+>NAM|Un posto dove incontrarne: il parco nazionale Bwabwata. +
+>ZWE|Un posto dove incontrarne: il parco nazionale Matobo. +
+>SSD|Un posto dove incontrarne: il parco nazionale Boma. +
+>BWA|Un posto dove incontrarne: la riserva Nata. +
+>ZMB|Un posto dove incontrarne: il parco nazionale Kasanka. +
+>MWI|Un posto dove incontrarne: il parco nazionale Liwonde. +
+@an-ermellino
+>ITA|Un posto dove incontrarne: il parco nazionale delle Dolomiti Bellunesi. +
+>LVA|Un posto dove incontrarne: la riserva Krustkalni. +
+@an-civetta
+>ETH|Un posto dove incontrarne: la riserva Kafa. +
+>SOM|Un posto dove incontrarne: il parco nazionale Jilib. +
+>GHA|Un posto dove incontrarne: il parco nazionale Kakum. +
+@an2-puzzolaeu
+>ITA|Un posto dove incontrarne: il parco Campo dei Fiori. +
+>MAR|Un posto dove incontrarne: il parco nazionale Khenifra. +
+>BGR|Un posto dove incontrarne: il parco del Monastero di Rila. +
+>LVA|Un posto dove incontrarne: la riserva Krustkalni. +
+@an-cervo
+>ITA|Un posto dove incontrarne: il parco nazionale delle Dolomiti Bellunesi. +
+>RUS|Un posto dove incontrarne: il parco nazionale Alkhanay. +
+>SRB|Un posto dove incontrarne: la riserva Gornje Podunavlje. +
+>ARM|Un posto dove incontrarne: il parco nazionale Dilijan. +
+@an2-gattoleopardo
+>RUS|Un posto dove incontrarne: il parco nazionale Udegeyskaya Legenda. +
+>BGD|Un posto dove incontrarne: il parco nazionale Lawachara. +
+>MMR|Un posto dove incontrarne: il parco nazionale Hkakaborazi. +
+>NPL|Un posto dove incontrarne: il parco nazionale Makalu Barun. +
+>BTN|Un posto dove incontrarne: il parco nazionale Wangchuck. +
+>IDN|Un posto dove incontrarne: il parco nazionale Gunung Leuser. +
+>PHL|Un posto dove incontrarne: il parco dei laghi gemelli Balinsasayao. +
+@an2-roana
+>ETH|Un posto dove incontrarne: il parco nazionale Kafta Sheraro. +
+>NGA|Un posto dove incontrarne: il parco nazionale Kamuku. +
+>CMR|Un posto dove incontrarne: il parco nazionale Waza. +
+>GHA|Un posto dove incontrarne: il parco nazionale Mole. +
+>GIN|Un posto dove incontrarne: il parco nazionale Badiar. +
+>GNB|Un posto dove incontrarne: il parco Lagoas Cufada. +
+@an-rinoceronte
+>IND|Un posto dove incontrarne: il parco nazionale Kaziranga. +
+>ZAF|Un posto dove incontrarne: la riserva Babanango. +
+>KEN|Un posto dove incontrarne: il parco nazionale Nairobi. +
+>TZA|Un posto dove incontrarne: il parco nazionale Nyerere. +
+>AGO|Un posto dove incontrarne: il parco nazionale Iona. +
+>UGA|Un posto dove incontrarne: la riserva Ajai. +
+>ZWE|Un posto dove incontrarne: il parco nazionale Matobo. +
+>SWZ|Un posto dove incontrarne: il parco nazionale Hlane. +
+>BWA|Un posto dove incontrarne: la riserva Mokolodi. +
+>ZMB|Un posto dove incontrarne: il parco nazionale Mosi-oa-Tunya. +
+>MWI|Un posto dove incontrarne: il parco nazionale Liwonde. +
+@an-tasso
+>SRB|Un posto dove incontrarne: la riserva Uvac. +
+>MNG|Un posto dove incontrarne: il parco nazionale Hustai. +
+@an2-sitatunga
+>TZA|Un posto dove incontrarne: il parco nazionale dell'isola Rubondo. +
+@an2-rattotalpa
+>ETH|Un posto dove incontrarne: la riserva Kafa. +
+@an2-protele
+>ETH|Un posto dove incontrarne: il parco nazionale Awash. +
+>KEN|Un posto dove incontrarne: il parco nazionale Marsabit. +
+>TZA|Un posto dove incontrarne: il parco nazionale Serengeti. +
+>SOM|Un posto dove incontrarne: il parco nazionale Jilib. +
+>AGO|Un posto dove incontrarne: il parco nazionale Iona. +
+@an-bradipo
+>BRA|Un posto dove incontrarne: il parco nazionale Serra das Lontras. +
+>VEN|Un posto dove incontrarne: il parco nazionale Henri Pittier. +
+>CRI|Un posto dove incontrarne: il parco nazionale Corcovado. +
+>PAN|Un posto dove incontrarne: il parco nazionale Darién. +
+@an-babbuino
+>CMR|Un posto dove incontrarne: il parco nazionale Waza. +
+>GHA|Un posto dove incontrarne: il parco nazionale Mole. +
+>SSD|Un posto dove incontrarne: il parco nazionale Lantoto. +
+>BDI|Un posto dove incontrarne: il parco nazionale Ruvubu. +
+@an-volantesc
+>NPL|Un posto dove incontrarne: il parco nazionale Chitwan. +
+>FIN|Un posto dove incontrarne: il parco nazionale Seitseminen. +
+>EST|Un posto dove incontrarne: il parco nazionale Alutaguse. +
+@an-nevi
+>CHN|Un posto dove incontrarne: la riserva Chang Tang. +
+>IND|Un posto dove incontrarne: il parco nazionale Hemis. +
+>AFG|Un posto dove incontrarne: il parco nazionale Wakhan. +
+>KAZ|Un posto dove incontrarne: il parco nazionale Sayram-Ugam. +
+>PAK|Un posto dove incontrarne: il parco nazionale Deosai. +
+>MNG|Un posto dove incontrarne: il parco nazionale Gobi Gurvansaikhan. +
+>KGZ|Un posto dove incontrarne: il parco Alatay. +
+>NPL|Un posto dove incontrarne: il parco nazionale Makalu Barun. +
+>BTN|Un posto dove incontrarne: il parco nazionale Wangchuck. +
+@an-capibara
+>BRA|Un posto dove incontrarne: il parco nazionale Araguaia. +
+>ARG|Un posto dove incontrarne: il parco nazionale Iberá. +
+>PER|Un posto dove incontrarne: il parco nazionale Yanachaga–Chemillén. +
+>PRY|Un posto dove incontrarne: il parco nazionale Ypoá. +
+>COL|Un posto dove incontrarne: la riserva Laguna de Sonso. +
+>ECU|Un posto dove incontrarne: il parco nazionale Yasuní. +
+@an-bisonte
+>USA|Un posto dove incontrarne: il parco nazionale Yellowstone. +
+>RUS|Un posto dove incontrarne: la riserva Oka. +
+>CAN|Un posto dove incontrarne: il parco nazionale Prince Albert. +
+>POL|Un posto dove incontrarne: il parco nazionale Białowieża. +
+>BLR|Un posto dove incontrarne: la riserva Berezinsky. +
+@an-nebuloso
+>IND|Un posto dove incontrarne: il parco nazionale Singalila. +
+>THA|Un posto dove incontrarne: il parco nazionale Khao Phanom Bencha. +
+>BGD|Un posto dove incontrarne: la riserva Sangu. +
+>MMR|Un posto dove incontrarne: il parco nazionale Hkakaborazi. +
+>NPL|Un posto dove incontrarne: il parco nazionale Makalu Barun. +
+>BTN|Un posto dove incontrarne: il parco nazionale Jigme Singye Wangchuck. +
+>LAO|Un posto dove incontrarne: il parco nazionale Nam Et-Phou Louey. +
+>IDN|Un posto dove incontrarne: il parco nazionale Bukit Tigapuluh. +
+@an2-binturong
+>IND|Un posto dove incontrarne: il parco nazionale Namdapha. +
+>IDN|Un posto dove incontrarne: il parco nazionale Batang Gadis. +
+>BGD|Un posto dove incontrarne: la riserva Sangu. +
+>PHL|Un posto dove incontrarne: il parco nazionale del fiume sotterraneo di Puerto Princesa. +
+>MMR|Un posto dove incontrarne: la riserva Bumhpa Bum. +
+@an-fennec
+>TUN|Un posto dove incontrarne: il parco nazionale Jebil. +
+@an2-visonesib
+>RUS|Un posto dove incontrarne: il parco nazionale Pribaikalsky. +
+@an-ghiottone
+>USA|Un posto dove incontrarne: il parco nazionale Yellowstone. +
+>RUS|Un posto dove incontrarne: il parco nazionale Zabaykalsky. +
+>CHN|Un posto dove incontrarne: la riserva Hanma. +
+>CAN|Un posto dove incontrarne: il parco nazionale Banff. +
+>NOR|Un posto dove incontrarne: il parco nazionale Rondane. +
+>FIN|Un posto dove incontrarne: il parco nazionale Oulanka. +
+>SWE|Un posto dove incontrarne: il parco nazionale Sarek. +
+@an-orsonero
+>BGD|Un posto dove incontrarne: il parco nazionale Satchari. +
+>VNM|Un posto dove incontrarne: il parco nazionale Núi Chúa. +
+>PAK|Un posto dove incontrarne: il parco nazionale Chitral Gol. +
+>MMR|Un posto dove incontrarne: la riserva Htamanthi. +
+>LAO|Un posto dove incontrarne: il parco nazionale Nam Et-Phou Louey. +
+@an-manul
+>RUS|Un posto dove incontrarne: la riserva Sayano-Shushenski. +
+>AFG|Un posto dove incontrarne: il parco nazionale Wakhan. +
+>KAZ|Un posto dove incontrarne: il parco nazionale Ile-Alatau. +
+>MNG|Un posto dove incontrarne: il parco nazionale Khogno Khan. +
+@an2-bongo
+>COD|Un posto dove incontrarne: il parco nazionale Kahuzi-Biéga. +
+>CMR|Un posto dove incontrarne: il parco nazionale Mbam Djerem. +
+>GHA|Un posto dove incontrarne: il parco nazionale Kakum. +
+>SLE|Un posto dove incontrarne: il parco nazionale Outamba-Kilimi. +
+>SSD|Un posto dove incontrarne: il parco nazionale Boma. +
+>GAB|Un posto dove incontrarne: il parco nazionale Minkébé. +
+@an2-eland
+>CMR|Un posto dove incontrarne: il parco nazionale Bénoué. +
+>GIN|Un posto dove incontrarne: il parco nazionale Badiar. +
+>LSO|Un posto dove incontrarne: il parco nazionale Ts'ehlanyane. +
+@an2-tragulo
+>MMR|Un posto dove incontrarne: la riserva Kahilu. +
+@an-gorilla
+>COD|Un posto dove incontrarne: il parco nazionale Virunga. +
+>CMR|Un posto dove incontrarne: il parco nazionale Nki. +
+>UGA|Un posto dove incontrarne: il parco nazionale di Bwindi, la "foresta impenetrabile". +
+>GNQ|Un posto dove incontrarne: il parco nazionale Monte Alén. +
+>COG|Un posto dove incontrarne: il parco nazionale Nouabalé-Ndoki. +
+>GAB|Un posto dove incontrarne: il parco nazionale Minkébé. +
+@an-dingo
+>ETH|Un posto dove incontrarne: il parco nazionale Mago. +
+>AGO|Un posto dove incontrarne: il parco nazionale Mupa. +
+>SSD|Un posto dove incontrarne: la riserva Kidepo. +
+@an-renna
+>USA|Un posto dove incontrarne: il parco Starved Rock. +
+>RUS|Un posto dove incontrarne: il parco nazionale Gyda. +
+>CAN|Un posto dove incontrarne: il parco nazionale Glacier. +
+>NOR|Un posto dove incontrarne: il parco nazionale Øvre Pasvik. +
+>FIN|Un posto dove incontrarne: il parco nazionale Pallas-Yllästunturi. +
+>SWE|Un posto dove incontrarne: il parco nazionale Stora Sjöfallet. +
+@an-mufl
+>RUS|Un posto dove incontrarne: la riserva Altai. +
+>KAZ|Un posto dove incontrarne: il parco nazionale Sayram-Ugam. +
+@an-orice
+>SSD|Un posto dove incontrarne: il parco nazionale Boma. +
+@an2-colobi
+>BDI|Un posto dove incontrarne: il parco nazionale Kibira. +
+@an2-focamon
+>MRT|Un posto dove incontrarne: il parco nazionale Banc d'Arguin. +
+@an-muschio
+>PAK|Un posto dove incontrarne: il parco nazionale Deosai. +
+@an-orecchioni
+>SOM|Un posto dove incontrarne: il parco nazionale Jilib. +
+@an2-gattopescatore
+>THA|Un posto dove incontrarne: il parco nazionale Khao Sam Roi Yot. +
+>KHM|Un posto dove incontrarne: il parco nazionale Botum Sakor. +
+@an2-speoto
+>ARG|Un posto dove incontrarne: il parco Urugua-í. +
+>PAN|Un posto dove incontrarne: il parco nazionale Soberanía. +
+@an2-dhole
+>IDN|Un posto dove incontrarne: il parco nazionale Ujung Kulon. +
+>BGD|Un posto dove incontrarne: il parco nazionale Satchari. +
+>NPL|Un posto dove incontrarne: il parco nazionale Rara. +
+>LAO|Un posto dove incontrarne: il parco nazionale Nam Et-Phou Louey. +
+@an-macaco
+>MAR|Un posto dove incontrarne: il parco nazionale Khenifra. +
+>DZA|Un posto dove incontrarne: il parco nazionale Chréa. +
+@an-lorisidi
+>VNM|Un posto dove incontrarne: il parco nazionale Núi Chúa. +
+>KHM|Un posto dove incontrarne: il parco nazionale Botum Sakor. +
+@an-gaur
+>IDN|Un posto dove incontrarne: il parco nazionale Ujung Kulon. +
+>LAO|Un posto dove incontrarne: il parco nazionale Nam Et-Phou Louey. +
+@an2-volpegrigia
+>PAN|Un posto dove incontrarne: il parco nazionale Soberanía. +
+@uc-cicogna
+>SRB|Un posto dove incontrarne: la riserva Zasavica. +
+>LBY|Un posto dove incontrarne: il parco nazionale El-Kouf. +
+>KAZ|Un posto dove incontrarne: il parco nazionale Sayram-Ugam. +
+>LVA|Un posto dove incontrarne: il parco Gaiziņkalns. +
+>GIN|Un posto dove incontrarne: il parco nazionale Badiar. +
+>BEN|Un posto dove incontrarne: il parco nazionale Pendjari. +
+@uc-upupa
+>ITA|Un posto dove incontrarne: il parco nazionale delle Dolomiti Bellunesi. +
+@uc-gru
+>DEU|Un posto dove incontrarne: il parco nazionale Müritz. +
+>LVA|Un posto dove incontrarne: la riserva Krustkalni. +
+@uc-martin
+>IDN|Un posto dove incontrarne: il parco nazionale Wakatobi. +
+@uc-aquilareale
+>ITA|Un posto dove incontrarne: il parco nazionale delle Dolomiti Bellunesi. +
+>RUS|Un posto dove incontrarne: il parco nazionale Saylyugemsky. +
+>SRB|Un posto dove incontrarne: la riserva Uvac. +
+>LBY|Un posto dove incontrarne: il parco nazionale El-Kouf. +
+>BIH|Un posto dove incontrarne: il parco nazionale Sutjeska. +
+>MKD|Un posto dove incontrarne: il parco nazionale Prespa. +
+>LBN|Un posto dove incontrarne: la riserva dei cedri dello Shuf. +
+>KOS|Un posto dove incontrarne: la riserva Oshlak. +
+@uc-segretario
+>ZAF|Un posto dove incontrarne: il parco nazionale Bontebok. +
+@uc-usignolo
+>ITA|Un posto dove incontrarne: la riserva Laurentino-Acqua Acetosa. +
+@uc-gazza
+>IND|Un posto dove incontrarne: il parco nazionale Sanjay Gandhi. +
+>THA|Un posto dove incontrarne: il parco nazionale Doi Luang. +
+@uc-guforeale
+>ITA|Un posto dove incontrarne: il parco nazionale delle Dolomiti Bellunesi. +
+>FRA|Un posto dove incontrarne: il parco nazionale Vanoise. +
+>POL|Un posto dove incontrarne: il parco nazionale Magura. +
+>TUR|Un posto dove incontrarne: il parco nazionale della valle Munzur. +
+>KAZ|Un posto dove incontrarne: il parco nazionale Karkaraly. +
+>PAK|Un posto dove incontrarne: il parco nazionale Kirthar. +
+@uc-fregata
+>COM|Un posto dove incontrarne: il parco nazionale Mohéli. +
+@uc-corvo
+>ITA|Un posto dove incontrarne: il parco nazionale delle Cinque Terre. +
+@uc-cigni
+>RUS|Un posto dove incontrarne: la riserva Nenets. +
+>ARG|Un posto dove incontrarne: il parco nazionale Nahuel Huapi. +
+>CHL|Un posto dove incontrarne: il parco nazionale Torres del Paine. +
+@uc-nibbio
+>MNG|Un posto dove incontrarne: il parco nazionale Hustai. +
+>UGA|Un posto dove incontrarne: il parco nazionale del monte Elgon. +
+@uc-gallocedrone
+>ITA|Un posto dove incontrarne: il parco nazionale delle Dolomiti Bellunesi. +
+>DEU|Un posto dove incontrarne: il parco nazionale Berchtesgaden. +
+>ALB|Un posto dove incontrarne: il parco nazionale Shebenik. +
+@uc-struzzo
+>SDN|Un posto dove incontrarne: il parco nazionale Dinder. +
+>CMR|Un posto dove incontrarne: il parco nazionale Waza. +
+@uc2-poiana
+>ITA|Un posto dove incontrarne: il parco Paneveggio-Pale di San Martino. +
+>LVA|Un posto dove incontrarne: la riserva Krustkalni. +
+@uc2-rigogolo
+>PAK|Un posto dove incontrarne: il parco nazionale delle colline Margalla. +
+@uc2-cocorite
+>BGD|Un posto dove incontrarne: la riserva Hail Haor. +
+@uc2-fetonti
+>BHS|Un posto dove incontrarne: la riserva Tilloo Cay. +
+>TON|Un posto dove incontrarne: il parco nazionale ʻEua. +
+>COM|Un posto dove incontrarne: il parco nazionale Mohéli. +
+@uc2-ghiandmarina
+>SRB|Un posto dove incontrarne: il parco nazionale Đerdap. +
+@uc2-tarabuso
+>ESP|Un posto dove incontrarne: il parco nazionale Doñana. +
+>SRB|Un posto dove incontrarne: la riserva Zasavica. +
+@uc2-capovaccaio
+>LBY|Un posto dove incontrarne: il parco nazionale El-Kouf. +
+@uc2-lodolaio
+>ESP|Un posto dove incontrarne: il parco Penyal d'Ifac. +
+@uc2-averla
+>ITA|Un posto dove incontrarne: il parco del Monviso. +
+@uc2-avocetta
+>RUS|Un posto dove incontrarne: la riserva Bogdo-Baskunchak. +
+@uc2-civetta
+>ITA|Un posto dove incontrarne: la riserva Laurentino-Acqua Acetosa. +
+>MNG|Un posto dove incontrarne: il parco nazionale Hustai. +
+@uc2-otarda
+>KAZ|Un posto dove incontrarne: il parco nazionale Sayram-Ugam. +
+>MNG|Un posto dove incontrarne: il parco nazionale Hustai. +
+@uc2-grifone
+>SRB|Un posto dove incontrarne: la riserva Uvac. +
+>GRC|Un posto dove incontrarne: il parco nazionale Vikos–Aoös. +
+@uc2-nocciolaia
+>IND|Un posto dove incontrarne: il parco nazionale Kazinag. +
+@uc2-edredone
+>RUS|Un posto dove incontrarne: la riserva Kandalaksha. +
+@uc2-merloacq
+>ITA|Un posto dove incontrarne: il parco Paneveggio-Pale di San Martino. +
+@uc2-gracchio
+>ITA|Un posto dove incontrarne: il parco del Monviso. +
+>GRC|Un posto dove incontrarne: il parco nazionale Vikos–Aoös. +
+@uc2-inseparabili
+>GHA|Un posto dove incontrarne: il parco nazionale Bia. +
+@uc2-picchionero
+>ITA|Un posto dove incontrarne: il parco nazionale delle Dolomiti Bellunesi. +
+>JPN|Un posto dove incontrarne: il parco nazionale Shikotsu-Tōya. +
+@uc2-picchiorosso
+>ITA|Un posto dove incontrarne: il parco delle Dolomiti d'Ampezzo. +
+@uc2-pappcenerino
+>GHA|Un posto dove incontrarne: il parco nazionale Kakum. +
+>BDI|Un posto dove incontrarne: il parco nazionale Kibira. +
+@uc2-pernicebianca
+>ITA|Un posto dove incontrarne: il parco nazionale delle Dolomiti Bellunesi. +
+@uc2-maina
+>THA|Un posto dove incontrarne: il parco nazionale Sirinat. +
