@@ -53,6 +53,9 @@ const PREMI=[[69,74],[69,74,78],[69,74,78,81],[69,74,78,81,86],[62,69,74,78,81,8
 export const rarita=se((t,l)=>{if(l==null){nota(f(57),t,.5,.12,{tipo:'triangle',fino:f(54),taglio:900});nota(f(53),t+.22,.9,.13,{tipo:'triangle',fino:f(48),taglio:800,eco:.6});return}
  const v=PREMI[l],p=l==4?.075:.085;v.forEach((n,i)=>vetro(f(n),t+i*p,.115,.9+l*.2,(i/v.length-.5)*.7));const q=t+v.length*p;if(l>=2)for(const n of[62,66,69,...(l>2?[74]:[]),...(l>3?[78,81]:[])])nota(f(n),q,1.4+l*.35,.036,{tipo:'triangle',eco:.8,attacco:.03,taglio:2400});
  if(l>=3)vento(t,1.3,.05,[900,5200,7500],{picco:.7,verso:.5,dove:-.5});if(l==4)for(let i=0;i<14;i++)vetro(f(SCALA[5+Math.floor(Math.random()*6)]+12),q+.15+i*.085,.022,.7,Math.random()*1.6-.8)});
+// la suspense prima del risultato: il battito, poi un gradino per ogni rarita' che si accende
+export const battito=se((t,k)=>{for(const[d,v]of[[0,.34],[.15,.22]])nota(118+k*8,t+d,.20,v,{tipo:'triangle',fino:58,eco:.25,attacco:.004,taglio:700})});
+export const gradino=se((t,k)=>{vetro(f([62,66,69,74,78][k]),t,.09+k*.008,.8,(k-2)*.15);nota(f([50,54,57,62,66][k]),t,.6,.07,{tipo:'triangle',eco:.5,taglio:1200})});
 // l'energia che entra nel serbatoio: una scala che sale
 export const goccia=se((t,k)=>vetro(f(SCALA[Math.min(10,3+k)]),t,.05,.5,.1));
 export const risposta=se((t,giusta)=>giusta?(vetro(f(78),t,.09,.7),vetro(f(86),t+.09,.085,.9)):nota(f(60),t,.35,.12,{tipo:'triangle',eco:.4,taglio:1200}));

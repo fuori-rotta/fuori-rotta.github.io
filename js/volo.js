@@ -1,12 +1,12 @@
 // Il volo del razzo in prospettiva: la telecamera segue il razzo, i mondi si avvicinano e scorrono di lato.
 // Misure: x = posizione sul percorso (5,5 = a meta' tra la quinta e la sesta tappa); le tappe stanno a distanza 1 l'una dall'altra lungo la profondita'.
-import*as S from'./suoni.js?v=103';
-import{ANELLI}from'../dati/anelli.js?v=103';
+import*as S from'./suoni.js?v=104';
+import{ANELLI}from'../dati/anelli.js?v=104';
 const Q=new URL(import.meta.url).search;
 // sciame di sassi sempre uguale: [immagine, x, y, z, raggio, rotazione]; al centro resta libera la strada del razzo
 const sciame=(n,seme,imm,rag)=>{let k=seme;const c=()=>(k=(k*16807)%2147483647)/2147483647;return Array.from({length:n},(_,i)=>{const l=i%2?1:-1;return[imm[i%imm.length],l*(.13+c()*.55),-.06+c()*.42,-.5+c()*1.0,rag*(.35+c()*1.1),c()*6.28]})};
 // x, y: quanto sta di lato e sotto il punto di fuga; r: raggio; aria: colore dell'atmosfera; asse: inclinazione; anello: [interno, esterno, apertura, forza]
-const GALASSIE=[['gal-girandola',.235,.045,.200,.03],['gal-vortice',.005,-.105,.110,-.04],['gal-occhio',.400,-.150,.085,.03],['gal-sombrero',.420,.225,.075,-.02],['gal-antenne',.120,-.215,.070,.05]],CITTA=[12,78,112,-85];
+const CITTA=[12,78,112,-85];
 const PROVA=/[?&]serbatoio/.test(location.search); // viaggio unico e scena di Hubble in prova
 const MONDI={
  terra:{t:'terra',aria:[.36,.66,1],forza:1,giro:.018,da:1.1,asse:.2},
@@ -35,7 +35,7 @@ const MONDI={
  confine:{t:'profondo',tipo:'luce',x:0,y:.10,r:.46,h:.0001},
  // fermate dei decolli, vicino alla Terra: gli aerei sono anche la prima tappa del giorno, Hubble e satelliti no
  aerei:{t:'aereo',tipo:'foto',alta:1,x:-.2,y:.15,r:.12,h:.11,ang:-.5},
- hubble:{t:'hubble',altre:PROVA?['hubble-aperto','notte','profondo',...GALASSIE.map(g=>g[0])]:[],tipo:'foto',alta:1,x:-.21,y:.15,r:.16,h:.125,ang:.1},
+ hubble:{t:'hubble',altre:PROVA?['hubble-aperto','notte']:[],tipo:'foto',alta:1,x:-.21,y:.15,r:.16,h:.125,ang:.1},
  satellite:{t:'satellite',altre:['sat-petali','sat-ala','sat-fiore','sat-file'],tipo:'foto',alta:1,x:.21,y:.15,r:.18,h:.09,ang:-.1}};
 // Le grandezze (richiesta di Massimo: giuste tra loro). Il Sole e' 109 volte la Terra: a misura vera non si vedrebbe altro.
 // Una legge sola per tutti, (raggio / raggio del Sole) alla 0,2: chi e' piu' grande si vede sempre piu' grande, solo con meno distacco. Il disco del Sole vale 1
@@ -136,12 +136,11 @@ scia:[VR,TESTA+`in vec2 p;out vec4 o;uniform vec2 uI;uniform float uF,uT;${RUMOR
 void main(){vec2 q=vec2(p.x*uI.x-p.y*uI.y,p.x*uI.y+p.y*uI.x);float y=-q.y;if(y<.09||y>1.)discard;float w=.008+.022*y,x=abs(abs(q.x)-.043*(1.-y*.55))/w,a=exp(-x*x*1.6)*smoothstep(.09,.16,y)*smoothstep(1.,.35,y)*(.65+.6*(g(vec2(q.x*30.,(q.y-uT)*22.))-.3))*uF;o=vec4(vec3(1.)*a,a);}`],
 // il segnale di un satellite: archi sottili che scendono verso la Terra dentro un fascio che si allarga. uI = direzione, uT = tempo
 segnale:[VR,TESTA+`in vec2 p;out vec4 o;uniform vec2 uI;uniform float uF,uT,uB;void main(){vec2 q=vec2(p.x*uI.x+p.y*uI.y,p.y*uI.x-p.x*uI.y);float y=q.x*.5+.5,r=length(vec2(y,q.y*.5)),l=abs(q.y*.5)/max(y*.13+.004,.001),k=fract(r*uB-uT),w=smoothstep(.17,.04,abs(k-.5))*smoothstep(1.,.55,l);float a=(w*.50+.06*smoothstep(1.,.2,l))*smoothstep(.03,.14,r)*smoothstep(1.,.80,r)*uF;o=vec4(vec3(.50,.84,1.)*a,0.);}`],
-sguardo:[VR,TESTA+`in vec2 p;out vec4 o;uniform vec2 uI;uniform float uF;void main(){vec2 q=vec2(p.x*uI.x+p.y*uI.y,p.y*uI.x-p.x*uI.y);float y=q.x*.5+.5,l=abs(q.y*.5)/max(.045+y*.36,.001);float a=smoothstep(1.,.0,l)*smoothstep(0.,.05,y)*smoothstep(1.,.25,y)*uF;o=vec4(vec3(.42,.62,1.)*a,0.);}`],
 sbuffo:[VR,TESTA+`in vec2 p;out vec4 o;uniform float uF,uT;${RUMORE}
 void main(){float n=nube(p*1.7+uT),r=length(p),a=smoothstep(.95,.15,r+(n-.5)*.9)*uF;float l=smoothstep(-.6,.7,dot(p,vec2(-.7,.6))+(n-.5)*1.4);o=vec4(mix(vec3(.20,.27,.40),vec3(.74,.80,.88),l)*a,a);}`]};
 // da dove viene la luce del sole: di giorno, e quando il razzo passa sopra il lato notte
 const SOLE=[-.60,.52,.61],NOTTE=[-.35,-.55,-.76],verso=(a,b,k)=>{const v=a.map((x,i)=>x+(b[i]-x)*k),n=Math.hypot(...v);return v.map(x=>x/n)};
-// le galassie davanti a Hubble (foto sue): posto e grandezza rispetto al punto di fuga. CITTA = longitudini con tante luci
+// CITTA = longitudini con tante luci
 // i satelliti in fila sulla loro orbita: posto e grandezza di ognuno, dal piu' lontano al piu' vicino
 const FILA=[[-.283,.152,.034,.15,'sat-file'],[-.262,.045,.042,-.2,'sat-fiore'],[-.150,-.030,.056,.1,'sat-ala'],[.005,-.050,.070,-.12,'sat-petali'],[.170,.100,.125,-.1,'satellite']];
 let lascia=null,gl,C,G,tex={},foto={},turno=0,rotto=false;
@@ -237,10 +236,7 @@ export async function vola({V,tappe,da,fine,testo,area,arrivato,subito,durata,la
   const via=terrestre,vk=via?liscia(1.95,2.92,cam):0,RT=via?Math.exp(mix(Math.log(M*1.0),Math.log(M*.21),vk))*(cam>3?Math.exp((3-cam)*.9):1):R0,XT=via?mix(xT,Math.max(RT*1.12,vx-M*.34*largo),vk):xT,YT=via?mix(yT,vy+ah*.60,vk)+Math.max(0,cam-3)*ah*.7:yT,kT=via?liscia(1.95,2.3,cam):0;
   const hub=PROVA&&terrestre,kN=hub?liscia(1.12,1.82,cam)*(1-liscia(2.08,2.6,cam)):0,kP=hub?liscia(1.05,1.95,cam):0;
   const tx=mix(mix(xT,vx-M*.06,kP),XT,kT),ty=mix(yT,YT,kT),tr=mix(R0,RT,kT);
-  if(hub){const G=liscia(1.40,1.96,cam)*(1-liscia(2.03,2.35,cam)); // il cielo si riempie di galassie
-   if(G>.004){const luce=(n,x,y,r,an,F)=>{if(!tex[n])return;const u=usa('luce');gl.bindTexture(gl.TEXTURE_2D,tex[n]);gl.uniform2f(u.uI,Math.cos(an),Math.sin(an));gl.uniform1f(u.uF,F);riq(u,vx+x*M*largo,vy+y*M,r*M,r*M,d)},z=.72+.28*G+Math.max(0,cam-2)*.8;
-    luce('profondo',.17,.02,.52*z,.3,G);GALASSIE.forEach(([n,x,y,r,g],j)=>luce(n,.1+(x-.1)*z,.05+(y-.05)*z,r*z,s*g,liscia(j*.10,.55+j*.11,G)))}
-   const lo=lonT??=lancio?lancio.mondo.lon:(terra.da+s*terra.giro)/RAD,di=CITTA.map(c=>(c-lo+540)%360-180).reduce((a,b)=>Math.abs(b)<Math.abs(a)?b:a);
+  if(hub){const lo=lonT??=lancio?lancio.mondo.lon:(terra.da+s*terra.giro)/RAD,di=CITTA.map(c=>(c-lo+540)%360-180).reduce((a,b)=>Math.abs(b)<Math.abs(a)?b:a);
    mondo({...terra,da:terra.da+di*RAD*kP,china:.16*kP,luce:verso(SOLE,NOTTE,kN),notte:Math.max(.001,kN)},tx,ty,tr)}
   else mondo(terra,tx,ty,tr);
   const dentro=(X,Y,R)=>X+R>0&&X-R<W&&Y+R>0&&Y-R<H,sprite=(n,X,Y,R,an,al,c)=>{if(!tex[n]||!dentro(X,Y,R*1.2))return;const u=usa('foto');gl.bindTexture(gl.TEXTURE_2D,tex[n]);gl.uniform4f(u.uI,Math.cos(an),Math.sin(an),al,1.2);gl.uniform3fv(u.uC,c);riq(u,X,Y,R*1.2,R*1.2,d)};
@@ -256,9 +252,7 @@ export async function vola({V,tappe,da,fine,testo,area,arrivato,subito,durata,la
    if(via&&tappe[i].id=='satellite'){const F=liscia(.92,.60,z)*liscia(.30,.5,z),pos=FILA.map(([x,y,r,a,n],j)=>[vx+x*f*largo,vy+y*f+Math.sin(s*.7+j*2)*M*.004,r*f*(hub?liscia(1.5,1.08,z):liscia(2.6,1.9,z)),a+Math.sin(s*.25+j)*.05,n]);
     if(F>0)pos.forEach(([x,y,r],j)=>{const dx=tx-x,dy=ty-y,n=Math.hypot(dx,dy),l=n-tr*.96;if(l<20)return;const u=usa('segnale');gl.uniform2f(u.uI,dx/n,-dy/n);gl.uniform1f(u.uF,F*(.55+.1*j));gl.uniform1f(u.uT,s*.55+j*.37);gl.uniform1f(u.uB,l/(M*.085));riq(u,x+dx/n*l/2,y+dy/n*l/2,l/2,l/2,d)});
     pos.forEach(([x,y,r,a,n])=>sprite(n,x,y,r,a,1,[1,1,1.02]))}
-   else if(hub&&tappe[i].id=='hubble'){const an=Math.sin(s*.25)*.04,r=.108*f*liscia(2.6,1.9,z),F=liscia(1.05,.58,z)*liscia(.30,.5,z);
-    if(F>0){const u=usa('sguardo'),l=M*.62,g=-.62+an,x0=X+r*.50,y0=Y-r*.52;gl.uniform2f(u.uI,Math.cos(g),-Math.sin(g));gl.uniform1f(u.uF,F*.36);riq(u,x0+Math.cos(g)*l/2,y0+Math.sin(g)*l/2,l/2,l/2,d)}
-    sprite('hubble-aperto',X,Y,r,an,1,[1,1.02,1.06])}
+   else if(hub&&tappe[i].id=='hubble'){const an=Math.sin(s*.25)*.04,r=.108*f*liscia(2.6,1.9,z);sprite('hubble-aperto',X,Y,r,an,1,[1,1.02,1.06])}
    else if(o.tipo=='foto')sprite(o.t,X,Y,R,o.ang+Math.sin(s*.25)*.05,o.alta,[1,1,1.02]);
    else if(o.tipo=='luce'){if(tex[o.t]){const u=usa('luce'),an=Math.sin(s*.08)*.06;gl.bindTexture(gl.TEXTURE_2D,tex[o.t]);gl.uniform2f(u.uI,Math.cos(an),Math.sin(an));gl.uniform1f(u.uF,vic*liscia(2.6,1.7,z));riq(u,X,Y,R,R,d)}}
    else if(o.tipo=='stella'){const u=usa('stella');gl.uniform3fv(u.uC,o.c);gl.uniform1f(u.uK,o.nucleo||.26);gl.uniform1f(u.uT,s%1000);gl.uniform1f(u.uE,o.lente||0);gl.uniform1f(u.uF,vic);riq(u,X,Y,R,R,d)}
