@@ -1,7 +1,7 @@
 // Il volo del giorno: i punti della sfida decidono fin dove arriva il razzo. Ogni giorno si riparte dalla Terra.
-import*as Volo from'./volo.js?v=98';
-import{SISTEMA,CIELO}from'../dati/tappe.js?v=98';
-import{RACCONTI,TIPI}from'../dati/racconti.js?v=98';
+import*as Volo from'./volo.js?v=99';
+import{SISTEMA,CIELO}from'../dati/tappe.js?v=99';
+import{RACCONTI,TIPI}from'../dati/racconti.js?v=99';
 const AL=9.461e12; // un anno luce in km
 // tutte le tappe: nome, "hai superato...", "sei arrivato...", distanza dalla Terra in km (per i pianeti: circa la più breve possibile), che posto è
 const POSTI={
@@ -93,7 +93,7 @@ const disegno=d=>`<svg viewBox="-4 -4 108 108" fill="none" stroke="${C}" stroke-
 const FOGLIO=['terra',...Object.keys(POSTI).slice(1)];
 // --g = quanto e' grande rispetto agli altri (taglia in volo.js); lo usano gli elenchi, non le medaglie
 export const misurata=(r,k)=>{const g=Volo.taglia(r,k);return g?`--g:${g.toFixed(3)};`:''};
-export const icona=id=>{if(id=='aerei')return'<i class="ritratto" style="--g:.32;background:url(img/volo/aereo.webp?v=98) center/contain no-repeat"></i>';const k=FOGLIO.indexOf(/^rampa|^casa/.test(id)?'terra':id);if(k>=0&&!/^(lente|proxima|kuiper)$/.test(id))return`<i class="ritratto" style="${misurata(FOGLIO[k])}background-position:${k%6*20}% ${(k/6|0)*100/3}%"></i>`;const t=/^([sc]\d|lente$|proxima$|kuiper$)/.test(id)&&tutte.find(t=>t.id==id);return t?`<i class="ritratto${t.r[0]=='c'?' luce':''}" style="${misurata(t.r,t.k)}background:url(img/${t.r}.webp?v=98) center/100%"></i>`:disegno(DISI[id])};
+export const icona=id=>{if(id=='aerei')return'<i class="ritratto" style="--g:.32;background:url(img/volo/aereo.webp?v=99) center/contain no-repeat"></i>';const k=FOGLIO.indexOf(/^rampa|^casa/.test(id)?'terra':id);if(k>=0&&!/^(lente|proxima|kuiper)$/.test(id))return`<i class="ritratto" style="${misurata(FOGLIO[k])}background-position:${k%6*20}% ${(k/6|0)*100/3}%"></i>`;const t=/^([sc]\d|lente$|proxima$|kuiper$)/.test(id)&&tutte.find(t=>t.id==id);return t?`<i class="ritratto${t.r[0]=='c'?' luce':''}" style="${misurata(t.r,t.k)}background:url(img/${t.r}.webp?v=99) center/100%"></i>`:disegno(DISI[id])};
 
 // --- il volo: la scena e' in volo.js, qui si dice solo da dove a dove ---
 const cielo=()=>document.getElementById('volo'),scritta=km=>x=>misura(km(x),3);

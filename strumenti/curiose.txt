@@ -25399,7 +25399,7 @@
 >AUS|L'attacco dei cloni e La vendetta dei Sith sono stati girati soprattutto in uno studio di Sydney.
 >PRT|Le coste ripide di Madera si vedono nella serie The Acolyte.
 >ISR|La fortezza di Masada, su una rocca nel deserto, è diventata una parte del pianeta Jedha, nel film Rogue One.
-@cs-missione|schermo|t|dove passa un film di Mission: Impossible|Conta dove è ambientata una scena, oppure dove è stata girata.|Tom Cruise ha fatto da solo quasi tutte le scene pericolose, dal 1996 al 2025.|USA GBR CZE *UKR AUS ESP DEU ITA VAT CHN HUN RUS ARE IND CAN MAR AUT *MYS *CUB *BLR FRA NOR NZL *MCO NLD *YEM ZAF *MLT|Wikipedia, voci degli otto film
+@cs-missione|schermo|t|dove è stata girata o ambientata una scena di Mission: Impossible|Contano tutti e otto i film.|Tom Cruise ha fatto da solo quasi tutte le scene pericolose, dal 1996 al 2025.|USA GBR CZE *UKR AUS ESP DEU ITA VAT CHN HUN RUS ARE IND CAN MAR AUT *MYS *CUB *BLR FRA NOR NZL *MCO NLD *YEM ZAF *MLT|Wikipedia, voci degli otto film
 >USA|Nello Utah Tom Cruise si arrampica a mani nude su una parete a picco: è l'inizio del secondo Mission: Impossible.
 >GBR|Correndo sui tetti di Londra Tom Cruise si ruppe una caviglia, e arrivò zoppicando fino alla fine della scena. Nel film si vede.
 >CZE|Il primo Mission: Impossible, del 1996, comincia a Praga: sul Ponte Carlo la squadra di Ethan Hunt viene eliminata in una notte.
@@ -25428,7 +25428,7 @@
 >YEM|In Dead Reckoning una tempesta di sabbia copre una sparatoria nel deserto dello Yemen. Il film però fu girato ad Abu Dhabi.
 >ZAF|Il duello su due aerei a elica dell'ultimo film, con Tom Cruise aggrappato all'ala, è stato girato in Sudafrica.
 >MLT|Alcune scene dell'ultimo Mission: Impossible, uscito nel 2025, sono state girate a Malta, nella capitale La Valletta.
-@cs-indiana|schermo|t|dove passa un film di Indiana Jones|Conta dove è ambientata una scena, oppure dove è stata girata.|Indiana era il nome del cane di George Lucas, che ha inventato il personaggio.|USA *PER *NPL EGY CHN IND ITA AUT DEU TUR PRT GBR GRC MAR TUN FRA JOR ESP *LKA BRA ARG|Wikipedia, voci dei cinque film
+@cs-indiana|schermo|t|dove è stata girata o ambientata una scena di Indiana Jones|Contano tutti e cinque i film.|Indiana era il nome del cane di George Lucas, che ha inventato il personaggio.|USA *PER *NPL EGY CHN IND ITA AUT DEU TUR PRT GBR GRC MAR TUN FRA JOR ESP *LKA BRA ARG|Wikipedia, voci dei cinque film
 >USA|Indiana Jones insegna archeologia in un'università americana. Il suo nome vero è Henry: Indiana era il cane di famiglia.
 >PER|L'inizio più famoso del cinema: Indiana Jones ruba un idolo d'oro in Perù e scappa da una palla di pietra gigante.
 >NPL|In Nepal Indiana Jones ritrova Marion, che gestisce una locanda tra le nevi e batte tutti a chi beve di più.
@@ -25463,7 +25463,7 @@
 >USA|Il treno di Phileas Fogg supera bisonti, un ponte che crolla e un attacco dei Sioux. Poi, con la neve, avanti su una slitta a vela.
 >IRL|Phileas Fogg ha finito il carbone e brucia la nave pezzo per pezzo. Sbarca in Irlanda e guadagna mezza giornata.
 <NLD|Phileas Fogg voleva accompagnare Aouda da un parente in Olanda. Non ci andarono mai: si sposarono a Londra.
-@cs-fast|schermo|r|dove passa un film di Fast and Furious|Conta dove è ambientata una scena, oppure dove è stata girata.|Il primo film, del 2001, parlava di corse a Los Angeles. Poi sono arrivati carri armati, sottomarini e perfino lo spazio.|USA *JPN MEX *DOM *PAN BRA MCO ESP GBR RUS DEU ARE *AZE CUB ISL *GEO THA ITA PRT *VAT|Wikipedia, voci dei film
+@cs-fast|schermo|r|dove è stata girata o ambientata una scena di Fast and Furious|Contano tutti i film della serie.|Il primo film, del 2001, parlava di corse a Los Angeles. Poi sono arrivati carri armati, sottomarini e perfino lo spazio.|USA *JPN MEX *DOM *PAN BRA MCO ESP GBR RUS DEU ARE *AZE CUB ISL *GEO THA ITA PRT *VAT|Wikipedia, voci dei film
 >USA|Tutto comincia a Los Angeles, con le corse di strada di notte. L'idea del primo Fast and Furious venne da un articolo di giornale.
 >JPN|Tokyo Drift ha fatto scoprire al mondo il drift, la guida di traverso: è nata davvero qui, sulle strade di montagna.
 >MEX|Nel quarto Fast and Furious le auto passano dal Messico agli Stati Uniti a tutta velocità, dentro una galleria nella montagna.
@@ -26265,7 +26265,7 @@
 >CHN|In Hitman 3 l'Agente 47 cammina sotto la pioggia di Chongqing. Sotto le strade buie c'è un laboratorio modernissimo.
 >ARG|In Hitman 3 l'Agente 47 va a un ricevimento in un vigneto di Mendoza. Gli autori all'inizio pensavano a una serata di tango a Buenos Aires.
 >ROU|Hitman 3 finisce su un treno in mezzo ai Carpazi. In Romania c'è anche il sanatorio da cui l'Agente 47 scappò nel primo gioco.
-@gm-uncharted|giochi|r|dove porta un videogioco di Uncharted|Valgono i luoghi veri di tutta la serie.|In Uncharted Nathan Drake, lontano parente (dice lui) del pirata Francis Drake, cerca tesori in tutto il mondo.|*PAN TUR *NPL CHN IDN MYS GBR FRA COL *SYR *YEM ITA *MDG IND *BRN USA|Wikipedia, Uncharted
+@gm-uncharted|giochi|r|dove è ambientata una parte di Uncharted, il videogioco|Valgono i luoghi veri di tutta la serie.|In Uncharted Nathan Drake, lontano parente (dice lui) del pirata Francis Drake, cerca tesori in tutto il mondo.|*PAN TUR *NPL CHN IDN MYS GBR FRA COL *SYR *YEM ITA *MDG IND *BRN USA|Wikipedia, Uncharted
 >PAN|Il primo Uncharted comincia al largo di Panama, con una bara in fondo al mare. Dentro non c'è nessuno: solo un diario.
 >TUR|In Uncharted 2 Nathan Drake ruba una lampada in un museo di Istanbul. Dentro c'è una mappa della flotta di Marco Polo, e un complice lo tradisce.
 >NPL|In Uncharted 2 Nathan Drake si arrampica su un albergo del Nepal, in piena guerra civile, per trovare un tempio.
@@ -28416,7 +28416,7 @@
 >TWN|A Taiwan c'è l'usanza di far volare gli aquiloni il nono giorno del nono mese, in autunno: portano via la sfortuna.
 <ITA|Da noi c'è un grande festival, a Cervia, ma è nato solo nel 1981.
 <DNK|Lì, sull'isola di Fanø, gli aquiloni volano sulla spiaggia, ma è un raduno moderno.
-@gm-tombraider|giochi|r|dove porta un'avventura di Lara Croft|Contano i videogiochi di Tomb Raider e i film.|Lara Croft è nata in uno studio di Derby, in Inghilterra, nel 1996. All'inizio doveva chiamarsi Laura Cruz.|GBR EGY PER GRC CHN ITA IND USA KHM MEX JPN *RUS *FRA *CZE *IDN *BOL *GHA *KAZ *NPL *THA *SYR *IRL *KEN *TZA|Wikipedia, Tomb Raider, voci dei singoli giochi
+@gm-tombraider|giochi|r|dove è stata girata o ambientata un'avventura di Lara Croft|Contano i videogiochi di Tomb Raider e i film.|Lara Croft è nata in uno studio di Derby, in Inghilterra, nel 1996. All'inizio doveva chiamarsi Laura Cruz.|GBR EGY PER GRC CHN ITA IND USA KHM MEX JPN *RUS *FRA *CZE *IDN *BOL *GHA *KAZ *NPL *THA *SYR *IRL *KEN *TZA|Wikipedia, Tomb Raider, voci dei singoli giochi
 >GBR|Lara Croft vive in una grande villa inglese, con un maggiordomo. In Tomb Raider II i giocatori lo chiudevano nella cella frigorifera.
 >EGY|In "The Last Revelation" Lara Croft gira quasi tutto l'Egitto. Alla fine una piramide le crolla addosso, e sembra morta.
 >PER|La prima tomba di Lara Croft è in Perù, sulle Ande. Lì, nel 1996, spuntò un tirannosauro, e tutti saltarono sulla sedia.
@@ -28655,7 +28655,7 @@
 >KAZ|Tornando dal viaggio in Siberia, nel 1829, Humboldt passò da Semipalatinsk, oggi Semej, in Kazakistan.
 <BRA|Humboldt arrivò con la canoa fino al confine del Brasile, ma non ci entrò.
 <CHN|Nel 1829 Humboldt arrivò fino a un posto di guardia cinese, al confine con la Siberia, e tornò indietro.
-@cs-bourne|schermo|r|dove passa un film di Jason Bourne|Contano tutti e cinque i film, dal 2002 al 2016.|È una spia che ha perso la memoria. Matt Damon la interpreta in quattro film su cinque.|FRA CHE ITA USA DEU RUS GBR ESP GRC IND MAR *PHL *KOR *ISL *LBN|Wikipedia, voci dei film di Jason Bourne
+@cs-bourne|schermo|r|dove è stata girata o ambientata una scena di Jason Bourne|Contano tutti e cinque i film, dal 2002 al 2016.|È una spia che ha perso la memoria. Matt Damon la interpreta in quattro film su cinque.|FRA CHE ITA USA DEU RUS GBR ESP GRC IND MAR *PHL *KOR *ISL *LBN|Wikipedia, voci dei film di Jason Bourne
 >FRA|A Parigi Jason Bourne cerca la sua vecchia casa, nel primo film. L'incontro con il capo che gli dà la caccia è sul Pont Neuf.
 >CHE|A Zurigo Jason Bourne apre una cassetta di sicurezza in banca. Dentro trova soldi, una pistola e passaporti con nomi diversi.
 >ITA|Nel primo film sono dei pescatori italiani a tirare Jason Bourne fuori dal mare. Nel secondo si fa prendere apposta a Napoli.
@@ -29801,7 +29801,7 @@
 >FRA|In Guadalupa, isola francese dei Caraibi, una baia tra le scogliere si chiama Porte d'Enfer. Lì vicino abitava, si dice, una donna che fece un patto con il diavolo.
 <BGR|C'è la Gola del Diavolo, una grotta con una cascata dentro. Quello che il fiume ci porta non esce più.
 <GBR|Vicino a Darlington ci sono due stagni chiamati Calderoni dell'inferno. Nacquero nel 1179, quando il terreno sprofondò.
-@cs-carmen|schermo|t|dove porta la serie di Carmen Sandiego, la ladra vestita di rosso|Conta la serie a cartoni animati di Netflix.|È una ladra che deruba solo i ladri. È nata nel 1985 in un videogioco che faceva imparare la geografia.|FRA IDN NLD AUS IND USA BRA JPN ITA RUS GBR CHN EGY MEX DEU ESP *MAR *ECU *CHE *CZE *GRC *ARE *NZL *SWE *BWA *ARG *ISL *SGP *NOR *TUR *AUT|Wikipedia (Carmen Sandiego, serie TV 2019-2021)
+@cs-carmen|schermo|t|dove è ambientata una scena di Carmen Sandiego, la ladra vestita di rosso|Conta la serie a cartoni animati di Netflix.|È una ladra che deruba solo i ladri. È nata nel 1985 in un videogioco che faceva imparare la geografia.|FRA IDN NLD AUS IND USA BRA JPN ITA RUS GBR CHN EGY MEX DEU ESP *MAR *ECU *CHE *CZE *GRC *ARE *NZL *SWE *BWA *ARG *ISL *SGP *NOR *TUR *AUT|Wikipedia (Carmen Sandiego, serie TV 2019-2021)
 >FRA|Carmen ruba nella villa di una contessa a Poitiers. Poi scappa in treno fino a Parigi, con la polizia alle calcagna.
 >IDN|A Giava c'è un laboratorio segreto. I ladri vogliono distruggere il riso con un fungo, per poi vendere il loro riso finto.
 >NLD|Ad Amsterdam la contessa Cleo scambia i quadri veri con copie perfette. Per attirarla, Carmen ruba un Vermeer.
