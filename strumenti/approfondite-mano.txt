@@ -3433,3 +3433,1931 @@
 >NZL|Vive sui laghi e fa il nido qui.
 @uc2-fetonti
 >QAT|Fanno il nido sull'isola di Halul.
+@an-leone
+>COD|Il posto con più segnalazioni si trova nel nord-est, verso il Sud Sudan. +
+>SEN|Il posto con più segnalazioni si trova nel sud-est, la regione del parco Niokolo-Koba. +
+>SOM|Le segnalazioni arrivano da più zone, per esempio nel nord, sugli altopiani. +
+>BFA|Le segnalazioni si concentrano nell'est, la zona dei grandi parchi. +
+>MOZ|Le segnalazioni si concentrano nella regione del parco di Gorongosa. +
+>NER|Il posto con più segnalazioni si trova nell'ovest, lungo il fiume Niger. +
+>ZMB|Le segnalazioni arrivano da più zone, per esempio nell'est, vicino alla valle del Luangwa. +
+>MWI|Il posto con più segnalazioni si trova nel sud, attorno al parco di Liwonde. +
+@an-elefante
+>BFA|Il posto con più segnalazioni si trova nell'est, la zona dei grandi parchi. +
+>RWA|Il posto con più segnalazioni si trova nell'est, la zona del parco dell'Akagera. +
+>MLI|Le segnalazioni registrate sono pochissime, per esempio nel delta interno del Niger. +
+>LBR|Una delle zone con più segnalazioni si trova nelle foreste del sud-est. +
+>MOZ|Il posto con più segnalazioni si trova nella regione del parco di Gorongosa. +
+>NER|Le segnalazioni si concentrano nell'ovest, lungo il fiume Niger. +
+>GNQ|Le segnalazioni si concentrano nelle foreste della terraferma. +
+>GNB|Il posto con più segnalazioni si trova nelle foreste del sud. +
+@an-leopardo
+>CHN|Una delle zone con più segnalazioni si trova nel Sichuan. +
+>EGY|Il posto con più segnalazioni si trova lungo il Mar Rosso. +
+>ERI|Le segnalazioni si concentrano lungo il Mar Rosso. +
+>IRQ|Le segnalazioni registrate sono pochissime, per esempio tra i monti del Kurdistan. +
+>SOM|Una delle zone con più segnalazioni si trova nel sud, lungo il fiume Giuba. +
+>BFA|Il posto con più segnalazioni si trova nell'est, la zona dei grandi parchi. +
+>CIV|Le segnalazioni si concentrano nelle montagne dell'ovest. +
+>RWA|Le segnalazioni si concentrano nell'est, la zona del parco dell'Akagera. +
+>KHM|Il posto con più segnalazioni si trova nelle foreste del nord. +
+>MLI|Le segnalazioni registrate sono pochissime, per esempio nell'ovest, verso il Senegal. +
+>SLE|Le segnalazioni arrivano da più zone, per esempio nel nord del paese. +
+>SWZ|Le segnalazioni registrate sono pochissime, per esempio sulle montagne del nord. +
+>MOZ|Una delle zone con più segnalazioni si trova nel sud, nella provincia di Gaza. +
+>NER|Le segnalazioni si concentrano nell'ovest, lungo il fiume Niger. +
+>COG|Il posto con più segnalazioni si trova nelle foreste del nord-ovest. +
+>BEN|Il posto con più segnalazioni si trova nel nord-ovest, la zona del parco Pendjari. +
+>SAU|È il leopardo arabo, il più piccolo di tutti: ne restano pochissimi, nell'ovest. In due secoli il suo territorio si è ridotto di circa il 90 per cento.
+>ARM|È il leopardo persiano, rarissimo e protetto dalla legge dal 1972. +
+>AZE|È il leopardo persiano, protetto dal 1969: il suo rifugio sono i monti Talysh, al confine con l'Iran.
+>YEM|È il leopardo arabo, il più piccolo di tutti. Una delle zone dove si cerca di salvarlo è la riserva di Hawf, all'estremo est del paese.
+@an-giaguaro
+>SUR|Le segnalazioni arrivano da più zone, per esempio nella grande foresta dell'interno. +
+>GUY|Le segnalazioni si concentrano nelle savane del Rupununi, a sud. +
+>GTM|Il posto con più segnalazioni si trova nella foresta del Petén, quella dei templi maya. +
+>NIC|Le segnalazioni arrivano da più zone, per esempio lungo il fiume San Juan. +
+@an-puma
+>PRY|Le segnalazioni arrivano da più zone, per esempio nel Chaco, la grande pianura secca. +
+>SUR|Una delle zone con più segnalazioni si trova nella grande foresta dell'interno. +
+>SLV|Le segnalazioni registrate sono pochissime, per esempio nell'est, attorno a San Miguel. +
+>GUY|Una delle zone con più segnalazioni si trova nelle foreste vicino alle cascate Kaieteur. +
+>GTM|Le segnalazioni si concentrano nella foresta del Petén, quella dei templi maya. +
+>HND|Le segnalazioni si concentrano attorno a Tegucigalpa. +
+@an-ghepardo
+>AGO|Le segnalazioni arrivano da più zone, per esempio nel sud-est, la zona più selvaggia. +
+>UGA|Le segnalazioni si concentrano nelle savane del nord-est. +
+>MOZ|Le segnalazioni arrivano da più zone, per esempio nell'ovest, lungo lo Zambesi. +
+>NER|Il posto con più segnalazioni si trova nell'ovest, lungo il fiume Niger. +
+>BFA|Una ventina di ghepardi vive tra i grandi parchi al confine con il Benin e il Niger: sono tra gli ultimi dell'Africa occidentale. +
+>MLI|È il rarissimo ghepardo del Sahara: vive nell'Adrar degli Ifoghas, un massiccio nel deserto al confine con l'Algeria.
+>SWZ|Era scomparso: nel 1997 tre ghepardi sono stati riportati nel parco di Hlane. +
+@an-ippopotamo
+>SEN|Il posto con più segnalazioni si trova nel sud-est, la regione del parco Niokolo-Koba. +
+>RWA|Il posto con più segnalazioni si trova nell'est, la zona del parco dell'Akagera. +
+>MLI|Le segnalazioni registrate sono pochissime, per esempio attorno a Timbuctù. +
+>SWZ|Il posto con più segnalazioni si trova nelle pianure dell'est. +
+>MOZ|Il posto con più segnalazioni si trova nella regione del parco di Gorongosa. +
+>GMB|Le segnalazioni si concentrano lungo il fiume Gambia, nell'interno. +
+>NER|Le segnalazioni si concentrano nell'ovest, lungo il fiume Niger. +
+>TCD|Le segnalazioni si concentrano nel sud-ovest, verso il Camerun. +
+>SSD|Le segnalazioni registrate sono pochissime, per esempio nell'est, la zona delle grandi migrazioni di antilopi. +
+>COG|Il posto con più segnalazioni si trova nella regione vicino a Brazzaville. +
+>TGO|Il posto con più segnalazioni si trova nelle savane del nord. +
+>GAB|Le segnalazioni si concentrano nella regione costiera del parco di Loango. +
+>CAF|Le segnalazioni si concentrano nel sud-est, lungo il confine con il Congo. +
+@an-giraffa
+>RWA|Le segnalazioni si concentrano nell'est, la zona del parco dell'Akagera. +
+>SDN|Una delle zone con più segnalazioni si trova lungo il Nilo Azzurro. +
+>MOZ|Le segnalazioni si concentrano attorno alla capitale, Maputo. +
+>ZMB|Le segnalazioni si concentrano nell'est, vicino alla valle del Luangwa. +
+@an-zebra
+>RWA|Le segnalazioni si concentrano nell'est, la zona del parco dell'Akagera. +
+>SWZ|Le segnalazioni si concentrano nel centro del paese. +
+>MOZ|Le segnalazioni arrivano da più zone, per esempio attorno alla capitale, Maputo. +
+@an-rinoceronte
+>RWA|Le segnalazioni si concentrano nell'est, la zona del parco dell'Akagera. +
+>NAM|Il posto con più segnalazioni si trova nel nord, la zona del parco Etosha. +
+>MOZ|Le segnalazioni registrate sono pochissime, per esempio lungo la costa di Inhambane. +
+@an-orso
+>FRA|Le segnalazioni si concentrano nel sud, tra i Pirenei e il Mediterraneo. +
+>SRB|Il posto con più segnalazioni si trova sui monti dello Zlatibor. +
+>UKR|Le segnalazioni si concentrano nei Carpazi. +
+>SVN|Il posto con più segnalazioni si trova nel Carso, tra le grotte e i laghi. +
+>HRV|Il posto con più segnalazioni si trova attorno a Fiume e sui monti del Gorski Kotar. +
+>MKD|Una delle zone con più segnalazioni si trova nel parco di Mavrovo, sulle montagne dell'ovest. +
+>MNE|Una delle zone con più segnalazioni si trova sulle montagne attorno a Kolašin. +
+>MNG|Il posto con più segnalazioni si trova tra i monti e il deserto del Gobi. +
+>AZE|Le segnalazioni registrate sono pochissime, per esempio nel Nakhchivan, la parte staccata dal resto del paese. +
+>LVA|Le segnalazioni si concentrano nel nord, in Vidzeme. +
+>LBN|Una delle zone con più segnalazioni si trova sul monte Libano. +
+>TJK|Una delle zone con più segnalazioni si trova nel sud-ovest, verso l'Afghanistan. +
+>PAK|È l'orso bruno dell'Himalaya, e in Pakistan rischia di scomparire. +
+>NPL|È l'orso bruno dell'Himalaya, rarissimo. A volte assale il bestiame, e i pastori si vendicano.
+@an-lupo
+>DEU|Le segnalazioni arrivano da più zone, per esempio nel sud-ovest, la regione della Foresta Nera. +
+>CHE|Le segnalazioni si concentrano nel canton Vaud, sul lago di Ginevra. +
+>MEX|Una delle zone con più segnalazioni si trova nello Yucatán, sul Mar dei Caraibi. +
+>AUT|Il posto con più segnalazioni si trova in Alta Austria. +
+>ISR|Le segnalazioni si concentrano nel sud, nel deserto del Negev. +
+>NLD|Il posto con più segnalazioni si trova in Gheldria, nell'est. +
+>PRK|Le segnalazioni si concentrano all'estremo nord-est. +
+>UKR|Una delle zone con più segnalazioni si trova nella regione di Kiev. +
+>BEL|Le segnalazioni si concentrano nelle Fiandre. +
+>KOR|Le segnalazioni arrivano da più zone, per esempio all'estremo sud-ovest, tra le isole. +
+>CZE|Le segnalazioni si concentrano attorno a Praga. +
+>FIN|Una delle zone con più segnalazioni si trova nell'ovest del paese. +
+>DNK|Una delle zone con più segnalazioni si trova nello Jutland centrale. +
+>SVN|Le segnalazioni si concentrano nel Carso, tra le grotte e i laghi. +
+>ARE|Una delle zone con più segnalazioni si trova nell'emirato di Abu Dhabi. +
+>SAU|Le segnalazioni si concentrano nella regione di Medina. +
+>HRV|Le segnalazioni si concentrano lungo la Sava, nelle zone umide di Lonja. +
+>LIE|Le segnalazioni si concentrano attorno a Schaan, nella valle del Reno. +
+>MDA|Una delle zone con più segnalazioni si trova attorno a Chişinău. +
+>BIH|Il posto con più segnalazioni si trova nella zona che comprende Sarajevo e Mostar. +
+>MKD|Il posto con più segnalazioni si trova attorno al lago di Ocrida. +
+>MNE|Una delle zone con più segnalazioni si trova sulle montagne attorno a Kolašin. +
+>SYR|Una delle zone con più segnalazioni si trova nella campagna attorno a Damasco. +
+>BLR|Le segnalazioni arrivano da più zone, per esempio attorno a Minsk. +
+>AZE|Il posto con più segnalazioni si trova attorno a Baku, sul mar Caspio. +
+>UZB|Le segnalazioni arrivano da più zone, per esempio attorno a Samarcanda. +
+>LBN|Le segnalazioni arrivano da più zone, per esempio nella valle della Bekaa. +
+>IRQ|Le segnalazioni arrivano da più zone, per esempio attorno a Bassora, vicino al Golfo. +
+>JOR|Il posto con più segnalazioni si trova attorno ad Aqaba, sul Mar Rosso. +
+>YEM|Le segnalazioni registrate sono pochissime, per esempio attorno a Taiz, sugli altopiani. +
+>QAT|Il posto con più segnalazioni si trova nella parte ovest del paese. +
+>KWT|Le segnalazioni si concentrano nel sud del paese. +
+>MMR|Il posto con più segnalazioni si trova nel centro, attorno a Mandalay. +
+>BTN|Le segnalazioni si concentrano nella valle di Punakha. +
+>TJK|Le segnalazioni si concentrano nelle valli attorno alla capitale. +
+>TKM|Ce ne sono circa mille. +
+@an-alce
+>ROU|Il posto con più segnalazioni si trova nei Carpazi orientali. +
+>CZE|Le segnalazioni si concentrano nella Boemia del sud, piena di stagni. +
+>SVK|Le segnalazioni registrate sono pochissime, per esempio nel nord, tra i monti Tatra. +
+@an-lince
+>CHE|Le segnalazioni arrivano da più zone, per esempio nel canton Berna. +
+>AUT|Le segnalazioni si concentrano in Alta Austria. +
+>CZE|Le segnalazioni si concentrano nella Boemia del sud, piena di stagni. +
+>SVN|Il posto con più segnalazioni si trova nel Carso, tra le grotte e i laghi. +
+>HRV|Il posto con più segnalazioni si trova attorno a Fiume e sui monti del Gorski Kotar. +
+>LIE|Il posto con più segnalazioni si trova attorno a Schaan, nella valle del Reno. +
+>BIH|Le segnalazioni registrate sono pochissime, per esempio nella zona che comprende Sarajevo e Mostar. +
+>IRQ|A differenza di molti altri paesi, la legge non vieta di cacciarla. +
+>IRN|Vive sulle montagne del nord, anche attorno al Damavand, il vulcano più alto dell'Asia. +
+>NPL|È stata avvistata nel 1975 sul Dhaulagiri, una delle montagne più alte del mondo. Nel Dolpa mangia lepri lanose, marmotte e qualche capra.
+@an-castoro
+>ESP|Le segnalazioni si concentrano in Navarra, ai piedi dei Pirenei. +
+>FRA|Il posto con più segnalazioni si trova tra le Alpi e il Massiccio Centrale. +
+>CHN|Le segnalazioni registrate sono pochissime, per esempio nello Xinjiang, all'estremo ovest. +
+>CHE|Le segnalazioni si concentrano nel canton Vaud, sul lago di Ginevra. +
+>SRB|Le segnalazioni si concentrano attorno a Belgrado. +
+>UKR|Le segnalazioni arrivano da più zone, per esempio attorno a Kiev. +
+>BEL|Il posto con più segnalazioni si trova nelle Fiandre. +
+>ROU|Il posto con più segnalazioni si trova nell'ovest, verso l'Ungheria. +
+>NOR|Le segnalazioni arrivano da più zone, per esempio all'estremo sud. +
+>CZE|Le segnalazioni arrivano da più zone, per esempio a Praga e dintorni. +
+>FIN|Il posto con più segnalazioni si trova nell'est, verso la Russia. +
+>DNK|Il posto con più segnalazioni si trova nello Jutland centrale. +
+>HUN|Una delle zone con più segnalazioni si trova attorno a Budapest. +
+>LUX|Le segnalazioni si concentrano nel nord, tra le Ardenne. +
+>SVN|Le segnalazioni si concentrano nell'est, lungo la Sava. +
+>BGR|Il posto con più segnalazioni si trova nel nord, lungo il Danubio. +
+>KAZ|Il posto con più segnalazioni si trova nell'est, sui monti Altai. +
+>HRV|Le segnalazioni arrivano da più zone, per esempio nei dintorni di Zagabria. +
+>LIE|Il posto con più segnalazioni si trova attorno a Schaan, nella valle del Reno. +
+>BIH|Il posto con più segnalazioni si trova nella zona che comprende Sarajevo e Mostar. +
+>EST|Le segnalazioni arrivano da più zone, per esempio attorno a Tartu. +
+>SVK|Il posto con più segnalazioni si trova attorno a Bratislava. +
+>LTU|Le segnalazioni si concentrano attorno a Vilnius. +
+@an-bradipo
+>PER|Il posto con più segnalazioni si trova in Amazzonia, attorno a Iquitos. +
+>COL|Il posto con più segnalazioni si trova in Antioquia, attorno a Medellín. +
+>SUR|Una delle zone con più segnalazioni si trova sulla costa, vicino a Paramaribo. +
+>ECU|Le segnalazioni arrivano da più zone, per esempio in Amazzonia, a nord. +
+>BOL|Le segnalazioni si concentrano nelle pianure di Santa Cruz. +
+>GUY|Le segnalazioni arrivano da più zone, per esempio nelle savane del Rupununi, a sud. +
+>NIC|Le segnalazioni arrivano da più zone, per esempio sulle montagne del caffè, a Matagalpa. +
+>HND|Il posto con più segnalazioni si trova nelle foreste dell'est. +
+@an-formichiere
+>MEX|Le segnalazioni arrivano da più zone, per esempio in Chiapas, all'estremo sud. +
+>PRY|Il posto con più segnalazioni si trova nelle paludi del Chaco. +
+>URY|Il posto con più segnalazioni si trova nel nord-est, verso il Brasile. +
+>SUR|Una delle zone con più segnalazioni si trova attorno al grande lago artificiale di Brokopondo. +
+>SLV|Le segnalazioni si concentrano nell'est, attorno a San Miguel. +
+>PAN|Una delle zone con più segnalazioni si trova vicino a Città di Panama. +
+>GUY|Il posto con più segnalazioni si trova nelle savane del Rupununi, a sud. +
+>GTM|Le segnalazioni si concentrano nella foresta del Petén, quella dei templi maya. +
+>NIC|Le segnalazioni arrivano da più zone, per esempio sulla costa dei Caraibi, a sud. +
+>BLZ|Una delle zone con più segnalazioni si trova nell'ovest, tra le foreste e le rovine maya. +
+@an-armadillo
+>PRY|Le segnalazioni arrivano da più zone, per esempio nel Chaco, la grande pianura secca. +
+>URY|Le segnalazioni si concentrano nel nord-est, verso il Brasile. +
+>SUR|Il posto con più segnalazioni si trova attorno al grande lago artificiale di Brokopondo. +
+>CRI|Le segnalazioni si concentrano sulla costa del Pacifico. +
+>SLV|Le segnalazioni arrivano da più zone, per esempio tra la costa e i vulcani, a ovest della capitale. +
+>BOL|Una delle zone con più segnalazioni si trova nelle pianure di Santa Cruz. +
+>PAN|Le segnalazioni si concentrano vicino a Città di Panama. +
+>TTO|Il posto con più segnalazioni si trova nel nord di Trinidad. +
+>GUY|Il posto con più segnalazioni si trova nelle savane del Rupununi, a sud. +
+>GTM|Le segnalazioni arrivano da più zone, per esempio sulle montagne vicino al Messico. +
+>NIC|Una delle zone con più segnalazioni si trova sulla costa dei Caraibi, a sud. +
+>HND|Le segnalazioni arrivano da più zone, per esempio attorno a Tegucigalpa. +
+@an-scimpanze
+>RWA|Le segnalazioni si concentrano nell'ovest, vicino al lago Kivu. +
+>SLE|Le segnalazioni arrivano da più zone, per esempio nel nord del paese. +
+>LBR|Le segnalazioni si concentrano nelle foreste del sud-est. +
+@an-iena
+>EGY|Le segnalazioni si concentrano attorno ad Assuan, sul Nilo. +
+>ISR|Le segnalazioni si concentrano nel sud, nel deserto del Negev. +
+>MAR|Le segnalazioni registrate sono pochissime, per esempio nella regione di Fès. +
+>IRN|Una delle zone con più segnalazioni si trova nel sud, attorno a Shiraz. +
+>AFG|Le segnalazioni registrate sono pochissime, per esempio attorno a Kandahar. +
+>SAU|Le segnalazioni si concentrano sui monti dell'Asir, a sud-ovest. +
+>DZA|Le segnalazioni si concentrano nel nord-ovest, attorno a Tlemcen. +
+>NGA|Le segnalazioni si concentrano nel nord-est, la zona del parco Yankari. +
+>TUN|Le segnalazioni si concentrano sui monti dell'ovest. +
+>SEN|Il posto con più segnalazioni si trova nel delta del Saloum. +
+>IRQ|Le segnalazioni si concentrano nel deserto dell'ovest. +
+>JOR|Il posto con più segnalazioni si trova attorno ad Aqaba, sul Mar Rosso. +
+>YEM|Le segnalazioni registrate sono pochissime, per esempio lungo il Mar Rosso. +
+>BFA|Le segnalazioni si concentrano nell'est, la zona dei grandi parchi. +
+>CIV|Il posto con più segnalazioni si trova nel nord-est, attorno al parco della Comoé. +
+>RWA|Le segnalazioni si concentrano nell'est, la zona del parco dell'Akagera. +
+>SDN|Le segnalazioni arrivano da più zone, per esempio nelle pianure del Kordofan. +
+>NPL|Le segnalazioni registrate sono pochissime, per esempio nel centro del paese. +
+>TJK|Le segnalazioni si concentrano nel sud-ovest, verso l'Afghanistan. +
+>MLI|Le segnalazioni registrate sono pochissime, per esempio nell'ovest, verso il Senegal. +
+>SLE|Le segnalazioni registrate sono pochissime, per esempio nel nord del paese. +
+>SWZ|Il posto con più segnalazioni si trova nelle pianure dell'est. +
+>MOZ|Le segnalazioni arrivano da più zone, per esempio nell'ovest, lungo lo Zambesi. +
+>NER|Il posto con più segnalazioni si trova nell'ovest, lungo il fiume Niger. +
+>TCD|Le segnalazioni si concentrano nel sud-est, la zona del parco di Zakouma. +
+>COG|Le segnalazioni si concentrano nelle foreste del nord-ovest. +
+>BEN|Le segnalazioni si concentrano nel nord-ovest, la zona del parco Pendjari. +
+>ZMB|Le segnalazioni arrivano da più zone, per esempio nell'est, vicino alla valle del Luangwa. +
+>CAF|Il posto con più segnalazioni si trova nel sud-est, lungo il confine con il Congo. +
+>LBN|La iena striata è l'animale nazionale del Libano. +
+>UZB|È la iena striata. Qui va matta per la frutta: in stagione mangia le bacche dell'olivagno, un albero dalle foglie d'argento.
+>TKM|È la iena striata. Qui mangia cinghiali, asini selvatici, istrici e perfino tartarughe.
+@an-pangolino
+>CHN|Una delle zone con più segnalazioni si trova sull'isola di Hainan. +
+>NGA|Una delle zone con più segnalazioni si trova nelle foreste del sud-ovest. +
+>KEN|Le segnalazioni si concentrano nel Masai Mara. +
+>PHL|Il posto con più segnalazioni si trova sull'isola di Palawan. +
+>CIV|Le segnalazioni arrivano da più zone, per esempio attorno ad Abidjan. +
+>MMR|Una delle zone con più segnalazioni si trova all'estremo sud. +
+>AGO|Le segnalazioni arrivano da più zone, per esempio nell'est, verso lo Zambia. +
+>UGA|Le segnalazioni arrivano da più zone, per esempio nel sud-ovest, la zona della foresta di Bwindi. +
+>NAM|Il posto con più segnalazioni si trova nel nord, attorno all'altopiano del Waterberg. +
+>GIN|Le segnalazioni si concentrano nelle foreste del sud-est. +
+>ZWE|Le segnalazioni arrivano da più zone, per esempio nel nord, vicino al lago Kariba e a Mana Pools. +
+>SLE|Il posto con più segnalazioni si trova nelle foreste dell'est. +
+>LAO|Una delle zone con più segnalazioni si trova all'estremo nord. +
+>MOZ|Il posto con più segnalazioni si trova nella regione del parco di Gorongosa. +
+>TCD|Le segnalazioni registrate sono pochissime, per esempio nel centro del paese. +
+>SSD|Le segnalazioni registrate sono pochissime, per esempio nel sud-est, verso il Kenya. +
+>GNQ|Le segnalazioni arrivano da più zone, per esempio nelle foreste della terraferma. +
+>COG|Una delle zone con più segnalazioni si trova nelle foreste del nord-ovest. +
+>BEN|Una delle zone con più segnalazioni si trova nel nord-ovest del paese. +
+>BWA|Le segnalazioni si concentrano nella zona del delta dell'Okavango. +
+>MWI|Le segnalazioni arrivano da più zone, per esempio nel sud, lungo il fiume Shire. +
+>CAF|Le segnalazioni si concentrano nel sud-est, lungo il confine con il Congo. +
+>SEN|Il pangolino gigante sembrava sparito: nel 2023 è stato rivisto nel parco Niokolo-Koba, per la prima volta dal 1999.
+@an-tapiro
+>SUR|Il posto con più segnalazioni si trova attorno al grande lago artificiale di Brokopondo. +
+>BOL|Il posto con più segnalazioni si trova nelle pianure di Santa Cruz. +
+>GUY|Una delle zone con più segnalazioni si trova nelle savane del Rupununi, a sud. +
+@an-capibara
+>URY|Le segnalazioni arrivano da più zone, per esempio sulla costa, attorno a Punta del Este. +
+>VEN|Il posto con più segnalazioni si trova nei Llanos, le grandi pianure. +
+>SUR|Le segnalazioni si concentrano nella grande foresta dell'interno. +
+>BOL|Il posto con più segnalazioni si trova nelle savane allagate del Beni. +
+>GUY|Le segnalazioni si concentrano nelle savane del Rupununi, a sud. +
+@an-vampiri
+>BRA|Una delle zone con più segnalazioni si trova in Minas Gerais. +
+>ARG|Le segnalazioni arrivano da più zone, per esempio nel nord-ovest, attorno a Salta. +
+>PER|Una delle zone con più segnalazioni si trova dove le Ande scendono verso l'Amazzonia. +
+>PRY|Il posto con più segnalazioni si trova sulle colline a est di Asunción. +
+>URY|Le segnalazioni arrivano da più zone, per esempio sulla costa, attorno a Punta del Este. +
+>CHL|Una delle zone con più segnalazioni si trova nel nord, vicino al deserto di Atacama. +
+>VEN|Una delle zone con più segnalazioni si trova nella foresta dell'estremo sud. +
+>SUR|Le segnalazioni arrivano da più zone, per esempio nella grande foresta dell'interno. +
+>CRI|Le segnalazioni arrivano da più zone, per esempio nel Guanacaste, a nord-ovest. +
+>SLV|Una delle zone con più segnalazioni si trova sulle montagne dell'est. +
+>ECU|Le segnalazioni arrivano da più zone, per esempio nel sud-est, dove le Ande scendono in Amazzonia. +
+>BOL|Una delle zone con più segnalazioni si trova ai piedi delle Ande, vicino a Cochabamba. +
+>PAN|Una delle zone con più segnalazioni si trova nella giungla del Darién. +
+>GUY|Le segnalazioni si concentrano nelle savane del Rupununi, a sud. +
+>GTM|Una delle zone con più segnalazioni si trova nelle foreste di montagna dell'Alta Verapaz. +
+>NIC|Il posto con più segnalazioni si trova sulle montagne del caffè, a Matagalpa. +
+>HND|Una delle zone con più segnalazioni si trova sulle montagne dell'ovest. +
+>BLZ|Le segnalazioni si concentrano nell'ovest, tra le foreste e le rovine maya. +
+@an-volpivolanti
+>SGP|Le segnalazioni arrivano da più zone, per esempio nel nord-est dell'isola. +
+>BGD|Una delle zone con più segnalazioni si trova attorno a Dacca. +
+>LKA|Il posto con più segnalazioni si trova sulle colline attorno a Kandy. +
+>PAK|Le segnalazioni arrivano da più zone, per esempio nel Punjab. +
+>MUS|Le segnalazioni arrivano da più zone, per esempio nel nord dell'isola. +
+>TZA|Il posto con più segnalazioni si trova lungo la costa vicino a Dar es Salaam. +
+>SYC|Una delle zone con più segnalazioni si trova a La Digue e nelle isole vicine. +
+>MDG|Una delle zone con più segnalazioni si trova nel sud-ovest dell'isola. +
+>MMR|Una delle zone con più segnalazioni si trova sulla costa ovest. +
+>NPL|Il posto con più segnalazioni si trova nel centro del paese. +
+>FJI|Le segnalazioni arrivano da più zone, per esempio nel nord, tra Vanua Levu e Taveuni. +
+>KHM|Una delle zone con più segnalazioni si trova attorno a Siem Reap, vicino ai templi di Angkor. +
+>PNG|Una delle zone con più segnalazioni si trova nella punta sud-est del paese. +
+>TLS|Il posto con più segnalazioni si trova sulla costa sud. +
+>WSM|Una delle zone con più segnalazioni si trova attorno ad Apia. +
+>VUT|Una delle zone con più segnalazioni si trova nelle isole dell'estremo nord. +
+>SLB|Una delle zone con più segnalazioni si trova nelle isole dell'ovest. +
+>TON|Il posto con più segnalazioni si trova sull'isola principale, Tongatapu. +
+>FSM|Una delle zone con più segnalazioni si trova sull'isola di Pohnpei. +
+>PLW|Una delle zone con più segnalazioni si trova sull'isola di Peleliu. +
+>MDV|È considerata una peste: fa razzia di mandorle, guaiave e manghi. +
+@an-fennec
+>EGY|Le segnalazioni si concentrano attorno a Giza. +
+>MAR|Le segnalazioni si concentrano tra il Medio Atlante e il deserto. +
+>DZA|Le segnalazioni arrivano da più zone, per esempio nell'ovest, alle porte del Sahara. +
+>SDN|Le segnalazioni registrate sono pochissime, per esempio lungo il Mar Rosso. +
+>MRT|Una delle zone con più segnalazioni si trova nell'Adrar, in pieno Sahara. +
+>TCD|Le segnalazioni si concentrano vicino alle rocce dell'Ennedi, nel Sahara. +
+@an-stambecco
+>FRA|Le segnalazioni si concentrano in Provenza e sulle Alpi del sud. +
+>PRT|Le segnalazioni si concentrano all'estremo nord. +
+>SAU|Il posto con più segnalazioni si trova nella regione di Medina. +
+>ARM|Le segnalazioni si concentrano nel sud, tra le gole di Vayots Dzor. +
+>AZE|Le segnalazioni arrivano da più zone, per esempio nel nord, tra il Caucaso e il Caspio. +
+>UZB|Il posto con più segnalazioni si trova all'estremo sud, verso l'Afghanistan. +
+>IRQ|Il posto con più segnalazioni si trova nel nord, attorno a Erbil. +
+>SDN|Una delle zone con più segnalazioni si trova lungo il Mar Rosso. +
+>TKM|Le segnalazioni arrivano da più zone, per esempio attorno ad Ashgabat. +
+>TJK|Il posto con più segnalazioni si trova sui monti del Pamir. +
+@an-camoscio
+>DEU|Le segnalazioni si concentrano in Baviera. +
+>SRB|Il posto con più segnalazioni si trova sui monti dello Zlatibor. +
+>POL|Il posto con più segnalazioni si trova nel sud, attorno a Cracovia e ai Tatra. +
+>SVN|Il posto con più segnalazioni si trova tra le Alpi Giulie. +
+>HRV|Il posto con più segnalazioni si trova in Dalmazia, attorno a Spalato. +
+>MKD|Il posto con più segnalazioni si trova nel parco di Mavrovo, sulle montagne dell'ovest. +
+>MNE|Il posto con più segnalazioni si trova sul Durmitor. +
+@an-marmotta
+>DEU|Le segnalazioni si concentrano in Baviera. +
+>CHN|Il posto con più segnalazioni si trova nel Qinghai, sull'altopiano tibetano. +
+>CHE|Le segnalazioni si concentrano nei Grigioni. +
+>AUT|Le segnalazioni si concentrano in Tirolo. +
+>POL|Le segnalazioni si concentrano nel sud, attorno a Cracovia e ai Tatra. +
+>ROU|Le segnalazioni si concentrano nei Carpazi meridionali. +
+>AFG|Le segnalazioni registrate sono pochissime, per esempio nel nord-est, tra montagne altissime. +
+>SVN|Il posto con più segnalazioni si trova tra le Alpi Giulie. +
+>LIE|Il posto con più segnalazioni si trova attorno a Schaan, nella valle del Reno. +
+>UZB|Il posto con più segnalazioni si trova nella regione di Tashkent. +
+>TJK|Il posto con più segnalazioni si trova sui monti del Pamir. +
+@an-bisonte
+>UKR|Una delle zone con più segnalazioni si trova nella regione di Kiev. +
+>ROU|Il posto con più segnalazioni si trova nei Carpazi meridionali. +
+>BGR|Il posto con più segnalazioni si trova sui monti Rodopi. +
+>SVK|Il posto con più segnalazioni si trova nel nord-est, tra i Carpazi. +
+>LTU|Le segnalazioni si concentrano nel nord del paese. +
+>LVA|Le segnalazioni registrate sono pochissime, per esempio nell'ovest, in Curlandia. +
+@an-facocero
+>BFA|Il posto con più segnalazioni si trova nell'est, la zona dei grandi parchi. +
+>RWA|Il posto con più segnalazioni si trova nell'est, la zona del parco dell'Akagera. +
+>SDN|Le segnalazioni si concentrano lungo il Nilo Azzurro. +
+>AGO|Una delle zone con più segnalazioni si trova nel sud-est, la zona più selvaggia. +
+>NAM|Una delle zone con più segnalazioni si trova nel nord, la zona del parco Etosha. +
+>GIN|Le segnalazioni si concentrano sulla costa nord. +
+>MLI|Le segnalazioni registrate sono pochissime, per esempio nell'ovest, verso il Senegal. +
+>SWZ|Il posto con più segnalazioni si trova nel centro del paese. +
+>MOZ|Il posto con più segnalazioni si trova nella regione del parco di Gorongosa. +
+>NER|Le segnalazioni si concentrano nell'ovest, lungo il fiume Niger. +
+>TCD|Le segnalazioni arrivano da più zone, per esempio nel sud-est, la zona del parco di Zakouma. +
+>SSD|Il posto con più segnalazioni si trova nel sud-est, verso il Kenya. +
+>BEN|Il posto con più segnalazioni si trova nel nord, la zona del parco W. +
+>BWA|Le segnalazioni si concentrano lungo il fiume Chobe. +
+>DJI|Le segnalazioni registrate sono pochissime, per esempio nel sud-ovest, tra laghi salati e vulcani. +
+>GNB|Una delle zone con più segnalazioni si trova nell'est del paese. +
+>LSO|Le segnalazioni registrate sono pochissime, per esempio nel sud-ovest del paese. +
+>CAF|Le segnalazioni si concentrano nel sud-est, lungo il confine con il Congo. +
+@an-scoiattolo
+>ESP|Le segnalazioni arrivano da più zone, per esempio nella regione di Valencia. +
+>FRA|Le segnalazioni arrivano da più zone, per esempio tra le Alpi e il Massiccio Centrale. +
+>DEU|Le segnalazioni arrivano da più zone, per esempio nell'ovest, tra Colonia e Düsseldorf. +
+>CHN|Il posto con più segnalazioni si trova attorno a Pechino. +
+>CHE|Le segnalazioni arrivano da più zone, per esempio nel canton Berna. +
+>AUT|Le segnalazioni arrivano da più zone, per esempio nel Salisburghese. +
+>SRB|Il posto con più segnalazioni si trova attorno a Belgrado. +
+>POL|Una delle zone con più segnalazioni si trova attorno a Varsavia. +
+>NLD|Una delle zone con più segnalazioni si trova in Gheldria, nell'est. +
+>PRK|Il posto con più segnalazioni si trova attorno a Pyongyang. +
+>UKR|Le segnalazioni si concentrano attorno a Kiev. +
+>GRC|Il posto con più segnalazioni si trova nel nord, tra Macedonia e Tracia. +
+>BEL|Il posto con più segnalazioni si trova nelle Fiandre. +
+>ROU|Le segnalazioni arrivano da più zone, per esempio in Transilvania, attorno a Cluj. +
+>NOR|Le segnalazioni arrivano da più zone, per esempio attorno a Oslo. +
+>TUR|Il posto con più segnalazioni si trova attorno a Istanbul. +
+>KOR|Una delle zone con più segnalazioni si trova nel nord-est, tra i monti e il mare. +
+>CZE|Le segnalazioni si concentrano a Praga e dintorni. +
+>DNK|Il posto con più segnalazioni si trova attorno a Copenaghen. +
+>HUN|Le segnalazioni arrivano da più zone, per esempio nel nord-est, tra le colline. +
+>LUX|Le segnalazioni si concentrano nel sud del paese. +
+>SVN|Il posto con più segnalazioni si trova attorno a Lubiana. +
+>KAZ|Il posto con più segnalazioni si trova nella regione di Almaty. +
+>HRV|Una delle zone con più segnalazioni si trova in Dalmazia, attorno a Spalato. +
+>LIE|Il posto con più segnalazioni si trova attorno a Vaduz. +
+>MDA|Il posto con più segnalazioni si trova attorno a Chişinău. +
+>BIH|Il posto con più segnalazioni si trova nella zona che comprende Sarajevo e Mostar. +
+>MKD|Una delle zone con più segnalazioni si trova attorno al lago di Ocrida. +
+>MNE|Il posto con più segnalazioni si trova sul Durmitor. +
+>EST|Le segnalazioni arrivano da più zone, per esempio attorno a Tallinn. +
+>SVK|Le segnalazioni si concentrano attorno a Bratislava. +
+>LTU|Le segnalazioni si concentrano attorno a Vilnius. +
+>MNG|Il posto con più segnalazioni si trova attorno alla capitale, Ulan Bator. +
+>BLR|Le segnalazioni si concentrano attorno a Minsk. +
+>KGZ|Il posto con più segnalazioni si trova attorno alla capitale, Bishkek. +
+@an-dugongo
+>CHN|Una delle zone con più segnalazioni si trova sull'isola di Hainan. +
+>EGY|Il posto con più segnalazioni si trova lungo il Mar Rosso. +
+>ARE|Le segnalazioni arrivano da più zone, per esempio nell'emirato di Abu Dhabi. +
+>SAU|Il posto con più segnalazioni si trova nel nord-ovest, vicino al Mar Rosso. +
+>KEN|Il posto con più segnalazioni si trova lungo il fiume Tana. +
+>PHL|Il posto con più segnalazioni si trova sull'isola di Palawan. +
+>SYC|Le segnalazioni registrate sono pochissime, per esempio nelle isole più lontane, come Aldabra. +
+>MOZ|Una delle zone con più segnalazioni si trova lungo la costa di Inhambane. +
+>DJI|Una delle zone con più segnalazioni si trova attorno alla capitale. +
+>PNG|È uno degli animali nazionali: si può cacciare solo secondo le tradizioni dei villaggi. +
+>THA|Vive quasi solo lungo la costa delle Andamane, quella di Phuket e Krabi. Nel golfo di Thailandia ne restano pochissimi.
+>LKA|Vive tra lo Sri Lanka e l'India, nel golfo di Mannar. Ne restano pochi: cacciarlo è vietato in tutti e due i paesi.
+>TZA|Lo si avvista soprattutto attorno all'isola di Mafia, dove c'è un parco marino. +
+>QAT|A ovest del Qatar ne è stato visto un gruppo di oltre 600: è il più grande mai segnalato nel Golfo.
+>MYS|Nella grotta di Tambun, vicino a Ipoh, c'è un dugongo dipinto sulla roccia circa 5.000 anni fa. +
+>PLW|Quelli di Palau vivono isolati da tutti gli altri. Un tempo si cacciavano dalle canoe, con lance pesanti.
+>SLB|La sua carne era il piatto delle grandi feste, e con ossa e zanne si facevano ornamenti. +
+@an-oritteropo
+>COD|Le segnalazioni si concentrano nel nord-est, verso il Sud Sudan. +
+>NGA|Le segnalazioni registrate sono pochissime, per esempio nell'est, verso il Camerun. +
+>KEN|Le segnalazioni arrivano da più zone, per esempio sull'altopiano di Laikipia. +
+>BFA|Il posto con più segnalazioni si trova nell'est, la zona dei grandi parchi. +
+>CIV|Le segnalazioni si concentrano nelle savane del nord. +
+>SDN|Le segnalazioni arrivano da più zone, per esempio attorno a Khartoum, dove si uniscono i due Nili. +
+>AGO|Il posto con più segnalazioni si trova nella regione a nord di Luanda. +
+>UGA|Le segnalazioni si concentrano vicino alle cascate Murchison. +
+>NAM|Una delle zone con più segnalazioni si trova nel nord, attorno all'altopiano del Waterberg. +
+>ZWE|Le segnalazioni arrivano da più zone, per esempio nell'ovest, la zona del parco Hwange. +
+>SLE|Le segnalazioni registrate sono pochissime, per esempio nelle foreste dell'est. +
+>SWZ|Le segnalazioni registrate sono pochissime, per esempio nelle pianure dell'est. +
+>MOZ|Il posto con più segnalazioni si trova nella regione del parco di Gorongosa. +
+>NER|Le segnalazioni si concentrano nell'ovest, lungo il fiume Niger. +
+>TCD|Le segnalazioni si concentrano nel sud-est, la zona del parco di Zakouma. +
+>SSD|Le segnalazioni registrate sono pochissime, per esempio nell'est, la zona delle grandi migrazioni di antilopi. +
+>COG|Il posto con più segnalazioni si trova nelle foreste del nord-ovest. +
+>BEN|Il posto con più segnalazioni si trova nel nord-ovest, la zona del parco Pendjari. +
+>BWA|Le segnalazioni si concentrano nel centro-est del paese. +
+>GAB|Le segnalazioni registrate sono pochissime, per esempio nel sud-est, verso il Congo. +
+>MWI|Le segnalazioni registrate sono pochissime, per esempio nel sud, attorno al parco di Liwonde. +
+>CAF|Le segnalazioni si concentrano nel sud-est, lungo il confine con il Congo. +
+>GHA|Nei miti del popolo Dagbon ha poteri soprannaturali. +
+@an-orsi
+>FRA|Le segnalazioni si concentrano nel sud, tra i Pirenei e il Mediterraneo. +
+>PRK|Le segnalazioni registrate sono pochissime, per esempio nel nord-ovest, verso la Cina. +
+>UKR|Le segnalazioni si concentrano nei Carpazi. +
+>KOR|Una delle zone con più segnalazioni si trova attorno a Seul. +
+>SVN|Il posto con più segnalazioni si trova nel Carso, tra le grotte e i laghi. +
+>HRV|Il posto con più segnalazioni si trova attorno a Fiume e sui monti del Gorski Kotar. +
+>COL|Le segnalazioni si concentrano sulle Ande attorno a Bogotá. +
+>MKD|Una delle zone con più segnalazioni si trova nel parco di Mavrovo, sulle montagne dell'ovest. +
+>MNE|Una delle zone con più segnalazioni si trova sulle montagne attorno a Kolašin. +
+>SYR|Le segnalazioni arrivano da più zone, per esempio attorno ad Hama, lungo l'Oronte. +
+>AZE|Le segnalazioni registrate sono pochissime, per esempio nel Nakhchivan, la parte staccata dal resto del paese. +
+>LVA|Le segnalazioni si concentrano nel nord, in Vidzeme. +
+>LBN|Una delle zone con più segnalazioni si trova sul monte Libano. +
+>IRQ|Il posto con più segnalazioni si trova nel nord, attorno a Erbil. +
+>KHM|Il posto con più segnalazioni si trova nelle foreste del nord. +
+>TJK|Una delle zone con più segnalazioni si trova nel sud-ovest, verso l'Afghanistan. +
+@an-gazzella
+>ISR|Il posto con più segnalazioni si trova nel sud, nel deserto del Negev. +
+>AFG|Le segnalazioni si concentrano nel sud, lungo il fiume Helmand. +
+>LBY|Le segnalazioni arrivano da più zone, per esempio nel deserto al centro del paese. +
+>GEO|Le segnalazioni si concentrano nell'est, la regione del vino. +
+>ARE|Le segnalazioni si concentrano attorno a Dubai. +
+>SAU|Il posto con più segnalazioni si trova nella regione di Medina. +
+>KAZ|Il posto con più segnalazioni si trova nella regione di Almaty. +
+>DZA|Una delle zone con più segnalazioni si trova nel sud, sui monti dell'Hoggar. +
+>SYR|Le segnalazioni arrivano da più zone, per esempio attorno a Homs. +
+>ERI|Il posto con più segnalazioni si trova lungo il Mar Rosso. +
+>UZB|Il posto con più segnalazioni si trova nel deserto attorno a Bukhara. +
+>SEN|Le segnalazioni arrivano da più zone, per esempio attorno a Saint-Louis, alla foce del fiume Senegal. +
+>IRQ|Una delle zone con più segnalazioni si trova attorno a Baghdad. +
+>JOR|Le segnalazioni si concentrano attorno ad Aqaba, sul Mar Rosso. +
+>SOM|Una delle zone con più segnalazioni si trova nel nord, attorno ad Hargheisa. +
+>YEM|Il posto con più segnalazioni si trova attorno a Taiz, sugli altopiani. +
+>BFA|Le segnalazioni registrate sono pochissime, per esempio nell'est, la zona dei grandi parchi. +
+>QAT|Le segnalazioni arrivano da più zone, per esempio nella parte ovest del paese. +
+>SDN|Una delle zone con più segnalazioni si trova nelle pianure del Kordofan. +
+>KWT|Le segnalazioni registrate sono pochissime, per esempio nel nord del paese. +
+>MRT|Le segnalazioni si concentrano sulla costa, la zona del Banc d'Arguin. +
+>TKM|Le segnalazioni registrate sono pochissime, per esempio attorno ad Ashgabat. +
+>UGA|Una delle zone con più segnalazioni si trova nelle savane del nord-est. +
+>TJK|Le segnalazioni registrate sono pochissime, per esempio nel sud-ovest, verso l'Afghanistan. +
+>NER|Le segnalazioni arrivano da più zone, per esempio nel sud, attorno a Maradi. +
+>SSD|Le segnalazioni si concentrano nel sud-est, verso il Kenya. +
+>DJI|Una delle zone con più segnalazioni si trova nel sud-ovest, tra laghi salati e vulcani. +
+@an-riccio
+>EGY|Qui ne vivono 2 specie: la più avvistata è il riccio dalle orecchie lunghe. Una delle zone con più segnalazioni si trova attorno a Giza. +
+>TKM|Qui ne vivono 2 specie: la più avvistata è il riccio dalle orecchie lunghe. Le segnalazioni arrivano da più zone, per esempio attorno ad Ashgabat. +
+>TJK|Qui ne vivono 2 specie: la più avvistata è il riccio dalle orecchie lunghe. Le segnalazioni registrate sono pochissime, per esempio nel sud-ovest, verso l'Afghanistan. +
+>AFG|Qui ne vivono 2 specie diverse. Le segnalazioni arrivano da più zone, per esempio attorno a Kandahar. +
+>SOM|Qui ne vivono 2 specie diverse. Il posto con più segnalazioni si trova nel nord, sugli altopiani. +
+>SDN|Qui ne vivono 2 specie diverse. Una delle zone con più segnalazioni si trova nell'est, verso l'Eritrea. +
+>BFA|Il posto con più segnalazioni si trova nel centro-ovest. +
+>CIV|Le segnalazioni arrivano da più zone, per esempio nelle savane del nord. +
+>CMR|Le segnalazioni si concentrano all'estremo nord, la zona del parco di Waza. +
+>AGO|Il posto con più segnalazioni si trova sull'altopiano del sud. +
+>NAM|Il posto con più segnalazioni si trova vicino alla costa, attorno a Swakopmund. +
+>GIN|Le segnalazioni registrate sono pochissime, per esempio nelle savane dell'est. +
+>GMB|Le segnalazioni registrate sono pochissime, per esempio lungo il fiume Gambia, a metà strada. +
+>TCD|Una delle zone con più segnalazioni si trova nel sud-ovest, verso il Camerun. +
+>SSD|Le segnalazioni si concentrano nel sud-est, verso il Kenya. +
+>TGO|Le segnalazioni si concentrano nelle savane del nord. +
+>CAF|Le segnalazioni registrate sono pochissime, per esempio nelle savane dell'estremo nord. +
+@an-istrice
+>AFG|La specie che vive qui è l'istrice indiano. Il posto con più segnalazioni si trova attorno a Kandahar. +
+>SAU|La specie che vive qui è l'istrice indiano. Le segnalazioni registrate sono pochissime, per esempio sui monti dell'Asir, a sud-ovest. +
+>AZE|La specie che vive qui è l'istrice indiano. Le segnalazioni registrate sono pochissime, per esempio attorno a Baku, sul mar Caspio. +
+>UZB|La specie che vive qui è l'istrice indiano. Le segnalazioni registrate sono pochissime, per esempio nel deserto del Kyzylkum. +
+>IRQ|La specie che vive qui è l'istrice indiano. Le segnalazioni si concentrano nel nord, tra i monti vicino alla Turchia. +
+>TKM|La specie che vive qui è l'istrice indiano. Le segnalazioni registrate sono pochissime, per esempio attorno ad Ashgabat. +
+>TJK|La specie che vive qui è l'istrice indiano. Le segnalazioni si concentrano nelle valli attorno alla capitale. +
+>SEN|La specie che vive qui è l'istrice crestato. Una delle zone con più segnalazioni si trova nel sud-est, la regione del parco Niokolo-Koba. +
+>MLI|La specie che vive qui è l'istrice crestato. Le segnalazioni registrate sono pochissime, per esempio nell'ovest, verso il Senegal. +
+>DJI|La specie che vive qui è l'istrice crestato. Le segnalazioni registrate sono pochissime, per esempio attorno alla capitale. +
+>GNB|La specie che vive qui è l'istrice crestato. Il posto con più segnalazioni si trova nell'est del paese. +
+>MMR|Qui ne vivono 2 specie diverse. Una delle zone con più segnalazioni si trova all'estremo sud. +
+>SLE|Qui ne vivono 2 specie diverse. Le segnalazioni registrate sono pochissime, per esempio nel nord del paese. +
+>RUS|Nel 2019 se n'è visto uno in Daghestan, tra il Caucaso e il mar Caspio. +
+@an-babbuino
+>NER|La specie che vive qui è il babbuino verde. Le segnalazioni si concentrano nell'ovest, lungo il fiume Niger. +
+>TGO|La specie che vive qui è il babbuino verde. Le segnalazioni si concentrano nel nord, attorno a Kara. +
+@an-tasso
+>IRQ|La specie che vive qui è il tasso del Caucaso. Le segnalazioni registrate sono pochissime, per esempio tra i monti del Kurdistan. +
+>AUT|La specie che vive qui è il tasso comune. Le segnalazioni arrivano da più zone, per esempio in Alta Austria. +
+>LIE|La specie che vive qui è il tasso comune. Il posto con più segnalazioni si trova attorno a Vaduz. +
+>MDA|La specie che vive qui è il tasso comune. Le segnalazioni registrate sono pochissime, per esempio attorno a Chişinău. +
+>BIH|La specie che vive qui è il tasso comune. Il posto con più segnalazioni si trova nella Repubblica Serba, una delle due parti del paese. +
+@an-cinghiale
+>SGP|Le segnalazioni arrivano da più zone, per esempio nel nord-est dell'isola. +
+>CYP|Il posto con più segnalazioni si trova attorno a Pafo. +
+>LIE|Le segnalazioni si concentrano attorno a Vaduz. +
+>MDA|Le segnalazioni registrate sono pochissime, per esempio attorno a Chişinău. +
+>MKD|Le segnalazioni arrivano da più zone, per esempio vicino al lago di Prespa. +
+>MMR|Le segnalazioni arrivano da più zone, per esempio all'estremo sud. +
+>TJK|Le segnalazioni registrate sono pochissime, per esempio nel sud-ovest, verso l'Afghanistan. +
+>LAO|Le segnalazioni si concentrano nel centro, tra le montagne di calcare. +
+@an-volpe
+>SRB|Le segnalazioni arrivano da più zone, per esempio nella valle della Morava. +
+>GRC|Il posto con più segnalazioni si trova nel nord-ovest, sui monti del Pindo. +
+>KOR|Le segnalazioni arrivano da più zone, per esempio nel sud-est. +
+>ARE|Il posto con più segnalazioni si trova attorno a Dubai. +
+>LIE|Le segnalazioni si concentrano attorno a Vaduz. +
+>IRQ|Le segnalazioni arrivano da più zone, per esempio tra i monti del Kurdistan. +
+>QAT|Le segnalazioni si concentrano nella parte ovest del paese. +
+>KWT|Le segnalazioni si concentrano nel nord del paese. +
+>TKM|Le segnalazioni registrate sono pochissime, per esempio attorno ad Ashgabat. +
+>TJK|Le segnalazioni arrivano da più zone, per esempio sui monti del Pamir. +
+@an-dingo
+>TCD|Le segnalazioni arrivano da più zone, per esempio nel centro del paese. +
+>BEN|Le segnalazioni si concentrano nel nord, la zona del parco W. +
+>BFA|In Africa occidentale ne restano due gruppi soltanto: uno vive nel parco W, tra Burkina Faso, Niger e Benin.
+>NER|In Africa occidentale ne restano due gruppi soltanto: uno vive nel parco W, che prende il nome dalle curve a W del fiume Niger.
+@an-caracal
+>EGY|Le segnalazioni si concentrano nel nord del Sinai. +
+>KAZ|Una delle zone con più segnalazioni si trova nel sud, vicino all'Uzbekistan. +
+>DZA|Le segnalazioni arrivano da più zone, per esempio nel sud, sui monti dell'Hoggar. +
+>COD|Una delle zone con più segnalazioni si trova nel sud, tra le miniere di rame e cobalto. +
+>ERI|Il posto con più segnalazioni si trova lungo il Mar Rosso. +
+>UZB|Le segnalazioni registrate sono pochissime, per esempio nel nord-ovest, verso quel che resta del lago d'Aral. +
+>SEN|Le segnalazioni registrate sono pochissime, per esempio nel sud-est, la regione del parco Niokolo-Koba. +
+>BFA|Il posto con più segnalazioni si trova nell'est, la zona dei grandi parchi. +
+>CIV|Le segnalazioni registrate sono pochissime, per esempio nelle savane del nord. +
+>AGO|Il posto con più segnalazioni si trova nel deserto della costa sud. +
+>GIN|Le segnalazioni registrate sono pochissime, per esempio sull'altopiano del Futa Gialon. +
+>MLI|Le segnalazioni registrate sono pochissime, per esempio nell'ovest, verso il Senegal. +
+>SWZ|Le segnalazioni registrate sono pochissime, per esempio sulle montagne del nord. +
+>MOZ|Una delle zone con più segnalazioni si trova nell'ovest, lungo lo Zambesi. +
+>NER|Il posto con più segnalazioni si trova nell'ovest, lungo il fiume Niger. +
+>TCD|Le segnalazioni registrate sono pochissime, per esempio nel sud-est, la zona del parco di Zakouma. +
+>MWI|Le segnalazioni registrate sono pochissime, per esempio nel nord, sull'altopiano di Nyika. +
+>CAF|Le segnalazioni arrivano da più zone, per esempio nell'est del paese. +
+>JOR|È in pericolo, e cacciarlo è vietato. +
+>MAR|È protetto dalla legge: in Nord Africa è vicino a scomparire. +
+>TUN|È protetto dalla legge: in Nord Africa è vicino a scomparire. +
+@an-lamantino
+>DOM|La specie che vive qui è il lamantino dei Caraibi. Una delle zone con più segnalazioni si trova all'estremo est, vicino a Punta Cana. +
+>CRI|La specie che vive qui è il lamantino dei Caraibi. Il posto con più segnalazioni si trova sulla costa dei Caraibi. +
+>BHS|La specie che vive qui è il lamantino dei Caraibi. Le segnalazioni arrivano da più zone, per esempio nelle isole Abaco. +
+>GUY|La specie che vive qui è il lamantino dei Caraibi. Una delle zone con più segnalazioni si trova attorno a Georgetown. +
+>GTM|La specie che vive qui è il lamantino dei Caraibi. Le segnalazioni si concentrano vicino al Mar dei Caraibi. +
+>NIC|La specie che vive qui è il lamantino dei Caraibi. Le segnalazioni registrate sono pochissime, per esempio sulla costa dei Caraibi, a sud. +
+>AGO|La specie che vive qui è il lamantino africano. Le segnalazioni si concentrano nella regione a nord di Luanda. +
+>GAB|La specie che vive qui è il lamantino africano. Le segnalazioni arrivano da più zone, per esempio nella regione costiera del parco di Loango. +
+>MRT|È il lamantino africano. Per il popolo Serer è un animale sacro: custodisce i segreti del futuro.
+>GHA|È il lamantino africano. Secondo alcuni studiosi è lui che ha ispirato Maame Water, lo spirito delle acque.
+>SLE|È il lamantino africano. Tra giugno e luglio, quando arrivano le piene, risale i fiumi. +
+>NER|È il lamantino africano: arriva fin qui risalendo il fiume Niger, a centinaia di chilometri dal mare.
+@an-foca
+>HRV|La specie che vive qui è la foca monaca mediterranea. Le segnalazioni si concentrano in Istria. +
+>CYP|La specie che vive qui è la foca monaca mediterranea. Il posto con più segnalazioni si trova attorno a Pafo. +
+@an-delfinifiume
+>MMR|Qui ne vivono 2 specie: la più avvistata è l'orcella asiatica. Una delle zone con più segnalazioni si trova nel nord-ovest. +
+>KHM|Qui ne vivono 2 specie: la più avvistata è l'orcella asiatica. Il posto con più segnalazioni si trova lungo il Mekong, vicino a Kratié. +
+@an-volantesc
+>BLR|La specie che vive qui è lo scoiattolo volante siberiano. Il posto con più segnalazioni si trova nel nord, tra i laghi. +
+@an-orice
+>SOM|La specie che vive qui è l'orice beisa. Le segnalazioni arrivano da più zone, per esempio nel nord, attorno ad Hargheisa. +
+@an-procavia
+>DZA|La specie che vive qui è l'irace del Capo. Il posto con più segnalazioni si trova nel sud, sui monti dell'Hoggar. +
+>SEN|La specie che vive qui è l'irace del Capo. Le segnalazioni si concentrano nelle colline di Kédougou, all'estremo sud-est. +
+>JOR|La specie che vive qui è l'irace del Capo. Le segnalazioni arrivano da più zone, per esempio nel sud, tra i canyon di Dana. +
+>YEM|La specie che vive qui è l'irace del Capo. Il posto con più segnalazioni si trova attorno a Taiz, sugli altopiani. +
+>BFA|La specie che vive qui è l'irace del Capo. Il posto con più segnalazioni si trova nell'est, la zona dei grandi parchi. +
+>SLE|La specie che vive qui è l'irace del Capo. Le segnalazioni registrate sono pochissime, per esempio nelle foreste dell'est. +
+>NER|La specie che vive qui è l'irace del Capo. Le segnalazioni registrate sono pochissime, per esempio nel deserto attorno ad Agadez. +
+@an-cervo
+>FRA|Le segnalazioni si concentrano nel sud, tra i Pirenei e il Mediterraneo. +
+>UKR|Le segnalazioni si concentrano nella regione di Kiev. +
+>CZE|Una delle zone con più segnalazioni si trova nell'ovest, attorno a Pilsen. +
+>BIH|Le segnalazioni registrate sono pochissime, per esempio nella zona che comprende Sarajevo e Mostar. +
+>MKD|Le segnalazioni registrate sono pochissime, per esempio vicino al lago di Prespa. +
+>LTU|Le segnalazioni arrivano da più zone, per esempio attorno a Kaunas. +
+>IRQ|Le segnalazioni registrate sono pochissime, per esempio nel deserto dell'ovest. +
+@an-capriolo
+>HRV|La specie che vive qui è il capriolo eurasiatico. Le segnalazioni arrivano da più zone, per esempio nei dintorni di Zagabria. +
+>MKD|La specie che vive qui è il capriolo eurasiatico. Una delle zone con più segnalazioni si trova nel sud, al confine con la Grecia. +
+>MNE|La specie che vive qui è il capriolo eurasiatico. Il posto con più segnalazioni si trova sulle montagne dell'est. +
+>SYR|La specie che vive qui è il capriolo eurasiatico. Le segnalazioni registrate sono pochissime, per esempio sulla costa, attorno a Latakia. +
+>IRQ|La specie che vive qui è il capriolo eurasiatico. Le segnalazioni registrate sono pochissime, per esempio nel nord, attorno a Erbil. +
+@an-mufl
+>AZE|Le segnalazioni registrate sono pochissime, per esempio nel Nakhchivan, la parte staccata dal resto del paese. +
+@an-criceto
+>DEU|La specie che vive qui è il criceto comune. Le segnalazioni si concentrano lungo il Reno, in Renania. +
+>AUT|La specie che vive qui è il criceto comune. Le segnalazioni si concentrano attorno a Vienna. +
+>SRB|La specie che vive qui è il criceto comune. Una delle zone con più segnalazioni si trova attorno a Belgrado. +
+>POL|La specie che vive qui è il criceto comune. Le segnalazioni si concentrano nell'est, attorno a Lublino. +
+>NLD|La specie che vive qui è il criceto comune. Il posto con più segnalazioni si trova in Limburgo, all'estremo sud. +
+>UKR|La specie che vive qui è il criceto comune. Le segnalazioni arrivano da più zone, per esempio nell'ovest del paese. +
+>MDA|La specie che vive qui è il criceto comune. Le segnalazioni registrate sono pochissime, per esempio nel nord-ovest. +
+>SVK|La specie che vive qui è il criceto comune. Le segnalazioni si concentrano nell'ovest, verso Trnava. +
+>BLR|La specie che vive qui è il criceto comune. Le segnalazioni registrate sono pochissime, per esempio nell'ovest del paese. +
+>IRN|La specie che vive qui è il criceto dorato di Turchia. Le segnalazioni arrivano da più zone, per esempio nell'ovest, attorno ad Hamadan. +
+>ARM|La specie che vive qui è il criceto dorato di Turchia. Le segnalazioni arrivano da più zone, per esempio nel nord-ovest, sull'altopiano. +
+@an-ghiro
+>EGY|Il posto con più segnalazioni si trova nel deserto occidentale. +
+>MAR|Una delle zone con più segnalazioni si trova nel sud, attorno ad Agadir. +
+>SAU|Le segnalazioni si concentrano nella regione di Medina. +
+>JOR|Le segnalazioni registrate sono pochissime, per esempio attorno ad Aqaba, sul Mar Rosso. +
+>MLI|Il posto con più segnalazioni si trova attorno a Bamako, lungo il Niger. +
+>NER|Le segnalazioni si concentrano nell'ovest, lungo il fiume Niger. +
+>BEN|Le segnalazioni registrate sono pochissime, per esempio nel nord, la zona del parco W. +
+>GNB|Le segnalazioni registrate sono pochissime, per esempio nell'est del paese. +
+>AFG|Qui ne vivono 2 specie diverse. Il posto con più segnalazioni si trova attorno a Kabul. +
+>PAK|Qui ne vivono 2 specie diverse. Una delle zone con più segnalazioni si trova nel nord-ovest, tra i monti. +
+>AZE|Qui ne vivono 2 specie diverse. Le segnalazioni arrivano da più zone, per esempio nel Nakhchivan, la parte staccata dal resto del paese. +
+>RWA|Qui ne vivono 2 specie diverse. Il posto con più segnalazioni si trova nel sud del paese. +
+>TKM|Qui ne vivono 2 specie diverse. Le segnalazioni registrate sono pochissime, per esempio nell'ovest, sul mar Caspio. +
+>NAM|Qui ne vivono 2 specie diverse. Una delle zone con più segnalazioni si trova nel nord, attorno all'altopiano del Waterberg. +
+>SLE|Qui ne vivono 2 specie diverse. Una delle zone con più segnalazioni si trova nelle foreste dell'est. +
+>SSD|Qui ne vivono 2 specie diverse. Il posto con più segnalazioni si trova nel sud-est, verso il Kenya. +
+>BDI|Qui ne vivono 2 specie diverse. Il posto con più segnalazioni si trova nel nord-ovest. +
+>CAF|Qui ne vivono 2 specie diverse. Le segnalazioni si concentrano nelle foreste del sud. +
+>ETH|Qui ne vivono 3 specie diverse. Una delle zone con più segnalazioni si trova nell'Oromia, la regione più grande. +
+>TZA|Qui ne vivono 3 specie diverse. Le segnalazioni arrivano da più zone, per esempio nel nord, attorno ad Arusha. +
+>GIN|Qui ne vivono 3 specie diverse. Le segnalazioni si concentrano nelle foreste del sud-est. +
+>LBR|Qui ne vivono 3 specie diverse. Il posto con più segnalazioni si trova nei monti Nimba, a nord. +
+>TGO|Qui ne vivono 3 specie diverse. Il posto con più segnalazioni si trova sugli altopiani del centro-sud. +
+>GAB|Qui ne vivono 3 specie diverse. Le segnalazioni registrate sono pochissime, per esempio lungo il fiume Ogooué, attorno a Lambaréné. +
+>MNG|La specie che vive qui è il driomio. Il posto con più segnalazioni si trova nell'ovest, sui monti Altai. +
+>KGZ|La specie che vive qui è il driomio. Le segnalazioni si concentrano nell'ovest, tra i boschi di noci. +
+>MOZ|Qui ne vivono 4 specie diverse. Il posto con più segnalazioni si trova nella regione del parco di Gorongosa. +
+@an-talpa
+>MEX|Qui ne vivono 2 specie diverse. Il posto con più segnalazioni si trova nella Bassa California. +
+>KAZ|Qui ne vivono 2 specie diverse. Le segnalazioni registrate sono pochissime, per esempio nell'est, sui monti Altai. +
+>LAO|Qui ne vivono 2 specie diverse. Il posto con più segnalazioni si trova all'estremo sud, lungo il Mekong. +
+>THA|Il posto con più segnalazioni si trova nel nord, attorno a Chiang Mai. +
+>MMR|Una delle zone con più segnalazioni si trova all'estremo nord. +
+@an-ermellino
+>PRT|Il posto con più segnalazioni si trova nel nord, tra le montagne. +
+>CZE|Le segnalazioni arrivano da più zone, per esempio nella Boemia del sud, piena di stagni. +
+>HRV|Le segnalazioni registrate sono pochissime, per esempio attorno a Fiume e sui monti del Gorski Kotar. +
+>PAK|Una delle zone con più segnalazioni si trova nel nord-ovest, tra i monti. +
+>LTU|Le segnalazioni registrate sono pochissime, per esempio sul mar Baltico, attorno a Klaipėda. +
+>MNG|Il posto con più segnalazioni si trova nell'ovest, sui monti Altai. +
+>BLR|Le segnalazioni si concentrano nell'ovest del paese. +
+>UZB|Le segnalazioni registrate sono pochissime, per esempio nella regione di Tashkent. +
+>TJK|Le segnalazioni registrate sono pochissime, per esempio sui monti del Pamir. +
+@an-orsonero
+>PRK|La specie che vive qui è l'orso dal collare. Le segnalazioni registrate sono pochissime, per esempio nel nord-ovest, verso la Cina. +
+>KOR|La specie che vive qui è l'orso dal collare. Le segnalazioni registrate sono pochissime, per esempio all'estremo sud-ovest, tra le isole. +
+>KHM|La specie che vive qui è l'orso dal collare. Il posto con più segnalazioni si trova nelle foreste del nord. +
+@an-muschio
+>MNG|La specie che vive qui è il mosco siberiano. Il posto con più segnalazioni si trova attorno alla capitale, Ulan Bator. +
+@an-citello
+>SRB|La specie che vive qui è il citello comune. Le segnalazioni si concentrano nella pianura del Banato. +
+>POL|La specie che vive qui è il citello comune. Le segnalazioni arrivano da più zone, per esempio nel sud-ovest, attorno a Breslavia. +
+>MDA|La specie che vive qui è il citello comune. Il posto con più segnalazioni si trova nel nord del paese. +
+@an-manul
+>PAK|Le segnalazioni registrate sono pochissime, per esempio nel nord-ovest, tra i monti. +
+>NPL|Le segnalazioni si concentrano nell'ovest del paese. +
+>TKM|Le segnalazioni registrate sono pochissime, per esempio attorno ad Ashgabat. +
+@an-leoneber
+>EGY|Una delle zone con più segnalazioni si trova attorno ad Assuan, sul Nilo. +
+>SAU|Le segnalazioni si concentrano attorno a Riad. +
+>DZA|Una delle zone con più segnalazioni si trova sugli altopiani dell'ovest. +
+>UZB|Le segnalazioni registrate sono pochissime, per esempio nel deserto attorno a Bukhara. +
+>JOR|Le segnalazioni registrate sono pochissime, per esempio attorno ad Aqaba, sul Mar Rosso. +
+>KWT|Le segnalazioni registrate sono pochissime, per esempio nel nord del paese. +
+>TCD|Le segnalazioni registrate sono pochissime, per esempio vicino alle rocce dell'Ennedi, nel Sahara. +
+>SYR|È stato fotografato nel 2000 e nel 2001 vicino a Palmira, la città romana nel deserto. +
+>IRQ|Vive nei deserti dell'ovest, anche attorno a Najaf. +
+>TKM|Vive nel Karakum, il deserto di sabbia nera che copre quasi tutto il paese. +
+>IRN|Vive tra le dune del centro del paese, e cacciarlo è vietato. +
+>OMN|Tra il 2021 e il 2022 è stato segnalato in più punti del Dhofar, nel sud. +
+>MLI|Una notte del 2011 ne è stato visto uno vicino al lago Faguibine, non lontano da Timbuctù. +
+>MAR|Un maschio seguito dagli studiosi ha fatto 14 chilometri in trenta ore. +
+@an-orecchioni
+>AGO|Le segnalazioni si concentrano nel deserto della costa sud. +
+>UGA|Le segnalazioni registrate sono pochissime, per esempio vicino alle cascate Murchison. +
+@an-sciacallo
+>ESP|La specie che vive qui è lo sciacallo dorato. Le segnalazioni si concentrano in Andalusia. +
+>SRB|La specie che vive qui è lo sciacallo dorato. Le segnalazioni si concentrano nella valle della Morava. +
+>NLD|La specie che vive qui è lo sciacallo dorato. Una delle zone con più segnalazioni si trova attorno a Utrecht. +
+>UKR|La specie che vive qui è lo sciacallo dorato. Le segnalazioni si concentrano vicino a Odessa e al delta del Danubio. +
+>AFG|La specie che vive qui è lo sciacallo dorato. Le segnalazioni si concentrano nell'ovest, attorno a Herat. +
+>SAU|La specie che vive qui è lo sciacallo dorato. Le segnalazioni registrate sono pochissime, per esempio nell'est, sul Golfo. +
+>SVK|La specie che vive qui è lo sciacallo dorato. Le segnalazioni registrate sono pochissime, per esempio attorno a Bratislava. +
+>LVA|La specie che vive qui è lo sciacallo dorato. Le segnalazioni registrate sono pochissime, per esempio nell'ovest, in Curlandia. +
+>KHM|La specie che vive qui è lo sciacallo dorato. Il posto con più segnalazioni si trova nelle foreste del nord. +
+>TKM|La specie che vive qui è lo sciacallo dorato. Le segnalazioni registrate sono pochissime, per esempio nell'est, lungo l'Amu Darya. +
+>EGY|Il posto con più segnalazioni si trova attorno ad Assuan, sul Nilo. +
+>LBY|Le segnalazioni si concentrano nel deserto del sud-est. +
+>ERI|Le segnalazioni registrate sono pochissime, per esempio lungo il Mar Rosso. +
+>CMR|Le segnalazioni registrate sono pochissime, per esempio all'estremo nord, la zona del parco di Waza. +
+>NER|Le segnalazioni registrate sono pochissime, per esempio nel sud, attorno a Maradi. +
+>BEN|Una delle zone con più segnalazioni si trova nel sud, attorno a Porto-Novo. +
+>TJK|È lo sciacallo dorato: qui una cucciolata va da tre a sette piccoli. +
+>MLI|È il lupo dorato africano, che a lungo è stato scambiato per uno sciacallo. Vive tra le montagne aride del Sahel.
+@an-gattosel
+>CHN|La specie che vive qui è il gatto selvatico afroasiatico. Le segnalazioni registrate sono pochissime, per esempio nello Xinjiang, all'estremo ovest. +
+>ARE|La specie che vive qui è il gatto selvatico afroasiatico. Le segnalazioni registrate sono pochissime, per esempio nell'emirato di Abu Dhabi. +
+>KAZ|La specie che vive qui è il gatto selvatico afroasiatico. Le segnalazioni si concentrano nella regione di Almaty. +
+>COD|La specie che vive qui è il gatto selvatico afroasiatico. Le segnalazioni registrate sono pochissime, per esempio vicino al lago Tanganica. +
+>TUN|La specie che vive qui è il gatto selvatico afroasiatico. Le segnalazioni registrate sono pochissime, per esempio sui monti dell'ovest. +
+>IRQ|La specie che vive qui è il gatto selvatico afroasiatico. Le segnalazioni registrate sono pochissime, per esempio tra i monti del Kurdistan. +
+>BFA|La specie che vive qui è il gatto selvatico afroasiatico. Le segnalazioni si concentrano nell'est, la zona dei grandi parchi. +
+>SDN|La specie che vive qui è il gatto selvatico afroasiatico. Una delle zone con più segnalazioni si trova lungo il Nilo Azzurro. +
+>SSD|La specie che vive qui è il gatto selvatico afroasiatico. Le segnalazioni si concentrano nel sud-est, verso il Kenya. +
+>LSO|La specie che vive qui è il gatto selvatico afroasiatico. Le segnalazioni registrate sono pochissime, per esempio sulle montagne del centro. +
+>BIH|Le segnalazioni registrate sono pochissime, per esempio nella zona che comprende Sarajevo e Mostar. +
+>MKD|Le segnalazioni registrate sono pochissime, per esempio attorno al lago di Dojran. +
+>MNE|Le segnalazioni arrivano da più zone, per esempio attorno alle Bocche di Cattaro. +
+>BLR|Le segnalazioni registrate sono pochissime, per esempio nell'ovest del paese. +
+>EGY|È il gatto africano, l'antenato di quello di casa: gli antichi Egizi lo veneravano.
+>AFG|È il gatto selvatico asiatico, macchiettato. Si cacciava per la pelliccia: nel 1977 nei bazar di Kabul se ne contavano più di 1.200.
+>PAK|È il gatto selvatico asiatico, color sabbia a macchioline: vive nelle zone aride del Sindh.
+>KGZ|È il gatto selvatico asiatico. Vicino al lago Issyk-Kul caccia lepri, nelle valli dei fiumi soprattutto fagiani.
+>TKM|È il gatto selvatico asiatico. Mangia gerbilli, lucertole, uccellini e perfino cavallette.
+>TJK|È il gatto selvatico asiatico. Il suo rivale più pericoloso è il lupo, che gli distrugge le tane.
+@an-mangusta
+>IRQ|Qui ne vivono 2 specie diverse. Le segnalazioni registrate sono pochissime, per esempio vicino alle rovine di Babilonia. +
+>TUN|La specie che vive qui è la mangusta egiziana. Le segnalazioni arrivano da più zone, per esempio su Capo Bon. +
+>SYR|La specie che vive qui è la mangusta egiziana. Una delle zone con più segnalazioni si trova sulla costa, attorno a Latakia. +
+>OMN|La specie che vive qui è la mangusta dalla coda bianca. Il posto con più segnalazioni si trova nel Dhofar, all'estremo sud. +
+>PHL|Le segnalazioni registrate sono pochissime, per esempio sull'isola di Palawan. +
+>BHR|Le segnalazioni registrate sono pochissime, per esempio attorno a Manama. +
+@an-lepre
+>ARE|La specie che vive qui è la lepre del Capo. Il posto con più segnalazioni si trova attorno a Dubai. +
+>YEM|La specie che vive qui è la lepre del Capo. Le segnalazioni si concentrano lungo il Mar Rosso. +
+>QAT|La specie che vive qui è la lepre del Capo. Le segnalazioni registrate sono pochissime, per esempio nella parte ovest del paese. +
+>COD|La specie che vive qui è la lepre di savana. Le segnalazioni registrate sono pochissime, per esempio nel sud, attorno a Lubumbashi. +
+>BFA|La specie che vive qui è la lepre di savana. Le segnalazioni registrate sono pochissime, per esempio nell'est, la zona dei grandi parchi. +
+>RWA|La specie che vive qui è la lepre di savana. Il posto con più segnalazioni si trova nell'est, la zona del parco dell'Akagera. +
+>AGO|La specie che vive qui è la lepre di savana. Le segnalazioni registrate sono pochissime, per esempio nell'est, verso lo Zambia. +
+>GIN|La specie che vive qui è la lepre di savana. Le segnalazioni registrate sono pochissime, per esempio nelle savane dell'est. +
+>GMB|La specie che vive qui è la lepre di savana. Le segnalazioni si concentrano lungo il fiume Gambia, a metà strada. +
+>NER|La specie che vive qui è la lepre di savana. Le segnalazioni registrate sono pochissime, per esempio attorno alla capitale, Niamey. +
+>TGO|La specie che vive qui è la lepre di savana. Le segnalazioni registrate sono pochissime, per esempio vicino alla costa. +
+>CAF|La specie che vive qui è la lepre di savana. Il posto con più segnalazioni si trova nel sud-est, lungo il confine con il Congo. +
+>ZWE|Qui ne vivono 2 specie: la più avvistata è la lepre di savana. Il posto con più segnalazioni si trova nel sud, attorno alle colline Matobo. +
+>MOZ|Qui ne vivono 2 specie: la più avvistata è la lepre di savana. Le segnalazioni si concentrano nell'ovest, lungo lo Zambesi. +
+>TCD|Qui ne vivono 2 specie: la più avvistata è la lepre di savana. Le segnalazioni arrivano da più zone, per esempio nel Sahara, a nord. +
+@an-civetta
+>EGY|La specie che vive qui è la genetta comune. Le segnalazioni registrate sono pochissime, per esempio attorno ad Assuan, sul Nilo. +
+>LBY|La specie che vive qui è la genetta comune. Le segnalazioni registrate sono pochissime, per esempio nel deserto al centro del paese. +
+>SAU|La specie che vive qui è la genetta comune. Le segnalazioni registrate sono pochissime, per esempio sui monti del sud-ovest. +
+>YEM|La specie che vive qui è la genetta comune. Le segnalazioni registrate sono pochissime, per esempio nella regione dell'Hadramaut. +
+>OMN|La specie che vive qui è la genetta comune. Il posto con più segnalazioni si trova nel Dhofar, all'estremo sud. +
+@an-martora
+>LIE|Qui ne vivono 2 specie: la più avvistata è la faina. Il posto con più segnalazioni si trova attorno a Vaduz. +
+>SYR|Qui ne vivono 2 specie: la più avvistata è la faina. Le segnalazioni arrivano da più zone, per esempio sulla costa, attorno a Latakia. +
+>AZE|Qui ne vivono 2 specie: la più avvistata è la faina. Le segnalazioni registrate sono pochissime, per esempio ai piedi del Caucaso. +
+>IRQ|Qui ne vivono 2 specie: la più avvistata è la faina. Le segnalazioni registrate sono pochissime, per esempio tra i monti del Kurdistan. +
+>LAO|La specie che vive qui è la martora dalla gola gialla. Il posto con più segnalazioni si trova nella Piana delle Giare. +
+@uc-fenicotteri
+>SRB|La specie che vive qui è il fenicottero rosa. Si incontra, per esempio, nel nord, vicino all'Ungheria. +
+>BGD|La specie che vive qui è il fenicottero rosa. È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nel sud-est. +
+>BIH|La specie che vive qui è il fenicottero rosa. Si incontra soprattutto nella Repubblica Serba, una delle due parti del paese. +
+>LBN|La specie che vive qui è il fenicottero rosa. Gli avvistamenti registrati sono pochissimi, per esempio attorno a Beirut. +
+>SSD|La specie che vive qui è il fenicottero rosa. Gli avvistamenti registrati sono pochissimi, per esempio nel sud, attorno a Giuba. +
+>COG|La specie che vive qui è il fenicottero rosa. Gli avvistamenti registrati sono pochissimi, per esempio attorno a Pointe-Noire, sull'oceano. +
+>ERI|Gli avvistamenti si concentrano lungo il Mar Rosso. +
+>GIN|Gli avvistamenti registrati sono pochi, soprattutto attorno a Conakry. +
+>BDI|Gli avvistamenti registrati sono pochi, soprattutto vicino al lago Tanganica. +
+>DJI|Si può incontrare tutto l'anno, per esempio attorno alla capitale. +
+@uc-pellicani
+>ITA|Si può incontrare tutto l'anno, per esempio in Sardegna. +
+>FRA|Si incontra, per esempio, in Provenza e sulle Alpi del sud. +
+>UKR|Arriva per l'estate, soprattutto vicino a Odessa e al delta del Danubio. +
+>AFG|Gli avvistamenti registrati sono pochissimi, per esempio nell'ovest, attorno a Herat. +
+>BGD|Gli avvistamenti registrati sono pochi, soprattutto nell'ovest, lungo il Gange. +
+>HRV|Si incontra, per esempio, lungo la Sava, a est. +
+>IRQ|Gli avvistamenti registrati sono pochi, per esempio lungo il Tigri, a nord di Baghdad. +
+>SOM|Gli avvistamenti registrati sono pochi, soprattutto nel sud, lungo il fiume Uebi Scebeli. +
+>SDN|Gli avvistamenti si concentrano attorno a Khartoum, dove si uniscono i due Nili. +
+>COG|Gli avvistamenti registrati sono pochi, soprattutto lungo la costa dell'oceano. +
+>CZE|La specie che vive qui è il pellicano bianco maggiore. Arriva per l'estate, soprattutto nel nord-est, in Slesia. +
+>BIH|La specie che vive qui è il pellicano bianco maggiore. Gli avvistamenti si concentrano nella Repubblica Serba, una delle due parti del paese. +
+>SYR|La specie che vive qui è il pellicano bianco maggiore. Si incontra soprattutto sulla costa, attorno a Latakia. +
+>SAU|Gli avvistamenti si concentrano all'estremo sud, sul Mar Rosso. +
+>NGA|Si incontra, per esempio, all'estremo nord, ai bordi del Sahel. +
+>YEM|Gli avvistamenti si concentrano lungo il Mar Rosso. +
+>MLI|Gli avvistamenti registrati sono pochi, soprattutto nel delta interno del Niger. +
+>GNQ|Gli avvistamenti registrati sono pochissimi, per esempio sulla costa della terraferma. +
+>DJI|Gli avvistamenti si concentrano attorno alla capitale. +
+>CAF|Gli avvistamenti registrati sono pochissimi, per esempio nell'est del paese. +
+>DZA|Qui ne vivono 2 specie diverse. Gli avvistamenti registrati sono pochissimi, per esempio attorno ad Algeri. +
+>PHL|La specie che vive qui è il pellicano delle Filippine. Gli avvistamenti registrati sono pochi, per esempio sull'isola di Mindoro. +
+>NPL|La specie che vive qui è il pellicano delle Filippine. Gli avvistamenti si concentrano nell'est del paese. +
+>KHM|La specie che vive qui è il pellicano delle Filippine. Si può incontrare tutto l'anno, soprattutto vicino al grande lago Tonlé Sap. +
+>ERI|La specie che vive qui è il pellicano grigio. Si può incontrare tutto l'anno, soprattutto lungo il Mar Rosso. +
+>SLE|La specie che vive qui è il pellicano grigio. Gli avvistamenti registrati sono pochi, soprattutto attorno a Freetown. +
+>SWZ|La specie che vive qui è il pellicano grigio. Si può incontrare tutto l'anno, soprattutto nelle pianure dell'est. +
+@uc-aquilareale
+>EGY|Gli avvistamenti si concentrano nel sud del Sinai. +
+>CZE|Si incontra, per esempio, nell'est, in Moravia. +
+>AFG|Si può incontrare tutto l'anno, per esempio nell'ovest, attorno a Herat. +
+>SVN|Si incontra soprattutto nella valle dell'Isonzo. +
+>MDA|Gli avvistamenti registrati sono pochi, per esempio nel sud, in Gagauzia. +
+>SVK|Si può incontrare tutto l'anno, soprattutto nel nord, tra i monti Tatra. +
+>AZE|Si può incontrare tutto l'anno, soprattutto nel nord, tra il Caucaso e il Caspio. +
+>LVA|Si incontra, per esempio, nell'ovest, in Curlandia. +
+>YEM|Gli avvistamenti registrati sono pochissimi, per esempio attorno a Sana'a. +
+@uc-guforeale
+>SRB|Si incontra, per esempio, nel sud-est, verso la Bulgaria. +
+>PRK|Gli avvistamenti registrati sono pochissimi, per esempio nell'ovest, vicino a Pyongyang. +
+>AFG|Si incontra, per esempio, nell'ovest, attorno a Herat. +
+>LIE|Gli avvistamenti si concentrano attorno a Vaduz. +
+>SYR|Gli avvistamenti registrati sono pochi, per esempio attorno a Homs. +
+>TKM|Gli avvistamenti registrati sono pochissimi, per esempio nell'est, lungo l'Amu Darya. +
+@uc-gufonevi
+>ESP|Passa l'inverno, soprattutto nelle Asturie. +
+>CHN|Passa l'inverno, soprattutto nella Mongolia Interna. +
+>AUT|Si incontra, per esempio, in Bassa Austria. +
+>POL|Passa l'inverno, per esempio attorno a Varsavia. +
+>ALB|Gli avvistamenti registrati sono pochissimi, per esempio nel sud-est, tra i monti e i laghi. +
+>LTU|Si incontra, per esempio, attorno a Kaunas. +
+>LVA|Si incontra, per esempio, nel nord, in Vidzeme. +
+@uc-struzzo
+>ERI|La specie che vive qui è lo struzzo comune. Gli avvistamenti registrati sono pochi, soprattutto lungo il Mar Rosso. +
+>SEN|La specie che vive qui è lo struzzo comune. Si incontra soprattutto lungo la costa a est di Dakar. +
+>MLI|La specie che vive qui è lo struzzo comune. Gli avvistamenti registrati sono pochissimi, per esempio attorno a Timbuctù. +
+>CAF|La specie che vive qui è lo struzzo comune. Gli avvistamenti registrati sono pochi, soprattutto nell'est del paese. +
+@uc-cicogna
+>ITA|Si può incontrare tutto l'anno, soprattutto in Piemonte. +
+>FRA|Si può incontrare tutto l'anno, per esempio nel sud, tra i Pirenei e il Mediterraneo. +
+>UKR|Arriva per l'estate, per esempio nell'ovest del paese. +
+>MLT|Arriva per l'estate, soprattutto nel nord di Malta. +
+>IRL|Si incontra soprattutto nel sud-est, attorno a Wexford. +
+>IRN|Si incontra, per esempio, nel nord-ovest, vicino al lago di Urmia. +
+>AFG|Gli avvistamenti registrati sono pochissimi, per esempio a nord di Kabul. +
+>LKA|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio sulla costa sud. +
+>AND|Gli avvistamenti registrati sono pochi, per esempio attorno alla capitale. +
+>PAK|Gli avvistamenti registrati sono pochi, soprattutto nel Sindh, lungo l'Indo. +
+>NGA|Gli avvistamenti si concentrano all'estremo nord, ai bordi del Sahel. +
+>TWN|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>SYR|Arriva per l'estate, per esempio attorno ad Hama, lungo l'Oronte. +
+>ERI|Gli avvistamenti registrati sono pochi, soprattutto sull'altopiano di Asmara. +
+>SOM|Gli avvistamenti registrati sono pochissimi, per esempio nel nord, attorno ad Hargheisa. +
+>BFA|Gli avvistamenti registrati sono pochi, soprattutto nell'ovest, attorno a Bobo-Dioulasso. +
+>QAT|Gli avvistamenti registrati sono pochi, soprattutto nella parte ovest del paese. +
+>CIV|Gli avvistamenti registrati sono pochi, per esempio nelle savane del nord. +
+>KGZ|Gli avvistamenti si concentrano nell'ovest, tra i boschi di noci. +
+>KWT|Gli avvistamenti si concentrano nel nord del paese. +
+>MMR|Gli avvistamenti registrati sono pochissimi, per esempio sull'altopiano dello Shan. +
+>NPL|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nel centro del paese. +
+>CMR|Passa l'inverno, soprattutto all'estremo nord, la zona del parco di Waza. +
+>MRT|Si vede tra maggio e agosto, per esempio nel sud-est, verso il Mali. +
+>AGO|Gli avvistamenti registrati sono pochi, soprattutto sull'altopiano del sud. +
+>KOS|Arriva per l'estate. +
+>TKM|Gli avvistamenti registrati sono pochissimi, per esempio attorno ad Ashgabat. +
+>TJK|Gli avvistamenti si concentrano nel nord del paese. +
+>MLI|Gli avvistamenti si concentrano nel delta interno del Niger. +
+>BHR|Gli avvistamenti registrati sono pochissimi, per esempio nel sud dell'isola. +
+>NER|Si incontra soprattutto nel sud, attorno a Zinder. +
+>TGO|Gli avvistamenti registrati sono pochissimi, per esempio nel centro del paese. +
+>GAB|Gli avvistamenti registrati sono pochissimi, per esempio nella regione costiera del parco di Loango. +
+>DJI|Gli avvistamenti registrati sono pochi, soprattutto vicino al golfo di Tagiura. +
+>GNB|Gli avvistamenti registrati sono pochissimi, per esempio sulla costa vicino a Bissau. +
+>CAF|Gli avvistamenti registrati sono pochissimi, per esempio nel sud-est, lungo il confine con il Congo. +
+>STP|Gli avvistamenti registrati sono pochi, soprattutto sull'isola di Príncipe. +
+@uc-marabu
+>NGA|La specie che vive qui è il marabù africano. Gli avvistamenti registrati sono pochi, per esempio nel sud-ovest, attorno a Ibadan. +
+>ERI|La specie che vive qui è il marabù africano. Gli avvistamenti registrati sono pochissimi, per esempio sull'altopiano di Asmara. +
+>SOM|La specie che vive qui è il marabù africano. Si può incontrare tutto l'anno, soprattutto nel nord, attorno ad Hargheisa. +
+>MRT|La specie che vive qui è il marabù africano. Gli avvistamenti registrati sono pochissimi, per esempio nel sud-ovest, vicino al fiume Senegal. +
+>GIN|La specie che vive qui è il marabù africano. Gli avvistamenti registrati sono pochissimi, per esempio sulla costa nord. +
+>GMB|La specie che vive qui è il marabù africano. Passa l'inverno, soprattutto lungo il fiume Gambia, nell'interno. +
+>GAB|La specie che vive qui è il marabù africano. Gli avvistamenti registrati sono pochissimi, per esempio attorno a Libreville. +
+>GNB|La specie che vive qui è il marabù africano. Gli avvistamenti registrati sono pochi, soprattutto nelle foreste del sud. +
+@uc-gru
+>ITA|Passa l'inverno, soprattutto in Piemonte. +
+>TWN|Passa l'inverno. +
+>IRQ|Gli avvistamenti registrati sono pochi, soprattutto tra i monti del Kurdistan. +
+>TKM|Gli avvistamenti registrati sono pochi, soprattutto nel sud-est, vicino a Merv. +
+>SRB|La specie che vive qui è la gru cenerina. Passa l'inverno, soprattutto nella pianura del Banato. +
+>MLT|La specie che vive qui è la gru cenerina. Passa l'inverno, per esempio sull'isola di Gozo. +
+>LBY|La specie che vive qui è la gru cenerina. Passa l'inverno, soprattutto nel deserto del sud-est. +
+>HRV|La specie che vive qui è la gru cenerina. Passa l'inverno, soprattutto lungo la Sava, a est. +
+>LIE|La specie che vive qui è la gru cenerina. Si incontra, per esempio, nella palude di Ruggell, lungo il Reno. +
+>MDA|La specie che vive qui è la gru cenerina. È di passaggio, in primavera e in autunno, per esempio nel sud, in Gagauzia. +
+>AND|La specie che vive qui è la gru cenerina. Gli avvistamenti registrati sono pochi, per esempio nel nord-ovest, tra le cime più alte. +
+>MKD|La specie che vive qui è la gru cenerina. Gli avvistamenti registrati sono pochi, soprattutto nel sud, attorno a Bitola. +
+>OMN|La specie che vive qui è la gru cenerina. Passa l'inverno, soprattutto nel Dhofar, all'estremo sud. +
+>AFG|Gli avvistamenti registrati sono pochi, soprattutto nel nord, attorno a Mazar-i-Sharif. +
+>SAU|È di passaggio, quasi sempre in autunno, soprattutto nella regione della Mecca, verso il Mar Rosso. +
+>YEM|Gli avvistamenti registrati sono pochi, soprattutto lungo il Mar Rosso. +
+>TJK|Gli avvistamenti registrati sono pochi, soprattutto nel sud-ovest, verso l'Afghanistan. +
+>PHL|La specie che vive qui è la gru antigone. È una rarità: gli avvistamenti registrati sono pochissimi. +
+>BFA|La specie che vive qui è la gru coronata nera. Gli avvistamenti registrati sono pochi, soprattutto nell'est, la zona dei grandi parchi. +
+>CMR|La specie che vive qui è la gru coronata nera. Si può incontrare tutto l'anno, soprattutto all'estremo nord, la zona del parco di Waza. +
+>MRT|La specie che vive qui è la gru coronata nera. Gli avvistamenti si concentrano nel sud-ovest, vicino al fiume Senegal. +
+>GIN|La specie che vive qui è la gru coronata nera. Gli avvistamenti registrati sono pochissimi, per esempio sulla costa nord. +
+>MLI|La specie che vive qui è la gru coronata nera. Gli avvistamenti registrati sono pochi, soprattutto nel delta interno del Niger. +
+>SLE|La specie che vive qui è la gru coronata nera. Gli avvistamenti registrati sono pochissimi, per esempio attorno a Freetown. +
+>NER|La specie che vive qui è la gru coronata nera. Si può incontrare tutto l'anno, soprattutto nell'ovest, lungo il fiume Niger. +
+>TGO|La specie che vive qui è la gru coronata nera. Gli avvistamenti registrati sono pochissimi, per esempio nelle savane del nord. +
+>CAF|La specie che vive qui è la gru coronata nera. Gli avvistamenti registrati sono pochissimi, per esempio nell'est del paese. +
+@uc-faraona
+>SAU|La specie che vive qui è la faraona mitrata. Si incontra soprattutto all'estremo sud, sul Mar Rosso. +
+>YEM|La specie che vive qui è la faraona mitrata. Gli avvistamenti registrati sono pochi, soprattutto lungo il Mar Rosso. +
+>BFA|La specie che vive qui è la faraona mitrata. Si incontra soprattutto nel sud, verso il Ghana. +
+>RWA|La specie che vive qui è la faraona mitrata. Si può incontrare tutto l'anno, soprattutto nell'est, la zona del parco dell'Akagera. +
+>MRT|La specie che vive qui è la faraona mitrata. Gli avvistamenti registrati sono pochissimi, per esempio sulla costa, la zona del Banc d'Arguin. +
+>BDI|La specie che vive qui è la faraona mitrata. Gli avvistamenti registrati sono pochi, soprattutto attorno a Bujumbura, sul lago Tanganica. +
+>STP|La specie che vive qui è la faraona mitrata. Gli avvistamenti registrati sono pochi, soprattutto sull'isola di São Tomé. +
+@uc-cigni
+>EGY|La specie che vive qui è il cigno reale. È una rarità: gli avvistamenti registrati sono pochissimi, per esempio lungo il Mar Rosso. +
+>UKR|Si può incontrare tutto l'anno, per esempio nella regione di Kiev. +
+>TKM|Gli avvistamenti registrati sono pochissimi, per esempio nell'ovest, sul mar Caspio. +
+>CUB|La specie che vive qui è il cigno minore. È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nella zona della palude di Zapata. +
+>TWN|La specie che vive qui è il cigno minore. Passa l'inverno. +
+>OMN|La specie che vive qui è il cigno minore. È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nel Dhofar, all'estremo sud. +
+@uc-fregata
+>ESP|La specie che vive qui è la fregata magnifica. È di passaggio, in primavera e in autunno. +
+>FRA|La specie che vive qui è la fregata magnifica. È di passaggio, in primavera e in autunno, per esempio in Provenza e sulle Alpi del sud. +
+>DNK|La specie che vive qui è la fregata magnifica. È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nello Jutland centrale. +
+>HND|La specie che vive qui è la fregata magnifica. Si può incontrare tutto l'anno, soprattutto nelle isole della Baia, nei Caraibi. +
+>LCA|La specie che vive qui è la fregata magnifica. Si può incontrare tutto l'anno, per esempio all'estremo nord dell'isola. +
+>SGP|Si incontra, per esempio, nel centro dell'isola. +
+>MDV|Si può incontrare tutto l'anno. +
+>KHM|Gli avvistamenti si concentrano sulla costa, attorno a Sihanoukville. +
+>GRD|La specie che vive qui è la fregata magnifica. Si può incontrare tutto l'anno, soprattutto attorno alla capitale, Saint George's. +
+>DMA|La specie che vive qui è la fregata magnifica. Si può incontrare tutto l'anno, per esempio attorno alla capitale, Roseau. +
+>VCT|La specie che vive qui è la fregata magnifica. Si può incontrare tutto l'anno, per esempio attorno alla capitale, Kingstown. +
+@uc-martin
+>ITA|Si incontra, per esempio, in Lombardia. +
+>FRA|Si incontra, per esempio, nel sud, tra i Pirenei e il Mediterraneo. +
+>PRK|Arriva per l'estate, soprattutto nel nord-ovest, verso la Cina. +
+>AFG|Si può incontrare tutto l'anno, soprattutto attorno a Bamiyan, la valle dei Buddha. +
+>LBY|È di passaggio, quasi sempre in autunno, soprattutto nell'est, tra le oasi del Sahara. +
+>SGP|Passa l'inverno, soprattutto nel centro dell'isola. +
+>ARE|Si incontra, per esempio, nell'emirato di Sharja. +
+>LIE|Si incontra, per esempio, nel nord, lungo il Reno. +
+>AND|Passa l'inverno, per esempio attorno alla capitale. +
+>TUN|Si incontra, per esempio, nel sud, vicino a Djerba. +
+>MNG|Arriva per l'estate, soprattutto nelle steppe dell'est. +
+>TWN|Si può incontrare tutto l'anno. +
+>PHL|Si incontra, per esempio, nella baia di Manila. +
+>SYR|Si incontra, per esempio, sulla costa, attorno a Latakia. +
+>SEN|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio attorno a Saint-Louis, alla foce del fiume Senegal. +
+>IRQ|Si può incontrare tutto l'anno, soprattutto tra i monti del Kurdistan. +
+>QAT|Passa l'inverno, soprattutto a sud di Doha. +
+>SDN|Gli avvistamenti registrati sono pochi, soprattutto attorno a Khartoum, dove si uniscono i due Nili. +
+>KWT|Si incontra soprattutto nel nord del paese. +
+>TKM|Si può incontrare tutto l'anno, soprattutto nell'est, lungo l'Amu Darya. +
+>BRN|Gli avvistamenti si concentrano attorno alla capitale. +
+>BHR|Passa l'inverno, soprattutto attorno a Manama. +
+@uc-upupa
+>FRA|La specie che vive qui è l'upupa comune. Arriva per l'estate, per esempio nel sud, tra i Pirenei e il Mediterraneo. +
+>JPN|La specie che vive qui è l'upupa comune. È di passaggio, quasi sempre in primavera, soprattutto nelle isole di Okinawa. +
+>SRB|La specie che vive qui è l'upupa comune. Arriva per l'estate, per esempio nel Banato, vicino al Danubio. +
+>SMR|La specie che vive qui è l'upupa comune. Gli avvistamenti registrati sono pochi, soprattutto attorno al monte Titano. +
+>PRK|La specie che vive qui è l'upupa comune. Arriva per l'estate, soprattutto attorno a Pyongyang. +
+>UKR|La specie che vive qui è l'upupa comune. Arriva per l'estate, per esempio nel sud-est, verso il mare d'Azov. +
+>IRL|La specie che vive qui è l'upupa comune. È di passaggio, in primavera e in autunno, per esempio nel sud, attorno a Cork. +
+>KOR|La specie che vive qui è l'upupa comune. Si può incontrare tutto l'anno, per esempio sulla costa sud. +
+>AFG|La specie che vive qui è l'upupa comune. Si incontra, per esempio, a nord di Kabul. +
+>LBY|La specie che vive qui è l'upupa comune. Si può incontrare tutto l'anno, soprattutto nell'est, tra le oasi del Sahara. +
+>IDN|La specie che vive qui è l'upupa comune. È una rarità: gli avvistamenti registrati sono pochissimi. +
+>LUX|La specie che vive qui è l'upupa comune. Gli avvistamenti si concentrano nel sud del paese. +
+>LIE|La specie che vive qui è l'upupa comune. Gli avvistamenti registrati sono pochi, per esempio nella palude di Ruggell, lungo il Reno. +
+>AND|La specie che vive qui è l'upupa comune. Si incontra soprattutto nel nord-est, verso la Francia. +
+>LTU|La specie che vive qui è l'upupa comune. Arriva per l'estate, per esempio sul mar Baltico, attorno a Klaipėda. +
+>MNG|La specie che vive qui è l'upupa comune. Arriva per l'estate, per esempio nell'ovest, sui monti Altai. +
+>TWN|La specie che vive qui è l'upupa comune. Si può incontrare tutto l'anno, soprattutto sulle isolette di Kinmen e Matsu, accanto alla Cina. +
+>SYR|La specie che vive qui è l'upupa comune. Gli avvistamenti si concentrano attorno a Homs. +
+>SOM|La specie che vive qui è l'upupa comune. Si può incontrare tutto l'anno, soprattutto nel nord, attorno ad Hargheisa. +
+>YEM|La specie che vive qui è l'upupa comune. Si vede tra maggio e agosto, per esempio sulle montagne dell'ovest. +
+>BFA|La specie che vive qui è l'upupa comune. Si può incontrare tutto l'anno, soprattutto attorno alla capitale, Ouagadougou. +
+>CIV|La specie che vive qui è l'upupa comune. Gli avvistamenti registrati sono pochi, soprattutto nel nord-est, attorno al parco della Comoé. +
+>RWA|La specie che vive qui è l'upupa comune. Si può incontrare tutto l'anno, soprattutto nell'est, la zona del parco dell'Akagera. +
+>SDN|La specie che vive qui è l'upupa comune. Si può incontrare tutto l'anno, per esempio attorno a Khartoum, dove si uniscono i due Nili. +
+>KOS|La specie che vive qui è l'upupa comune. Arriva per l'estate. +
+>TKM|La specie che vive qui è l'upupa comune. Arriva per l'estate, soprattutto nell'est, lungo l'Amu Darya. +
+>GIN|La specie che vive qui è l'upupa comune. Gli avvistamenti registrati sono pochi, soprattutto vicino alle sorgenti del Niger. +
+>MLI|La specie che vive qui è l'upupa comune. Si incontra soprattutto attorno a Timbuctù. +
+>MYS|La specie che vive qui è l'upupa comune. Gli avvistamenti si concentrano nel nord-ovest della penisola. +
+>SLE|La specie che vive qui è l'upupa comune. Gli avvistamenti registrati sono pochissimi, per esempio attorno a Freetown. +
+>LAO|La specie che vive qui è l'upupa comune. Si può incontrare tutto l'anno, per esempio nel sud, lungo il Mekong. +
+>LBR|La specie che vive qui è l'upupa comune. Gli avvistamenti registrati sono pochissimi, per esempio attorno alla capitale, Monrovia. +
+>NER|La specie che vive qui è l'upupa comune. Si può incontrare tutto l'anno, soprattutto nell'ovest, lungo il fiume Niger. +
+>SSD|La specie che vive qui è l'upupa comune. Gli avvistamenti si concentrano nel sud-est, verso il Kenya. +
+>COG|La specie che vive qui è l'upupa comune. Si incontra soprattutto lungo la costa dell'oceano. +
+>BEN|La specie che vive qui è l'upupa comune. Si incontra soprattutto nel nord-ovest, la zona del parco Pendjari. +
+>TGO|La specie che vive qui è l'upupa comune. Gli avvistamenti registrati sono pochissimi, per esempio nelle savane del nord. +
+>GAB|La specie che vive qui è l'upupa comune. Si incontra soprattutto nel sud-est, verso il Congo. +
+>BDI|La specie che vive qui è l'upupa comune. Si incontra soprattutto attorno a Bujumbura, sul lago Tanganica. +
+>DJI|La specie che vive qui è l'upupa comune. Si può incontrare tutto l'anno, soprattutto vicino al golfo di Tagiura. +
+>GNB|La specie che vive qui è l'upupa comune. Gli avvistamenti registrati sono pochi, soprattutto nelle isole Bijagós. +
+>LSO|La specie che vive qui è l'upupa comune. Si può incontrare tutto l'anno, soprattutto attorno a Maseru. +
+>CAF|La specie che vive qui è l'upupa comune. Passa l'inverno, soprattutto nel sud-est, lungo il confine con il Congo. +
+@uc-gruccioni
+>ITA|Arriva per l'estate, per esempio in Toscana. +
+>FRA|Arriva per l'estate, soprattutto nel sud, tra i Pirenei e il Mediterraneo. +
+>GBR|Arriva per l'estate, soprattutto in Inghilterra. +
+>DZA|Arriva per l'estate, per esempio nell'est, attorno a Costantina. +
+>SYR|Arriva per l'estate, soprattutto attorno a Homs. +
+>KGZ|Arriva per l'estate, soprattutto attorno alla capitale, Bishkek. +
+>TKM|Arriva per l'estate, soprattutto nell'est, lungo l'Amu Darya. +
+>BHR|È di passaggio, in primavera e in autunno, soprattutto nel nord-ovest dell'isola. +
+>POL|La specie che vive qui è il gruccione comune. Arriva per l'estate, per esempio nel sud-ovest, attorno a Breslavia. +
+>SMR|La specie che vive qui è il gruccione comune. Gli avvistamenti registrati sono pochi, soprattutto attorno a Borgo Maggiore. +
+>BEL|La specie che vive qui è il gruccione comune. Arriva per l'estate, soprattutto nelle Fiandre. +
+>MLT|La specie che vive qui è il gruccione comune. È di passaggio, in primavera e in autunno, soprattutto nel sud di Malta. +
+>IRL|La specie che vive qui è il gruccione comune. Si incontra, per esempio, nel sud-est, attorno a Wexford. +
+>FIN|La specie che vive qui è il gruccione comune. Arriva per l'estate, per esempio nel sud del paese. +
+>LUX|La specie che vive qui è il gruccione comune. Gli avvistamenti registrati sono pochi, soprattutto nel sud del paese. +
+>MDA|La specie che vive qui è il gruccione comune. Arriva per l'estate, per esempio nel sud, in Gagauzia. +
+>BIH|La specie che vive qui è il gruccione comune. Arriva per l'estate, soprattutto nella zona che comprende Sarajevo e Mostar. +
+>AND|La specie che vive qui è il gruccione comune. Arriva per l'estate, soprattutto nel nord, nella valle di Ordino. +
+>MKD|La specie che vive qui è il gruccione comune. Arriva per l'estate, per esempio nel centro, lungo il Vardar. +
+>MNG|La specie che vive qui è il gruccione comune. Arriva per l'estate, soprattutto nell'ovest, sui monti Altai. +
+>LVA|La specie che vive qui è il gruccione comune. Arriva per l'estate, soprattutto nell'ovest, in Curlandia. +
+>LBN|La specie che vive qui è il gruccione comune. È di passaggio, in primavera e in autunno, soprattutto sul monte Libano. +
+>KOS|La specie che vive qui è il gruccione comune. Arriva per l'estate. +
+>LSO|La specie che vive qui è il gruccione comune. Gli avvistamenti registrati sono pochissimi, per esempio attorno a Maseru. +
+>AFG|Arriva per l'estate, soprattutto attorno a Kandahar. +
+>IRQ|Arriva per l'estate, soprattutto lungo il Tigri, a nord di Baghdad. +
+>TJK|Arriva per l'estate, soprattutto nel sud-ovest, verso l'Afghanistan. +
+@uc-gallocedrone
+>FRA|Si può incontrare tutto l'anno, soprattutto nel sud, tra i Pirenei e il Mediterraneo. +
+>SRB|Si incontra, per esempio, nell'est, vicino alle gole del Danubio. +
+>CZE|Si può incontrare tutto l'anno, per esempio nella Boemia del sud, piena di stagni. +
+>SVN|Si incontra, per esempio, tra le Alpi Giulie. +
+>LIE|Gli avvistamenti registrati sono pochissimi, per esempio attorno a Vaduz. +
+>SVK|Si può incontrare tutto l'anno, soprattutto nel nord, tra i monti Tatra. +
+>LVA|Si incontra, per esempio, nel nord, in Vidzeme. +
+@uc-segretario
+>ERI|Gli avvistamenti registrati sono pochi, per esempio lungo il Mar Rosso. +
+>SEN|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nel sud-est, la regione del parco Niokolo-Koba. +
+>SOM|Gli avvistamenti registrati sono pochi, per esempio nel nord, sugli altopiani. +
+>RWA|Gli avvistamenti registrati sono pochi, soprattutto nell'est, la zona del parco dell'Akagera. +
+>MLI|Gli avvistamenti registrati sono pochissimi, per esempio nel delta interno del Niger. +
+>NER|Gli avvistamenti registrati sono pochissimi, per esempio nell'ovest, lungo il fiume Niger. +
+>MWI|Gli avvistamenti registrati sono pochi, per esempio nel nord, sull'altopiano di Nyika. +
+@uc-beccoascarpa
+>COD|Si incontra soprattutto nel Nord Kivu, la regione dei vulcani. +
+>RWA|Gli avvistamenti si concentrano nell'est, la zona del parco dell'Akagera. +
+>SSD|Si può incontrare tutto l'anno, soprattutto nell'est, la zona delle grandi migrazioni di antilopi. +
+>CAF|Gli avvistamenti registrati sono pochissimi, per esempio nell'est del paese. +
+@uc-piediazzurri
+>SLV|Si incontra, per esempio, sulla costa, nella baia di Jiquilisco. +
+>NIC|Si può incontrare tutto l'anno, per esempio tra il lago Nicaragua e il Pacifico. +
+@uc-arpia
+>PRY|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nelle foreste dell'est. +
+>GTM|Gli avvistamenti registrati sono pochi, soprattutto nella foresta del Petén, quella dei templi maya. +
+>NIC|Gli avvistamenti registrati sono pochi, soprattutto sulla costa dei Caraibi, a nord. +
+@uc-pettirosso
+>ITA|Si incontra, per esempio, in Lombardia. +
+>FRA|Si può incontrare tutto l'anno, per esempio nel sud, tra i Pirenei e il Mediterraneo. +
+>BRA|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio in Amazzonia. +
+>EGY|Passa l'inverno, per esempio attorno a Porto Said, dove comincia il canale di Suez. +
+>SMR|Si incontra soprattutto attorno al monte Titano. +
+>UKR|Gli avvistamenti si concentrano vicino a Odessa e al delta del Danubio. +
+>SAU|Passa l'inverno, per esempio nell'est, sul Golfo. +
+>VAT|Passa l'inverno. +
+>PAK|Gli avvistamenti registrati sono pochi, soprattutto attorno a Islamabad. +
+>UZB|Passa l'inverno, soprattutto attorno a Tashkent. +
+>KWT|Passa l'inverno, soprattutto nel nord del paese. +
+>MRT|Gli avvistamenti registrati sono pochissimi, per esempio sulla costa, la zona del Banc d'Arguin. +
+>KOS|Si può incontrare tutto l'anno. +
+>TKM|Gli avvistamenti registrati sono pochi, soprattutto nell'ovest, sul mar Caspio. +
+>TJK|Passa l'inverno, soprattutto attorno a Dushanbe. +
+@uc-gazza
+>ITA|Si può incontrare tutto l'anno, per esempio in Lombardia. +
+>FRA|Si può incontrare tutto l'anno, per esempio nel sud, tra i Pirenei e il Mediterraneo. +
+>MCO|Si può incontrare tutto l'anno. +
+>VAT|Si può incontrare tutto l'anno. +
+>LIE|Si può incontrare tutto l'anno, soprattutto attorno a Vaduz. +
+>LTU|Si può incontrare tutto l'anno, per esempio attorno a Kaunas. +
+>SYR|Si incontra soprattutto nell'est, lungo l'Eufrate. +
+>LVA|Si può incontrare tutto l'anno, soprattutto nel nord, in Vidzeme. +
+>KOS|Si può incontrare tutto l'anno. +
+@uc-usignolo
+>FRA|Arriva per l'estate, per esempio nel sud, tra i Pirenei e il Mediterraneo. +
+>DEU|Arriva per l'estate, per esempio nel centro, attorno a Francoforte. +
+>CHN|Arriva per l'estate, soprattutto nello Xinjiang, all'estremo ovest. +
+>SMR|Gli avvistamenti registrati sono pochi, soprattutto attorno al monte Titano. +
+>MDA|Si incontra, per esempio, nel sud, in Gagauzia. +
+>MKD|Arriva per l'estate, per esempio attorno al lago di Ocrida. +
+>MNG|Arriva per l'estate, soprattutto nell'ovest, sui monti Altai. +
+>YEM|Gli avvistamenti registrati sono pochi, soprattutto lungo il Mar Rosso. +
+>QAT|Si può incontrare tutto l'anno, soprattutto nella parte ovest del paese. +
+>SDN|Gli avvistamenti registrati sono pochissimi, per esempio lungo il Nilo, nel deserto del nord. +
+>KWT|È di passaggio, in primavera e in autunno, soprattutto nel nord del paese. +
+>KOS|Arriva per l'estate. +
+>GHA|Passa l'inverno. +
+>MLI|Gli avvistamenti registrati sono pochissimi, per esempio attorno alla capitale, Bamako. +
+>TCD|Gli avvistamenti registrati sono pochissimi, per esempio nell'est, verso il Sudan. +
+>SSD|Gli avvistamenti registrati sono pochi, soprattutto nel sud, attorno a Giuba. +
+>GNB|Gli avvistamenti registrati sono pochissimi, per esempio nelle isole Bijagós. +
+@uc-corvo
+>JPN|Passa l'inverno, soprattutto a Hokkaido, l'isola del nord. +
+>EGY|Gli avvistamenti registrati sono pochi, per esempio nel sud del Sinai. +
+>SMR|Si può incontrare tutto l'anno, soprattutto attorno a Borgo Maggiore. +
+>UKR|Si può incontrare tutto l'anno, per esempio nella regione di Kiev. +
+>AFG|Si può incontrare tutto l'anno, per esempio nell'ovest, attorno a Herat. +
+>LBY|Gli avvistamenti si concentrano nell'est, tra le oasi del Sahara. +
+>LIE|Si può incontrare tutto l'anno, soprattutto attorno a Vaduz. +
+>SYR|Gli avvistamenti si concentrano attorno a Homs. +
+>AZE|Si può incontrare tutto l'anno, per esempio nel nord, tra il Caucaso e il Caspio. +
+>SLV|Si può incontrare tutto l'anno, soprattutto sulle montagne dell'est. +
+>KOS|Si può incontrare tutto l'anno. +
+>TKM|Gli avvistamenti si concentrano nell'est, lungo l'Amu Darya. +
+>GTM|Si può incontrare tutto l'anno, soprattutto sulle montagne dell'ovest. +
+@uc-nibbio
+>SRB|Si incontra, per esempio, nell'est, vicino alle gole del Danubio. +
+>ALB|Gli avvistamenti registrati sono pochi, soprattutto nel sud-est, tra i monti e i laghi. +
+>AFG|Si incontra, per esempio, nell'ovest, attorno a Herat. +
+>HRV|Si incontra, per esempio, dove la Drava incontra il Danubio. +
+>DZA|Gli avvistamenti registrati sono pochi, per esempio nel Sahara, attorno ad Adrar. +
+>SYR|Gli avvistamenti registrati sono pochissimi, per esempio nell'est, lungo l'Eufrate. +
+>AZE|Si può incontrare tutto l'anno, soprattutto nel nord, tra il Caucaso e il Caspio. +
+>YEM|Si incontra soprattutto attorno a Sana'a. +
+@uc2-poiana
+>USA|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>CHN|Gli avvistamenti si concentrano nello Xinjiang, all'estremo ovest. +
+>POL|Si può incontrare tutto l'anno, per esempio nel sud-ovest, attorno a Breslavia. +
+>SMR|Si può incontrare tutto l'anno, soprattutto attorno a Borgo Maggiore. +
+>NLD|Si può incontrare tutto l'anno, per esempio in Brabante, nel sud. +
+>UKR|Si può incontrare tutto l'anno, per esempio nella regione di Kiev. +
+>MLT|Si incontra soprattutto nel sud di Malta. +
+>AFG|Gli avvistamenti registrati sono pochi, soprattutto nell'ovest, attorno a Herat. +
+>LBY|Gli avvistamenti registrati sono pochi, soprattutto nell'est, tra le oasi del Sahara. +
+>SGP|Passa l'inverno, soprattutto nel centro dell'isola. +
+>BGD|Passa l'inverno, soprattutto nell'ovest, lungo il Gange. +
+>LIE|Si può incontrare tutto l'anno, soprattutto attorno a Vaduz. +
+>DZA|Si incontra, per esempio, sulla costa a est di Algeri. +
+>PAK|Gli avvistamenti si concentrano nel Sindh, lungo l'Indo. +
+>TUN|Si può incontrare tutto l'anno, soprattutto su Capo Bon. +
+>MNG|Si può incontrare tutto l'anno, per esempio nell'ovest, sui monti Altai. +
+>SYR|Si incontra soprattutto attorno a Homs. +
+>ERI|Gli avvistamenti registrati sono pochi, soprattutto sull'altopiano di Asmara. +
+>SEN|Gli avvistamenti registrati sono pochi, soprattutto nel delta del Saloum. +
+>YEM|Si incontra, per esempio, lungo il Mar Rosso. +
+>SDN|Gli avvistamenti registrati sono pochi, soprattutto attorno a Khartoum, dove si uniscono i due Nili. +
+>KWT|Gli avvistamenti si concentrano nel nord del paese. +
+>MMR|Gli avvistamenti si concentrano sull'altopiano dello Shan. +
+>NPL|Gli avvistamenti registrati sono pochi, soprattutto nel centro del paese. +
+>MRT|Gli avvistamenti registrati sono pochi, soprattutto attorno a Nouakchott. +
+>AGO|Si vede tra novembre e febbraio, per esempio attorno a Luanda. +
+>KOS|Si può incontrare tutto l'anno. +
+>KHM|Passa l'inverno, soprattutto sulla costa di Kampot. +
+>TKM|Passa l'inverno, soprattutto attorno ad Ashgabat. +
+>OMN|Passa l'inverno, soprattutto nel Dhofar, all'estremo sud. +
+>TJK|Gli avvistamenti si concentrano nel sud-ovest, verso l'Afghanistan. +
+>MYS|Passa l'inverno, soprattutto nelle foreste del Pahang. +
+>BHR|Gli avvistamenti registrati sono pochi, soprattutto nel nord-ovest dell'isola. +
+>LBR|Gli avvistamenti registrati sono pochissimi, per esempio nei monti Nimba, a nord. +
+>SSD|Gli avvistamenti registrati sono pochi, soprattutto nel sud, attorno a Giuba. +
+>COG|Gli avvistamenti registrati sono pochissimi, per esempio nelle foreste del nord-ovest. +
+>GAB|Gli avvistamenti registrati sono pochi, soprattutto nella regione costiera del parco di Loango. +
+>BDI|Gli avvistamenti registrati sono pochi, soprattutto attorno a Bujumbura, sul lago Tanganica. +
+>DJI|Gli avvistamenti si concentrano nel sud-ovest, tra laghi salati e vulcani. +
+>LSO|Si vede tra novembre e febbraio, soprattutto sulle montagne del centro. +
+>CAF|Gli avvistamenti registrati sono pochissimi, per esempio nel sud-est, lungo il confine con il Congo. +
+@uc2-civetta
+>CHE|Gli avvistamenti si concentrano attorno a Ginevra. +
+>EGY|Si può incontrare tutto l'anno, per esempio nell'oasi del Fayum. +
+>IRL|Si incontra, per esempio, nel sud, attorno a Cork. +
+>SWE|Si incontra, per esempio, all'estremo nord, in Lapponia. +
+>LBY|Si incontra, per esempio, attorno a Misurata. +
+>AND|Gli avvistamenti registrati sono pochissimi, per esempio nel nord, nella valle di Ordino. +
+>PAK|Gli avvistamenti registrati sono pochissimi, per esempio nel nord-ovest, tra i monti. +
+>SVK|Si può incontrare tutto l'anno, soprattutto nell'ovest, verso Trnava. +
+>ERI|Gli avvistamenti registrati sono pochissimi, per esempio lungo il Mar Rosso. +
+>LVA|Si incontra, per esempio, attorno a Riga. +
+>LBN|Si incontra soprattutto nel nord della Bekaa, attorno a Baalbek. +
+>SOM|Si può incontrare tutto l'anno, soprattutto nel nord, attorno ad Hargheisa. +
+>YEM|Gli avvistamenti registrati sono pochissimi, per esempio attorno a Sana'a. +
+>QAT|Si incontra soprattutto nella parte ovest del paese. +
+>KWT|Si può incontrare tutto l'anno, soprattutto nel nord del paese. +
+>MRT|Gli avvistamenti registrati sono pochissimi, per esempio nell'Adrar, in pieno Sahara. +
+>KOS|Si può incontrare tutto l'anno. +
+>NER|Gli avvistamenti registrati sono pochissimi, per esempio nel deserto attorno ad Agadez. +
+>TCD|Gli avvistamenti registrati sono pochissimi, per esempio vicino alle rocce dell'Ennedi, nel Sahara. +
+@uc2-picchionero
+>PRK|Gli avvistamenti registrati sono pochi, soprattutto nel nord-ovest, verso la Cina. +
+>TUR|Si può incontrare tutto l'anno, per esempio nel nord-ovest, al confine con la Bulgaria. +
+>AZE|Gli avvistamenti si concentrano nel nord, tra il Caucaso e il Caspio. +
+@uc2-picchioverde
+>ITA|Si può incontrare tutto l'anno, per esempio in Lombardia. +
+>SMR|Si può incontrare tutto l'anno, soprattutto attorno al monte Titano. +
+>IRL|Si incontra, per esempio, nel sud, attorno a Cork. +
+>LIE|Gli avvistamenti si concentrano attorno a Vaduz. +
+>LTU|Si incontra soprattutto nelle foreste del sud. +
+>IRQ|Gli avvistamenti registrati sono pochi, soprattutto nel nord, attorno a Erbil. +
+>KOS|Si può incontrare tutto l'anno. +
+@uc2-picchiorosso
+>USA|È di passaggio, in primavera e in autunno, soprattutto in Alaska. +
+>SMR|Si può incontrare tutto l'anno, soprattutto attorno al monte Titano. +
+>MMR|Si può incontrare tutto l'anno, soprattutto sull'altopiano dello Shan. +
+>KOS|Si può incontrare tutto l'anno. +
+>LAO|Si può incontrare tutto l'anno, soprattutto nella Piana delle Giare. +
+@uc2-cinciallegra
+>ITA|Si può incontrare tutto l'anno, per esempio in Lombardia. +
+>EGY|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nel nord del Sinai. +
+>SMR|Si può incontrare tutto l'anno, soprattutto attorno al monte Titano. +
+>AFG|Si incontra, per esempio, nelle foreste di montagna dell'est. +
+>VAT|Si può incontrare tutto l'anno. +
+>LIE|Si può incontrare tutto l'anno, soprattutto attorno a Vaduz. +
+>PAK|Si può incontrare tutto l'anno, soprattutto nel nord-ovest, tra i monti. +
+>SYR|Si incontra, per esempio, sulla costa, attorno a Latakia. +
+>KGZ|Si può incontrare tutto l'anno, soprattutto attorno a Bishkek. +
+>TKM|Si può incontrare tutto l'anno, soprattutto attorno ad Ashgabat. +
+@uc2-scricciolo
+>ITA|Si può incontrare tutto l'anno, per esempio in Lombardia. +
+>SMR|Si incontra soprattutto attorno al monte Titano. +
+>PRK|Gli avvistamenti si concentrano nel nord-ovest, verso la Cina. +
+>MLT|Gli avvistamenti registrati sono pochi, soprattutto nel nord di Malta. +
+>AFG|Passa l'inverno, soprattutto attorno a Kabul. +
+>MNG|Si incontra, per esempio, nelle foreste a est della capitale. +
+>SYR|Si incontra soprattutto sulla costa, attorno a Latakia. +
+>IRQ|Passa l'inverno, soprattutto tra i monti del Kurdistan. +
+>JOR|Gli avvistamenti si concentrano nel nord, tra le colline di Ajlun. +
+>MMR|Si incontra soprattutto all'estremo nord. +
+>KOS|Passa l'inverno. +
+>TKM|Gli avvistamenti registrati sono pochissimi, per esempio attorno ad Ashgabat. +
+>TJK|Gli avvistamenti si concentrano nelle valli attorno alla capitale. +
+@uc2-ghiandaia
+>ITA|Si può incontrare tutto l'anno, per esempio in Piemonte. +
+>FRA|Si può incontrare tutto l'anno, per esempio nel sud, tra i Pirenei e il Mediterraneo. +
+>ISR|Si può incontrare tutto l'anno, per esempio nel centro, vicino alla costa. +
+>PRK|È di passaggio, in primavera e in autunno, soprattutto nel nord-ovest, verso la Cina. +
+>UKR|Si può incontrare tutto l'anno, per esempio nella regione di Kiev. +
+>TUN|Si incontra soprattutto nel nord-ovest, tra le foreste. +
+>TWN|Si può incontrare tutto l'anno. +
+>SYR|Si incontra, per esempio, nella campagna attorno a Damasco. +
+>AZE|Si può incontrare tutto l'anno, per esempio nel nord, tra il Caucaso e il Caspio. +
+>KOS|Si può incontrare tutto l'anno. +
+>LAO|Si incontra, per esempio, nell'ovest, verso la Thailandia. +
+@uc2-nocciolaia
+>ITA|Gli avvistamenti si concentrano in Trentino-Alto Adige. +
+>AUT|Si incontra soprattutto in Tirolo. +
+>SRB|Gli avvistamenti si concentrano sui monti dello Zlatibor. +
+>PRK|Gli avvistamenti registrati sono pochi, soprattutto nel nord-ovest, verso la Cina. +
+>AFG|Gli avvistamenti registrati sono pochi, per esempio nelle foreste di montagna dell'est. +
+>LUX|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nel nord, tra le Ardenne. +
+>HRV|Si può incontrare tutto l'anno, soprattutto attorno a Fiume e sui monti del Gorski Kotar. +
+>LTU|Si può incontrare tutto l'anno, per esempio nel nord-est, tra i laghi. +
+>TWN|Si può incontrare tutto l'anno. +
+@uc2-gracchio
+>RUS|Si incontra, per esempio, nel Caucaso. +
+>AUT|Gli avvistamenti si concentrano in Tirolo. +
+>SRB|Si può incontrare tutto l'anno, soprattutto nel sud-est, verso la Bulgaria. +
+>POL|Si incontra, per esempio, attorno a Varsavia. +
+>UKR|Si incontra, per esempio, nell'est, attorno a Kharkiv. +
+>MNG|Si incontra soprattutto all'estremo ovest, sui monti Altai. +
+>AZE|Si può incontrare tutto l'anno, soprattutto nel nord, tra il Caucaso e il Caspio. +
+>IRQ|Gli avvistamenti registrati sono pochi, soprattutto nel nord, attorno a Erbil. +
+@uc2-beccofrusone
+>ITA|Passa l'inverno, per esempio in Trentino-Alto Adige. +
+>IND|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>SRB|Si incontra, per esempio, attorno a Novi Sad. +
+>ALB|Gli avvistamenti registrati sono pochissimi, per esempio nel sud-est, tra i monti e i laghi. +
+>GRC|Si incontra, per esempio, nel nord, tra Macedonia e Tracia. +
+>SVN|Si incontra, per esempio, nel nord-est, attorno a Celje. +
+>MDA|Si incontra, per esempio, nel sud, in Gagauzia. +
+>BIH|Gli avvistamenti si concentrano nella Repubblica Serba, una delle due parti del paese. +
+>MNE|Gli avvistamenti registrati sono pochissimi, per esempio attorno a Podgorica. +
+>LVA|Passa l'inverno, soprattutto nel nord, in Vidzeme. +
+>TKM|Gli avvistamenti registrati sono pochissimi, per esempio nell'ovest, sul mar Caspio. +
+@uc2-crociere
+>ITA|Gli avvistamenti si concentrano in Trentino-Alto Adige. +
+>SRB|Si può incontrare tutto l'anno, soprattutto sui monti dello Zlatibor. +
+>NLD|Si incontra, per esempio, in Gheldria, nell'est. +
+>HRV|Si può incontrare tutto l'anno, per esempio attorno a Fiume e sui monti del Gorski Kotar. +
+>VNM|Si può incontrare tutto l'anno, soprattutto sugli altopiani attorno a Dalat. +
+>PAK|Gli avvistamenti registrati sono pochi, soprattutto nel nord-ovest, tra i monti. +
+>MKD|Si incontra, per esempio, nel sud, attorno a Bitola. +
+>AZE|Gli avvistamenti registrati sono pochi, per esempio attorno a Baku, sul mar Caspio. +
+>LVA|Si può incontrare tutto l'anno, soprattutto nell'ovest, in Curlandia. +
+>TKM|Gli avvistamenti registrati sono pochi, per esempio nell'est, lungo l'Amu Darya. +
+>TJK|Gli avvistamenti registrati sono pochi, soprattutto attorno a Dushanbe. +
+@uc2-ciuffolotto
+>ITA|Si incontra, per esempio, in Trentino-Alto Adige. +
+>CHN|Passa l'inverno, soprattutto nella Mongolia Interna. +
+>MKD|Si può incontrare tutto l'anno, per esempio nel parco di Mavrovo, sulle montagne dell'ovest. +
+>KGZ|Gli avvistamenti registrati sono pochissimi, per esempio nell'ovest, tra i boschi di noci. +
+>KOS|Passa l'inverno. +
+@uc2-rigogolo
+>ITA|Arriva per l'estate, per esempio in Piemonte. +
+>FRA|Arriva per l'estate, per esempio nel sud, tra i Pirenei e il Mediterraneo. +
+>CHN|Arriva per l'estate, soprattutto nello Xinjiang, all'estremo ovest. +
+>SMR|Arriva per l'estate, soprattutto attorno a Borgo Maggiore. +
+>NLD|Arriva per l'estate, per esempio in Brabante, nel sud. +
+>UKR|Arriva per l'estate, per esempio nella regione di Kiev. +
+>AFG|Arriva per l'estate, per esempio attorno a Kabul. +
+>LBY|Arriva per l'estate, soprattutto nell'est, tra le oasi del Sahara. +
+>CPV|Gli avvistamenti registrati sono pochissimi, per esempio sull'isola di Sal. +
+>AND|Gli avvistamenti registrati sono pochi, soprattutto nel sud, verso la Spagna. +
+>MNG|Arriva per l'estate, soprattutto nell'ovest, sui monti Altai. +
+>SYR|Arriva per l'estate, soprattutto attorno a Homs. +
+>AZE|Arriva per l'estate, per esempio ai piedi del Caucaso. +
+>ERI|Gli avvistamenti registrati sono pochi, soprattutto sull'altopiano di Asmara. +
+>SEN|È di passaggio, quasi sempre in primavera, soprattutto attorno a Saint-Louis, alla foce del fiume Senegal. +
+>IRQ|Arriva per l'estate, soprattutto nel nord, attorno a Erbil. +
+>MDG|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nel sud-ovest dell'isola. +
+>SOM|È di passaggio, in primavera e in autunno, per esempio nel nord, attorno ad Hargheisa. +
+>BFA|Gli avvistamenti registrati sono pochissimi, per esempio nel sud-ovest, la regione delle cascate. +
+>QAT|È di passaggio, in primavera e in autunno, soprattutto nella parte ovest del paese. +
+>CIV|Gli avvistamenti registrati sono pochissimi, per esempio nel nord-est, attorno al parco della Comoé. +
+>RWA|Gli avvistamenti si concentrano nell'est, la zona del parco dell'Akagera. +
+>SDN|È di passaggio, quasi sempre in autunno, soprattutto lungo il Mar Rosso. +
+>KWT|Arriva per l'estate, soprattutto nel nord del paese. +
+>CMR|È di passaggio, quasi sempre in primavera, soprattutto sull'altopiano dell'Adamaoua. +
+>AGO|Gli avvistamenti si concentrano lungo la costa a sud di Luanda. +
+>KOS|Arriva per l'estate. +
+>TKM|Gli avvistamenti registrati sono pochi, soprattutto nell'est, lungo l'Amu Darya. +
+>TJK|Gli avvistamenti registrati sono pochi, per esempio nel sud-ovest, verso l'Afghanistan. +
+>GIN|Gli avvistamenti registrati sono pochissimi, per esempio nelle savane dell'est. +
+>SLE|Gli avvistamenti registrati sono pochi, soprattutto attorno a Freetown. +
+>TCD|Si incontra, per esempio, nell'est, verso il Sudan. +
+>SSD|Gli avvistamenti registrati sono pochi, soprattutto nel sud, attorno a Giuba. +
+>GNQ|Gli avvistamenti registrati sono pochi, soprattutto sulla costa della terraferma. +
+>TGO|Gli avvistamenti registrati sono pochissimi, per esempio nel centro del paese. +
+>BDI|Si vede tra novembre e febbraio, soprattutto attorno a Bujumbura, sul lago Tanganica. +
+>GNB|Gli avvistamenti registrati sono pochissimi, per esempio nelle foreste del sud. +
+>LSO|Gli avvistamenti registrati sono pochissimi, per esempio attorno a Maseru. +
+>CAF|Gli avvistamenti registrati sono pochi, soprattutto nel centro del paese. +
+@uc2-ghiandmarina
+>ITA|Arriva per l'estate, per esempio in Toscana. +
+>FRA|Arriva per l'estate, soprattutto nel sud, tra i Pirenei e il Mediterraneo. +
+>CHN|Arriva per l'estate, soprattutto nello Xinjiang, all'estremo ovest. +
+>AUT|Arriva per l'estate, per esempio in Stiria. +
+>MLT|È di passaggio, in primavera e in autunno, soprattutto nel sud di Malta. +
+>TUR|Arriva per l'estate, per esempio nel sud-est, vicino alla Siria. +
+>IRL|Si incontra, per esempio, nel sud, attorno a Cork. +
+>HUN|Arriva per l'estate, per esempio nel sud, vicino a Seghedino. +
+>LBY|Gli avvistamenti registrati sono pochissimi, per esempio attorno a Misurata. +
+>THA|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>LKA|Gli avvistamenti registrati sono pochi, soprattutto nel sud-est. +
+>BIH|Si incontra soprattutto nella zona che comprende Sarajevo e Mostar. +
+>AND|Gli avvistamenti registrati sono pochissimi, per esempio nel nord, nella valle di Ordino. +
+>SOM|Si incontra, per esempio, nel nord, attorno ad Hargheisa. +
+>QAT|Arriva per l'estate, soprattutto nella parte ovest del paese. +
+>CIV|Gli avvistamenti registrati sono pochissimi, per esempio nelle savane del nord. +
+>KWT|Arriva per l'estate, soprattutto nel nord del paese. +
+>CMR|Gli avvistamenti registrati sono pochi, soprattutto vicino al monte Camerun. +
+>MLI|Gli avvistamenti registrati sono pochissimi, per esempio attorno alla capitale, Bamako. +
+>SSD|Gli avvistamenti registrati sono pochi, soprattutto nel sud, attorno a Giuba. +
+>COG|Gli avvistamenti registrati sono pochi, per esempio nelle foreste del nord-ovest. +
+>BDI|Gli avvistamenti registrati sono pochi, soprattutto attorno a Bujumbura, sul lago Tanganica. +
+>LSO|Gli avvistamenti registrati sono pochissimi, per esempio attorno a Maseru. +
+>CAF|Gli avvistamenti registrati sono pochissimi, per esempio nelle foreste dell'estremo sud-ovest. +
+>STP|Gli avvistamenti registrati sono pochissimi, per esempio sull'isola di Príncipe. +
+@uc2-otarda
+>ITA|Si incontra, per esempio, in Emilia-Romagna. +
+>SRB|Si incontra soprattutto nel nord, vicino all'Ungheria. +
+>MAR|Gli avvistamenti registrati sono pochi, soprattutto vicino allo Stretto di Gibilterra. +
+>ALB|Gli avvistamenti registrati sono pochissimi, per esempio nel sud-est, tra i monti e i laghi. +
+>GRC|Si incontra, per esempio, in Tessaglia e nella Grecia centrale. +
+>IRL|Si incontra, per esempio, nel sud, attorno a Cork. +
+>IRN|Si può incontrare tutto l'anno, soprattutto nel nord-ovest, vicino al lago di Urmia. +
+>DNK|Si incontra, per esempio, nello Jutland centrale. +
+>HRV|Si incontra, per esempio, dove la Drava incontra il Danubio. +
+>BIH|Si incontra soprattutto nella Repubblica Serba, una delle due parti del paese. +
+>BLR|Si incontra, per esempio, nel nord, tra i laghi. +
+>LVA|Si incontra, per esempio, nel nord, in Vidzeme. +
+>IRQ|Gli avvistamenti registrati sono pochissimi, per esempio tra i monti del Kurdistan. +
+@uc2-pernicebianca
+>CHN|Arriva per l'estate, soprattutto nello Xinjiang, all'estremo ovest. +
+>KAZ|Si incontra soprattutto nell'est, sui monti Altai. +
+>MNG|Arriva per l'estate, per esempio tra i monti e il deserto del Gobi. +
+@uc2-gallorosso
+>SGP|Si può incontrare tutto l'anno, soprattutto nel centro dell'isola. +
+>PAK|Si incontra, per esempio, nel Punjab. +
+>LAO|Si può incontrare tutto l'anno, per esempio nel centro, tra le montagne di calcare. +
+>SLB|Si incontra, per esempio, nelle isole dell'ovest. +
+@uc2-avocetta
+>EGY|Gli avvistamenti si concentrano nell'oasi del Fayum. +
+>SRB|Gli avvistamenti si concentrano nella pianura del Banato. +
+>AFG|Gli avvistamenti registrati sono pochissimi, per esempio a nord di Kabul. +
+>LUX|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nel sud del paese. +
+>SAU|Si può incontrare tutto l'anno, soprattutto all'estremo sud, sul Mar Rosso. +
+>BGD|Passa l'inverno, soprattutto nel sud-est. +
+>BIH|Gli avvistamenti si concentrano nella zona che comprende Sarajevo e Mostar. +
+>MNG|Arriva per l'estate, per esempio nelle praterie del centro. +
+>SYR|Gli avvistamenti registrati sono pochi, soprattutto attorno ad Aleppo. +
+>LVA|Si incontra soprattutto nell'ovest, in Curlandia. +
+>MDG|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>SOM|Gli avvistamenti registrati sono pochissimi, per esempio nel sud, lungo il fiume Giuba. +
+>QAT|Si può incontrare tutto l'anno, soprattutto nella parte ovest del paese. +
+>KWT|Si può incontrare tutto l'anno, soprattutto nel nord del paese. +
+>TKM|Gli avvistamenti registrati sono pochissimi, per esempio nell'ovest, sul mar Caspio. +
+>GHA|Si può incontrare tutto l'anno. +
+>MLI|Gli avvistamenti registrati sono pochissimi, per esempio attorno a Bamako, lungo il Niger. +
+>TCD|Gli avvistamenti registrati sono pochissimi, per esempio nell'est, verso il Sudan. +
+>SSD|Gli avvistamenti registrati sono pochissimi, per esempio nel nord, vicino alle paludi del Sudd. +
+>GAB|Gli avvistamenti registrati sono pochissimi, per esempio lungo il fiume Ogooué, attorno a Lambaréné. +
+>GNB|Gli avvistamenti registrati sono pochi, per esempio sulla costa vicino a Bissau. +
+@uc2-sternaart
+>ITA|Si incontra, per esempio, in Lombardia. +
+>MAR|Arriva per l'estate. +
+>NZL|Si incontra, per esempio, all'estremo sud. +
+>LBY|Gli avvistamenti registrati sono pochissimi, per esempio nell'est, tra le oasi del Sahara. +
+>CUB|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>THA|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>HRV|Si incontra, per esempio, in Istria. +
+>LVA|Arriva per l'estate, soprattutto nell'ovest, in Curlandia. +
+>SOM|Gli avvistamenti registrati sono pochissimi, per esempio nel sud, lungo il fiume Uebi Scebeli. +
+>CIV|È di passaggio, quasi sempre in autunno, per esempio nel sud-est, verso il Ghana. +
+>CMR|Gli avvistamenti registrati sono pochi, soprattutto attorno a Yaoundé. +
+>GHA|È di passaggio, quasi sempre in autunno. +
+>TTO|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>SLE|Gli avvistamenti registrati sono pochi, per esempio nelle foreste dell'est. +
+>GMB|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>GNQ|Gli avvistamenti registrati sono pochi, soprattutto sulla costa della terraferma. +
+>COG|Gli avvistamenti si concentrano attorno a Pointe-Noire, sull'oceano. +
+>TGO|Gli avvistamenti registrati sono pochi, per esempio vicino alla costa. +
+@uc2-urie
+>ITA|La specie che vive qui è l'uria comune. Si incontra, per esempio, in Emilia-Romagna. +
+>ESP|La specie che vive qui è l'uria comune. Passa l'inverno, per esempio nei Paesi Baschi. +
+>MEX|La specie che vive qui è l'uria comune. Si incontra, per esempio, nella Bassa California. +
+>LTU|La specie che vive qui è l'uria comune. Si incontra, per esempio, sul mar Baltico, attorno a Klaipėda. +
+>LVA|La specie che vive qui è l'uria comune. Si incontra, per esempio, nell'ovest, in Curlandia. +
+@uc2-sulabassana
+>RUS|Arriva per l'estate, per esempio nel sud, lungo il Don. +
+>EGY|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio lungo il Mar Rosso. +
+>AUT|Si incontra, per esempio, in Bassa Austria. +
+>ALB|Gli avvistamenti registrati sono pochissimi, per esempio nel sud-est, tra i monti e i laghi. +
+>GRC|Si incontra, per esempio, tra il Peloponneso e le isole Ionie. +
+>ISL|Si può incontrare tutto l'anno, per esempio nel sud-ovest, la zona dell'aeroporto di Keflavík. +
+>CUB|Gli avvistamenti registrati sono pochi, soprattutto sulla costa nord, nelle isolette davanti a Villa Clara. +
+>MNE|Gli avvistamenti registrati sono pochi, soprattutto sulla costa di Dulcigno, vicino alle saline. +
+>LTU|Si incontra, per esempio, attorno a Vilnius. +
+>LVA|Si incontra, per esempio, nell'ovest, in Curlandia. +
+>LBN|Gli avvistamenti registrati sono pochissimi, per esempio attorno a Beirut. +
+@uc2-tarabuso
+>ITA|Si incontra, per esempio, in Piemonte. +
+>PRK|Gli avvistamenti registrati sono pochissimi, per esempio nell'ovest, vicino a Pyongyang. +
+>MLT|Gli avvistamenti registrati sono pochi, soprattutto sull'isola di Gozo. +
+>NOR|Si incontra, per esempio, nel sud-est, verso la Svezia. +
+>BIH|Si incontra soprattutto nella zona che comprende Sarajevo e Mostar. +
+>TWN|Passa l'inverno. +
+>LBN|Gli avvistamenti registrati sono pochi, soprattutto nella valle della Bekaa. +
+>TZA|Gli avvistamenti registrati sono pochi, soprattutto nel centro-sud, la zona del parco Ruaha. +
+>IRQ|Si può incontrare tutto l'anno, per esempio nel nord, attorno a Mosul. +
+>QAT|Si può incontrare tutto l'anno, soprattutto nella parte ovest del paese. +
+>KWT|Si incontra soprattutto nel nord del paese. +
+>MMR|Gli avvistamenti registrati sono pochissimi, per esempio sull'altopiano dello Shan. +
+>NER|Gli avvistamenti registrati sono pochissimi, per esempio nell'ovest, lungo il fiume Niger. +
+@uc2-ibissacro
+>ITA|Si può incontrare tutto l'anno, per esempio in Lombardia. +
+>ESP|Si incontra, per esempio, alle Canarie. +
+>GEO|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>THA|Gli avvistamenti si concentrano attorno a Bangkok. +
+>ERI|Si può incontrare tutto l'anno, soprattutto lungo il Mar Rosso. +
+>MDG|Si incontra, per esempio, nel sud-ovest dell'isola. +
+>BFA|Gli avvistamenti registrati sono pochi, soprattutto nel nord, ai bordi del deserto. +
+>CIV|Gli avvistamenti registrati sono pochissimi, per esempio attorno ad Abidjan. +
+>GHA|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>DJI|Si può incontrare tutto l'anno, soprattutto attorno alla capitale. +
+@uc2-parrocchetto
+>UZB|Gli avvistamenti registrati sono pochissimi, per esempio attorno a Tashkent. +
+>GHA|Si può incontrare tutto l'anno. +
+>UGA|Si può incontrare tutto l'anno, soprattutto nelle savane del nord-est. +
+>SLE|Gli avvistamenti registrati sono pochi, soprattutto attorno a Freetown. +
+>DJI|Si può incontrare tutto l'anno, soprattutto attorno alla capitale. +
+>CAF|Gli avvistamenti registrati sono pochissimi, per esempio nelle savane dell'estremo nord. +
+@uc2-inseparabili
+>RWA|Gli avvistamenti registrati sono pochi, soprattutto nell'est, la zona del parco dell'Akagera. +
+>CMR|Si può incontrare tutto l'anno, per esempio sull'altopiano dell'Adamaoua. +
+>SLE|Si incontra soprattutto attorno a Freetown. +
+>SSD|La specie che vive qui è l'inseparabile testarossa. Gli avvistamenti registrati sono pochi, soprattutto nel sud, attorno a Giuba. +
+>TGO|La specie che vive qui è l'inseparabile testarossa. Gli avvistamenti registrati sono pochissimi, per esempio nel centro del paese. +
+>STP|La specie che vive qui è l'inseparabile testarossa. Si può incontrare tutto l'anno, soprattutto sull'isola di São Tomé. +
+@uc2-jacana
+>SOM|La specie che vive qui è la jacana africana. Gli avvistamenti registrati sono pochi, soprattutto nel sud, lungo il fiume Uebi Scebeli. +
+>GHA|La specie che vive qui è la jacana africana. Si può incontrare tutto l'anno. +
+>LSO|La specie che vive qui è la jacana africana. Gli avvistamenti registrati sono pochi, soprattutto attorno a Maseru. +
+>CMR|Si incontra, per esempio, sull'altopiano dell'Adamaoua. +
+>GNQ|Gli avvistamenti registrati sono pochi, per esempio nel sud dell'isola di Bioko. +
+>CAF|Gli avvistamenti si concentrano nelle foreste dell'estremo sud-ovest. +
+@uc2-pitta
+>NGA|La specie che vive qui è la pitta africana. È una rarità: gli avvistamenti registrati sono pochissimi. +
+>RWA|La specie che vive qui è la pitta africana. Gli avvistamenti si concentrano nel nord, tra i vulcani. +
+>GIN|La specie che vive qui è la pitta africana. Gli avvistamenti registrati sono pochissimi, per esempio nelle savane dell'est. +
+>LBR|La specie che vive qui è la pitta africana. Si incontra, per esempio, attorno alla capitale, Monrovia. +
+@uc2-aninga
+>SGP|La specie che vive qui è l'aninga asiatica. Si incontra soprattutto nell'ovest dell'isola. +
+>ERI|La specie che vive qui è l'aninga africana. Gli avvistamenti registrati sono pochissimi, per esempio sull'altopiano di Asmara. +
+>BFA|La specie che vive qui è l'aninga africana. Gli avvistamenti registrati sono pochissimi, per esempio nel nord, ai bordi del deserto. +
+>SDN|La specie che vive qui è l'aninga africana. Gli avvistamenti registrati sono pochi, per esempio attorno a Khartoum, dove si uniscono i due Nili. +
+>GHA|La specie che vive qui è l'aninga africana. Si può incontrare tutto l'anno. +
+>TCD|La specie che vive qui è l'aninga africana. Gli avvistamenti registrati sono pochissimi, per esempio attorno alla capitale, N'Djamena. +
+@uc2-fetonti
+>FRA|La specie che vive qui è il fetonte beccorosso. È di passaggio, in primavera e in autunno, per esempio nel sud-ovest, sull'Atlantico. +
+>GBR|La specie che vive qui è il fetonte beccorosso. È di passaggio, in primavera e in autunno, per esempio in Inghilterra. +
+>EGY|La specie che vive qui è il fetonte beccorosso. Gli avvistamenti registrati sono pochi, per esempio nel sud del Sinai. +
+>VNM|La specie che vive qui è il fetonte beccorosso. È una rarità: gli avvistamenti registrati sono pochissimi. +
+>ERI|La specie che vive qui è il fetonte beccorosso. Gli avvistamenti registrati sono pochi, per esempio lungo il Mar Rosso. +
+>SOM|La specie che vive qui è il fetonte beccorosso. Gli avvistamenti registrati sono pochi, per esempio nel sud, lungo il fiume Uebi Scebeli. +
+>DJI|La specie che vive qui è il fetonte beccorosso. Gli avvistamenti registrati sono pochissimi, per esempio attorno alla capitale. +
+>BRA|Si può incontrare tutto l'anno, soprattutto nel nord-est, attorno a Recife. +
+>SGP|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nell'ovest dell'isola. +
+>MOZ|Si può incontrare tutto l'anno, per esempio lungo la costa di Inhambane. +
+>PER|La specie che vive qui è il fetonte codarossa. È una rarità: gli avvistamenti registrati sono pochissimi. +
+>NZL|Si incontra, per esempio, nelle isolette a nord. +
+>FJI|Si può incontrare tutto l'anno, per esempio nelle isole dell'est. +
+>NRU|Gli avvistamenti registrati sono pochi, soprattutto nel sud-est dell'isola. +
+>TUV|Gli avvistamenti registrati sono pochi, soprattutto sull'isoletta più a sud. +
+>VEN|Si incontra, per esempio, nelle piccole isole dei Caraibi. +
+>KEN|La specie che vive qui è il fetonte codabianca. È di passaggio, quasi sempre in autunno, per esempio lungo la costa di Kilifi e Malindi. +
+>STP|La specie che vive qui è il fetonte codabianca. Si può incontrare tutto l'anno, soprattutto sull'isola di São Tomé. +
+@uc2-edredone
+>ESP|Si incontra, per esempio, nei Paesi Baschi. +
+>CHE|Passa l'inverno, soprattutto nel canton San Gallo. +
+>SRB|Si incontra, per esempio, nel Banato, vicino al Danubio. +
+>ALB|Gli avvistamenti registrati sono pochissimi, per esempio nel sud-est, tra i monti e i laghi. +
+>GRC|Si incontra, per esempio, nel nord, tra Macedonia e Tracia. +
+>CZE|Passa l'inverno, soprattutto nel nord, verso la Germania. +
+>SVN|Si incontra, per esempio, attorno a Lubiana. +
+>HRV|Si può incontrare tutto l'anno, soprattutto attorno a Fiume e sui monti del Gorski Kotar. +
+>BIH|Si incontra soprattutto nella Repubblica Serba, una delle due parti del paese. +
+>MNE|Gli avvistamenti registrati sono pochi, soprattutto all'ingresso delle Bocche di Cattaro. +
+>LVA|Si può incontrare tutto l'anno, soprattutto nell'ovest, in Curlandia. +
+@uc2-strolaga
+>PRK|La specie che vive qui è la strolaga mezzana. Gli avvistamenti registrati sono pochi, soprattutto all'estremo nord-est, sul mare. +
+>MKD|La specie che vive qui è la strolaga mezzana. Passa l'inverno, soprattutto attorno al lago di Ocrida. +
+>MNG|La specie che vive qui è la strolaga mezzana. Arriva per l'estate, per esempio nell'ovest, sui monti Altai. +
+>TWN|La specie che vive qui è la strolaga mezzana. Passa l'inverno. +
+>UZB|La specie che vive qui è la strolaga minore. Gli avvistamenti registrati sono pochissimi, per esempio nel deserto attorno a Bukhara. +
+@uc2-svasso
+>ITA|Si può incontrare tutto l'anno, per esempio in Lombardia. +
+>EGY|Passa l'inverno, soprattutto nell'oasi del Fayum. +
+>POL|Si può incontrare tutto l'anno, per esempio in Slesia. +
+>MLT|Passa l'inverno, soprattutto nel nord di Malta. +
+>AFG|Gli avvistamenti registrati sono pochissimi, per esempio attorno a Bamiyan, la valle dei Buddha. +
+>LBY|Gli avvistamenti registrati sono pochissimi, per esempio sulla costa a est di Tripoli, vicino a Leptis Magna. +
+>ETH|Si può incontrare tutto l'anno, soprattutto nell'Oromia, la regione più grande. +
+>SAU|Si incontra, per esempio, nell'est, sul Golfo. +
+>COD|Gli avvistamenti registrati sono pochissimi, per esempio nel Nord Kivu, la regione dei vulcani. +
+>NGA|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio attorno a Lagos. +
+>MKD|Si può incontrare tutto l'anno, per esempio attorno al lago di Ocrida. +
+>KEN|Si incontra soprattutto vicino al lago Nakuru. +
+>MNG|Arriva per l'estate, per esempio nelle praterie del centro. +
+>TWN|Passa l'inverno, soprattutto sulle isolette di Kinmen e Matsu, accanto alla Cina. +
+>SYR|Gli avvistamenti si concentrano nell'est, lungo l'Eufrate. +
+>ERI|Gli avvistamenti registrati sono pochi, soprattutto sull'altopiano di Asmara. +
+>LBN|Si può incontrare tutto l'anno, soprattutto nella valle della Bekaa. +
+>IRQ|Si incontra soprattutto nel nord, attorno a Mosul. +
+>QAT|Si può incontrare tutto l'anno, soprattutto nella parte ovest del paese. +
+>RWA|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nell'est, la zona del parco dell'Akagera. +
+>KWT|Si incontra soprattutto nel nord del paese. +
+>TKM|Gli avvistamenti registrati sono pochi, soprattutto nell'ovest, sul mar Caspio. +
+>UGA|Si può incontrare tutto l'anno, soprattutto ai piedi dei monti Rwenzori. +
+>NAM|Si può incontrare tutto l'anno, soprattutto vicino alla costa, attorno a Swakopmund. +
+>BHR|Passa l'inverno, per esempio attorno a Manama. +
+>MOZ|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nel sud, nella provincia di Gaza. +
+@uc2-pollosultano
+>GBR|Arriva per l'estate, soprattutto in Inghilterra. +
+>AUT|Si incontra, per esempio, in Bassa Austria. +
+>GRC|Si incontra, per esempio, tra il Peloponneso e le isole Ionie. +
+>HRV|Si incontra, per esempio, dove la Drava incontra il Danubio. +
+>QAT|Si può incontrare tutto l'anno, soprattutto nella parte ovest del paese. +
+>KWT|Si può incontrare tutto l'anno, soprattutto nel nord del paese. +
+>FJI|Si può incontrare tutto l'anno, soprattutto nel nord, tra Vanua Levu e Taveuni. +
+>SYR|La specie che vive qui è il pollo sultano testagrigia. Gli avvistamenti si concentrano nell'est, lungo l'Eufrate. +
+>IRQ|La specie che vive qui è il pollo sultano testagrigia. Si può incontrare tutto l'anno, soprattutto lungo il Tigri, a nord di Baghdad. +
+>TKM|La specie che vive qui è il pollo sultano testagrigia. Gli avvistamenti registrati sono pochissimi, per esempio attorno ad Ashgabat. +
+>ETH|La specie che vive qui è il pollo sultano africano. Si può incontrare tutto l'anno, soprattutto nel sud, tra i laghi della Rift Valley e l'Omo. +
+>CMR|La specie che vive qui è il pollo sultano africano. Gli avvistamenti si concentrano sull'altopiano dell'Adamaoua. +
+>ZWE|La specie che vive qui è il pollo sultano africano. Si può incontrare tutto l'anno, soprattutto attorno ad Harare. +
+>SLE|La specie che vive qui è il pollo sultano africano. Gli avvistamenti registrati sono pochissimi, per esempio nel nord del paese. +
+>TCD|La specie che vive qui è il pollo sultano africano. Gli avvistamenti registrati sono pochissimi, per esempio nel centro, ai bordi del deserto. +
+>TGO|La specie che vive qui è il pollo sultano africano. Si può incontrare tutto l'anno, soprattutto vicino alla costa. +
+@uc2-ocaindiana
+>RUS|Arriva per l'estate, soprattutto sui monti Altai. +
+>LKA|Gli avvistamenti registrati sono pochi, soprattutto sull'isola di Mannar, di fronte all'India. +
+>MNG|Arriva per l'estate, per esempio nelle praterie del centro. +
+>TJK|Gli avvistamenti registrati sono pochissimi, per esempio sui monti del Pamir. +
+@uc2-falcoamur
+>FRA|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nel sud, tra i Pirenei e il Mediterraneo. +
+>GBR|Gli avvistamenti si concentrano in Inghilterra. +
+>PRK|Gli avvistamenti registrati sono pochissimi, per esempio nell'ovest, vicino a Pyongyang. +
+>GRC|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>SWE|Arriva per l'estate, soprattutto nel sud-est e sull'isola di Öland. +
+>SGP|Passa l'inverno, soprattutto nell'est dell'isola. +
+>SAU|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nell'est, sul Golfo. +
+>PAK|Gli avvistamenti registrati sono pochissimi, per esempio nel Sindh, lungo l'Indo. +
+>MNG|Arriva per l'estate, soprattutto nelle foreste a est della capitale. +
+>SYC|Si vede tra novembre e febbraio, soprattutto nelle isole più lontane, come Aldabra. +
+>SOM|Gli avvistamenti registrati sono pochissimi, per esempio nel nord, attorno ad Hargheisa. +
+>BDI|Gli avvistamenti registrati sono pochi, soprattutto nella pianura del fiume Rusizi. +
+@uc2-aquilamare
+>EGY|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio lungo il Mar Rosso. +
+>UKR|Si incontra, per esempio, nella regione di Kiev. +
+>ALB|Gli avvistamenti registrati sono pochi, per esempio attorno a Valona. +
+>ISL|Si può incontrare tutto l'anno, soprattutto nell'ovest. +
+>THA|Passa l'inverno, soprattutto nel nord, vicino a Chiang Mai. +
+>MNG|Si può incontrare tutto l'anno, per esempio nelle praterie del centro. +
+>LVA|Gli avvistamenti si concentrano nell'ovest, in Curlandia. +
+>MMR|Gli avvistamenti registrati sono pochi, soprattutto all'estremo nord. +
+>BTN|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nella valle di Punakha. +
+>TKM|Gli avvistamenti registrati sono pochi, soprattutto attorno ad Ashgabat. +
+@uc2-capovaccaio
+>FRA|Arriva per l'estate, soprattutto nel sud, tra i Pirenei e il Mediterraneo. +
+>GBR|Gli avvistamenti si concentrano in Inghilterra. +
+>DEU|Si incontra, per esempio, in Baviera. +
+>CHE|Si incontra, per esempio, nel canton Berna. +
+>SRB|Si incontra, per esempio, nell'est, vicino alle gole del Danubio. +
+>MLT|Gli avvistamenti registrati sono pochi, soprattutto nel sud di Malta. +
+>SAU|Si può incontrare tutto l'anno, soprattutto all'estremo sud, sul Mar Rosso. +
+>BGD|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nell'ovest, lungo il Gange. +
+>HRV|Si incontra, per esempio, sui monti del Velebit e in Lika. +
+>MDA|Gli avvistamenti registrati sono pochi, per esempio nel sud, in Gagauzia. +
+>LKA|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio sull'isola di Mannar, di fronte all'India. +
+>BIH|Gli avvistamenti si concentrano nella Repubblica Serba, una delle due parti del paese. +
+>MKD|Arriva per l'estate, soprattutto nel sud, tra i vigneti di Kavadarci. +
+>BFA|Gli avvistamenti registrati sono pochissimi, per esempio attorno alla capitale, Ouagadougou. +
+>KWT|È di passaggio, in primavera e in autunno, soprattutto nel nord del paese. +
+>BTN|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nella valle di Punakha. +
+>TJK|Arriva per l'estate, soprattutto nelle valli attorno alla capitale. +
+>ZMB|Gli avvistamenti registrati sono pochi, soprattutto nell'est, vicino alla valle del Luangwa. +
+>MWI|Gli avvistamenti registrati sono pochissimi, per esempio nel sud, attorno al parco di Liwonde. +
+>GNB|Gli avvistamenti registrati sono pochissimi, per esempio sulla costa vicino a Bissau. +
+@uc2-grifone
+>ITA|Si incontra, per esempio, in Friuli-Venezia Giulia. +
+>FRA|Si incontra soprattutto nel sud, tra i Pirenei e il Mediterraneo. +
+>IRL|Si incontra, per esempio, nel sud, attorno a Cork. +
+>SVN|Arriva per l'estate, soprattutto nella valle dell'Isonzo. +
+>KAZ|Gli avvistamenti si concentrano nel sud, vicino all'Uzbekistan. +
+>HRV|Gli avvistamenti si concentrano attorno a Fiume e sui monti del Gorski Kotar. +
+>MKD|Gli avvistamenti si concentrano nel sud, tra i vigneti di Kavadarci. +
+>MNG|Gli avvistamenti registrati sono pochi, soprattutto nel deserto del Gobi. +
+>AZE|Si può incontrare tutto l'anno, soprattutto nel nord, tra il Caucaso e il Caspio. +
+>ERI|Gli avvistamenti registrati sono pochi, soprattutto sull'altopiano a sud di Asmara. +
+>LVA|Si incontra, per esempio, nell'ovest, in Curlandia. +
+>SDN|Gli avvistamenti registrati sono pochi, per esempio lungo il Mar Rosso. +
+>KWT|Gli avvistamenti si concentrano nel nord del paese. +
+>MLI|Gli avvistamenti registrati sono pochissimi, per esempio attorno alla capitale, Bamako. +
+>GMB|Passa l'inverno, soprattutto lungo il fiume Gambia, nell'interno. +
+@uc2-rondone
+>ITA|Arriva per l'estate, per esempio in Toscana. +
+>FRA|Arriva per l'estate, per esempio nel sud, tra i Pirenei e il Mediterraneo. +
+>CHE|Arriva per l'estate, per esempio attorno a Ginevra. +
+>SMR|Arriva per l'estate, soprattutto attorno al monte Titano. +
+>MCO|Arriva per l'estate. +
+>AFG|Arriva per l'estate, soprattutto nel nord, attorno a Mazar-i-Sharif. +
+>LBY|Arriva per l'estate, soprattutto nell'est, tra le oasi del Sahara. +
+>SGP|Gli avvistamenti registrati sono pochi, soprattutto nel centro dell'isola. +
+>THA|È di passaggio, quasi sempre in autunno, soprattutto all'inizio della penisola del sud. +
+>CPV|Gli avvistamenti registrati sono pochissimi, per esempio sull'isola di Sal. +
+>VAT|Arriva per l'estate. +
+>LIE|Arriva per l'estate, soprattutto attorno a Vaduz. +
+>BIH|Arriva per l'estate, soprattutto nella zona che comprende Sarajevo e Mostar. +
+>MNG|Arriva per l'estate, per esempio nell'ovest, sui monti Altai. +
+>ERI|Gli avvistamenti registrati sono pochi, soprattutto sull'altopiano di Asmara. +
+>IRQ|Si incontra, per esempio, nel nord, attorno a Erbil. +
+>YEM|Si incontra, per esempio, attorno a Taiz, sugli altopiani. +
+>BFA|Gli avvistamenti si concentrano attorno alla capitale, Ouagadougou. +
+>QAT|Si incontra soprattutto nella parte ovest del paese. +
+>SDN|È di passaggio, in primavera e in autunno, soprattutto attorno a Khartoum, dove si uniscono i due Nili. +
+>KWT|È di passaggio, quasi sempre in primavera, soprattutto nel nord del paese. +
+>NPL|Gli avvistamenti si concentrano nell'ovest del paese. +
+>MRT|Si incontra soprattutto attorno a Nouakchott. +
+>KOS|Arriva per l'estate. +
+>GIN|Gli avvistamenti si concentrano nelle foreste del sud-est. +
+>MLI|È di passaggio, in primavera e in autunno, soprattutto attorno alla capitale, Bamako. +
+>BHR|Si incontra soprattutto nel nord-ovest dell'isola. +
+>SWZ|Si incontra soprattutto nelle pianure dell'est. +
+>NER|Gli avvistamenti registrati sono pochi, soprattutto nel deserto attorno ad Agadez. +
+>TCD|È di passaggio, quasi sempre in autunno, per esempio vicino alle rocce dell'Ennedi, nel Sahara. +
+>SSD|Gli avvistamenti registrati sono pochi, soprattutto nel sud, attorno a Giuba. +
+>GNQ|Gli avvistamenti si concentrano nelle foreste a est. +
+>TGO|Si incontra soprattutto vicino alla costa. +
+>BDI|Gli avvistamenti registrati sono pochi, soprattutto attorno a Bujumbura, sul lago Tanganica. +
+>DJI|Si vede tra maggio e agosto, soprattutto nel sud-ovest, tra laghi salati e vulcani. +
+>GNB|Gli avvistamenti registrati sono pochi, soprattutto nelle foreste del sud. +
+>LSO|Si vede tra novembre e febbraio, soprattutto sulle montagne più alte, a est. +
+>CAF|È di passaggio, in primavera e in autunno, soprattutto nel centro del paese. +
+@uc2-gabbianella
+>ITA|Si incontra, per esempio, in Lombardia. +
+>ESP|Si incontra, per esempio, nelle Asturie. +
+>PRK|Arriva per l'estate, per esempio nel nord-ovest, verso la Cina. +
+>KOR|Si incontra, per esempio, nell'ovest, sulle distese di fango del mare. +
+>CUB|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>SAU|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>MNG|Passa l'inverno, per esempio vicino al lago Hövsgöl, a nord. +
+>TWN|Passa l'inverno. +
+>TZA|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>CRI|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio sulla costa dei Caraibi. +
+>OMN|Gli avvistamenti registrati sono pochi, soprattutto nell'est, vicino alle dune di Wahiba. +
+>HND|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>BLZ|È una rarità: gli avvistamenti registrati sono pochissimi. +
+@uc2-otardakori
+>AGO|Gli avvistamenti registrati sono pochissimi, per esempio nel deserto della costa sud. +
+>UGA|Gli avvistamenti registrati sono pochi, soprattutto nel nord del paese. +
+@uc2-indicatore
+>CHN|La specie che vive qui è l'indicatore groppagialla. Gli avvistamenti si concentrano in Tibet. +
+>PAK|La specie che vive qui è l'indicatore groppagialla. Gli avvistamenti registrati sono pochissimi, per esempio nel Punjab. +
+>MMR|La specie che vive qui è l'indicatore groppagialla. Gli avvistamenti registrati sono pochissimi, per esempio all'estremo nord. +
+@uc2-pappcenerino
+>RWA|Gli avvistamenti registrati sono pochi, soprattutto nell'ovest, vicino al lago Kivu. +
+>GNB|Gli avvistamenti registrati sono pochissimi, per esempio nelle isole Bijagós. +
+@uc2-cincerella
+>ITA|Si può incontrare tutto l'anno, per esempio in Lombardia. +
+>SMR|Si può incontrare tutto l'anno, soprattutto attorno al monte Titano. +
+>MCO|Si può incontrare tutto l'anno. +
+>VAT|Si può incontrare tutto l'anno. +
+>LIE|Si incontra, per esempio, attorno a Vaduz. +
+>JOR|Si incontra soprattutto nel nord, tra le colline di Ajlun. +
+>KOS|Passa l'inverno. +
+@uc2-cocorite
+>ITA|Si può incontrare tutto l'anno, per esempio in Lombardia. +
+>FRA|Si può incontrare tutto l'anno, per esempio nel sud, tra i Pirenei e il Mediterraneo. +
+>SMR|Arriva per l'estate, soprattutto attorno a Borgo Maggiore. +
+>PRK|Si incontra, per esempio, sulla costa est. +
+>MLT|Si può incontrare tutto l'anno, soprattutto nel nord di Malta. +
+>MCO|Si può incontrare tutto l'anno. +
+>AFG|Si può incontrare tutto l'anno, soprattutto attorno a Kandahar. +
+>LBY|Gli avvistamenti registrati sono pochi, per esempio nell'est, tra le oasi del Sahara. +
+>CUB|Si incontra, per esempio, nella zona della palude di Zapata. +
+>HTI|Gli avvistamenti registrati sono pochissimi, per esempio nella penisola del sud. +
+>THA|Si può incontrare tutto l'anno, soprattutto all'estremo nord. +
+>ETH|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio nell'Oromia, la regione più grande. +
+>SAU|Si può incontrare tutto l'anno, per esempio attorno a Riad. +
+>VAT|Si può incontrare tutto l'anno. +
+>LIE|Si può incontrare tutto l'anno, soprattutto attorno a Vaduz. +
+>AND|Si può incontrare tutto l'anno, soprattutto attorno alla capitale. +
+>NGA|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio attorno a Lagos. +
+>KEN|Gli avvistamenti registrati sono pochi, soprattutto sulla costa a sud di Mombasa. +
+>SYR|Passa l'inverno, soprattutto nell'est, lungo l'Eufrate. +
+>DOM|Si può incontrare tutto l'anno, soprattutto all'estremo est, vicino a Punta Cana. +
+>SEN|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio attorno a Saint-Louis, alla foce del fiume Senegal. +
+>LBN|Si incontra soprattutto nella valle della Bekaa. +
+>CRI|Si può incontrare tutto l'anno, per esempio sulla costa del Pacifico. +
+>IRQ|Si può incontrare tutto l'anno, per esempio lungo il Tigri, a nord di Baghdad. +
+>MDG|Si può incontrare tutto l'anno, per esempio nel sud-est dell'isola. +
+>YEM|Gli avvistamenti registrati sono pochi, soprattutto nella regione dell'Hadramaut. +
+>QAT|Passa l'inverno, soprattutto nella parte ovest del paese. +
+>BHS|Si può incontrare tutto l'anno, soprattutto sull'isola della capitale, Nassau. +
+>KWT|Si incontra soprattutto nel nord del paese. +
+>MMR|Passa l'inverno, soprattutto all'estremo nord. +
+>MRT|Gli avvistamenti registrati sono pochissimi, per esempio attorno a Nouakchott. +
+>KOS|Si può incontrare tutto l'anno. +
+>BTN|Si incontra, per esempio, nella valle di Punakha. +
+>TKM|Si incontra, per esempio, nell'ovest, sul mar Caspio. +
+>TJK|Si incontra soprattutto attorno a Dushanbe. +
+>MLI|Gli avvistamenti registrati sono pochissimi, per esempio nel delta interno del Niger. +
+>BHR|Si può incontrare tutto l'anno, per esempio attorno a Manama. +
+@uc2-passero
+>FRA|Si può incontrare tutto l'anno, per esempio nel sud, tra i Pirenei e il Mediterraneo. +
+>POL|Si può incontrare tutto l'anno, per esempio nel sud-ovest, attorno a Breslavia. +
+>MLT|Si incontra, per esempio, nel nord di Malta. +
+>MCO|Si può incontrare tutto l'anno. +
+>AFG|Si può incontrare tutto l'anno, per esempio nel nord, attorno a Mazar-i-Sharif. +
+>LBY|Si può incontrare tutto l'anno, soprattutto nell'est, tra le oasi del Sahara. +
+>SGP|Si può incontrare tutto l'anno, soprattutto nell'ovest dell'isola. +
+>THA|Si può incontrare tutto l'anno, per esempio attorno a Bangkok. +
+>ARM|Si può incontrare tutto l'anno, per esempio attorno a Erevan. +
+>LIE|Si incontra soprattutto attorno a Vaduz. +
+>DZA|Si può incontrare tutto l'anno, per esempio nell'est, attorno a Costantina. +
+>MDA|Si può incontrare tutto l'anno, per esempio attorno a Chişinău. +
+>BIH|Si può incontrare tutto l'anno, soprattutto nella zona che comprende Sarajevo e Mostar. +
+>AND|Si può incontrare tutto l'anno, per esempio attorno alla capitale. +
+>NGA|Si può incontrare tutto l'anno, soprattutto all'estremo nord, ai bordi del Sahel. +
+>MKD|Si può incontrare tutto l'anno, per esempio attorno a Skopje. +
+>TUN|Si può incontrare tutto l'anno, per esempio attorno a Tunisi. +
+>LTU|Si può incontrare tutto l'anno, soprattutto attorno a Kaunas. +
+>SYR|Si può incontrare tutto l'anno, per esempio nella campagna attorno a Damasco. +
+>AZE|Si può incontrare tutto l'anno, per esempio attorno a Baku, sul mar Caspio. +
+>UZB|Si incontra soprattutto nel deserto attorno a Bukhara. +
+>IRQ|Si può incontrare tutto l'anno, per esempio lungo il Tigri, a nord di Baghdad. +
+>MDG|Si può incontrare tutto l'anno, soprattutto nel nord-ovest dell'isola. +
+>YEM|Si incontra, per esempio, lungo il Mar Rosso. +
+>QAT|Si può incontrare tutto l'anno, soprattutto nella parte ovest del paese. +
+>SDN|Si può incontrare tutto l'anno, soprattutto attorno a Khartoum, dove si uniscono i due Nili. +
+>KGZ|Si può incontrare tutto l'anno, soprattutto attorno a Bishkek. +
+>KWT|Si può incontrare tutto l'anno, soprattutto nel nord del paese. +
+>AGO|Si può incontrare tutto l'anno, per esempio attorno a Luanda. +
+>KOS|Si può incontrare tutto l'anno. +
+>BTN|Si può incontrare tutto l'anno, per esempio attorno a Thimphu. +
+>TKM|Gli avvistamenti si concentrano nell'est, lungo l'Amu Darya. +
+>TTO|Gli avvistamenti registrati sono pochi, soprattutto sull'isola di Tobago. +
+>TJK|Arriva per l'estate, soprattutto nel sud-ovest, verso l'Afghanistan. +
+>MLI|Gli avvistamenti registrati sono pochi, soprattutto nell'ovest, verso il Senegal. +
+>BHR|Si può incontrare tutto l'anno, per esempio nel nord-ovest dell'isola. +
+>TCD|Si può incontrare tutto l'anno, soprattutto attorno alla capitale, N'Djamena. +
+@uc2-oche
+>RUS|Si può incontrare tutto l'anno, per esempio in Siberia, vicino ai monti Altai. +
+>AFG|Si può incontrare tutto l'anno, soprattutto attorno a Kandahar. +
+>ARE|Si può incontrare tutto l'anno, soprattutto attorno a Dubai. +
+>SAU|Si incontra, per esempio, attorno a Riad. +
+>LIE|Gli avvistamenti registrati sono pochi, soprattutto sulle montagne di Triesenberg. +
+>DZA|Si incontra, per esempio, attorno ad Algeri. +
+>LKA|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>VNM|Passa l'inverno, soprattutto nel delta del Fiume Rosso. +
+>BIH|Si può incontrare tutto l'anno, soprattutto nella zona che comprende Sarajevo e Mostar. +
+>MNE|Si può incontrare tutto l'anno, soprattutto tra Cettigne e il lago di Scutari. +
+>MNG|Arriva per l'estate, per esempio nell'ovest, sui monti Altai. +
+>TWN|Passa l'inverno. +
+>SYR|Gli avvistamenti registrati sono pochissimi, per esempio attorno ad Aleppo. +
+>LBN|Gli avvistamenti registrati sono pochissimi, per esempio nella valle della Bekaa. +
+>QAT|Gli avvistamenti si concentrano nella parte ovest del paese. +
+>KWT|Passa l'inverno, soprattutto nel nord del paese. +
+>TKM|Gli avvistamenti registrati sono pochissimi, per esempio attorno ad Ashgabat. +
+>TJK|Gli avvistamenti registrati sono pochi, soprattutto nel sud-ovest, verso l'Afghanistan. +
+>BHR|Gli avvistamenti registrati sono pochissimi, per esempio nel nord-ovest dell'isola. +
+@uc2-lodolaio
+>FRA|Arriva per l'estate, soprattutto nel sud, tra i Pirenei e il Mediterraneo. +
+>GBR|Arriva per l'estate, soprattutto in Inghilterra. +
+>DEU|Si incontra, per esempio, in Baviera. +
+>AUT|Si incontra, per esempio, in Stiria. +
+>SRB|Si incontra, per esempio, nel sud del paese. +
+>MLT|Si incontra soprattutto nel sud di Malta. +
+>DNK|Si incontra, per esempio, nello Jutland centrale. +
+>SAU|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio sui monti dell'Asir, a sud-ovest. +
+>NGA|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio sull'altopiano di Jos. +
+>SYR|Gli avvistamenti registrati sono pochissimi, per esempio nell'est, lungo l'Eufrate. +
+>SEN|È una rarità: gli avvistamenti registrati sono pochissimi. +
+>MLI|Gli avvistamenti registrati sono pochissimi, per esempio nel delta interno del Niger. +
+>ZMB|È una rarità: gli avvistamenti registrati sono pochissimi, per esempio attorno alla capitale, Lusaka. +
+>COM|Gli avvistamenti registrati sono pochi, soprattutto sull'isola di Grande Comore. +
+@uc2-merloacq
+>FRA|Si può incontrare tutto l'anno, per esempio nel sud, tra i Pirenei e il Mediterraneo. +
+>SRB|Si può incontrare tutto l'anno, per esempio nel sud-ovest, tra le montagne. +
+>POL|Si può incontrare tutto l'anno, soprattutto nel sud-ovest, attorno a Breslavia. +
+>GRC|Si può incontrare tutto l'anno, soprattutto nel nord, tra Macedonia e Tracia. +
+>AFG|È di passaggio, quasi sempre in autunno, per esempio attorno a Kabul. +
+>HRV|Si incontra soprattutto sui monti del Velebit e in Lika. +
+>PAK|Gli avvistamenti si concentrano nel nord-ovest, tra i monti. +
+>MKD|Si può incontrare tutto l'anno, per esempio nel sud, tra i vigneti di Kavadarci. +
+>MMR|Gli avvistamenti registrati sono pochi, soprattutto all'estremo nord. +
+@uc2-pigliamosche
+>ESP|Si incontra, per esempio, nella regione di Valencia. +
+>CHE|È di passaggio, in primavera e in autunno, per esempio nel canton Zurigo. +
+>CAN|Arriva per l'estate, soprattutto nello Yukon. +
+>SRB|Arriva per l'estate, soprattutto nella pianura del Banato. +
+>UKR|Arriva per l'estate, per esempio nella regione di Kiev. +
+>KOR|Gli avvistamenti si concentrano nell'ovest, sulle distese di fango del mare. +
+>ETH|Si incontra, per esempio, nel sud, tra i laghi della Rift Valley e l'Omo. +
+>MDA|Si incontra, per esempio, nel sud, in Gagauzia. +
+>BIH|È di passaggio, quasi sempre in autunno, soprattutto nella zona che comprende Sarajevo e Mostar. +
+>NGA|Gli avvistamenti registrati sono pochi, soprattutto all'estremo nord, ai bordi del Sahel. +
+>LTU|Arriva per l'estate, per esempio nel nord-est, tra i laghi. +
+>MNG|Gli avvistamenti si concentrano nell'ovest, sui monti Altai. +
+>ERI|Gli avvistamenti registrati sono pochissimi, per esempio sull'altopiano a sud di Asmara. +
+>LVA|Arriva per l'estate, soprattutto nell'ovest, in Curlandia. +
+>YEM|Gli avvistamenti registrati sono pochi, soprattutto nella regione dell'Hadramaut. +
+>QAT|Passa l'inverno, soprattutto nella parte ovest del paese. +
+>SDN|Si incontra, per esempio, lungo il Nilo, nel deserto del nord. +
+>KWT|Gli avvistamenti si concentrano nel nord del paese. +
+>TCD|Gli avvistamenti registrati sono pochi, soprattutto vicino alle rocce dell'Ennedi, nel Sahara. +
+@uc2-averla
+>SMR|Gli avvistamenti registrati sono pochissimi, per esempio attorno a Borgo Maggiore. +
+>MLT|Gli avvistamenti registrati sono pochi, soprattutto sull'isola di Gozo. +
+>IRL|È di passaggio, quasi sempre in autunno, per esempio nel sud, attorno a Cork. +
+>LBY|Gli avvistamenti registrati sono pochi, soprattutto nell'est, tra le oasi del Sahara. +
+>LIE|Arriva per l'estate, soprattutto nel nord, lungo il Reno. +
+>PAK|Gli avvistamenti si concentrano nel Sindh, lungo l'Indo. +
+>TUN|Gli avvistamenti registrati sono pochissimi, per esempio attorno a Tunisi. +
+>AZE|Arriva per l'estate, per esempio nel sud, vicino all'Iran. +
+>ERI|Gli avvistamenti registrati sono pochi, per esempio sull'altopiano di Asmara. +
+>SOM|Si incontra soprattutto nel nord, attorno ad Hargheisa. +
+>YEM|È di passaggio, in primavera e in autunno, soprattutto lungo il Mar Rosso. +
+>QAT|Arriva per l'estate, soprattutto nella parte ovest del paese. +
+>SDN|Si incontra, per esempio, lungo il Nilo, nel deserto del nord. +
+>KGZ|È di passaggio, in primavera e in autunno, soprattutto attorno alla capitale, Bishkek. +
+>KWT|Arriva per l'estate, soprattutto nel nord del paese. +
+>AGO|Si vede tra novembre e febbraio, per esempio sull'altopiano del sud. +
+>KOS|Arriva per l'estate. +
+>TKM|Arriva per l'estate, soprattutto nell'est, lungo l'Amu Darya. +
+>TJK|Gli avvistamenti registrati sono pochi, soprattutto nel sud-ovest, verso l'Afghanistan. +
+>TCD|È di passaggio, quasi sempre in autunno, per esempio nel centro, ai bordi del deserto. +
+>SSD|Gli avvistamenti registrati sono pochi, soprattutto nel sud-est, verso il Kenya. +
+>GAB|Gli avvistamenti registrati sono pochissimi, per esempio attorno a Libreville. +
+>BDI|Si incontra soprattutto attorno a Bujumbura, sul lago Tanganica. +
+>DJI|Si vede tra maggio e agosto, soprattutto attorno alla capitale. +
+>LSO|Gli avvistamenti registrati sono pochi, soprattutto nel sud-ovest del paese. +
+@an-topiselef
+>DJI|Il toporagno elefante somalo sembrava scomparso dal 1968: nel 2020 gli scienziati hanno annunciato di averlo ritrovato proprio a Gibuti.

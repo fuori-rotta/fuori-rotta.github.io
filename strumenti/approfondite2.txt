@@ -180,7 +180,6 @@
 >RUS|La specie che vive qui è l'istrice indiano. +
 >CHN|Qui ne vivono 3 specie diverse. Zona con più avvistamenti: Anhui. +
 >IND|Qui ne vivono 3 specie: la più avvistata è l'istrice indiano. Zona con più avvistamenti: Tamil Nadu. +
->EGY|La specie che vive qui è l'istrice crestato. +
 >ISR|La specie che vive qui è l'istrice indiano. Zona con più avvistamenti: distretto Settentrionale. +
 >MAR|La specie che vive qui è l'istrice crestato. Zona con più avvistamenti: Souss-Massa-Draa. +
 >TUR|La specie che vive qui è l'istrice indiano. Zona con più avvistamenti: provincia di Muğla. +
@@ -768,7 +767,6 @@
 >MNG|La specie che vive qui è lo scoiattolo volante siberiano. +
 >PHL|La specie che vive qui è lo scoiattolo volante di Palawan. +
 >BLR|La specie che vive qui è lo scoiattolo volante siberiano. +
->LVA|La specie che vive qui è lo scoiattolo volante siberiano. +
 >MMR|Qui ne vivono 6 specie: la più avvistata è il petaurista indiano. Zona con più avvistamenti: stato Kachin. +
 >NPL|Qui ne vivono 5 specie diverse. +
 >BTN|Qui ne vivono 5 specie: la più avvistata è il petaurista del Bhutan. +
