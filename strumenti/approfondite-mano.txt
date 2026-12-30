@@ -5361,3 +5361,650 @@
 >LSO|Gli avvistamenti registrati sono pochi, soprattutto nel sud-ovest del paese. +
 @an-topiselef
 >DJI|Il toporagno elefante somalo sembrava scomparso dal 1968: nel 2020 gli scienziati hanno annunciato di averlo ritrovato proprio a Gibuti.
+@an2-volpepolare
+>USA|Le segnalazioni si concentrano in Alaska. +
+>DNK|Le segnalazioni si concentrano nel nord dello Jutland. +
+>ISL|Le segnalazioni si concentrano nell'ovest. +
+@an2-donnola
+>JPN|Le segnalazioni si concentrano a Hokkaido, l'isola del nord. +
+>CHN|Le segnalazioni arrivano da più zone, per esempio nella Mongolia Interna. +
+>KOR|Le segnalazioni arrivano da più zone, per esempio all'estremo sud-ovest, tra le isole. +
+>AFG|Le segnalazioni registrate sono pochissime, per esempio a nord di Kabul. +
+>HRV|Una delle zone con più segnalazioni si trova lungo la Sava, a est. +
+>LIE|Le segnalazioni si concentrano attorno a Vaduz. +
+>BIH|Le segnalazioni registrate sono pochissime, per esempio nella zona che comprende Sarajevo e Mostar. +
+>MKD|Le segnalazioni arrivano da più zone, per esempio nel sud-est, attorno a Radoviš. +
+>SVK|Le segnalazioni si concentrano nel nord, tra i monti Tatra. +
+>MNG|Le segnalazioni arrivano da più zone, per esempio vicino al lago Hövsgöl, a nord. +
+>SYR|Le segnalazioni registrate sono pochissime, per esempio sulla costa, attorno a Latakia. +
+>AZE|Le segnalazioni registrate sono pochissime, per esempio nelle pianure del centro. +
+>LBN|Le segnalazioni registrate sono pochissime, per esempio sul monte Libano. +
+>KGZ|Le segnalazioni registrate sono pochissime, per esempio sulle montagne del centro. +
+>TJK|Le segnalazioni registrate sono pochissime, per esempio nelle valli attorno alla capitale. +
+@an2-puzzolaeu
+>SRB|Le segnalazioni registrate sono pochissime, per esempio nella pianura del Sirmio, lungo la Sava. +
+>NOR|Una delle zone con più segnalazioni si trova nel sud-est, verso la Svezia. +
+>LIE|Le segnalazioni si concentrano attorno a Vaduz. +
+>BIH|Le segnalazioni registrate sono pochissime, per esempio nella Repubblica Serba, una delle due parti del paese. +
+>MKD|Le segnalazioni registrate sono pochissime, per esempio nel sud, lungo il Vardar. +
+>MNE|Le segnalazioni si concentrano nell'est, tra le montagne attorno a Plav. +
+>SVK|Le segnalazioni registrate sono pochissime, per esempio nel centro, attorno a Banská Bystrica. +
+>BLR|Il posto con più segnalazioni si trova nel sud-ovest, attorno a Brest. +
+@an2-ratele
+>MAR|Le segnalazioni registrate sono pochissime, per esempio nel sud, attorno ad Agadir. +
+>SAU|Le segnalazioni registrate sono pochissime, per esempio all'estremo sud, sul Mar Rosso. +
+>KAZ|Le segnalazioni registrate sono pochissime, per esempio nell'ovest, sul mar Caspio. +
+>COD|Una delle zone con più segnalazioni si trova nelle foreste del nord. +
+>UZB|Le segnalazioni registrate sono pochissime, per esempio nel nord-ovest, verso quel che resta del lago d'Aral. +
+>BFA|Le segnalazioni si concentrano nell'est, la zona dei grandi parchi. +
+>UGA|Le segnalazioni registrate sono pochissime, per esempio nell'ovest, vicino alla foresta di Kibale. +
+>GIN|Le segnalazioni si concentrano nell'ovest, attorno a Kindia. +
+>MLI|Le segnalazioni registrate sono pochissime, per esempio nell'ovest, verso il Senegal. +
+>SLE|Le segnalazioni registrate sono pochissime, per esempio nel nord del paese. +
+>SWZ|Le segnalazioni registrate sono pochissime, per esempio nel centro del paese. +
+>LBR|Le segnalazioni arrivano da più zone, per esempio nelle foreste del sud-est. +
+>MOZ|Le segnalazioni si concentrano nella regione del parco di Gorongosa. +
+>NER|Il posto con più segnalazioni si trova nell'ovest, lungo il fiume Niger. +
+>TCD|Le segnalazioni si concentrano nel sud-est, la zona del parco di Zakouma. +
+>COG|Le segnalazioni arrivano da più zone, per esempio nelle foreste del nord-ovest. +
+>GAB|Le segnalazioni arrivano da più zone, per esempio nelle foreste dell'interno. +
+>MWI|Le segnalazioni registrate sono pochissime, per esempio nel sud, attorno al parco di Liwonde. +
+>GNB|Le segnalazioni registrate sono pochissime, per esempio nell'est del paese. +
+@an2-gattopescatore
+>PAK|Il posto con più segnalazioni si trova nel Sindh, lungo l'Indo. +
+>NPL|Il posto con più segnalazioni si trova nell'ovest del paese. +
+@an2-gattoleopardo
+>JPN|Le segnalazioni arrivano da più zone, per esempio nel nord dell'isola principale. +
+>KOR|Le segnalazioni arrivano da più zone, per esempio nell'ovest, sulle distese di fango del mare. +
+>SGP|Le segnalazioni registrate sono pochissime, per esempio nel nord-est dell'isola. +
+>LAO|Le segnalazioni arrivano da più zone, per esempio all'estremo nord. +
+@an2-binturong
+>CHN|Le segnalazioni registrate sono pochissime, per esempio nello Yunnan, a sud-ovest. +
+>KHM|Le segnalazioni registrate sono pochissime, per esempio nel sud-ovest, verso i monti Cardamomi. +
+>LAO|Le segnalazioni arrivano da più zone, per esempio sulle montagne del nord-est. +
+@an2-genetta
+>EGY|La specie che vive qui è la genetta comune. Le segnalazioni registrate sono pochissime, per esempio attorno ad Assuan, sul Nilo. +
+>SAU|La specie che vive qui è la genetta comune. Le segnalazioni registrate sono pochissime, per esempio sui monti del sud-ovest. +
+>YEM|La specie che vive qui è la genetta comune. Le segnalazioni registrate sono pochissime, per esempio nella regione dell'Hadramaut. +
+>OMN|La specie che vive qui è la genetta comune. Le segnalazioni si concentrano nel Dhofar, all'estremo sud. +
+>ZWE|La specie che vive qui è la genetta comune. Una delle zone con più segnalazioni si trova nell'ovest, la zona del parco Hwange. +
+>AGO|Qui ne vivono 2 specie diverse. Le segnalazioni arrivano da più zone, per esempio nel deserto della costa sud. +
+>MOZ|Qui ne vivono 2 specie diverse. Le segnalazioni registrate sono pochissime, per esempio nell'ovest, lungo lo Zambesi. +
+>TGO|Qui ne vivono 2 specie diverse. Le segnalazioni registrate sono pochissime, per esempio nel centro del paese. +
+@an2-bongo
+>BEN|Le segnalazioni registrate sono pochissime, per esempio nel nord-ovest del paese. +
+@an2-eland
+>ETH|Le segnalazioni registrate sono pochissime, per esempio nel sud, tra i laghi della Rift Valley e l'Omo. +
+>COD|Le segnalazioni registrate sono pochissime, per esempio nel sud, attorno a Lubumbashi. +
+>RWA|Il posto con più segnalazioni si trova nell'est, la zona del parco dell'Akagera. +
+@an2-sitatunga
+>NGA|Le segnalazioni registrate sono pochissime, per esempio nel sud-ovest, vicino a Lagos. +
+>RWA|Il posto con più segnalazioni si trova nel sud del paese. +
+>AGO|Una delle zone con più segnalazioni si trova nel sud-est, la zona più selvaggia. +
+>SSD|Le segnalazioni registrate sono pochissime, per esempio nell'est, la zona delle grandi migrazioni di antilopi. +
+>BWA|Le segnalazioni si concentrano nella zona del delta dell'Okavango. +
+>BDI|Le segnalazioni registrate sono pochissime, per esempio vicino al lago Tanganica. +
+@an2-tragulo
+>CMR|La specie che vive qui è lo iemosco acquatico. Una delle zone con più segnalazioni si trova vicino alla costa, attorno a Douala. +
+>AGO|La specie che vive qui è lo iemosco acquatico. Le segnalazioni si concentrano a Cabinda, la parte staccata dal resto del paese. +
+>GIN|La specie che vive qui è lo iemosco acquatico. Le segnalazioni registrate sono pochissime, per esempio nelle foreste del sud-est. +
+>SLE|La specie che vive qui è lo iemosco acquatico. Le segnalazioni arrivano da più zone, per esempio nelle foreste dell'est. +
+>GNQ|La specie che vive qui è lo iemosco acquatico. Le segnalazioni registrate sono pochissime, per esempio nelle foreste della terraferma. +
+@an2-colobi
+>AGO|La specie che vive qui è il colobo dell'Angola. Le segnalazioni registrate sono pochissime, per esempio nell'est, verso lo Zambia. +
+@an2-ferro
+>EGY|Qui ne vivono 3 specie diverse. Il posto con più segnalazioni si trova attorno a Giza. +
+>UZB|Qui ne vivono 3 specie diverse. Una delle zone con più segnalazioni si trova all'estremo sud, verso l'Afghanistan. +
+>BFA|Qui ne vivono 3 specie diverse. Il posto con più segnalazioni si trova nel sud, verso il Ghana. +
+>TGO|Qui ne vivono 3 specie diverse. Il posto con più segnalazioni si trova nelle savane del nord. +
+>BDI|Qui ne vivono 3 specie diverse. Il posto con più segnalazioni si trova nella pianura del fiume Rusizi. +
+>AFG|Qui ne vivono 4 specie diverse. Le segnalazioni arrivano da più zone, per esempio attorno a Kandahar. +
+>LBY|Qui ne vivono 4 specie diverse. Le segnalazioni si concentrano sul Gebel Achdar, la montagna verde della Cirenaica. +
+>ERI|Qui ne vivono 4 specie diverse. Le segnalazioni si concentrano sull'altopiano di Asmara. +
+>IRQ|Qui ne vivono 4 specie diverse. Le segnalazioni arrivano da più zone, per esempio nel nord, attorno a Erbil. +
+>SDN|Qui ne vivono 4 specie diverse. Le segnalazioni si concentrano lungo il Nilo Azzurro. +
+>KGZ|Qui ne vivono 4 specie diverse. Una delle zone con più segnalazioni si trova all'estremo sud-ovest. +
+>TKM|Qui ne vivono 4 specie diverse. Le segnalazioni registrate sono pochissime, per esempio attorno ad Ashgabat. +
+>PNG|Qui ne vivono 4 specie diverse. Le segnalazioni arrivano da più zone, per esempio sull'isola della Nuova Irlanda. +
+>SWZ|Qui ne vivono 4 specie diverse. Una delle zone con più segnalazioni si trova nelle pianure dell'est. +
+>BWA|Qui ne vivono 4 specie diverse. Le segnalazioni si concentrano nella zona del delta dell'Okavango. +
+>GAB|Qui ne vivono 4 specie diverse. Le segnalazioni si concentrano nella regione costiera del parco di Loango. +
+>SGP|Qui ne vivono 2 specie diverse. Il posto con più segnalazioni si trova nel nord dell'isola. +
+>MLI|Qui ne vivono 2 specie diverse. Una delle zone con più segnalazioni si trova nell'ovest, verso il Senegal. +
+>NER|Qui ne vivono 2 specie diverse. Le segnalazioni registrate sono pochissime, per esempio nell'ovest, lungo il fiume Niger. +
+>TCD|Qui ne vivono 2 specie diverse. Le segnalazioni registrate sono pochissime, per esempio nel Sahara, a nord. +
+>GNQ|Qui ne vivono 2 specie diverse. Le segnalazioni arrivano da più zone, per esempio nelle foreste della terraferma. +
+>BEN|Qui ne vivono 2 specie diverse. Il posto con più segnalazioni si trova nel nord-est del paese. +
+>ETH|Qui ne vivono 6 specie diverse. Una delle zone con più segnalazioni si trova nell'Oromia, la regione più grande. +
+>CMR|Qui ne vivono 6 specie diverse. Le segnalazioni si concentrano vicino al monte Camerun. +
+>BRN|Qui ne vivono 6 specie diverse. Le segnalazioni registrate sono pochissime, per esempio nella foresta di Temburong. +
+>SLE|Qui ne vivono 6 specie diverse. Il posto con più segnalazioni si trova nel nord del paese. +
+>LBR|Qui ne vivono 6 specie diverse. Una delle zone con più segnalazioni si trova nei monti Nimba, a nord. +
+>SSD|Qui ne vivono 6 specie diverse. Il posto con più segnalazioni si trova nel sud-est, verso il Kenya. +
+>HRV|Qui ne vivono 4 specie: la più avvistata è il ferro di cavallo maggiore. Le segnalazioni arrivano da più zone, per esempio nel centro, attorno a Karlovac. +
+>CYP|Qui ne vivono 4 specie: la più avvistata è il ferro di cavallo maggiore. Le segnalazioni arrivano da più zone, per esempio attorno a Pafo. +
+>PAK|Qui ne vivono 5 specie diverse. Il posto con più segnalazioni si trova nel Punjab. +
+>TUN|Qui ne vivono 5 specie diverse. Le segnalazioni arrivano da più zone, per esempio su Capo Bon. +
+>AGO|Qui ne vivono 5 specie diverse. Una delle zone con più segnalazioni si trova nel deserto della costa sud. +
+>COG|Qui ne vivono 5 specie diverse. Una delle zone con più segnalazioni si trova nella regione vicino a Brazzaville. +
+@an2-gerboa
+>GEO|Qui ne vivono 2 specie diverse. Il posto con più segnalazioni si trova nell'est, la regione del vino. +
+>IRQ|Qui ne vivono 2 specie diverse. Le segnalazioni registrate sono pochissime, per esempio lungo il Tigri, a sud-est di Baghdad. +
+>SDN|Qui ne vivono 2 specie diverse. Le segnalazioni arrivano da più zone, per esempio nell'est, verso l'Eritrea. +
+>TJK|Qui ne vivono 2 specie diverse. Le segnalazioni registrate sono pochissime, per esempio nel sud-ovest, verso l'Afghanistan. +
+>OMN|Le segnalazioni registrate sono pochissime, per esempio nel Dhofar, all'estremo sud. +
+>SEN|Qui ne vivono 2 specie: la più avvistata è il topo delle piramidi. Una delle zone con più segnalazioni si trova attorno a Saint-Louis, alla foce del fiume Senegal. +
+>NER|Qui ne vivono 2 specie: la più avvistata è il topo delle piramidi. Il posto con più segnalazioni si trova nel deserto attorno ad Agadez. +
+>TCD|Qui ne vivono 2 specie: la più avvistata è il topo delle piramidi. Le segnalazioni arrivano da più zone, per esempio nel sud-ovest, verso il Camerun. +
+@an2-rattotalpa
+>SWZ|Le segnalazioni registrate sono pochissime, per esempio sulle montagne del nord. +
+>SOM|Qui ne vivono 3 specie diverse. Una delle zone con più segnalazioni si trova nel nord, attorno ad Hargheisa. +
+>AGO|Qui ne vivono 3 specie diverse. Il posto con più segnalazioni si trova sugli altopiani attorno a Huambo. +
+>MOZ|Qui ne vivono 3 specie diverse. Il posto con più segnalazioni si trova nell'ovest, lungo lo Zambesi. +
+@an2-colugo
+>SGP|La specie che vive qui è il colugo della Sonda. Le segnalazioni si concentrano nell'ovest dell'isola. +
+>VNM|La specie che vive qui è il colugo della Sonda. Le segnalazioni registrate sono pochissime, per esempio nel sud, vicino al parco di Cát Tiên. +
+>MMR|La specie che vive qui è il colugo della Sonda. Il posto con più segnalazioni si trova all'estremo sud. +
+>KHM|La specie che vive qui è il colugo della Sonda. Il posto con più segnalazioni si trova nell'est, sulle colline di Mondulkiri. +
+>LAO|La specie che vive qui è il colugo della Sonda. Le segnalazioni registrate sono pochissime, per esempio nel centro, verso il Vietnam. +
+@an2-ienastri
+>MAR|Le segnalazioni registrate sono pochissime, per esempio nella regione di Fès. +
+>TUR|Le segnalazioni arrivano da più zone, per esempio nel sud-est, vicino alla Siria. +
+>AFG|Le segnalazioni registrate sono pochissime, per esempio attorno a Kandahar. +
+>SAU|Le segnalazioni si concentrano sui monti dell'Asir, a sud-ovest. +
+>NGA|Le segnalazioni registrate sono pochissime, per esempio nel nord-est, la zona del parco Yankari. +
+>TUN|Le segnalazioni si concentrano sui monti dell'ovest. +
+>TZA|Le segnalazioni arrivano da più zone, per esempio nel nord, attorno ad Arusha. +
+>YEM|Le segnalazioni registrate sono pochissime, per esempio lungo il Mar Rosso. +
+>NPL|Le segnalazioni registrate sono pochissime, per esempio nel centro del paese. +
+>SSD|Le segnalazioni registrate sono pochissime, per esempio nell'est, la zona delle grandi migrazioni di antilopi. +
+>DJI|Le segnalazioni registrate sono pochissime, per esempio nel sud, verso l'Etiopia. +
+@an2-protele
+>SDN|Le segnalazioni registrate sono pochissime, per esempio nelle pianure del Kordofan. +
+>ZWE|Le segnalazioni arrivano da più zone, per esempio nel nord, vicino al lago Kariba e a Mana Pools. +
+@an2-sciacdor
+>ESP|Le segnalazioni si concentrano in Andalusia. +
+>SRB|Il posto con più segnalazioni si trova nella valle della Morava. +
+>NLD|Una delle zone con più segnalazioni si trova attorno a Utrecht. +
+>UKR|Le segnalazioni si concentrano vicino a Odessa e al delta del Danubio. +
+>AFG|Le segnalazioni si concentrano nell'ovest, attorno a Herat. +
+>SAU|Le segnalazioni registrate sono pochissime, per esempio nell'est, sul Golfo. +
+>SVK|Le segnalazioni registrate sono pochissime, per esempio attorno a Bratislava. +
+>LTU|Le segnalazioni registrate sono pochissime, per esempio nel sud-ovest del paese. +
+>LVA|Le segnalazioni registrate sono pochissime, per esempio nell'ovest, in Curlandia. +
+>KHM|Il posto con più segnalazioni si trova nelle foreste del nord. +
+>TKM|Le segnalazioni registrate sono pochissime, per esempio nell'est, lungo l'Amu Darya. +
+@an2-speoto
+>CRI|Le segnalazioni registrate sono pochissime, per esempio sulle montagne attorno a Cartago. +
+>GUY|Le segnalazioni si concentrano nelle savane del Rupununi, a sud. +
+@an2-procione2
+>KOR|La specie che vive qui è il nittereute. Le segnalazioni arrivano da più zone, per esempio nel sud-est. +
+@an2-klip
+>ERI|Una delle zone con più segnalazioni si trova sugli altopiani attorno a Cheren. +
+>SOM|Le segnalazioni si concentrano nel nord, attorno ad Hargheisa. +
+>RWA|Il posto con più segnalazioni si trova nell'est, la zona del parco dell'Akagera. +
+>AGO|Le segnalazioni si concentrano nel deserto della costa sud. +
+>MOZ|Le segnalazioni si concentrano nel nord-ovest, la zona della riserva del Niassa. +
+>DJI|Le segnalazioni si concentrano nel nord, sulle montagne di Tagiura. +
+@an2-alcelafo
+>COD|Le segnalazioni si concentrano nel nord-est, verso il Sud Sudan. +
+>SEN|Le segnalazioni arrivano da più zone, per esempio nel sud-est, la regione del parco Niokolo-Koba. +
+>SDN|Una delle zone con più segnalazioni si trova lungo il Nilo Azzurro. +
+>AGO|Il posto con più segnalazioni si trova nel sud, verso la Namibia. +
+>ZWE|Le segnalazioni registrate sono pochissime, per esempio nel centro del paese. +
+>SWZ|Le segnalazioni registrate sono pochissime, per esempio nel centro del paese. +
+>NER|Le segnalazioni si concentrano nell'ovest, lungo il fiume Niger. +
+@an2-roana
+>COD|Una delle zone con più segnalazioni si trova nel sud, attorno a Lubumbashi. +
+>RWA|Le segnalazioni si concentrano nell'est, la zona del parco dell'Akagera. +
+>SDN|Una delle zone con più segnalazioni si trova nelle pianure del Kordofan. +
+>AGO|Le segnalazioni arrivano da più zone, per esempio nel sud-est, la zona più selvaggia. +
+>MLI|Le segnalazioni registrate sono pochissime, per esempio nell'ovest, verso il Senegal. +
+>MOZ|Le segnalazioni arrivano da più zone, per esempio nell'ovest, sulle montagne al confine con lo Zimbabwe. +
+>SSD|Le segnalazioni registrate sono pochissime, per esempio nel sud-est, verso il Kenya. +
+>TGO|Le segnalazioni registrate sono pochissime, per esempio nel nord, attorno a Kara. +
+@an2-micromys
+>ITA|Le segnalazioni arrivano da più zone, per esempio in Lombardia. +
+>ESP|Il posto con più segnalazioni si trova nei Paesi Baschi. +
+>IND|Il posto con più segnalazioni si trova nel Meghalaya, uno dei posti più piovosi del mondo. +
+>SRB|Le segnalazioni registrate sono pochissime, per esempio nella pianura del Sirmio, lungo la Sava. +
+>POL|Il posto con più segnalazioni si trova nel nord-est, la zona della foresta di Białowieża. +
+>PRK|Una delle zone con più segnalazioni si trova nel sud, a sud di Pyongyang. +
+>KOR|Le segnalazioni arrivano da più zone, per esempio all'estremo sud-ovest, tra le isole. +
+>CZE|Una delle zone con più segnalazioni si trova nella Boemia del sud, piena di stagni. +
+>GEO|Le segnalazioni registrate sono pochissime, per esempio nell'ovest, attorno a Kutaisi. +
+>KAZ|Le segnalazioni arrivano da più zone, per esempio nelle steppe del centro, attorno a Karaganda. +
+>HRV|Le segnalazioni registrate sono pochissime, per esempio nei dintorni di Zagabria. +
+>MDA|Le segnalazioni registrate sono pochissime, per esempio nel centro, attorno a Orhei. +
+>LTU|Il posto con più segnalazioni si trova sul mar Baltico, attorno a Klaipėda. +
+>BLR|Le segnalazioni registrate sono pochissime, per esempio nel sud-ovest, attorno a Brest. +
+>LVA|Le segnalazioni registrate sono pochissime, per esempio nell'ovest, in Curlandia. +
+@an2-anomaluri
+>TZA|Il posto con più segnalazioni si trova all'estremo sud-est. +
+>RWA|Il posto con più segnalazioni si trova nell'ovest, vicino al lago Kivu. +
+>BDI|Il posto con più segnalazioni si trova sulle montagne del centro. +
+>AGO|Qui ne vivono 2 specie diverse. Una delle zone con più segnalazioni si trova nell'interno, a est di Luanda. +
+>GIN|Qui ne vivono 2 specie diverse. Le segnalazioni si concentrano nelle foreste del sud-est. +
+>TGO|Qui ne vivono 2 specie diverse. Le segnalazioni si concentrano sugli altopiani del centro-sud. +
+@an2-volpicorsac
+>RUS|Le segnalazioni arrivano da più zone, per esempio in Siberia, vicino ai monti Altai. +
+>CHN|Le segnalazioni si concentrano nella Mongolia Interna. +
+>IRN|Le segnalazioni registrate sono pochissime, per esempio nel nord-est, vicino al mar Caspio. +
+>UZB|Le segnalazioni registrate sono pochissime, per esempio attorno a Samarcanda. +
+@an2-visonesib
+>KOR|Una delle zone con più segnalazioni si trova nel sud-est. +
+>PAK|Le segnalazioni registrate sono pochissime, per esempio nel nord-ovest, tra i monti. +
+>MNG|Le segnalazioni registrate sono pochissime, per esempio nell'ovest, sui monti Hangaj. +
+>MMR|Le segnalazioni arrivano da più zone, per esempio all'estremo nord. +
+>BTN|Il posto con più segnalazioni si trova nella valle di Punakha. +
+@an2-megaloc
+>DEU|Il posto con più segnalazioni si trova lungo il Reno, in Renania. +
+>EGY|Le segnalazioni si concentrano nel deserto occidentale. +
+>AUT|Le segnalazioni arrivano da più zone, per esempio in Tirolo. +
+>POL|Una delle zone con più segnalazioni si trova in Slesia. +
+>MAR|Le segnalazioni arrivano da più zone, per esempio nel sud, attorno ad Agadir. +
+>FIN|Le segnalazioni si concentrano nell'est, verso la Russia. +
+>HUN|Le segnalazioni registrate sono pochissime, per esempio nel nord-est, tra le colline. +
+>SAU|Il posto con più segnalazioni si trova nella regione di Medina. +
+>LIE|Il posto con più segnalazioni si trova attorno a Vaduz. +
+>DZA|Le segnalazioni arrivano da più zone, per esempio nel nord-ovest, attorno a Relizane. +
+>EST|Una delle zone con più segnalazioni si trova attorno a Tallinn. +
+>JOR|Le segnalazioni registrate sono pochissime, per esempio attorno ad Aqaba, sul Mar Rosso. +
+@an2-focamon
+>HRV|Il posto con più segnalazioni si trova in Istria. +
+>CYP|Le segnalazioni si concentrano attorno a Pafo. +
+@zeromedaglie
+>AND|Ci prova dal 1976, estate e inverno. Il miglior risultato è il sesto posto di Mònica Dòria nella canoa, a Parigi nel 2024.
+>AGO|Il miglior risultato è delle ragazze della pallamano: settime nel 1996, ottave nel 2016.
+>ATG|Partecipa dal 1976. Ha saltato solo Mosca 1980, per il boicottaggio guidato dagli Stati Uniti.
+>BGD|Con oltre 170 milioni di abitanti è il paese più popoloso senza una medaglia. Ci prova dal 1984.
+>BLZ|Ci prova dal 1968, quando si chiamava ancora Honduras Britannico.
+>BEN|Ci prova dal 1972, quando si chiamava ancora Dahomey. Nel 2026 è andato per la prima volta anche ai Giochi invernali.
+>BTN|Ci va dal 1984, soprattutto con gli arcieri: il tiro con l'arco è lo sport nazionale.
+>BIH|Ci è andata vicino Nedžad Husić, quinto nel taekwondo a Tokyo.
+>BRN|Alla prima Olimpiade, nel 1988, mandò un dirigente e nessun atleta. Nel 2008 fu escluso il giorno dell'apertura: non aveva iscritto nessuno.
+>KHM|Debuttò nel 1956 senza andare a Melbourne: gareggiò solo a cavallo, e quelle gare si fecero in Svezia.
+>CAF|Debuttò nel 1968, poi tornò nel 1984. Da allora non ha più saltato un'Olimpiade estiva, ma nessuna medaglia.
+>TCD|Il miglior risultato è ancora quello del debutto, nel 1964: Mahamat Idriss, nono nel salto in alto.
+>COM|Partecipa solo dal 1996.
+>COG|Debuttò nel 1964. Nel 1972 schierò nei 100 metri Alphonse Yanghat, che aveva 15 anni.
+>SLV|Il miglior risultato è il quinto posto di Maureen Kaila nel ciclismo su pista, ad Atlanta nel 1996.
+>GNQ|Il suo atleta più famoso è Eric Moussambani: a Sydney, nel 2000, nuotò i 100 metri così piano che diventò una celebrità.
+>GMB|Ci va dal 1984: la prima squadra era fatta di dieci atleti, tutti corridori.
+>GIN|Debuttò nel 1968. Da Mosca 1980 non ha più saltato un'Olimpiade estiva.
+>GNB|Il miglior risultato è il settimo posto del lottatore Augusto Midana, a Londra nel 2012.
+>HND|Ci è andato vicinissimo nel calcio: quarto posto a Rio, nel 2016.
+>KIR|Partecipa dal 2004. Al debutto il suo nome fu sbagliato in tutte e tre le lingue della cerimonia: si legge "Kiribas".
+>LAO|Alle Olimpiadi niente, ma alle Paralimpiadi un bronzo l'ha vinto.
+>LSO|Il miglior risultato è il settimo posto, l'ultima volta con Tebello Ramakongoana nella maratona di Parigi 2024.
+>LBR|Ci è andato vicino Joseph Fahnbulleh, quinto nei 200 metri a Tokyo.
+>LBY|Partecipa dal 1964, ma boicottò sia Montreal nel 1976 sia Los Angeles nel 1984.
+>MDG|Nel 1968 Jean-Louis Ravelomanantsoa arrivò in finale nei 100 metri: finì ottavo. Il Madagascar va anche ai Giochi invernali.
+>MWI|Il miglior risultato è del pugile Peter Ayesu, arrivato ai quarti di finale a Los Angeles nel 1984.
+>MDV|Debuttarono a Seul nel 1988 con sette atleti, tutti di corsa.
+>MLI|Nel 2004 la nazionale di calcio arrivò ai quarti di finale: è uno dei due quinti posti della sua storia.
+>MHL|Partecipano solo dal 2008. Fino a Parigi 2024 hanno mandato in tutto quindici atleti.
+>MRT|Partecipa dal 1984. La prima donna fu Fatou Dieng, nel 2000.
+>FSM|Partecipa solo dal 2000.
+>MMR|Ci è andata a un passo Kay Thi Win, quarta nel sollevamento pesi a Sydney nel 2000.
+>NRU|È il paese con meno abitanti ad aver partecipato. Fino al 2012 mandò solo sollevatori di pesi.
+>NPL|Nel 1988 Bidhan Lama vinse un bronzo nel taekwondo, ma era uno sport dimostrativo: non conta.
+>NIC|Ci è andato vicinissimo nel baseball: quarto posto ad Atlanta, nel 1996.
+>OMN|Ci va da Los Angeles 1984, sempre d'estate. Finora nessuna medaglia.
+>PLW|Partecipa dal 2000: fino a Parigi 2024 ha mandato 30 atleti, 15 uomini e 15 donne.
+>PNG|Ci è andato vicino Morea Baru, quinto nel sollevamento pesi a Parigi nel 2024.
+>RWA|Alle Olimpiadi niente, ma alle Paralimpiadi del 2004 Jean de Dieu Nkundabera vinse un bronzo nella corsa.
+>KNA|Il suo campione è Kim Collins: sesto nei 100 metri ad Atene e nei 200 a Pechino.
+>STP|Partecipa solo dal 1996.
+>SYC|Il miglior risultato è di due pugili arrivati ai quarti di finale: Roland Raforme nel 1992 e Rival Cadeau nel 1996.
+>SLE|Il miglior risultato è il quinto posto di Eunice Barber nell'eptathlon, nel 1996. Poi passò alla Francia e diventò campionessa del mondo.
+>SLB|Partecipano dal 1984, sempre e solo d'estate.
+>SOM|Partecipa dal 1972. Nel 1992 dovette rinunciare per la carestia.
+>SSD|Partecipa solo dal 2016: è indipendente dal 2011. A Parigi, nel 2024, ha giocato anche a basket.
+>TLS|Va anche ai Giochi invernali: per tre volte ha mandato un solo sciatore, Yohan Goutt Gonçalves.
+>TUV|Debuttò a Pechino nel 2008 con tre atleti: un sollevatore di pesi e due velocisti.
+>VUT|Partecipa dal 1988, sempre e solo d'estate.
+>YEM|Partecipa dal 1992. Prima gli Yemen erano due: nel 1988 andarono a Seul separati.
+@senzatreni
+>AND|Non l'ha mai avuta. La stazione più comoda è in Francia, a L'Hospitalet: da lì si continua in autobus.
+>ATG|Ne aveva una per portare la canna da zucchero alla fabbrica: ha funzionato fino al 1971.
+>BRB|L'aveva: il treno attraversava l'isola da Bridgetown alla costa est, su 98 ponti. Ha chiuso nel 1937.
+>BLZ|Un tempo c'erano piccole linee, nate soprattutto per portare via il legname. Oggi nessuna funziona.
+>BTN|Non l'ha mai avuta. Con l'India si parla di costruirne una dal 2005.
+>BRN|C'era solo un trenino di due chilometri e mezzo, che portava il carbone dalla miniera al porto.
+>CPV|Non l'ha mai avuta: tra un'isola e l'altra si va soprattutto in aereo.
+>TCD|Non l'ha mai avuta. La sognavano già i tedeschi alla fine dell'Ottocento, partendo dal Camerun.
+>CAF|L'unica linea mai costruita era cortissima, da Zinga a Mongo: ha chiuso intorno al 1960.
+>COM|C'era solo un trenino privato, costruito intorno al 1907 per le piantagioni: portava merci, non persone.
+>GNQ|Ne costruirono una nel 1913, dalla capitale ai villaggi vicini. Perdeva soldi e fu chiusa.
+>GNB|C'era solo un trenino merci nel porto di Bissau, fino agli anni Quaranta.
+>GUY|Fu la prima in tutto il Sud America ad averla, nell'Ottocento. Oggi non ne funziona nessuna.
+>HTI|L'aveva, e nella capitale girava anche il tram. L'ultimo binario ha chiuso negli anni Settanta.
+>LBN|L'aveva: i treni partirono negli anni Novanta dell'Ottocento. Si fermarono con la guerra civile.
+>LBY|Gli italiani ne costruirono circa 400 chilometri. L'ultima linea ha chiuso nel 1965.
+>NIC|L'aveva sulla costa del Pacifico: l'ultimo treno si è fermato nel 2001.
+>RWA|Non l'ha mai avuta per i passeggeri: solo tre trenini nelle fabbriche. C'è un progetto per collegarsi al mare.
+>SOM|La costruirono gli italiani da Mogadiscio a Villabruzzi, 114 chilometri. Gli inglesi la smontarono negli anni Quaranta.
+>SUR|Ha ancora 166 chilometri di binari, ma non ci passa nessun treno.
+>TTO|L'aveva: ha chiuso nel 1968. Nel 2008 ne annunciarono una nuova, due anni dopo cancellarono tutto.
+>DMA|Ne ha avuta una sola, nei boschi: durò dal 1910 al 1914 circa.
+>GRD|C'è solo un trenino privato: serve a una distilleria di rum.
+>GMB|Ai tempi degli inglesi c'era un trenino nella capitale, che oggi si chiama Banjul.
+>PNG|Ai tempi della colonia tedesca c'erano trenini nelle piantagioni. Oggi restano solo binari abbandonati vicino alle miniere.
+>KWT|Non c'è ancora: è prevista una linea di circa 2.000 chilometri fino all'Oman. La metropolitana, invece, è stata cancellata nel 2023.
+>BHR|Non c'è ancora: si parla di una linea che collegherebbe tutti i paesi del Golfo.
+>OMN|C'è solo un trenino per turisti: fa 400 metri ed entra nella grotta di Al Hoota.
+>SYC|Non ci sono treni. A La Digue, in compenso, si va ancora sui carri tirati dai buoi.
+>MDV|Non ci sono treni: tra le isole si va in barca o in idrovolante.
+>TUV|Non ci sono treni, e le strade sono appena otto chilometri.
+>PLW|Non ci sono treni: solo una sessantina di chilometri di strade principali.
+>KIR|Non ci sono treni: gli atolli sono strisce di sabbia sparse in mezzo al Pacifico.
+>MHL|Non ci sono treni: il paese è fatto di atolli sottili, sparsi nel Pacifico.
+>VUT|Non ci sono treni: sulle isole si gira soprattutto sui pick-up, a piedi o in barca.
+>BDI|Non ci sono treni. Sul lago Tanganica, però, passa qualche traghetto.
+>TLS|Non ci sono treni: ci si muove soprattutto in autobus e minibus.
+@ferragosto
+>PRY|La capitale si chiama Asunción proprio per questo: il forte fu fondato il 15 agosto 1537, giorno dell'Assunta.
+>LIE|È anche la festa nazionale del Liechtenstein.
+>COG|È anche la festa dell'indipendenza dalla Francia, ottenuta il 15 agosto 1960.
+>POL|È anche la festa delle forze armate: ricorda la battaglia di Varsavia del 1920, vinta contro i sovietici.
+>CRI|È anche la festa della mamma.
+>BEL|In alcune zone è anche la festa della mamma.
+>GRC|È la festa più sentita dell'estate. Sull'isola di Tino molti pellegrini salgono alla chiesa in ginocchio, per centinaia di metri.
+>ESP|A Elche si mette in scena la Morte e l'Assunzione di Maria, uno spettacolo nato nel Medioevo, oggi patrimonio dell'UNESCO.
+>MLT|È una delle feste più grandi: la celebrano sette paesi insieme, tra cui Mosta e Victoria.
+>LBN|Migliaia di pellegrini salgono alla grande statua della Madonna di Harissa, sopra il mare.
+>SYC|È la festa dell'isola di La Digue.
+>CHE|Non è festa dappertutto: solo in una parte dei cantoni, quelli cattolici, Ticino compreso.
+>GTM|È festa a Città del Guatemala, che ha l'Assunta come patrona.
+>HRV|A Sinj arrivano migliaia di pellegrini. Ricordano l'agosto del 1715, quando la città resistette all'assedio dei turchi.
+>CYP|Per gli ortodossi è la Dormizione di Maria. La festeggia anche il monastero di Kykkos, il più famoso dell'isola.
+>RWA|Il 15 agosto 1988 il vescovo autorizzò il culto a Kibeho, dove alcune ragazze avevano raccontato di vedere la Madonna.
+>GEO|Per gli ortodossi è la Dormizione di Maria. +
+>ROU|Per gli ortodossi è la Dormizione di Maria. +
+>DEU|È festa solo nel Saarland e in una parte della Baviera, dove i cattolici sono di più.
+@cartaidentita
+>AND|Per arrivarci si passa per forza dalla Francia o dalla Spagna: non ha nemmeno un aeroporto.
+>MCO|Il confine con la Francia è aperto: spesso è solo una strada da attraversare.
+>SMR|Il confine con l'Italia è aperto: ci si entra senza fermarsi.
+>VAT|In piazza San Pietro si entra senza mostrare documenti: il confine è una linea per terra.
+>IRL|È nell'Unione europea ma non nell'area Schengen: all'arrivo il documento lo controllano.
+>CYP|È nell'Unione europea ma non nell'area Schengen: all'arrivo il documento lo controllano.
+>BEL|Dal 1995 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>FRA|Dal 1995 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>DEU|Dal 1995 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>LUX|Dal 1995 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>NLD|Dal 1995 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>PRT|Dal 1995 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>ESP|Dal 1995 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>AUT|Dal 1997 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>GRC|Dal 2000 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>DNK|Dal 2001 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>FIN|Dal 2001 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>ISL|Dal 2001 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>NOR|Dal 2001 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>SWE|Dal 2001 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>CZE|Dal 2007 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>EST|Dal 2007 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>HUN|Dal 2007 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>LVA|Dal 2007 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>LTU|Dal 2007 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>MLT|Dal 2007 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>POL|Dal 2007 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>SVK|Dal 2007 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>SVN|Dal 2007 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>CHE|Dal 2008 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>LIE|Dal 2011 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>HRV|Dal 2023 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>BGR|Dal 2024 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>ROU|Dal 2024 fa parte dell'area Schengen: di solito alla frontiera nessuno controlla, ma il documento va portato lo stesso.
+>ALB|Non è nell'Unione europea, ma accetta lo stesso la carta d'identità italiana.
+>SRB|Non è nell'Unione europea, ma accetta lo stesso la carta d'identità italiana.
+>BIH|Non è nell'Unione europea, ma accetta lo stesso la carta d'identità italiana.
+>MKD|Non è nell'Unione europea, ma accetta lo stesso la carta d'identità italiana.
+>MNE|Non è nell'Unione europea, ma accetta lo stesso la carta d'identità italiana.
+@mo-nomaggio
+>ISR|Negli anni Ottanta a Tel Aviv sfilavano in centinaia di migliaia. Nel 2010 erano appena 5.000.
+@po-gesubambino
+>ARG|Si chiama El Niño Dios, il Bambino Dio. Oggi divide il lavoro con Papá Noel.
+>AUT|È il Christkind: porta i regali la sera della vigilia.
+>DEU|È il Christkind, il 24 dicembre, soprattutto nelle zone cattoliche.
+>CHE|È il Christkind nelle zone di lingua tedesca, Gesù Bambino nel Ticino.
+>LUX|È il Christkind, come nelle zone cattoliche della Germania.
+>BEL|È "le petit Jésus", per chi parla francese.
+>FRA|È "le petit Jésus". In Alsazia invece si chiama Christkind, come in Germania.
+>COL|Si chiama El Niño Dios o El Niño Jesús.
+>CRI|Si chiama El Niño Dios, il Bambino Dio.
+>ECU|Si chiama El Niño Dios, il Bambino Dio.
+>MEX|Si chiama El Niño Dios, il Bambino Dio.
+>URY|Si chiama El Niño Dios, il Bambino Dio.
+>NIC|Si chiama semplicemente El Niño, il Bambino.
+>VEN|Si chiama El Niño Jesús: porta i regali insieme a San Nicolás.
+>HRV|Si chiama Mali Isus, il piccolo Gesù. In altre famiglie viene Djed Božićnjak, il nonno di Natale.
+>CZE|Si chiama Ježíšek, il piccolo Gesù.
+>SVK|Si chiama Ježiško, il piccolo Gesù.
+>SVN|Si chiama Jezušček, il piccolo Gesù.
+>HUN|Si chiama Jézuska: porta i regali insieme agli angeli.
+>POL|Si chiama Dzieciątko, il Bambinello, ma viene solo in Alta Slesia. Altrove ci pensano Babbo Natale, San Nicola o l'Uomo della Stella.
+>PRT|Si chiama Menino Jesus, il Bambino Gesù.
+>ROU|Viene nelle famiglie di lingua ungherese: si chiama Jézuska. Dalle altre passa Moș Crăciun, il vecchio Natale.
+@po-nedecathlon
+>FRA|È nato qui: il primo negozio aprì nel 1976 vicino a Lilla. Anche lo stadio di Lilla porta il suo nome.
+>ITA|È arrivato nel 1993. Il primo negozio aprì nel 1976 vicino a Lilla, in Francia.
+>LBN|È arrivato nel 2012. Il campionato di basket del Libano porta il suo nome.
+>DEU|È arrivato nel 1986. +
+>ESP|È arrivato nel 1992. +
+>BEL|È arrivato nel 1997. +
+>PRT|È arrivato nel 1999. +
+>GBR|È arrivato nel 1999. +
+>BRA|È arrivato nel 2001. +
+>CHN|È arrivato nel 2003. +
+>IND|È arrivato nel 2009. +
+>ROU|È arrivato nel 2009. +
+>TUR|È arrivato nel 2010. +
+>CZE|È arrivato nel 2010. +
+>TWN|È arrivato nel 2012. +
+>MYS|È arrivato nel 2016. +
+>SGP|È arrivato nel 2016. +
+>SVN|È arrivato nel 2016. +
+>MEX|È arrivato nel 2016. +
+>PHL|È arrivato nel 2017. +
+>TUN|È arrivato nel 2017. +
+>IDN|È arrivato nel 2017. +
+>ISR|È arrivato nel 2017. +
+>AUS|È arrivato nel 2018. +
+>CAN|È arrivato nel 2019. +
+>SRB|È arrivato nel 2019. +
+@oralegale
+>ITA|Il 21 giugno a Roma il sole tramonta verso le 20:50: senza l'ora legale tramonterebbe un'ora prima.
+>USA|Il 21 giugno a Washington il sole tramonta verso le 20:35: senza l'ora legale tramonterebbe un'ora prima.
+>CAN|Il 21 giugno a Ottawa il sole tramonta verso le 20:55: senza l'ora legale tramonterebbe un'ora prima.
+>PRT|Il 21 giugno a Lisbona il sole tramonta verso le 21:05: senza l'ora legale tramonterebbe un'ora prima.
+>NZL|Il 21 dicembre, là piena estate, a Wellington il sole tramonta verso le 20:55: senza l'ora legale tramonterebbe un'ora prima.
+>ESP|Il 21 giugno a Madrid il sole tramonta verso le 21:50: senza l'ora legale tramonterebbe un'ora prima.
+>FRA|Il 21 giugno a Parigi il sole tramonta verso le 22:00: senza l'ora legale tramonterebbe un'ora prima.
+>DEU|Il 21 giugno a Berlino il sole tramonta verso le 21:35: senza l'ora legale tramonterebbe un'ora prima.
+>CHE|Il 21 giugno a Berna il sole tramonta verso le 21:30: senza l'ora legale tramonterebbe un'ora prima.
+>AUT|Il 21 giugno a Vienna il sole tramonta verso le 21:00: senza l'ora legale tramonterebbe un'ora prima.
+>SRB|Il 21 giugno a Belgrado il sole tramonta verso le 20:25: senza l'ora legale tramonterebbe un'ora prima.
+>POL|Il 21 giugno a Varsavia il sole tramonta verso le 21:00: senza l'ora legale tramonterebbe un'ora prima.
+>SMR|Il 21 giugno a San Marino il sole tramonta verso le 20:55: senza l'ora legale tramonterebbe un'ora prima.
+>NLD|Il 21 giugno ad Amsterdam il sole tramonta verso le 22:05: senza l'ora legale tramonterebbe un'ora prima.
+>ALB|Il 21 giugno a Tirana il sole tramonta verso le 20:15: senza l'ora legale tramonterebbe un'ora prima.
+>BEL|Il 21 giugno a Bruxelles il sole tramonta verso le 22:00: senza l'ora legale tramonterebbe un'ora prima.
+>MLT|Il 21 giugno a La Valletta il sole tramonta verso le 20:20: senza l'ora legale tramonterebbe un'ora prima.
+>NOR|Il 21 giugno a Oslo il sole tramonta verso le 22:45: senza l'ora legale tramonterebbe un'ora prima.
+>CZE|Il 21 giugno a Praga il sole tramonta verso le 21:15: senza l'ora legale tramonterebbe un'ora prima.
+>MCO|Il 21 giugno a Monaco il sole tramonta verso le 21:15: senza l'ora legale tramonterebbe un'ora prima.
+>SWE|Il 21 giugno a Stoccolma il sole tramonta verso le 22:10: senza l'ora legale tramonterebbe un'ora prima.
+>DNK|Il 21 giugno a Copenaghen il sole tramonta verso le 21:55: senza l'ora legale tramonterebbe un'ora prima.
+>HUN|Il 21 giugno a Budapest il sole tramonta verso le 20:45: senza l'ora legale tramonterebbe un'ora prima.
+>LUX|Il 21 giugno a Lussemburgo il sole tramonta verso le 21:45: senza l'ora legale tramonterebbe un'ora prima.
+>SVN|Il 21 giugno a Lubiana il sole tramonta verso le 20:55: senza l'ora legale tramonterebbe un'ora prima.
+>HRV|Il 21 giugno a Zagabria il sole tramonta verso le 20:50: senza l'ora legale tramonterebbe un'ora prima.
+>VAT|Il 21 giugno in piazza San Pietro il sole tramonta verso le 20:50: senza l'ora legale tramonterebbe un'ora prima.
+>LIE|Il 21 giugno a Vaduz il sole tramonta verso le 21:20: senza l'ora legale tramonterebbe un'ora prima.
+>BIH|Il 21 giugno a Sarajevo il sole tramonta verso le 20:30: senza l'ora legale tramonterebbe un'ora prima.
+>AND|Il 21 giugno ad Andorra la Vella il sole tramonta verso le 21:35: senza l'ora legale tramonterebbe un'ora prima.
+>MKD|Il 21 giugno a Skopje il sole tramonta verso le 20:15: senza l'ora legale tramonterebbe un'ora prima.
+>MNE|Il 21 giugno a Podgorica il sole tramonta verso le 20:25: senza l'ora legale tramonterebbe un'ora prima.
+>SVK|Il 21 giugno a Bratislava il sole tramonta verso le 20:55: senza l'ora legale tramonterebbe un'ora prima.
+>KOS|Il 21 giugno a Pristina il sole tramonta verso le 20:15: senza l'ora legale tramonterebbe un'ora prima.
+>ISR|Il 21 giugno a Gerusalemme il sole tramonta verso le 19:45: senza l'ora legale tramonterebbe un'ora prima.
+>UKR|Il 21 giugno a Kiev il sole tramonta verso le 21:15: senza l'ora legale tramonterebbe un'ora prima.
+>GRC|Il 21 giugno ad Atene il sole tramonta verso le 20:50: senza l'ora legale tramonterebbe un'ora prima.
+>ROU|Il 21 giugno a Bucarest il sole tramonta verso le 21:05: senza l'ora legale tramonterebbe un'ora prima.
+>FIN|Il 21 giugno a Helsinki il sole tramonta verso le 22:50: senza l'ora legale tramonterebbe un'ora prima.
+>BGR|Il 21 giugno a Sofia il sole tramonta verso le 21:10: senza l'ora legale tramonterebbe un'ora prima.
+>CYP|Il 21 giugno a Nicosia il sole tramonta verso le 20:05: senza l'ora legale tramonterebbe un'ora prima.
+>MDA|Il 21 giugno a Chișinău il sole tramonta verso le 21:05: senza l'ora legale tramonterebbe un'ora prima.
+>EST|Il 21 giugno a Tallinn il sole tramonta verso le 22:40: senza l'ora legale tramonterebbe un'ora prima.
+>LTU|Il 21 giugno a Vilnius il sole tramonta verso le 22:00: senza l'ora legale tramonterebbe un'ora prima.
+>LVA|Il 21 giugno a Riga il sole tramonta verso le 22:20: senza l'ora legale tramonterebbe un'ora prima.
+@mo-capodanno
+>JPN|Quando a Tokyo scatta la mezzanotte, in Italia sono le 16 del 31 dicembre.
+>CHN|Quando a Pechino scatta la mezzanotte, in Italia sono le 17 del 31 dicembre.
+>AUS|Quando a Sydney scatta la mezzanotte, in Italia sono le 14 del 31 dicembre.
+>IND|Quando a Nuova Delhi scatta la mezzanotte, in Italia sono le 19:30 del 31 dicembre.
+>PRK|Quando a Pyongyang scatta la mezzanotte, in Italia sono le 16 del 31 dicembre.
+>KOR|Quando a Seul scatta la mezzanotte, in Italia sono le 16 del 31 dicembre.
+>NZL|Quando a Wellington scatta la mezzanotte, in Italia è mezzogiorno del 31 dicembre.
+>IDN|Quando a Giacarta scatta la mezzanotte, in Italia sono le 18 del 31 dicembre.
+>SGP|Quando a Singapore scatta la mezzanotte, in Italia sono le 17 del 31 dicembre.
+>THA|Quando a Bangkok scatta la mezzanotte, in Italia sono le 18 del 31 dicembre.
+>KAZ|Quando ad Astana scatta la mezzanotte, in Italia sono le 20 del 31 dicembre.
+>BGD|Quando a Dacca scatta la mezzanotte, in Italia sono le 19 del 31 dicembre.
+>MDV|Quando a Malé scatta la mezzanotte, in Italia sono le 20 del 31 dicembre.
+>LKA|Quando a Sri Jayawardenapura Kotte scatta la mezzanotte, in Italia sono le 19:30 del 31 dicembre.
+>VNM|Quando a Hanoi scatta la mezzanotte, in Italia sono le 18 del 31 dicembre.
+>PAK|Quando a Islamabad scatta la mezzanotte, in Italia sono le 20 del 31 dicembre.
+>MNG|Quando a Ulan Bator scatta la mezzanotte, in Italia sono le 17 del 31 dicembre.
+>TWN|Quando a Taipei scatta la mezzanotte, in Italia sono le 17 del 31 dicembre.
+>PHL|Quando a Manila scatta la mezzanotte, in Italia sono le 17 del 31 dicembre.
+>UZB|Quando a Tashkent scatta la mezzanotte, in Italia sono le 20 del 31 dicembre.
+>KGZ|Quando a Biškek scatta la mezzanotte, in Italia sono le 19 del 31 dicembre.
+>MMR|Quando a Naypyidaw scatta la mezzanotte, in Italia sono le 18:30 del 31 dicembre.
+>NPL|Quando a Katmandu scatta la mezzanotte, in Italia sono le 19:15 del 31 dicembre.
+>FJI|Quando a Suva scatta la mezzanotte, in Italia sono le 13 del 31 dicembre.
+>BTN|Quando a Thimphu scatta la mezzanotte, in Italia sono le 19 del 31 dicembre.
+>KHM|Quando a Phnom Penh scatta la mezzanotte, in Italia sono le 18 del 31 dicembre.
+>TKM|Quando ad Ašgabat scatta la mezzanotte, in Italia sono le 20 del 31 dicembre.
+>TJK|Quando a Dušanbe scatta la mezzanotte, in Italia sono le 20 del 31 dicembre.
+>PNG|Quando a Port Moresby scatta la mezzanotte, in Italia sono le 15 del 31 dicembre.
+>BRN|Quando a Bandar Seri Begawan scatta la mezzanotte, in Italia sono le 17 del 31 dicembre.
+>MYS|Quando a Kuala Lumpur scatta la mezzanotte, in Italia sono le 17 del 31 dicembre.
+>LAO|Quando a Vientiane scatta la mezzanotte, in Italia sono le 18 del 31 dicembre.
+>TLS|Quando a Dili scatta la mezzanotte, in Italia sono le 16 del 31 dicembre.
+>NRU|Quando a Yaren scatta la mezzanotte, in Italia sono le 13 del 31 dicembre.
+>VUT|Quando a Port Vila scatta la mezzanotte, in Italia sono le 14 del 31 dicembre.
+>SLB|Quando a Honiara scatta la mezzanotte, in Italia sono le 14 del 31 dicembre.
+>TUV|Quando a Funafuti scatta la mezzanotte, in Italia sono le 13 del 31 dicembre.
+>MHL|Quando a Majuro scatta la mezzanotte, in Italia sono le 13 del 31 dicembre.
+>FSM|Quando a Palikir scatta la mezzanotte, in Italia sono le 14 del 31 dicembre.
+>PLW|Quando a Ngerulmud scatta la mezzanotte, in Italia sono le 16 del 31 dicembre.
+>RUS|In Kamčatka, all'estremo est, il Capodanno arriva quando in Italia sono le 13 del 31 dicembre. A Mosca, invece, solo due ore prima che da noi.
+@mo-spinag
+>IRL|Il paese fu governato dai britannici fino al 1922, e la spina inglese è rimasta. +
+>SGP|Il paese fu governato dai britannici fino al 1963, e la spina inglese è rimasta. +
+>MDV|Il paese fu governato dai britannici fino al 1965, e la spina inglese è rimasta. +
+>LKA|Il paese fu governato dai britannici fino al 1948, e la spina inglese è rimasta. +
+>PAK|Il paese fu governato dai britannici fino al 1947, e la spina inglese è rimasta. +
+>NGA|Il paese fu governato dai britannici fino al 1960, e la spina inglese è rimasta. +
+>MUS|Il paese fu governato dai britannici fino al 1968, e la spina inglese è rimasta. +
+>TZA|Il paese fu governato dai britannici fino al 1961, e la spina inglese è rimasta. +
+>SDN|Il paese fu governato dai britannici fino al 1956, e la spina inglese è rimasta. +
+>GHA|Il paese fu governato dai britannici fino al 1957, e la spina inglese è rimasta. +
+>MYS|Il paese fu governato dai britannici fino al 1957, e la spina inglese è rimasta. +
+>SLE|Il paese fu governato dai britannici fino al 1961, e la spina inglese è rimasta. +
+>GMB|Il paese fu governato dai britannici fino al 1965, e la spina inglese è rimasta. +
+>BWA|Il paese fu governato dai britannici fino al 1966, e la spina inglese è rimasta. +
+>ZMB|Il paese fu governato dai britannici fino al 1964, e la spina inglese è rimasta. +
+>MWI|Il paese fu governato dai britannici fino al 1964, e la spina inglese è rimasta. +
+>KNA|Il paese fu governato dai britannici fino al 1983, e la spina inglese è rimasta. +
+>GRD|Il paese fu governato dai britannici fino al 1974, e la spina inglese è rimasta. +
+>DMA|Il paese fu governato dai britannici fino al 1978, e la spina inglese è rimasta. +
+>VCT|Il paese fu governato dai britannici fino al 1979, e la spina inglese è rimasta. +
+>BGD|Il paese fu governato dai britannici fino al 1947, e la spina inglese è rimasta. +
+>ZWE|Il paese fu governato dai britannici fino al 1980, e la spina inglese è rimasta. +
+>KEN|Il paese fu governato dai britannici fino al 1963, e la spina inglese è rimasta. +
+>SYC|Il paese fu governato dai britannici fino al 1976, e la spina inglese è rimasta. +
+>UGA|Il paese fu governato dai britannici fino al 1962, e la spina inglese è rimasta. +
+>BRN|Il paese fu governato dai britannici fino al 1984, e la spina inglese è rimasta. +
+>LCA|Il paese fu governato dai britannici fino al 1979, e la spina inglese è rimasta. +
+@al-merci
+>SEN|Il francese arrivò con la Francia, che governò il paese fino al 1960. +
+>BFA|Il francese arrivò con la Francia, che governò il paese fino al 1960. +
+>CIV|Il francese arrivò con la Francia, che governò il paese fino al 1960. +
+>GIN|Il francese arrivò con la Francia, che governò il paese fino al 1958. +
+>MLI|Il francese arrivò con la Francia, che governò il paese fino al 1960. +
+>NER|Il francese arrivò con la Francia, che governò il paese fino al 1960. +
+>BEN|Il francese arrivò con la Francia, che governò il paese fino al 1960. +
+>TGO|Il francese arrivò con la Francia, che governò il paese fino al 1960. +
+>GAB|Il francese arrivò con la Francia, che governò il paese fino al 1960. +
+>DZA|Il francese arrivò con la Francia, che governò il paese fino al 1962. +
+>TUN|Il francese arrivò con la Francia, che governò il paese fino al 1956. +
+>MRT|Il francese arrivò con la Francia, che governò il paese fino al 1960. +
+>TCD|Il francese arrivò con la Francia, che governò il paese fino al 1960. +
+>DJI|Il francese arrivò con la Francia, che governò il paese fino al 1977. +
+@al-gracias
+>MEX|Lo spagnolo arrivò con la Spagna, che governò il paese fino al 1821. +
+>CUB|Lo spagnolo arrivò con la Spagna, che governò il paese fino al 1898. +
+>URY|Lo spagnolo arrivò con la Spagna, che governò il paese fino al 1814. +
+>CHL|Lo spagnolo arrivò con la Spagna, che governò il paese fino al 1818. +
+>COL|Lo spagnolo arrivò con la Spagna, che governò il paese fino al 1819. +
+>VEN|Lo spagnolo arrivò con la Spagna, che governò il paese fino al 1821. +
+>DOM|Lo spagnolo arrivò con la Spagna, che governò il paese fino al 1821. +
+>CRI|Lo spagnolo arrivò con la Spagna, che governò il paese fino al 1821. +
+>SLV|Lo spagnolo arrivò con la Spagna, che governò il paese fino al 1821. +
+>ECU|Lo spagnolo arrivò con la Spagna, che governò il paese fino al 1822. +
+>PAN|Lo spagnolo arrivò con la Spagna, che governò il paese fino al 1821. +
+>GTM|Lo spagnolo arrivò con la Spagna, che governò il paese fino al 1821. +
+>NIC|Lo spagnolo arrivò con la Spagna, che governò il paese fino al 1821. +
+>HND|Lo spagnolo arrivò con la Spagna, che governò il paese fino al 1821. +
+@mo-italiani
+>USA|Le persone di origine italiana sono circa 18 milioni, il 5 per cento della popolazione. +
+>ESP|Le persone di origine italiana sono circa 260.000. +
+>FRA|Le persone di origine italiana sono circa 6 milioni. +
+>GBR|Le persone di origine italiana sono circa 600.000. +
+>DEU|Le persone di origine italiana sono circa 1,3 milioni. +
+>CHE|Le persone di origine italiana sono circa 630.000, il 7 per cento della popolazione. +
+>CAN|Le persone di origine italiana sono circa 1,5 milioni, il 4 per cento della popolazione. +
+>AUS|Le persone di origine italiana sono circa 1 milione, il 4 per cento della popolazione. +
+>MEX|Le persone di origine italiana sono circa 850.000. +
+>BEL|Le persone di origine italiana sono circa 530.000, il 5 per cento della popolazione. +
+>PER|Le persone di origine italiana sono circa 2 milioni, il 6 per cento della popolazione. +
+>CHL|Le persone di origine italiana sono circa 710.000, il 4 per cento della popolazione. +
+>COL|Le persone di origine italiana sono circa 2 milioni, il 4 per cento della popolazione. +
+>VEN|Le persone di origine italiana sono circa 1,5-2 milioni, il 5 per cento della popolazione. +
+@l2-romani
+>ROU|Le persone nate lì che vivono a Roma sono circa 59.400: è il gruppo più numeroso.
+>PHL|Le persone nate lì che vivono a Roma sono circa 33.500: è il secondo gruppo.
+>BGD|Le persone nate lì che vivono a Roma sono circa 33.500: è il terzo gruppo.
+>UKR|Le persone nate lì che vivono a Roma sono circa 16.700.
+>PER|Le persone nate lì che vivono a Roma sono circa 16.200.
+>EGY|Le persone nate lì che vivono a Roma sono circa 14.500.
+>CHN|Le persone nate lì che vivono a Roma sono circa 13.900.
+>IND|Le persone nate lì che vivono a Roma sono circa 11.800.
+>POL|Le persone nate lì che vivono a Roma sono circa 9.700.
+>MDA|Le persone nate lì che vivono a Roma sono circa 9.500.
+>ALB|Le persone nate lì che vivono a Roma sono circa 9.300.
+>LKA|Le persone nate lì che vivono a Roma sono circa 8.300.
+>BRA|Le persone nate lì che vivono a Roma sono circa 7.800.
+>FRA|Le persone nate lì che vivono a Roma sono circa 6.500.
+>ECU|Le persone nate lì che vivono a Roma sono circa 6.200.
+@l2-milanesi
+>EGY|Le persone nate lì che vivono a Milano sono circa 44.100: è il gruppo più numeroso.
+>PHL|Le persone nate lì che vivono a Milano sono circa 31.700: è il secondo gruppo.
+>CHN|Le persone nate lì che vivono a Milano sono circa 27.900: è il terzo gruppo.
+>PER|Le persone nate lì che vivono a Milano sono circa 19.500.
+>LKA|Le persone nate lì che vivono a Milano sono circa 13.200.
+>BGD|Le persone nate lì che vivono a Milano sono circa 11.900.
+>ROU|Le persone nate lì che vivono a Milano sono circa 10.400.
+>UKR|Le persone nate lì che vivono a Milano sono circa 9.700.
+>MAR|Le persone nate lì che vivono a Milano sono circa 9.200.
+>ECU|Le persone nate lì che vivono a Milano sono circa 9.200.
+>BRA|Le persone nate lì che vivono a Milano sono circa 6.500.
+>ALB|Le persone nate lì che vivono a Milano sono circa 6.300.
+>FRA|Le persone nate lì che vivono a Milano sono circa 5.900.
+>SLV|Le persone nate lì che vivono a Milano sono circa 5.900.
+>RUS|Le persone nate lì che vivono a Milano sono circa 4.900.
