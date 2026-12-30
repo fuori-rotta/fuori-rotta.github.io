@@ -1,7 +1,7 @@
 // Il volo del razzo in prospettiva: la telecamera segue il razzo, i mondi si avvicinano e scorrono di lato.
 // Misure: x = posizione sul percorso (5,5 = a meta' tra la quinta e la sesta tappa); le tappe stanno a distanza 1 l'una dall'altra lungo la profondita'.
-import*as S from'./suoni.js?v=101';
-import{ANELLI}from'../dati/anelli.js?v=101';
+import*as S from'./suoni.js?v=102';
+import{ANELLI}from'../dati/anelli.js?v=102';
 const Q=new URL(import.meta.url).search;
 // sciame di sassi sempre uguale: [immagine, x, y, z, raggio, rotazione]; al centro resta libera la strada del razzo
 const sciame=(n,seme,imm,rag)=>{let k=seme;const c=()=>(k=(k*16807)%2147483647)/2147483647;return Array.from({length:n},(_,i)=>{const l=i%2?1:-1;return[imm[i%imm.length],l*(.13+c()*.55),-.06+c()*.42,-.5+c()*1.0,rag*(.35+c()*1.1),c()*6.28]})};
@@ -34,7 +34,7 @@ const MONDI={
  // fermate dei decolli, vicino alla Terra: gli aerei sono anche la prima tappa del giorno, Hubble e satelliti no
  aerei:{t:'aereo',tipo:'foto',alta:1,x:-.2,y:.15,r:.12,h:.11,ang:-.5},
  hubble:{t:'hubble',tipo:'foto',alta:1,x:-.21,y:.15,r:.16,h:.125,ang:.1},
- satellite:{t:'satellite',tipo:'foto',alta:1,x:.21,y:.15,r:.18,h:.09,ang:-.1}};
+ satellite:{t:'satellite',altre:['sat-petali','sat-ala','sat-fiore','sat-file'],tipo:'foto',alta:1,x:.21,y:.15,r:.18,h:.09,ang:-.1}};
 // Le grandezze (richiesta di Massimo: giuste tra loro). Il Sole e' 109 volte la Terra: a misura vera non si vedrebbe altro.
 // Una legge sola per tutti, (raggio / raggio del Sole) alla 0,2: chi e' piu' grande si vede sempre piu' grande, solo con meno distacco. Il disco del Sole vale 1
 const KM={terra:6371,luna:1737,marte:3390,giove:69911,saturno:38000,urano:25362,nettuno:24622,plutone:1188,eris:1163,sedna:500,mercurio:2440,venere:6052,sole:696e3,io:1822,europa:1561,titano:2575,encelado:252,tritone:1353,miranda:236,cerere:473,vesta:262,haumea:800,makemake:715,quaoar:555,gonggong:615,farout:250,farfarout:200,arrokoth:18,
@@ -48,7 +48,7 @@ export const taglia=(r,k)=>{const n=k||r.replace('astri/','');return OGGETTI.inc
 const luogo=(t,i)=>{if(!t.id)return MONDI[t];if(MONDI[t.id]||!t.r)return MONDI[t.id];const g=taglia(t.r,t.k)*.34,r=g||(t.r[0]=='c'?.25:.19),h=g?g*.74:.14;return MONDI[t.id]={t:t.r,tipo:t.r[0]=='c'?'luce':'foto',alta:1,x:(i%2?-1:1)*Math.max(.16,h*.78),y:.16,r,h,ang:0}};
 // gli asteroidi sono disegnati dalla scheda grafica (shader sasso): proporzioni e seme di ognuno
 const SASSI={bennu:[1,.92,.96,3],eros:[1.5,.72,.76,11],ida:[1.42,.70,.62,23]};
-const immagini=o=>o.pezzi?[...new Set(o.pezzi.map(p=>p[0]))].filter(n=>!SASSI[n]):[o.t,o.anello&&'anelli'].filter(Boolean),FUORI={buco:'img/buco.webp'};
+const immagini=o=>o.pezzi?[...new Set(o.pezzi.map(p=>p[0]))].filter(n=>!SASSI[n]):[o.t,o.anello&&'anelli',...o.altre||[]].filter(Boolean),FUORI={buco:'img/buco.webp'};
 const DIETRO=.55,RESTO=.28; // quanto sta dietro la telecamera; quanto avanza tra una tappa e la successiva quando e' ferma
 const RUMORE=`float h(vec2 p){uvec2 k=uvec2(ivec2(floor(p)))*uvec2(1597334677u,3812015801u);uint n=(k.x^k.y)*1597334677u;return float(n>>8)/16777216.;}
 float g(vec2 p){vec2 f=fract(p);f=f*f*(3.-2.*f);p=floor(p);return mix(mix(h(p),h(p+vec2(1.,0.)),f.x),mix(h(p+vec2(0.,1.)),h(p+1.),f.x),f.y);}
@@ -136,7 +136,7 @@ segnale:[VR,TESTA+`in vec2 p;out vec4 o;uniform vec2 uI;uniform float uF,uT,uB;v
 sbuffo:[VR,TESTA+`in vec2 p;out vec4 o;uniform float uF,uT;${RUMORE}
 void main(){float n=nube(p*1.7+uT),r=length(p),a=smoothstep(.95,.15,r+(n-.5)*.9)*uF;float l=smoothstep(-.6,.7,dot(p,vec2(-.7,.6))+(n-.5)*1.4);o=vec4(mix(vec3(.20,.27,.40),vec3(.74,.80,.88),l)*a,a);}`]};
 // i satelliti in fila sulla loro orbita: posto e grandezza di ognuno, dal piu' lontano al piu' vicino (in prova con ?satelliti)
-const FILA=[[-.335,.150,.030,.5],[-.262,.052,.038,-.35],[-.150,-.022,.049,.3],[.005,-.040,.066,-.2],[.170,.100,.125,-.1]],PROVA=/[?&]satelliti/.test(location.search);
+const FILA=[[-.283,.152,.034,.15,'sat-file'],[-.262,.045,.042,-.2,'sat-fiore'],[-.150,-.030,.056,.1,'sat-ala'],[.005,-.050,.070,-.12,'sat-petali'],[.170,.100,.125,-.1,'satellite']],PROVA=/[?&]satelliti/.test(location.search);
 let lascia=null,gl,C,G,tex={},foto={},turno=0,rotto=false;
 // le immagini si scaricano mentre si gioca: al momento del volo sono gia' pronte
 const carica=n=>foto[n]??=new Promise((si,no)=>{const i=new Image;i.onload=()=>i.decode().then(()=>si(i),()=>si(i));i.onerror=()=>{delete foto[n];no(Error('immagine '+n))};i.src=(FUORI[n]||'img/'+(n.includes('/')?n:'volo/'+n)+'.webp')+Q});
@@ -239,9 +239,9 @@ export async function vola({V,tappe,da,fine,testo,area,arrivato,subito,durata,la
   for(let i=Math.min(tappe.length-1,Math.ceil(cam)+3);i>0&&i>cam-1.6;i--){if(AE&&i==1)continue;const o=MONDI[tappe[i].id],z0=i-cam+DIETRO;if(!o)continue;
    if(o.pezzi){for(const[n,px,py,pz,pr,pa]of o.ordine??=[...o.pezzi].sort((a,b)=>b[3]-a[3])){const z=z0+pz;if(z<.05||z>2.6)continue;const f=M/z;const A=[vx+px*f*largo,vy+py*f,pr*f*liscia(2.6,1.9,z),pa+s*(pa>3?.22:-.17)];SASSI[n]?sasso(n,...A,o.tinta):sprite(n,A[0],A[1],A[2],pa+s*(pa>3?.12:-.09),1,o.tinta)}}
    const z=z0;if(z<.045||z>2.6)continue;const f=M/z,X=vx+o.x*f*largo,Y=vy+o.y*f,R=(lancio&&o.vicino||o.r)*f*(via&&tappe[i].id=='luna'?liscia(1.5,1.05,z):liscia(2.6,1.9,z)),vic=liscia(.05,.22,z); // i mondi lontani spuntano piano
-   if(via&&tappe[i].id=='satellite'){const F=liscia(.92,.60,z)*liscia(.30,.5,z),pos=FILA.map(([x,y,r,a],j)=>[vx+x*f*largo,vy+y*f+Math.sin(s*.7+j*2)*M*.004,r*f*liscia(2.6,1.9,z),a+Math.sin(s*.25+j)*.05]);
+   if(via&&tappe[i].id=='satellite'){const F=liscia(.92,.60,z)*liscia(.30,.5,z),pos=FILA.map(([x,y,r,a,n],j)=>[vx+x*f*largo,vy+y*f+Math.sin(s*.7+j*2)*M*.004,r*f*liscia(2.6,1.9,z),a+Math.sin(s*.25+j)*.05,n]);
     if(F>0)pos.forEach(([x,y,r],j)=>{const dx=tx-x,dy=ty-y,n=Math.hypot(dx,dy),l=n-tr*.96;if(l<20)return;const u=usa('segnale');gl.uniform2f(u.uI,dx/n,-dy/n);gl.uniform1f(u.uF,F*(.55+.1*j));gl.uniform1f(u.uT,s*.55+j*.37);gl.uniform1f(u.uB,l/(M*.085));riq(u,x+dx/n*l/2,y+dy/n*l/2,l/2,l/2,d)});
-    pos.forEach(([x,y,r,a])=>sprite(o.t,x,y,r,a,1,[1,1,1.02]))}
+    pos.forEach(([x,y,r,a,n])=>sprite(n,x,y,r,a,1,[1,1,1.02]))}
    else if(o.tipo=='foto')sprite(o.t,X,Y,R,o.ang+Math.sin(s*.25)*.05,o.alta,[1,1,1.02]);
    else if(o.tipo=='luce'){if(tex[o.t]){const u=usa('luce'),an=Math.sin(s*.08)*.06;gl.bindTexture(gl.TEXTURE_2D,tex[o.t]);gl.uniform2f(u.uI,Math.cos(an),Math.sin(an));gl.uniform1f(u.uF,vic*liscia(2.6,1.7,z));riq(u,X,Y,R,R,d)}}
    else if(o.tipo=='stella'){const u=usa('stella');gl.uniform3fv(u.uC,o.c);gl.uniform1f(u.uK,o.nucleo||.26);gl.uniform1f(u.uT,s%1000);gl.uniform1f(u.uE,o.lente||0);gl.uniform1f(u.uF,vic);riq(u,X,Y,R,R,d)}
