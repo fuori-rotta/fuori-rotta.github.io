@@ -1759,3 +1759,6 @@
 @ft-ultimo
 >HKG|Per vent'anni una mela luminosa è scesa lungo un palazzo a mezzanotte. Imitava la sfera di Times Square, a New York.
 +CHN|HKG|
+@cs-marvel
+>GRL|Fra i ghiacci della Groenlandia finisce l'aereo di Capitan America, nel 1945. Lo ritrovano quasi settant'anni dopo, ancora vivo.
++DNK|GRL|
