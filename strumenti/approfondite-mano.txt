@@ -2732,3 +2732,384 @@
 >ITA|Un posto dove incontrarne: il parco nazionale delle Dolomiti Bellunesi. +
 @uc2-maina
 >THA|Un posto dove incontrarne: il parco nazionale Sirinat. +
+@papafrancesco
+>JOR|Fu la prima tappa del viaggio in Terra Santa, nel maggio 2014. Lo accolse re Abdullah II.
+>ISR|Ci andò nel maggio 2014, nel viaggio in Terra Santa: tre giorni tra Amman, Betlemme e Gerusalemme.
+>KOR|Ci andò nell'agosto 2014, per la Giornata della gioventù asiatica.
+>ALB|Nel 2014 scelse Tirana per il suo primo viaggio in Europa fuori dall'Italia. Durò undici ore.
+>FRA|Nel 2014 andò a Strasburgo, al Parlamento europeo, per quattro ore: il viaggio più breve di un papa. Nel dicembre 2024 andò in Corsica.
+>TUR|Ci andò nel novembre 2014, invitato anche dal patriarca ortodosso Bartolomeo.
+>LKA|Ci andò nel gennaio 2015. Visitò anche il santuario della Madonna di Madhu.
+>PHL|Alla messa di Manila, nel gennaio 2015, c'erano circa 6 milioni di persone: uno dei più grandi raduni della storia.
+>BIH|Passò una giornata a Sarajevo, nel giugno 2015, per parlare di pace tra le religioni.
+>ECU|Ci andò nel luglio 2015. A Quito visitò anche una casa per anziani.
+>BOL|Ci andò nel luglio 2015. Il presidente Morales gli regalò un crocifisso a forma di falce e martello, e se ne parlò in tutto il mondo.
+>PRY|Ci andò nel luglio 2015, subito dopo Ecuador e Bolivia.
+>CUB|Ci andò nel 2015. Ci tornò nel 2016 per incontrare, in aeroporto, il patriarca russo Kirill.
+>USA|Nel 2015 fu il primo papa a parlare al Congresso americano riunito.
+>KEN|Nel 2015 visitò Kangemi, una baraccopoli di Nairobi.
+>UGA|Nel 2015 andò al santuario dei martiri ugandesi, bruciati vivi nell'Ottocento perché non vollero rinunciare alla fede.
+>CAF|Nel 2015 fu il primo papa a entrare in una zona di guerra. A Bangui aprì il Giubileo.
+>MEX|Ci andò nel febbraio 2016. Celebrò una messa anche in Chiapas, a San Cristóbal de las Casas.
+>GRC|Andò due volte a Lesbo, l'isola dei profughi: nel 2016 e nel 2021.
+>ARM|Ci andò nel 2016. Pregò davanti al memoriale del genocidio degli armeni.
+>POL|Ci andò nel 2016 per la Giornata della gioventù, a Cracovia. Ad Auschwitz pregò in silenzio.
+>GEO|Ci andò nel 2016 e incontrò il patriarca della Chiesa georgiana. L'Azerbaigian era la tappa dopo.
+>AZE|Ci andò nel 2016, subito dopo la Georgia.
+>SWE|Nel 2016 andò a Lund, per ricordare insieme ai luterani la Riforma di Lutero.
+>EGY|Ci andò nel 2017, "messaggero di pace". Parlò all'università islamica di Al-Azhar.
+>PRT|Nel 2017, a Fatima, fece santi Francesco e Giacinta, due dei pastorelli delle apparizioni.
+>COL|Nel 2017, a Cartagena, perse l'equilibrio sulla papamobile e si fece un livido in faccia.
+>MMR|Nel 2017 fu il primo papa a visitarla.
+>BGD|Ci andò nel 2017, arrivando dalla Birmania.
+>CHL|Ci andò nel gennaio 2018. Pranzò con alcuni rappresentanti dei Mapuche.
+>PER|Nel 2018, a Puerto Maldonado, pranzò con i popoli dell'Amazzonia.
+>CHE|Una giornata a Ginevra, nel 2018, al Consiglio ecumenico delle Chiese.
+>IRL|Ci andò nel 2018 per l'Incontro mondiale delle famiglie. Visitò anche il santuario di Knock.
+>LTU|Ci andò nel 2018: fu la prima tappa di un giro nei tre paesi baltici.
+>LVA|Ci andò nel 2018, per i cento anni della Lettonia.
+>EST|Fu l'ultima tappa del giro nei paesi baltici, nel 2018.
+>PAN|Ci andò nel gennaio 2019, per la Giornata mondiale della gioventù.
+>MAR|Ci andò nel marzo 2019. A Rabat visitò un centro che aiuta i migranti.
+>BGR|Nel 2019, a Rakovski, diede la prima comunione ai bambini. Quasi metà della città era lì.
+>MKD|Nel 2019 andò a Skopje, la città dove è nata Madre Teresa.
+>ROU|Nel 2019 celebrò una messa in Transilvania, sotto la pioggia, davanti a quasi 100.000 persone.
+>MOZ|Ci andò nel settembre 2019. Il paese aveva appena firmato un accordo di pace.
+>MDG|Alla messa di Antananarivo, nel 2019, c'era circa un milione di persone.
+>MUS|Ci passò una sola giornata, nel settembre 2019, partendo dal Madagascar.
+>THA|Ci andò nel novembre 2019, prima del Giappone.
+>JPN|Nel 2019 andò a Nagasaki e a Hiroshima, e disse no alle armi atomiche.
+>HUN|Nel 2021 chiuse a Budapest il Congresso eucaristico. Restò solo poche ore, poi andò in Slovacchia.
+>SVK|Ci andò nel settembre 2021: quattro giorni tra Bratislava, Prešov, Košice e Šaštín.
+>CYP|Ci andò nel dicembre 2021, prima della Grecia.
+>KAZ|Nel 2022 partecipò a un congresso dei capi di tutte le religioni del mondo.
+>BHR|Ci andò nel novembre 2022, per un incontro tra Oriente e Occidente. Lo ricevette il re.
+>COD|Alla messa di Kinshasa, nel 2023, c'era circa un milione di persone.
+>SSD|Nel 2023 ci andò insieme al capo degli anglicani e a quello della Chiesa di Scozia: un "pellegrinaggio di pace" in tre.
+>MNG|Nel 2023 fu il primo papa a visitarla. I cattolici, lì, sono circa 1.450.
+>IDN|Nel 2024 celebrò messa nello stadio di Giacarta, davanti a circa 87.000 persone.
+>PNG|Ci andò nel settembre 2024, tra l'Indonesia e Timor Est.
+>TLS|Nel 2024 fu il primo papa a visitarlo da quando è indipendente, nel 2002.
+>SGP|Ci andò nel settembre 2024, ultima tappa del giro in Asia e Oceania.
+>LUX|Nel 2024 ci restò meno di un giorno. Lo accolse il granduca Henri.
+>BEL|Ci andò nel settembre 2024, arrivando dal Lussemburgo. Visitò anche Lovanio.
+@po-iss
+>ESP|È stato Pedro Duque. +
+>GBR|È stato Tim Peake. +
+>BRA|È stato Marcos Pontes. +
+>IND|È stato Shubhanshu Shukla. +
+>ISR|È stato Eytan Stibbe. +
+>POL|È stato Sławosz Uznański-Wiśniewski. +
+>NLD|È stato André Kuipers, due volte. +
+>BEL|È stato Frank De Winne, due volte. +
+>TUR|È stato Alper Gezeravcı. +
+>KOR|È stata Yi So-yeon. +
+>DNK|È stato Andreas Mogensen, due volte. +
+>KAZ|È stato Aydyn Aimbetov. +
+>BLR|È stata Marina Vasilevskaya. +
+>SWE|Il primo è stato Christer Fuglesang, due volte. +
+>HUN|Tibor Kapu, e prima Charles Simonyi: un turista spaziale che ci è andato due volte. +
+>ARE|Il primo è stato Hazza Al Mansouri. +
+@fl-unastella
+>ISR|È azzurra, a sei punte: la stella di David.
+>PRK|È rossa: rappresenta il socialismo.
+>MAR|È verde, a cinque punte: i cinque pilastri dell'Islam.
+>TUR|È bianca, accanto alla mezzaluna. La usavano già gli Ottomani, tra il Settecento e l'Ottocento.
+>LBY|È bianca, tra le punte della mezzaluna, sulla striscia nera.
+>CUB|È bianca, nel triangolo rosso. La bandiera la chiamano "la stella solitaria".
+>ETH|È gialla, con i raggi tutti alla stessa distanza: vuol dire che gli etiopi sono tutti uguali.
+>CHL|È bianca. La bandiera la chiamano "la stella solitaria".
+>DZA|È rossa, dentro la mezzaluna.
+>VNM|È gialla. Le cinque punte sono intellettuali, contadini, operai, imprenditori e soldati.
+>PAK|È bianca, accanto alla mezzaluna: la bandiera si chiama proprio così, "della stella e della mezzaluna".
+>COD|È gialla: rappresenta il futuro.
+>TUN|È rossa: le punte sono i cinque pilastri dell'Islam.
+>SUR|È gialla: vuol dire unità e un futuro d'oro.
+>AZE|È bianca e ha otto punte. Secondo una spiegazione sono otto popoli turchi.
+>SEN|È verde, al centro: per i musulmani è il colore dell'Islam, per i cristiani la speranza.
+>JOR|È bianca e ha sette punte, come i versetti della prima sura del Corano.
+>SOM|È bianca: le cinque punte sono le cinque terre dove vivono i somali.
+>BFA|È gialla: la luce che guida la rivoluzione.
+>MMR|È bianca e grande: vuol dire purezza, onestà e compassione.
+>CMR|È gialla: "la stella dell'unità". Prima erano due, come le due metà del paese.
+>MRT|È gialla, sopra una mezzaluna sdraiata.
+>AGO|È gialla, tra mezza ruota dentata e un machete: operai e contadini.
+>GHA|È nera, al centro. La bandiera la disegnò una donna, Theodosia Okoh.
+>ZWE|È rossa. Davanti c'è un uccello di pietra, simbolo della storia del paese.
+>MYS|È gialla e ha quattordici punte.
+>LBR|È bianca, sola, su una bandiera che copia quella americana: il paese lo fondarono neri liberi ed ex schiavi arrivati dall'America.
+>MOZ|È gialla. Sopra ci sono un libro, una zappa e un fucile.
+>SSD|È gialla, nel triangolo blu: l'unità del paese.
+>TGO|È bianca, nel quadrato rosso in alto.
+>TLS|È bianca, nel triangolo nero: la luce che guida.
+>NRU|È bianca, sotto una riga gialla: la riga è l'Equatore e la stella è l'isola, appena più a sud.
+>DJI|È rossa, nel triangolo bianco: l'unità del paese.
+>GNB|È nera: rappresenta i popoli dell'Africa.
+>CAF|È gialla, in alto a sinistra: la stella dell'indipendenza.
+>MHL|Ha ventiquattro punte, una per ogni distretto elettorale.
+>MDA|È piccola e d'oro, nello stemma: sta tra le corna di un uro, un grande bue selvatico.
+@fl-tantestelle
+>USA|Sono 50, una per ogni stato.
+>CHN|Sono cinque: la grande è il Partito comunista, le quattro piccole il popolo.
+>BRA|Sono 27: il cielo di Rio de Janeiro il 15 novembre 1889, giorno della repubblica.
+>AUS|Sono sei. Cinque disegnano la Croce del Sud, una costellazione del cielo australe.
+>NZL|Sono quattro, rosse: la Croce del Sud.
+>SGP|Sono cinque. All'inizio ne avevano pensate tre: democrazia, giustizia e uguaglianza.
+>SVN|Sono tre, nello stemma. Vengono da quello dei conti di Celje, potenti nel Medioevo.
+>CPV|Sono dieci, una per ogni isola.
+>BIH|Sette intere e due a metà: sembrano continuare fuori dalla bandiera, senza fine.
+>VEN|Sono otto. Le prime sette sono le province che dichiararono l'indipendenza.
+>PHL|Sono tre, attorno a un sole: i tre grandi gruppi di isole.
+>SYR|Sono tre, rosse. All'inizio erano Damasco, Aleppo e Deir ez-Zor.
+>UZB|Sono dodici, in tre file, accanto a una mezzaluna.
+>KOS|Sono sei, una per ogni popolo del paese: albanesi, serbi, bosniaci, turchi, rom e gorani.
+>TKM|Sono cinque, una per ogni regione.
+>PAN|Sono due, una blu e una rossa: i due partiti rivali, in pace tra loro.
+>TJK|Sono sette, sopra una corona. Il sette, nei miti persiani, è il numero della felicità.
+>PNG|Sono cinque e disegnano la Croce del Sud. Nell'altra metà vola un uccello del paradiso.
+>GNQ|Sono sei, nello stemma: cinque isole e la parte in terraferma.
+>HND|Sono cinque: Honduras, Guatemala, El Salvador, Nicaragua e Costa Rica, che un tempo erano un paese solo.
+>WSM|Sono cinque e disegnano la Croce del Sud. Nella prima versione erano quattro.
+>BDI|Sono tre, come i popoli del paese: hutu, tutsi e twa.
+>KNA|Sono due, una per isola.
+>SLB|Sono cinque, come le province di una volta. Poi le province sono aumentate, le stelle no.
+>GRD|Sono sette: sei sul bordo e una al centro.
+>TUV|Sono nove, una per ogni isola.
+>COM|Sono quattro, una per isola.
+>STP|Sono due, nere: una è São Tomé, l'altra Príncipe.
+>FSM|Sono quattro, una per stato: Chuuk, Pohnpei, Kosrae e Yap.
+>DMA|Sono dieci, verdi, attorno a un pappagallo: una per ogni parrocchia dell'isola.
+>HRV|Sono due, piccole, nella corona sopra lo scudo a scacchi: una per la Croazia antica e una per la Slavonia.
+@po-baseball
+>ITA|Nel 2026 è arrivata quarta: il suo miglior risultato.
+>USA|Lo ha vinto nel 2017. Nel 2023 e nel 2026 ha perso la finale.
+>JPN|È il paese che lo ha vinto di più: nel 2006, nel 2009 e nel 2023.
+>VEN|È il campione in carica: lo ha vinto nel 2026.
+>DOM|Lo ha vinto nel 2013. Nel 2026 è arrivata terza.
+>KOR|Nel 2009 è arrivata seconda. Tre anni prima era stata terza.
+>CUB|Nel 2006 è arrivata in finale. Nel 2023 è stata quarta.
+>NLD|È arrivata quarta due volte, nel 2013 e nel 2017.
+>MEX|È arrivato terzo nel 2023.
+>ISR|Al debutto, nel 2017, superò a sorpresa il primo turno e finì sesto.
+>CAN|Nel 2026 ha superato per la prima volta il primo turno: sesto.
+>AUS|Nel 2023 ha superato per la prima volta il primo turno: settima.
+>TWN|Il risultato migliore è l'ottavo posto del 2013.
+>COL|Ci è andata tre volte, la prima nel 2017.
+>PAN|Ci è andata quattro volte, la prima nel 2006.
+>CHN|Ci è andata cinque volte, sempre fuori al primo turno.
+>GBR|Ci è andato nel 2023 e nel 2026: quindicesimo tutte e due le volte.
+>CZE|Ci è andata nel 2023 e nel 2026.
+>NIC|Ci è andato nel 2023 e nel 2026.
+>BRA|Ci è andato nel 2013 e nel 2026.
+>ZAF|Ci è andato nel 2006 e nel 2009, ultimo su sedici tutte e due le volte.
+>ESP|Ci è andata una volta sola, nel 2013.
+@po-nekrispy
+>USA|È nato in North Carolina, nel 1937. +
+>AUS|Qui, nel 2003, aprì il primo negozio fuori dal Nord America. Regalarono 300.000 ciambelle.
+>GBR|Il primo aprì nel 2003 da Harrods, il grande magazzino di lusso di Londra.
+>CAN|Il primo aprì nel 2001, vicino a Toronto.
+>BHR|Il primo aprì nel 2008.
+>BRA|Il primo ha aperto a San Paolo nell'aprile 2025.
+>KHM|Il primo ha aperto a Phnom Penh nel 2016.
+>DOM|Il primo ha aperto a Santo Domingo nel 2010.
+>EGY|Il primo ha aperto al Cairo nel 2021.
+>EST|Ha aperto a Tallinn il 19 dicembre 2026.
+>FRA|Il primo ha aperto a Parigi nel dicembre 2023.
+>IND|Il primo ha aperto a Bangalore nel 2013.
+>IRL|Il primo ha aperto vicino a Dublino nel 2018.
+>JPN|Il primo aprì a Tokyo nel 2006: per entrare si aspettava anche un'ora. In tre giorni passarono 10.000 clienti.
+>KWT|Qui aprì il primo del Medio Oriente, nel 2006.
+>KAZ|Il primo ha aperto ad Almaty nel 2023.
+>LBN|Hanno chiuso tutti nel 2014.
+>MYS|Il primo ha aperto nel 2009.
+>MEX|Alcuni negozi sono dentro i supermercati Walmart.
+>NZL|Il primo ha aperto ad Auckland nel 2018.
+>NGA|Il primo ha aperto a Lagos nel 2018, davanti a una folla.
+>PHL|Il primo ha aperto nel 2006. Nel 2022 erano già 102.
+>RUS|Aprì nel 2013. Dopo l'invasione dell'Ucraina il marchio se n'è andato, e i locali ora si chiamano Krunchy Dream.
+>SGP|Il primo ha aperto nel 2013.
+>ZAF|Qui, nel 2015, aprì il primo dell'Africa: era il negozio numero 800.
+>KOR|Il primo aprì a Seul nel 2004. Dieci anni dopo l'Asia era già a 300.
+>CHE|Il primo ha aperto a Losanna nel 2023.
+>TWN|Il primo ha aperto a Taipei nel 2013.
+>THA|Il primo ha aperto a Bangkok nel 2010.
+>TUR|Il primo ha aperto a Istanbul nel 2009.
+>ARE|Il primo ha aperto a Dubai nel 2007.
+>BGD|Aprì a Dacca nel 2016. Se n'è andato in silenzio verso il 2020.
+>CRI|Il primo ha aperto nel maggio 2023.
+>MAR|Il primo ha aperto nell'agosto 2024.
+>UZB|Il primo ha aperto a Tashkent nel novembre 2025.
+@po-nebaskin
+>USA|Lo hanno fondato due cognati, Baskin e Robbins, in California. +
+>RUS|Ora non c'è più. +
+>PRT|Ora non c'è più. +
+>MLT|Ora non c'è più. +
+>ZAF|Ora non c'è più. +
+>KAZ|Ora non c'è più. +
+>MDV|Ora non c'è più. +
+>ARM|Ora non c'è più. +
+>MUS|Ora non c'è più. +
+>PHL|Ora non c'è più. +
+>BLR|Ora non c'è più. +
+>AZE|Ora non c'è più. +
+>PAN|Ora non c'è più. +
+>IRL|È arrivato nel 2015. +
+>JPN|Lì lo chiamano "31", come i gusti: uno per ogni giorno del mese.
+>TWN|Lì lo chiamano "31", come i gusti: uno per ogni giorno del mese.
+>CHN|Lì lo chiamano "31", come i gusti: uno per ogni giorno del mese.
+@po-necarrefour
+>FRA|È nato qui: il nome vuol dire "incrocio", come quello dove aprì il primo negozio.
+>TUN|Il primo grande ipermercato aprì nel 2001. +
+>EGY|Il primo ipermercato aprì nel 2002. +
+>MAR|Il primo ipermercato aprì nel 2009. +
+>DZA|Il primo ipermercato aprì nel 2015. +
+>CIV|Il primo aprì ad Abidjan nel 2015. +
+>KEN|Il primo aprì a Nairobi nel 2016. +
+>CMR|Il primo aprì nel 2017. +
+>SEN|Il primo aprì a Dakar nel 2019. +
+>UGA|Il primo aprì nel 2020. +
+>GAB|Il primo aprì a Libreville nel 2021. +
+>MDG|Il primo ipermercato aprì nel 2021. +
+>MUS|Il primo ipermercato aprì nel 2024. +
+>COD|Il primo ipermercato aprì nel 2025. +
+>ARM|Aprì a Erevan nel 2015: all'inaugurazione c'era il presidente. +
+>PAK|Aprì a Lahore nel 2009, con il nome Hyperstar. +
+>MNG|I primi due aprirono a Ulan Bator nel 2023. Alla fine del 2025 erano 19. +
+>IRN|Aprì nel 2009, con il nome Hyper Star. +
+>IRQ|Il primo aprì a Erbil nel 2011. +
+>ISR|È arrivato con un accordo del 2022, al posto di una catena del posto. +
+>LBN|Il primo aprì a Beirut nel 2013. +
+>SAU|Il primo aprì nel 2004. +
+>ARE|Il primo aprì a Dubai nel 1995. Il giorno dopo toccò ad Abu Dhabi. +
+>TUR|Il primo ipermercato aprì a Istanbul nel 1993. +
+>GRC|È arrivato nel 1999, se n'è andato nel 2017 ed è tornato nel 2022. +
+>ROU|È arrivato nel 2001. +
+>BGR|Fallì nel 2016 e tornò otto anni dopo. +
+>MCO|Ce ne sono tre, in un paese di due chilometri quadrati. +
+>ARG|Ce ne sono circa 600. +
+>BRA|È arrivato nel 1975: fuori dalla Francia è il suo mercato più grande. +
+>DOM|Il primo aprì a Santo Domingo nel 2000. +
+>ALB|Aprì a Tirana nel 2011. Nel 2016 è diventato Spar. +
+>AUT|Aprì vicino a Vienna nel 1976 e chiuse poco dopo. +
+>BHR|Aprì nel 2007. Nel 2025 è diventato HyperMax. +
+>CHL|Aprì sei negozi a Santiago dal 1998, poi vendette tutto nel 2003. +
+>CHN|È arrivato nel 1995. Nel 2019 ha venduto quasi tutto a un'azienda cinese. +
+>COL|Nel 2012 vendette tutti i suoi 72 negozi. +
+>CYP|Nel 2017 vendette tutto a una catena greca. +
+>CZE|Aprì nel 1998. Nel 2005 vendette gli undici negozi a Tesco. +
+>DEU|Ce n'è stato uno solo, a Magonza: aprì nel 1977 e fu venduto due anni dopo. +
+>IND|Aprì a Delhi nel 2010. Vendeva solo ai commercianti. +
+>IDN|Aprì a Giacarta nel 1998. +
+>ITA|Il primo aprì nel 1972. Nel 2025 lo ha comprato un gruppo italiano, NewPrinces. +
+>JPN|Aprì vicino a Tokyo nel 2000. Partì bene, ma non durò. +
+>JOR|Aprì nel 2006. Ora ha chiuso. +
+>KAZ|Ce n'era uno solo, ad Almaty: chiuse nel 2017. +
+>KWT|Nel 2025 è diventato HyperMax. +
+>MYS|Aprì nel 1994. Nel 2012 ha venduto i suoi 26 ipermercati. +
+>MEX|Aprì nel 1994. Nel 2005 vendette i suoi 29 ipermercati. +
+>MKD|Aprì a Skopje nel 2012, poi chiuse per i debiti. +
+>OMN|Aprì nel 2001. Ha chiuso dopo più di vent'anni. +
+>PRT|È arrivato nel 1991. Nel 2007 vendette tutti i dodici ipermercati. +
+>RUS|Aprì nell'estate del 2009. In ottobre annunciò che se ne andava. +
+>SVK|Se n'è andato nel 2018, dopo 17 anni. +
+>KOR|Aprì nel 1996. Era arrivato a 32 negozi, ma nel 2006 lasciò il paese. +
+>CHE|Nel 2007 vendette i suoi dodici ipermercati alla Coop. +
+>SYR|Era in un centro commerciale di Aleppo: fu distrutto durante la guerra, nel 2014. +
+>THA|Nel 2011 vendette tutto a un'altra catena, Big C. +
+>GBR|Il primo aprì nel 1972 in Galles. +
+>USA|Il primo aprì a Filadelfia nel 1988. +
+>UZB|Aprì nel 2021 e chiuse nel 2023. +
+>VNM|Ne aveva due a Ho Chi Minh, la vecchia Saigon, fino al 2004. +
+@li-planetari
+>NLD|A Franeker ce n'è uno che porta il nome del suo autore, Eise Eisinga. +
+>MLT|È quello di Esplora, il museo della scienza a Kalkara. +
+>IRL|Ce n'è uno a Schull, un paesino, e uno nella penisola di Inishowen. +
+>CZE|Ce ne sono a Brno, Ostrava, Plzeň e in altre città. +
+>HUN|Il più noto è quello di Budapest. +
+>LBY|È quello di Tripoli. +
+>KAZ|Ce n'è uno ad Aktobe. +
+>URY|Quello di Montevideo è del 1955: fu il primo dell'America Latina.
+>PAK|Ce ne sono tre, a Karachi, Lahore e Peshawar, e sono della compagnia aerea nazionale.
+>BLR|È quello di Minsk. +
+>CRI|È quello di San José. +
+>ECU|Ce n'è uno alla "Metà del mondo", il monumento sull'Equatore vicino a Quito.
+>KWT|È quello di Kuwait City. +
+>KOS|Ce n'è uno a Gjakova. +
+>TKM|È quello di Ashgabat. +
+>IND|Ce n'è uno ad Ahmedabad. +
+@li-funivie
+>AUS|Quella di Cairns sale fino al villaggio di Kuranda.
+>IND|Quella di Girnar, nel Gujarat, è del 2020.
+>ARG|È quella di Chilecito, nella provincia di La Rioja.
+>CZE|È quella del monte Ještěd, vicino a Liberec: chiusa dopo un incidente nel 2021.
+>SWE|Quella di Norsjö è una delle più lunghe del mondo.
+>NZL|È quella di Queenstown.
+>SVN|Dal lago di Bohinj sale al Vogel, nelle Alpi Giulie.
+>GEO|Quella tra Kobi e Gudauri è lunga circa 7 chilometri e mezzo.
+>THA|È quella di Hat Yai, nel sud.
+>PAK|È quella di Murree, sulle colline vicino a Islamabad.
+>NGA|È del 2005: sale all'Obudu Ranch, un villaggio turistico in montagna.
+>TWN|È quella di Wulai, vicino a Taipei.
+>DOM|A Santo Domingo si usa come un autobus: è un mezzo di trasporto della città.
+>LVA|Quella di Sigulda attraversa la valle del fiume Gauja.
+>MDG|È nella capitale, Antananarivo.
+@l2-hockeymond
+>CAN|È il paese che li ha vinti di più: 28 volte.
+>FIN|Li ha vinti cinque volte, l'ultima nel 2026.
+>RUS|È sospesa dal 2022, dopo l'invasione dell'Ucraina.
+>BLR|È sospesa dal 2022, per la guerra in Ucraina.
+>AUT|Nel 2026 era nel gruppo delle migliori. Nella classifica del mondo è al 12° posto su circa 60.
+>CZE|Nel 2026 era nel gruppo delle migliori. Nella classifica del mondo è al 6° posto su circa 60.
+>DNK|Nel 2026 era nel gruppo delle migliori. Nella classifica del mondo è al 10° posto su circa 60.
+>DEU|Nel 2026 era nel gruppo delle migliori. Nella classifica del mondo è al 7° posto su circa 60.
+>HUN|Nel 2026 era nel gruppo delle migliori. Nella classifica del mondo è al 17° posto su circa 60.
+>ITA|Nel 2026 era nel gruppo delle migliori. Nella classifica del mondo è al 16° posto su circa 60.
+>LVA|Nel 2026 era nel gruppo delle migliori. Nella classifica del mondo è al 9° posto su circa 60.
+>NOR|Nel 2026 era nel gruppo delle migliori. Nella classifica del mondo è all'11° posto su circa 60.
+>SVK|Nel 2026 era nel gruppo delle migliori. Nella classifica del mondo è all'8° posto su circa 60.
+>SVN|Nel 2026 era nel gruppo delle migliori. Nella classifica del mondo è al 13° posto su circa 60.
+>SWE|Nel 2026 era nel gruppo delle migliori. Nella classifica del mondo è al 5° posto su circa 60.
+>CHE|Nel 2026 era nel gruppo delle migliori. Nella classifica del mondo è al 1° posto su circa 60.
+>USA|Nel 2026 era nel gruppo delle migliori. Nella classifica del mondo è al 3° posto su circa 60.
+>FRA|Nel 2026 era in Prima divisione, un gradino sotto le migliori. Nella classifica del mondo è al 15° posto su circa 60.
+>JPN|Nel 2026 era in Prima divisione, un gradino sotto le migliori. Nella classifica del mondo è al 22° posto su circa 60.
+>KAZ|Nel 2026 era in Prima divisione, un gradino sotto le migliori. Nella classifica del mondo è al 14° posto su circa 60.
+>LTU|Nel 2026 era in Prima divisione, un gradino sotto le migliori. Nella classifica del mondo è al 26° posto su circa 60.
+>POL|Nel 2026 era in Prima divisione, un gradino sotto le migliori. Nella classifica del mondo è al 21° posto su circa 60.
+>UKR|Nel 2026 era in Prima divisione, un gradino sotto le migliori. Nella classifica del mondo è al 24° posto su circa 60.
+>CHN|Nel 2026 era in Prima divisione, un gradino sotto le migliori. Nella classifica del mondo è al 27° posto su circa 60.
+>EST|Nel 2026 era in Prima divisione, un gradino sotto le migliori. Nella classifica del mondo è al 28° posto su circa 60.
+>NLD|Nel 2026 era in Prima divisione, un gradino sotto le migliori. Nella classifica del mondo è al 30° posto su circa 60.
+>ROU|Nel 2026 era in Prima divisione, un gradino sotto le migliori. Nella classifica del mondo è al 23° posto su circa 60.
+>KOR|Nel 2026 era in Prima divisione, un gradino sotto le migliori. Nella classifica del mondo è al 25° posto su circa 60.
+>ESP|Nel 2026 era in Prima divisione, un gradino sotto le migliori. Nella classifica del mondo è al 29° posto su circa 60.
+>AUS|Nel 2026 era in Seconda divisione. Nella classifica del mondo è al 36° posto su circa 60.
+>BEL|Nel 2026 era in Seconda divisione. Nella classifica del mondo è al 37° posto su circa 60.
+>HRV|Nel 2026 era in Seconda divisione. Nella classifica del mondo è al 31° posto su circa 60.
+>GEO|Nel 2026 era in Seconda divisione. Nella classifica del mondo è al 47° posto su circa 60.
+>SRB|Nel 2026 era in Seconda divisione. Nella classifica del mondo è al 32° posto su circa 60.
+>ARE|Nel 2026 era in Seconda divisione. Nella classifica del mondo è al 34° posto su circa 60.
+>BGR|Nel 2026 era in Seconda divisione. Nella classifica del mondo è al 38° posto su circa 60.
+>ISL|Nel 2026 era in Seconda divisione. Nella classifica del mondo è al 35° posto su circa 60.
+>ISR|Nel 2026 era in Seconda divisione. Nella classifica del mondo è al 33° posto su circa 60.
+>KGZ|Nel 2026 era in Seconda divisione. Nella classifica del mondo è al 43° posto su circa 60.
+>NZL|Nel 2026 era in Seconda divisione. Nella classifica del mondo è al 39° posto su circa 60.
+>BIH|Nel 2026 era in Terza divisione. Nella classifica del mondo è al 49° posto su circa 60.
+>MEX|Nel 2026 era in Terza divisione. Nella classifica del mondo è al 45° posto su circa 60.
+>ZAF|Nel 2026 era in Terza divisione. Nella classifica del mondo è al 48° posto su circa 60.
+>THA|Nel 2026 era in Terza divisione. Nella classifica del mondo è al 42° posto su circa 60.
+>TUR|Nel 2026 era in Terza divisione. Nella classifica del mondo è al 41° posto su circa 60.
+>TKM|Nel 2026 era in Terza divisione. Nella classifica del mondo è al 44° posto su circa 60.
+>LUX|Nel 2026 era in Terza divisione. Nella classifica del mondo è al 46° posto su circa 60.
+>MNG|Nel 2026 era in Terza divisione. Nella classifica del mondo è al 53° posto su circa 60.
+>PRK|Nel 2026 era in Terza divisione. Nella classifica del mondo è al 54° posto su circa 60.
+>PHL|Nel 2026 era in Terza divisione. Nella classifica del mondo è al 52° posto su circa 60.
+>UZB|Nel 2026 era in Terza divisione. Nella classifica del mondo è al 59° posto su circa 60.
+>ARM|Nel 2026 era nell'ultima divisione, la quarta. Nella classifica del mondo è al 60° posto su circa 60.
+>IDN|Nel 2026 era nell'ultima divisione, la quarta. Nella classifica del mondo è al 58° posto su circa 60.
+>IRN|Nel 2026 era nell'ultima divisione, la quarta. Nella classifica del mondo è al 56° posto su circa 60.
+>KWT|Nel 2026 era nell'ultima divisione, la quarta. Nella classifica del mondo è al 55° posto su circa 60.
+>MYS|Nel 2026 era nell'ultima divisione, la quarta. Nella classifica del mondo è al 57° posto su circa 60.
+>SGP|Nel 2026 era nell'ultima divisione, la quarta. Nella classifica del mondo è al 51° posto su circa 60.
+@l2-hockeymond
+>GBR|Nel 2026 era nel gruppo delle migliori. Nella classifica del mondo è al 18° posto su circa 60.
