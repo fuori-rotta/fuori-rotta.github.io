@@ -1734,9 +1734,9 @@
 >IDN|La donat kentang, con le patate nell'impasto.
 >KHM|Il nom kong: vuol dire "dolce ruota".
 >TWN|Il tian tian chuan, "anello dolce dolce".
->MDG|Il mofo boule, una pallina fritta venduta per strada.
->SOM|Il kac kac, a pezzetti.
->TKM|Il pişme, a rombi, che si butta sulla tavola nei giorni di festa.
+>MDG|Il mofo boule: "mofo" in malgascio vuol dire pane, "boule" in francese vuol dire palla.
+>SOM|Il kac kac: pasta tagliata a rombi, fritta e mangiata con il tè. Va forte durante il Ramadan.
+>TKM|Il pişme, a rombi: si offre agli ospiti appena arrivano, come benvenuto.
 >TJK|Il chalpak, sottile e fritto.
 >BRN|Il kuih galang.
 >ZMB|I vitumbuwa, palline fritte da colazione.

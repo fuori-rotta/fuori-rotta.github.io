@@ -1,11 +1,11 @@
 // lo spettacolo dopo ogni risposta: la luce si raccoglie sul paese scelto, esplode (piu' ricca quanto piu' la risposta e' rara) e riempie il serbatoio
-import*as G from'./globo.js?v=107';
-import*as S from'./suoni.js?v=107';
+import*as G from'./globo.js?v=108';
+import*as S from'./suoni.js?v=108';
 const PIENO=500,TAU=Math.PI*2,liscia=(a,b,v)=>{v=Math.max(0,Math.min(1,(v-a)/(b-a)));return v*v*(3-2*v)};
 // il serbatoio: una fascia di luce per ogni risposta giusta. r = [{punti,c}]
 export const bande=r=>r.filter(x=>x.punti).map(x=>`<i style="width:${x.punti/PIENO*100}%;--c:${x.c}"></i>`).join('');
 // meta = l'obiettivo del giorno {p,t}: una tacca con l'immagine del posto
-export const serbatoio=(r,altro='',meta)=>`<div class="serbatoio ${altro}"><div class="vetro">${bande(r)}</div>${meta?`<span class="tacca${r.reduce((a,x)=>a+x.punti,0)>=meta.p?' presa':''}" style="left:${meta.p/PIENO*100}%"><img src="img/${meta.t.r}.webp?v=107" alt=""></span>`:''}</div>`;
+export const serbatoio=(r,altro='',meta)=>`<div class="serbatoio ${altro}"><div class="vetro">${bande(r)}</div>${meta?`<span class="tacca${r.reduce((a,x)=>a+x.punti,0)>=meta.p?' presa':''}" style="left:${meta.p/PIENO*100}%"><img src="img/${meta.t.r}.webp?v=108" alt=""></span>`:''}</div>`;
 // quanti fuochi, anelli, raggi e quanto dura, dalla Comune alla Introvabile
 const L=[{n:46,anelli:1,raggi:0,colonna:.35,vola:12,ferma:850},{n:80,anelli:2,raggi:0,colonna:.6,vola:18,ferma:950},{n:130,anelli:2,raggi:9,colonna:.8,vola:26,ferma:1100},{n:200,anelli:3,raggi:14,colonna:1,vola:34,ferma:1350},{n:300,anelli:4,raggi:20,colonna:1,vola:46,ferma:2100}],VIAGGIO=640;
 // la suspense: la luce si raccoglie (due battiti), resta in bilico, poi si spegne oppure sale di rarita' in rarita', sempre piu' lenta. Mai far capire prima se e' giusta o dove si ferma
